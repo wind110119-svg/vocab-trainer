@@ -1,5 +1,5 @@
 // 離線快取。V 由 src/build.py 每次建置時更新，版本一變，app 就會顯示「有新版本」
-const V = 'vocab-20261213-2123';
+const V = 'vocab-20261213-2127';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 const FONTS = 'fonts';
 
