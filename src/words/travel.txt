@@ -408,7 +408,9 @@ Don't schedule an important meeting on the first day; you'll still have [jet lag
 [Jet lag] is usually worse when you fly east.|往東飛的時差通常比較難調。|layover;customs
 My [jet lag] made it hard to concentrate during the factory audit.|時差讓我在工廠稽核時很難專心。|layover;customs
 
-@time zone|n.|時區|2
+@time zone|n.|時區|2|call
+Please put the [time zone] in the meeting invitation.|請在會議邀請裡註明時區。|area code;passcode
+My calendar shows the call in the wrong [time zone].|我的行事曆把這通電話會議顯示成錯的時區。|area code;country code
 Taiwan and the Philippines are in the same [time zone].|台灣和菲律賓在同一個時區。|terminal;jet lag
 Remember that our customer in Texas is in a different [time zone].|記得我們德州的客戶在不同時區。|terminal;baggage claim
 China has only one [time zone], even though the country is very wide.|中國雖然幅員遼闊，卻只有一個時區。|terminal;layover
@@ -432,7 +434,9 @@ Make sure the child seat is [fastened] properly before you drive.|開車前確�
 Keep your belt loosely [fastened] even when the sign is off.|即使指示燈熄了，也請讓安全帶保持鬆鬆地扣著。|declare;board
 The driver waited until all of us had [fastened] our seat belts.|司機等到我們都繫好安全帶才開車。|declare;cancel
 
-@reschedule|v.|改期；重新安排時間|2
+@reschedule|v.|改期；重新安排時間|2|call,meeting
+Can we [reschedule] our call to Thursday morning?|我們可以把通話改到週四早上嗎？|disconnect;unmute
+Sorry to [reschedule] again. Something urgent came up.|抱歉又要改期，臨時有急事。|disconnect;unmute
 Can we [reschedule] the factory visit to next Tuesday?|我們可以把工廠參訪改到下週二嗎？|overbook;fasten
 My flight was canceled, so I had to [reschedule] the meeting for Thursday.|我的班機取消了，所以只好把會議改到星期四。|declare;fasten
 The airline [rescheduled] us onto a flight the next morning.|航空公司把我們改到隔天早上的班機。|declare;fasten
@@ -728,7 +732,7 @@ The museum is easy to [miss] because the entrance is very small.|博物館入口
 I [missed] the announcement, so I didn't know the gate had changed.|我沒聽到廣播，所以不知道登機門改了。|catch;rent
 The bus left early, and half of our group [missed] it.|巴士提早開走，我們團裡一半的人沒搭上。|rent;declare
 
-@catch|v.|趕上；搭（車、船）|2
+@catch#2|v.|趕上；搭（車、船）|2
 If we run, we can still [catch] the 8:15 train.|如果用跑的，還趕得上 8:15 的火車。|miss;rent
 I [caught] the first bus to the airport at 5 a.m.|我搭了早上五點往機場的第一班公車。|rent;declare
 You can [catch] a ferry to the island from the pier.|你可以在碼頭搭渡輪去島上。|declare;fasten
