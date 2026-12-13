@@ -1,0 +1,70 @@
+# 題庫製作說明（給負責製作題庫的對話）
+
+每個新對話只做一個主題。使用者會告訴你主題代號，例如「做 mail 主題」。
+
+## 背景
+- 這是使用者自己用的 iOS PWA，用來增加英文詞彙量。使用者是台灣液壓精密機械公司研發部的機械設計工程師，詞彙量不大。例句盡量貼近製造業、機械、商務往來的實際情境（生活類主題除外，見下方主題表）。
+- 題型：畫面顯示一句英文，答案處是空格，下方三個單字選項。中文翻譯在答對後才顯示，所以「只看英文」時答案必須唯一。
+- 格式與建置規則：`src/words/README.txt`（格式）、`src/build.py`（建置與檢查）、`src/words/_tags.txt`（主題代號）。開始前先讀這幾個檔案，並看 `src/words/link.txt`、`buy.txt`、`hyd.txt` 當範例。
+- 這個主題的檔案是 `src/words/＜代號＞.txt`。
+
+## 數量
+- 約 150 張卡（主題表另有寫的，依主題表）
+- 每張卡 6 句；常見又容易混淆的字給 8 句（上限 8）
+- 難度：1 常見、2 中等、3 較少見。參考該字在這個領域的常見程度和一般英文頻率。
+- 主題表標「已有內容」的主題：保留現有內容（可以修正明顯有問題的句子），每張卡補到 6 句以上，並新增卡片到目標數量。列清單時，把既有的字和新增的字分開列。
+
+## 品質規則
+1. 只看英文時，答案必須唯一。兩個干擾項放進空格後，要在文法上或語意上明顯不通。
+2. 干擾項要跟主題相關，最好詞性相同，看起來有點道理但填進去不對，讓使用者順便學到。不能等於答案，兩個也不能相同。
+3. 干擾項必須有中文：優先用題庫裡已有的字；沒有的話，在 `src/words/_gloss.txt` 加 `!單字|詞性|中文`。
+4. 句子 8–20 個字，自然、真實，同一張卡的句子要換不同情境和句型，不要只換名詞。
+5. 中文翻譯用台灣慣用的繁體中文，翻整句，要自然，不要逐字翻。
+6. 答案用 [實際字形] 標出，例如 [quotes]、[revised]、句首的 [However]。
+7. 多義字：中文要換一個完全不同的詞才拆卡（`@since#1`、`@since#2`），每個意思各自 6 句。同一個核心意思只是詞性不同的，不拆。
+8. 跨主題重複：新增每個字之前，先搜尋 `src/words/` 裡有沒有 `@字|` 或 `@字#`。已經有的話，不要重新定義：句子也適合這個主題，就在那張卡的第 5 欄加上這個主題的代號；不適合就跳過。
+
+## 做法
+1. 先列出全部的字和它們的難度、要不要拆卡，給使用者看過再開始寫句子。
+2. 每寫完約 30 張卡，就執行 `python3 src/build.py`，修到沒有錯誤為止。
+3. 全部寫完後自己逐句複查一次：只看英文時，兩個干擾項真的都填不進去嗎？中文自然嗎？
+4. 推送到 main：先 `git pull --rebase`；如果 index.html 或 sw.js 衝突，重新執行 build.py、git add，再 `git rebase --continue`。
+5. 不要修改 `src/template.html`、`src/sw.template.js`、`src/build.py`、這份說明。需要改的話，告訴使用者原因就好。
+6. 如果對話快滿了還沒做完：先把已完成、通過 build.py 檢查的部分推送，再告訴使用者做到哪張卡、下一個對話要從哪裡繼續。
+
+## 完成後回報
+卡片數、句子數、難度分布、新加的 _gloss 字、加了主題代號的既有卡片，以及自己覺得比較沒把握的題目。
+
+## 主題表
+
+| 代號 | 名稱 | 範圍 |
+|---|---|---|
+| link | 連接與轉折詞 | 連接詞、轉折語、因果／對比／條件／時間／目的等連接用語（however, therefore, although, unless, as long as, in order to…）。常用的這類字不到 150 個，以實際常用的數量為準，大約 70–100 張卡，多義的要拆卡。 **已有內容。** |
+| buy | 報價與採購 | 詢價、報價、議價、下單、付款條件、交期、訂金、發票、供應商管理、合約、庫存等採購往來用語。 **已有內容。** |
+| hyd | 液壓與氣壓 | 液壓與氣壓系統的元件、參數、故障與維修用語（cylinder, valve, pump, pressure, flow rate, seal, accumulator, solenoid valve…）。 **已有內容。** |
+| mail | 商務郵件 | 商務 email 常用的字與說法：開頭、附件、確認、追蹤、請求、道歉、感謝、結尾（attached, regarding, clarify, confirm, follow up, appreciate…）。片語也可以收，例如 at your earliest convenience。 |
+| meeting | 會議 | 開會、議程、討論、決議、會議記錄、報告、提案、意見表達（agenda, minutes, postpone, consensus, propose, action item…）。 |
+| verb | 高頻抽象動詞 | 工作文件、郵件、報告裡大量出現的抽象動詞（provide, require, ensure, maintain, indicate, perform, obtain, determine…）。 |
+| mech | 機械通用 | 機械設計與機械元件的通用字（bearing, shaft, gear, torque, clearance, fastener, bracket, spring, coupling, lubricate…）。液壓氣壓專用字已在 hyd，不要重複。 |
+| qc | 品質管理 | 品質檢驗、量測、不良處理、稽核、ISO、矯正預防（inspection, tolerance, defect, nonconformance, calibration, audit, root cause…）。 |
+| drawing | 工程圖面 | 工程圖與 CAD/PDM 相關用語（dimension, chamfer, section view, datum, revision, tolerance zone, assembly drawing, BOM, ECN…）。 |
+| mfg | 生產製造 | 生產與加工流程（machining, assembly, batch, yield, cycle time, fixture, welding, heat treatment, throughput…）。 |
+| ship | 出貨與物流 | 包裝、出貨、運輸、報關、貿易條件（shipment, freight, FOB, CIF, customs, packing list, container, consignee, tracking…）。 |
+| service | 售後與維修 | 客戶端安裝、保固、故障排除、維修保養、備品（warranty, malfunction, troubleshoot, spare parts, on-site, commissioning, downtime…）。 |
+| call | 電話／視訊 | 電話與視訊會議常用說法（hold on, call back, mute, share my screen, connection, extension, voicemail…）。常用字可能不到 150，以實際數量為準。 |
+| expo | 展覽與客戶接待 | 參展、攤位、產品展示、接待客戶參訪、名片交換（booth, brochure, demonstration, visitor, exhibit, hospitality, itinerary…）。 |
+| plastic | 塑膠與射出成型 | 塑膠材料與射出成型製程、模具、成型不良（resin, mold, injection, shrinkage, gate, runner, cavity, flash, short shot, pellet…）。 |
+| elec | 電子電機 | 電機控制、電路、感測器、配線、PLC（voltage, current, circuit, sensor, relay, wiring, grounding, motor, inverter…）。 |
+| chem | 化學 | 工廠與材料相關的化學用語（solvent, corrosion, concentration, compound, reaction, coating, oxidation, pH…）。 |
+| it | 軟體與 IT | 軟體、資料、網路、系統操作（database, deploy, server, backup, permission, query, interface, version, bug…）。 |
+| safety | 安全衛生 | 職業安全衛生、防護具、危害、緊急應變（hazard, protective equipment, lockout, evacuation, injury, ventilation, fire extinguisher…）。 |
+| travel | 旅行 | 出差與旅遊：機場、飯店、交通、問路、行程（boarding pass, check-in, reservation, delay, luggage, transfer…）。例句用旅行情境，不需要製造業。 |
+| shop | 購物 | 購物、付款、退換貨、尺寸、折扣（receipt, refund, exchange, size, discount, cashier, out of stock…）。例句用生活情境。 |
+| food | 餐廳 | 餐廳點餐、訂位、菜單、口味、結帳（reservation, menu, order, spicy, bill, tip, takeaway…）。例句用生活情境。 |
+| news | 財經新聞 | 財經新聞與股市常見用語（inflation, interest rate, revenue, profit, stock market, tariff, recession, forecast…）。例句用新聞報導的語氣。 |
+| adj | 形容詞 | 工作與日常常用形容詞，特別是描述狀態、品質、程度、評價的字（available, reliable, accurate, sufficient, flexible, obvious…）。 |
+| adv | 副詞 | 頻率、程度、時間、態度副詞（approximately, slightly, frequently, immediately, eventually, currently, mostly…）。連接用的副詞（however 等）已在 link，不要重複。 |
+| prep | 介係詞 | 介係詞與介係詞片語（in, on, at, by, within, during, throughout, according to, instead of…）。三選一很適合，多利用介係詞之間的差異出題。常用的可能不到 150，以實際數量為準。 |
+| phv | 片語動詞 | 工作與日常常用片語動詞（set up, carry out, figure out, look into, follow up, put off, run out of…）。答案是整個片語，干擾項也用片語動詞。 |
+| idiom | 慣用片語 | 商務與日常常用的固定說法（in terms of, as a result of, on behalf of, in charge of, ahead of schedule, so far…）。和 link、prep 重複的不要再收。 |
+| confuse | 易混淆字 | 拼字或意思容易混淆的字組（affect/effect, ensure/insure, loose/lose, advice/advise, principal/principle, lie/lay…）。干擾項優先用同一組的混淆字，這是這個主題的重點。常用的可能不到 150，以實際數量為準。 |
