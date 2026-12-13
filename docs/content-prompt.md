@@ -28,7 +28,7 @@
 1. 先列出全部的字和它們的難度、要不要拆卡，給使用者看過再開始寫句子。
 2. 每寫完約 30 張卡，就執行 `python3 src/build.py`，修到沒有錯誤為止。
 3. 全部寫完後自己逐句複查一次：只看英文時，兩個干擾項真的都填不進去嗎？中文自然嗎？
-4. 推送到 main：先 `git pull --rebase`；如果 index.html 或 sw.js 衝突，重新執行 build.py、git add，再 `git rebase --continue`。
+4. 推送到 main：提交前一定要執行 build.py，並把 `index.html` 和 `sw.js` 跟題庫檔一起提交（sw.js 裡的版本號沒變，手機 app 就不會出現「有新版本」）。先 `git pull --rebase`；如果 index.html 或 sw.js 衝突，重新執行 build.py、git add，再 `git rebase --continue`。
    - 重新建置時如果出現「已經在 ○○ 定義過」，表示其他對話剛加了同一個字：刪掉自己這張卡，改在對方那張卡的第 5 欄加上自己的主題代號；如果自己的句子比較好，可以把句子補進對方的卡，但總數不超過 8 句。
    - `_gloss.txt` 衝突時，兩邊新增的行都保留，刪掉重複的行。
 5. 不要修改 `src/template.html`、`src/sw.template.js`、`src/build.py`、這份說明。需要改的話，告訴使用者原因就好。
