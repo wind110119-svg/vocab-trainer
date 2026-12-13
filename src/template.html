@@ -202,7 +202,6 @@ const GL = D.gloss;
 const WORDS = D.words;
 const BYID = Object.fromEntries(WORDS.map(w => [w.id, w]));
 const TAGN = Object.fromEntries(D.tags.map(t => [t.k, t.n]));
-const SOON = ['會議','商務郵件','出貨與物流','機械通用','品質管理','高頻抽象動詞','工程圖面','片語動詞','介係詞','易混淆字'];
 const LV = {1:'常見',2:'中等',3:'較少見'};
 const DAY = 864e5, KEY = 'vocab-v1';
 const $ = id => document.getElementById(id);
@@ -298,8 +297,10 @@ function renderHome(){
   $('more').classList.toggle('hid', !(empty && p.length));
   $('ahead').disabled = !learned; $('plus').disabled = !nl;
   $('hint').textContent = !S.cfg.tags.length ? '先選至少一個主題。' : empty ? (nl ? '今天的進度完成了。可以提前複習，或多學幾個新字。' : '這些主題的字都學過了，今天沒有要複習的。') : `這些主題共 ${p.length} 字，已學 ${learned}，未學 ${p.length - learned}` + (p.length - learned - nl ? `（其中 ${p.length - learned - nl} 字不在所選難度內）。` : '。');
-  $('tags').innerHTML = D.tags.map(t => { const ws = WORDS.filter(w => w.t.includes(t.k)); const n = ws.filter(w => S.p[w.id]).length; return `<button class="chip" data-t="${t.k}" aria-pressed="${S.cfg.tags.includes(t.k)}">${esc(t.n)}<small>${n}/${ws.length}</small></button>`; }).join('')
-    + SOON.map(n => `<span class="chip soon" title="題庫製作中">${esc(n)}</span>`).join('');
+  // 有題庫的主題可以選；還沒做的顯示「製作中」
+  $('tags').innerHTML = D.tags.map(t => { const ws = WORDS.filter(w => w.t.includes(t.k)); const n = ws.filter(w => S.p[w.id]).length;
+    return ws.length ? `<button class="chip" data-t="${t.k}" aria-pressed="${S.cfg.tags.includes(t.k)}">${esc(t.n)}<small>${n}/${ws.length}</small></button>`
+      : `<span class="chip soon" title="題庫製作中">${esc(t.n)}</span>`; }).join('');
   $('lvs').innerHTML = [1,2,3].map(l => `<button class="chip" data-l="${l}" aria-pressed="${S.cfg.lv.includes(l)}">${LV[l]}</button>`).join('');
   $('per').value = S.cfg.per; $('nw').value = S.cfg.nw; $('rate').value = S.cfg.rate; $('rateV').textContent = S.cfg.rate + '×'; $('auto').checked = S.cfg.auto;
   $('fcount').textContent = S.flags.length ? `（${S.flags.length}）` : '';

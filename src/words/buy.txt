@@ -1,0 +1,224 @@
+# 報價與採購
+@quote|n./v.|報價（單）；報價|1
+Could you give us a [quote] for 50 units? We are comparing suppliers.|可以給我們 50 台的報價嗎？我們在比較供應商。|receipt;deposit
+The [quote] is valid for 30 days.|這份報價 30 天內有效。|receipt;catalog
+We received three [quotes], and yours is the lowest.|我們收到三份報價，你們的最低。|receipt;catalog
+Can you [quote] a price for the spare parts?|你可以報一下備品的價格嗎？|invoice;deposit
+Please include shipping costs in the [quote].|請在報價中包含運費。|catalog;sample
+
+@inquiry|n.|詢價；詢問|2
+Thank you for your [inquiry]. Please find our quote attached.|感謝您的詢價，附件是我們的報價。|invoice;deposit
+A customer in Germany sent an [inquiry] about our new press.|一位德國客戶詢問了我們的新壓床。|invoice;estimate
+Please reply to this [inquiry] by Friday.|請在星期五前回覆這份詢價。|receipt;deposit
+We get about 20 [inquiries] a week, but only a few become orders.|我們每週大約收到 20 筆詢價，但只有幾筆變成訂單。|invoice;contract
+Our sales team answers every [inquiry] within 24 hours.|我們的業務團隊在 24 小時內回覆每一筆詢問。|deposit;receipt
+
+@purchase order|n.|採購單；訂單（PO）|1
+Please send us a [purchase order] to confirm the order.|請寄採購單給我們以確認訂單。|receipt;catalog
+The [purchase order] number is PO-2045.|採購單號碼是 PO-2045。|sample;catalog
+We cannot start production without a signed [purchase order].|沒有簽好的採購單，我們無法開始生產。|receipt;catalog
+The buyer issued a [purchase order] for 200 valves.|採購員開了 200 個閥的採購單。|receipt;sample
+Please check the quantity on the [purchase order] before shipping.|出貨前請確認採購單上的數量。|catalog;budget
+
+@lead time|n.|交期；前置時間|1
+The [lead time] for this valve is six weeks.|這個閥的交期是六週。|budget;discount
+The [lead time] is too long. We need the parts next week.|交期太長了，我們下週就需要零件。|budget;deposit
+Can you shorten the [lead time] to three weeks?|可以把交期縮短到三週嗎？|budget;discount
+Custom parts have a longer [lead time] than standard parts.|客製件的交期比標準件長。|discount;budget
+Because of high demand, [lead times] have increased to 12 weeks.|由於需求高，交期已增加到 12 週。|discount;deposit
+
+@unit price|n.|單價|1
+The [unit price] is $25, and the total is $2,500.|單價是 25 美元，總價是 2,500 美元。|lead time;catalog
+If you order 1,000 pieces, the [unit price] will be lower.|如果訂 1,000 個，單價會比較低。|invoice;deadline
+Please list the [unit price] and quantity for each item.|請列出每個品項的單價與數量。|deposit;deadline
+The [unit price] went up because steel is more expensive.|因為鋼材變貴，單價漲了。|lead time;deadline
+Does this [unit price] include tax?|這個單價含稅嗎？|lead time;deadline
+
+@discount|n./v.|折扣|1
+Can you give us a 5% [discount] for a large order?|大量訂購可以給我們 5% 折扣嗎？|deposit;budget
+We offer a [discount] if you pay within 10 days.|10 天內付款我們就提供折扣。|deposit;sample
+After the [discount], the price is $900.|折扣後價格是 900 美元。|lead time;sample
+This price already includes a 10% [discount].|這個價格已含 10% 折扣。|budget;lead time
+Students get a [discount] on software licenses.|學生購買軟體授權有折扣。|deposit;receipt
+
+@payment terms|n.|付款條件|2
+Our [payment terms] are 30 days after delivery.|我們的付款條件是交貨後 30 天。|specifications;budget
+Can we change the [payment terms] to 60 days?|可以把付款條件改成 60 天嗎？|specifications;catalog
+Please read the [payment terms] carefully: 50% before shipping, 50% after.|請仔細看付款條件：出貨前付 50%，出貨後付 50%。|specifications;catalog
+We agreed on the price, but not on the [payment terms]. They want to pay after 90 days.|價格談好了，但付款條件還沒談妥，他們想 90 天後才付款。|specifications;lead time
+Under these [payment terms], we receive the money after the machine is installed.|依照這個付款條件，我們要在機器安裝後才收到錢。|specifications;budget
+
+@deposit|n.|訂金；押金|2
+Please pay a 30% [deposit] before we start production.|開始生產前請先付 30% 訂金。|discount;receipt
+The [deposit] is not refundable.|訂金不可退。|discount;quote
+We received your [deposit] of $3,000 today.|今天收到您 3,000 美元的訂金。|discount;catalog
+Only the [deposit] is paid now; the rest is due after delivery.|現在只付訂金，尾款在交貨後支付。|discount;budget
+If you cancel the order, you will lose the [deposit].|如果取消訂單，你會失去訂金。|receipt;catalog
+
+@invoice|n./v.|發票；請款單|1
+We will send the [invoice] after shipping.|出貨後我們會寄請款單。|quote;inquiry
+Please pay the [invoice] within 30 days.|請在 30 天內支付這張請款單。|quote;sample
+Accounting needs the original [invoice] for tax purposes.|會計因報稅需要發票正本。|catalog;sample
+We were charged twice; there are two [invoices] for the same order.|我們被收了兩次錢，同一張訂單有兩張請款單。|quote;sample
+The [invoice] number must appear on your payment.|付款時請註明請款單號碼。|catalog;sample
+
+@supplier|n.|供應商|1
+We need to find a new [supplier] for hydraulic hoses.|我們需要找新的液壓軟管供應商。|invoice;sample
+Our main [supplier] in Taichung makes all our cylinders.|我們在台中的主要供應商生產所有的油壓缸。|budget;catalog
+The [supplier] raised prices by 8%.|供應商漲價 8%。|catalog;budget
+We compare at least three [suppliers] before buying.|購買前我們至少比較三家供應商。|deposit;deadline
+The [supplier] couldn't deliver on time, so we cancelled the order.|供應商無法準時交貨，所以我們取消了訂單。|catalog;budget
+
+@negotiate|v.|談判；議價；協商|2
+We need to [negotiate] a better price with the supplier.|我們需要跟供應商談出更好的價格。|approve;estimate
+The price is fixed; we cannot [negotiate].|價格是固定的，我們不能議價。|approve;estimate
+She [negotiated] the payment terms with the customer.|她跟客戶談妥了付款條件。|estimate;budget
+Both sides sat down to [negotiate] the contract terms.|雙方坐下來協商合約條款。|estimate;deliver
+If you order more, we can [negotiate] the unit price.|如果你訂更多，我們可以商量單價。|deliver;sample
+
+@specifications|n.|規格|1
+Please send us the technical [specifications] of this pump.|請寄給我們這台泵浦的技術規格。|payment terms;invoice
+The parts do not meet our [specifications].|這些零件不符合我們的規格。|invoice;catalog
+The [specifications] say the maximum pressure is 250 bar.|規格上寫最高壓力是 250 bar。|invoice;payment terms
+The customer changed the [specifications], so we need to redesign.|客戶改了規格，所以我們需要重新設計。|invoice;deposit
+Please check that the size and material match the [specifications].|請確認尺寸和材質符合規格。|invoice;deposit
+
+@minimum order quantity|n.|最小訂購量（MOQ）|2
+The [minimum order quantity] for this part is 500 pieces.|這個零件的最小訂購量是 500 個。|unit price;lead time
+We only need 50, but their [minimum order quantity] is 200.|我們只需要 50 個，但他們的最小訂購量是 200 個。|lead time;unit price
+If you order less than the [minimum order quantity], there is an extra charge.|訂量低於最小訂購量時要加收費用。|unit price;deposit
+Can you lower the [minimum order quantity] for our first order?|我們第一次下單，可以降低最小訂購量嗎？|catalog;receipt
+Small companies often have problems with a high [minimum order quantity].|小公司常常被過高的最小訂購量困擾。|deadline;catalog
+
+@delivery|n.|交貨；送貨|1
+We need [delivery] to our factory, not to the port.|我們需要送到工廠，而不是港口。|discount;deposit
+Free [delivery] for orders over $1,000.|訂單超過 1,000 美元免運送。|deposit;receipt
+Please confirm the [delivery] address.|請確認送貨地址。|deposit;discount
+The [delivery] was late because of the typhoon.|因為颱風，送貨延誤了。|discount;deposit
+Payment is due 30 days after [delivery].|交貨後 30 天付款。|discount;budget
+
+@deadline|n.|截止期限|1
+The [deadline] for the proposal is Friday at 5 p.m.|提案的截止期限是星期五下午五點。|budget;catalog
+We missed the [deadline] by two days.|我們錯過期限兩天。|budget;discount
+Can we extend the [deadline]? We need one more week.|可以延長期限嗎？我們需要再一週。|budget;discount
+The [deadline] is tight, so we need to start today.|期限很緊，所以我們今天就要開始。|discount;catalog
+Please reply before the [deadline].|請在截止期限前回覆。|budget;discount
+
+@budget|n.|預算|1
+This machine is over our [budget].|這台機器超出我們的預算。|deadline;deposit
+We have a [budget] of $50,000 for new equipment.|我們有 5 萬美元的新設備預算。|deadline;catalog
+The project went $5,000 over [budget].|專案超支 5,000 美元。|deadline;discount
+Next year's [budget] will be cut by 10%.|明年的預算會被刪減 10%。|deadline;catalog
+Please prepare a [budget] for the new production line.|請為新產線準備一份預算。|deadline;receipt
+
+@estimate|n./v.|估計；估價|2
+Can you give me a rough [estimate] of the cost?|可以給我一個大概的成本估計嗎？|deposit;receipt
+We [estimate] that the repair will take three days.|我們估計修理要三天。|approve;negotiate
+This is only an [estimate], not a final price.|這只是估價，不是最終價格。|invoice;inquiry
+It is hard to [estimate] the lead time for custom parts.|客製件的交期很難估計。|approve;cancel
+Our first [estimate] was too low; the real cost was double.|我們一開始估得太低，實際成本是兩倍。|catalog;sample
+
+@approve|v.|核准；批准|1
+The manager must [approve] all orders over $10,000.|超過一萬美元的訂單都需要主管核准。|estimate;deliver
+The customer [approved] the drawings yesterday.|客戶昨天核准了圖面。|estimate;negotiate
+We are waiting for the budget to be [approved].|我們在等預算核准。|deliver;sample
+Has the sample been [approved]?|樣品核准了嗎？|estimate;negotiate
+Please [approve] this purchase order so we can send it.|請核准這張採購單，我們才能送出。|estimate;deliver
+
+@valid|adj.|有效的|2
+This price is [valid] until the end of the month.|這個價格在月底前有效。|urgent;competitive
+Your password is no longer [valid].|你的密碼已經失效了。|urgent;competitive
+The quote is [valid] for 30 days.|報價 30 天內有效。|urgent;bulk
+Is this certificate still [valid]?|這張證書還有效嗎？|urgent;competitive
+The warranty is not [valid] if you open the pump.|如果打開泵浦，保固就失效。|urgent;competitive
+
+@sample|n.|樣品|1
+Can you send us a free [sample] before we order?|下單前可以寄免費樣品給我們嗎？|invoice;deposit
+The [sample] passed our test, so we will place an order.|樣品通過我們的測試，所以我們會下單。|catalog;budget
+We need ten [samples] to test.|我們需要十個樣品來測試。|invoice;deposit
+The [sample] looks different from the photo in your catalog.|樣品和你們型錄上的照片看起來不一樣。|invoice;deposit
+Please mark the box "[Sample] – no commercial value."|請在箱子上標註「樣品－無商業價值」。|invoice;quote
+
+@catalog|n.|型錄；目錄|2
+Can you send me your latest product [catalog]?|可以寄給我你們最新的產品型錄嗎？|invoice;deposit
+You can find the model number on page 12 of the [catalog].|型號可以在型錄第 12 頁找到。|invoice;receipt
+All our valves are listed in the [catalog].|我們所有的閥都列在型錄裡。|invoice;budget
+We will print a new [catalog] for the trade show.|我們會為展覽印新的型錄。|invoice;deposit
+Our online [catalog] has prices and drawings.|我們的線上型錄有價格和圖面。|deposit;receipt
+
+@competitive|adj.|有競爭力的；競爭的|2
+Their prices are very [competitive], about 10% lower than others.|他們的價格很有競爭力，比別家低約 10%。|urgent;valid
+It's a [competitive] market with many suppliers.|這是一個有許多供應商的競爭市場。|valid;urgent
+We need a more [competitive] offer to win this customer.|要贏得這個客戶，我們需要更有競爭力的報價。|valid;urgent
+Our short lead time is our biggest [competitive] advantage.|交期短是我們最大的競爭優勢。|valid;urgent
+Please give us your most [competitive] price.|請給我們最有競爭力的價格。|valid;urgent
+
+@bulk#1|n./adj.|大量；大宗|3
+We get a lower price when we buy in [bulk].|大量購買時價格比較低。|stock;budget
+[Bulk] orders get a 10% discount.|大宗訂單可享 10% 折扣。|urgent;valid
+Screws are cheaper when you buy them in [bulk].|螺絲大量買比較便宜。|stock;budget
+We offer [bulk] pricing for orders over 1,000 pieces.|超過 1,000 件的訂單我們提供大宗價格。|urgent;valid
+[Bulk] buyers get better payment terms.|大宗買家可以拿到較好的付款條件。|urgent;valid
+
+@bulk#2|n./adj.|散裝|3
+The oil is shipped in [bulk], not in small bottles.|油是散裝出貨，不是小瓶裝。|stock;advance
+Cement is usually transported in [bulk] by truck.|水泥通常用卡車散裝運送。|stock;advance
+[Bulk] cargo is loaded directly into the ship without boxes.|散裝貨物不裝箱，直接裝進船艙。|urgent;valid
+We buy the plastic pellets in one-ton [bulk] bags.|我們買的塑膠粒是一噸裝的太空包。|urgent;valid
+The resin arrives in [bulk], so we store it in a silo.|樹脂是散裝運來的，所以我們存在料倉。|stock;advance
+
+@procurement|n.|採購（作業／部門）|3
+Please send the quote to our [procurement] department.|請把報價寄到我們的採購部。|catalog;budget
+[Procurement] takes too long because we need three approvals.|採購流程太久，因為要經過三次核准。|deposit;catalog
+She works in [procurement] and handles all supplier contracts.|她在採購部門，負責所有供應商合約。|sample;deposit
+The [procurement] team chose a new supplier.|採購團隊選了新的供應商。|deposit;catalog
+Our [procurement] process is now fully online.|我們的採購流程現在全面線上化。|deposit;sample
+
+@contract|n.|合約|1
+Both companies signed the [contract] yesterday.|兩家公司昨天簽了合約。|catalog;sample
+The [contract] is for two years.|合約為期兩年。|catalog;deposit
+According to the [contract], late delivery costs 1% per day.|依合約，延遲交貨每天罰 1%。|catalog;sample
+Please read the [contract] carefully before you sign it.|簽名前請仔細閱讀合約。|catalog;sample
+The [contract] ends in December, so we must renew it.|合約十二月到期，所以我們必須續約。|catalog;sample
+
+@in stock|phr.|有現貨|2
+Is this valve [in stock]? We need it today.|這個閥有現貨嗎？我們今天就要。|valid;competitive
+We have 300 pieces [in stock].|我們有 300 個現貨。|valid;urgent
+Sorry, this item is not [in stock] right now.|抱歉，這個品項目前沒有現貨。|urgent;competitive
+Standard parts are usually [in stock], so we can ship tomorrow.|標準件通常有現貨，所以我們明天就能出貨。|competitive;valid
+Only items that are [in stock] can be delivered this week.|只有現貨品項可以在本週交貨。|valid;competitive
+
+@backorder|n./v.|缺貨待補；延後交貨的訂單|3
+This item is on [backorder] and will ship in three weeks.|這個品項缺貨待補，三週後出貨。|budget;sample
+We have 20 orders on [backorder] because of the material shortage.|因為缺料，我們有 20 張訂單在等補貨。|budget;discount
+Sorry, the hoses are [backordered] until next month.|抱歉，軟管缺貨到下個月。|sample;budget
+Do you want us to ship what we have and [backorder] the rest?|要我們先出現有的，剩下的等補貨再出嗎？|budget;sample
+Our [backorder] list is getting longer every week.|我們的缺貨待補清單每週都在變長。|deposit;discount
+
+@revise|v.|修改；修訂|2
+Please [revise] the quote and remove the shipping cost.|請修改報價，把運費拿掉。|approve;estimate
+We [revised] the drawing three times.|這張圖我們改了三次。|approve;deliver
+The customer asked us to [revise] the delivery date.|客戶要求我們修改交期。|deliver;budget
+This is the [revised] version of the contract.|這是合約的修訂版。|sample;deliver
+Prices changed, so we need to [revise] our quotation.|價格變動，所以我們需要修改報價。|deliver;sample
+
+@receipt#1|n.|收據|2
+Please keep the [receipt] for your records.|請保留收據以備查。|quote;inquiry
+I lost the [receipt], so I can't get my money back.|我把收據弄丟了，所以沒辦法退錢。|quote;sample
+Did the shop give you a [receipt] for the tools?|店家有給你買工具的收據嗎？|inquiry;deposit
+Accounting needs the taxi [receipt] to pay you back.|會計需要計程車收據才能報帳給你。|quote;sample
+Please email me a copy of the [receipt].|請 email 收據副本給我。|inquiry;deposit
+
+@receipt#2|n.|收到（正式用語）|3
+We confirm [receipt] of your payment.|我們確認已收到您的款項。|deposit;invoice
+Please confirm [receipt] of this email.|請確認已收到這封信。|deposit;invoice
+Payment is due within 30 days of [receipt] of the goods.|貨物收到後 30 天內付款。|deposit;sample
+We will inspect the parts upon [receipt].|零件一收到我們就會檢驗。|deposit;quote
+On [receipt] of your order, we will start production.|一收到您的訂單，我們就會開始生產。|deposit;discount
+
+@urgent|adj.|緊急的|1
+This is an [urgent] order. Please ship today.|這是急單，請今天出貨。|competitive;valid
+Please reply as soon as possible. It's [urgent].|請盡快回覆，這很緊急。|valid;competitive
+We have an [urgent] problem with the main pump.|主泵浦有緊急問題。|valid;competitive
+If it's [urgent], call me instead of sending an email.|如果很急，就打電話給我，不要寄 email。|valid;competitive
+There is an extra charge for [urgent] delivery.|急件交貨要額外收費。|valid;competitive

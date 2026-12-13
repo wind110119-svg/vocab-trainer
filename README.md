@@ -7,7 +7,7 @@
 
 ## 檔案
 - `index.html`、`sw.js`：由 `src/build.py` 產生，不要直接改
-- `src/words.txt`：題庫（格式見檔案開頭）
+- `src/words/`：題庫，每個主題一個檔案（格式見 `src/words/README.txt`）
 - `src/template.html`：頁面程式
 - `src/sw.template.js`：離線快取
 - `manifest.webmanifest`、`icons/`：主畫面圖示與設定

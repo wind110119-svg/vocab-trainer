@@ -1,6 +1,6 @@
-"""建置：src/words.txt + src/template.html -> index.html；src/sw.template.js -> sw.js
+"""建置：src/words/*.txt + src/template.html -> index.html；src/sw.template.js -> sw.js
 用法：python3 src/build.py   （在 repo 根目錄執行）
-words.txt 格式見檔案開頭註解。會檢查：每張卡 5–8 句、每句剛好一個 [答案]、干擾項不重複且都有中文。"""
+題庫格式見 src/words/README.txt。會檢查：每張卡 5–8 句、每句剛好一個 [答案]、干擾項不重複且都有中文。"""
 import json, re, sys, os, datetime
 from collections import Counter
 try:
@@ -10,42 +10,58 @@ except ImportError:
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 
-def parse(path):
-    tags, words, gloss, errs = [], [], {}, []
-    cur_tag = cur = None
-    for ln, raw in enumerate(open(path, encoding='utf-8'), 1):
-        line = raw.rstrip('\n')
-        if not line.strip() or line.startswith('#'):
+def parse(wdir):
+    tags, words, gloss, errs, seen = [], [], {}, [], {}
+    for line in open(os.path.join(wdir, '_tags.txt'), encoding='utf-8'):
+        line = line.strip()
+        if line and not line.startswith('#'):
+            k, n = line.split('|'); tags.append({'k': k, 'n': n})
+    keys = {t['k'] for t in tags}
+    for f in os.listdir(wdir):
+        if f.endswith('.txt') and not f.startswith('_') and f != 'README.txt' and f[:-4] not in keys:
+            errs.append(f'{f}: 不在 _tags.txt 的主題清單裡')
+    files = [('_gloss.txt', None)] + [(t['k'] + '.txt', t['k']) for t in tags]
+    for fname, tag in files:
+        path = os.path.join(wdir, fname)
+        if not os.path.exists(path):
             continue
-        if line.startswith('%tag|'):
-            _, key, name = line.split('|'); tags.append({'k': key, 'n': name}); cur_tag = key; continue
-        if line.startswith('!'):
-            w, pos, zh = line[1:].split('|'); gloss[w] = [{'p': pos, 'z': zh}]; continue
-        if line.startswith('@'):
-            w, pos, zh, lvl = line[1:].split('|')
-            sn = 0
-            if '#' in w:
-                w, sn = w.split('#'); sn = int(sn)
-            cid = re.sub(r'[^a-z0-9]+', '-', w.lower()).strip('-') + (f'-{sn}' if sn else '')
-            cur = {'id': cid, 'w': w, 'sn': sn, 'p': pos, 'z': zh, 'lv': int(lvl), 't': [cur_tag], 's': []}
-            words.append(cur); gloss.setdefault(w, []).append({'p': pos, 'z': zh}); continue
-        parts = line.split('|')
-        if len(parts) != 3:
-            errs.append(f'{ln}: 欄位數不對'); continue
-        en, zh, ds = parts
-        if len(re.findall(r'\[([^\]]+)\]', en)) != 1:
-            errs.append(f'{ln}: 需要剛好一個 [答案]：{en}'); continue
-        d = [x.strip() for x in ds.split(';')]
-        if len(d) != 2 or cur['w'] in d or d[0] == d[1]:
-            errs.append(f'{ln}: 干擾項有問題 {d}')
-        cur['s'].append({'e': en, 'z': zh, 'd': d})
-    merged = {}
-    for w in words:
-        if w['id'] in merged:
-            merged[w['id']]['t'] += w['t']; merged[w['id']]['s'] += w['s']
-        else:
-            merged[w['id']] = w
-    words = list(merged.values())
+        cur = None
+        for ln, raw in enumerate(open(path, encoding='utf-8'), 1):
+            line = raw.rstrip('\n')
+            where = f'{fname}:{ln}'
+            if not line.strip() or line.startswith('#'):
+                continue
+            if line.startswith('!'):
+                w, pos, zh = line[1:].split('|'); gloss.setdefault(w, []).append({'p': pos, 'z': zh}); continue
+            if line.startswith('@'):
+                f = line[1:].split('|')
+                if len(f) not in (4, 5):
+                    errs.append(f'{where}: 卡片欄位數不對'); cur = None; continue
+                w, pos, zh, lvl = f[:4]
+                extra = [x.strip() for x in f[4].split(',')] if len(f) == 5 and f[4].strip() else []
+                for x in extra:
+                    if x not in keys: errs.append(f'{where}: 主題代號 {x} 不存在')
+                sn = 0
+                if '#' in w:
+                    w, sn = w.split('#'); sn = int(sn)
+                cid = re.sub(r'[^a-z0-9]+', '-', w.lower()).strip('-') + (f'-{sn}' if sn else '')
+                if cid in seen:
+                    errs.append(f'{where}: {cid} 已經在 {seen[cid]} 定義過'); cur = None; continue
+                seen[cid] = where
+                cur = {'id': cid, 'w': w, 'sn': sn, 'p': pos, 'z': zh, 'lv': int(lvl), 't': [tag] + extra, 's': []}
+                words.append(cur); gloss.setdefault(w, []).append({'p': pos, 'z': zh}); continue
+            if cur is None:
+                errs.append(f'{where}: 句子前面沒有卡片'); continue
+            parts = line.split('|')
+            if len(parts) != 3:
+                errs.append(f'{where}: 句子欄位數不對'); continue
+            en, zh, ds = parts
+            if len(re.findall(r'\[([^\]]+)\]', en)) != 1:
+                errs.append(f'{where}: 需要剛好一個 [答案]：{en}'); continue
+            d = [x.strip() for x in ds.split(';')]
+            if len(d) != 2 or cur['w'] in d or d[0] == d[1]:
+                errs.append(f'{where}: 干擾項有問題 {d}')
+            cur['s'].append({'e': en, 'z': zh, 'd': d})
     for w in words:
         if not 5 <= len(w['s']) <= 8:
             errs.append(f"{w['id']}: {len(w['s'])} 句（需要 5–8）")
@@ -54,11 +70,11 @@ def parse(path):
         for s in w['s']:
             for d in s['d']:
                 if d not in gloss:
-                    errs.append(f"{w['id']}: 干擾項 '{d}' 沒有中文（用 ! 行補上）")
+                    errs.append(f"{w['id']}: 干擾項 '{d}' 沒有中文（在 _gloss.txt 用 ! 行補上）")
         w['f'] = round(zipf_frequency(w['w'], 'en'), 2)
     return tags, words, gloss, errs
 
-tags, words, gloss, errs = parse(os.path.join(SRC, 'words.txt'))
+tags, words, gloss, errs = parse(os.path.join(SRC, 'words'))
 if errs:
     print('\n'.join(errs)); sys.exit(1)
 build = datetime.datetime.now().strftime('%Y%m%d-%H%M')
