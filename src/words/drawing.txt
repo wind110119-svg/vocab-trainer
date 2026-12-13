@@ -582,7 +582,7 @@ A wrong [center distance] will make the gears mesh too tightly.|中心距錯了�
 The motor base has slots to adjust the [center distance].|馬達座有長槽孔可以調整中心距。|inner diameter;roughness
 Check the [center distance] between the two mounting holes.|檢查兩個安裝孔之間的中心距。|inner diameter;roughness
 
-@offset|n./v.|偏移；偏移量；偏置|2
+@offset#1|n./v.|偏移；偏移量；偏置|2
 The hole is [offset] 5 mm from the centerline.|這個孔偏離中心線 5 mm。|taper;knurl
 Use the [offset] command to draw a line parallel to the edge.|用偏移指令畫出一條跟邊平行的線。|deburr;knurl
 There is a 2 mm [offset] between the motor shaft and the pump shaft.|馬達軸和泵浦軸之間有 2 mm 的偏移。|taper;knurl
@@ -978,7 +978,7 @@ If the [design intent] is to keep the holes centered, dimension them from the ce
 Write a short note to explain the [design intent] of this groove.|寫一條簡短註記，說明這個溝槽的設計意圖。|bolt circle;title block
 GD&T helps communicate the [design intent] to inspection.|GD&T 能幫助把設計意圖傳達給檢驗單位。|bolt circle;title block
 
-@export|v./n.|匯出|1
+@export#1|v./n.|匯出|1
 [Export] the drawing as a PDF and send it to the supplier.|把圖面匯出成 PDF 寄給供應商。|mirror;revolve
 The laser shop needs us to [export] the flat pattern as a DXF.|雷射切割廠要我們把展開圖匯出成 DXF。|mirror;revolve
 I [exported] the assembly as one STEP file.|我把組立匯出成一個 STEP 檔。|mirror;revolve
