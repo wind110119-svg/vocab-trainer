@@ -87,6 +87,7 @@ textarea{width:100%;min-height:110px;font:13px/1.4 ui-monospace,Menlo,monospace;
       <button class="ghost" id="ahead">提前複習</button>
       <button class="ghost" id="plus">再學 5 個新字</button>
     </div>
+    <p class="note" id="today"></p>
     <p class="note" id="hint"></p>
     <p class="note">複習包含所有主題學過的字；上面勾選的主題只決定新字從哪裡來。* 已學、熟練是全部主題合計，熟練＝複習間隔已拉長到 21 天以上。一天從凌晨 4 點起算。</p>
   </div>
@@ -197,7 +198,7 @@ textarea{width:100%;min-height:110px;font:13px/1.4 ui-monospace,Menlo,monospace;
 <script>
 {
 const D = JSON.parse(document.getElementById('data').textContent);
-const BUILD = '20261214-0832';
+const BUILD = '20261214-1251';
 const GL = D.gloss;
 const WORDS = D.words;
 const BYID = Object.fromEntries(WORDS.map(w => [w.id, w]));
@@ -213,7 +214,8 @@ const dstr = () => { const d = new Date(Date.now() - H4); return d.getFullYear()
 
 let S = {p:{}, cfg:{tags:['link','buy','hyd'], lv:[1,2], per:20, nw:10, voice:'', rate:0.9, auto:true}, day:{d:'',n:0,x:0}, flags:[], t:0};
 try { const j = JSON.parse(localStorage.getItem(KEY) || 'null'); if (j && j.p) S = {...S, ...j, cfg:{...S.cfg, ...j.cfg}}; } catch (e) {}
-function fixDay(){ if (S.day.d !== dstr()) S.day = {d:dstr(), n:0, x:0}; }
+// 今日計數：n 新學字數、x 額外新字額度、r 練習輪數、q 作答題數（一天從凌晨 4 點起算）
+function fixDay(){ if (S.day.d !== dstr()) S.day = {d:dstr(), n:0, x:0, r:0, q:0}; }
 fixDay();
 
 /* ---------- storage: 只存在這台裝置 ----------
@@ -225,6 +227,8 @@ const VER = 3, LOGKEY = 'vocab-logs', HISTKEY = 'vocab-hist', KEEP = 60 * DAY, B
 const OLD = {}; for (const w of WORDS) if (w.sn === 1) OLD[w.id.replace(/-1$/, '')] = w.id;
 function migrate(p){ for (const k in p) if (OLD[k]) { if (!p[OLD[k]]) p[OLD[k]] = p[k]; delete p[k]; } }
 migrate(S.p);
+// 舊版會在新字一顯示就記成已學；從沒作答過的卡恢復成新字（「我已經會了」的除外）
+for (const k in S.p) if (!S.p[k].n && !S.p[k].kn) delete S.p[k];
 S.flags = S.flags.filter(f => BYID[f.w]);
 try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}
 function saveLocal(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('儲存失敗：手機空間不足？'); } }
@@ -294,6 +298,8 @@ function renderHome(){
   $('nDue').textContent = due;
   $('nNew').textContent = Math.min(newAllow(), nl);
   $('nAll').textContent = all.length + '／' + mature;
+  const dy = S.day; $('today').textContent = dy.q ? `今天：練了 ${dy.r || 0} 輪、${dy.q} 題，新學 ${dy.n} 字。` : '';
+  $('today').classList.toggle('hid', !dy.q);
   const empty = !due && !Math.min(newAllow(), nl);
   $('start').classList.toggle('hid', empty);
   $('more').classList.toggle('hid', !(empty && (all.length || nl)));
@@ -381,12 +387,14 @@ function requeue(id, kind, planned){ Q.items.splice(Math.min(Q.i + 4, Q.items.le
 function ask(){
   const it = Q.items[Q.i], w = BYID[it.id];
   let st = S.p[w.id];
-  if (!st) { st = S.p[w.id] = {s:0, i:0, e:2.5, d:Date.now(), l:0, n:0, k:Math.floor(Math.random() * w.s.length), c:0, w:0, t:0}; S.day.n++; putCfg(); }
+  // 新字先建暫時的狀態，等真的作答（或按「我已經會了」）才記成已學
+  let fresh = false;
+  if (!st) { st = {s:0, i:0, e:2.5, d:Date.now(), l:0, n:0, k:Math.floor(Math.random() * w.s.length), c:0, w:0, t:0}; fresh = true; }
   if (!Number.isInteger(st.k) || st.k < 0) st.k = 0;
   const si = st.k % w.s.length, s = w.s[si];
   st.k = (st.k + 1) % w.s.length;
   const m = s.e.match(/^(.*)\[(.+?)\](.*)$/);
-  Q.cur = {it, w, st, si, s, pre:m[1], ans:m[2], post:m[3], first:null, done:false,
+  Q.cur = {it, w, st, fresh, si, s, pre:m[1], ans:m[2], post:m[3], first:null, done:false,
     opts:[w.w, ...s.d].map(x => ({x, r:Math.random()})).sort((a, b) => a.r - b.r).map(o => o.x)};
   const c = Q.cur;
   c.t0 = performance.now(); c.taps = []; c.says = 0; c.b = {s:st.s, i:st.i, e:+st.e.toFixed(2), d:st.d};
@@ -424,8 +432,12 @@ $('opts').addEventListener('click', e => {
   if (S.cfg.auto) speak(c.pre + c.ans + c.post, false);
   record(c.first);
 });
+function adopt(c){ if (c.fresh) { S.p[c.w.id] = c.st; c.fresh = false; S.day.n++; } }
 function record(ok){
   const {it, w, st} = Q.cur;
+  adopt(Q.cur);
+  if (!Q.counted) { Q.counted = true; S.day.r = (S.day.r || 0) + 1; }
+  S.day.q = (S.day.q || 0) + 1; putCfg();
   st.n++; ok ? st.c++ : st.w++;
   const r = Q.res[w.id] || (Q.res[w.id] = {first:null, kind:it.kind === 'new' ? 'new' : 'review'});
   if (it.kind !== 'new') { Q.asked++; if (ok) Q.ok++; if (r.first === null) r.first = ok; }
@@ -451,7 +463,8 @@ function next(){
 $('next').onclick = next;
 $('say').onclick = () => { const c = Q && Q.cur; if (!c) return; if (!c.done) c.says++; c.done ? speak(c.pre + c.ans + c.post) : speak([c.pre, c.post]); };
 $('know').onclick = () => {
-  const c = Q.cur; Object.assign(c.st, {s:4, i:60, d:today0() + 60 * DAY, kn:1}); S.day.n = Math.max(0, S.day.n - 1);
+  const c = Q.cur; Object.assign(c.st, {s:4, i:60, d:today0() + 60 * DAY, kn:1});
+  if (c.fresh) { S.p[c.w.id] = c.st; c.fresh = false; } else S.day.n = Math.max(0, S.day.n - 1);
   Q.items = Q.items.filter((x, j) => j <= Q.i || x.id !== c.w.id);
   logIt({card:c.w.id, si:c.si, ev:'know'});
   Q.total--; Q.res[c.w.id] = {first:true, kind:'known'}; putWord(c.w.id); putCfg(); toast('好，60 天後再確認一次'); next();
