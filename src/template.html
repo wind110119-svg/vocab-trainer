@@ -88,7 +88,7 @@ textarea{width:100%;min-height:110px;font:13px/1.4 ui-monospace,Menlo,monospace;
       <button class="ghost" id="plus">再學 5 個新字</button>
     </div>
     <p class="note" id="hint"></p>
-    <p class="note">* 熟練＝複習間隔已拉長到 21 天以上。一天從凌晨 4 點起算。</p>
+    <p class="note">複習包含所有主題學過的字；上面勾選的主題只決定新字從哪裡來。* 已學、熟練是全部主題合計，熟練＝複習間隔已拉長到 21 天以上。一天從凌晨 4 點起算。</p>
   </div>
 
   <h2>主題（可多選）</h2>
@@ -272,7 +272,9 @@ function speak(parts, cancel = true){
 
 /* ---------- scheduling ---------- */
 const pool = () => WORDS.filter(w => w.t.some(t => S.cfg.tags.includes(t)));
-const dueList = () => { const now = Date.now(); return pool().filter(w => S.p[w.id] && S.p[w.id].d <= now).sort((a, b) => S.p[a.id].d - S.p[b.id].d); };
+// 複習不分主題：學過的字到期就出現。勾選的主題只決定新字從哪裡來。
+const learnedAll = () => WORDS.filter(w => S.p[w.id]);
+const dueList = () => { const now = Date.now(); return learnedAll().filter(w => S.p[w.id].d <= now).sort((a, b) => S.p[a.id].d - S.p[b.id].d); };
 const newList = () => pool().filter(w => !S.p[w.id] && S.cfg.lv.includes(w.lv)).sort((a, b) => a.lv - b.lv || b.f - a.f);
 const newAllow = () => Math.max(0, S.cfg.nw + S.day.x - S.day.n);
 function grade(st, ok){
@@ -287,16 +289,22 @@ function grade(st, ok){
 /* ---------- home ---------- */
 function renderHome(){
   fixDay();
-  const p = pool(), due = dueList().length, nl = newList().length;
-  const learned = p.filter(w => S.p[w.id]).length, mature = p.filter(w => S.p[w.id] && S.p[w.id].i >= 21).length;
+  const p = pool(), dl = dueList(), due = dl.length, nl = newList().length, all = learnedAll();
+  const learned = p.filter(w => S.p[w.id]).length, mature = all.filter(w => S.p[w.id].i >= 21).length;
   $('nDue').textContent = due;
   $('nNew').textContent = Math.min(newAllow(), nl);
-  $('nAll').textContent = learned + '／' + mature;
+  $('nAll').textContent = all.length + '／' + mature;
   const empty = !due && !Math.min(newAllow(), nl);
-  $('start').classList.toggle('hid', empty || !p.length);
-  $('more').classList.toggle('hid', !(empty && p.length));
-  $('ahead').disabled = !learned; $('plus').disabled = !nl;
-  $('hint').textContent = !S.cfg.tags.length ? '先選至少一個主題。' : empty ? (nl ? '今天的進度完成了。可以提前複習，或多學幾個新字。' : '這些主題的字都學過了，今天沒有要複習的。') : `這些主題共 ${p.length} 字，已學 ${learned}，未學 ${p.length - learned}` + (p.length - learned - nl ? `（其中 ${p.length - learned - nl} 字不在所選難度內）。` : '。');
+  $('start').classList.toggle('hid', empty);
+  $('more').classList.toggle('hid', !(empty && (all.length || nl)));
+  $('ahead').disabled = !all.length; $('plus').disabled = !nl;
+  // 到期的字依主題（每張卡的第一個主題）分布
+  const by = {}; for (const w of dl) by[w.t[0]] = (by[w.t[0]] || 0) + 1;
+  const dueTxt = due ? '要複習：' + Object.entries(by).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${TAGN[k]} ${n}`).join('、') + '。' : '';
+  const poolTxt = !S.cfg.tags.length ? '勾選主題可以學新字。'
+    : !nl ? (p.length - learned ? `所選主題在所選難度內的字都學過了（還有 ${p.length - learned} 字不在所選難度內）。` : '所選主題的字都學過了。')
+    : `所選主題共 ${p.length} 字，已學 ${learned}，未學 ${p.length - learned}` + (p.length - learned - nl ? `（其中 ${p.length - learned - nl} 字不在所選難度內）。` : '。');
+  $('hint').textContent = (empty && all.length && !due ? '今天的進度完成了。可以提前複習，或多學幾個新字。' : dueTxt) + poolTxt;
   // 有題庫的主題可以選；還沒做的顯示「製作中」
   $('tags').innerHTML = D.tags.map(t => { const ws = WORDS.filter(w => w.t.includes(t.k)); const n = ws.filter(w => S.p[w.id]).length;
     return ws.length ? `<button class="chip" data-t="${t.k}" aria-pressed="${S.cfg.tags.includes(t.k)}">${esc(t.n)}<small>${n}/${ws.length}</small></button>`
@@ -351,7 +359,7 @@ function show(id){ for (const s of ['home','quiz','sum']) $(s).classList.toggle(
 function begin(mode){
   fixDay();
   const per = S.cfg.per; let rev = [], nw = [];
-  if (mode === 'ahead') rev = pool().filter(w => S.p[w.id]).sort((a, b) => S.p[a.id].d - S.p[b.id].d).slice(0, per);
+  if (mode === 'ahead') rev = learnedAll().sort((a, b) => S.p[a.id].d - S.p[b.id].d).slice(0, per);
   else {
     const due = dueList(), nl = newList();
     const nN = Math.min(newAllow(), nl.length, Math.max(per - due.length, Math.round(per * 0.3)));
