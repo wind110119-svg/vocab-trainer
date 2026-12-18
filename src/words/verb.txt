@@ -283,13 +283,15 @@ The machine is [operated] by a touch screen.|這台機器是用觸控螢幕操�
 We [operate] two shifts a day, six days a week.|我們一天兩班，一週工作六天。|consist;rely
 This valve can [operate] in temperatures down to −20°C.|這顆閥可以在低至 −20°C 的溫度下運作。|consist;rely
 
-@identify|v.|找出；辨識|1
+@identify|v.|找出；辨識|1|qc
 We have [identified] the cause of the noise.|我們已經找出噪音的原因了。|depend;participate
 Each part is [identified] by a unique serial number.|每個零件都靠獨一無二的序號辨識。|insist;comply
 The audit [identified] three areas for improvement.|稽核找出了三個需要改善的地方。|interfere;hesitate
 Can you [identify] which valve is leaking?|你看得出是哪一顆閥在漏嗎？|apologize;fluctuate
 It is important to [identify] risks early in the project.|在專案初期找出風險很重要。|soar;plunge
 The customer could not [identify] the model number on the old machine.|客戶看不出舊機器上的型號。|rebound;rise
+Use the Pareto chart to [identify] the most common defects.|用柏拉圖找出最常見的不良。|recur;segregate
+Nonconforming parts must be clearly [identified] with a red tag.|不合格品必須用紅色吊牌清楚標識。|recur;calibrate
 
 @adjust|v.|調整|1
 Please [adjust] the pressure to 120 bar.|請把壓力調到 120 bar。|lag;digress
@@ -353,13 +355,15 @@ The color can be [chosen] when you place the order.|顏色可以在下單時選�
 It is hard to [choose] the right material without test data.|沒有測試數據，很難選對材料。|plunge;rebound
 Customers can [choose] from three standard sizes.|客戶可以從三種標準尺寸中選擇。|consist;contain
 
-@occur|v.|發生；出現|1
+@occur|v.|發生；出現|1|qc
 The error [occurs] only when the machine is cold.|這個錯誤只有在機器冷機時才會發生。|cause;include
 When did the accident [occur]?|事故是什麼時候發生的？|cause;contain
 If the alarm [occurs] again, please send us a photo of the screen.|如果警報再出現，請拍螢幕照片給我們。|cause;obtain
 Most failures [occur] in the first month of use.|大部分故障發生在使用的第一個月。|cause;include
 A pressure drop may [occur] if the filter is blocked.|濾網堵塞時可能會發生壓降。|cause;contain
 It never [occurred] to me that the sensor might be the problem.|我從沒想過問題可能出在感測器。|cause;include
+This kind of crack usually [occurs] near the weld.|這種裂痕通常發生在焊道附近。|identify;segregate
+The defect has not [occurred] again since the change.|改善之後，這個不良就沒有再發生了。|identify;segregate
 
 @rely|v.|依賴；仰賴（rely on）|2
 We [rely] on this supplier for all our hydraulic valves.|我們所有液壓閥都仰賴這家供應商。|consist;contain
@@ -385,13 +389,15 @@ If you [insist], we can send an engineer tomorrow.|如果您堅持的話，我�
 The auditor [insisted] that we update the procedure.|稽核員堅持要我們更新程序書。|contain;lag
 They [insisted] on using their own supplier for the motors.|他們堅持馬達要用他們自己的供應商。|consist;contain
 
-@comply|v.|遵守；符合（comply with）|2
+@comply|v.|遵守；符合（comply with）|2|qc
 All our machines [comply] with CE safety standards.|我們所有機器都符合 CE 安全標準。|consist;contain
 Suppliers must [comply] with our quality requirements.|供應商必須遵守我們的品質要求。|consist;include
 The design does not [comply] with the customer's specification.|這個設計不符合客戶的規格。|contain;include
 Failure to [comply] with these rules may result in a fine.|不遵守這些規定可能會被罰款。|include;consist
 We changed the paint to [comply] with the new environmental law.|我們換了塗料，以符合新的環保法規。|contain;consist
 The factory was inspected to check that it [complies] with fire safety rules.|工廠接受檢查，確認是否符合消防安全規定。|consist;include
+Does this cable material [comply] with RoHS for the European market?|這個電線材料符合歐洲市場的 RoHS 規定嗎？|compliance;certified
+Products that do not [comply] will be returned at the supplier's cost.|不符合規定的產品會退回，費用由供應商負擔。|compliance;certified
 
 @interfere|v.|干涉；干擾；妨礙（interfere with）|2
 The bracket [interferes] with the hose when the arm rotates.|手臂旋轉時，支架會跟油管干涉。|consist;contain
@@ -481,13 +487,15 @@ The customer clearly [stated] that the color must be gray.|客戶明確表示顏
 The manual [states] that the oil should be changed once a year.|說明書寫明油要一年換一次。|apologize;fluctuate
 Unless otherwise [stated], all dimensions are in millimeters.|除非另有註明，所有尺寸單位均為公釐。|occur;depend
 
-@retain|v.|保留；保持；留住；固定|2
+@retain|v.|保留；保持；留住；固定|2|qc
 We [retain] all quality records for at least five years.|所有品質紀錄我們至少保留五年。|soar;plunge
 The new seal [retains] its shape even at high temperatures.|新油封在高溫下也能保持形狀。|rebound;rise
 It is hard to [retain] good engineers in a small company.|小公司很難留住好的工程師。|lag;digress
 Please [retain] your receipt as proof of purchase.|請保留收據作為購買證明。|object;occur
 The customer [retains] ownership of the molds.|模具的所有權仍歸客戶。|consist;rely
 A snap ring is used to [retain] the bearing on the shaft.|用扣環把軸承固定在軸上。|depend;participate
+[Retain] one sample from each lot for future checks.|每一批留一個樣品，以備日後查驗。|recur;occur
+We [retain] the failed parts until the investigation is finished.|調查結束之前，我們會保留失效的零件。|recur;occur
 
 @conduct|v.|進行；執行（測試、調查、稽核）|2
 The customer will [conduct] an audit of our factory next month.|客戶下個月會來我們工廠稽核。|insist;comply
@@ -505,13 +513,15 @@ The new product line [contributes] about 20% of our revenue.|新產品線約貢�
 Good design can [contribute] to lower production costs.|好的設計有助於降低生產成本。|cause;consist
 Would you like to [contribute] to the project discussion?|你想在專案討論中提供一些意見嗎？|consist;depend
 
-@eliminate|v.|消除；省去；淘汰|2
+@eliminate|v.|消除；省去；淘汰|2|qc
 The new design [eliminates] the need for a separate cooling fan.|新設計不再需要另外加裝冷卻風扇。|consist;rely
 We want to [eliminate] waste in the assembly process.|我們想消除組裝流程中的浪費。|increase;depend
 Two suppliers were [eliminated] in the first round.|有兩家供應商在第一輪就被淘汰了。|insist;comply
 Regular cleaning won't [eliminate] the problem, but it will reduce it.|定期清潔不能根除問題，但可以減輕。|participate;interfere
 Using one standard bolt size [eliminates] many assembly errors.|統一使用一種螺栓尺寸，可以消除許多組裝錯誤。|cause;hesitate
 We can [eliminate] this step if the supplier deburrs the parts.|如果供應商把零件毛邊去掉，我們就可以省掉這個步驟。|apologize;fluctuate
+Mistake-proofing can [eliminate] this kind of human error.|防呆可以消除這類人為錯誤。|occur;recur
+We [eliminated] the burrs by changing the cutting direction.|我們改變切削方向，消除了毛邊。|occur;recur
 
 @encounter|v.|遇到（問題、困難）|2
 We [encountered] several problems during the first trial run.|第一次試車時我們遇到了好幾個問題。|soar;plunge
@@ -601,13 +611,15 @@ Can you help me [interpret] the customer's email?|你可以幫我看看客戶這
 Our sales manager [interpreted] for the Japanese visitors.|我們業務經理幫日本訪客口譯。|rely;consist
 The drawing was [interpreted] differently by the supplier.|供應商對圖面的理解不一樣。|plunge;rebound
 
-@investigate|v.|調查|2
+@investigate|v.|調查|2|qc
 We are [investigating] the cause of the oil leak.|我們正在調查漏油的原因。|rise;lag
 The customer asked us to [investigate] why the machine stopped.|客戶要求我們調查機器為什麼停了。|digress;object
 The accident is being [investigated] by the safety team.|安全團隊正在調查這起事故。|occur;consist
 Please [investigate] and reply by the end of the week.|請調查後在本週結束前回覆。|rely;contain
 We [investigated] three possible causes and ruled out two of them.|我們調查了三個可能的原因，排除了其中兩個。|depend;participate
 The complaint will be [investigated] within five working days.|客訴會在五個工作天內調查完畢。|insist;comply
+The problem was [investigated] by both our engineers and the supplier.|這個問題由我們的工程師和供應商一起調查。|investigation;recur
+We need more data before we can [investigate] further.|我們需要更多數據，才能進一步調查。|investigation;recurrence
 
 @justify|v.|證明…合理；說明理由；值得|2
 Can you [justify] the extra cost to the customer?|你能向客戶說明這筆額外費用的合理性嗎？|cancel;interfere
@@ -1053,13 +1065,15 @@ The chamber [simulates] tropical conditions for testing.|試驗箱模擬熱帶�
 Results from the [simulated] test matched the real data well.|模擬測試的結果跟實際數據很吻合。|hesitate;apologize
 We need to [simulate] the motion before cutting any metal.|在動工切削之前，我們需要先模擬運動。|fluctuate;soar
 
-@validate|v.|驗證；確認有效|3
+@validate|v.|驗證；確認有效|3|qc
 The design must be [validated] by testing before release.|設計發行前必須經過測試驗證。|lag;digress
 We used test data to [validate] the simulation results.|我們用測試數據驗證模擬結果。|plunge;rebound
 The new process has not been [validated] yet.|新製程還沒有經過驗證。|rise;object
 Please [validate] the data before you send it to the customer.|資料寄給客戶前請先驗證。|occur;consist
 The system [validates] each part number when you enter it.|你輸入料號時系統會逐一驗證。|rely;depend
 Customer feedback [validated] our decision to add a larger model.|客戶的回饋證實我們增加大型機型的決定是對的。|participate;insist
+Any change to a special process must be [validated] again.|特殊製程有任何變更，都必須重新確效。|retain;recur
+The cleaning process was [validated] with a particle count test.|清洗製程是用微粒計數測試來確效的。|retain;recur
 
 @utilize|v.|利用；使用|3
 We need to [utilize] the machine more efficiently.|我們需要更有效率地利用這台機器。|comply;interfere

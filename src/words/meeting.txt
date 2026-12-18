@@ -849,7 +849,7 @@ I don't agree with the [decision], but I will follow it.|我不同意這個決�
 The customer will tell us their [decision] next week.|客戶下週會告訴我們他們的決定。|quorum;whiteboard
 The [decision] was postponed because the data was not ready.|因為數據還沒好，決定延後了。|whiteboard;projector
 
-@resolution|n.|決議；（問題的）解決|3
+@resolution#1|n.|決議；（問題的）解決|3
 The board passed a [resolution] to build a new factory.|董事會通過了興建新廠的決議。|attendee;projector
 The [resolution] was approved by a large majority.|這項決議以多數通過。|projector;whiteboard
 We are still waiting for a [resolution] to the quality problem.|我們還在等品質問題的解決。|whiteboard;presenter
@@ -1245,7 +1245,7 @@ A bar [chart] would be easier to read than a table.|長條圖會比表格好讀�
 The red line in the [chart] is the pressure.|圖表上的紅線是壓力。|agenda;quorum
 Please add a title and units to each [chart] in the report.|請在報告中的每張圖表加上標題和單位。|venue;agenda
 
-@analysis|n.|分析|2
+@analysis|n.|分析|2|qc
 Our [analysis] shows that most failures happen in winter.|我們的分析顯示，大部分故障發生在冬天。|agenda;venue
 We sent the broken part to the lab for [analysis].|我們把斷掉的零件送到實驗室分析。|quorum;agenda
 The cost [analysis] will be ready next week.|成本分析下週會好。|venue;quorum
@@ -1253,7 +1253,7 @@ Your [analysis] is good, but you need more samples.|你的分析不錯，但需�
 After careful [analysis], we decided to change the material.|仔細分析之後，我們決定更換材料。|quorum;venue
 Please include a short [analysis] of the test results in the report.|請在報告中加入對測試結果的簡短分析。|agenda;quorum
 
-@analyze|v.|分析|2
+@analyze|v.|分析|2|qc
 We need to [analyze] the data before we make a decision.|做決定之前，我們需要分析數據。|hesitate;object
 The lab [analyzed] the oil and found water in it.|實驗室分析了油品，發現裡面有水。|reply;participate
 Please [analyze] why the cost went up this quarter.|請分析這一季成本為什麼上升。|object;attend
@@ -1293,7 +1293,7 @@ His English has [improved] a lot since he started working with foreign customers
 The changes [improved] safety on the line, and there were no accidents.|這些改變提升了產線的安全，之後就沒有發生事故。|attend;object
 Is there any way to [improve] this design?|有什麼方法可以改善這個設計嗎？|reply;participate
 
-@improvement|n.|改善；進步|1
+@improvement|n.|改善；進步|1|qc
 We have seen a big [improvement] in quality this year.|今年我們看到品質大幅改善。|objection;majority
 Do you have any ideas for [improvement] on this process?|你對這個流程有任何改善的想法嗎？|quorum;venue
 The results are good, but there is still room for [improvement].|結果不錯，但還有改進的空間。|majority;quorum

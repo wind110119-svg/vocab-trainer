@@ -342,7 +342,7 @@ Writing the [limits] directly, like 20.00/19.98, avoids calculation mistakes.|�
 There is a weight [limit] of 500 kg for this crane.|這台吊車有 500 kg 的重量限制。|fillet;arc
 The measured value is close to the [limit], so check the tool wear.|量測值接近極限了，所以要檢查刀具磨耗。|fillet;arc
 
-@deviation|n.|偏差；（與規定的）差異|2
+@deviation|n.|偏差；（與規定的）差異|2|qc
 The upper [deviation] for this hole is +0.021 mm.|這個孔的上偏差是 +0.021 mm。|fillet;arc
 The measured [deviation] from the drawing is within tolerance.|跟圖面相比的量測偏差在公差範圍內。|fillet;arc
 Any [deviation] from the drawing must be approved by engineering.|任何跟圖面不符的差異都必須經過工程部核准。|fillet;knurl
@@ -422,7 +422,7 @@ Using [maximum material condition] gives bonus tolerance as the hole gets bigger
 At [maximum material condition], the part has the most material and the least clearance.|在最大實體狀態下，零件的材料最多、間隙最小。|bolt circle;title block
 Functional gauges are designed for parts at [maximum material condition].|功能量規是針對處於最大實體狀態的零件設計的。|bolt circle;title block
 
-@flatness|n.|平面度|2
+@flatness|n.|平面度|2|qc
 The [flatness] of the sealing face must be within 0.02 mm.|密封面的平面度必須在 0.02 mm 以內。|roundness;cylindricity
 We lapped the valve plate to improve its [flatness].|我們研磨閥板來改善它的平面度。|roundness;concentricity
 Poor [flatness] of the mounting base caused the motor to vibrate.|安裝座的平面度不良，造成馬達振動。|roundness;concentricity
@@ -478,7 +478,7 @@ Turning both diameters in one setup gives good [concentricity].|在同一次夾�
 The [concentricity] symbol is two circles, one inside the other.|同心度的符號是兩個圓，一個套在另一個裡面。|flatness;parallelism
 The pump shaft needs a [concentricity] of 0.01 mm to the bearing seats.|泵浦軸相對軸承座需要 0.01 mm 的同心度。|flatness;parallelism
 
-@runout|n.|偏擺；跳動|3
+@runout|n.|偏擺；跳動|3|qc
 Check the [runout] with a dial indicator while turning the shaft.|一邊轉動軸，一邊用量錶檢查偏擺。|flatness;parallelism
 The pulley has too much [runout], so the belt shakes.|皮帶輪的偏擺太大，所以皮帶會抖。|flatness;parallelism
 Total [runout] controls the whole surface, not just one circle.|全偏擺管控整個表面，而不只是一個圓。|flatness;parallelism
@@ -502,7 +502,7 @@ Grinding gives a better [surface finish] than milling.|研磨的表面品質比�
 Specify the [surface finish] only where it really matters.|只在真正重要的地方標註表面粗糙度。|bolt circle;centerline
 The customer rejected the parts because the [surface finish] was too rough.|客戶退貨，因為表面太粗糙。|bolt circle;title block
 
-@roughness|n.|粗糙度|2
+@roughness|n.|粗糙度|2|qc
 Surface [roughness] is usually given as an Ra value.|表面粗糙度通常以 Ra 值表示。|flatness;straightness
 We measured the surface [roughness] with a portable tester.|我們用攜帶式量測儀量了表面粗糙度。|offset;taper
 A lower [roughness] value means a smoother surface.|粗糙度值越低，表面就越光滑。|offset;taper
@@ -510,7 +510,7 @@ The [roughness] of the bore is Ra 0.4 after honing.|搪磨後內孔的粗糙度�
 High [roughness] on the sliding surface increases friction.|滑動面的粗糙度高，摩擦力就會增加。|taper;offset
 The drawing specifies a maximum [roughness] of Ra 1.6.|圖面規定最大粗糙度為 Ra 1.6。|taper;offset
 
-@precision|n.|精度；精密|2
+@precision|n.|精度；精密|2|qc
 This machine can cut parts with a [precision] of 0.005 mm.|這台機器能以 0.005 mm 的精度加工零件。|quantity;revision
 [Precision] parts are measured in a temperature-controlled room.|精密零件在恆溫室裡量測。|deburr;zoom
 High [precision] costs more, so only use it where it is needed.|高精度比較貴，所以只用在需要的地方。|revision;drafter
