@@ -561,7 +561,7 @@ You will receive an email [confirmation] within ten minutes.|你會在十分鐘�
 We need your [confirmation] of the drawing before we can start production.|我們需要您確認圖面，才能開始生產。|apology;inconvenience
 The hotel sent a booking [confirmation] with the room rate.|飯店寄來了附上房價的訂房確認。|apology;inconvenience
 
-@clarify|v.|釐清；說明清楚|2
+@clarify|v.|釐清；說明清楚|2|meeting
 Could you [clarify] what you mean by "urgent"?|可以說明一下你說的「緊急」是指什麼嗎？|apologize;remind
 I'd like to [clarify] a few points in your quotation.|我想釐清您報價中的幾個地方。|apologize;notify
 Let me [clarify]: the price does not include shipping.|讓我說明一下：價格不包含運費。|notify;resend
@@ -651,21 +651,25 @@ Can you explain the problem in more [detail]?|可以更詳細地說明問題嗎�
 Our bank [details] are shown at the bottom of the invoice.|我們的銀行資料列在請款單最下方。|patience;inconvenience
 He checks every small [detail] before he signs a drawing.|他簽圖之前會檢查每一個小細節。|patience;inconvenience
 
-@summary|n.|摘要；總結|2
+@summary|n.|摘要；總結|2|meeting
 Here is a short [summary] of today's meeting.|以下是今天會議的簡短摘要。|apology;inconvenience
 Please write a one-page [summary] of the test results for the customer.|請為客戶寫一頁的測試結果摘要。|apology;patience
 The report has a [summary] on the first page for busy managers.|報告第一頁有給忙碌主管看的摘要。|apology;patience
 I don't have time to read everything; can you send me a [summary]?|我沒時間全部看完，你可以寄一份摘要給我嗎？|apology;patience
 The [summary] at the top says the machine passed all tests.|最上面的摘要說機器通過了所有測試。|apology;patience
 Below is a [summary] of the changes in Revision C.|以下是 C 版變更內容的摘要。|apology;patience
+At the end of the meeting, the chair gave a short [summary] of the decisions.|會議最後，主席簡短總結了決議事項。|quorum;bottleneck
+I'll send a [summary] of today's discussion to everyone who was absent.|我會把今天討論的摘要寄給沒出席的人。|quorum;venue
 
-@recap|n./v.|重點回顧|3
+@recap|n./v.|重點回顧|3|meeting
 Let me [recap] what we agreed: delivery in May, payment in 30 days.|我來回顧一下我們談定的：五月交貨，30 天付款。|hesitate;inquire
 Here's a quick [recap] of yesterday's call with the customer.|這是昨天跟客戶通話的重點整理。|apology;patience
 To [recap], we need three more samples before the end of the month.|重點整理一下：月底前我們還需要三個樣品。|hesitate;overlook
 I'll send a short [recap] to everyone after the meeting.|會後我會寄一份簡短的重點整理給大家。|patience;inconvenience
 At the end of the call, she [recapped] the action items for each person.|通話結束時，她把每個人的待辦事項重點回顧了一遍。|hesitate;overlook
 Can you [recap] the main points for those who missed the meeting?|你可以幫沒參加會議的人整理一下重點嗎？|hesitate;overlook
+Let's do a quick [recap] of the action items before we finish.|結束前我們快速回顧一下待辦事項。|quorum;venue
+To [recap], we agreed to test both designs next week.|回顧一下，我們同意下週測試兩個設計。|adjourn;digress
 
 @highlight|v.|強調；標示出|2
 I have [highlighted] the changes in yellow so you can find them quickly.|我把變更處用黃色標出來了，你可以很快找到。|hesitate;inquire
@@ -774,29 +778,35 @@ He forwarded my email to the customer without my [permission].|他沒經過我�
 We got [permission] from the customer to delay the shipment by one week.|我們已取得客戶同意，出貨延後一週。|patience;priority
 You don't have [permission] to open this folder.|你沒有開啟這個資料夾的權限。|patience;priority
 
-@feedback|n.|意見；回饋|1
+@feedback|n.|意見；回饋|1|meeting
 Thank you for your [feedback] on our new manual.|謝謝您對我們新手冊提供意見。|patience;priority
 We would welcome any [feedback] from your operators.|我們很歡迎貴公司操作員提供任何意見。|patience;inconvenience
 The customer's [feedback] helped us improve the safety cover.|客戶的意見幫助我們改善了安全護蓋。|patience;inconvenience
 Please give me your [feedback] on the draft by Wednesday.|請在週三前告訴我你對草稿的意見。|patience;priority
 Most of the [feedback] about the new model has been positive.|新機型得到的回饋大多是正面的。|patience;inconvenience
 We will collect [feedback] from all distributors after the trade show.|展覽結束後，我們會收集所有經銷商的意見。|patience;priority
+After my presentation, the manager gave me some useful [feedback].|我簡報完後，經理給了我一些有用的回饋。|quorum;venue
+We collected [feedback] from all departments at the review meeting.|我們在檢討會上收集了各部門的意見。|quorum;venue
 
-@comment|n./v.|意見；評論|1
+@comment|n./v.|意見；評論|1|meeting
 Please send me your [comments] on the drawing by Friday.|請在週五前把你對圖面的意見寄給我。|apology;inconvenience
 I've added my [comments] in red in the attached file.|我已經在附件檔案裡用紅字加上我的意見。|apology;inconvenience
 The customer didn't [comment] on the price, only on the delivery time.|客戶對價格沒有表示意見，只提了交期。|apologize;hesitate
 Do you have any [comments] before we send the proposal?|送出提案之前，你有任何意見嗎？|apology;inconvenience
 Our manager [commented] that the report was too long.|我們經理評論說報告太長了。|apologize;hesitate
 I can't [comment] on the design until I see the full drawing.|在看到完整圖面之前，我無法對設計發表意見。|apologize;resend
+Does anyone have any [comments] on the new layout before we vote?|表決前，大家對新配置有沒有什麼意見？|quorum;venue
+The manager made a [comment] about the cost, and the room went quiet.|經理對成本說了一句話，整個會議室都安靜下來。|quorum;venue
 
-@suggest|v.|建議|1
+@suggest|v.|建議|1|meeting
 I [suggest] that we test the new seal before we change all the machines.|我建議全部機器換掉之前，先測試新的油封。|apologize;hesitate
 Could you [suggest] a time for our next call?|你可以建議一個下次通話的時間嗎？|apologize;hesitate
 The engineer [suggested] using a larger bolt to reduce the stress.|工程師建議改用大一點的螺栓，以降低應力。|apologize;hesitate
 What do you [suggest] we do about the late shipment?|這批延遲的貨，你建議我們怎麼處理？|apologize;hesitate
 May I [suggest] a different material for this part?|我可以建議這個零件換一種材料嗎？|apologize;hesitate
 The customer [suggested] meeting at the trade show instead of in Taipei.|客戶建議改在展覽上見面，不要在台北。|apologize;hesitate
+In the meeting, she [suggested] moving the deadline to May.|會議上，她建議把期限延到五月。|adjourn;attend
+Can anyone [suggest] a better way to test the seal?|有人能建議更好的測試油封方法嗎？|adjourn;digress
 
 @recommend|v.|建議；推薦|1
 We [recommend] changing the oil every 2,000 hours.|我們建議每 2,000 小時換一次油。|apologize;assure
@@ -806,13 +816,15 @@ I would not [recommend] this supplier; their delivery is often late.|我不會�
 The engineer [recommended] a stronger spring for the valve.|工程師建議這個閥改用更強的彈簧。|apologize;assure
 It is [recommended] that operators wear safety glasses at all times.|建議操作員隨時配戴護目鏡。|apologize;hesitate
 
-@proposal|n.|提案；建議書|2
+@proposal|n.|提案；建議書|2|meeting
 We will send you a [proposal] for the new production line next week.|我們下週會寄新生產線的提案給您。|apology;patience
 The customer accepted our [proposal] to share the cost of the mold.|客戶接受了我們分攤模具費用的提議。|apology;patience
 Please review the [proposal] and send me your comments.|請審閱提案，並把意見寄給我。|apology;patience
 Our [proposal] includes two options: a standard press and a custom one.|我們的提案包含兩個方案：標準壓床和客製壓床。|apology;patience
 The manager rejected the [proposal] because it was too expensive.|經理因為太貴而否決了這個提案。|apology;patience
 She wrote a [proposal] to reduce the packaging cost by 15%.|她寫了一份把包裝成本降低 15% 的提案。|apology;patience
+I will present my [proposal] at the meeting on Thursday.|我會在星期四的會議上報告我的提案。|quorum;bottleneck
+The committee rejected the [proposal] because it was too expensive.|委員會因為太貴而否決了這個提案。|quorum;attendance
 
 @approval|n.|核准；批准|2
 The drawing needs the manager's [approval] before it can be released.|圖面需要經理核准才能發行。|apology;patience
@@ -862,13 +874,15 @@ If you book the hotel [in advance], the price is much lower.|如果提前訂飯�
 The supplier told us [in advance] that the price would go up.|供應商事先告訴我們價格會漲。|on leave;in charge of
 Please prepare the documents [in advance] so the meeting goes quickly.|請事先準備好文件，讓會議能很快進行。|on leave;in charge of
 
-@priority|n.|優先事項；優先順序|2
+@priority|n.|優先事項；優先順序|2|meeting
 Safety is always our top [priority] in the workshop.|在現場，安全永遠是我們的第一要務。|apology;patience
 Please give this order [priority]; the customer's line has stopped.|請優先處理這張訂單，客戶的產線停了。|apology;patience
 Which job has the highest [priority] this week?|這週哪件工作最優先？|apology;patience
 We will handle your request as a [priority].|我們會優先處理您的要求。|apology;patience
 The [priorities] for this project are cost, quality, and delivery time.|這個專案的優先考量是成本、品質和交期。|apology;patience
 Mark the email as high [priority] if you need an answer today.|如果今天就需要答覆，請把信標示為高優先。|apology;patience
+Let's put the safety issue at the top of the agenda; it's our first [priority].|我們把安全問題排在議程最前面，那是我們的第一優先。|quorum;venue
+The meeting decided that customer complaints have [priority] over new projects.|會議決定客訴優先於新專案。|quorum;attendance
 
 @respond|v.|回應；回覆|2
 Please [respond] to this email by Friday, even if the answer is no.|即使答案是不行，也請在週五前回覆這封信。|inquire;hesitate
@@ -969,21 +983,25 @@ The customer visited the factory to check the [progress] of the machine.|客戶�
 Our [progress] was slow because the parts arrived late.|因為零件晚到，我們的進度很慢。|status;patience
 The project is in [progress] and should be finished by August.|專案正在進行中，預計八月完成。|status;patience
 
-@on track|phr.|進度正常|2|idiom
+@on track|phr.|進度正常|2|idiom,meeting
 The project is [on track] to finish by the end of June.|專案進度正常，預計六月底完成。|on leave;in advance
 Is the shipment still [on track] for next Monday?|這批貨還是照預定下週一出嗎？|on leave;in advance
 We are [on track], but the steel delivery could still cause a delay.|我們目前進度正常，但鋼材交貨還是可能造成延誤。|on leave;in advance
 Weekly meetings help keep the project [on track].|每週開會有助於讓專案保持進度。|on leave;in advance
 Everything is [on track] for the customer's visit on Friday.|週五客戶來訪的準備一切順利。|on leave;in advance
 After the new machine arrived, production was back [on track].|新機器到了之後，生產又回到正軌。|on leave;in advance
+At the weekly meeting, each team said whether their work was [on track].|在週會上，各組說明自己的工作是否照進度走。|in favor of;off topic
+The chair kept the discussion [on track] by following the agenda.|主席照著議程走，讓討論不偏離方向。|in favor of;any other business
 
-@behind schedule|phr.|進度落後|2|idiom
+@behind schedule|phr.|進度落後|2|idiom,meeting
 The project is two weeks [behind schedule] because the parts arrived late.|因為零件晚到，專案落後了兩週。|on track;in advance
 We are [behind schedule], so we may need to work on Saturday.|我們進度落後，所以星期六可能要加班。|on track;on leave
 The installation fell [behind schedule] when the crane broke down.|吊車故障後，安裝進度就落後了。|on track;in advance
 Please tell me early if your work is [behind schedule].|如果你的工作進度落後，請早點告訴我。|on track;on leave
 The new factory opened three months [behind schedule].|新工廠晚了三個月才開幕。|on track;on leave
 If the supplier is [behind schedule] again, we will look for another one.|如果供應商又落後進度，我們就會另找一家。|on track;on leave
+The project manager reported that we are three weeks [behind schedule].|專案經理報告說我們進度落後三週。|in favor of;off topic
+We called an extra meeting because the project fell [behind schedule].|因為專案進度落後，我們加開了一次會議。|in favor of;on the same page
 
 @in the meantime|phr.|在這段期間；同時|2|idiom
 The new parts will arrive next week. [In the meantime], please use the old ones.|新零件下週到，這段期間請先用舊的。|on behalf of;in charge of
