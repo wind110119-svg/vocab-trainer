@@ -205,7 +205,7 @@ Check your phone. You have a [missed call] from your boss.|看一下你的手機
 If you see a [missed call] from me, please call back.|如果你看到我的未接來電，請回電。|extension;passcode
 There were five [missed calls] on my phone after the meeting.|開完會後，我手機上有五通未接來電。|country code;passcode
 
-@reach#1|v.|聯絡上；聯繫到|2
+@reach#1|v.|聯絡上；聯繫到|2|mail
 I've been trying to [reach] the supplier all day.|我一整天都在試著聯絡供應商。|repeat;spell
 You can [reach] me on my mobile at any time.|你隨時可以打我手機找我。|spell;repeat
 What's the best way to [reach] you while you're in Japan?|你在日本期間，怎麼聯絡你最方便？|spell;mute
@@ -457,7 +457,7 @@ Who is handling his work while he is [out of the office]?|他不在辦公室期�
 The whole sales team will be [out of the office] for the trade show.|整個業務團隊都會因為參展不在辦公室。|on hold;loud and clear
 Set up an automatic reply before you are [out of the office].|外出前先設定好自動回覆。|on hold;in stock
 
-@get back to#1|phr. v.|（稍後）回覆（某人）|2|phv
+@get back to#1|phr. v.|（稍後）回覆（某人）|2|phv,mail
 Let me check with the factory and [get back to] you tomorrow.|我跟工廠確認一下，明天再回覆你。|step out;pass on
 I'm still waiting for him to [get back to] me about the price.|我還在等他回覆價格的事。|speak up;step out
 Sorry for not [getting back to] you sooner.|抱歉沒能早點回覆你。|step out;hang up
@@ -497,7 +497,7 @@ He [passed on] the job offer because it was too far from home.|那份工作離�
 If you're busy, you can [pass on] this meeting.|如果你很忙，這場會議可以不用參加。|hang up;speak up
 We'll [pass on] the trade show this year and save the budget.|我們今年不參展，把預算省下來。|hang up;speak up
 
-@get in touch|phr.|聯絡；取得聯繫|2|idiom
+@get in touch|phr.|聯絡；取得聯繫|2|idiom,mail
 If you have any questions, please [get in touch] with me.|如有任何問題，請跟我聯絡。|speak up;step out
 I'll [get in touch] with the supplier and ask about the delay.|我會跟供應商聯絡，問一下延遲的事。|speak up;step out
 How can I [get in touch] with your service engineer?|我要怎麼聯絡你們的服務工程師？|speak up;hang up
@@ -505,7 +505,7 @@ We [got in touch] with an old customer again at the trade show.|我們在展覽�
 The best way to [get in touch] is by email.|聯絡的最佳方式是寄 email。|speak up;step out
 Several customers have [gotten in touch] about the new model.|好幾位客戶來聯絡詢問新機型。|hang up;speak up
 
-@touch base|phr.|（簡短）聯繫一下；碰個頭|3|idiom
+@touch base|phr.|（簡短）聯繫一下；碰個頭|3|idiom,mail
 Let's [touch base] next week to see how the project is going.|我們下週聯繫一下，看看專案進度如何。|speak up;step out
 I just wanted to [touch base] about the delivery date.|我只是想跟你確認一下交期。|hang up;step out
 We [touch base] every Monday morning for fifteen minutes.|我們每週一早上碰頭十五分鐘。|hang up;pass on
@@ -1115,7 +1115,7 @@ Each customer gets a 30-minute [time slot].|每位客戶有 30 分鐘的時段�
 Please choose a [time slot] in the online calendar.|請在線上行事曆選一個時段。|area code;passcode
 The truck has a delivery [time slot] of 9 to 11 a.m.|貨車的送貨時段是上午九點到十一點。|area code;passcode
 
-@availability#1|n.|有空的時間；能配合的時間|2|meeting
+@availability#1|n.|有空的時間；能配合的時間|2|meeting,mail
 Please let me know your [availability] next week.|請告訴我你下週什麼時候有空。|time difference;passcode
 I checked everyone's [availability], and Tuesday is best.|我查了大家有空的時間，週二最好。|time difference;passcode
 His [availability] is limited because he's traveling.|他在出差，所以能配合的時間有限。|time difference;transcript

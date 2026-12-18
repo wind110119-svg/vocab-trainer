@@ -251,7 +251,7 @@ Accounting needs the taxi [receipt] to pay you back.|會計需要計程車收據
 Please email me a copy of the [receipt].|請 email 收據副本給我。|deposit;discount
 Without a [receipt], the company will not pay you back.|沒有收據，公司不會報帳給你。|quote;deposit
 
-@receipt#2|n.|收到（正式用語）|3
+@receipt#2|n.|收到（正式用語）|3|mail
 We confirm [receipt] of your payment and will ship the goods tomorrow.|我們確認已收到您的款項，明天會出貨。|deposit;invoice
 Please confirm [receipt] of this email and the attached drawings.|請確認已收到這封信和附件圖面。|deposit;invoice
 Payment is due within 30 days of [receipt] of the goods.|貨物收到後 30 天內付款。|deposit;sample
@@ -259,7 +259,7 @@ We will inspect the parts upon [receipt] and report any damage.|零件一收到�
 On [receipt] of your order, we will start production.|一收到您的訂單，我們就會開始生產。|deposit;discount
 Goods must be checked within seven days of [receipt].|貨物須在收到後七天內檢查。|budget;discount
 
-@urgent|adj.|緊急的|1
+@urgent|adj.|緊急的|1|mail
 This is an [urgent] order. Please ship today.|這是急單，請今天出貨。|competitive;valid
 Please reply as soon as possible. It's [urgent].|請盡快回覆，這很緊急。|valid;competitive
 We have an [urgent] problem with the main pump.|主泵浦有緊急問題。|valid;competitive
@@ -507,7 +507,7 @@ The [order confirmation] shows a lead time of eight weeks, not six.|訂單確認
 Please check the [order confirmation] carefully and tell us about any mistakes.|請仔細核對訂單確認書，如有錯誤請告訴我們。|counteroffer;subtotal
 We have not received an [order confirmation] for PO-3317 yet.|我們還沒收到 PO-3317 的訂單確認。|counteroffer;subtotal
 
-@acknowledge|v.|確認收到；承認|3
+@acknowledge|v.|確認收到；承認|3|mail
 Please [acknowledge] receipt of this purchase order within two days.|請在兩天內確認收到這張採購單。|authorize;expedite
 The supplier [acknowledged] our order but did not give a delivery date.|供應商確認收到訂單，但沒有給交期。|expedite;lower
 We [acknowledge] that the parts were shipped late.|我們承認零件出貨晚了。|authorize;expedite
@@ -1195,7 +1195,7 @@ The driver forgot to bring the [delivery note].|司機忘了帶送貨單。|pric
 Please write the PO number on the [delivery note].|請在送貨單上註明採購單號碼。|price list;credit note
 We check each box against the [delivery note].|我們會拿送貨單逐箱核對。|price list;credit note
 
-@decline#2|v.|婉拒；拒絕|2
+@decline#2|v.|婉拒；拒絕|2|mail
 We have to [decline] your offer because the price is too high.|價格太高，我們只好婉拒您的報價。|reconcile;replenish
 The supplier [declined] our request for a lower MOQ.|供應商拒絕了我們降低最小訂購量的要求。|reconcile;replenish
 We [declined] the order because we couldn't meet the deadline.|因為趕不上期限，我們婉拒了那張訂單。|reconcile;replenish
