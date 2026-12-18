@@ -16,7 +16,7 @@ I will send out the [minutes] by tomorrow afternoon.|我明天下午前會把會
 Please check the [minutes] and tell me if anything is wrong.|請看一下會議記錄，有錯的話跟我說。|venue;organizer
 According to last week's [minutes], the drawings should be finished by now.|依照上週的會議記錄，圖面現在應該已經完成了。|venue;quorum
 His name was missing from the [minutes], although he attended the meeting.|他明明有出席會議，會議記錄上卻沒有他的名字。|venue;quorum
-The [minutes] were approved at the start of the next meeting.|會議記錄在下次會議開始時獲得確認。|venue;organizer
+The [minutes] were approved at the start of the next meeting.|會議記錄在下次會議一開始時確認通過。|venue;organizer
 We keep all meeting [minutes] in the shared folder on the server.|所有的會議記錄我們都存在伺服器的共用資料夾裡。|venue;quorum
 
 @meeting room|n.|會議室|1
@@ -52,11 +52,11 @@ The [facilitator] split us into three groups for the discussion.|引導者把我
 Without a [facilitator], the brainstorm turned into an argument.|沒有人引導，腦力激盪變成了爭吵。|venue;quorum
 
 @attendee|n.|與會者；出席者|2
-There were about twenty [attendees] at the training session.|這場訓練課程大約有二十位與會者。|agenda;venue
+There were about twenty [attendees] at the training session.|這場訓練課程大約有二十人參加。|agenda;venue
 Please send the slides to all [attendees] after the meeting.|會後請把簡報檔寄給所有與會者。|agenda;venue
 Each [attendee] will receive a copy of the new drawing.|每位與會者都會拿到一份新圖面。|agenda;venue
 The list of [attendees] is at the end of the minutes.|與會者名單在會議記錄的最後面。|venue;quorum
-Only two [attendees] asked questions after the presentation.|簡報結束後只有兩位與會者提問。|agenda;venue
+Only two [attendees] asked questions after the presentation.|簡報結束後，只有兩位與會者提問。|agenda;venue
 We prepared lunch for all [attendees] of the supplier meeting.|我們為供應商會議的所有與會者準備了午餐。|agenda;quorum
 
 @attend|v.|出席；參加|1
@@ -87,7 +87,7 @@ The manager was [absent], so the vote was moved to Friday.|經理缺席，所以
 
 @participate|v.|參與；參加|2
 Everyone is welcome to [participate] in the discussion.|歡迎大家一起參與討論。|attend;invite
-He rarely [participates] in meetings; he just listens.|他開會很少參與發言，只是聽。|attend;invite
+He rarely [participates] in meetings; he just listens.|他開會很少發言，大多只是聽。|attend;invite
 Twelve companies [participated] in the supplier survey we sent out in May.|有十二家公司參與了我們五月發出的供應商問卷調查。|attend;invite
 I'd like more engineers to [participate] in the design review.|我希望有更多工程師參與設計審查。|attend;invite
 Customers who [participate] in the test will get a discount.|參與測試的客戶可以拿到折扣。|attend;invite
@@ -126,17 +126,17 @@ The [organizer] sent out the invitation two weeks ago.|籌辦人兩週前就寄�
 Thanks to the [organizers] for such a useful workshop.|謝謝主辦單位辦了這麼實用的工作坊。|agenda;minutes
 
 @calendar|n.|行事曆；日曆|1
-Let me check my [calendar] and see if I'm free on Tuesday.|我看一下行事曆，看星期二有沒有空。|agenda;minutes
+Let me check my [calendar] and see if I'm free on Tuesday.|我看一下行事曆，看星期二有沒有空。|minutes;attendee
 I sent you a [calendar] invite for the meeting at 10 a.m.|我寄了一個早上十點會議的行事曆邀請給你。|minutes;quorum
-Please mark the audit date in your [calendar].|請把稽核日期標在你的行事曆上。|minutes;quorum
-My [calendar] is full this week, but next Monday is open.|我這週的行程都滿了，但下週一有空。|minutes;agenda
+Please mark the audit date in your [calendar].|請把稽核日期標在你的行事曆上。|venue;attendee
+My [calendar] is full this week, but next Monday is open.|我這週的行程都滿了，但下週一有空。|minutes;handout
 You can see everyone's free time on the shared [calendar].|在共用行事曆上可以看到每個人的空檔。|minutes;quorum
 The meeting disappeared from my [calendar]; was it cancelled?|那場會議從我的行事曆上不見了，是取消了嗎？|minutes;quorum
 
 @venue|n.|（活動、會議的）場地；地點|2
 The [venue] for the dealer meeting is a hotel near the airport.|經銷商大會的場地是機場附近的一家飯店。|agenda;minutes
-We changed the [venue] because more people signed up.|因為報名人數變多，我們換了場地。|agenda;minutes
-Please arrive at the [venue] thirty minutes early to set up.|請提早三十分鐘到場地布置。|agenda;minutes
+We changed the [venue] because more people signed up.|因為報名人數變多，我們換了場地。|minutes;quorum
+Please arrive at the [venue] thirty minutes early to set up.|請提早三十分鐘到場布置。|agenda;minutes
 The [venue] has a large screen and enough parking.|這個場地有大螢幕，停車位也夠。|agenda;minutes
 Have you booked a [venue] for the annual meeting yet?|年度會議的場地訂了嗎？|agenda;quorum
 A map to the [venue] is attached to the invitation.|邀請函附有到會場的地圖。|agenda;minutes
@@ -186,11 +186,11 @@ The meeting will be [adjourned] until all the data is available.|會議暫停，
 Before we [adjourn], let's review the action items.|散會前，我們再看一次待辦事項。|invite;punctual
 
 @convene|v.|召開；召集（會議）|3
-The board will [convene] next month to approve the budget.|董事會下個月將開會核准預算。|attend;postpone
+The board will [convene] next month to approve the budget.|董事會下個月將開會核准預算。|adjourn;postpone
 The manager [convened] an emergency meeting after the accident.|事故發生後，經理召開了緊急會議。|invite;punctual
-A special committee was [convened] to investigate the problem.|成立了一個特別委員會來調查這個問題。|attend;postpone
-We [convene] every Monday morning to review the schedule.|我們每週一早上開會檢討進度。|attend;postpone
-The president [convened] all department heads to discuss the layoffs.|董事長召集所有部門主管討論裁員。|attend;postpone
+A special committee was [convened] to investigate the problem.|公司召集了一個特別委員會來調查這個問題。|attend;postpone
+We [convene] every Monday morning to review the schedule.|我們每週一早上開會檢討進度。|adjourn;postpone
+The president [convened] all department heads to discuss the layoffs.|總經理召集所有部門主管討論裁員的事。|attend;postpone
 The committee will [convene] again after the audit.|委員會在稽核後會再開會。|invite;punctual
 
 @quorum|n.|法定人數|3
@@ -202,19 +202,19 @@ Please check that there is a [quorum] before the vote.|表決前請確認是否�
 Without a [quorum], any decision made today is not valid.|沒有達到法定人數，今天做的任何決定都無效。|venue;agenda
 
 @kick-off meeting|n.|啟動會議；開工會議|2
-The project [kick-off meeting] is on Monday at 9 a.m.|專案啟動會議在星期一早上九點。|quorum;handout
-At the [kick-off meeting], we will introduce the team and the schedule.|在啟動會議上，我們會介紹團隊和時程。|quorum;venue
-The customer wants to join the [kick-off meeting] by video.|客戶想用視訊參加啟動會議。|quorum;attendance
-Please prepare a short project overview for the [kick-off meeting].|請為啟動會議準備一份簡短的專案概要。|quorum;attendance
-We held a [kick-off meeting] with the supplier before the mold was made.|開模之前，我們跟供應商開了一場啟動會議。|quorum;attendance
-Everyone's role was explained clearly in the [kick-off meeting].|在啟動會議上，每個人的角色都說明得很清楚。|quorum;attendance
+The project [kick-off meeting] is on Monday at 9 a.m.|專案啟動會議在星期一早上九點。|KPI;handout
+At the [kick-off meeting], we will introduce the team and the schedule.|在啟動會議上，我們會介紹團隊和時程。|KPI;handout
+The customer wants to join the [kick-off meeting] by video.|客戶想用視訊參加啟動會議。|attendee;handout
+Please prepare a short project overview for the [kick-off meeting].|請為啟動會議準備一份簡短的專案概要。|KPI;venue
+We held a [kick-off meeting] with the supplier before the mold was made.|開模之前，我們跟供應商開了一場啟動會議。|KPI;overview
+Everyone's role was explained clearly in the [kick-off meeting].|在啟動會議上，每個人的角色都說明得很清楚。|KPI;venue
 
 @one-on-one|n./adj.|一對一（面談）|2
-I have a [one-on-one] with my manager every two weeks.|我每兩週跟主管有一次一對一面談。|quorum;agenda
-Let's talk about your career plans in our [one-on-one].|我們在一對一面談時聊聊你的職涯規劃吧。|quorum;venue
+I have a [one-on-one] with my manager every two weeks.|我每兩週跟主管有一次一對一面談。|KPI;handout
+Let's talk about your career plans in our [one-on-one].|我們在一對一面談時聊聊你的職涯規劃吧。|KPI;handout
 She prefers [one-on-one] meetings to large group meetings.|比起大型會議，她比較喜歡一對一的會談。|unanimous;absent
-In a [one-on-one], people are usually more honest.|一對一的時候，人通常比較坦白。|quorum;venue
-The manager had a [one-on-one] with each new engineer.|經理跟每位新進工程師都做了一對一面談。|quorum;venue
+In a [one-on-one], people are usually more honest.|一對一的時候，人通常比較坦白。|KPI;handout
+The manager had a [one-on-one] with each new engineer.|經理跟每位新進工程師都做了一對一面談。|KPI;venue
 Can we have a quick [one-on-one] after lunch?|午餐後我們可以快速單獨談一下嗎？|quorum;venue
 
 @brainstorm|v./n.|腦力激盪|2
@@ -226,60 +226,60 @@ Write down everything during the [brainstorm]; we'll choose later.|腦力激盪�
 Before designing the fixture, we should [brainstorm] a few different concepts.|設計治具之前，我們應該先腦力激盪出幾種不同的概念。|adjourn;postpone
 
 @workshop|n.|工作坊；研習會|2
-I attended a two-day [workshop] on GD&T last month.|我上個月參加了兩天的幾何公差工作坊。|quorum;minutes
-The supplier held a [workshop] to teach us about their new sensors.|供應商辦了一場工作坊，教我們他們的新感測器。|quorum;minutes
-In the [workshop], each group designed a simple gripper.|在工作坊中，每一組都設計了一個簡單的夾爪。|quorum;minutes
-The [workshop] was very practical, with many hands-on exercises.|這個研習會很實用，有很多實際操作的練習。|quorum;minutes
-We are planning a safety [workshop] for all operators.|我們正在規劃一場給所有操作員的安全研習。|quorum;minutes
-Seats for the [workshop] are limited, so please sign up early.|工作坊名額有限，請盡早報名。|quorum;minutes
+I attended a two-day [workshop] on GD&T last month.|我上個月參加了兩天的幾何公差工作坊。|attendee;KPI
+The supplier held a [workshop] to teach us about their new sensors.|供應商辦了一場工作坊，教我們他們的新感測器。|KPI;venue
+In the [workshop], each group designed a simple gripper.|在工作坊中，每一組都設計了一個簡單的夾爪。|attendee;KPI
+The [workshop] was very practical, with many hands-on exercises.|這個研習會很實用，有很多實際操作的練習。|KPI;minutes
+We are planning a safety [workshop] for all operators.|我們正在規劃一場給所有操作員的安全研習。|attendee;venue
+Seats for the [workshop] are limited, so please sign up early.|工作坊名額有限，請盡早報名。|KPI;handout
 
 @session|n.|（一段）會議；課程；時段|2
-The training is divided into three [sessions] of two hours each.|訓練分三堂，每堂兩小時。|quorum;agenda
-There will be a question-and-answer [session] after the talk.|演講後會有問答時間。|quorum;minutes
-The afternoon [session] of the training starts at 1:30 in Room A.|訓練的下午場一點半在 A 會議室開始。|quorum;minutes
-I missed the first [session], so I watched the recording.|我錯過了第一場，所以看了錄影。|quorum;minutes
-We had a long [session] with the customer to review the test data.|我們和客戶開了很長的會，檢討測試數據。|quorum;minutes
-Each [session] of the safety course ends with a short quiz.|安全課程的每一堂最後都有一個小測驗。|quorum;agenda
+The training is divided into three [sessions] of two hours each.|訓練分三堂，每堂兩小時。|KPI;handout
+There will be a question-and-answer [session] after the talk.|演講後會有問答時間。|KPI;venue
+The afternoon [session] of the training starts at 1:30 in Room A.|訓練的下午場一點半在 A 會議室開始。|KPI;minutes
+I missed the first [session], so I watched the recording.|我錯過了第一場，所以看了錄影。|attendee;handout
+We had a long [session] with the customer to review the test data.|我們和客戶開了很長的會，檢討測試數據。|attendee;KPI
+Each [session] of the safety course ends with a short quiz.|安全課程的每一堂最後都有一個小測驗。|attendee;KPI
 
 @briefing|n.|簡報；簡短說明會|2
-There is a short safety [briefing] before every factory tour.|每次參觀工廠前都有簡短的安全說明。|quorum;attendance
-The manager gave us a [briefing] on the customer's complaint.|經理向我們簡單說明了客戶的抱怨。|quorum;attendance
-I need a quick [briefing] on the project before I meet the client.|跟客戶見面前，我需要有人快速跟我說明一下專案。|quorum;venue
-Our morning [briefing] usually takes only ten minutes.|我們的早上簡報通常只要十分鐘。|quorum;attendance
-After the [briefing], the team went to the customer's site.|說明會之後，團隊前往客戶現場。|quorum;attendance
-Please read the [briefing] notes before the visit.|參訪前請先閱讀簡報說明資料。|quorum;attendance
+There is a short safety [briefing] before every factory tour.|每次參觀工廠前都有簡短的安全說明。|attendee;venue
+The manager gave us a [briefing] on the customer's complaint.|經理向我們簡單說明了客戶的抱怨。|KPI;venue
+I need a quick [briefing] on the project before I meet the client.|跟客戶見面前，我需要有人快速跟我說明一下專案。|attendee;venue
+Our morning [briefing] usually takes only ten minutes.|我們的早上簡報通常只要十分鐘。|KPI;attendance
+After the [briefing], the team went to the customer's site.|說明會之後，團隊前往客戶現場。|KPI;attendance
+Please read the [briefing] notes before the visit.|參訪前請先閱讀簡報說明資料。|quorum;venue
 
 @design review|n.|設計審查|2
-The [design review] for the new press is scheduled for Thursday.|新壓床的設計審查排在星期四。|quorum;attendance
-At the [design review], manufacturing pointed out an assembly problem.|在設計審查時，製造部指出了一個組裝上的問題。|quorum;attendance
-We cannot release the drawings until the [design review] is complete.|設計審查完成之前，我們不能發行圖面。|quorum;attendance
-Please bring the 3D model and the calculation sheet to the [design review].|設計審查時請帶 3D 模型和計算表。|quorum;attendance
-Three changes were requested during the [design review].|設計審查中被要求做三項修改。|quorum;attendance
-A good [design review] finds problems before parts are made.|好的設計審查能在零件製作前發現問題。|quorum;attendance
+The [design review] for the new press is scheduled for Thursday.|新壓床的設計審查排在星期四。|consensus;majority
+At the [design review], manufacturing pointed out an assembly problem.|在設計審查時，製造部指出了一個組裝上的問題。|agenda;majority
+We cannot release the drawings until the [design review] is complete.|設計審查完成之前，我們不能發行圖面。|majority;objection
+Please bring the 3D model and the calculation sheet to the [design review].|設計審查時請帶 3D 模型和計算表。|quorum;consensus
+Three changes were requested during the [design review].|設計審查中被要求做三項修改。|outcome;quorum
+A good [design review] finds problems before parts are made.|好的設計審查能在零件製作前發現問題。|agenda;consensus
 
 @progress report|n.|進度報告|2
-Please send me a weekly [progress report] on the project.|請每週寄一份專案的進度報告給我。|quorum;venue
-According to the [progress report], we are two weeks behind schedule.|根據進度報告，我們落後兩週。|quorum;venue
-Each team leader gives a short [progress report] at the Monday meeting.|每位組長在週一會議上做簡短的進度報告。|quorum;venue
-The customer asked for a monthly [progress report] with photos.|客戶要求每月提供附照片的進度報告。|quorum;venue
-I'm still writing the [progress report] for the board.|我還在寫給董事會的進度報告。|quorum;venue
-The [progress report] shows that testing is almost finished.|進度報告顯示測試快完成了。|quorum;venue
+Please send me a weekly [progress report] on the project.|請每週寄一份專案的進度報告給我。|attendee;majority
+According to the [progress report], we are two weeks behind schedule.|根據進度報告，我們落後兩週。|quorum;objection
+Each team leader gives a short [progress report] at the Monday meeting.|每位組長在週一會議上做簡短的進度報告。|KPI;consensus
+The customer asked for a monthly [progress report] with photos.|客戶要求每月提供附照片的進度報告。|consensus;majority
+I'm still writing the [progress report] for the board.|我還在寫給董事會的進度報告。|attendee;majority
+The [progress report] shows that testing is almost finished.|進度報告顯示測試快完成了。|objection;attendee
 
 @status update|n.|狀態更新；最新進度|2
-Can you give us a quick [status update] on the mold?|你可以快速跟我們說一下模具的最新進度嗎？|quorum;venue
-I'll send a [status update] by email every Friday.|我每週五會用 email 寄最新進度。|quorum;venue
-The customer is waiting for a [status update] on their order.|客戶在等他們訂單的最新狀況。|quorum;venue
-Let's start with a [status update] from each team.|我們先請各組更新一下進度。|quorum;venue
+Can you give us a quick [status update] on the mold?|你可以快速跟我們說一下模具的最新進度嗎？|projector;quorum
+I'll send a [status update] by email every Friday.|我每週五會用 email 寄最新進度。|consensus;whiteboard
+The customer is waiting for a [status update] on their order.|客戶在等他們訂單的最新狀況。|majority;projector
+Let's start with a [status update] from each team.|我們先請各組更新一下進度。|majority;venue
 There is no [status update] yet because the supplier hasn't replied.|供應商還沒回覆，所以目前還沒有新進度。|quorum;venue
-Please keep your [status update] under two minutes.|進度更新請控制在兩分鐘以內。|quorum;venue
+Please keep your [status update] under two minutes.|進度更新請控制在兩分鐘以內。|whiteboard;majority
 
 @time limit|n.|時間限制；時限|2
-Each speaker has a [time limit] of ten minutes.|每位講者有十分鐘的時間限制。|quorum;venue
-We went over the [time limit] by almost half an hour.|我們超時將近半小時。|quorum;venue
-Please set a [time limit] for each topic on the agenda.|請為議程上的每個主題設定時間限制。|quorum;venue
-There is no [time limit] for the online test.|線上測驗沒有時間限制。|quorum;venue
-Because of the [time limit], we could only discuss three items.|因為時間有限，我們只討論了三個項目。|quorum;venue
-The [time limit] for questions is five minutes, so please be brief.|提問時間限五分鐘，請簡短。|quorum;venue
+Each speaker has a [time limit] of ten minutes.|每位講者有十分鐘的時間限制。|attendee;majority
+We went over the [time limit] by almost half an hour.|我們超時將近半小時。|venue;consensus
+Please set a [time limit] for each topic on the agenda.|請為議程上的每個主題設定時間限制。|majority;venue
+There is no [time limit] for the online test.|線上測驗沒有時間限制。|quorum;majority
+Because of the [time limit], we could only discuss three items.|因為時間有限，我們只討論了三個項目。|quorum;consensus
+The [time limit] for questions is five minutes, so please be brief.|提問時間限五分鐘，請簡短。|venue;attendee
 
 @run over|v.|超時；超過（預定時間）|3|phv
 The meeting [ran over] by forty minutes, so I missed my train.|會議超時了四十分鐘，所以我錯過了火車。|put off;call off
@@ -290,228 +290,228 @@ Try not to [run over] your time, because others are waiting.|盡量不要超過�
 The workshop [ran over], so lunch was late.|工作坊超時了，所以午餐晚了。|put off;call off
 
 @any other business|n.|臨時動議；其他事項（AOB）|3
-Is there [any other business] before we close the meeting?|散會前還有其他事項嗎？|quorum;attendance
-Under [any other business], Mr. Lee mentioned the new parking rules.|在臨時動議時，李先生提到了新的停車規定。|quorum;attendance
-The last item on the agenda is [any other business].|議程的最後一項是其他事項。|quorum;attendance
-If you want to raise something under [any other business], tell me before the meeting.|如果你想在臨時動議提出事情，請在開會前告訴我。|quorum;attendance
-Nobody had [any other business], so the meeting ended early.|沒有人提出其他事項，所以會議提早結束。|quorum;attendance
-We'll talk about the office move under [any other business].|辦公室搬遷的事我們放在其他事項討論。|quorum;attendance
+Is there [any other business] before we close the meeting?|散會前還有其他事項嗎？|pros and cons;in favor of
+Under [any other business], Mr. Lee mentioned the new parking rules.|在臨時動議時，李先生提到了新的停車規定。|pros and cons;in favor of
+The last item on the agenda is [any other business].|議程的最後一項是其他事項。|in favor of;on the same page
+If you want to raise something under [any other business], tell me before the meeting.|如果你想在臨時動議提出事情，請在開會前告訴我。|in favor of;on the same page
+Nobody had [any other business], so the meeting ended early.|沒有人提出其他事項，所以會議提早結束。|pros and cons;in favor of
+We'll talk about the office move under [any other business].|辦公室搬遷的事我們放在其他事項討論。|on the same page;in favor of
 
 @presentation|n.|簡報；報告|1
-I have to give a [presentation] to the customer on Friday.|我星期五要對客戶做簡報。|venue;quorum
-Her [presentation] on the new valve was clear and easy to follow.|她關於新閥的簡報清楚又好懂。|venue;quorum
+I have to give a [presentation] to the customer on Friday.|我星期五要對客戶做簡報。|presenter;quorum
+Her [presentation] on the new valve was clear and easy to follow.|她關於新閥的簡報清楚又好懂。|presenter;venue
 The [presentation] has thirty slides, which is too many for twenty minutes.|簡報有三十張投影片，二十分鐘講太多了。|venue;quorum
-Please save the [presentation] in PDF format before you send it.|寄出前請把簡報存成 PDF 格式。|venue;quorum
-After the [presentation], the customer asked a lot of questions about the price.|簡報結束後，客戶問了很多價格的問題。|quorum;venue
-I'm nervous about the [presentation] because my English isn't very good.|我對這次簡報很緊張，因為我的英文不太好。|venue;quorum
+Please save the [presentation] in PDF format before you send it.|寄出前請把簡報存成 PDF 格式。|presenter;projector
+After the [presentation], the customer asked a lot of questions about the price.|簡報結束後，客戶問了很多價格的問題。|presenter;projector
+I'm nervous about the [presentation] because my English isn't very good.|我對這次簡報很緊張，因為我的英文不太好。|projector;venue
 
 @present#1|v.|報告；簡報；提出|1
-I will [present] our test results at the next meeting.|我會在下次會議報告我們的測試結果。|attend;postpone
-Each team has ten minutes to [present] its ideas.|每一組有十分鐘報告他們的想法。|attend;adjourn
-The engineers [presented] two different designs to the manager.|工程師們向經理提出了兩種不同的設計。|attend;adjourn
-Who is going to [present] the project to the board?|誰要向董事會報告這個專案？|attend;adjourn
-She [presented] the data in a simple chart that everyone understood.|她用一張大家都看得懂的簡單圖表呈現數據。|attend;postpone
-We need to [present] a solution to the customer by Monday.|我們星期一前要向客戶提出解決方案。|attend;adjourn
-You don't have to read every word; just [present] the main points.|你不用逐字唸，只要講重點就好。|attend;postpone
-The supplier [presented] their new product line at our office.|供應商在我們辦公室介紹了他們的新產品線。|attend;adjourn
+I will [present] our test results at the next meeting.|我會在下次會議報告我們的測試結果。|reply;object
+Each team has ten minutes to [present] its ideas.|每一組有十分鐘報告他們的想法。|apologize;participate
+The engineers [presented] two different designs to the manager.|工程師們向經理提出了兩種不同的設計。|respond;object
+Who is going to [present] the project to the board?|誰要向董事會報告這個專案？|hesitate;participate
+She [presented] the data in a simple chart that everyone understood.|她用一張大家都看得懂的簡單圖表呈現數據。|object;participate
+We need to [present] a solution to the customer by Monday.|我們星期一前要向客戶提出解決方案。|participate;reply
+You don't have to read every word; just [present] the main points.|你不用逐字唸，只要講重點就好。|apologize;object
+The supplier [presented] their new product line at our office.|供應商在我們辦公室介紹了他們的新產品線。|participate;respond
 
 @present#2|adj.|出席的；在場的|2
 Everyone who was [present] at the meeting agreed with the plan.|在會議上出席的每個人都同意這個計畫。|punctual;unanimous
-Only four members were [present], so we could not vote.|只有四位成員出席，所以我們無法表決。|punctual;unanimous
-A safety officer must be [present] during the test.|測試時必須有安全人員在場。|punctual;unanimous
+Only four members were [present], so we could not vote.|只有四位成員出席，所以我們無法表決。|unanimous;responsible
+A safety officer must be [present] during the test.|測試時必須有安全人員在場。|unanimous;cross-functional
 Were you [present] when the customer made that comment?|客戶說那句話的時候你在場嗎？|punctual;unanimous
-The minutes list the names of everyone who was [present] at the meeting.|會議記錄列出了所有出席會議者的名字。|punctual;unanimous
-The supplier's engineer was [present] when we opened the box.|我們開箱時，供應商的工程師在場。|punctual;unanimous
+The minutes list the names of everyone who was [present] at the meeting.|會議記錄列出了所有出席會議者的名字。|unanimous;cross-functional
+The supplier's engineer was [present] when we opened the box.|我們開箱時，供應商的工程師在場。|unanimous;cross-functional
 
 @presenter|n.|報告人；簡報者|2
-The [presenter] spoke too fast, and many people couldn't follow.|報告人講太快，很多人跟不上。|handout;projector
+The [presenter] spoke too fast, and many people couldn't follow.|報告人講太快，很多人跟不上。|presentation;handout
 Please send your slides to the [presenter] before 5 p.m.|請在下午五點前把你的投影片寄給報告人。|handout;quorum
 Each [presenter] has fifteen minutes to speak, including time for questions.|每位報告人有十五分鐘，包含提問時間。|handout;venue
-The [presenter] used a laser pointer to show the problem area.|報告人用雷射筆指出問題區域。|handout;venue
-We thanked the [presenter] for the useful information.|我們謝謝報告人提供這麼有用的資訊。|handout;quorum
-As the [presenter], you should arrive early to test the projector.|身為報告人，你應該提早到場測試投影機。|handout;quorum
+The [presenter] used a laser pointer to show the problem area.|報告人用雷射筆指出問題區域。|presentation;projector
+We thanked the [presenter] for the useful information.|我們謝謝報告人提供這麼有用的資訊。|presentation;handout
+As the [presenter], you should arrive early to test the projector.|身為報告人，你應該提早到場測試投影機。|presentation;quorum
 
 @slide|n.|投影片|1
-Sorry, could you please go back to the previous [slide] for a moment?|不好意思，可以請你回到上一張投影片一下嗎？|handout;agenda
+Sorry, could you please go back to the previous [slide] for a moment?|不好意思，可以請你回到上一張投影片一下嗎？|projector;quorum
 This [slide] shows the results of the pressure test we did last week.|這張投影片顯示我們上週做的壓力測試結果。|venue;quorum
-There's a typo on the third [slide]; "valve" is spelled wrong.|第三張投影片有錯字，valve 拼錯了。|venue;quorum
-Don't put too much text on each [slide].|每張投影片不要放太多字。|venue;quorum
-I'll share my screen and go through the [slides].|我會分享螢幕，一張張講解投影片。|quorum;venue
-Can you send me the [slides] after the meeting?|會後可以把投影片寄給我嗎？|quorum;venue
+There's a typo on the third [slide]; "valve" is spelled wrong.|第三張投影片有錯字，valve 拼錯了。|projector;venue
+Don't put too much text on each [slide].|每張投影片不要放太多字。|projector;quorum
+I'll share my screen and go through the [slides].|我會分享螢幕，一張張講解投影片。|projector;venue
+Can you send me the [slides] after the meeting?|會後可以把投影片寄給我嗎？|venue;quorum
 
 @handout|n.|講義；書面資料|2
-Please take a [handout] as you come in.|進來時請拿一份講義。|venue;quorum
-The [handout] has all the drawings, so you don't need to take notes.|講義裡有所有圖面，所以你不用做筆記。|venue;quorum
-I printed twenty copies of the [handout] for the training.|我印了二十份訓練講義。|venue;quorum
-Some people prefer a paper [handout] to looking at the screen.|有些人比較喜歡紙本講義，不喜歡看螢幕。|venue;quorum
-The [handout] was in English, but the speaker spoke Chinese.|講義是英文的，但講者說中文。|venue;quorum
-There aren't enough [handouts] for everyone, so please share.|講義不夠每人一份，請共用。|venue;quorum
+Please take a [handout] as you come in.|進來時請拿一份講義。|slide;projector
+The [handout] has all the drawings, so you don't need to take notes.|講義裡有所有圖面，所以你不用做筆記。|projector;venue
+I printed twenty copies of the [handout] for the training.|我印了二十份訓練講義。|projector;quorum
+Some people prefer a paper [handout] to looking at the screen.|有些人比較喜歡紙本講義，不喜歡看螢幕。|projector;venue
+The [handout] was in English, but the speaker spoke Chinese.|講義是英文的，但講者說中文。|projector;quorum
+There aren't enough [handouts] for everyone, so please share.|講義不夠每人一份，請共用。|venue;projector
 
 @projector|n.|投影機|1
-The [projector] isn't working; can you call IT?|投影機壞了，可以打給資訊部嗎？|handout;agenda
-Please turn off the [projector] after the meeting.|會後請關掉投影機。|handout;agenda
+The [projector] isn't working; can you call IT?|投影機壞了，可以打給資訊部嗎？|handout;minutes
+Please turn off the [projector] after the meeting.|會後請關掉投影機。|handout;whiteboard
 I need an adapter to connect my laptop to the [projector].|我需要轉接頭把筆電接到投影機。|handout;agenda
-The image from the [projector] is too dark to read.|投影機投出來的畫面太暗，看不清楚。|handout;agenda
-Let's use the TV instead, because the [projector] is too noisy.|我們改用電視吧，投影機太吵了。|handout;agenda
+The image from the [projector] is too dark to read.|投影機投出來的畫面太暗，看不清楚。|handout;whiteboard
+Let's use the TV instead, because the [projector] is too noisy.|我們改用電視吧，投影機太吵了。|handout;whiteboard
 The old [projector] in Room B needs a new lamp.|B 會議室的舊投影機需要換燈泡。|handout;agenda
 
 @whiteboard|n.|白板|1
-He drew the hydraulic circuit on the [whiteboard].|他在白板上畫了液壓迴路。|venue;quorum
-Please don't erase the [whiteboard]; I need to take a photo first.|請先別擦白板，我要先拍照。|handout;agenda
-Let's list all the ideas on the [whiteboard].|我們把所有想法列在白板上。|venue;quorum
-The markers for the [whiteboard] are almost dry.|白板筆快沒水了。|venue;quorum
-I took a picture of the [whiteboard] and sent it to everyone.|我把白板拍下來寄給大家。|venue;quorum
-There's an online [whiteboard] in the video call software.|視訊軟體裡有線上白板。|venue;quorum
+He drew the hydraulic circuit on the [whiteboard].|他在白板上畫了液壓迴路。|projector;venue
+Please don't erase the [whiteboard]; I need to take a photo first.|請先別擦白板，我要先拍照。|projector;agenda
+Let's list all the ideas on the [whiteboard].|我們把所有想法列在白板上。|projector;venue
+The markers for the [whiteboard] are almost dry.|白板筆快沒水了。|projector;handout
+I took a picture of the [whiteboard] and sent it to everyone.|我把白板拍下來寄給大家。|quorum;majority
+There's an online [whiteboard] in the video call software.|視訊軟體裡有線上白板。|projector;quorum
 
 @Q&A|n.|問答（時間）|2
-We'll have a short [Q&A] after the presentation.|簡報後會有簡短的問答時間。|quorum;venue
-Please save your questions for the [Q&A] at the end.|請把問題留到最後的問答時間。|handout;quorum
+We'll have a short [Q&A] after the presentation.|簡報後會有簡短的問答時間。|quorum;majority
+Please save your questions for the [Q&A] at the end.|請把問題留到最後的問答時間。|handout;venue
 The [Q&A] lasted longer than the presentation itself.|問答時間比簡報本身還長。|handout;quorum
-During the [Q&A], a customer asked about the warranty.|問答時，一位客戶問到保固。|quorum;venue
+During the [Q&A], a customer asked about the warranty.|問答時，一位客戶問到保固。|venue;majority
 I prepared a list of possible questions for the [Q&A].|我為問答時間準備了一份可能會被問的問題清單。|quorum;venue
 We ran out of time, so there was no [Q&A].|時間不夠，所以沒有問答。|quorum;venue
 
 @overview|n.|概述；概要|2
-Let me start with a quick [overview] of the project.|我先快速概述一下這個專案。|handout;quorum
-This chart gives an [overview] of our sales in Asia.|這張圖概略呈現我們在亞洲的業績。|quorum;venue
-I only need a general [overview], not every detail.|我只需要整體的概要，不需要每個細節。|quorum;venue
-The first chapter of the manual gives an [overview] of the machine.|手冊的第一章概略介紹這台機器。|quorum;venue
+Let me start with a quick [overview] of the project.|我先快速概述一下這個專案。|quorum;objection
+This chart gives an [overview] of our sales in Asia.|這張圖概略呈現我們在亞洲的業績。|objection;quorum
+I only need a general [overview], not every detail.|我只需要整體的概要，不需要每個細節。|majority;objection
+The first chapter of the manual gives an [overview] of the machine.|手冊的第一章概略介紹這台機器。|venue;objection
 Can you send me a one-page [overview] of the new process?|你可以寄給我一頁新製程的概要嗎？|quorum;venue
-After a short [overview], we'll look at the details of each part.|簡短概述之後，我們再看每個零件的細節。|quorum;venue
+After a short [overview], we'll look at the details of each part.|簡短概述之後，我們再看每個零件的細節。|quorum;majority
 
 @background|n.|背景（資訊）；經歷|2
-Let me give you some [background] on this customer before the meeting.|開會前我先跟你說一下這個客戶的背景。|quorum;handout
-She has a [background] in electrical engineering, so she understands the control system.|她有電機工程的背景，所以她懂控制系統。|quorum;handout
-For [background], this problem started after we changed the seal supplier.|先說明一下背景：這個問題是我們換了油封供應商之後開始的。|quorum;venue
-The new manager doesn't know the [background] of the project yet.|新經理還不清楚這個專案的來龍去脈。|quorum;venue
-I need more [background] information before I can make a decision.|我需要更多背景資料才能做決定。|quorum;venue
-People with different [backgrounds] bring different ideas to the team.|背景不同的人為團隊帶來不同的想法。|quorum;venue
+Let me give you some [background] on this customer before the meeting.|開會前我先跟你說一下這個客戶的背景。|attendee;majority
+She has a [background] in electrical engineering, so she understands the control system.|她有電機工程的背景，所以她懂控制系統。|attendee;objective
+For [background], this problem started after we changed the seal supplier.|先說明一下背景：這個問題是我們換了油封供應商之後開始的。|attendee;venue
+The new manager doesn't know the [background] of the project yet.|新經理還不清楚這個專案的來龍去脈。|majority;venue
+I need more [background] information before I can make a decision.|我需要更多背景資料才能做決定。|majority;objection
+People with different [backgrounds] bring different ideas to the team.|背景不同的人為團隊帶來不同的想法。|KPI;venue
 
 @discuss|v.|討論|1
-We need to [discuss] the delivery schedule with the customer.|我們需要和客戶討論交貨時程。|attend;adjourn
-We're out of time, so let's [discuss] this problem in tomorrow's meeting.|時間不夠了，這個問題我們明天開會再討論吧。|attend;adjourn
-I'd like to [discuss] the price before we sign the contract.|簽約之前，我想先談一下價格。|attend;adjourn
-The team [discussed] three possible solutions but chose none.|團隊討論了三種可能的解決方法，但一個都沒選。|attend;adjourn
-We [discussed] the issue for an hour without reaching a decision.|我們討論這個問題一個小時，還是沒有結論。|attend;adjourn
-Is there anything else you want to [discuss] today?|今天還有其他事情你想討論嗎？|attend;adjourn
-This topic was already [discussed] last week, so let's not repeat it.|這個主題上週已經討論過了，我們就別再重複了。|attend;adjourn
-Please don't [discuss] the new product with people outside the company.|新產品的事請不要跟公司以外的人討論。|attend;adjourn
+We need to [discuss] the delivery schedule with the customer.|我們需要和客戶討論交貨時程。|object;participate
+We're out of time, so let's [discuss] this problem in tomorrow's meeting.|時間不夠了，這個問題我們明天開會再討論吧。|participate;hesitate
+I'd like to [discuss] the price before we sign the contract.|簽約之前，我想先談一下價格。|reply;object
+The team [discussed] three possible solutions but chose none.|團隊討論了三種可能的解決方法，但一個都沒選。|apologize;participate
+We [discussed] the issue for an hour without reaching a decision.|我們討論這個問題一個小時，還是沒有結論。|object;respond
+Is there anything else you want to [discuss] today?|今天還有其他事情你想討論嗎？|attend;participate
+This topic was already [discussed] last week, so let's not repeat it.|這個主題上週已經討論過了，我們就別再重複了。|attend;object
+Please don't [discuss] the new product with people outside the company.|新產品的事請不要跟公司以外的人討論。|participate;object
 
 @discussion|n.|討論|1
-After a long [discussion], we decided to use stainless steel.|經過長時間的討論，我們決定用不鏽鋼。|quorum;venue
-The [discussion] became very emotional, so the chair stopped it.|討論變得很情緒化，所以主席喊停了。|quorum;agenda
-The new layout of the assembly area is still under [discussion].|組裝區的新配置還在討論中。|quorum;venue
-I'd like to open the [discussion] to everyone.|我想開放大家一起討論。|quorum;venue
-We had a useful [discussion] with the supplier about lead times.|我們和供應商針對交期做了有用的討論。|quorum;venue
-This needs more [discussion] before we can decide.|這件事需要更多討論才能決定。|quorum;venue
+After a long [discussion], we decided to use stainless steel.|經過長時間的討論，我們決定用不鏽鋼。|majority;objection
+The [discussion] became very emotional, so the chair stopped it.|討論變得很情緒化，所以主席喊停了。|agenda;quorum
+The new layout of the assembly area is still under [discussion].|組裝區的新配置還在討論中。|attendee;majority
+I'd like to open the [discussion] to everyone.|我想開放大家一起討論。|objection;quorum
+We had a useful [discussion] with the supplier about lead times.|我們和供應商針對交期做了有用的討論。|attendee;objection
+This needs more [discussion] before we can decide.|這件事需要更多討論才能決定。|venue;quorum
 
 @topic|n.|主題；話題|1
-The main [topic] of today's meeting is cost reduction.|今天會議的主題是降低成本。|quorum;venue
-We've spent enough time on this, so let's move on to the next [topic].|這個花的時間夠多了，我們進入下一個主題吧。|quorum;venue
-That's an interesting [topic], but it's not on the agenda.|那是個有趣的話題，但不在議程上。|quorum;venue
-Please suggest [topics] for the next training session.|請提出下次訓練課程的主題建議。|quorum;venue
-We spent too long on the first [topic].|我們在第一個主題上花了太多時間。|quorum;venue
-Safety is always a sensitive [topic] in our factory.|在我們工廠，安全一直是敏感的話題。|quorum;venue
+The main [topic] of today's meeting is cost reduction.|今天會議的主題是降低成本。|attendee;majority
+We've spent enough time on this, so let's move on to the next [topic].|這個花的時間夠多了，我們進入下一個主題吧。|quorum;majority
+That's an interesting [topic], but it's not on the agenda.|那是個有趣的話題，但不在議程上。|attendee;calendar
+Please suggest [topics] for the next training session.|請提出下次訓練課程的主題建議。|quorum;majority
+We spent too long on the first [topic].|我們在第一個主題上花了太多時間。|quorum;majority
+Safety is always a sensitive [topic] in our factory.|在我們工廠，安全一直是敏感的話題。|attendee;projector
 
 @item|n.|項目；（議程上的）事項|1
-Let's go to the next [item] on the agenda.|我們進行議程上的下一項。|quorum;venue
-There are five [items] on the agenda to discuss today.|今天議程上有五個項目要討論。|quorum;venue
-The last [item] is the schedule for the trade show.|最後一項是展覽的時程。|quorum;venue
+Let's go to the next [item] on the agenda.|我們進行議程上的下一項。|quorum;majority
+There are five [items] on the agenda to discuss today.|今天議程上有五個項目要討論。|projector;venue
+The last [item] is the schedule for the trade show.|最後一項是展覽的時程。|calendar;majority
 We didn't have time for [item] four, so we'll do it next week.|我們沒時間談第四項，下週再談。|quorum;venue
-Each [item] on the list has an owner and a due date.|清單上的每一個項目都有負責人和期限。|quorum;venue
-I'd like to add one more [item] to the agenda.|我想在議程上再加一個項目。|quorum;venue
+Each [item] on the list has an owner and a due date.|清單上的每一個項目都有負責人和期限。|whiteboard;majority
+I'd like to add one more [item] to the agenda.|我想在議程上再加一個項目。|venue;projector
 
 @point|n.|論點；重點；意見|1
-That's a good [point]; I didn't think about the cost.|你說得很有道理，我沒想到成本。|quorum;venue
+That's a good [point]; I didn't think about the cost.|你說得很有道理，我沒想到成本。|quorum;projector
 I read it twice, but what's the main [point] of this report?|我讀了兩遍，但這份報告的重點到底是什麼？|quorum;venue
-I see your [point], but I still think the risk is too high.|我懂你的意思，但我還是覺得風險太高。|quorum;venue
-Could you get to the [point]? We only have five minutes.|可以直接講重點嗎？我們只剩五分鐘。|quorum;venue
-In the meeting, he made several good [points] about operator safety.|會議上，他針對操作員安全提出了幾個好論點。|quorum;venue
-I have two [points] to add to what Mr. Chen said.|關於陳先生說的，我有兩點要補充。|quorum;venue
-The [point] is that we can't deliver on time without more people.|重點是，沒有更多人手我們就無法準時交貨。|quorum;venue
-That's not the [point]; the real problem is the design.|那不是重點，真正的問題在設計。|quorum;venue
+I see your [point], but I still think the risk is too high.|我懂你的意思，但我還是覺得風險太高。|calendar;majority
+Could you get to the [point]? We only have five minutes.|可以直接講重點嗎？我們只剩五分鐘。|quorum;majority
+In the meeting, he made several good [points] about operator safety.|會議上，他針對操作員安全提出了幾個好論點。|attendance;venue
+I have two [points] to add to what Mr. Chen said.|關於陳先生說的，我有兩點要補充。|quorum;projector
+The [point] is that we can't deliver on time without more people.|重點是，沒有更多人手我們就無法準時交貨。|calendar;majority
+That's not the [point]; the real problem is the design.|那不是重點，真正的問題在設計。|handout;venue
 
 @raise|v.|提出（問題、議題）|2
-I'd like to [raise] a question about the test method.|我想針對測試方法提出一個問題。|attend;adjourn
-The customer [raised] concerns about the noise level.|客戶對噪音大小提出了疑慮。|attend;adjourn
-If you have any problems, please [raise] them at the meeting.|如果有任何問題，請在會議上提出。|attend;adjourn
-Several people [raised] the same issue during the review.|審查時好幾個人提出了同樣的問題。|attend;adjourn
-She [raised] an important point that nobody had considered.|她提出了一個大家都沒考慮到的重要論點。|attend;adjourn
-This issue was [raised] last month, but nothing has changed.|這個問題上個月就提出過了，但什麼都沒變。|attend;adjourn
-Please [raise] your hand if you have a question.|有問題請舉手。|attend;adjourn
-Don't be afraid to [raise] problems early, even small ones.|不要怕提早提出問題，就算是小問題也一樣。|attend;adjourn
+I'd like to [raise] a question about the test method.|我想針對測試方法提出一個問題。|object;hesitate
+The customer [raised] concerns about the noise level.|客戶對噪音大小提出了疑慮。|object;participate
+If you have any problems, please [raise] them at the meeting.|如果有任何問題，請在會議上提出。|object;reply
+Several people [raised] the same issue during the review.|審查時好幾個人提出了同樣的問題。|apologize;participate
+She [raised] an important point that nobody had considered.|她提出了一個大家都沒考慮到的重要論點。|participate;object
+This issue was [raised] last month, but nothing has changed.|這個問題上個月就提出過了，但什麼都沒變。|attend;object
+Please [raise] your hand if you have a question.|有問題請舉手。|object;participate
+Don't be afraid to [raise] problems early, even small ones.|不要怕提早提出問題，就算是小問題也一樣。|object;attend
 
 @bring up|v.|提出；提起（話題）|2|phv
-I didn't want to [bring up] the price again, but we had to.|我不想再提價格的事，但我們不得不提。|call off;run over
-He [brought up] the delivery problem at the end of the meeting.|他在會議最後提出了交貨問題。|call off;run over
-Please [bring up] any safety issues at the morning meeting.|有任何安全問題，請在早會上提出。|call off;run over
+I didn't want to [bring up] the price again, but we had to.|我不想再提價格的事，但我們不得不提。|call off;put off
+He [brought up] the delivery problem at the end of the meeting.|他在會議最後提出了交貨問題。|call off;put off
+Please [bring up] any safety issues at the morning meeting.|有任何安全問題，請在早會上提出。|call off;put off
 Who [brought up] the idea of using aluminum?|是誰提出用鋁的想法？|run over;move on
-I'll [bring up] your suggestion with the manager tomorrow.|明天我會跟經理提你的建議。|call off;run over
+I'll [bring up] your suggestion with the manager tomorrow.|明天我會跟經理提你的建議。|call off;put off
 It's not a good time to [bring up] the budget; he's very busy.|現在不是提預算的好時機，他很忙。|run over;move on
 
 @opinion|n.|意見；看法|1
-What's your honest [opinion] on the new design of the cover?|你對外蓋的新設計真正的看法是什麼？|quorum;venue
-In my [opinion], we should test it one more time.|依我看，我們應該再測一次。|quorum;venue
-Everyone has a different [opinion] about the color.|每個人對顏色的看法都不一樣。|quorum;venue
-I'd like to hear the [opinions] of the operators, too.|我也想聽聽操作員的意見。|quorum;venue
-My [opinion] is based on ten years of field experience.|我的看法是根據十年的現場經驗。|quorum;venue
-He keeps his [opinions] to himself in meetings.|他開會時都不表達自己的意見。|quorum;venue
+What's your honest [opinion] on the new design of the cover?|你對外蓋的新設計真正的看法是什麼？|calendar;majority
+In my [opinion], we should test it one more time.|依我看，我們應該再測一次。|quorum;calendar
+Everyone has a different [opinion] about the color.|每個人對顏色的看法都不一樣。|handout;venue
+I'd like to hear the [opinions] of the operators, too.|我也想聽聽操作員的意見。|quorum;projector
+My [opinion] is based on ten years of field experience.|我的看法是根據十年的現場經驗。|calendar;majority
+He keeps his [opinions] to himself in meetings.|他開會時都不表達自己的意見。|venue;quorum
 
 @view|n.|觀點；看法|2
-What's your [view] on outsourcing the machining to a supplier in Vietnam?|你對把加工外包給越南供應商有什麼看法？|quorum;venue
-Our customers have a different [view] of quality.|我們的客戶對品質有不同的看法。|quorum;venue
-In my [view], the problem is the seal, not the pump.|在我看來，問題在油封，不在泵浦。|quorum;venue
-The two departments have opposite [views] on this issue.|兩個部門對這件事的看法完全相反。|quorum;venue
-I share your [view] that the deadline is too tight.|我同意你的看法，期限太緊了。|quorum;venue
-Please let me know your [views] before Friday.|請在星期五前讓我知道你們的看法。|quorum;venue
+What's your [view] on outsourcing the machining to a supplier in Vietnam?|你對把加工外包給越南供應商有什麼看法？|quorum;calendar
+Our customers have a different [view] of quality.|我們的客戶對品質有不同的看法。|calendar;quorum
+In my [view], the problem is the seal, not the pump.|在我看來，問題在油封，不在泵浦。|calendar;handout
+The two departments have opposite [views] on this issue.|兩個部門對這件事的看法完全相反。|venue;quorum
+I share your [view] that the deadline is too tight.|我同意你的看法，期限太緊了。|calendar;handout
+Please let me know your [views] before Friday.|請在星期五前讓我知道你們的看法。|quorum;majority
 
 @perspective|n.|觀點；角度|3
-From a cost [perspective], the cheaper motor is better.|從成本的角度來看，便宜的馬達比較好。|quorum;venue
-Let's look at this problem from the customer's [perspective].|我們從客戶的角度來看這個問題。|quorum;venue
-The operators gave us a useful [perspective] on the design.|操作員對設計提供了有用的觀點。|quorum;venue
-From a safety [perspective], this guard is not enough.|從安全的觀點來看，這個護蓋是不夠的。|quorum;venue
-Talking to the service team gave me a new [perspective].|跟服務團隊聊過之後，我有了新的觀點。|quorum;venue
-Try to keep things in [perspective]; it's only a small delay.|看開一點，只是小小的延遲而已。|quorum;venue
+From a cost [perspective], the cheaper motor is better.|從成本的角度來看，便宜的馬達比較好。|attendee;majority
+Let's look at this problem from the customer's [perspective].|我們從客戶的角度來看這個問題。|attendee;majority
+The operators gave us a useful [perspective] on the design.|操作員對設計提供了有用的觀點。|attendee;calendar
+From a safety [perspective], this guard is not enough.|從安全的觀點來看，這個護蓋是不夠的。|majority;handout
+Talking to the service team gave me a new [perspective].|跟服務團隊聊過之後，我有了新的觀點。|attendee;majority
+Try to keep things in [perspective]; it's only a small delay.|看開一點，只是小小的延遲而已。|quorum;majority
 
 @in my opinion|phr.|依我看；我認為|1|idiom
-[In my opinion], the price is still too high.|我認為價格還是太高。|on the same page;any other business
-The plan is good, but [in my opinion] the schedule is too tight.|計畫不錯，但依我看時程太緊了。|on the same page;any other business
-[In my opinion], we should talk to the customer first.|我認為我們應該先跟客戶談。|on the same page;any other business
-This is the best design so far, [in my opinion].|依我看，這是目前最好的設計。|on the same page;any other business
-[In my opinion], the old supplier was more reliable.|我覺得以前的供應商比較可靠。|on the same page;any other business
-I could be wrong, but [in my opinion] this part is too thin.|我可能錯了，但我認為這個零件太薄了。|on the same page;any other business
+[In my opinion], the price is still too high.|我認為價格還是太高。|on the same page;pros and cons
+The plan is good, but [in my opinion] the schedule is too tight.|計畫不錯，但依我看時程太緊了。|in favor of;any other business
+[In my opinion], we should talk to the customer first.|我認為我們應該先跟客戶談。|on the same page;in favor of
+This is the best design so far, [in my opinion].|依我看，這是目前最好的設計。|pros and cons;any other business
+[In my opinion], the old supplier was more reliable.|我覺得以前的供應商比較可靠。|in favor of;on the same page
+I could be wrong, but [in my opinion] this part is too thin.|我可能錯了，但我認為這個零件太薄了。|pros and cons;on the same page
 
 @make sense|v.|有道理；說得通；合理|1|idiom
 Your idea [makes sense]; let's try it on the next batch.|你的想法有道理，我們在下一批試試看。|run over;call off
-Does that [make sense], or should I explain it again?|這樣懂嗎？還是要我再解釋一次？|run over;call off
-It doesn't [make sense] to buy a new machine for such a small order.|為了這麼小的訂單買新機器不合理。|run over;call off
-The data doesn't [make sense]; maybe the sensor is broken.|數據說不通，可能是感測器壞了。|run over;call off
-It [makes sense] to test the prototype before ordering 500 pieces.|訂 500 個之前先測試原型是合理的。|run over;call off
+Does that [make sense], or should I explain it again?|這樣清楚嗎？還是要我再解釋一次？|move on;run over
+It doesn't [make sense] to buy a new machine for such a small order.|為了這麼小的訂單買新機器不合理。|move on;call off
+The data doesn't [make sense]; maybe the sensor is broken.|數據說不通，可能是感測器壞了。|run over;move on
+It [makes sense] to test the prototype before ordering 500 pieces.|訂 500 個之前先測試原型是合理的。|call off;move on
 His explanation finally [made sense] when he drew a picture.|他畫了圖之後，他的解釋終於讓人聽懂了。|run over;call off
 
 @argue|v.|爭論；主張|2
-The two engineers [argued] about which material to use.|兩位工程師為了要用哪種材料而爭論。|attend;adjourn
-He [argued] that the old design was safer.|他主張舊設計比較安全。|attend;adjourn
-Let's not [argue] about small details; we have bigger problems to solve.|我們別為了小細節爭吵，還有更大的問題要解決。|attend;adjourn
-Sales [argued] for a lower price, but finance said no.|業務部主張降價，但財務部不同意。|attend;adjourn
-They [argued] for an hour and still didn't agree.|他們吵了一個小時，還是沒有共識。|attend;adjourn
-It's hard to [argue] with the test results.|測試結果擺在那裡，很難反駁。|attend;adjourn
+The two engineers [argued] about which material to use.|兩位工程師為了要用哪種材料而爭論。|object;attend
+He [argued] that the old design was safer.|他主張舊設計比較安全。|attend;participate
+Let's not [argue] about small details; we have bigger problems to solve.|我們別為了小細節爭吵，還有更大的問題要解決。|object;participate
+Sales [argued] for a lower price, but finance said no.|業務部主張降價，但財務部不同意。|object;attend
+They [argued] for an hour and still didn't agree.|他們吵了一個小時，還是沒有共識。|attend;participate
+It's hard to [argue] with the test results.|測試結果擺在那裡，很難反駁。|object;attend
 
 @argument|n.|爭論；論點|2
-There was a big [argument] about who should pay for the repair.|為了修理費該由誰付，發生了很大的爭執。|quorum;venue
-His [argument] is that a stronger motor will last longer.|他的論點是，大一點的馬達會比較耐用。|quorum;venue
-I don't want to get into an [argument] with the customer.|我不想跟客戶起爭執。|quorum;venue
-That's a strong [argument] for buying the new machine.|那是支持購買新機器的有力論點。|quorum;venue
-The [argument] ended when the manager made a decision.|經理做了決定之後，爭論就結束了。|quorum;venue
-Your [argument] would be stronger with some test data.|如果有一些測試數據，你的論點會更有說服力。|quorum;venue
+There was a big [argument] about who should pay for the repair.|為了修理費該由誰付，發生了很大的爭執。|majority;quorum
+His [argument] is that a stronger motor will last longer.|他的論點是，大一點的馬達會比較耐用。|majority;calendar
+I don't want to get into an [argument] with the customer.|我不想跟客戶起爭執。|agenda;quorum
+That's a strong [argument] for buying the new machine.|那是支持購買新機器的有力論點。|venue;quorum
+The [argument] ended when the manager made a decision.|經理做了決定之後，爭論就結束了。|calendar;majority
+Your [argument] would be stronger with some test data.|如果有一些測試數據，你的論點會更有說服力。|venue;calendar
 
 @debate|n./v.|辯論；討論；爭論|2
-There was a long [debate] about whether to move production to Vietnam.|關於是否把生產移到越南，討論了很久。|quorum;venue
-We [debated] the pros and cons of each supplier.|我們討論了每家供應商的優缺點。|attend;adjourn
-The choice of color is still under [debate].|顏色的選擇還在討論中。|quorum;venue
-The managers are [debating] whether to hire more engineers.|主管們正在討論是否要多雇工程師。|attend;adjourn
+There was a long [debate] about whether to move production to Vietnam.|關於是否把生產移到越南，討論了很久。|majority;quorum
+We [debated] the pros and cons of each supplier.|我們討論了每家供應商的優缺點。|object;attend
+The choice of color is still under [debate].|顏色的選擇還在討論中。|quorum;majority
+The managers are [debating] whether to hire more engineers.|主管們正在討論是否要多雇工程師。|object;attend
 After some [debate], the team agreed on the second option.|經過一番爭論，團隊同意了第二個方案。|quorum;venue
-There's no need to [debate] this again; the decision is made.|沒必要再爭論這件事了，已經決定了。|attend;adjourn
+There's no need to [debate] this again; the decision is made.|沒必要再爭論這件事了，已經決定了。|object;participate
 
 @agree|v.|同意；意見一致|1
 I [agree] with you; the price is too high.|我同意你的看法，價格太高了。|object;oppose
@@ -532,52 +532,52 @@ They [disagreed] about the cause of the leak.|他們對漏油的原因看法不�
 It's fine to [disagree], but please explain why.|不同意沒關係，但請說明原因。|support;attend
 
 @object|v.|反對|3
-Does anyone [object] to moving the meeting to Thursday?|有人反對把會議改到星期四嗎？|invite;punctual
-The union [objected] to the new working hours.|工會反對新的工時。|invite;punctual
-I [object] to this plan because it ignores safety.|我反對這個計畫，因為它忽視了安全。|invite;punctual
+Does anyone [object] to moving the meeting to Thursday?|有人反對把會議改到星期四嗎？|disagree;invite
+The union [objected] to the new working hours.|工會反對新的工時。|disagree;punctual
+I [object] to this plan because it ignores safety.|我反對這個計畫，因為它忽視了安全。|disagree;invite
 If nobody [objects], we'll use the new supplier from next month.|如果沒人反對，我們下個月開始用新供應商。|invite;punctual
-The customer [objected] to paying for the extra tests.|客戶反對支付額外的測試費用。|invite;punctual
+The customer [objected] to paying for the extra tests.|客戶反對支付額外的測試費用。|disagree;invite
 Several engineers [objected], but the manager approved it anyway.|有幾位工程師反對，但經理還是核准了。|invite;punctual
 
 @objection|n.|反對（意見）；異議|3
-Before we vote, are there any [objections] to the proposal?|表決之前，對這個提案有任何異議嗎？|quorum;venue
-His main [objection] to the new machine was the high cost.|他反對新機器的主要理由是成本太高。|quorum;venue
-If there are no [objections], let's move on.|如果沒有異議，我們就繼續。|quorum;venue
-The plan went ahead despite strong [objections] from the factory.|儘管工廠強烈反對，計畫還是照樣進行。|quorum;venue
-I have no [objection] to working on Saturday.|我不反對星期六上班。|quorum;venue
-If you disagree, please put your [objections] in writing by Friday.|如果你不同意，請在星期五前把反對意見寫成書面。|quorum;venue
+Before we vote, are there any [objections] to the proposal?|表決之前，對這個提案有任何異議嗎？|majority;quorum
+His main [objection] to the new machine was the high cost.|他反對新機器的主要理由是成本太高。|venue;majority
+If there are no [objections], let's move on.|如果沒有異議，我們就繼續。|venue;majority
+The plan went ahead despite strong [objections] from the factory.|儘管工廠強烈反對，計畫還是照樣進行。|venue;calendar
+I have no [objection] to working on Saturday.|我不反對星期六上班。|quorum;majority
+If you disagree, please put your [objections] in writing by Friday.|如果你不同意，請在星期五前把反對意見寫成書面。|quorum;calendar
 
 @oppose|v.|反對|2
-The purchasing manager [opposed] the plan to change suppliers.|採購經理反對更換供應商的計畫。|attend;agree
-Many workers [oppose] the new shift system because it starts too early.|很多員工反對新的輪班制度，因為開始的時間太早。|attend;agree
-I don't [oppose] the idea, but we need more data.|我不反對這個想法，但我們需要更多數據。|attend;invite
-Why do you [oppose] using plastic for this part?|你為什麼反對這個零件用塑膠？|attend;invite
-Two of the five members [opposed] the proposal.|五位成員中有兩位反對這個提案。|attend;invite
-The finance team strongly [opposes] buying another machine this year.|財務團隊強烈反對今年再買一台機器。|attend;invite
+The purchasing manager [opposed] the plan to change suppliers.|採購經理反對更換供應商的計畫。|object;respond
+Many workers [oppose] the new shift system because it starts too early.|很多員工反對新的輪班制度，因為開始的時間太早。|object;participate
+I don't [oppose] the idea, but we need more data.|我不反對這個想法，但我們需要更多數據。|object;invite
+Why do you [oppose] using plastic for this part?|你為什麼反對這個零件用塑膠？|object;attend
+Two of the five members [opposed] the proposal.|五位成員中有兩位反對這個提案。|object;invite
+The finance team strongly [opposes] buying another machine this year.|財務團隊強烈反對今年再買一台機器。|participate;invite
 
 @in favor of|phr.|贊成；支持|2|idiom
-Who is [in favor of] the first option?|誰贊成第一個方案？|on the same page;any other business
+Who is [in favor of] the first option?|誰贊成第一個方案？|on the same page;pros and cons
 Most of the team is [in favor of] moving the meeting online.|團隊大部分人贊成改成線上開會。|on the same page;any other business
-I'm [in favor of] testing it again before we decide.|我贊成先再測一次再決定。|on the same page;any other business
+I'm [in favor of] testing it again before we decide.|我贊成先再測一次再決定。|pros and cons;any other business
 Seven people voted [in favor of] the plan, and two voted against it.|七個人投票贊成這個計畫，兩個人反對。|on the same page;any other business
-Nobody was [in favor of] raising the price this year.|沒有人贊成今年漲價。|on the same page;any other business
+Nobody was [in favor of] raising the price this year.|沒有人贊成今年漲價。|pros and cons;on the same page
 The manager decided [in favor of] the cheaper supplier.|經理決定採用比較便宜的供應商。|on the same page;any other business
 
 @vote|v./n.|投票；表決|1
-We can't agree, so let's [vote] on the two designs.|我們談不攏，那就對兩個設計進行表決吧。|attend;adjourn
-The [vote] was five to three for the new layout.|表決結果是五比三，通過新配置。|quorum;venue
-In the committee, everyone has one [vote], including the chair.|在委員會裡，每個人都有一票，主席也一樣。|quorum;venue
-We [voted] to move the trade show budget to marketing.|我們投票決定把展覽預算移給行銷。|attend;adjourn
-The [vote] will take place at the end of the meeting.|表決會在會議最後進行。|quorum;venue
-I'll [vote] for the second option because it's cheaper.|我會投第二個方案，因為它比較便宜。|attend;adjourn
+We can't agree, so let's [vote] on the two designs.|我們談不攏，那就對兩個設計進行表決吧。|object;attend
+The [vote] was five to three for the new layout.|表決結果是五比三，通過新配置。|quorum;agenda
+In the committee, everyone has one [vote], including the chair.|在委員會裡，每個人都有一票，主席也一樣。|quorum;majority
+We [voted] to move the trade show budget to marketing.|我們投票決定把展覽預算移給行銷。|attend;participate
+The [vote] will take place at the end of the meeting.|表決會在會議最後進行。|quorum;majority
+I'll [vote] for the second option because it's cheaper.|我會投第二個方案，因為它比較便宜。|object;attend
 
 @majority|n.|多數；大部分|2
-The [majority] of our customers are in Asia.|我們大多數的客戶在亞洲。|quorum;venue
-A [majority] of the team voted for the new schedule.|團隊多數人投票支持新時程。|quorum;venue
-The proposal was approved by a large [majority].|這項提案以壓倒性多數通過。|quorum;venue
-The [majority] of the defects come from one machine.|大部分的不良品來自同一台機器。|quorum;venue
-We need a two-thirds [majority] to change the rules.|修改規定需要三分之二的多數。|quorum;venue
-The [majority] wanted to finish early, so we skipped the last item.|大多數人想早點結束，所以我們跳過最後一項。|quorum;venue
+The [majority] of our customers are in Asia.|我們大多數的客戶在亞洲。|quorum;consensus
+A [majority] of the team voted for the new schedule.|團隊多數人投票支持新時程。|consensus;venue
+The proposal was approved by a large [majority].|這項提案以壓倒性多數通過。|venue;agenda
+The [majority] of the defects come from one machine.|大部分的不良品來自同一台機器。|consensus;quorum
+We need a two-thirds [majority] to change the rules.|修改規定需要三分之二的多數。|consensus;venue
+The [majority] wanted to finish early, so we skipped the last item.|大多數人想早點結束，所以我們跳過最後一項。|quorum;agenda
 
 @unanimous|adj.|一致的；全體同意的|3
 The decision was [unanimous]: all nine members voted yes.|這是全體一致的決定，九位成員全都投贊成票。|punctual;absent
@@ -588,69 +588,69 @@ It's rare to get [unanimous] support for a big change.|大的變革很少能得�
 The customers were [unanimous] in their praise of the new model.|客戶們一致稱讚新機型。|punctual;absent
 
 @consensus|n.|共識|3
-We need to reach a [consensus] before we talk to the customer.|跟客戶談之前，我們需要先達成共識。|quorum;venue
+We need to reach a [consensus] before we talk to the customer.|跟客戶談之前，我們需要先達成共識。|objection;agenda
 There is no [consensus] yet on the new design.|對新設計還沒有共識。|quorum;venue
-After two hours, the team finally reached a [consensus].|兩個小時後，團隊終於達成共識。|quorum;venue
-The general [consensus] is that the old machine should be replaced.|大家普遍的共識是舊機器應該汰換。|quorum;venue
-It's difficult to build [consensus] in such a large group.|在這麼大的團體裡很難凝聚共識。|quorum;venue
-Without a [consensus], the manager will make the final decision.|沒有共識的話，就由經理做最後決定。|quorum;venue
+After two hours, the team finally reached a [consensus].|兩個小時後，團隊終於達成共識。|objection;agenda
+The general [consensus] is that the old machine should be replaced.|大家普遍的共識是舊機器應該汰換。|agenda;quorum
+It's difficult to build [consensus] in such a large group.|在這麼大的團體裡很難凝聚共識。|objection;agenda
+Without a [consensus], the manager will make the final decision.|沒有共識的話，就由經理做最後決定。|agenda;venue
 The [consensus] at the meeting was to delay the launch.|會議上的共識是延後上市。|quorum;venue
-We should look for [consensus] instead of just voting.|我們應該尋求共識，而不只是投票。|quorum;venue
+We should look for [consensus] instead of just voting.|我們應該尋求共識，而不只是投票。|quorum;agenda
 
 @persuade|v.|說服|2
-I [persuaded] the customer to try our new seal.|我說服了客戶試用我們的新油封。|attend;oppose
-It took a long time to [persuade] the manager to buy the software.|花了很久才說服經理買這套軟體。|attend;oppose
-Can you [persuade] the supplier to deliver earlier?|你可以說服供應商提早交貨嗎？|attend;oppose
-He tried to [persuade] us, but the data didn't support his idea.|他想說服我們，但數據不支持他的想法。|attend;adjourn
-The test results [persuaded] the team to change the design.|測試結果說服了團隊修改設計。|attend;oppose
-We need more evidence to [persuade] the board.|我們需要更多證據來說服董事會。|attend;adjourn
+I [persuaded] the customer to try our new seal.|我說服了客戶試用我們的新油封。|hesitate;oppose
+It took a long time to [persuade] the manager to buy the software.|花了很久才說服經理買這套軟體。|oppose;object
+Can you [persuade] the supplier to deliver earlier?|你可以說服供應商提早交貨嗎？|reply;object
+He tried to [persuade] us, but the data didn't support his idea.|他想說服我們，但數據不支持他的想法。|attend;object
+The test results [persuaded] the team to change the design.|測試結果說服了團隊修改設計。|oppose;apologize
+We need more evidence to [persuade] the board.|我們需要更多證據來說服董事會。|object;respond
 
 @convince|v.|說服；使相信|2
 I'm not [convinced] that this design is strong enough.|我不相信這個設計夠堅固。|attend;punctual
-How can we [convince] the customer that our quality has improved?|我們要怎麼讓客戶相信我們的品質改善了？|attend;adjourn
-The demo [convinced] them to place an order.|那場展示說服了他們下單。|attend;adjourn
-She [convinced] me to present the results myself.|她說服我自己報告結果。|attend;adjourn
-It's hard to [convince] people to change old habits.|要說服人改變舊習慣很難。|attend;adjourn
-I was [convinced] the problem was the pump, but I was wrong.|我原本確信問題出在泵浦，但我錯了。|attend;punctual
+How can we [convince] the customer that our quality has improved?|我們要怎麼讓客戶相信我們的品質改善了？|object;hesitate
+The demo [convinced] them to place an order.|那場展示說服了他們下單。|reply;object
+She [convinced] me to present the results myself.|她說服我自己報告結果。|oppose;attend
+It's hard to [convince] people to change old habits.|要說服人改變舊習慣很難。|object;attend
+I was [convinced] the problem was the pump, but I was wrong.|我原本確信問題出在泵浦，但我錯了。|punctual;object
 
 @point out|v.|指出|2|phv
 She [pointed out] a mistake in the drawing.|她指出了圖面上的一個錯誤。|call off;run over
-I'd like to [point out] that the deadline is next Friday.|我想提醒一下，期限是下週五。|call off;run over
+I'd like to [point out] that the deadline is next Friday.|我想提醒一下，期限是下週五。|put off;call off
 Thank you for [pointing out] the problem before production started.|謝謝你在量產前指出這個問題。|call off;run over
-The customer [pointed out] that our price was higher than last year.|客戶指出我們的價格比去年高。|call off;run over
-As Mr. Lin [pointed out], we need a stronger bracket here.|就像林先生指出的，這裡需要更堅固的支架。|call off;run over
-Can you [point out] where the leak is on this photo?|你可以在這張照片上指出漏油的位置嗎？|call off;run over
+The customer [pointed out] that our price was higher than last year.|客戶指出我們的價格比去年高。|put off;run over
+As Mr. Lin [pointed out], we need a stronger bracket here.|就像林先生指出的，這裡需要更堅固的支架。|call off;move on
+Can you [point out] where the leak is on this photo?|你可以在這張照片上指出漏油的位置嗎？|put off;call off
 
 @emphasize|v.|強調|2
-I want to [emphasize] that safety comes first.|我想強調安全第一。|attend;adjourn
-The manager [emphasized] the importance of on-time delivery.|經理強調準時交貨的重要性。|attend;adjourn
-In the presentation, [emphasize] the cost savings, not the technology.|簡報時要強調省下的成本，而不是技術。|attend;adjourn
-She [emphasized] that the test data was only from one sample.|她強調測試數據只來自一個樣品。|attend;adjourn
-The customer [emphasized] that the machine must run quietly.|客戶強調機器運轉一定要安靜。|attend;adjourn
-I can't [emphasize] this enough: check the pressure before you start.|這點我再怎麼強調都不為過：開始前一定要檢查壓力。|attend;adjourn
+I want to [emphasize] that safety comes first.|我想強調安全第一。|attend;participate
+The manager [emphasized] the importance of on-time delivery.|經理強調準時交貨的重要性。|object;apologize
+In the presentation, [emphasize] the cost savings, not the technology.|簡報時要強調省下的成本，而不是技術。|respond;participate
+She [emphasized] that the test data was only from one sample.|她強調測試數據只來自一個樣品。|attend;participate
+The customer [emphasized] that the machine must run quietly.|客戶強調機器運轉一定要安靜。|invite;attend
+I can't [emphasize] this enough: check the pressure before you start.|這點我再怎麼強調都不為過：開始前一定要檢查壓力。|object;hesitate
 
 @explain|v.|解釋；說明|1
-Could you [explain] how the new valve works?|你可以說明一下新閥怎麼運作嗎？|attend;adjourn
-Let me [explain] why the delivery is late.|讓我解釋一下交貨為什麼延遲。|attend;adjourn
-He [explained] the problem with a simple drawing.|他用一張簡單的圖說明了問題。|attend;adjourn
-Please [explain] the changes to the operators before Monday.|請在星期一前把變更說明給操作員聽。|attend;adjourn
-I don't understand; can you [explain] it again more slowly?|我聽不懂，你可以再慢慢解釋一次嗎？|attend;adjourn
-The manual doesn't [explain] how to reset the alarm.|手冊沒有說明怎麼重設警報。|attend;adjourn
+Could you [explain] how the new valve works?|你可以說明一下新閥怎麼運作嗎？|object;attend
+Let me [explain] why the delivery is late.|讓我解釋一下交貨為什麼延遲。|participate;attend
+He [explained] the problem with a simple drawing.|他用一張簡單的圖說明了問題。|reply;object
+Please [explain] the changes to the operators before Monday.|請在星期一前把變更說明給操作員聽。|object;invite
+I don't understand; can you [explain] it again more slowly?|我聽不懂，你可以再慢慢解釋一次嗎？|attend;invite
+The manual doesn't [explain] how to reset the alarm.|手冊沒有說明怎麼重設警報。|participate;object
 
 @express|v.|表達|2
-Everyone should feel free to [express] their opinions.|每個人都應該可以自由表達意見。|attend;adjourn
-The customer [expressed] concern about the long lead time.|客戶對交期太長表示擔憂。|attend;adjourn
-It's hard to [express] complex ideas in a second language.|用第二語言表達複雜的想法很難。|attend;adjourn
-I'd like to [express] my thanks to the whole team.|我想向整個團隊表達謝意。|attend;adjourn
-He [expressed] his doubts about the new schedule.|他對新時程表示懷疑。|attend;adjourn
-Please [express] the numbers as percentages in the report.|報告中的數字請用百分比表示。|attend;adjourn
+Everyone should feel free to [express] their opinions.|每個人都應該可以自由表達意見。|object;apologize
+The customer [expressed] concern about the long lead time.|客戶對交期太長表示擔憂。|attend;participate
+It's hard to [express] complex ideas in a second language.|用第二語言表達複雜的想法很難。|attend;object
+I'd like to [express] my thanks to the whole team.|我想向整個團隊表達謝意。|invite;object
+He [expressed] his doubts about the new schedule.|他對新時程表示懷疑。|respond;invite
+Please [express] the numbers as percentages in the report.|報告中的數字請用百分比表示。|participate;object
 
 @doubt|n./v.|懷疑；疑慮|2
-I have some [doubts] about the test results.|我對測試結果有些疑慮。|quorum;venue
-I [doubt] that we can finish by Friday.|我懷疑我們星期五前能完成。|attend;adjourn
-There is no [doubt] that the seal caused the leak.|毫無疑問，漏油是油封造成的。|quorum;venue
-If you have any [doubts], please ask before you start.|如果有任何疑問，請在開始前提出。|quorum;venue
-The customer [doubts] whether our machine can run 24 hours a day.|客戶懷疑我們的機器能不能一天運轉 24 小時。|attend;adjourn
+I have some [doubts] about the test results.|我對測試結果有些疑慮。|venue;calendar
+I [doubt] that we can finish by Friday.|我懷疑我們星期五前能完成。|attend;participate
+There is no [doubt] that the seal caused the leak.|毫無疑問，漏油是油封造成的。|quorum;majority
+If you have any [doubts], please ask before you start.|如果有任何疑問，請在開始前提出。|calendar;venue
+The customer [doubts] whether our machine can run 24 hours a day.|客戶懷疑我們的機器能不能一天運轉 24 小時。|attend;invite
 When in [doubt], always check the latest drawing first.|有疑問的時候，一定要先查最新的圖面。|quorum;venue
 
 @on the same page|phr.|有共識；想法一致|3|idiom
@@ -662,20 +662,20 @@ Are we [on the same page] about the next steps?|對接下來的步驟，我們�
 After the call, the two teams were finally [on the same page].|通完電話後，兩個團隊終於有了共識。|in favor of;in my opinion
 
 @off topic|adj.|離題的|2
-Sorry, this is a little [off topic], but has anyone seen my phone?|抱歉，這有點離題，有人看到我的手機嗎？|unanimous;punctual
+Sorry, this is a little [off topic], but has anyone seen my phone?|抱歉，這有點離題，有人看到我的手機嗎？|on schedule;unanimous
 The discussion went [off topic], so the chair brought us back to the agenda.|討論離題了，所以主席把我們拉回議程。|unanimous;punctual
-Let's not get [off topic]; we only have ten minutes.|我們別離題，只剩十分鐘。|unanimous;punctual
-His question was [off topic], so we discussed it after the meeting.|他的問題離題了，所以我們會後再討論。|unanimous;punctual
+Let's not get [off topic]; we only have ten minutes.|我們別離題，只剩十分鐘。|on schedule;punctual
+His question was [off topic], so we discussed it after the meeting.|他的問題離題了，所以我們會後再討論。|on schedule;unanimous
 Meetings run over when people keep going [off topic].|大家一直離題，會議就會超時。|unanimous;punctual
-I know this is [off topic], but the parking lot will be closed tomorrow.|我知道這有點離題，但停車場明天會關閉。|unanimous;punctual
+I know this is [off topic], but the parking lot will be closed tomorrow.|我知道這有點離題，但停車場明天會關閉。|on schedule;punctual
 
 @digress|v.|離題；扯遠|3
-Sorry, I [digressed]; let's go back to the cost issue.|抱歉，我扯遠了，我們回到成本問題。|adjourn;convene
+Sorry, I [digressed]; let's go back to the cost issue.|抱歉，我扯遠了，我們回到成本問題。|discuss;convene
 He often [digresses] and talks about his old company.|他常常離題，講起他以前的公司。|adjourn;convene
 Let me [digress] for a moment to explain the background.|容我岔開一下，說明一下背景。|convene;punctual
 Try not to [digress] during the presentation; the customer only has thirty minutes.|簡報時盡量不要離題，客戶只有三十分鐘。|adjourn;convene
 The speaker [digressed] so much that he ran out of time.|講者扯太遠，結果時間不夠。|adjourn;convene
-If I start to [digress], please stop me and bring me back.|如果我開始離題，請打斷我、把我拉回來。|adjourn;convene
+If I start to [digress], please stop me and bring me back.|如果我開始離題，請打斷我、把我拉回來。|convene;discuss
 
 @move on|v.|繼續進行（下一項）|2|phv
 OK, let's [move on] to the next item.|好，我們進行下一項。|call off;put off
@@ -695,124 +695,124 @@ Please [go over] your slides before the presentation.|簡報前請把你的投�
 
 @touch on|v.|稍微提到；簡單談到|3|phv
 In this meeting, I'll only [touch on] the budget briefly.|這次會議我只會簡單提一下預算。|call off;run over
-The report [touches on] safety but doesn't go into detail.|報告稍微提到安全，但沒有深入。|call off;run over
+The report [touches on] safety but doesn't go into detail.|報告稍微提到安全，但沒有深入。|move on;call off
 We [touched on] the warranty issue, but we need more time.|我們稍微談到了保固問題，但還需要更多時間。|call off;run over
 He only [touched on] the cost; most of the talk was about design.|他只稍微提到成本，大部分都在講設計。|call off;run over
 I'd like to [touch on] one more topic before we finish.|結束前我想再簡單談一個主題。|call off;run over
-The training [touched on] maintenance, but not in depth.|訓練有稍微談到保養，但不深入。|call off;run over
+The training [touched on] maintenance, but not in depth.|訓練有稍微談到保養，但不深入。|move on;put off
 
 @sum up|v.|總結；概括|2|phv
 To [sum up], we need two more weeks and one more engineer.|總結來說，我們還需要兩週和一位工程師。|call off;put off
 Can you [sum up] the main points of the meeting in an email?|你可以用一封 email 總結會議重點嗎？|call off;put off
 He [summed up] the problem in one sentence.|他用一句話概括了這個問題。|call off;put off
-Let me [sum up] what we've agreed so far.|我來總結一下目前我們同意的事項。|call off;put off
+Let me [sum up] what we've agreed so far.|我來總結一下目前我們同意的事項。|move on;call off
 At the end of the training, the teacher [summed up] the key rules.|訓練最後，老師總結了重要的規則。|call off;put off
 I'll [sum up] the test results for those who weren't here.|我幫沒到的人總結一下測試結果。|call off;put off
 
 @come up with|v.|想出；提出|2|phv
 We need to [come up with] a better solution by Friday.|我們星期五前要想出更好的解決方案。|call off;run over
-This is brilliant. Who [came up with] this idea?|這太厲害了，這個點子是誰想出來的？|call off;run over
-The team [came up with] three different designs.|團隊想出了三種不同的設計。|call off;run over
+This is brilliant. Who [came up with] this idea?|這太厲害了，這個點子是誰想出來的？|run over;move on
+The team [came up with] three different designs.|團隊想出了三種不同的設計。|run over;move on
 Can you [come up with] a cheaper way to make this part?|你能想出更便宜的方法來做這個零件嗎？|call off;run over
 I couldn't [come up with] a good name for the new product.|我想不出新產品的好名字。|call off;run over
-The supplier [came up with] a new packing method that saves space.|供應商想出了一種省空間的新包裝方式。|call off;run over
+The supplier [came up with] a new packing method that saves space.|供應商想出了一種省空間的新包裝方式。|run over;move on
 
 @suggestion|n.|建議|1
-Do you have any [suggestions] for improving the design?|你對改善設計有什麼建議嗎？|bottleneck;manpower
-Thank you for your [suggestion]; we'll try it next week.|謝謝你的建議，我們下週試試看。|manpower;quorum
-My [suggestion] is to test the part at a higher temperature.|我的建議是在更高的溫度下測試這個零件。|quorum;workload
-The operators made several useful [suggestions] about the height of the table.|操作員對工作台的高度提出了幾個有用的建議。|workload;bottleneck
-We put a [suggestion] box near the canteen.|我們在餐廳附近放了一個意見箱。|bottleneck;manpower
-Following the customer's [suggestion], we changed the color of the cover.|我們照客戶的建議，改了外蓋的顏色。|manpower;quorum
+Do you have any [suggestions] for improving the design?|你對改善設計有什麼建議嗎？|calendar;bottleneck
+Thank you for your [suggestion]; we'll try it next week.|謝謝你的建議，我們下週試試看。|bottleneck;projector
+My [suggestion] is to test the part at a higher temperature.|我的建議是在更高的溫度下測試這個零件。|projector;attendee
+The operators made several useful [suggestions] about the height of the table.|操作員對工作台的高度提出了幾個有用的建議。|attendee;calendar
+We put a [suggestion] box near the canteen.|我們在餐廳附近放了一個意見箱。|calendar;bottleneck
+Following the customer's [suggestion], we changed the color of the cover.|我們照客戶的建議，改了外蓋的顏色。|bottleneck;whiteboard
 
 @recommendation|n.|建議；推薦|2
-The report ends with three [recommendations] for reducing scrap.|報告最後提出三項減少報廢的建議。|bottleneck;attendance
-Based on the test results, our [recommendation] is to replace the pump.|根據測試結果，我們的建議是更換泵浦。|attendance;quorum
-We hired this supplier on the [recommendation] of a customer.|我們是經客戶推薦才用這家供應商的。|quorum;workload
-The manager accepted all of the auditor's [recommendations].|經理接受了稽核員所有的建議。|workload;bottleneck
-Can you write a [recommendation] for which model we should buy?|你可以寫一份建議，說明我們該買哪一款嗎？|bottleneck;attendance
-The consultant's [recommendation] was too expensive to follow.|顧問的建議太貴了，沒辦法照做。|attendance;quorum
+The report ends with three [recommendations] for reducing scrap.|報告最後提出三項減少報廢的建議。|projector;attendee
+Based on the test results, our [recommendation] is to replace the pump.|根據測試結果，我們的建議是更換泵浦。|attendee;calendar
+We hired this supplier on the [recommendation] of a customer.|我們是經客戶推薦才用這家供應商的。|calendar;whiteboard
+The manager accepted all of the auditor's [recommendations].|經理接受了稽核員所有的建議。|whiteboard;projector
+Can you write a [recommendation] for which model we should buy?|你可以寫一份建議，說明我們該買哪一款嗎？|projector;calendar
+The consultant's [recommendation] was too expensive to follow.|顧問的建議太貴了，沒辦法照做。|attendee;whiteboard
 
 @idea|n.|想法；點子|1
-That's a great [idea]; let's try it on one machine first.|這是個好點子，我們先在一台機器上試試看。|quorum;bottleneck
-Does anyone have an [idea] how to stop the vibration?|有人知道怎麼消除振動嗎？|bottleneck;attendance
-I have no [idea] why the machine stopped.|我完全不知道機器為什麼停了。|attendance;venue
-Write down every [idea], even the crazy ones.|把每個點子都寫下來，就算很瘋狂也一樣。|quorum;workload
-The [idea] for this fixture came from an operator.|這個治具的點子來自一位操作員。|quorum;bottleneck
-It's not a good [idea] to change the design so close to delivery.|離交貨這麼近才改設計不是好主意。|bottleneck;attendance
+That's a great [idea]; let's try it on one machine first.|這是個好點子，我們先在一台機器上試試看。|projector;calendar
+Does anyone have an [idea] how to stop the vibration?|有人知道怎麼消除振動嗎？|calendar;whiteboard
+I have no [idea] why the machine stopped.|我完全不知道機器為什麼停了。|whiteboard;quorum
+Write down every [idea], even the crazy ones.|把每個點子都寫下來，就算很瘋狂也一樣。|quorum;calendar
+The [idea] for this fixture came from an operator.|這個治具的點子來自一位操作員。|projector;quorum
+It's not a good [idea] to change the design so close to delivery.|離交貨這麼近才改設計不是好主意。|calendar;projector
 
 @propose|v.|提議；提出|2
 I [propose] that we meet every Monday instead of every day.|我提議我們改成每週一開會，而不是每天開。|attend;adjourn
 The engineers [proposed] a new layout for the assembly line.|工程師們提出了組裝線的新配置。|adjourn;digress
 What do you [propose] we do about the delay?|你提議我們怎麼處理延遲的問題？|digress;convene
-The supplier [proposed] a lower price if we order 1,000 pieces.|供應商提議，如果我們訂 1,000 個就降價。|convene;attend
+The supplier [proposed] a lower price if we order 1,000 pieces.|供應商提議，如果我們訂 1,000 個就降價。|convene;hesitate
 She [proposed] using a cheaper material for the cover.|她提議外蓋用比較便宜的材料。|attend;adjourn
 The changes you [proposed] were approved by the manager.|你提出的修改已經經理核准了。|adjourn;digress
 May I [propose] a short break before we continue?|我可以提議先休息一下再繼續嗎？|digress;convene
-We [proposed] three options, but the customer liked none of them.|我們提出了三個方案，但客戶一個都不喜歡。|convene;attend
+We [proposed] three options, but the customer liked none of them.|我們提出了三個方案，但客戶一個都不喜歡。|convene;reply
 
 @option|n.|選項；方案|1
-We have three [options]: repair, replace, or wait.|我們有三個選擇：修、換，或是等。|bottleneck;attendance
-The cheapest [option] is not always the best.|最便宜的方案不一定最好。|attendance;quorum
-Is there an [option] to pay in two installments?|有分兩期付款的選項嗎？|quorum;workload
-Let's look at the [options] before we decide.|我們決定之前先看看有哪些選擇。|workload;bottleneck
-Repairing the old machine is the safest [option], but it takes the longest.|修理舊機器是最保險的方案，但花的時間最長。|bottleneck;attendance
-We had no [option] but to stop the line.|我們別無選擇，只能停線。|attendance;quorum
+We have three [options]: repair, replace, or wait.|我們有三個選擇：修、換，或是等。|attendee;facilitator
+The cheapest [option] is not always the best.|最便宜的方案不一定最好。|facilitator;quorum
+Is there an [option] to pay in two installments?|有分兩期付款的選項嗎？|quorum;presenter
+Let's look at the [options] before we decide.|我們決定之前先看看有哪些選擇。|presenter;attendee
+Repairing the old machine is the safest [option], but it takes the longest.|修理舊機器是最保險的方案，但花的時間最長。|attendee;facilitator
+We had no [option] but to stop the line.|我們別無選擇，只能停線。|facilitator;quorum
 
 @solution|n.|解決方法；解決方案|1
-We need a quick [solution] before the customer visits.|客戶來訪前我們需要快速的解決方法。|bottleneck;attendance
-Adding a support bracket is a simple [solution].|加一個支撐架是簡單的解決方法。|attendance;quorum
-There is no easy [solution] to this noise problem.|這個噪音問題沒有簡單的解決辦法。|quorum;workload
-We offer our customers complete [solutions], not just machines.|我們提供客戶完整的解決方案，而不只是機器。|workload;bottleneck
-The [solution] was to change the seal material.|解決方法是更換油封材質。|bottleneck;attendance
-Have you found a [solution] for the delivery problem yet?|交貨問題你找到解決方法了嗎？|attendance;quorum
+We need a quick [solution] before the customer visits.|客戶來訪前我們需要快速的解決方法。|attendee;facilitator
+Adding a support bracket is a simple [solution].|加一個支撐架是簡單的解決方法。|facilitator;presenter
+There is no easy [solution] to this noise problem.|這個噪音問題沒有簡單的解決辦法。|presenter;quorum
+We offer our customers complete [solutions], not just machines.|我們提供客戶完整的解決方案，而不只是機器。|quorum;attendee
+The [solution] was to change the seal material.|解決方法是更換油封材質。|attendee;facilitator
+Have you found a [solution] for the delivery problem yet?|交貨問題你找到解決方法了嗎？|facilitator;presenter
 
 @approach|n.|方法；做法|2
-We need a different [approach] to this problem.|這個問題我們需要不同的做法。|bottleneck;attendance
-Her [approach] is to test small samples first.|她的做法是先測小樣品。|attendance;quorum
-This [approach] saved us two weeks of work.|這個方法幫我們省了兩週的工作。|quorum;workload
-This problem is complicated, so let's try a step-by-step [approach].|這個問題很複雜，我們用循序漸進的方式來做吧。|workload;bottleneck
-The two teams used very different [approaches] to solve the same problem.|兩個團隊用了非常不同的方法來解決同一個問題。|bottleneck;attendance
-I like his [approach], but it's too expensive for now.|我喜歡他的做法，但目前太貴了。|attendance;quorum
+We need a different [approach] to this problem.|這個問題我們需要不同的做法。|attendee;presenter
+Her [approach] is to test small samples first.|她的做法是先測小樣品。|presenter;quorum
+This [approach] saved us two weeks of work.|這個方法幫我們省了兩週的工作。|quorum;facilitator
+This problem is complicated, so let's try a step-by-step [approach].|這個問題很複雜，我們用循序漸進的方式來做吧。|facilitator;attendee
+The two teams used very different [approaches] to solve the same problem.|兩個團隊用了非常不同的方法來解決同一個問題。|attendee;presenter
+I like his [approach], but it's too expensive for now.|我喜歡他的做法，但目前太貴了。|quorum;whiteboard
 
 @strategy|n.|策略|2
-Our [strategy] is to focus on the Southeast Asian market.|我們的策略是專注在東南亞市場。|bottleneck;attendance
-We need a clear pricing [strategy] for the new model.|新機型需要明確的定價策略。|attendance;quorum
-The sales [strategy] will be presented at the next meeting.|銷售策略會在下次會議中報告。|quorum;workload
-Cutting prices is not a good long-term [strategy].|降價不是好的長期策略。|workload;bottleneck
-What's our [strategy] if the customer says no?|如果客戶拒絕，我們的對策是什麼？|bottleneck;attendance
-The company changed its [strategy] after losing two big customers.|失去兩個大客戶後，公司改變了策略。|attendance;quorum
+Our [strategy] is to focus on the Southeast Asian market.|我們的策略是專注在東南亞市場。|attendee;presenter
+We need a clear pricing [strategy] for the new model.|新機型需要明確的定價策略。|presenter;projector
+The sales [strategy] will be presented at the next meeting.|銷售策略會在下次會議中報告。|projector;quorum
+Cutting prices is not a good long-term [strategy].|降價不是好的長期策略。|quorum;attendee
+What's our [strategy] if the customer says no?|如果客戶拒絕，我們的對策是什麼？|attendee;projector
+The company changed its [strategy] after losing two big customers.|失去兩個大客戶後，公司改變了策略。|presenter;quorum
 
 @pros and cons|n.|優缺點；利弊|2
-Let's list the [pros and cons] of each supplier.|我們把每家供應商的優缺點列出來。|bottleneck;attendance
-There are [pros and cons] to both designs.|兩個設計各有優缺點。|attendance;quorum
-After weighing the [pros and cons], we chose aluminum.|權衡利弊後，我們選了鋁。|quorum;minutes
-What are the [pros and cons] of working from home?|在家工作有什麼優缺點？|minutes;bottleneck
-He explained the [pros and cons] clearly, so the decision was easy.|他把利弊說明得很清楚，所以很容易做決定。|bottleneck;attendance
-I made a table showing the [pros and cons] of each option.|我做了一張表，列出每個方案的優缺點。|attendance;quorum
+Let's list the [pros and cons] of each supplier.|我們把每家供應商的優缺點列出來。|presenter;projector
+There are [pros and cons] to both designs.|兩個設計各有優缺點。|projector;quorum
+After weighing the [pros and cons], we chose aluminum.|權衡利弊後，我們選了鋁。|quorum;whiteboard
+What are the [pros and cons] of working from home?|在家工作有什麼優缺點？|whiteboard;presenter
+He explained the [pros and cons] clearly, so the decision was easy.|他把利弊說明得很清楚，所以很容易做決定。|presenter;quorum
+I made a table showing the [pros and cons] of each option.|我做了一張表，列出每個方案的優缺點。|projector;quorum
 
 @advantage|n.|優點；優勢|1
-The main [advantage] of this design is its low cost.|這個設計的主要優點是成本低。|attendance;quorum
-One [advantage] of electric presses is that they are quiet.|電動壓床的一個優點是很安靜。|quorum;workload
-Our fast delivery gives us an [advantage] over competitors.|交貨快讓我們比競爭對手更有優勢。|workload;bottleneck
-We should take [advantage] of the lower steel price.|我們應該利用鋼價下跌的機會。|bottleneck;attendance
-What are the [advantages] of using servo motors here?|這裡用伺服馬達有什麼好處？|attendance;quorum
-The big [advantage] of this supplier is its location.|這家供應商最大的優勢是地點。|quorum;workload
+The main [advantage] of this design is its low cost.|這個設計的主要優點是成本低。|attendee;presenter
+One [advantage] of electric presses is that they are quiet.|電動壓床的一個優點是很安靜。|presenter;quorum
+Our fast delivery gives us an [advantage] over competitors.|交貨快讓我們比競爭對手更有優勢。|quorum;workload
+We should take [advantage] of the lower steel price.|我們應該利用鋼價下跌的機會。|workload;attendee
+What are the [advantages] of using servo motors here?|這裡用伺服馬達有什麼好處？|attendee;presenter
+The big [advantage] of this supplier is its location.|這家供應商最大的優勢是地點。|presenter;quorum
 
 @disadvantage|n.|缺點；不利之處|2
-The main [disadvantage] of this material is its weight.|這種材料的主要缺點是重量。|attendance;quorum
-One [disadvantage] of the cheaper pump is the noise.|比較便宜的泵浦有一個缺點是噪音。|quorum;venue
-Small companies are at a [disadvantage] when buying steel.|小公司在採購鋼材時比較吃虧。|venue;minutes
-What are the [disadvantages] of outsourcing this part?|這個零件外包有什麼缺點？|minutes;attendance
-The long lead time is a big [disadvantage].|交期太長是一大缺點。|attendance;quorum
-Every design has some [disadvantages], so we have to choose carefully.|每個設計都有一些缺點，所以我們必須謹慎選擇。|quorum;venue
+The main [disadvantage] of this material is its weight.|這種材料的主要缺點是重量。|attendee;presenter
+One [disadvantage] of the cheaper pump is the noise.|比較便宜的泵浦有一個缺點是噪音。|presenter;quorum
+Small companies are at a [disadvantage] when buying steel.|小公司在採購鋼材時比較吃虧。|quorum;venue
+What are the [disadvantages] of outsourcing this part?|這個零件外包有什麼缺點？|venue;attendee
+The long lead time is a big [disadvantage].|交期太長是一大缺點。|attendee;presenter
+Every design has some [disadvantages], so we have to choose carefully.|每個設計都有一些缺點，所以我們必須謹慎選擇。|presenter;quorum
 
 @consider|v.|考慮|1
 We should [consider] using a stronger bolt here.|我們應該考慮在這裡用更強的螺栓。|attend;adjourn
 Have you [considered] the cost of maintenance over ten years?|你有考慮過十年下來的保養成本嗎？|adjourn;digress
 The customer is still [considering] our offer and will reply next week.|客戶還在考慮我們的報價，下週會回覆。|digress;convene
 Please [consider] safety when you design the guard.|設計護蓋時請考慮安全。|convene;attend
-We [considered] three suppliers and chose the local one.|我們考慮了三家供應商，選了本地那家。|attend;adjourn
+We [considered] three suppliers and chose the local one.|我們考慮了三家供應商，選了本地那家。|apologize;adjourn
 I'll [consider] your suggestion and give you an answer tomorrow.|我會考慮你的建議，明天給你答覆。|adjourn;digress
 
 @take into account|v.|將…納入考慮；考慮到|2|idiom
@@ -827,7 +827,7 @@ When we choose a supplier, we [take into account] quality, price, and delivery.|
 Let's [revisit] this issue next month when we have more data.|等下個月有更多數據時，我們再來檢討這個問題。|adjourn;digress
 We may need to [revisit] the design if the test fails.|如果測試失敗，我們可能要重新檢討設計。|digress;convene
 The budget will be [revisited] in the second quarter.|預算會在第二季重新檢討。|convene;attend
-I'd like to [revisit] the decision we made last week.|我想重新討論一下我們上週做的決定。|attend;adjourn
+I'd like to [revisit] the decision we made last week.|我想重新討論一下我們上週做的決定。|respond;adjourn
 The customer asked us to [revisit] our price.|客戶要求我們重新考慮價格。|adjourn;digress
 We [revisited] the old drawings and found the original dimensions.|我們重新翻看舊圖面，找到了原始尺寸。|digress;convene
 
@@ -840,87 +840,87 @@ The customer hasn't [decided] whether to buy one machine or two.|客戶還沒決
 Let's [decide] the next meeting date before we leave.|離開前我們先決定下次開會的日期。|adjourn;digress
 
 @decision|n.|決定|1
-The customer is waiting, so we need to make a [decision] today.|客戶在等，所以我們今天需要做出決定。|attendance;quorum
-The final [decision] will be made by the general manager.|最後的決定由總經理做。|quorum;venue
-It was a difficult [decision], but we had to close the old line.|這是個困難的決定，但我們不得不關掉舊產線。|venue;handout
-The [decision] to change suppliers saved us a lot of money.|更換供應商的決定幫我們省了很多錢。|handout;attendance
-Please don't make any [decisions] until you talk to me.|跟我談過之前，請不要做任何決定。|attendance;quorum
-I don't agree with the [decision], but I will follow it.|我不同意這個決定，但我會照做。|quorum;venue
-The customer will tell us their [decision] next week.|客戶下週會告訴我們他們的決定。|handout;quorum
-The [decision] was postponed because the data was not ready.|因為數據還沒好，決定延後了。|handout;attendance
+The customer is waiting, so we need to make a [decision] today.|客戶在等，所以我們今天需要做出決定。|projector;attendee
+The final [decision] will be made by the general manager.|最後的決定由總經理做。|attendee;quorum
+It was a difficult [decision], but we had to close the old line.|這是個困難的決定，但我們不得不關掉舊產線。|quorum;whiteboard
+The [decision] to change suppliers saved us a lot of money.|更換供應商的決定幫我們省了很多錢。|whiteboard;projector
+Please don't make any [decisions] until you talk to me.|跟我談過之前，請不要做任何決定。|projector;attendee
+I don't agree with the [decision], but I will follow it.|我不同意這個決定，但我會照做。|attendee;quorum
+The customer will tell us their [decision] next week.|客戶下週會告訴我們他們的決定。|quorum;whiteboard
+The [decision] was postponed because the data was not ready.|因為數據還沒好，決定延後了。|whiteboard;projector
 
 @resolution|n.|決議；（問題的）解決|3
-The board passed a [resolution] to build a new factory.|董事會通過了興建新廠的決議。|attendance;quorum
-The [resolution] was approved by a large majority.|這項決議以多數通過。|quorum;venue
-We are still waiting for a [resolution] to the quality problem.|我們還在等品質問題的解決。|venue;workload
-The meeting ended without any [resolution], so we will meet again.|會議沒有做出任何決議就結束了，所以我們會再開一次。|venue;handout
-Quick [resolution] of customer complaints is our top priority.|快速解決客訴是我們的首要任務。|attendance;quorum
-The [resolution] of the dispute took three months.|這場糾紛花了三個月才解決。|quorum;venue
+The board passed a [resolution] to build a new factory.|董事會通過了興建新廠的決議。|attendee;projector
+The [resolution] was approved by a large majority.|這項決議以多數通過。|projector;whiteboard
+We are still waiting for a [resolution] to the quality problem.|我們還在等品質問題的解決。|whiteboard;presenter
+The meeting ended without any [resolution], so we will meet again.|會議沒有做出任何決議就結束了，所以我們會再開一次。|projector;whiteboard
+Quick [resolution] of customer complaints is our top priority.|快速解決客訴是我們的首要任務。|attendee;projector
+The [resolution] of the dispute took three months.|這場糾紛花了三個月才解決。|projector;presenter
 
 @finalize|v.|定案；完成最後確認|2
-We need to [finalize] the design by the end of the month.|我們必須在月底前把設計定案。|attend;digress
+We need to [finalize] the design by the end of the month.|我們必須在月底前把設計定案。|hesitate;digress
 The contract has not been [finalized] yet, so please don't start work.|合約還沒定案，所以請先不要開工。|digress;adjourn
 Before we go home, let's [finalize] the agenda for tomorrow's meeting.|回家前，我們把明天會議的議程確定下來吧。|adjourn;convene
 Once the drawings are [finalized], we'll send them to the supplier.|圖面一定案，我們就寄給供應商。|convene;attend
-The customer wants to [finalize] the order before the price goes up.|客戶想在漲價前把訂單確定。|attend;digress
+The customer wants to [finalize] the order before the price goes up.|客戶想在漲價前把訂單確定。|reply;digress
 I'll send you the [finalized] schedule this afternoon.|我今天下午會寄最終版時程給你。|digress;adjourn
 
 @conclusion|n.|結論|2
-After looking at the numbers, what's your [conclusion] from the test data?|看過這些數字後，你從測試數據得到什麼結論？|attendance;quorum
-We came to the [conclusion] that the bearing was too small.|我們得出的結論是軸承太小了。|quorum;venue
-In [conclusion], the new design is stronger and cheaper.|總之，新設計更堅固也更便宜。|venue;workload
-Don't jump to [conclusions]; we need more tests.|別急著下結論，我們需要更多測試。|workload;attendance
-We talked for two hours, but the meeting ended without a clear [conclusion].|我們談了兩個小時，但會議結束時沒有明確的結論。|attendance;quorum
-The [conclusion] of the report is on the last page.|報告的結論在最後一頁。|quorum;venue
+After looking at the numbers, what's your [conclusion] from the test data?|看過這些數字後，你從測試數據得到什麼結論？|attendee;projector
+We came to the [conclusion] that the bearing was too small.|我們得出的結論是軸承太小了。|projector;whiteboard
+In [conclusion], the new design is stronger and cheaper.|總之，新設計更堅固也更便宜。|whiteboard;presenter
+Don't jump to [conclusions]; we need more tests.|別急著下結論，我們需要更多測試。|presenter;attendee
+We talked for two hours, but the meeting ended without a clear [conclusion].|我們談了兩個小時，但會議結束時沒有明確的結論。|attendee;projector
+The [conclusion] of the report is on the last page.|報告的結論在最後一頁。|projector;whiteboard
 
 @outcome|n.|結果；成果|2
-We are waiting for the [outcome] of the customer's test.|我們在等客戶測試的結果。|attendance;quorum
-What was the [outcome] of the meeting with the supplier?|和供應商開會的結果如何？|quorum;venue
-The talks are still going on, and nobody knows what the [outcome] will be.|談判還在進行，沒有人知道結果會怎樣。|venue;bottleneck
-The [outcome] of the negotiation was better than we expected.|談判的結果比我們預期的好。|bottleneck;attendance
-I'm happy with the [outcome], even though it took a long time.|雖然花了很久，但我對結果很滿意。|attendance;quorum
-The [outcome] depends on how fast the parts arrive.|結果取決於零件多快到貨。|quorum;venue
+We are waiting for the [outcome] of the customer's test.|我們在等客戶測試的結果。|attendee;projector
+What was the [outcome] of the meeting with the supplier?|和供應商開會的結果如何？|projector;whiteboard
+The talks are still going on, and nobody knows what the [outcome] will be.|談判還在進行，沒有人知道結果會怎樣。|whiteboard;presenter
+The [outcome] of the negotiation was better than we expected.|談判的結果比我們預期的好。|attendee;projector
+I'm happy with the [outcome], even though it took a long time.|雖然花了很久，但我對結果很滿意。|quorum;calendar
+The [outcome] depends on how fast the parts arrive.|結果取決於零件多快到貨。|whiteboard;attendee
 
 @result|n.|結果|1
-The test [results] will be ready on Monday.|測試結果星期一會出來。|attendance;quorum
-As a [result] of the delay, we lost the order.|因為延遲，我們失去了這張訂單。|quorum;venue
-The [results] show that the new seal lasts twice as long.|結果顯示新油封的壽命是兩倍。|venue;bottleneck
-We got good [results] after changing the welding method.|改了焊接方法之後，我們得到很好的結果。|bottleneck;attendance
-Please send me the [results] as soon as possible.|請盡快把結果寄給我。|attendance;quorum
-The sales [results] for this quarter were disappointing.|這一季的業績結果令人失望。|quorum;venue
+The test [results] will be ready on Monday.|測試結果星期一會出來。|projector;attendee
+As a [result] of the delay, we lost the order.|因為延遲，我們失去了這張訂單。|attendee;presenter
+The [results] show that the new seal lasts twice as long.|結果顯示新油封的壽命是兩倍。|presenter;quorum
+We got good [results] after changing the welding method.|改了焊接方法之後，我們得到很好的結果。|quorum;attendee
+Please send me the [results] as soon as possible.|請盡快把結果寄給我。|attendee;quorum
+The sales [results] for this quarter were disappointing.|這一季的業績結果令人失望。|presenter;attendee
 
 @solve|v.|解決|1
-We need to [solve] this problem before the customer arrives.|我們得在客戶到之前解決這個問題。|attend;adjourn
+We need to [solve] this problem before the customer arrives.|我們得在客戶到之前解決這個問題。|apologize;adjourn
 The new bracket completely [solved] the vibration problem on the conveyor.|新支架完全解決了輸送帶的振動問題。|adjourn;digress
 It took us two weeks to [solve] the leak.|我們花了兩週才解決漏油問題。|digress;invite
-Can this software really [solve] our production scheduling problems?|這套軟體真的能解決我們生產排程的問題嗎？|invite;attend
+Can this software really [solve] our production scheduling problems?|這套軟體真的能解決我們生產排程的問題嗎？|invite;respond
 The problem was [solved] by changing the oil.|換了油之後問題就解決了。|attend;adjourn
 Talking won't [solve] anything; we need to test it.|光說解決不了什麼，我們得測試。|adjourn;digress
 
 @purpose|n.|目的；用途|1
-The [purpose] of this meeting is to choose a supplier.|這次會議的目的是選出供應商。|attendance;quorum
-What's the [purpose] of this hole in the bracket?|支架上這個孔是做什麼用的？|quorum;venue
-The extra pressure test was done for safety [purposes] only.|額外的壓力測試只是基於安全目的而做的。|venue;workload
-Please explain the [purpose] of the change in the ECN.|請在工程變更通知中說明變更的目的。|workload;attendance
-He did it on [purpose] to see if the alarm would work.|他是故意這樣做的，想看看警報會不會響。|attendance;quorum
-The main [purpose] of the guard is to protect the operator.|護蓋的主要用途是保護操作員。|quorum;venue
+The [purpose] of this meeting is to choose a supplier.|這次會議的目的是選出供應商。|attendee;projector
+What's the [purpose] of this hole in the bracket?|支架上這個孔是做什麼用的？|projector;whiteboard
+The extra pressure test was done for safety [purposes] only.|額外的壓力測試只是基於安全目的而做的。|whiteboard;presenter
+Please explain the [purpose] of the change in the ECN.|請在工程變更通知中說明變更的目的。|presenter;attendee
+He did it on [purpose] to see if the alarm would work.|他是故意這樣做的，想看看警報會不會響。|attendee;projector
+The main [purpose] of the guard is to protect the operator.|護蓋的主要用途是保護操作員。|projector;whiteboard
 
 @action item|n.|待辦事項；行動項目|2
-Each [action item] needs an owner and a due date.|每個待辦事項都需要負責人和期限。|attendance;quorum
-Let's review the [action items] from last week.|我們來檢視上週的待辦事項。|quorum;venue
-I have three [action items] from today's meeting.|今天的會議我有三件待辦事項。|venue;bottleneck
-The [action items] are listed at the end of the minutes.|待辦事項列在會議記錄的最後。|bottleneck;attendance
-This [action item] has been open for a month; what's the problem?|這個待辦事項已經一個月沒結案了，問題在哪裡？|attendance;quorum
-Please update the status of your [action items] before Friday.|請在星期五前更新你的待辦事項進度。|quorum;venue
-Good news: we closed five [action items] from last month's meeting this week.|好消息：我們這週結案了上個月會議的五個待辦事項。|venue;bottleneck
-Who owns the [action item] about the new seal supplier?|關於新油封供應商的那個待辦事項是誰負責？|bottleneck;attendance
+Each [action item] needs an owner and a due date.|每個待辦事項都需要負責人和期限。|projector;presenter
+Let's review the [action items] from last week.|我們來檢視上週的待辦事項。|whiteboard;quorum
+I have three [action items] from today's meeting.|今天的會議我有三件待辦事項。|whiteboard;projector
+The [action items] are listed at the end of the minutes.|待辦事項列在會議記錄的最後。|presenter;quorum
+This [action item] has been open for a month; what's the problem?|這個待辦事項已經一個月沒結案了，問題在哪裡？|presenter;quorum
+Please update the status of your [action items] before Friday.|請在星期五前更新你的待辦事項進度。|quorum;majority
+Good news: we closed five [action items] from last month's meeting this week.|好消息：我們這週結案了上個月會議的五個待辦事項。|projector;whiteboard
+Who owns the [action item] about the new seal supplier?|關於新油封供應商的那個待辦事項是誰負責？|projector;presenter
 
 @assign|v.|分配；指派|2
-The manager [assigned] the drawing work to two engineers.|經理把繪圖工作分配給兩位工程師。|attend;adjourn
+The manager [assigned] the drawing work to two engineers.|經理把繪圖工作分配給兩位工程師。|hesitate;adjourn
 Each action item is [assigned] to one person.|每個待辦事項都指派給一個人。|adjourn;digress
 I've been [assigned] to the new hydraulic press project.|我被指派到新的油壓機專案。|digress;convene
-Everyone is busy, so who should we [assign] this task to?|大家都很忙，這個任務我們應該指派給誰？|convene;attend
-Please [assign] a part number to the new bracket.|請給新支架編一個料號。|attend;adjourn
+Everyone is busy, so who should we [assign] this task to?|大家都很忙，這個任務我們應該指派給誰？|convene;reply
+Please [assign] a part number to the new bracket.|請給新支架編一個料號。|apologize;adjourn
 She [assigns] the jobs to the operators every morning.|她每天早上分派工作給操作員。|adjourn;digress
 
 @responsible|adj.|負責的；造成…的|1
@@ -934,60 +934,60 @@ Who was [responsible] for checking the drawings before they were released?|圖�
 The person [responsible] for the test must sign the form.|負責測試的人必須在表格上簽名。|punctual;unanimous
 
 @responsibility|n.|責任；職責|2
-Quality is not only the QC team's job; it's everyone's [responsibility].|品質不只是品管部的工作，而是每個人的責任。|attendance;quorum
-It's my [responsibility] to check the drawings before release.|發行前檢查圖面是我的職責。|quorum;venue
-The supplier took [responsibility] for the mistake and replaced the parts.|供應商承擔了錯誤的責任，並更換了零件。|venue;bottleneck
-Her main [responsibilities] include design, testing, and talking with suppliers.|她的主要職責包括設計、測試和跟供應商溝通。|bottleneck;attendance
-We need to make each person's [responsibilities] clear.|我們需要把每個人的職責講清楚。|attendance;quorum
-The customer is angry, so who will take [responsibility] for the delay?|客戶很生氣，誰要為延遲負責？|quorum;venue
+Quality is not only the QC team's job; it's everyone's [responsibility].|品質不只是品管部的工作，而是每個人的責任。|attendee;projector
+It's my [responsibility] to check the drawings before release.|發行前檢查圖面是我的職責。|projector;presenter
+The supplier took [responsibility] for the mistake and replaced the parts.|供應商承擔了錯誤的責任，並更換了零件。|quorum;whiteboard
+Her main [responsibilities] include design, testing, and talking with suppliers.|她的主要職責包括設計、測試和跟供應商溝通。|presenter;projector
+We need to make each person's [responsibilities] clear.|我們需要把每個人的職責講清楚。|whiteboard;quorum
+The customer is angry, so who will take [responsibility] for the delay?|客戶很生氣，誰要為延遲負責？|projector;quorum
 
 @task|n.|任務；工作|1
-My first [task] today is to finish the assembly drawing.|我今天的第一個任務是完成組立圖。|attendance;quorum
-This [task] will take about three days if nothing goes wrong.|如果一切順利，這個工作大約要花三天。|quorum;venue
-Please divide the [tasks] among the team so nobody has too much work.|請把工作分配給團隊，讓每個人的工作都不會太多。|venue;bottleneck
-Changing the seal is not a difficult [task].|換油封不是困難的工作。|bottleneck;attendance
-Good idea; I'll add it to my [task] list for next week.|好主意，我會把它加進我下週的待辦清單。|attendance;quorum
-Each [task] in the project plan has a start and end date.|專案計畫中的每個任務都有開始和結束日期。|quorum;venue
+My first [task] today is to finish the assembly drawing.|我今天的第一個任務是完成組立圖。|attendee;projector
+This [task] will take about three days if nothing goes wrong.|如果一切順利，這個工作大約要花三天。|projector;whiteboard
+Please divide the [tasks] among the team so nobody has too much work.|請把工作分配給團隊，讓每個人的工作都不會太多。|whiteboard;presenter
+Changing the seal is not a difficult [task].|換油封不是困難的工作。|presenter;attendee
+Good idea; I'll add it to my [task] list for next week.|好主意，我會把它加進我下週的待辦清單。|quorum;majority
+Each [task] in the project plan has a start and end date.|專案計畫中的每個任務都有開始和結束日期。|attendee;whiteboard
 
 @milestone|n.|里程碑；重要階段|3
-The first [milestone] is the design review in March.|第一個里程碑是三月的設計審查。|attendance;quorum
-We reached an important [milestone]: the first machine was shipped.|我們達到了一個重要的里程碑：第一台機器出貨了。|quorum;venue
-According to the contract, payment is made at each project [milestone].|依照合約，每到一個專案里程碑就付一次款。|venue;handout
-We missed the second [milestone] by two weeks.|我們第二個里程碑晚了兩週。|handout;attendance
-The project plan has five main [milestones] over eighteen months.|專案計畫在十八個月內有五個主要里程碑。|attendance;quorum
-At every monthly meeting, let's check our progress against the [milestones].|每次月會，我們都對照里程碑檢查進度。|quorum;venue
+The first [milestone] is the design review in March.|第一個里程碑是三月的設計審查。|attendee;projector
+We reached an important [milestone]: the first machine was shipped.|我們達到了一個重要的里程碑：第一台機器出貨了。|projector;whiteboard
+According to the contract, payment is made at each project [milestone].|依照合約，每到一個專案里程碑就付一次款。|whiteboard;presenter
+We missed the second [milestone] by two weeks.|我們第二個里程碑晚了兩週。|presenter;attendee
+The project plan has five main [milestones] over eighteen months.|專案計畫在十八個月內有五個主要里程碑。|attendee;projector
+At every monthly meeting, let's check our progress against the [milestones].|每次月會，我們都對照里程碑檢查進度。|projector;whiteboard
 
 @timeline|n.|時程；時間表|2
-What's the [timeline] for launching the new product in Europe?|新產品在歐洲上市的時程是怎樣？|attendance;quorum
-The [timeline] is very tight, so we can't make any mistakes.|時程很緊，所以我們不能出錯。|quorum;venue
-Please send me a [timeline] with all the main steps.|請寄給我一份列有主要步驟的時間表。|venue;bottleneck
-After some discussion, the customer agreed to our [timeline].|經過一番討論，客戶同意了我們的時程。|bottleneck;attendance
-The [timeline] changed after the supplier's factory had a fire.|供應商工廠失火後，時程改變了。|attendance;quorum
-Can you show the [timeline] on one slide?|你可以把時程放在一張投影片上嗎？|quorum;venue
+What's the [timeline] for launching the new product in Europe?|新產品在歐洲上市的時程是怎樣？|attendee;projector
+The [timeline] is very tight, so we can't make any mistakes.|時程很緊，所以我們不能出錯。|projector;presenter
+Please send me a [timeline] with all the main steps.|請寄給我一份列有主要步驟的時間表。|presenter;whiteboard
+After some discussion, the customer agreed to our [timeline].|經過一番討論，客戶同意了我們的時程。|whiteboard;attendee
+The [timeline] changed after the supplier's factory had a fire.|供應商工廠失火後，時程改變了。|attendee;presenter
+Can you show the [timeline] on one slide?|你可以把時程放在一張投影片上嗎？|quorum;majority
 
 @plan|n./v.|計畫；打算|1
-The customer visit was cancelled, so what's the [plan] for next week?|客戶參訪取消了，那下週的計畫是什麼？|quorum;venue
-If the tests go well, we [plan] to start production in May.|如果測試順利，我們打算五月開始生產。|attend;adjourn
-The [plan] changed because the parts were late.|因為零件晚到，計畫改變了。|quorum;venue
-Did you [plan] the layout of the new workshop?|新工場的配置是你規劃的嗎？|attend;adjourn
-The installation took two days, and everything went according to [plan].|安裝花了兩天，一切都按照計畫進行。|quorum;venue
-We need a backup [plan] in case the supplier is late.|我們需要一個備案，以防供應商延誤。|quorum;venue
+The customer visit was cancelled, so what's the [plan] for next week?|客戶參訪取消了，那下週的計畫是什麼？|attendee;projector
+If the tests go well, we [plan] to start production in May.|如果測試順利，我們打算五月開始生產。|attend;object
+The [plan] changed because the parts were late.|因為零件晚到，計畫改變了。|projector;presenter
+Did you [plan] the layout of the new workshop?|新工場的配置是你規劃的嗎？|attend;object
+The installation took two days, and everything went according to [plan].|安裝花了兩天，一切都按照計畫進行。|presenter;whiteboard
+We need a backup [plan] in case the supplier is late.|我們需要一個備案，以防供應商延誤。|attendee;presenter
 
 @next step|n.|下一步|1
-What's the [next step] after the prototype test?|原型測試之後的下一步是什麼？|attendance;quorum
-The [next step] is to send the drawings to the supplier.|下一步是把圖面寄給供應商。|quorum;venue
-Let's agree on the [next steps] before we leave.|離開前我們先談好接下來的步驟。|venue;attendance
-I'll email you the [next steps] after the meeting.|會後我會用 email 寄給你後續步驟。|attendance;quorum
-As a [next step], we will visit the customer's factory.|下一步，我們會去參觀客戶的工廠。|quorum;venue
-We can't take the [next step] until the budget is approved.|預算核准前，我們不能進行下一步。|venue;attendance
+What's the [next step] after the prototype test?|原型測試之後的下一步是什麼？|projector;attendee
+The [next step] is to send the drawings to the supplier.|下一步是把圖面寄給供應商。|attendee;presenter
+Let's agree on the [next steps] before we leave.|離開前我們先談好接下來的步驟。|presenter;whiteboard
+I'll email you the [next steps] after the meeting.|會後我會用 email 寄給你後續步驟。|presenter;quorum
+As a [next step], we will visit the customer's factory.|下一步，我們會去參觀客戶的工廠。|projector;attendee
+We can't take the [next step] until the budget is approved.|預算核准前，我們不能進行下一步。|attendee;presenter
 
 @due date|n.|到期日；截止日|2
-The [due date] for this report is next Friday.|這份報告的截止日是下週五。|attendance;quorum
-Please write a [due date] next to each action item.|請在每個待辦事項旁寫上期限。|quorum;venue
-We missed the [due date] because the parts arrived late.|因為零件晚到，我們錯過了截止日。|venue;handout
-Can we move the [due date] to the end of the month?|可以把期限延到月底嗎？|handout;attendance
-The invoice [due date] is 30 days after delivery.|發票的付款到期日是交貨後 30 天。|attendance;quorum
-The [due date] is close, so let's work on it today.|期限快到了，我們今天就來處理吧。|quorum;venue
+The [due date] for this report is next Friday.|這份報告的截止日是下週五。|attendee;projector
+Please write a [due date] next to each action item.|請在每個待辦事項旁寫上期限。|projector;presenter
+We missed the [due date] because the parts arrived late.|因為零件晚到，我們錯過了截止日。|presenter;whiteboard
+Can we move the [due date] to the end of the month?|可以把期限延到月底嗎？|quorum;majority
+The invoice [due date] is 30 days after delivery.|發票的付款到期日是交貨後 30 天。|attendee;presenter
+The [due date] is close, so let's work on it today.|期限快到了，我們今天就來處理吧。|projector;whiteboard
 
 @on schedule|phr.|按照進度；準時|2|idiom
 Good news: the project is [on schedule] so far.|好消息：專案到目前為止都照進度走。|in favor of;off topic
@@ -998,19 +998,19 @@ Keeping the project [on schedule] is the manager's job.|讓專案照進度進行
 The test finished [on schedule], and the results were good.|測試按時完成，結果也很好。|off topic;in favor of
 
 @deliverable|n.|交付項目；應交成果|3
-The main [deliverables] are the drawings and the test report.|主要的交付項目是圖面和測試報告。|attendance;quorum
-Each phase has clear [deliverables] and due dates.|每個階段都有明確的交付項目和期限。|quorum;venue
-The customer wants the manual as a [deliverable], too.|客戶要求操作手冊也列為交付項目。|venue;bottleneck
-In the first phase, we delivered all the [deliverables] on time.|在第一階段，我們準時交出了所有交付項目。|bottleneck;attendance
-Please list the [deliverables] in the project plan.|請在專案計畫中列出交付項目。|attendance;quorum
-The final [deliverable] of this project is a working prototype.|這個專案最終的交付項目是一台可以運作的原型機。|quorum;venue
+The main [deliverables] are the drawings and the test report.|主要的交付項目是圖面和測試報告。|attendee;presenter
+Each phase has clear [deliverables] and due dates.|每個階段都有明確的交付項目和期限。|presenter;quorum
+The customer wants the manual as a [deliverable], too.|客戶要求操作手冊也列為交付項目。|quorum;attendee
+In the first phase, we delivered all the [deliverables] on time.|在第一階段，我們準時交出了所有交付項目。|attendee;presenter
+Please list the [deliverables] in the project plan.|請在專案計畫中列出交付項目。|quorum;majority
+The final [deliverable] of this project is a working prototype.|這個專案最終的交付項目是一台可以運作的原型機。|quorum;attendee
 
 @implement|v.|實施；執行|2
-We will [implement] the new process next month.|我們下個月會實施新流程。|attend;adjourn
+We will [implement] the new process next month.|我們下個月會實施新流程。|respond;adjourn
 The changes were [implemented] on all three lines.|三條產線都已實施這些變更。|adjourn;digress
 It's easy to make a plan, but hard to [implement] it.|訂計畫容易，執行難。|digress;invite
-The supplier has [implemented] a better quality system.|供應商已經導入了更好的品質系統。|invite;attend
-How long will it take to [implement] the new software?|導入新軟體要花多久時間？|attend;adjourn
+The supplier has [implemented] a better quality system.|供應商已經導入了更好的品質系統。|invite;hesitate
+How long will it take to [implement] the new software?|導入新軟體要花多久時間？|reply;adjourn
 None of the auditor's suggestions have been [implemented] yet.|稽核員的建議一項都還沒落實。|adjourn;digress
 
 @carry out|v.|執行；進行|2|phv
@@ -1022,11 +1022,11 @@ Who will [carry out] the training for the new operators?|新操作員的訓練�
 We [carried out] a survey of our customers last year.|我們去年對客戶做了一份問卷調查。|make sense;move on
 
 @submit|v.|提交；繳交|2
-Please [submit] your monthly report to me by Friday.|請在星期五前把月報交給我。|attend;adjourn
+Please [submit] your monthly report to me by Friday.|請在星期五前把月報交給我。|apologize;adjourn
 We [submitted] the drawings to the customer for approval.|我們把圖面提交給客戶核准。|adjourn;digress
 All expense claims must be [submitted] within one month.|所有費用申請必須在一個月內提出。|digress;invite
-The supplier [submitted] a quote for the new mold.|供應商提交了新模具的報價。|invite;attend
-I forgot to [submit] the form, so my leave was not approved.|我忘了交表單，所以我的假沒有被核准。|attend;adjourn
+The supplier [submitted] a quote for the new mold.|供應商提交了新模具的報價。|respond;apologize
+I forgot to [submit] the form, so my leave was not approved.|我忘了交表單，所以我的假沒有被核准。|hesitate;adjourn
 Have you [submitted] the application for the training course yet?|訓練課程的申請書你交了嗎？|adjourn;digress
 
 @prioritize|v.|排定優先順序；優先處理|3
@@ -1046,300 +1046,300 @@ This year our [focus] is on reducing costs.|今年我們的重點是降低成本
 We only have an hour, so please stay [focused] on the agenda.|我們只有一個小時，所以請專注在議程上。|attend;adjourn
 
 @objective|n.|目標；目的|2
-The [objective] of this project is to reduce noise by 10 dB.|這個專案的目標是把噪音降低 10 分貝。|attendance;quorum
-Our main [objective] this year is to enter the European market.|我們今年的主要目標是進入歐洲市場。|quorum;venue
-Please state the [objectives] at the start of the presentation.|請在簡報一開始說明目標。|venue;bottleneck
-We achieved all our [objectives] for the first quarter.|我們達成了第一季所有的目標。|bottleneck;attendance
-The [objective] of the meeting is to agree on a schedule.|這次會議的目的是談定時程。|attendance;quorum
-Each team should set clear [objectives] for next year.|每個團隊都應該訂出明年明確的目標。|quorum;venue
+The [objective] of this project is to reduce noise by 10 dB.|這個專案的目標是把噪音降低 10 分貝。|attendee;presenter
+Our main [objective] this year is to enter the European market.|我們今年的主要目標是進入歐洲市場。|presenter;quorum
+Please state the [objectives] at the start of the presentation.|請在簡報一開始說明目標。|quorum;bottleneck
+We achieved all our [objectives] for the first quarter.|我們達成了第一季所有的目標。|bottleneck;attendee
+The [objective] of the meeting is to agree on a schedule.|這次會議的目的是談定時程。|attendee;presenter
+Each team should set clear [objectives] for next year.|每個團隊都應該訂出明年明確的目標。|presenter;quorum
 
 @goal|n.|目標|1
-Our [goal] is to ship the first machine in June.|我們的目標是六月出第一台機器。|attendance;quorum
-We reached our sales [goal] two months early.|我們提早兩個月達到業績目標。|quorum;venue
-The [goal] of this test is to find the maximum pressure.|這項測試的目標是找出最大壓力。|venue;bottleneck
-Is this [goal] realistic with only three engineers?|只有三位工程師，這個目標實際嗎？|bottleneck;attendance
-Everyone on the team should know the [goals] of the project.|團隊每個人都應該知道專案的目標。|attendance;quorum
-Our long-term [goal] is to design our own control system.|我們的長期目標是自行設計控制系統。|quorum;venue
+Our [goal] is to ship the first machine in June.|我們的目標是六月出第一台機器。|attendee;presenter
+We reached our sales [goal] two months early.|我們提早兩個月達到業績目標。|presenter;quorum
+The [goal] of this test is to find the maximum pressure.|這項測試的目標是找出最大壓力。|quorum;bottleneck
+Is this [goal] realistic with only three engineers?|只有三位工程師，這個目標實際嗎？|bottleneck;attendee
+Everyone on the team should know the [goals] of the project.|團隊每個人都應該知道專案的目標。|attendee;presenter
+Our long-term [goal] is to design our own control system.|我們的長期目標是自行設計控制系統。|presenter;quorum
 
 @target|n.|目標；指標|1
-The [target] is to reduce scrap to 1%.|目標是把報廢率降到 1%。|attendance;quorum
-We are on [target] to finish the project in May.|我們有望照目標在五月完成專案。|quorum;venue
-Our sales [target] for this year is 50 machines.|我們今年的銷售目標是 50 台。|venue;bottleneck
-We missed our cost [target] because steel prices went up.|因為鋼價上漲，我們沒達到成本目標。|bottleneck;attendance
-The [target] price for the new model is under one million.|新機型的目標售價是一百萬以下。|attendance;quorum
-Each line has a daily output [target] that is shown on the board.|每條產線都有每日產量目標，顯示在看板上。|quorum;venue
+The [target] is to reduce scrap to 1%.|目標是把報廢率降到 1%。|attendee;presenter
+We are on [target] to finish the project in May.|我們可望如期在五月完成專案。|presenter;quorum
+Our sales [target] for this year is 50 machines.|我們今年的銷售目標是 50 台。|quorum;bottleneck
+We missed our cost [target] because steel prices went up.|因為鋼價上漲，我們沒達到成本目標。|bottleneck;attendee
+The [target] price for the new model is under one million.|新機型的目標售價是一百萬以下。|attendee;presenter
+Each line has a daily output [target] that is shown on the board.|每條產線都有每日產量目標，顯示在看板上。|presenter;quorum
 
 @scope|n.|範圍|3
-Installation is not within the [scope] of this contract.|安裝不在這份合約的範圍內。|attendance;quorum
-The customer keeps adding work, so the [scope] keeps growing.|客戶一直加工作，範圍就一直擴大。|quorum;venue
-Let's define the [scope] of the project clearly.|我們把專案的範圍定義清楚。|venue;handout
-That question is outside the [scope] of today's meeting.|那個問題不在今天會議的範圍內。|handout;attendance
-We reduced the [scope] to meet the deadline.|為了趕上期限，我們縮小了範圍。|attendance;quorum
-The [scope] of the audit includes all suppliers in Taiwan.|這次稽核的範圍包括台灣所有的供應商。|quorum;venue
+Installation is not within the [scope] of this contract.|安裝不在這份合約的範圍內。|attendee;projector
+The customer keeps adding work, so the [scope] keeps growing.|客戶一直加工作，範圍就一直擴大。|projector;presenter
+Let's define the [scope] of the project clearly.|我們把專案的範圍定義清楚。|presenter;whiteboard
+That question is outside the [scope] of today's meeting.|那個問題不在今天會議的範圍內。|whiteboard;attendee
+We reduced the [scope] to meet the deadline.|為了趕上期限，我們縮小了範圍。|attendee;projector
+The [scope] of the audit includes all suppliers in Taiwan.|這次稽核的範圍包括台灣所有的供應商。|projector;presenter
 
 @feasibility|n.|可行性|3
-We need a [feasibility] study before we build the new line.|蓋新產線之前，我們需要做可行性研究。|attendance;quorum
-The engineers are checking the [feasibility] of using aluminum.|工程師正在評估用鋁的可行性。|quorum;venue
-Technical [feasibility] is not the problem; cost is.|技術可行性不是問題，成本才是。|venue;workload
-The report confirmed the [feasibility] of the project.|報告確認了這個專案的可行性。|workload;attendance
-We doubt the [feasibility] of finishing in two months.|我們懷疑兩個月內完成的可行性。|attendance;quorum
-Please include a [feasibility] check in your proposal.|請在你的提案中加入可行性評估。|quorum;venue
+We need a [feasibility] study before we build the new line.|蓋新產線之前，我們需要做可行性研究。|attendee;projector
+The engineers are checking the [feasibility] of using aluminum.|工程師正在評估用鋁的可行性。|projector;presenter
+Technical [feasibility] is not the problem; cost is.|技術可行性不是問題，成本才是。|presenter;whiteboard
+The report confirmed the [feasibility] of the project.|報告確認了這個專案的可行性。|whiteboard;attendee
+We doubt the [feasibility] of finishing in two months.|我們懷疑兩個月內完成的可行性。|attendee;projector
+Please include a [feasibility] check in your proposal.|請在你的提案中加入可行性評估。|projector;presenter
 
 @resources|n.|資源（人力、資金等）|2
-We don't have enough [resources] to start another project.|我們沒有足夠的資源再開一個專案。|attendance;quorum
-The company is putting more [resources] into automation.|公司投入更多資源在自動化上。|quorum;venue
-Our team has limited [resources], so we must prioritize.|我們團隊資源有限，所以必須排優先順序。|venue;bottleneck
-Can you get extra [resources] from the other department?|你能從別的部門借到額外的資源嗎？|bottleneck;attendance
-Most of our [resources] are used on customer orders.|我們大部分的資源都用在客戶訂單上。|attendance;quorum
-We need to plan our [resources] carefully for next year.|我們需要仔細規劃明年的資源。|quorum;venue
+We don't have enough [resources] to start another project.|我們沒有足夠的資源再開一個專案。|attendee;presenter
+The company is putting more [resources] into automation.|公司投入更多資源在自動化上。|presenter;quorum
+Our team has limited [resources], so we must prioritize.|我們團隊資源有限，所以必須排優先順序。|quorum;whiteboard
+Can you get extra [resources] from the other department?|你能從別的部門借到額外的資源嗎？|quorum;presenter
+Most of our [resources] are used on customer orders.|我們大部分的資源都用在客戶訂單上。|attendee;presenter
+We need to plan our [resources] carefully for next year.|我們需要仔細規劃明年的資源。|presenter;quorum
 
 @workload|n.|工作量|2
-My [workload] is very heavy this month because of the trade show.|因為展覽，我這個月工作量很重。|attendance;quorum
-We need to share the [workload] more evenly.|我們需要更平均地分擔工作量。|quorum;venue
-Hiring another engineer will reduce everyone's [workload] a lot.|再雇一位工程師會大幅減輕大家的工作量。|venue;handout
-The [workload] increases a lot before the trade show.|展覽前工作量會大增。|handout;attendance
-Can you take this task, or is your [workload] too high?|你可以接這個任務嗎？還是你的工作量太大了？|attendance;quorum
-The manager checks the [workload] of each team every week.|經理每週檢查各組的工作量。|quorum;venue
+My [workload] is very heavy this month because of the trade show.|因為展覽，我這個月工作量很重。|attendee;presenter
+We need to share the [workload] more evenly.|我們需要更平均地分擔工作量。|presenter;projector
+Hiring another engineer will reduce everyone's [workload] a lot.|再雇一位工程師會大幅減輕大家的工作量。|projector;quorum
+The [workload] increases a lot before the trade show.|展覽前工作量會大增。|handout;quorum
+Can you take this task, or is your [workload] too high?|你可以接這個任務嗎？還是你的工作量太大了？|attendee;projector
+The manager checks the [workload] of each team every week.|經理每週檢查各組的工作量。|presenter;quorum
 
 @manpower|n.|人力|2
-We don't have enough [manpower] to finish this by Friday.|我們沒有足夠的人力在星期五前完成。|attendance;quorum
-More [manpower] is needed on the assembly line.|組裝線需要更多人力。|quorum;venue
-Automation helps us save [manpower] on simple, repetitive jobs.|自動化幫我們在簡單、重複的工作上節省人力。|venue;handout
-The project is delayed because of a lack of [manpower].|專案因為人力不足而延遲。|handout;attendance
-We will add [manpower] from the service team next week.|下週我們會從服務部調人力過來。|attendance;quorum
-How much [manpower] does this installation job need, and for how long?|這份安裝工作需要多少人力、多長時間？|quorum;venue
+We don't have enough [manpower] to finish this by Friday.|我們沒有足夠的人力在星期五前完成。|quorum;presenter
+More [manpower] is needed on the assembly line.|組裝線需要更多人力。|presenter;whiteboard
+Automation helps us save [manpower] on simple, repetitive jobs.|自動化幫我們在簡單、重複的工作上節省人力。|whiteboard;quorum
+The project is delayed because of a lack of [manpower].|專案因為人力不足而延遲。|quorum;presenter
+We will add [manpower] from the service team next week.|下週我們會從服務部調人力過來。|whiteboard;presenter
+How much [manpower] does this installation job need, and for how long?|這份安裝工作需要多少人力、多長時間？|quorum;whiteboard
 
 @bottleneck|n.|瓶頸|3
-The painting process is the [bottleneck] of our production.|塗裝製程是我們生產的瓶頸。|attendance;quorum
-We bought a second machine to remove the [bottleneck].|我們多買了一台機器來消除瓶頸。|quorum;venue
-Slow approvals are a [bottleneck] in our design process.|核准太慢是我們設計流程的瓶頸。|venue;handout
-Where is the [bottleneck] in the assembly line?|組裝線的瓶頸在哪裡？|handout;attendance
-Testing has become a [bottleneck] because we only have one test bench.|測試成了瓶頸，因為我們只有一座測試台。|attendance;quorum
-Once we fixed the [bottleneck], output increased by 20%.|解決瓶頸之後，產量增加了 20%。|quorum;venue
+The painting process is the [bottleneck] of our production.|塗裝製程是我們生產的瓶頸。|attendee;projector
+We bought a second machine to remove the [bottleneck].|我們多買了一台機器來消除瓶頸。|projector;presenter
+Slow approvals are a [bottleneck] in our design process.|核准太慢是我們設計流程的瓶頸。|presenter;attendee
+Where is the [bottleneck] in the assembly line?|組裝線的瓶頸在哪裡？|quorum;presenter
+Testing has become a [bottleneck] because we only have one test bench.|測試成了瓶頸，因為我們只有一座測試台。|attendee;presenter
+Once we fixed the [bottleneck], output increased by 20%.|解決瓶頸之後，產量增加了 20%。|presenter;quorum
 
 @challenge|n.|挑戰|2
-Finding skilled workers is a big [challenge] for us.|找到熟練的員工對我們是一大挑戰。|attendance;quorum
-The biggest [challenge] in this design is the small space.|這個設計最大的挑戰是空間太小。|quorum;venue
-We are ready for the [challenge] of entering the US market.|我們準備好迎接進入美國市場的挑戰。|venue;handout
-This project has many technical [challenges], especially the high pressure.|這個專案有很多技術上的挑戰，尤其是高壓。|handout;attendance
-Meeting the deadline will be a real [challenge].|要趕上期限會是真正的挑戰。|attendance;quorum
-New engineers like a [challenge], so give them this project.|新工程師喜歡挑戰，所以把這個專案交給他們。|quorum;venue
+Finding skilled workers is a big [challenge] for us.|找到熟練的員工對我們是一大挑戰。|attendee;presenter
+The biggest [challenge] in this design is the small space.|這個設計最大的挑戰是空間太小。|presenter;projector
+We are ready for the [challenge] of entering the US market.|我們準備好迎接進入美國市場的挑戰。|projector;attendee
+This project has many technical [challenges], especially the high pressure.|這個專案有很多技術上的挑戰，尤其是高壓。|quorum;presenter
+Meeting the deadline will be a real [challenge].|要趕上期限會是真正的挑戰。|attendee;presenter
+New engineers like a [challenge], so give them this project.|新工程師喜歡挑戰，所以把這個專案交給他們。|presenter;quorum
 
 @manager|n.|經理；主管|1
-I need to ask my [manager] before I can approve this.|我要先問我主管才能核准這個。|agenda;venue
-The new sales [manager] starts on Monday and will meet the team.|新的業務經理星期一上任，會跟團隊見面。|agenda;venue
-Our [manager] wants a status update every Friday.|我們主管每週五都要進度更新。|agenda;venue
-Please copy your [manager] on the email to the customer.|寄給客戶的信請副本給你主管。|agenda;venue
-The factory [manager] showed the visitors around the plant.|廠長帶訪客參觀工廠。|agenda;venue
-She was promoted to [manager] after five years.|她五年後升為經理。|agenda;venue
+I need to ask my [manager] before I can approve this.|我要先問我主管才能核准這個。|agenda;KPI
+The new sales [manager] starts on Monday and will meet the team.|新的業務經理星期一上任，會跟團隊見面。|target;agenda
+Our [manager] wants a status update every Friday.|我們主管每週五都要進度更新。|agenda;KPI
+Please copy your [manager] on the email to the customer.|寄給客戶的信請副本給你主管。|KPI;milestone
+The factory [manager] showed the visitors around the plant.|廠長帶訪客參觀工廠。|venue;target
+She was promoted to [manager] after five years.|她五年後升為經理。|agenda;KPI
 
 @supervisor|n.|主管；領班；督導|2
-Report any accident, even a small one, to your [supervisor] immediately.|任何事故，就算很小，都要立刻向你的主管報告。|agenda;bottleneck
-The night shift [supervisor] checked every machine before leaving.|夜班領班離開前檢查了每台機器。|agenda;bottleneck
-Ask your [supervisor] if you can leave early.|問你的主管你能不能提早離開。|agenda;bottleneck
-The [supervisor] trains new operators on the line.|領班在產線上訓練新操作員。|agenda;bottleneck
-My [supervisor] signed my overtime form this morning.|我的主管今天早上簽了我的加班單。|agenda;bottleneck
-Each line has one [supervisor] and ten operators.|每條產線有一位領班和十位操作員。|agenda;bottleneck
+Report any accident, even a small one, to your [supervisor] immediately.|任何事故，就算很小，都要立刻向你的主管報告。|agenda;milestone
+The night shift [supervisor] checked every machine before leaving.|夜班領班離開前檢查了每台機器。|workload;agenda
+Ask your [supervisor] if you can leave early.|問你的主管你能不能提早離開。|KPI;agenda
+The [supervisor] trains new operators on the line.|領班在產線上訓練新操作員。|bottleneck;milestone
+My [supervisor] signed my overtime form this morning.|我的主管今天早上簽了我的加班單。|agenda;workload
+Each line has one [supervisor] and ten operators.|每條產線有一位領班和十位操作員。|agenda;KPI
 
 @team leader|n.|組長；團隊負責人|2
 Each [team leader] reports progress at the Monday meeting.|每位組長在週一會議上報告進度。|agenda;milestone
-Talk to your [team leader] if you need more time.|如果你需要更多時間，跟你的組長說。|agenda;milestone
-He became [team leader] of the design group last year.|他去年成為設計組的組長。|agenda;milestone
-The [team leader] assigned the tasks for this week.|組長分配了這週的工作。|agenda;milestone
-A good [team leader] listens to the team members.|好的組長會傾聽組員的意見。|agenda;milestone
-The [team leaders] will meet after lunch to plan the schedule.|組長們午餐後會開會規劃時程。|agenda;milestone
+Talk to your [team leader] if you need more time.|如果你需要更多時間，跟你的組長說。|agenda;KPI
+He became [team leader] of the design group last year.|他去年成為設計組的組長。|milestone;workload
+The [team leader] assigned the tasks for this week.|組長分配了這週的工作。|agenda;bottleneck
+A good [team leader] listens to the team members.|好的組長會傾聽組員的意見。|KPI;agenda
+The [team leaders] will meet after lunch to plan the schedule.|組長們午餐後會開會規劃時程。|milestone;workload
 
 @department|n.|部門|1
 Nice to meet you. Which [department] do you work in?|很高興認識你，你在哪個部門工作？|agenda;milestone
-The purchasing [department] is on the second floor.|採購部在二樓。|agenda;milestone
-This problem involves three [departments], so we need a joint meeting.|這個問題牽涉到三個部門，所以我們需要開聯合會議。|agenda;milestone
-Each [department] has its own budget for training and travel.|每個部門都有自己的訓練和差旅預算。|agenda;milestone
-I'll ask someone from the quality [department] to join the meeting.|我會請品保部的人來參加會議。|agenda;milestone
-She moved from the sales [department] to R&D.|她從業務部調到研發部。|agenda;milestone
+The purchasing [department] is on the second floor.|採購部在二樓。|agenda;KPI
+This problem involves three [departments], so we need a joint meeting.|這個問題牽涉到三個部門，所以我們需要開聯合會議。|milestone;agenda
+Each [department] has its own budget for training and travel.|每個部門都有自己的訓練和差旅預算。|agenda;KPI
+I'll ask someone from the quality [department] to join the meeting.|我會請品保部的人來參加會議。|agenda;target
+She moved from the sales [department] to R&D.|她從業務部調到研發部。|target;agenda
 
 @stakeholder|n.|利害關係人；相關人員|3
 All [stakeholders] should agree before we change the design.|改設計之前，所有相關人員都應該同意。|agenda;milestone
-Customers, suppliers, and employees are all [stakeholders] in our company.|客戶、供應商和員工都是我們公司的利害關係人。|agenda;milestone
-Please invite the key [stakeholders] to the kick-off meeting.|請邀請主要的相關人員參加啟動會議。|agenda;milestone
-We need to keep the [stakeholders] informed about the delay.|延遲的事我們要讓相關人員知道。|agenda;milestone
-Who are the main [stakeholders] in this project?|這個專案的主要利害關係人是誰？|agenda;milestone
-The plan failed because one important [stakeholder] was not consulted.|計畫失敗是因為沒有諮詢一位重要的相關人員。|agenda;milestone
+Customers, suppliers, and employees are all [stakeholders] in our company.|客戶、供應商和員工都是我們公司的利害關係人。|milestone;KPI
+Please invite the key [stakeholders] to the kick-off meeting.|請邀請主要的相關人員參加啟動會議。|agenda;KPI
+We need to keep the [stakeholders] informed about the delay.|延遲的事我們要讓相關人員知道。|agenda;target
+Who are the main [stakeholders] in this project?|這個專案的主要利害關係人是誰？|agenda;venue
+The plan failed because one important [stakeholder] was not consulted.|計畫失敗是因為沒有諮詢一位重要的相關人員。|milestone;KPI
 
 @management|n.|管理階層；管理|2
-[Management] has approved the budget for the new machine.|管理階層已經核准新機器的預算。|quorum;handout
-The proposal will be sent to [management] next week.|提案下週會送交管理階層。|quorum;handout
-Good project [management] saves time and money, especially on big orders.|好的專案管理能省時間又省錢，在大訂單上尤其如此。|quorum;handout
-There will be a meeting between [management] and the union.|管理階層會和工會開會。|quorum;handout
-Top [management] wants to reduce costs by 10%.|高層想要把成本降低 10%。|quorum;handout
+[Management] has approved the budget for the new machine.|管理階層已經核准新機器的預算。|agenda;quorum
+The proposal will be sent to [management] next week.|提案下週會送交管理階層。|handout;quorum
+Good project [management] saves time and money, especially on big orders.|好的專案管理能省時間又省錢，在大訂單上尤其如此。|milestone;handout
+There will be a meeting between [management] and the union.|管理階層會和工會開會。|agenda;handout
+Top [management] wants to reduce costs by 10%.|高層想要把成本降低 10%。|quorum;agenda
 After ten years as an engineer, he moved into [management].|當了十年工程師後，他轉到管理職。|quorum;handout
 
 @executive|n.|高階主管|2
-The [executives] will visit our factory next month.|高階主管們下個月會來參觀我們工廠。|agenda;handout
-She is a senior [executive] at a big car company.|她是一家大型汽車公司的資深高階主管。|agenda;handout
+The [executives] will visit our factory next month.|高階主管們下個月會來參觀我們工廠。|agenda;KPI
+She is a senior [executive] at a big car company.|她是一家大型汽車公司的資深高階主管。|handout;milestone
 Our chief [executive] gave a speech at the dealer meeting.|我們的執行長在經銷商大會上致詞。|agenda;handout
-The report must be short because [executives] don't have much time.|報告必須簡短，因為高階主管沒什麼時間。|agenda;handout
-Two [executives] from the customer joined the meeting by video.|客戶那邊有兩位高階主管用視訊參加會議。|agenda;handout
-The sales [executive] promised a discount to win the order.|業務主管承諾給折扣來爭取訂單。|agenda;handout
+The report must be short because [executives] don't have much time.|報告必須簡短，因為高階主管沒什麼時間。|milestone;KPI
+Two [executives] from the customer joined the meeting by video.|客戶那邊有兩位高階主管用視訊參加會議。|KPI;agenda
+The sales [executive] promised a discount to win the order.|業務主管承諾給折扣來爭取訂單。|target;handout
 
 @project manager|n.|專案經理|2
 The [project manager] is responsible for the schedule and budget.|專案經理負責時程和預算。|agenda;milestone
-Please send all questions to the [project manager].|所有問題請寄給專案經理。|agenda;milestone
-Our [project manager] holds a meeting every Tuesday.|我們的專案經理每週二開會。|agenda;milestone
-The customer's [project manager] asked for a weekly report.|客戶的專案經理要求每週一份報告。|agenda;milestone
-He was a design engineer before he became a [project manager].|他當專案經理之前是設計工程師。|agenda;milestone
-The [project manager] decided to add two more engineers.|專案經理決定再加兩位工程師。|agenda;milestone
+Please send all questions to the [project manager].|所有問題請寄給專案經理。|milestone;KPI
+Our [project manager] holds a meeting every Tuesday.|我們的專案經理每週二開會。|agenda;KPI
+The customer's [project manager] asked for a weekly report.|客戶的專案經理要求每週一份報告。|milestone;agenda
+He was a design engineer before he became a [project manager].|他當專案經理之前是設計工程師。|milestone;KPI
+The [project manager] decided to add two more engineers.|專案經理決定再加兩位工程師。|agenda;target
 
 @representative|n.|代表|2
-A [representative] from the supplier will attend the meeting.|供應商會派一位代表來參加會議。|agenda;milestone
-Each department should send one [representative] to the safety meeting.|每個部門應該派一位代表參加安全會議。|agenda;milestone
-I'm here as a [representative] of the quality team.|我是代表品保團隊來的。|agenda;milestone
-After the test, the customer's [representative] signed the acceptance form.|測試結束後，客戶的代表簽了驗收單。|agenda;milestone
-Please choose a [representative] to present the results.|請選一位代表報告結果。|agenda;milestone
-Our local [representative] in Vietnam will help with installation.|我們在越南的當地代表會協助安裝。|agenda;milestone
+A [representative] from the supplier will attend the meeting.|供應商會派一位代表來參加會議。|milestone;handout
+Each department should send one [representative] to the safety meeting.|每個部門應該派一位代表參加安全會議。|milestone;agenda
+I'm here as a [representative] of the quality team.|我是代表品保團隊來的。|agenda;KPI
+After the test, the customer's [representative] signed the acceptance form.|測試結束後，客戶的代表簽了驗收單。|milestone;KPI
+Please choose a [representative] to present the results.|請選一位代表報告結果。|milestone;agenda
+Our local [representative] in Vietnam will help with installation.|我們在越南的當地代表會協助安裝。|agenda;KPI
 
 @delegate|v.|委派；授權|3
-A good manager knows how to [delegate] work.|好的經理懂得委派工作。|adjourn;digress
-I [delegated] the testing to a junior engineer.|我把測試工作交給一位資淺工程師。|adjourn;digress
-You can't do everything yourself; you have to [delegate].|你不能什麼事都自己做，你得授權給別人。|adjourn;convene
+A good manager knows how to [delegate] work.|好的經理懂得委派工作。|attend;object
+I [delegated] the testing to a junior engineer.|我把測試工作交給一位資淺工程師。|reply;participate
+You can't do everything yourself; you have to [delegate].|你不能什麼事都自己做，你得授權給別人。|adjourn;object
 He finds it hard to [delegate] because he wants everything perfect.|他很難把工作交給別人，因為他要求事事完美。|adjourn;convene
-Can you [delegate] some of your tasks to the new staff?|你可以把一些工作交給新同事嗎？|adjourn;digress
-The manager [delegated] the decision to the team leaders.|經理把決定權交給各組長。|adjourn;digress
+Can you [delegate] some of your tasks to the new staff?|你可以把一些工作交給新同事嗎？|object;apologize
+The manager [delegated] the decision to the team leaders.|經理把決定權交給各組長。|respond;object
 
 @cross-functional|adj.|跨部門的；跨職能的|3
-We formed a [cross-functional] team to solve the quality problem.|我們成立了跨部門小組來解決品質問題。|punctual;unanimous
-A [cross-functional] meeting includes design, production, and sales.|跨部門會議包含設計、生產和業務。|punctual;unanimous
-This project needs [cross-functional] cooperation between design and production.|這個專案需要設計與生產之間的跨部門合作。|punctual;unanimous
-The [cross-functional] review found problems that engineering missed.|跨部門審查發現了工程部漏掉的問題。|punctual;unanimous
-She leads a [cross-functional] group of eight people.|她帶領一個八人的跨部門小組。|punctual;unanimous
-[Cross-functional] teams often make better decisions than a single department.|跨部門團隊往往比單一部門做出更好的決定。|punctual;unanimous
+We formed a [cross-functional] team to solve the quality problem.|我們成立了跨部門小組來解決品質問題。|punctual;off topic
+A [cross-functional] meeting includes design, production, and sales.|跨部門會議包含設計、生產和業務。|unanimous;off topic
+This project needs [cross-functional] cooperation between design and production.|這個專案需要設計與生產之間的跨部門合作。|punctual;absent
+The [cross-functional] review found problems that engineering missed.|跨部門審查發現了工程部漏掉的問題。|unanimous;absent
+She leads a [cross-functional] group of eight people.|她帶領一個八人的跨部門小組。|punctual;off topic
+[Cross-functional] teams often make better decisions than a single department.|跨部門團隊往往比單一部門做出更好的決定。|absent;off topic
 
 @report|n./v.|報告|1
-Please send me the test [report] by Friday.|請在星期五前把測試報告寄給我。|venue;quorum
-The [report] shows that the leak came from the seal.|報告顯示漏油來自油封。|venue;quorum
-At the monthly meeting, each department will [report] on its progress.|在月會上，各部門會報告自己的進度。|adjourn;digress
-I [reported] the problem to my manager right away.|我馬上向主管報告了這個問題。|adjourn;digress
+Please send me the test [report] by Friday.|請在星期五前把測試報告寄給我。|venue;milestone
+The [report] shows that the leak came from the seal.|報告顯示漏油來自油封。|milestone;venue
+At the monthly meeting, each department will [report] on its progress.|在月會上，各部門會報告自己的進度。|attend;object
+I [reported] the problem to my manager right away.|我馬上向主管報告了這個問題。|attend;invite
 The monthly sales [report] is attached to this email.|每月的業績報告在這封信的附件裡。|venue;quorum
-In your new position, who do you [report] to?|在你的新職位上，你的直屬主管是誰？|adjourn;digress
+In your new position, who do you [report] to?|在你的新職位上，你的直屬主管是誰？|participate;digress
 
 @data|n.|數據；資料|1
-We need more [data] before we can decide.|我們需要更多數據才能做決定。|venue;quorum
-The test [data] shows that the temperature is too high.|測試數據顯示溫度太高。|venue;quorum
-This looks strange. Where did you get this [data]?|這看起來很奇怪，這些數據你是從哪裡來的？|venue;quorum
-Please put the [data] into a chart before the meeting.|開會前請把數據做成圖表。|venue;quorum
-The sensor collects [data] every second and sends it to the PC.|感測器每秒收集一次數據並傳到電腦。|venue;quorum
-Our [data] doesn't match the supplier's test results at all.|我們的數據跟供應商的測試結果完全不一樣。|venue;quorum
+We need more [data] before we can decide.|我們需要更多數據才能做決定。|milestone;venue
+The test [data] shows that the temperature is too high.|測試數據顯示溫度太高。|venue;milestone
+This looks strange. Where did you get this [data]?|這看起來很奇怪，這些數據你是從哪裡來的？|quorum;majority
+Please put the [data] into a chart before the meeting.|開會前請把數據做成圖表。|venue;agenda
+The sensor collects [data] every second and sends it to the PC.|感測器每秒收集一次數據並傳到電腦。|attendance;feedback
+Our [data] doesn't match the supplier's test results at all.|我們的數據跟供應商的測試結果完全不一樣。|agenda;venue
 
 @figure|n.|數字；數據|2
-The sales [figures] for March were better than expected.|三月的銷售數字比預期好。|venue;quorum
-Can you check these [figures] again? They look too high.|你可以再核對一下這些數字嗎？看起來太高了。|venue;quorum
-The final [figure] was about two million dollars.|最後的數字大約是兩百萬美元。|venue;quorum
+The sales [figures] for March were better than expected.|三月的銷售數字比預期好。|venue;agenda
+Can you check these [figures] again? They look too high.|你可以再核對一下這些數字嗎？看起來太高了。|milestone;venue
+The final [figure] was about two million dollars.|最後的數字大約是兩百萬美元。|venue;agenda
 I don't have the exact [figures] with me right now.|我現在手邊沒有確切的數字。|venue;quorum
-According to the latest [figures], scrap has dropped by 30%.|根據最新數字，報廢減少了 30%。|venue;quorum
-Please update the [figures] in the table before the meeting.|開會前請更新表格裡的數字。|venue;quorum
+According to the latest [figures], scrap has dropped by 30%.|根據最新數字，報廢減少了 30%。|agenda;venue
+Please update the [figures] in the table before the meeting.|開會前請更新表格裡的數字。|quorum;majority
 
 @chart|n.|圖表|1
-This [chart] shows our monthly output for the past year.|這張圖表顯示我們過去一年每個月的產量。|venue;quorum
+This [chart] shows our monthly output for the past year.|這張圖表顯示我們過去一年每個月的產量。|venue;agenda
 Can you make a [chart] from these numbers?|你可以用這些數字做一張圖表嗎？|venue;quorum
-As you can see in the [chart], sales went up in the second quarter.|從圖表可以看到，業績在第二季上升了。|venue;quorum
-A bar [chart] would be easier to read than a table.|長條圖會比表格好讀。|venue;quorum
-The red line in the [chart] is the pressure.|圖表上的紅線是壓力。|venue;quorum
-Please add a title and units to each [chart] in the report.|請在報告中的每張圖表加上標題和單位。|venue;quorum
+As you can see in the [chart], sales went up in the second quarter.|從圖表可以看到，業績在第二季上升了。|agenda;venue
+A bar [chart] would be easier to read than a table.|長條圖會比表格好讀。|venue;agenda
+The red line in the [chart] is the pressure.|圖表上的紅線是壓力。|agenda;quorum
+Please add a title and units to each [chart] in the report.|請在報告中的每張圖表加上標題和單位。|venue;agenda
 
 @analysis|n.|分析|2
-Our [analysis] shows that most failures happen in winter.|我們的分析顯示，大部分故障發生在冬天。|venue;quorum
-We sent the broken part to the lab for [analysis].|我們把斷掉的零件送到實驗室分析。|venue;quorum
+Our [analysis] shows that most failures happen in winter.|我們的分析顯示，大部分故障發生在冬天。|agenda;venue
+We sent the broken part to the lab for [analysis].|我們把斷掉的零件送到實驗室分析。|quorum;agenda
 The cost [analysis] will be ready next week.|成本分析下週會好。|venue;quorum
-Your [analysis] is good, but you need more samples.|你的分析不錯，但需要更多樣品。|venue;quorum
-After careful [analysis], we decided to change the material.|仔細分析之後，我們決定更換材料。|venue;quorum
-Please include a short [analysis] of the test results in the report.|請在報告中加入對測試結果的簡短分析。|venue;quorum
+Your [analysis] is good, but you need more samples.|你的分析不錯，但需要更多樣品。|agenda;venue
+After careful [analysis], we decided to change the material.|仔細分析之後，我們決定更換材料。|quorum;venue
+Please include a short [analysis] of the test results in the report.|請在報告中加入對測試結果的簡短分析。|agenda;quorum
 
 @analyze|v.|分析|2
-We need to [analyze] the data before we make a decision.|做決定之前，我們需要分析數據。|adjourn;digress
-The lab [analyzed] the oil and found water in it.|實驗室分析了油品，發現裡面有水。|adjourn;digress
-Please [analyze] why the cost went up this quarter.|請分析這一季成本為什麼上升。|adjourn;digress
-We [analyzed] the failed parts and found small cracks.|我們分析了失效的零件，發現有細小裂紋。|adjourn;digress
-The software can [analyze] vibration in real time.|這套軟體可以即時分析振動。|adjourn;convene
-It took two days to [analyze] all the test results.|分析所有測試結果花了兩天。|adjourn;convene
+We need to [analyze] the data before we make a decision.|做決定之前，我們需要分析數據。|hesitate;object
+The lab [analyzed] the oil and found water in it.|實驗室分析了油品，發現裡面有水。|reply;participate
+Please [analyze] why the cost went up this quarter.|請分析這一季成本為什麼上升。|object;attend
+We [analyzed] the failed parts and found small cracks.|我們分析了失效的零件，發現有細小裂紋。|participate;object
+The software can [analyze] vibration in real time.|這套軟體可以即時分析振動。|attend;object
+It took two days to [analyze] all the test results.|分析所有測試結果花了兩天。|participate;apologize
 
 @compare|v.|比較|1
-Let's [compare] the two designs before we decide.|我們決定前先比較這兩個設計。|adjourn;digress
-Before ordering, we [compared] prices from three suppliers.|下單前，我們比較了三家供應商的價格。|adjourn;digress
-[Compared] to last year, sales are up 15%.|跟去年相比，業績成長了 15%。|adjourn;digress
-Please [compare] the new data with the old data.|請把新數據跟舊數據比較一下。|adjourn;digress
-The customer [compared] our machine with a Japanese one.|客戶把我們的機器跟一台日本機器做比較。|adjourn;digress
-It's hard to [compare] them because the test conditions were different.|很難比較，因為測試條件不同。|adjourn;convene
+Let's [compare] the two designs before we decide.|我們決定前先比較這兩個設計。|object;respond
+Before ordering, we [compared] prices from three suppliers.|下單前，我們比較了三家供應商的價格。|attend;participate
+[Compared] to last year, sales are up 15%.|跟去年相比，業績成長了 15%。|object;attend
+Please [compare] the new data with the old data.|請把新數據跟舊數據比較一下。|participate;object
+The customer [compared] our machine with a Japanese one.|客戶把我們的機器跟一台日本機器做比較。|hesitate;object
+It's hard to [compare] them because the test conditions were different.|很難比較，因為測試條件不同。|object;participate
 
 @increase|v./n.|增加；增長|1
-We need to [increase] output by 20% next year.|我們明年需要把產量提高 20%。|digress;adjourn
-There was a big [increase] in orders after the trade show.|展覽後訂單大幅增加。|quorum;bottleneck
-The price of steel has [increased] again this month.|鋼價這個月又上漲了。|adjourn;digress
-A small [increase] in pressure can cause a leak.|壓力稍微升高就可能造成漏油。|quorum;venue
-To [increase] speed, we changed to a bigger pump.|為了提高速度，我們換了更大的泵浦。|adjourn;digress
-Costs [increased] because we had to pay overtime.|因為必須付加班費，成本增加了。|adjourn;digress
+We need to [increase] output by 20% next year.|我們明年需要把產量提高 20%。|achieve;assess
+There was a big [increase] in orders after the trade show.|展覽後訂單大幅增加。|quorum;majority
+The price of steel has [increased] again this month.|鋼價這個月又上漲了。|attend;achieve
+A small [increase] in pressure can cause a leak.|壓力稍微升高就可能造成漏油。|majority;objection
+To [increase] speed, we changed to a bigger pump.|為了提高速度，我們換了更大的泵浦。|assess;attend
+Costs [increased] because we had to pay overtime.|因為必須付加班費，成本增加了。|achieve;assess
 
 @decrease|v./n.|減少；下降|1
-We want to [decrease] the noise level of the machine.|我們想降低機器的噪音。|adjourn;digress
-Sales [decreased] by 10% in the third quarter.|第三季業績減少了 10%。|adjourn;digress
-There was a sharp [decrease] in defects after the training.|訓練之後，不良品大幅減少。|quorum;venue
-The new design will [decrease] the weight by two kilograms.|新設計會把重量減輕兩公斤。|adjourn;digress
-A [decrease] in oil pressure means there may be a leak.|油壓下降表示可能有漏油。|quorum;venue
-Our scrap rate [decreased] after we changed the mold.|換模具之後，我們的報廢率下降了。|adjourn;digress
+We want to [decrease] the noise level of the machine.|我們想降低機器的噪音。|reply;object
+Sales [decreased] by 10% in the third quarter.|第三季業績減少了 10%。|achieve;assess
+There was a sharp [decrease] in defects after the training.|訓練之後，不良品大幅減少。|majority;objection
+The new design will [decrease] the weight by two kilograms.|新設計會把重量減輕兩公斤。|achieve;assess
+A [decrease] in oil pressure means there may be a leak.|油壓下降表示可能有漏油。|majority;quorum
+Our scrap rate [decreased] after we changed the mold.|換模具之後，我們的報廢率下降了。|achieve;assess
 
 @improve|v.|改善；提升|1
-Customers are complaining, so we need to [improve] our delivery time.|客戶在抱怨，所以我們需要改善交期。|adjourn;digress
-The new seal [improved] the life of the cylinder.|新油封提升了油壓缸的壽命。|adjourn;digress
-How can we [improve] communication between the design and sales departments?|我們要怎麼改善設計部和業務部之間的溝通？|adjourn;digress
-His English has [improved] a lot since he started working with foreign customers.|他開始跟外國客戶工作後，英文進步很多。|adjourn;digress
-The changes [improved] safety on the line, and there were no accidents.|這些改變提升了產線的安全，之後就沒有發生事故。|adjourn;digress
-Is there any way to [improve] this design?|有什麼方法可以改善這個設計嗎？|adjourn;digress
+Customers are complaining, so we need to [improve] our delivery time.|客戶在抱怨，所以我們需要改善交期。|apologize;object
+The new seal [improved] the life of the cylinder.|新油封提升了油壓缸的壽命。|respond;object
+How can we [improve] communication between the design and sales departments?|我們要怎麼改善設計部和業務部之間的溝通？|attend;participate
+His English has [improved] a lot since he started working with foreign customers.|他開始跟外國客戶工作後，英文進步很多。|invite;convene
+The changes [improved] safety on the line, and there were no accidents.|這些改變提升了產線的安全，之後就沒有發生事故。|attend;object
+Is there any way to [improve] this design?|有什麼方法可以改善這個設計嗎？|reply;participate
 
 @improvement|n.|改善；進步|1
-We have seen a big [improvement] in quality this year.|今年我們看到品質大幅改善。|quorum;venue
+We have seen a big [improvement] in quality this year.|今年我們看到品質大幅改善。|objection;majority
 Do you have any ideas for [improvement] on this process?|你對這個流程有任何改善的想法嗎？|quorum;venue
-The results are good, but there is still room for [improvement].|結果不錯，但還有改進的空間。|quorum;venue
-The new layout is a big [improvement] over the old one.|新配置比舊的好很多。|quorum;venue
-We made several small [improvements] to the fixture.|我們對治具做了幾個小改善。|quorum;venue
-Continuous [improvement] is part of our quality system.|持續改善是我們品質系統的一部分。|quorum;venue
+The results are good, but there is still room for [improvement].|結果不錯，但還有改進的空間。|majority;quorum
+The new layout is a big [improvement] over the old one.|新配置比舊的好很多。|objection;venue
+We made several small [improvements] to the fixture.|我們對治具做了幾個小改善。|quorum;majority
+Continuous [improvement] is part of our quality system.|持續改善是我們品質系統的一部分。|objection;venue
 
 @performance|n.|性能；表現；績效|2
-The [performance] of the new pump is better than the old one.|新泵浦的性能比舊的好。|venue;quorum
+The [performance] of the new pump is better than the old one.|新泵浦的性能比舊的好。|quorum;majority
 Your [performance] this year has been excellent, and the team noticed.|你今年的表現非常好，團隊都看在眼裡。|venue;quorum
-We tested the machine's [performance] at high temperature.|我們測試了機器在高溫下的性能。|venue;quorum
-The company's financial [performance] improved in the second half.|公司下半年的財務表現改善了。|venue;quorum
+We tested the machine's [performance] at high temperature.|我們測試了機器在高溫下的性能。|agenda;venue
+The company's financial [performance] improved in the second half.|公司下半年的財務表現改善了。|agenda;quorum
 Supplier [performance] is reviewed every quarter at the purchasing meeting.|供應商的績效每季在採購會議上評核一次。|venue;quorum
-Poor [performance] in winter is caused by thick oil.|冬天表現不佳是因為油太黏。|venue;quorum
+Poor [performance] in winter is caused by thick oil.|冬天表現不佳是因為油太黏。|attendance;venue
 
 @achieve|v.|達成；實現|2
-We [achieved] our sales target in November, a month early.|我們在十一月達成了業績目標，提早了一個月。|adjourn;digress
-How can we [achieve] better accuracy with the same machine?|用同一台機器，我們要怎麼達到更好的精度？|adjourn;digress
-The team [achieved] a lot in a very short time.|團隊在很短時間內完成了很多事。|adjourn;digress
-It's not possible to [achieve] this tolerance with our old lathe.|用我們的舊車床不可能達到這個公差。|adjourn;digress
-What do you want to [achieve] in this meeting?|你希望這次會議達到什麼目的？|adjourn;digress
-We [achieved] a 15% cost reduction by changing suppliers.|我們靠著更換供應商，達成了 15% 的成本降低。|adjourn;digress
+We [achieved] our sales target in November, a month early.|我們在十一月達成了業績目標，提早了一個月。|apologize;object
+How can we [achieve] better accuracy with the same machine?|用同一台機器，我們要怎麼達到更好的精度？|attend;participate
+The team [achieved] a lot in a very short time.|團隊在很短時間內完成了很多事。|invite;convene
+It's not possible to [achieve] this tolerance with our old lathe.|用我們的舊車床不可能達到這個公差。|respond;object
+What do you want to [achieve] in this meeting?|你希望這次會議達到什麼目的？|attend;object
+We [achieved] a 15% cost reduction by changing suppliers.|我們靠著更換供應商，達成了 15% 的成本降低。|hesitate;participate
 
 @KPI|n.|關鍵績效指標|3
-On-time delivery is one of our most important [KPIs].|準時交貨是我們最重要的關鍵績效指標之一。|quorum;venue
-Each department has three [KPIs] for this year.|每個部門今年有三個關鍵績效指標。|quorum;venue
-We review the [KPIs] at the monthly meeting.|我們在月會上檢討關鍵績效指標。|quorum;venue
-Our scrap rate [KPI] is 2%, but we are at 3.5% now.|我們報廢率的指標是 2%，但現在是 3.5%。|quorum;venue
-The [KPIs] are shown on the screen in the factory.|關鍵績效指標顯示在工廠的螢幕上。|quorum;venue
-It's hard to choose a good [KPI] for an R&D team.|要為研發團隊選出好的績效指標很難。|quorum;venue
+On-time delivery is one of our most important [KPIs].|準時交貨是我們最重要的關鍵績效指標之一。|attendee;handout
+Each department has three [KPIs] for this year.|每個部門今年有三個關鍵績效指標。|venue;attendee
+We review the [KPIs] at the monthly meeting.|我們在月會上檢討關鍵績效指標。|attendee;majority
+Our scrap rate [KPI] is 2%, but we are at 3.5% now.|我們報廢率的指標是 2%，但現在是 3.5%。|venue;attendee
+The [KPIs] are shown on the screen in the factory.|關鍵績效指標顯示在工廠的螢幕上。|projector;majority
+It's hard to choose a good [KPI] for an R&D team.|要為研發團隊選出好的績效指標很難。|quorum;majority
 
 @assess|v.|評估|3
-We need to [assess] the risk before we change the design.|改設計之前，我們需要評估風險。|adjourn;digress
-The engineer came to [assess] the damage to the machine.|工程師來評估機器的損壞情形。|adjourn;digress
-How do you [assess] a new supplier's quality before the first order?|第一次下單前，你怎麼評估新供應商的品質？|adjourn;digress
-The new operators are [assessed] after three months.|新操作員三個月後要接受評核。|adjourn;digress
-It's too early to [assess] the effect of the price increase.|現在評估漲價的影響還太早。|adjourn;convene
-Please [assess] whether we need a bigger motor.|請評估我們是否需要更大的馬達。|adjourn;convene
+We need to [assess] the risk before we change the design.|改設計之前，我們需要評估風險。|reply;object
+The engineer came to [assess] the damage to the machine.|工程師來評估機器的損壞情形。|apologize;participate
+How do you [assess] a new supplier's quality before the first order?|第一次下單前，你怎麼評估新供應商的品質？|respond;object
+The new operators are [assessed] after three months.|新操作員三個月後要接受評核。|attend;object
+It's too early to [assess] the effect of the price increase.|現在評估漲價的影響還太早。|hesitate;participate
+Please [assess] whether we need a bigger motor.|請評估我們是否需要更大的馬達。|object;attend
 
 @summarize|v.|總結；摘要|2
-Can you [summarize] the meeting in a short email?|你可以用一封短 email 摘要這次會議嗎？|adjourn;digress
-Before we finish, let me [summarize] what we've decided.|結束前，我來總結一下我們決定的事。|adjourn;digress
-The report [summarizes] the test results on the first page.|報告在第一頁總結了測試結果。|adjourn;digress
-Please [summarize] the customer's main complaints in one page.|請用一頁摘要客戶的主要抱怨。|adjourn;digress
-He [summarized] a 50-page report in three slides.|他把五十頁的報告濃縮成三張投影片。|adjourn;digress
-To [summarize], the problem is the seal, not the pump.|總結一下，問題在油封，不在泵浦。|adjourn;convene
+Can you [summarize] the meeting in a short email?|你可以用一封短 email 摘要這次會議嗎？|reply;object
+Before we finish, let me [summarize] what we've decided.|結束前，我來總結一下我們決定的事。|attend;participate
+The report [summarizes] the test results on the first page.|報告在第一頁總結了測試結果。|apologize;object
+Please [summarize] the customer's main complaints in one page.|請用一頁摘要客戶的主要抱怨。|respond;participate
+He [summarized] a 50-page report in three slides.|他把五十頁的報告濃縮成三張投影片。|hesitate;object
+To [summarize], the problem is the seal, not the pump.|總結一下，問題在油封，不在泵浦。|object;attend
 
 @take notes|v.|做筆記|1|idiom
 Please [take notes] during the meeting and send them to everyone.|開會時請做筆記，並寄給大家。|make sense;move on
@@ -1350,17 +1350,17 @@ She [took notes] on everything the trainer said.|她把講師說的每件事都�
 I forgot to [take notes], so I don't remember the numbers.|我忘了做筆記，所以不記得那些數字。|make sense;move on
 
 @circulate|v.|傳閱；分發|3
-Please [circulate] the minutes to all attendees by tomorrow.|請在明天前把會議記錄分發給所有與會者。|adjourn;digress
-The new safety rules were [circulated] by email last week.|新的安全規定上週已用 email 發給大家。|adjourn;digress
-I'll [circulate] the draft for comments before Friday.|我會在星期五前把草稿傳給大家提供意見。|adjourn;digress
-The agenda was [circulated] two days before the meeting.|議程在會議前兩天就發出去了。|adjourn;digress
-Could you [circulate] this report to the managers?|你可以把這份報告傳給各位主管嗎？|adjourn;digress
-Please don't [circulate] this document outside the company.|請不要把這份文件傳到公司外面。|adjourn;digress
+Please [circulate] the minutes to all attendees by tomorrow.|請在明天前把會議記錄分發給所有與會者。|reply;object
+The new safety rules were [circulated] by email last week.|新的安全規定上週已用 email 發給大家。|attend;object
+I'll [circulate] the draft for comments before Friday.|我會在星期五前把草稿傳給大家提供意見。|apologize;participate
+The agenda was [circulated] two days before the meeting.|議程在會議前兩天就發出去了。|respond;object
+Could you [circulate] this report to the managers?|你可以把這份報告傳給各位主管嗎？|hesitate;participate
+Please don't [circulate] this document outside the company.|請不要把這份文件傳到公司外面。|reply;object
 
 @distribute|v.|分發；配送|2
-Please [distribute] the handouts before the presentation starts.|簡報開始前請把講義發下去。|adjourn;digress
-We [distribute] our products through dealers in Asia.|我們透過亞洲的經銷商銷售產品。|adjourn;digress
-The work was not [distributed] evenly among the team.|工作沒有平均分配給團隊成員。|adjourn;digress
-The new manuals will be [distributed] to all customers.|新手冊會發給所有客戶。|adjourn;digress
-I [distributed] the test samples to three labs.|我把測試樣品分送到三間實驗室。|adjourn;digress
-Who will [distribute] the meeting minutes to the other departments?|誰負責把會議記錄發給其他部門？|adjourn;digress
+Please [distribute] the handouts before the presentation starts.|簡報開始前請把講義發下去。|apologize;object
+We [distribute] our products through dealers in Asia.|我們透過亞洲的經銷商銷售產品。|respond;object
+The work was not [distributed] evenly among the team.|工作沒有平均分配給團隊成員。|attend;participate
+The new manuals will be [distributed] to all customers.|新手冊會發給所有客戶。|attend;object
+I [distributed] the test samples to three labs.|我把測試樣品分送到三間實驗室。|hesitate;participate
+Who will [distribute] the meeting minutes to the other departments?|誰負責把會議記錄發給其他部門？|reply;object
