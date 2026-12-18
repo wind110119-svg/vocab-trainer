@@ -930,7 +930,7 @@ If you forget the part number, search the vault by the "Description" [attribute]
 Copy the [attributes] from the model to the drawing.|把模型的屬性複製到圖面。|grid;origin
 Reliability is the most important [attribute] of an industrial pump.|可靠度是工業泵浦最重要的特質。|grid;origin
 
-@coordinate|n.|座標|2
+@coordinate#1|n.|座標|2
 Enter the [coordinates] of the hole center as X50, Y30.|把孔中心的座標輸入成 X50、Y30。|grid;layer
 The CMM measures the [coordinates] of each point.|三次元量測每個點的座標。|grid;layer
 Use [coordinate] dimensioning for parts with many holes.|孔很多的零件，用座標式尺寸標註。|grid;layer
@@ -986,7 +986,7 @@ The [export] failed because the file name has a special character.|因為檔名�
 [Export] the BOM to Excel so purchasing can use it.|把 BOM 匯出到 Excel 給採購用。|mirror;revolve
 Can you [export] the model in an older Inventor format?|你可以把模型匯出成舊版的 Inventor 格式嗎？|mirror;revolve
 
-@convert|v.|轉換|2
+@convert|v.|轉換|2|verb
 [Convert] the inch dimensions on the old drawing to millimeters.|把舊圖面上的英制尺寸轉換成公釐。|mirror;zoom
 We [converted] the old 2D drawings into 3D models.|我們把舊的 2D 圖面轉成 3D 模型。|zoom;mirror
 Use a free tool to [convert] the DWG file to PDF.|用免費工具把 DWG 檔轉成 PDF。|zoom;mirror
@@ -1236,7 +1236,7 @@ Price information in this email is [confidential] and must not be forwarded.|這
 We signed an NDA to keep the customer's design [confidential].|我們簽了保密協議，對客戶的設計保密。|interchangeable;tangent
 Do not leave [confidential] drawings on the printer.|不要把機密圖面留在印表機上。|interchangeable;tangent
 
-@specify|v.|註明；規定；指定|2
+@specify|v.|註明；規定；指定|2|verb
 The drawing does not [specify] the surface treatment.|圖面沒有註明表面處理。|deburr;knurl
 Please [specify] the thread type: metric or inch.|請註明螺紋類型：公制還是英制。|deburr;knurl
 The customer [specified] stainless steel for all wetted parts.|客戶指定所有接液零件都用不鏽鋼。|deburr;mirror
@@ -1244,7 +1244,7 @@ Unless the drawing [specifies] otherwise, use the general tolerance.|除非圖�
 [Specify] the material in the title block, not in a note.|材質要標在標題欄，不要寫在註記裡。|deburr;mirror
 The contract [specifies] a delivery time of eight weeks.|合約規定交期為八週。|deburr;mirror
 
-@modify|v.|修改；改造|1
+@modify|v.|修改；改造|1|verb
 We need to [modify] the bracket so it fits the new motor.|我們需要修改支架，才能配新的馬達。|zoom;export
 Do not [modify] a released drawing without an ECN.|沒有 ECN 不能修改已發行的圖面。|zoom;knurl
 The machine was [modified] to run at a higher pressure.|這台機器經過改造，可以在更高的壓力下運轉。|zoom;knurl
@@ -1252,7 +1252,7 @@ Do you know who [modified] this file last?|你知道最後是誰修改了這個�
 The customer asked us to [modify] the guard for easier cleaning.|客戶要求我們修改護罩，方便清潔。|zoom;knurl
 If you [modify] the model, the drawing changes too.|如果你修改模型，圖面也會跟著改。|zoom;knurl
 
-@update|v./n.|更新；最新消息|1
+@update|v./n.|更新；最新消息|1|verb
 Please [update] the BOM after the ECN is approved.|ECN 核准後，請更新 BOM。|zoom;knurl
 The drawing views did not [update] after the model changed.|模型改了之後，圖面視圖沒有更新。|knurl;deburr
 Download the latest software [update] before the test.|測試前先下載最新的軟體更新。|knurl;deburr

@@ -147,7 +147,7 @@ It is hard to [estimate] the lead time for custom parts.|客製件的交期很�
 Our first [estimate] was too low; the real cost was double.|我們一開始估得太低，實際成本是兩倍。|catalog;sample
 The engineer [estimated] the cost of the new mold at about NT$800,000.|工程師估計新模具的成本大約新台幣 80 萬元。|approve;deliver
 
-@approve|v.|核准；批准|1
+@approve|v.|核准；批准|1|verb
 The manager must [approve] all orders over $10,000.|超過一萬美元的訂單都需要主管核准。|estimate;deliver
 The customer [approved] the drawings yesterday, so we can start production.|客戶昨天核准了圖面，所以我們可以開始生產。|estimate;negotiate
 We are waiting for the budget to be [approved].|我們在等預算核准。|deliver;sample
@@ -235,7 +235,7 @@ Do you want us to ship what we have and [backorder] the rest?|要我們先出現
 Our [backorder] list is getting longer every week.|我們的缺貨待補清單每週都在變長。|deposit;discount
 We will ship the [backorder] as soon as the new parts arrive.|新零件一到，我們就會把缺貨待補的那批出掉。|budget;deposit
 
-@revise|v.|修改；修訂|2
+@revise|v.|修改；修訂|2|verb
 Please [revise] the quote and remove the shipping cost.|請修改報價，把運費拿掉。|approve;estimate
 We [revised] the drawing three times before the customer was happy with it.|這張圖我們改了三次，客戶才滿意。|approve;deliver
 The customer asked us to [revise] the delivery date.|客戶要求我們修改交期。|deliver;budget
@@ -509,7 +509,7 @@ The [order confirmation] shows a lead time of eight weeks, not six.|訂單確認
 Please check the [order confirmation] carefully and tell us about any mistakes.|請仔細核對訂單確認書，如有錯誤請告訴我們。|counteroffer;subtotal
 We have not received an [order confirmation] for PO-3317 yet.|我們還沒收到 PO-3317 的訂單確認。|counteroffer;subtotal
 
-@acknowledge|v.|確認收到；承認|3|mail
+@acknowledge|v.|確認收到；承認|3|mail,verb
 Please [acknowledge] receipt of this purchase order within two days.|請在兩天內確認收到這張採購單。|authorize;expedite
 The supplier [acknowledged] our order but did not give a delivery date.|供應商確認收到訂單，但沒有給交期。|expedite;lower
 We [acknowledge] that the parts were shipped late.|我們承認零件出貨晚了。|authorize;expedite
@@ -597,7 +597,7 @@ The [requisition] must show the part number, quantity and reason.|請購單要�
 Engineering creates the [requisition], and purchasing turns it into a PO.|工程部開請購單，採購再轉成採購單。|rebate;concession
 Each [requisition] over NT$100,000 needs the general manager's signature.|每張超過新台幣 10 萬元的請購單都要總經理簽名。|rebate;concession
 
-@authorize|v.|授權；核准|2
+@authorize|v.|授權；核准|2|verb
 Only the general manager can [authorize] payments over $50,000.|只有總經理能核准超過 5 萬美元的付款。|acknowledge;amend
 We are not [authorized] to change the price.|我們無權更改價格。|acknowledge;expedite
 Who [authorized] this purchase? It was not in the budget.|這筆採購是誰核准的？預算裡沒有這一項。|bargain;lower
@@ -693,7 +693,7 @@ She is responsible for the [sourcing] of electronic parts.|她負責電子零件
 Local [sourcing] shortens lead times and reduces shipping costs.|在地採購可以縮短交期並降低運費。|rebate;concession
 We need better [sourcing] for castings; our only supplier is too slow.|鑄件需要找更好的貨源，我們唯一的供應商太慢了。|rebate;concession
 
-@evaluate|v.|評估；評鑑|2
+@evaluate|v.|評估；評鑑|2|verb
 We [evaluate] each supplier on quality, price and delivery.|我們從品質、價格和交期來評鑑每家供應商。|acknowledge;expedite
 The engineers are [evaluating] two different pumps for the new press.|工程師正在為新壓床評估兩款不同的泵浦。|acknowledge;expedite
 Please send a sample so we can [evaluate] it.|請寄樣品來，我們才能評估。|acknowledge;expedite
@@ -1205,7 +1205,7 @@ Thank you for the invitation, but I must [decline].|謝謝邀請，但我必須�
 Our bank [declined] the payment because the account details were wrong.|帳戶資料有誤，所以我們的銀行拒絕了這筆付款。|replenish;terminate
 They politely [declined] to give us a cost breakdown.|他們客氣地拒絕提供成本明細。|replenish;terminate
 
-@reject|v.|拒收；拒絕；退件|2
+@reject|v.|拒收；拒絕；退件|2|verb
 We [rejected] the shipment because half of the parts were rusty.|一半的零件生鏽了，所以我們拒收這批貨。|replenish;reconcile
 The customer [rejected] our price and chose another supplier.|客戶拒絕了我們的價格，選了別的供應商。|replenish;reconcile
 [Rejected] parts must be returned within seven days.|被退的零件必須在七天內退回。|replenish;reconcile
