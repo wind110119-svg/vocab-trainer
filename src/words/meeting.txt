@@ -225,7 +225,7 @@ The team [brainstormed] ways to shorten the cycle time.|團隊腦力激盪想辦
 Write down everything during the [brainstorm]; we'll choose later.|腦力激盪時把所有東西都寫下來，之後再挑。|quorum;attendance
 Before designing the fixture, we should [brainstorm] a few different concepts.|設計治具之前，我們應該先腦力激盪出幾種不同的概念。|adjourn;postpone
 
-@workshop|n.|工作坊；研習會|2
+@workshop#1|n.|工作坊；研習會|2
 I attended a two-day [workshop] on GD&T last month.|我上個月參加了兩天的幾何公差工作坊。|attendee;KPI
 The supplier held a [workshop] to teach us about their new sensors.|供應商辦了一場工作坊，教我們他們的新感測器。|KPI;venue
 In the [workshop], each group designed a simple gripper.|在工作坊中，每一組都設計了一個簡單的夾爪。|attendee;KPI
@@ -981,13 +981,15 @@ I'll email you the [next steps] after the meeting.|會後我會用 email 寄給�
 As a [next step], we will visit the customer's factory.|下一步，我們會去參觀客戶的工廠。|projector;attendee
 We can't take the [next step] until the budget is approved.|預算核准前，我們不能進行下一步。|attendee;presenter
 
-@due date|n.|到期日；截止日|2
+@due date|n.|到期日；截止日|2|mfg
 The [due date] for this report is next Friday.|這份報告的截止日是下週五。|attendee;projector
 Please write a [due date] next to each action item.|請在每個待辦事項旁寫上期限。|projector;presenter
 We missed the [due date] because the parts arrived late.|因為零件晚到，我們錯過了截止日。|presenter;whiteboard
 Can we move the [due date] to the end of the month?|可以把期限延到月底嗎？|quorum;majority
 The invoice [due date] is 30 days after delivery.|發票的付款到期日是交貨後 30 天。|attendee;presenter
 The [due date] is close, so let's work on it today.|期限快到了，我們今天就來處理吧。|projector;whiteboard
+Please sort the open work orders by [due date].|請把未完成的工單依交期排序。|bolt circle;leader line
+The customer moved the [due date] forward by one week.|客戶把交期提前了一週。|title block;bolt circle
 
 @on schedule|phr.|按照進度；準時|2|idiom
 Good news: the project is [on schedule] so far.|好消息：專案到目前為止都照進度走。|in favor of;off topic
@@ -1093,29 +1095,35 @@ Can you get extra [resources] from the other department?|你能從別的部門�
 Most of our [resources] are used on customer orders.|我們大部分的資源都用在客戶訂單上。|attendee;presenter
 We need to plan our [resources] carefully for next year.|我們需要仔細規劃明年的資源。|presenter;quorum
 
-@workload|n.|工作量|2
+@workload|n.|工作量|2|mfg
 My [workload] is very heavy this month because of the trade show.|因為展覽，我這個月工作量很重。|attendee;presenter
 We need to share the [workload] more evenly.|我們需要更平均地分擔工作量。|presenter;projector
 Hiring another engineer will reduce everyone's [workload] a lot.|再雇一位工程師會大幅減輕大家的工作量。|projector;quorum
 The [workload] increases a lot before the trade show.|展覽前工作量會大增。|handout;quorum
 Can you take this task, or is your [workload] too high?|你可以接這個任務嗎？還是你的工作量太大了？|attendee;projector
 The manager checks the [workload] of each team every week.|經理每週檢查各組的工作量。|presenter;quorum
+Check the [workload] of each machine before you accept the rush order.|接急單之前，先查看每台機器的負荷。|clearance;inertia
+The [workload] is uneven: the lathes are busy, but the mills are idle.|負荷不平均：車床很忙，銑床卻閒著。|backlash;inertia
 
-@manpower|n.|人力|2
+@manpower|n.|人力|2|mfg
 We don't have enough [manpower] to finish this by Friday.|我們沒有足夠的人力在星期五前完成。|quorum;presenter
 More [manpower] is needed on the assembly line.|組裝線需要更多人力。|presenter;whiteboard
 Automation helps us save [manpower] on simple, repetitive jobs.|自動化幫我們在簡單、重複的工作上節省人力。|whiteboard;quorum
 The project is delayed because of a lack of [manpower].|專案因為人力不足而延遲。|quorum;presenter
 We will add [manpower] from the service team next week.|下週我們會從服務部調人力過來。|whiteboard;presenter
 How much [manpower] does this installation job need, and for how long?|這份安裝工作需要多少人力、多長時間？|quorum;whiteboard
+We moved [manpower] from the paint shop to assembly.|我們把人力從噴漆廠調到組裝。|torque;clearance
+[Manpower] planning is done every Friday for the next week.|每週五會規劃下週的人力配置。|friction;torque
 
-@bottleneck|n.|瓶頸|3
+@bottleneck|n.|瓶頸|3|mfg
 The painting process is the [bottleneck] of our production.|塗裝製程是我們生產的瓶頸。|attendee;projector
 We bought a second machine to remove the [bottleneck].|我們多買了一台機器來消除瓶頸。|projector;presenter
 Slow approvals are a [bottleneck] in our design process.|核准太慢是我們設計流程的瓶頸。|presenter;attendee
 Where is the [bottleneck] in the assembly line?|組裝線的瓶頸在哪裡？|quorum;presenter
 Testing has become a [bottleneck] because we only have one test bench.|測試成了瓶頸，因為我們只有一座測試台。|attendee;presenter
 Once we fixed the [bottleneck], output increased by 20%.|解決瓶頸之後，產量增加了 20%。|presenter;quorum
+Find the [bottleneck] before you try to speed up the line.|想讓產線變快之前，先找出瓶頸。|gasket;bracket
+Improving a station that is not the [bottleneck] does not increase output.|改善非瓶頸的工站，並不會提高產量。|gasket;flywheel
 
 @challenge|n.|挑戰|2
 Finding skilled workers is a big [challenge] for us.|找到熟練的員工對我們是一大挑戰。|attendee;presenter
@@ -1133,13 +1141,15 @@ Please copy your [manager] on the email to the customer.|寄給客戶的信請�
 The factory [manager] showed the visitors around the plant.|廠長帶訪客參觀工廠。|venue;target
 She was promoted to [manager] after five years.|她五年後升為經理。|agenda;KPI
 
-@supervisor|n.|主管；領班；督導|2
+@supervisor|n.|主管；領班；督導|2|mfg
 Report any accident, even a small one, to your [supervisor] immediately.|任何事故，就算很小，都要立刻向你的主管報告。|agenda;milestone
 The night shift [supervisor] checked every machine before leaving.|夜班領班離開前檢查了每台機器。|workload;agenda
 Ask your [supervisor] if you can leave early.|問你的主管你能不能提早離開。|KPI;agenda
 The [supervisor] trains new operators on the line.|領班在產線上訓練新操作員。|bottleneck;milestone
 My [supervisor] signed my overtime form this morning.|我的主管今天早上簽了我的加班單。|agenda;workload
 Each line has one [supervisor] and ten operators.|每條產線有一位領班和十位操作員。|agenda;KPI
+The [supervisor] checks the production report at the end of each shift.|組長每班結束時都會檢查生產日報。|flange;gasket
+She was promoted to line [supervisor] last year.|她去年升為產線組長。|bracket;flange
 
 @team leader|n.|組長；團隊負責人|2
 Each [team leader] reports progress at the Monday meeting.|每位組長在週一會議上報告進度。|agenda;milestone

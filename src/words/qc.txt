@@ -283,13 +283,15 @@ Find the [AQL] in the sampling table to get the accept number.|在抽樣表裡�
 With an [AQL] of 2.5, we can accept up to three defects in this lot.|AQL 是 2.5 時，這批最多可以接受三件不良。|CMM;lot number
 Cosmetic defects usually have a higher [AQL] than safety defects.|外觀缺點的 AQL 通常比安全缺點高。|CMM;lot number
 
-@lot|n.|批；批次|2
+@lot|n.|批；批次|2|mfg
 This [lot] contains 500 pieces, so we will check 50 samples.|這批有 500 件，所以我們會抽 50 件。|AQL;CMM
 The whole [lot] was rejected because of rust.|整批因為生鏽被判退。|AQL;CMM
 Do not mix parts from different [lots] in the same box.|不同批的零件不要混在同一箱。|AQL;CMM
 We found the same defect in the next [lot] from the supplier.|供應商的下一批也發現同樣的不良。|AQL;CMM
 Each [lot] must come with its own material certificate.|每一批都必須附上自己的材質證明。|AQL;checklist
 Only one [lot] was affected by the wrong heat treatment.|只有一批受到熱處理錯誤的影響。|AQL;checklist
+Please write the [lot] number on the inspection report.|請在檢驗報告上寫上批號。|hinge;flange
+We can trace every part back to its material [lot].|我們可以把每個零件追溯到它的材料批號。|hinge;flywheel
 
 @lot number|n.|批號|2
 Write the [lot number] on every box before it goes to the warehouse.|每一箱入庫前都要寫上批號。|AQL;CMM
@@ -403,29 +405,35 @@ Please report the weekly [defect rate] at Monday's meeting.|請在週一的會�
 A high [defect rate] usually means the process is not under control.|不良率高，通常表示製程沒有受控。|lot number;checklist
 We calculate the [defect rate] by dividing the number of bad parts by the total.|不良率是用不良數除以總數算出來的。|lot number;checklist
 
-@yield#2|n.|良率|2
+@yield#2|n.|良率|2|mfg
 The [yield] of this process is only 85%.|這個製程的良率只有 85%。|lot number;checklist
 Better fixtures raised the [yield] from 90% to 98%.|更好的治具把良率從 90% 提高到 98%。|lot number;defect rate
 Low [yield] means we waste material and time.|良率低代表浪費材料和時間。|defect rate;lot number
 First-pass [yield] counts only parts that are good without rework.|一次良率只計算不用重工就合格的零件。|lot number;checklist
 We must improve the [yield] before we can lower the price.|我們必須先提升良率，才能降價。|lot number;checklist
 The [yield] dropped sharply when the humidity was high.|濕度高的時候，良率大幅下降。|lot number;checklist
+We improved the [yield] by adjusting the welding parameters.|我們調整焊接參數，提高了良率。|torque;backlash
+Our target is a [yield] of 98% on the new line.|新產線的目標良率是 98%。|backlash;torque
 
-@scrap|v./n.|報廢；廢料|2
+@scrap|v./n.|報廢；廢料|2|mfg
 These parts cannot be repaired, so we have to [scrap] them.|這些零件沒辦法修，只能報廢。|rework;inspect
 We put the [scrap] in the metal bin behind the factory.|我們把廢料放到工廠後面的金屬回收桶。|rework;sampling
 The whole lot was [scrapped] because of the wrong material.|整批因為用錯材料而報廢。|inspect;calibrate
 Is it cheaper to rework these parts or to [scrap] them?|這些零件重工比較便宜，還是報廢比較便宜？|calibrate;measure
 [Scrap] and rework are the biggest quality costs in our plant.|報廢和重工是我們工廠最大的品質成本。|dent;burr
 The engineer must sign before any part is [scrapped].|任何零件報廢之前，都必須經過工程師簽核。|calibrate;dent
+The [scrap] rate on this line is less than 1%.|這條線的報廢率不到 1%。|backlash;inertia
+We sell our steel [scrap] to a recycling company every month.|我們每個月把廢鐵賣給回收公司。|backlash;inertia
 
-@rework|v./n.|重工；返工|2
+@rework|v./n.|重工；返工|2|mfg
 The holes are too small, so we will [rework] them with a reamer.|孔太小，所以我們會用鉸刀重工。|scrap;inspect
 [Rework] takes time and must be checked again by QC.|重工很花時間，而且必須再由品管檢查一次。|scrap;sampling
 All [reworked] parts must be inspected again before they are used.|所有重工過的零件，使用前都必須重新檢驗。|scrap;calibrate
 The oversize shafts can be [reworked] on the grinder.|尺寸偏大的軸可以上磨床重工。|scrap;calibrate
 We spent three days on [rework] because of a drawing error.|因為圖面錯誤，我們花了三天重工。|scrap;calibration
 Can these parts be [reworked], or must they be scrapped?|這些零件可以重工嗎？還是一定要報廢？|calibrate;inspect
+Record every [rework] job so we can find the root cause.|每一筆重工都要記錄，才能找出根本原因。|backlash;inertia
+The welds were [reworked] after the customer found cracks.|客戶發現裂痕之後，焊道都重工過了。|lubricate;align
 
 @quarantine|v./n.|隔離（待判定）|3
 [Quarantine] all parts from this lot until we know the cause.|在查出原因之前，這批的零件全部隔離。|rework;scrap
@@ -475,13 +483,15 @@ A [waiver] is valid only for the quantity written on it.|特許只對上面寫�
 We applied for a [waiver] to use a different paint color.|我們申請特許，改用不同的油漆顏色。|lot number;AQL
 The [waiver] expires at the end of this month.|這份特許在本月底到期。|lot number;AQL
 
-@burr|n.|毛邊；毛刺|2
+@burr|n.|毛邊；毛刺|2|mfg
 Remove the [burrs] from the edge after drilling.|鑽孔後要把邊緣的毛邊去掉。|porosity;dent
 A sharp [burr] on the edge cut the operator's finger.|邊緣一個銳利的毛邊割傷了操作員的手指。|dent;porosity
 [Burrs] inside the port can damage the O-ring.|油口裡的毛刺可能會刮傷 O 形環。|porosity;discoloration
 Every hole must be free of [burrs] before assembly.|組裝前，每個孔都不可以有毛邊。|discoloration;dent
 The [burr] on this part is about 0.3 mm high.|這個零件上的毛邊大約 0.3 mm 高。|porosity;discoloration
 The new cutting tool leaves fewer [burrs] on the edges.|新刀具在邊緣留下的毛邊比較少。|porosity;rust
+Drilling always leaves a [burr] on the exit side of the hole.|鑽孔一定會在孔的出口側留下毛邊。|kanban;feeder
+[Burrs] on the threads can make the nut hard to turn.|螺紋上的毛邊會讓螺帽很難轉動。|kanban;feeder
 
 @scratch|n./v.|刮痕；刮傷|1
 There is a deep [scratch] on the sealing surface.|密封面上有一道很深的刮痕。|burr;porosity
@@ -923,13 +933,14 @@ Every [procedure] must be approved before it is used.|每份程序文件都必�
 The [procedure] explains who does what and when.|程序文件說明了誰在什麼時候做什麼事。|evidence;finding
 Is there a written [procedure] for handling customer complaints?|處理客訴有書面的程序嗎？|evidence;finding
 
-@work instruction|n.|作業指導書|3
+@work instruction|n.|作業指導書|3|mfg
 The [work instruction] shows each assembly step with photos.|作業指導書用照片說明每一個組裝步驟。|quality manual;finding
 Post the [work instruction] next to the machine.|把作業指導書貼在機台旁邊。|quality manual;finding
 The torque values are written in the [work instruction].|扭力值寫在作業指導書裡。|quality manual;finding
 New operators must read the [work instruction] before they start.|新進操作員開工前，必須先看作業指導書。|finding;evidence
 The [work instruction] was not updated after the design change.|設計變更後，作業指導書沒有跟著更新。|finding;evidence
 A good [work instruction] uses simple words and clear pictures.|好的作業指導書用字簡單、圖片清楚。|finding;evidence
+We wrote the [work instruction] in both Chinese and Vietnamese.|我們用中文和越南文寫了作業指導書。|title block;bolt circle
 
 @quality manual|n.|品質手冊|3
 The [quality manual] describes our whole quality system.|品質手冊描述了我們整個品質系統。|work instruction;checklist

@@ -820,7 +820,7 @@ Reduce the [acceleration] so the parts do not fall off the conveyor.|降低加�
 The sensor measured the [acceleration] of the machine during the earthquake.|感測器量測了地震時機器的加速度。|efficiency;backlash
 Newton's law says force equals mass times [acceleration].|牛頓定律說，力等於質量乘以加速度。|efficiency;backlash
 
-@efficiency|n.|效率|2
+@efficiency|n.|效率|2|mfg
 The [efficiency] of this pump drops when the oil is too hot.|油溫太高時，這台泵浦的效率會下降。|inertia;backlash
 A worm gear has lower [efficiency] than a spur gear.|蝸桿蝸輪的效率比正齒輪低。|preload;resonance
 The new motor improved the energy [efficiency] by 10%.|新馬達讓能源效率提升了 10%。|inertia;backlash
@@ -836,7 +836,7 @@ The [ratio] of length to diameter should be less than 10.|長度與直徑的比�
 The defect [ratio] dropped from 3% to 1%.|不良率從 3% 降到 1%。|pitch;torque
 Change the pulley size to get the right speed [ratio].|改變皮帶輪的大小，以得到正確的速比。|pitch;torque
 
-@capacity|n.|容量；能力；產能|2
+@capacity|n.|容量；能力；產能|2|mfg
 The crane has a lifting [capacity] of 5 tons.|這台吊車的吊重能力是 5 噸。|efficiency;inertia
 The tank has a [capacity] of 200 liters.|油箱容量是 200 公升。|efficiency;inertia
 Our production [capacity] is 50 machines per month.|我們的產能是每個月 50 台。|inertia;backlash
@@ -1054,7 +1054,7 @@ The safety [mechanism] stops the press if the door opens.|門一打開，安全�
 Can you explain how the locking [mechanism] works?|你能解釋一下鎖定機構是怎麼運作的嗎？|efficiency;inertia
 We need a [mechanism] to turn the part over automatically.|我們需要一個能自動把工件翻面的機構。|ratio;resonance
 
-@component|n.|元件；零組件|1
+@component|n.|元件；零組件|1|mfg
 Each [component] in the machine has its own part number.|機器裡的每個元件都有自己的料號。|inertia;ratio
 The motor is the most expensive [component] in the machine.|馬達是這台機器裡最貴的元件。|inertia;ratio
 We buy standard [components] and make the special parts ourselves.|標準元件我們用買的，特殊零件自己做。|inertia;ratio
@@ -1062,7 +1062,7 @@ One failed [component] can stop the whole production system.|一個元件故障�
 Check that all [components] are listed in the BOM.|確認所有元件都有列在 BOM 裡。|inertia;ratio
 The kit includes all the [components] you need.|這套套件包含你需要的所有元件。|inertia;ratio
 
-@prototype|n.|原型；樣機|2
+@prototype|n.|原型；樣機|2|mfg
 We will build a [prototype] before mass production.|量產之前，我們會先做一台樣機。|inertia;efficiency
 The first [prototype] showed several design problems we had not expected.|第一台原型機暴露出好幾個我們沒預料到的設計問題。|inertia;efficiency
 The [prototype] parts were made with a 3D printer.|原型件是用 3D 列印做的。|resonance;efficiency
@@ -1070,7 +1070,7 @@ Testing the [prototype] in the customer's factory took three weeks.|在客戶工
 The customer wants to see the [prototype] next month.|客戶下個月想看樣機。|inertia;resonance
 We changed the bracket design after the [prototype] test.|樣機測試之後，我們修改了支架設計。|inertia;resonance
 
-@layout|n.|配置；布置；版面|2
+@layout|n.|配置；布置；版面|2|mfg
 The machine [layout] must leave space for maintenance.|機台配置必須保留維修空間。|inertia;fatigue
 We changed the factory [layout] to shorten the material flow.|我們調整了工廠布置，縮短物料流動路線。|inertia;fatigue
 Please send me the [layout] of the control panel.|請把操作面板的配置圖寄給我。|inertia;fatigue
@@ -1326,7 +1326,7 @@ We found heavy [corrosion] on the bolts near the sea.|我們發現靠海的螺�
 Two different metals in contact with water can cause [corrosion].|兩種不同金屬接觸又碰到水，可能造成腐蝕。|inertia;resonance
 Check the inside of the tank for [corrosion] every year.|每年檢查桶槽內部有沒有腐蝕。|inertia;resonance
 
-@maintenance|n.|保養；維護|2|service
+@maintenance|n.|保養；維護|2|service,mfg
 Regular [maintenance] keeps the machine running well for many years.|定期保養讓機器多年保持良好運轉。|assembly;machining
 Turn off the power before any [maintenance] work.|進行任何保養工作前都要先關電源。|machining;heat treatment
 The [maintenance] schedule is in chapter 5 of the manual.|保養計畫在手冊第 5 章。|machining;heat treatment

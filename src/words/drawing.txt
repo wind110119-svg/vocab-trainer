@@ -300,7 +300,7 @@ If the [general tolerance] is not stated, the shop will have to guess.|如果沒
 A looser [general tolerance] can reduce machining cost.|放寬一般公差可以降低加工成本。|centerline;leader line
 Only critical dimensions have their own tolerance; the rest use the [general tolerance].|只有關鍵尺寸有自己的公差，其他都用一般公差。|centerline;leader line
 
-@deburr|v.|去毛邊|3
+@deburr|v.|去毛邊|3|mfg
 [Deburr] all holes after drilling, especially where the O-rings pass through.|鑽孔後所有孔都要去毛邊，尤其是 O 型環會通過的地方。|knurl;zoom
 The note says to [deburr] and remove all sharp edges.|註記寫著要去毛邊，並除去所有銳邊。|zoom;revolve
 Sharp edges that are not [deburred] can cut the assembly worker's hands.|沒去毛邊的銳邊可能會割傷組裝人員的手。|zoom;revolve
