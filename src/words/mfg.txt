@@ -419,13 +419,15 @@ We [wasted] a whole day because the drawing was wrong.|因為圖面錯誤，我�
 Too much inventory on the shop floor is a hidden [waste].|現場庫存太多是一種隱藏的浪費。|bottleneck;foreman
 Walking across the factory to get tools is a [waste] of the operator's time.|走過整個工廠去拿工具，是在浪費作業員的時間。|bottleneck;throughput
 
-@waste#2|n.|廢料；廢棄物|2
+@waste#2|n.|廢料；廢棄物|2|safety
 Used coolant must be handled as industrial [waste].|用過的切削液必須當作事業廢棄物處理。|throughput;foreman
 Put oily rags in the [waste] bin with the red label.|沾油的抹布要丟進貼紅色標籤的廢棄物桶。|throughput;bottleneck
 A licensed company collects our [waste] oil every month.|一家合格的公司每個月來收我們的廢油。|throughput;foreman
 We keep metal [waste] separate from general trash.|我們把金屬廢料和一般垃圾分開。|throughput;bottleneck
 The paint line produces a lot of chemical [waste].|噴漆線會產生大量化學廢棄物。|throughput;foreman
 Reducing [waste] in the paint shop also reduces our disposal costs.|減少噴漆廠的廢棄物，也能降低處理費用。|throughput;bottleneck
+Hazardous [waste] must be stored in a locked area until it is collected.|有害廢棄物在收運前必須存放在上鎖的區域。|posture;bandage
+Oily [waste] can catch fire if it is left in a pile.|沾油的廢棄物堆在一起可能會起火。|posture;bandage
 
 @foolproof|adj.|防呆的|3
 The fixture is [foolproof]: the part only fits in the correct direction.|這個治具有防呆：零件只能以正確方向放入。|semi-finished;skilled
@@ -1053,13 +1055,15 @@ We raised the [workbench] so the workers do not have to bend over.|我們把工�
 The valve is repaired on the [workbench] in the service room.|閥在維修室的工作台上修理。|feeder;furnace
 Each assembler has a [workbench] with good lighting.|每位組裝員都有一張照明良好的工作桌。|furnace;feeder
 
-@forklift|n.|堆高機|1
+@forklift|n.|堆高機|1|safety
 Move the pallet to the warehouse with the [forklift].|用堆高機把棧板移到倉庫。|furnace;workbench
 Only licensed drivers may operate the [forklift] in the warehouse.|在倉庫裡，只有持證的駕駛可以操作堆高機。|furnace;feeder
 The [forklift] can lift up to three tons.|這台堆高機最多可以舉起三噸。|workbench;furnace
 Watch out for [forklifts] when you walk through the warehouse.|走過倉庫時要注意堆高機。|workbench;furnace
 The electric [forklift] is charged in the corner every night.|電動堆高機每晚都在角落充電。|furnace;workbench
 The machine has lifting slots so a [forklift] can move it.|機器設有叉孔，讓堆高機可以搬運。|feeder;workbench
+Never stand under the raised forks of a [forklift].|絕對不要站在堆高機舉起的貨叉下面。|ladder;scaffold
+Sound the horn when the [forklift] comes to a blind corner.|堆高機開到看不見的轉角時要按喇叭。|ladder;scaffold
 
 @overhead crane|n.|天車；橋式起重機|2
 Use the [overhead crane] to lift the frame onto the machine table.|用天車把機架吊到機台上。|torque wrench;work order
@@ -1069,13 +1073,15 @@ The [overhead crane] is inspected by an outside company every month.|天車每�
 We had to wait an hour because the [overhead crane] was busy.|天車在忙，我們只好等了一小時。|torque wrench;due date
 Never stand under a load hanging from the [overhead crane].|絕對不要站在天車吊著的貨物下方。|torque wrench;work order
 
-@hoist|n./v.|吊車；吊起|2
+@hoist|n./v.|吊車；吊起|2|safety
 Use the chain [hoist] to lift the motor.|用鏈條吊車把馬達吊起來。|furnace;workbench
 The engine was [hoisted] out of the frame.|引擎被從機架中吊出來。|anneal;quench
 The small electric [hoist] above the bench can lift 500 kg.|工作台上方的小型電動吊車可以吊 500 公斤。|furnace;feeder
 [Hoist] the part slowly and keep your hands away from the chain.|慢慢吊起零件，手要遠離鏈條。|anneal;quench
 We installed a small [hoist] above the workstation for heavy parts.|我們在工站上方裝了一台小吊車，用來吊重的零件。|furnace;workbench
 Check the hook of the [hoist] before every lift.|每次吊掛前都要檢查吊車的吊鉤。|workbench;furnace
+Inspect the [hoist] chain for wear and damage every month.|每月檢查吊車鏈條有沒有磨損或損傷。|walkway;pedestrian
+The [hoist] has a brake that holds the load if the power fails.|這台吊車有剎車，停電時能撐住負載。|walkway;pedestrian
 
 @pallet|n.|棧板；托盤|2
 Stack the boxes on a [pallet] and wrap them with plastic film.|把箱子疊在棧板上，用塑膠膜包起來。|furnace;workbench

@@ -597,7 +597,7 @@ The switch should cut the live wire, not the [neutral wire].|開關應該切斷�
 In a balanced three-phase system, almost no current flows in the [neutral wire].|在平衡的三相系統中，中性線幾乎沒有電流。|light bulb;power strip
 The inspector found that the [neutral wire] was thinner than the phase wires.|檢查員發現中性線比相線還細。|light bulb;power strip
 
-@live wire|n.|火線；帶電的電線|3
+@live wire|n.|火線；帶電的電線|3|safety
 Never touch a [live wire] even if you think the voltage is low.|即使你覺得電壓很低，也絕對不要碰帶電的電線。|heat sink;solar panel
 The fuse must be on the [live wire] side of the circuit.|保險絲必須裝在火線側。|heat sink;solar panel
 Use a voltage tester to find the [live wire] before you work.|作業前，用驗電筆找出火線。|heat sink;solar panel
@@ -621,7 +621,7 @@ The motor windings are made of enameled [copper] wire.|馬達繞組是漆包銅�
 [Copper] is more expensive than aluminum but has lower resistance.|銅比鋁貴，但電阻比較低。|rubber;insulation
 The ground bar in the panel is a strip of solid [copper].|電控箱裡的接地排是一條實心銅排。|rubber;insulation
 
-@grounding|n.|接地|2
+@grounding|n.|接地|2|safety
 Proper [grounding] of the machine protects people from electric shock.|機器確實接地，可以保護人員不會觸電。|polarity;frequency
 Check the [grounding] of the machine frame before you turn on the power.|送電之前，先檢查機架有沒有接地。|polarity;frequency
 Poor [grounding] can cause noise in the sensor signals.|接地不良會讓感測器訊號出現雜訊。|polarity;frequency
@@ -629,7 +629,7 @@ The inspector measured the [grounding] resistance of the whole factory.|檢查�
 Every metal cabinet needs its own [grounding] wire.|每個金屬電控箱都需要自己的接地線。|polarity;frequency
 The [grounding] rod was buried two meters deep next to the building.|接地棒埋在建築物旁兩公尺深的地方。|polarity;frequency
 
-@electric shock|n.|觸電；電擊|2
+@electric shock|n.|觸電；電擊|2|safety
 He got an [electric shock] when he touched the wet switch.|他碰到濕的開關，觸電了。|power factor;voltage drop
 Turn off the main breaker to avoid an [electric shock].|把總開關關掉，避免觸電。|power factor;voltage drop
 A small [electric shock] from static is painful but not dangerous.|靜電造成的小電擊會痛，但不危險。|power factor;voltage drop
@@ -637,7 +637,7 @@ The warning label says there is a risk of [electric shock] inside.|警告標籤�
 Rubber gloves protect the electrician from [electric shock].|橡膠手套能保護電工不會觸電。|power factor;voltage drop
 After the [electric shock], the worker was taken to the hospital for a check.|那名工人觸電後被送到醫院做檢查。|power factor;voltage drop
 
-@spark|n./v.|火花；冒火花|2
+@spark|n./v.|火花；冒火花|2|safety
 I saw a [spark] when I pulled out the plug.|我拔插頭的時候看到一道火花。|fuse;magnet
 The loose terminal was [sparking] inside the cabinet.|鬆脫的端子在電控箱裡冒火花。|dissipate;isolate
 A single [spark] can start a fire near the paint booth.|一點火花就可能在噴漆房附近引起火災。|fuse;magnet
@@ -645,13 +645,15 @@ The contacts of the old relay [spark] every time it switches.|那顆舊繼電器
 Grinding steel makes a lot of [sparks], so keep the oil away.|研磨鋼材會產生很多火花，所以油要遠離。|fuse;magnet
 The [spark] from the motor brushes is normal for this type of motor.|這種馬達的碳刷產生火花是正常的。|fuse;magnet
 
-@noise|n.|雜訊；噪音|1
+@noise|n.|雜訊；噪音|1|safety
 Electrical [noise] from the welder caused errors in the PLC.|電焊機的電氣雜訊讓 PLC 出現錯誤。|polarity;continuity
 The motor makes a strange [noise] when it slows down.|馬達減速時會發出奇怪的聲音。|polarity;continuity
 A [noise] filter on the power line solved the problem.|在電源線上加裝雜訊濾波器解決了問題。|polarity;continuity
 Shielded cable helps keep [noise] out of the analog signal.|隔離線有助於擋住類比訊號的雜訊。|polarity;continuity
 Customers complained about the high [noise] level of the pump.|客戶抱怨泵浦的噪音太大。|polarity;continuity
 The [noise] on the encoder signal disappeared after we fixed the ground.|我們把接地處理好之後，編碼器訊號上的雜訊就消失了。|polarity;continuity
+Long exposure to loud [noise] in the press shop can damage your hearing.|長時間暴露在沖壓廠的大噪音下會傷害聽力。|posture;ventilation
+We put the compressor in a separate room to reduce [noise] in the workshop.|我們把空壓機放在獨立房間，以降低工廠的噪音。|posture;ventilation
 
 @shield|n./v.|屏蔽；隔離層|2
 Connect the cable [shield] to ground at one end only.|電纜的屏蔽層只在一端接地。|fuse;coil
@@ -671,7 +673,7 @@ The [fuse] keeps blowing, so there must be a short circuit somewhere.|保險絲�
 Keep a box of spare [fuses] in every control cabinet.|每個電控箱都要放一盒備用保險絲。|buzzer;magnet
 A slow-blow [fuse] allows a short current peak when the motor starts.|延遲型保險絲允許馬達啟動時有短暫的電流峰值。|relay;encoder
 
-@circuit breaker|n.|斷路器；無熔絲開關|2
+@circuit breaker|n.|斷路器；無熔絲開關|2|safety
 The [circuit breaker] tripped when the heater shorted.|加熱器短路時，斷路器跳掉了。|wiring diagram;power strip
 Reset the [circuit breaker] only after you find the cause of the trip.|找到跳脫原因之後，才可以把斷路器復歸。|wiring diagram;power strip
 Each machine has its own [circuit breaker] in the main panel.|每台機器在總配電盤裡都有自己的斷路器。|wiring diagram;solar panel
@@ -713,7 +715,7 @@ Our factory is in the mountains, so every panel has a [surge protector].|我們�
 The window on the [surge protector] turns red when it needs replacing.|突波保護器上的小窗變紅時，就代表需要更換了。|heat sink;terminal block
 Plug the computers into a power strip with a built-in [surge protector].|電腦要插在內建突波保護的排插上。|heat sink;terminal block
 
-@interlock|n.|互鎖（裝置）|3
+@interlock|n.|互鎖（裝置）|3|safety
 The door [interlock] stops the machine when the guard is opened.|安全門互鎖裝置在防護門打開時會讓機器停止。|thermostat;buzzer
 Never bypass a safety [interlock] to save time.|絕對不要為了省時間把安全互鎖跳過。|thermostat;buzzer
 An electrical [interlock] prevents both contactors from closing at the same time.|電氣互鎖防止兩個電磁接觸器同時吸合。|thermostat;buzzer
@@ -721,7 +723,7 @@ The [interlock] switch on the door is broken, so the robot will not start.|門�
 The operator taped over the [interlock] sensor, which is very dangerous.|作業員用膠帶貼住互鎖感測器，這非常危險。|thermostat;buzzer
 The customer asked us to add an [interlock] between the press and the feeder.|客戶要求我們在壓床和送料機之間加互鎖。|thermostat;buzzer
 
-@emergency stop|n.|緊急停止（按鈕）|1
+@emergency stop|n.|緊急停止（按鈕）|1|safety
 Press the [emergency stop] if anyone is in danger.|有人遇到危險就按下緊急停止按鈕。|indicator light;power strip
 The red [emergency stop] button must be easy to reach.|紅色緊急停止按鈕必須伸手可及。|indicator light;power strip
 After an [emergency stop], turn the button to release it, then press reset.|緊急停止後，旋轉按鈕解除，再按復歸。|indicator light;power strip
@@ -729,7 +731,7 @@ Each side of the machine has an [emergency stop].|機器的每一側都有一個
 The [emergency stop] cuts power to all the motors at once.|緊急停止會同時切斷所有馬達的電源。|indicator light;solar panel
 We test every [emergency stop] on the line before production starts each week.|每週開始生產前，我們測試產線上每一個緊急停止按鈕。|indicator light;solar panel
 
-@isolate|v.|隔離（電源）；斷開|2
+@isolate|v.|隔離（電源）；斷開|2|safety
 [Isolate] the machine from the power supply before you open the panel.|打開電控箱之前，先把機器跟電源隔離。|overheat;fluctuate
 The main switch can [isolate] the whole line in one step.|總開關可以一次把整條產線斷電隔離。|overheat;fluctuate
 Make sure the pump is [isolated] and locked out before repair.|維修前，確認泵浦已斷電隔離並上鎖。|overheat;fluctuate
@@ -745,7 +747,7 @@ The brake is released when the brake coil is [energized].|煞車線圈通電時�
 We [energized] the new transformer for the first time on Monday.|我們在週一第一次讓新變壓器送電。|dissipate;fluctuate
 Check that the circuit is not [energized] before you touch the wires.|碰電線之前，確認迴路沒有帶電。|dissipate;fluctuate
 
-@de-energize|v.|斷電；使不帶電|3
+@de-energize|v.|斷電；使不帶電|3|safety
 [De-energize] the circuit before you work on it.|在迴路上作業之前，先把它斷電。|fluctuate;dissipate
 The valve returns to the center when the coil is [de-energized].|線圈斷電時，閥會回到中位。|fluctuate;dissipate
 The safety relay [de-energizes] the motor when the door opens.|門一打開，安全繼電器就會讓馬達斷電。|fluctuate;dissipate

@@ -654,7 +654,7 @@ Good planning can reduce [stress] before a trade show.|好好規劃可以減輕�
 Long working hours and [stress] can affect your health.|長時間工作和壓力會影響健康。|torque;ratio
 Talk to your manager if the [stress] becomes too much.|如果壓力大到受不了，就跟主管談談。|torque;ratio
 
-@strain|n.|應變|3
+@strain#1|n.|應變|3
 [Strain] is the change in length divided by the original length.|應變是長度變化量除以原來的長度。|stress;torque
 A [strain] gauge measures how much the part stretches.|應變計量測零件被拉伸了多少。|stress;torque
 [Strain] has no unit because it is a ratio of two lengths.|應變沒有單位，因為它是兩個長度的比值。|stress;torque
@@ -702,13 +702,15 @@ The weld has the same [strength] as the base metal.|焊道的強度和母材一�
 Large holes in the plate reduce its [strength] a lot.|板上的大孔會大幅降低它的強度。|efficiency;pitch
 Check the [strength] of the bracket before you hang the motor on it.|把馬達掛上去之前，先確認支架的強度。|ratio;pitch
 
-@fatigue|n.|疲勞（材料或人）|3
+@fatigue|n.|疲勞（材料或人）|3|safety
 The shaft failed from [fatigue] after millions of cycles.|軸經過數百萬次循環後因疲勞而斷裂。|inertia;stiffness
 [Fatigue] cracks often start at sharp corners or scratches.|疲勞裂紋常從尖角或刮痕處開始。|friction;inertia
 The spring broke after two years because of metal [fatigue].|彈簧用了兩年後因為金屬疲勞而斷掉。|inertia;stiffness
 Smooth surfaces improve the [fatigue] life of a part.|表面越光滑，零件的疲勞壽命越長。|inertia;stiffness
 Driver [fatigue] is a major cause of road accidents.|駕駛疲勞是造成交通事故的主要原因之一。|inertia;stiffness
 A [fatigue] test runs the part through 10 million load cycles.|疲勞測試讓零件承受 1,000 萬次負載循環。|inertia;stiffness
+Long shifts cause [fatigue], and tired workers make more mistakes.|長班會造成疲勞，而疲累的作業員更容易出錯。|posture;ventilation
+Take a short break when you feel [fatigue] during night work.|夜班工作感到疲勞時，要稍微休息一下。|posture;ventilation
 
 @friction|n.|摩擦；摩擦力|2
 Grease reduces [friction] between the moving parts of the slide.|潤滑脂減少滑台運動件之間的摩擦。|torque;stiffness
@@ -998,7 +1000,7 @@ Over-tightening a plastic fitting can easily [crack] its body.|塑膠接頭鎖�
 The [crack] grew a little more after each load cycle.|每次負載循環後，裂縫就再擴大一些。|inertia;ratio
 A [crack] in the frame must be repaired before use.|機架上的裂縫必須修好才能使用。|inertia;ratio
 
-@fracture|n./v.|斷裂；斷口|3
+@fracture#1|n./v.|斷裂；斷口|3
 The [fracture] surface shows that the shaft failed from fatigue.|從斷面可以看出軸是疲勞破壞。|efficiency;inertia
 Cast iron can [fracture] suddenly without bending first.|鑄鐵可能沒有先彎曲就突然斷裂。|align;rotate
 The bolt [fractured] at the first thread under the head.|螺栓在頭部下方第一牙處斷裂。|align;rotate
@@ -1006,13 +1008,15 @@ A brittle [fracture] happens with little or no deformation.|脆性斷裂幾乎�
 The lab will examine the [fracture] to find the root cause.|實驗室會檢查斷口來找出根本原因。|efficiency;inertia
 Low temperature increases the risk of [fracture] in this steel.|低溫會提高這種鋼斷裂的風險。|efficiency;inertia
 
-@slip|v./n.|打滑；滑倒；滑差|2
+@slip|v./n.|打滑；滑倒；滑差|2|safety
 The belt [slips] when the load is too high.|負載過大時皮帶會打滑。|align;mount
 Tighten the set screw so the pulley does not [slip] on the shaft.|鎖緊止付螺絲，讓皮帶輪不會在軸上打滑。|mount;lubricate
 Be careful not to [slip] on the oily floor.|小心別在有油的地上滑倒。|mount;align
 The drive wheels [slip] on the wet surface of the floor.|驅動輪在濕的地面上打滑。|align;mount
 The clutch is designed to [slip] when the torque is too high.|離合器設計成在扭力過大時會打滑。|align;mount
 A little [slip] between the belt and the pulley is normal.|皮帶和皮帶輪之間有一點滑差是正常的。|inertia;fatigue
+Wipe up spilled oil at once so nobody will [slip] on it.|溢出的油要立刻擦掉，免得有人滑倒。|inhale;rinse
+Most [slips] in the factory happen near the coolant tanks.|工廠裡的滑倒事件大多發生在切削液槽附近。|posture;bandage
 
 @loose|adj.|鬆的；鬆動的；寬鬆的|1
 The screw is [loose], so the cover rattles.|螺絲鬆了，所以蓋子會喀喀響。|rigid;compact

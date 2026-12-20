@@ -212,13 +212,15 @@ The general [notes] are listed above the title block.|一般註記列在標題�
 I missed the [note] about the thread depth and made it too shallow.|我漏看了螺紋深度的註記，結果做得太淺。|arrow;arc
 Please make a [note] of the customer's request in the meeting minutes.|請把客戶的要求記在會議記錄裡。|arrow;arc
 
-@label|n./v.|標籤；標示；貼標籤|1
+@label|n./v.|標籤；標示；貼標籤|1|safety
 Each view has a [label] such as "SECTION A-A".|每個視圖都有一個標示，例如「SECTION A-A」。|arc;edge
 Put a [label] with the part number on the box.|在箱子上貼一張寫有料號的標籤。|arc;fillet
 The [label] under the detail view shows its scale.|局部放大圖下方的標示寫出了它的比例。|fillet;arc
 The warning [label] on the guard is missing.|護罩上的警告標籤不見了。|fillet;arc
 [Label] each wire so it can be traced later.|每條電線都要貼標籤，方便日後追查。|fillet;arc
 The view [label] is too close to the dimensions.|視圖標示離尺寸太近了。|fillet;taper
+Read the warning [label] on the drum before you open it.|打開桶子前先看上面的警告標籤。|posture;bandage
+Every chemical container must have a [label] that shows its hazards.|每個化學品容器都必須貼有標示危害的標籤。|posture;bandage
 
 @symbol|n.|符號|1
 The [symbol] for diameter is a circle with a line through it.|直徑的符號是一個圓中間畫一條斜線。|label;arrow
@@ -1036,7 +1038,7 @@ The software company will [release] a new version next month.|軟體公司下個
 After [release], any change must go through an ECN.|發行之後，任何變更都必須走 ECN。|zoom;mirror
 The [release] date of the drawing is in the title block.|圖面的發行日期寫在標題欄裡。|mirror;zoom
 
-@release#2|v.|鬆開；放開；釋放|2|mech
+@release#2|v.|鬆開；放開；釋放|2|mech,safety
 [Release] the pressure before you open the valve.|打開閥之前，先把壓力釋放掉。|tighten;knurl
 Press the green button to [release] the clamp and remove the part.|按下綠色按鈕鬆開夾具，再取出零件。|mirror;zoom
 The motor brake [releases] automatically when the motor starts.|馬達啟動時，馬達煞車會自動放開。|mirror;zoom
