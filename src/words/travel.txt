@@ -24,7 +24,7 @@ I can't find my [boarding pass]. I think I left it at the security check.|我找
 The gate number on your [boarding pass] may change, so watch the screens.|登機證上的登機門號碼可能會變，所以要注意螢幕。|layover;turbulence
 Keep your [boarding pass] until you collect your luggage.|領到行李之前，請保留登機證。|jet lag;time zone
 
-@board|v.|登機；上（車、船）|1
+@board|v.|登機；上（車、船）|1|confuse
 Passengers in rows 30 to 45 may now [board] the plane.|第 30 到 45 排的旅客現在可以登機了。|land;declare
 We started [boarding] twenty minutes late because the cleaning crew was slow.|因為清潔人員動作慢，我們晚了二十分鐘才開始登機。|declare;fasten
 Please have your passport ready when you [board].|登機時請準備好護照。|fasten;overbook
@@ -33,6 +33,9 @@ We [boarded] the train in Osaka and arrived in Kyoto fifteen minutes later.|我�
 Passengers with small children are invited to [board] first.|帶小孩的旅客請優先登機。|land;declare
 You can't [board] the ferry without a printed ticket.|沒有紙本船票就不能上船。|declare;fasten
 Flight CI 160 to Osaka is now [boarding] at gate B5.|飛往大阪的 CI 160 班機現在於 B5 登機門登機。|declare;cancel
+Passengers can [board] the plane thirty minutes before takeoff.|旅客可以在起飛前三十分鐘登機。|abroad;broad
+We [boarded] the wrong train and had to come back.|我們搭錯火車，只好再回來。|abroad;broad
+Show your ticket to the driver when you [board] the bus.|上公車時請向司機出示車票。|abroad;broad
 
 @check in|v./n.|報到；辦理登機或入住手續|1
 You should [check in] at least two hours before an international flight.|國際線班機至少要在起飛前兩小時辦理報到。|land;fasten
@@ -208,13 +211,16 @@ The customer sent an invitation letter for my [visa] application.|客戶寄了�
 Some countries offer an electronic [visa] that you can apply for online.|有些國家提供可以線上申請的電子簽證。|luggage;layover
 You can't work in the country on a tourist [visa].|持觀光簽證不能在那個國家工作。|passport;luggage
 
-@customs|n.|海關|2
+@customs|n.|海關|2|confuse
 After you collect your bags, you go through [customs].|領完行李後，要通過海關。|fare;layover
 [Customs] officers opened my suitcase and checked the food I brought.|海關人員打開我的行李箱，檢查我帶的食物。|lounge;layover
 You must pay [customs] duty on items worth more than 20,000 NT dollars.|價值超過兩萬元台幣的物品要繳關稅。|lounge;layover
 Our equipment samples got stuck in [customs] for three days.|我們的設備樣品在海關卡了三天。|jet lag;layover
 Take the green lane at [customs] if you have nothing to declare.|如果沒有東西要申報，海關處走綠色通道。|lounge;jet lag
 Don't bring fresh fruit to Taiwan; [customs] will take it away.|別帶新鮮水果來台灣，海關會沒收。|turbulence;layover
+The shipment is stuck at [customs] because a document is missing.|因為少了一份文件，貨物卡在海關。|custom;consumer
+We went through [customs] and then looked for a taxi.|我們通過海關後就去找計程車。|custom;consumer
+The [customs] officer asked me to open my suitcase.|海關人員要我打開行李箱。|custom;consumer
 
 @immigration|n.|入境審查；移民署|2
 The line at [immigration] was so long that it took an hour.|入境審查排隊太長，花了一個小時。|turbulence;aisle
@@ -615,13 +621,16 @@ Do you have any [vacancies] for this Saturday night?|這個星期六晚上還有
 The hotel had only one [vacancy], a small room on the top floor.|飯店只剩一間空房，是頂樓的小房間。|lobby;minibar
 Call ahead to check for [vacancies] before you drive up the mountain.|開車上山前先打電話確認有沒有空房。|minibar;lobby
 
-@suite|n.|套房|3
+@suite|n.|套房|3|confuse
 They upgraded us to a [suite] with a living room and a big bathroom.|他們幫我們升等到有客廳和大浴室的套房。|lobby;minibar
 The CEO always stays in a [suite] on the top floor.|執行長總是住頂樓的套房。|lobby;minibar
 A [suite] costs twice as much as a standard room.|套房的價格是標準房的兩倍。|lobby;towel
 We booked a family [suite] so the kids could have their own bedroom.|我們訂了家庭套房，讓孩子有自己的房間。|lobby;minibar
 The honeymoon [suite] has a view of the whole bay.|蜜月套房可以看到整個海灣。|lobby;towel
 Each [suite] comes with a small kitchen and a washing machine.|每間套房都附小廚房和洗衣機。|lobby;minibar
+The hotel gave us a [suite] with two bedrooms and a living room.|飯店給了我們一間有兩間臥室和客廳的套房。|suit;seat
+We booked the honeymoon [suite] on the top floor.|我們訂了頂樓的蜜月套房。|suit;seat
+Our family of five stayed in a [suite] instead of two small rooms.|我們一家五口住一間套房，而不是兩間小房間。|suit;seat
 
 @amenities|n.|設施；備品|3
 The hotel's [amenities] include a gym, a pool, and a laundry room.|飯店的設施包括健身房、泳池和洗衣間。|minibar;lobby
@@ -631,13 +640,16 @@ The apartment has basic [amenities] such as a fridge and a microwave.|這間公�
 Free Wi-Fi is one of the most important [amenities] for business travelers.|免費 Wi-Fi 是商務旅客最重視的設施之一。|vacancy;lobby
 The resort's [amenities] are open only to guests.|度假村的設施只對房客開放。|lobby;wake-up call
 
-@complimentary|adj.|免費（招待）的|3
+@complimentary|adj.|免費（招待）的|3|confuse
 All guests receive a [complimentary] breakfast and evening drinks.|所有房客都享有免費早餐和晚間飲品。|crowded;one-way
 The airline offers [complimentary] snacks on short domestic flights.|航空公司在國內短程航班提供免費點心。|one-way;crowded
 The hotel's [complimentary] airport shuttle saved us 1,000 NT dollars.|飯店的免費機場接駁車幫我們省了一千元台幣。|crowded;duty-free
 The bottled water in your room is [complimentary], but the minibar is not.|房間裡的瓶裝水是免費的，但迷你吧不是。|crowded;domestic
 As a thank-you, the restaurant sent us a [complimentary] dessert.|為了表達謝意，餐廳招待我們一份甜點。|crowded;one-way
 Members get [complimentary] access to the airport lounge.|會員可以免費使用機場貴賓室。|domestic;one-way
+Every room has two bottles of [complimentary] water.|每個房間都有兩瓶免費的水。|complement;compliment
+Guests can enjoy a [complimentary] breakfast from seven to ten.|房客七點到十點可享用免費早餐。|complement;compliment
+The airline gave us [complimentary] drinks because of the delay.|因為誤點，航空公司招待我們免費飲料。|complement;compliment
 
 @housekeeping#1|n.|房務（清潔）|3
 Please call [housekeeping] if you need extra pillows.|如果需要多的枕頭，請打給房務部。|lobby;minibar
@@ -688,13 +700,16 @@ Museum [tickets] are half price for students on weekdays.|博物館門票平日�
 I printed my [ticket], but the conductor said a phone screen was fine.|我把車票印出來了，但車掌說用手機畫面就可以。|toll;platform
 Can I change the date on my [ticket] without paying extra?|我的票可以免費改日期嗎？|platform;toll
 
-@rent|v./n.|租；租金|1
+@rent|v./n.|租；租金|1|confuse
 We [rented] a car at the airport and drove to Hualien.|我們在機場租了車，開到花蓮。|miss;catch
 You need an international driving permit to [rent] a car in Japan.|在日本租車需要國際駕照。|miss;catch
 You can [rent] bikes near the lake for 100 NT dollars an hour.|湖邊可以租腳踏車，一小時一百元台幣。|catch;miss
 We [rented] a small apartment instead of staying in a hotel.|我們租了一間小公寓，沒有住飯店。|miss;catch
 The [rent] for an apartment near the factory is quite low.|工廠附近公寓的租金相當便宜。|toll;fare
 Is it cheaper to [rent] a scooter or to take the bus around the island?|在島上租機車比較便宜，還是搭公車比較便宜？|miss;catch
+We [rent] this warehouse for $3,000 a month.|我們以每月 3,000 美元租下這間倉庫。|lend;owe
+How much is the [rent] for this apartment?|這間公寓的租金是多少？|hire;lend
+The [rent] is due on the first day of every month.|租金每個月一號要繳。|hire;lend
 
 @traffic|n.|交通；車流|1
 There was heavy [traffic] on the highway, so we were an hour late.|高速公路很塞，所以我們晚了一小時。|toll;detour
@@ -952,13 +967,16 @@ This [business trip] was short: two days in Shanghai and then home.|這次出差
 Fill in the [business trip] form and get your manager to sign it.|填好出差申請單，請你的主管簽名。|jet lag;time zone
 After the [business trip], I need to write a visit report for the customer.|出差回來後，我要寫一份客戶拜訪報告。|jet lag;time zone
 
-@journey|n.|旅程；路程|2
+@journey|n.|旅程；路程|2|confuse
 The [journey] from Taipei to Hualien by train takes about two hours.|從台北搭火車到花蓮的路程大約兩小時。|souvenir;scenery
 Have a safe [journey], and call me when you arrive.|一路平安，到了打給我。|souvenir;admission
 The bus [journey] was long, but the scenery was beautiful.|搭巴士的旅程很長，但風景很美。|souvenir;admission
 We broke our [journey] in Singapore and stayed one night.|我們在新加坡中途停留，住了一晚。|souvenir;scenery
 The return [journey] took longer because of the snow.|回程因為下雪花了比較久的時間。|souvenir;admission
 Bring snacks for the [journey]; there's no food on this train.|路上帶點零食，這班火車沒有供餐。|admission;scenery
+After a [journey] of three days, the explorers reached the lake.|經過三天的路程，探險家們抵達了那座湖。|travel;tourist
+It was a long [journey], so we slept on the bus.|路途很長，所以我們在巴士上睡覺。|travel;tourist
+They wished us a safe [journey] home after the party.|派對結束後，他們祝我們一路平安回家。|travel;tourist
 
 @vacation|n.|假期；度假|1
 We're going to Okinawa for a five-day [vacation] in July.|我們七月要去沖繩度假五天。|souvenir;admission
@@ -968,13 +986,16 @@ Many people take their [vacation] during the Lunar New Year holiday.|很多人�
 The hotel was full of families on summer [vacation].|飯店擠滿了暑假出遊的家庭。|souvenir;admission
 I have ten days of [vacation] left this year.|我今年還剩十天假。|souvenir;scenery
 
-@abroad|adv.|在國外；到國外|2
+@abroad|adv.|在國外；到國外|2|confuse
 I've never lived [abroad], but I travel for work a lot.|我從沒在國外住過，但常因工作出差。|on time;one-way
 More Taiwanese students now study [abroad] in Europe.|現在有更多台灣學生到歐洲留學。|on time;opposite
 Using your phone [abroad] can be expensive without a local SIM card.|在國外沒有當地 SIM 卡，用手機可能很貴。|on time;opposite
 Our company sells 80 percent of its machines [abroad].|我們公司八成的機台都外銷到國外。|on time;opposite
 When you travel [abroad], always keep a copy of your passport.|出國旅行時，一定要留一份護照影本。|on time;opposite
 She went [abroad] for the first time when she was 25.|她 25 歲時第一次出國。|on time;opposite
+She studied [abroad] for two years, mostly in Germany.|她在國外念了兩年書，大部分時間在德國。|board;broad
+Our service team often travels [abroad] to install machines.|我們的服務團隊常出國安裝機器。|board;broad
+Have you ever lived [abroad], for example in Japan or Canada?|你曾經住過國外嗎？例如日本或加拿大。|board;broad
 
 @sightseeing|n.|觀光；遊覽|2
 We have one free day for [sightseeing] after the trade show.|展覽結束後，我們有一天空檔可以觀光。|admission;souvenir

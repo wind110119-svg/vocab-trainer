@@ -105,13 +105,17 @@ The warranty does not cover damage [unless] it is caused by a defect in our prod
 [Unless] we hear from you by Friday, we will assume the drawing is approved.|如果週五前沒收到您的回覆，我們就視為圖面已核准。|although;whereas
 I can't approve this purchase [unless] my manager signs it first.|除非經理先簽核，否則我不能核准這筆採購。|even though;whereas
 
-@whether#1|conj.|是否|1
+@whether#1|conj.|是否|1|confuse
 Please check [whether] the hose on the left cylinder is tight.|請檢查左邊油壓缸的軟管是否鎖緊。|unless;although
 I'm not sure [whether] the supplier can meet the deadline.|我不確定供應商能否趕上期限。|unless;although
 Let me know [whether] you need the test report.|請告訴我你是否需要測試報告。|although;whereas
 We need to decide [whether] to repair or replace the pump.|我們需要決定要修理還是更換泵浦。|unless;although
 The customer asked [whether] we could deliver earlier.|客戶問我們能不能提早交貨。|unless;although
 Nobody knows [whether] the new tariff will affect our parts.|沒有人知道新的關稅會不會影響我們的零件。|unless;although
+I don't know [whether] the parts have arrived.|我不知道零件到了沒有。|weather;then
+Please check [whether] the valve is open or closed.|請檢查閥是開的還是關的。|weather;then
+We haven't decided [whether] to accept the order.|我們還沒決定是否接受這張訂單。|weather;than
+She asked me [whether] I could work on Saturday.|她問我星期六能不能上班。|weather;than
 
 @whether#2|conj.|不論（whether…or…）|2
 [Whether] we use steel or aluminum, the cost will go up.|不論我們用鋼還是鋁，成本都會上升。|although;unless
@@ -189,21 +193,27 @@ Keep the old drawings [in case] the customer asks for them.|保留舊圖面，�
 I'll send you my phone number [in case] you need to reach me.|我把電話號碼給你，以防你需要聯絡我。|although;whereas
 Keep a spare fuse in the cabinet [in case] the old one blows again.|在電箱裡放一個備用保險絲，以防舊的又燒掉。|although;so that
 
-@besides#1|adv.|此外；況且|2
+@besides#1|adv.|此外；況且|2|confuse
 I don't want to go to the trade show. [Besides], I'm too busy.|我不想去展覽，況且我也太忙了。|however;therefore
 This pump is too expensive. [Besides], we don't really need it.|這台泵浦太貴了，況且我們也不是真的需要。|however;therefore
 It's too late to change the design. [Besides], the customer already approved it.|現在改設計太晚了，況且客戶已經核准了。|however;therefore
 I don't need a new laptop. [Besides], I can't afford one.|我不需要新筆電，況且也買不起。|however;therefore
 Let's take the train. It's faster, and [besides], parking is expensive.|搭火車吧，比較快，而且停車很貴。|however;therefore
 We don't need to rush this order. [Besides], the customer hasn't paid the deposit yet.|這張訂單不用趕，況且客戶還沒付訂金。|however;therefore
+I don't want to go out. [Besides], it's raining.|我不想出門，況且外面在下雨。|beside;except
+This model is too big. [Besides], it costs too much.|這個機型太大了，而且價格也太貴。|beside;except
+It's getting late, and [besides], everyone here is tired.|時間晚了，況且大家也都累了。|beside;except
 
-@besides#2|prep.|除了…之外（還有）|2
+@besides#2|prep.|除了…之外（還有）|2|confuse
 [Besides] price, we also need to consider quality.|除了價格，我們也需要考慮品質。|despite;although
 Who else, [besides] you, knows the password to the server?|除了你以外，還有誰知道伺服器的密碼？|despite;unless
 [Besides] the main office, they have two factories in Vietnam.|除了總部之外，他們在越南還有兩間工廠。|despite;although
 [Besides] English, our new sales assistant also speaks Japanese.|除了英文，我們新來的業務助理還會說日文。|despite;although
 We have three other suppliers [besides] this one.|除了這家，我們還有另外三家供應商。|despite;unless
 [Besides] the drawings, please send us the material certificates.|除了圖面之外，也請寄材料證明給我們。|despite;although
+[Besides] English, she also speaks Japanese and German.|除了英文，她還會說日文和德文。|beside;except
+What do you do at work [besides] designing machines?|除了設計機器，你在工作上還做些什麼？|beside;between
+[Besides] the pump, we also need to replace two valves.|除了泵浦，我們還需要更換兩個閥。|beside;except
 
 @since#1|conj.|既然；因為|1
 [Since] the customer is in a hurry, let's ship by air.|既然客戶很急，我們就空運吧。|although;unless
@@ -300,13 +310,17 @@ We sent three reminders, [yet] the supplier has not answered.|我們發了三次
 The design is simple [yet] very reliable in daily use.|這個設計很簡單，日常使用卻非常可靠。|unless;whereas
 She is new to the team, [yet] she already knows the system well.|她剛加入團隊，但已經很熟悉這套系統了。|therefore;since
 
-@though|conj./adv.|雖然；不過|1
+@though|conj./adv.|雖然；不過|1|confuse
 [Though] the machine is small, it can press up to 50 tons.|雖然這台機器很小，但最多可以壓到 50 噸。|because;unless
 The price is good. The delivery time is too long, [though].|價格不錯，不過交期太長了。|therefore;instead
 I'll try to join the call, [though] I may be a few minutes late.|我會盡量參加電話會議，不過可能會晚幾分鐘。|so that;unless
 [Though] it was expensive, the new software has saved us a lot of time.|雖然很貴，新軟體替我們省下很多時間。|because;once
 The test went well overall. There was a small leak at one fitting, [though].|整體測試很順利，不過有一個接頭有點漏。|therefore;instead
 We accepted the order, [though] the margin is very low.|雖然利潤很低，我們還是接了訂單。|so that;in case
+[Though] the machine is small, it is very powerful.|這台機器雖然小，但力量很大。|through;thorough
+The food was good, [though] a little expensive.|食物很好吃，不過有點貴。|through;thorough
+I like the design. The color is ugly, [though].|我喜歡這個設計，不過顏色很醜。|through;thorough
+We finished on time, even [though] two people were sick.|雖然有兩個人生病，我們還是準時完成了。|through;thorough
 
 @even if|conj.|即使；就算|1
 [Even if] the power fails, the valve will stay closed.|就算停電，閥門也會保持關閉。|whereas;so that
@@ -689,7 +703,7 @@ Everyone came to the meeting [apart from] the sales manager.|除了業務經理�
 The machine is ready, [apart from] the final paint job.|除了最後的噴漆，機器已經準備好了。|despite;thanks to
 We have no other suppliers for this part [apart from] Company A.|這個零件除了 A 公司，我們沒有其他供應商。|despite;because of
 
-@except|prep./conj.|除了…以外（不包括）|1
+@except|prep./conj.|除了…以外（不包括）|1|confuse
 The office is open every day [except] Sunday.|辦公室除了星期日以外每天都開。|despite;regarding
 All the parts have arrived [except] the motor.|除了馬達，所有零件都到了。|despite;due to
 The price includes everything [except] shipping to your factory.|價格包含所有東西，但不含運到貴廠的運費。|despite;regarding
@@ -700,6 +714,9 @@ Every machine in the batch passed the test [except] one.|這批機器除了一�
 I have checked all the drawings [except] the assembly drawing.|除了組立圖，所有圖面我都檢查過了。|despite;thanks to
 
 # —— 舉例、說明與總結 ——
+Everyone came to the meeting [except] Kevin, who was sick.|除了生病的 Kevin，大家都來開會了。|accept;expect
+I like all vegetables [except] onions, which make me cry.|除了會讓我流淚的洋蔥，我什麼蔬菜都喜歡。|accept;expect
+All the parts are ready [except] the control panel.|除了控制面板，所有零件都準備好了。|accept;expect
 @for example|phr.|例如|1
 Some parts, [for example] the seals, must be replaced every year.|有些零件，例如油封，必須每年更換。|as a result;in contrast
 We can reduce costs in many ways. [For example], we can buy in bulk.|我們有很多方法可以降低成本，例如大量採購。|however;as a result
@@ -893,13 +910,17 @@ Always wash your hands [after] handling the cleaning chemicals.|處理清潔用�
 [After] six months of testing, the new design was approved.|經過六個月的測試，新設計核准了。|unless;although
 Call me back [after] you have checked the stock.|確認完庫存後回電給我。|although;unless
 
-@then#1|adv.|然後；接著|1
+@then#1|adv.|然後；接著|1|confuse
 Turn off the power first, and [then] open the cover.|先關掉電源，然後打開蓋子。|instead;otherwise
 We tested the sample, [then] sent the report to the customer.|我們測試了樣品，接著把報告寄給客戶。|however;instead
 Clean the surface with alcohol, [then] apply a thin layer of glue.|用酒精清潔表面，然後塗一層薄薄的膠。|however;otherwise
 First we visited the factory, and [then] we went to their office.|我們先參觀工廠，然後去他們的辦公室。|instead;however
 Fill in the form and [then] give it to the security guard.|填好表格，然後交給警衛。|instead;otherwise
 Wait until the oil cools down, and [then] change the filter.|等油冷卻下來，然後再換濾網。|instead;otherwise
+Heat the oil in a pan, and [then] add the eggs.|在平底鍋裡把油加熱，然後加入雞蛋。|than;as
+We had dinner and [then] walked back to the hotel.|我們吃完晚餐，然後走回飯店。|than;as
+The oil goes through the filter and [then] back to the tank.|油先經過濾油器，然後回到油箱。|than;as
+He checked the part, [then] signed the report.|他檢查了零件，然後在報告上簽名。|than;as
 
 @then#2|adv.|那麼；那樣的話|2
 If the pressure is too low, [then] check the pump first.|如果壓力太低，那就先檢查泵浦。|instead;otherwise

@@ -1117,13 +1117,16 @@ Our [warehouse] staff check the quantity of every delivery.|我們的倉管人�
 We rent a second [warehouse] near the port.|我們在港口附近另外租了一間倉庫。|requisition;SKU
 The [warehouse] is open from 8 a.m. to 5 p.m. for deliveries.|倉庫收貨時間是早上 8 點到下午 5 點。|requisition;transaction
 
-@excess|adj./n.|過多的；過剩|2
+@excess|adj./n.|過多的；過剩|2|confuse
 We have [excess] stock of this motor, so we are selling it at a discount.|這款馬達庫存過多，所以我們打折出售。|exclusive;itemized
 [Excess] inventory costs money to store and may become obsolete.|過多的庫存存放要花錢，還可能變成呆料。|exclusive;itemized
 The supplier shipped 20 pieces in [excess] of the order.|供應商出貨比訂單多了 20 個。|concession;rebate
 Please return the [excess] parts; we only ordered 100.|請把多的零件退回，我們只訂了 100 個。|exclusive;itemized
 We bought too much last year and still have [excess] material.|我們去年買太多，到現在還有多餘的材料。|exclusive;overdue
 Any [excess] charges will be paid by the customer.|任何超出的費用由客戶負擔。|exclusive;affordable
+Wipe off the [excess] grease with a clean cloth.|用乾淨的布擦掉多餘的黃油。|access;assess
+Cut off the [excess] material around the edge.|切除邊緣多餘的材料。|access;assess
+The relief valve sends the [excess] oil back to the tank.|釋壓閥讓多餘的油流回油箱。|access;assess
 
 @discontinue|v.|停產；停止供應|2
 The manufacturer has [discontinued] this sensor, so we need a new one.|原廠已經停產這款感測器，所以我們需要找新的。|reconcile;waive
@@ -1205,13 +1208,16 @@ Thank you for the invitation, but I must [decline].|謝謝邀請，但我必須�
 Our bank [declined] the payment because the account details were wrong.|帳戶資料有誤，所以我們的銀行拒絕了這筆付款。|replenish;terminate
 They politely [declined] to give us a cost breakdown.|他們客氣地拒絕提供成本明細。|replenish;terminate
 
-@reject|v.|拒收；拒絕；退件|2|verb,qc
+@reject|v.|拒收；拒絕；退件|2|verb,qc,confuse
 We [rejected] the shipment because half of the parts were rusty.|一半的零件生鏽了，所以我們拒收這批貨。|replenish;reconcile
 The customer [rejected] our price and chose another supplier.|客戶拒絕了我們的價格，選了別的供應商。|replenish;reconcile
 [Rejected] parts must be returned within seven days.|被退的零件必須在七天內退回。|replenish;reconcile
 Our manager [rejected] the request because there was no budget.|因為沒有預算，主管駁回了這項申請。|replenish;reconcile
 If the sample fails the test, we will [reject] the whole batch.|如果樣品測試不合格，我們會整批退貨。|replenish;reconcile
 The bank [rejected] our application for a bigger loan.|銀行拒絕了我們提高貸款額度的申請。|replenish;reconcile
+The inspector will [reject] any part with a crack.|只要零件有裂縫，檢驗員就會退件。|deny;reply
+The machine automatically [rejects] bottles that are not full.|機器會自動剔除沒裝滿的瓶子。|reply;resign
+They [rejected] the whole batch because of rust.|他們因為生鏽而退掉整批貨。|deny;reply
 
 @validity|n.|有效期；效力|3
 The [validity] of this quote is 30 days.|這份報價的有效期是 30 天。|storage;consignment

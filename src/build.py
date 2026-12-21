@@ -1,6 +1,6 @@
 """建置：src/words/*.txt + src/template.html -> index.html；src/sw.template.js -> sw.js
 用法：python3 src/build.py   （在 repo 根目錄執行）
-題庫格式見 src/words/README.txt。會檢查：每張卡 5–8 句、每句剛好一個 [答案]、干擾項不重複且都有中文。"""
+題庫格式見 src/words/README.txt。會檢查：每張卡 5–15 句、每句剛好一個 [答案]、干擾項不重複且都有中文。"""
 import json, re, sys, os, datetime
 from collections import Counter
 try:
@@ -63,8 +63,8 @@ def parse(wdir):
                 errs.append(f'{where}: 干擾項有問題 {d}')
             cur['s'].append({'e': en, 'z': zh, 'd': d})
     for w in words:
-        if not 5 <= len(w['s']) <= 8:
-            errs.append(f"{w['id']}: {len(w['s'])} 句（需要 5–8）")
+        if not 5 <= len(w["s"]) <= 15:
+            errs.append(f"{w['id']}: {len(w['s'])} 句（需要 5–15）")
         if len(gloss[w['w']]) > 1 and not w['sn']:
             errs.append(f"{w['id']}: 這個字有多個意思，卡片要寫成 #1、#2")
         for s in w['s']:

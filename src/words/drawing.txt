@@ -610,13 +610,16 @@ The old machine uses inch parts, but the new one is fully [metric].|舊機器用
 
 # ── D. 幾何形狀與加工特徵 ──
 
-@hole|n.|孔|1
+@hole|n.|孔|1|confuse
 Drill a 10 mm [hole] through the plate.|在板子上鑽一個 10 mm 的貫穿孔。|edge;arc
 The [hole] is too small for the bolt.|這個孔太小，螺栓穿不過去。|edge;arc
 Four mounting [holes] are located on the base.|底座上有四個安裝孔。|edge;arc
 Oil leaked out of the plug [hole] because the seal was missing.|因為少了油封，油從塞頭孔漏了出來。|edge;arc
 The [hole] position is 0.3 mm off, so the pin will not go in.|孔位偏了 0.3 mm，所以銷插不進去。|edge;arc
 Use a reamer to finish the [hole] to size.|用鉸刀把孔精修到尺寸。|edge;arc
+The mouse came in through a small [hole] in the wall.|老鼠從牆上的小洞跑進來。|whole;while
+There is a [hole] in my sock, and my toe is cold.|我的襪子破了一個洞，腳趾好冷。|whole;while
+The bolt [holes] don't line up with the frame.|螺栓孔和機架對不上。|whole;while
 
 @through hole|n.|貫穿孔|2
 A [through hole] goes all the way through the part.|貫穿孔就是整個穿過零件的孔。|blind hole;bolt circle
@@ -1078,13 +1081,16 @@ The [item numbers] changed after we added a new part.|新增零件後，項次�
 Sort the BOM by [item number] before you print it.|列印之前，先把 BOM 依項次排序。|bolt circle;center distance
 Two balloons show the same [item number] because the part is used twice.|兩個零件號球顯示同一個項次，因為這個零件用了兩次。|bolt circle;center distance
 
-@quantity|n.|數量|1
+@quantity|n.|數量|1|confuse
 The [quantity] column shows how many of each part are needed.|數量欄顯示每個零件需要幾個。|revision;drafter
 The BOM says the [quantity] is 4, but there are only 3 holes.|BOM 寫數量是 4，但只有 3 個孔。|drafter;markup
 We ordered the wrong [quantity] of bolts, so the assembly was delayed.|我們螺栓訂錯數量，所以組裝延誤了。|drafter;markup
 The order [quantity] for these brackets is 50 pieces.|這批支架的訂購數量是 50 件。|drafter;markup
 Check the [quantity] on the packing list against the BOM.|拿裝箱單上的數量跟 BOM 核對。|drafter;markup
 A small [quantity] of oil leaked from the fitting.|接頭漏出了少量的油。|drafter;markup
+Please check the [quantity]: there should be 50 pieces in each box.|請確認數量：每箱應該有 50 件。|quality;qualified
+If you order a larger [quantity], the unit price will be lower.|如果訂購數量較多，單價會比較低。|quality;qualified
+We ordered the wrong [quantity]: 500 pieces, not 50.|我們訂錯數量了：訂成 500 件，不是 50 件。|quality;qualified
 
 @description|n.|品名；描述；說明|1
 The [description] in the BOM says "Bracket, cylinder mount".|BOM 裡的品名寫著「支架，油壓缸安裝座」。|quantity;drafter
@@ -1166,13 +1172,16 @@ This welding [standard] defines the symbols we use.|這份焊接標準定義了�
 A [standard] part can be bought from any supplier.|標準件可以向任何供應商購買。|custom;mating
 The new pump does not meet our quality [standard].|新泵浦沒有達到我們的品質標準。|custom;markup
 
-@custom|adj.|客製的；訂製的|2|buy
+@custom|adj.|客製的；訂製的|2|buy,confuse
 The customer wants a [custom] cylinder with a 1,200 mm stroke.|客戶要一支行程 1,200 mm 的客製油壓缸。|obsolete;tangent
 [Custom] parts take longer to make than standard ones.|客製零件比標準件需要更久的時間製作。|obsolete;tangent
 We designed a [custom] bracket because no standard part fits.|因為沒有標準件裝得下，我們設計了一個客製支架。|obsolete;tangent
 Every [custom] order needs its own set of drawings.|每張客製訂單都需要自己一套圖面。|tangent;metric
 A [custom] mold is expensive, so the order quantity must be large.|客製模具很貴，所以訂購量必須夠大。|obsolete;tangent
 The machine runs [custom] software written by our engineer.|這台機器跑的是我們工程師寫的客製軟體。|tangent;concentric
+We can build a [custom] frame to fit your space.|我們可以依您的空間製作客製機架。|customs;consumer
+This is a [custom] color that we mixed only for this customer.|這是我們只為這位客戶調配的客製顏色。|customs;consumer
+They ordered a [custom] machine with a longer stroke.|他們訂了一台行程較長的客製機器。|customs;consumer
 
 @off-the-shelf|adj.|現成的；市售的|3|buy
 Use an [off-the-shelf] gearbox instead of designing your own.|用現成的齒輪箱，不要自己設計。|custom;obsolete
@@ -1230,13 +1239,16 @@ Check the BOM for [missing] items before ordering.|下單前先檢查 BOM 有沒
 Sheet 3 is [missing] from the drawing package.|這套圖面少了第 3 張。|horizontal;tangent
 The [missing] cover allowed dust to get into the gearbox.|少了蓋子，灰塵就跑進了齒輪箱。|horizontal;tangent
 
-@confidential|adj.|機密的|2
+@confidential|adj.|機密的|2|confuse
 This drawing is [confidential] and may not be shared with third parties.|這張圖面屬於機密，不得提供給第三方。|interchangeable;metric
 The title block has a [confidential] notice from our company.|標題欄有一段本公司的機密聲明。|interchangeable;metric
 Mark the file "[confidential]" before you send it to the supplier.|寄給供應商之前，在檔案上標註「機密」。|interchangeable;tangent
 Price information in this email is [confidential] and must not be forwarded.|這封郵件裡的價格資訊屬於機密，不得轉寄。|interchangeable;tangent
 We signed an NDA to keep the customer's design [confidential].|我們簽了保密協議，對客戶的設計保密。|interchangeable;tangent
 Do not leave [confidential] drawings on the printer.|不要把機密圖面留在印表機上。|interchangeable;tangent
+This document is [confidential], so don't show it to anyone.|這份文件是機密，不要給任何人看。|confident;confidence
+Please keep the new price list [confidential] until next month.|下個月之前，請對新的價目表保密。|confident;confidence
+We shared [confidential] drawings only after they signed an agreement.|他們簽了協議之後，我們才提供機密圖面。|confident;confidence
 
 @specify|v.|註明；規定；指定|2|verb
 The drawing does not [specify] the surface treatment.|圖面沒有註明表面處理。|deburr;knurl

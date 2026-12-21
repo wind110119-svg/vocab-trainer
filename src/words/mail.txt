@@ -842,13 +842,16 @@ Our lawyer is still [reviewing] the terms of the agreement.|我們的律師還�
 We [review] our approved supplier list once a year.|我們每年檢視一次合格供應商名單。|apologize;hesitate
 Can you send me the report to [review] before it goes to the customer?|報告給客戶之前，可以先寄給我看一下嗎？|apologize;hesitate
 
-@proceed|v.|進行；繼續辦理|2|verb
+@proceed|v.|進行；繼續辦理|2|verb,confuse
 Please confirm the price so we can [proceed] with your order.|請確認價格，我們才能繼續處理您的訂單。|hesitate;apologize
 Shall we [proceed] with the test, or wait for the new seals?|我們要繼續測試，還是等新的油封？|hesitate;apologize
 We cannot [proceed] without your signed purchase order.|沒有您簽好的採購單，我們無法進行。|hesitate;apologize
 After the payment was received, the factory [proceeded] with production.|收到款項後，工廠就開始生產了。|hesitate;apologize
 If you agree, we will [proceed] as planned.|如果您同意，我們就照計畫進行。|hesitate;apologize
 The customer told us to [proceed] with the second batch.|客戶要我們繼續做第二批。|hesitate;apologize
+After the safety check, you may [proceed] to the next step.|安全檢查之後，你可以進行下一步。|precede;process
+Passengers on flight 208 should [proceed] to gate 12 now.|208 班機的旅客現在請前往 12 號登機門。|precede;process
+We cannot [proceed] with the order without your signature.|沒有您的簽名，我們無法繼續處理這張訂單。|precede;prevent
 
 @no later than|phr.|最遲在…之前|2|idiom
 Please send the drawings [no later than] May 15.|請最遲在 5 月 15 日前寄出圖面。|in advance;in charge of
@@ -949,7 +952,7 @@ Thank you for the [reminder]; I almost forgot about the deadline.|謝謝你提�
 A [reminder] email will be sent to anyone who hasn't filled in the form.|還沒填表的人會收到一封提醒信。|apology;priority
 Please treat this as a final [reminder] before we stop the shipment.|請把這封信視為我們停止出貨前的最後提醒。|apology;priority
 
-@remind|v.|提醒|1
+@remind|v.|提醒|1|confuse
 Please [remind] me to send the samples on Monday.|請提醒我週一寄樣品。|notify;assume
 I'm writing to [remind] you that the payment is due tomorrow.|來信提醒您款項明天到期。|assume;hesitate
 Could you [remind] the customer about the meeting on Thursday?|你可以提醒客戶週四要開會嗎？|assume;hesitate
@@ -958,6 +961,10 @@ Just to [remind] you, the price will go up on July 1.|提醒一下，價格會�
 The system [reminds] users to change their passwords every 90 days.|系統會提醒使用者每 90 天更換密碼。|assume;hesitate
 Thanks for [reminding] me; I had completely forgotten.|謝謝你提醒我，我完全忘了。|assume;hesitate
 Please [remind] your team that the factory will be closed next Friday.|請提醒你的團隊，工廠下週五休息。|assume;hesitate
+Please [remind] me to call the supplier tomorrow.|請提醒我明天要打給供應商。|remember;reminder
+This song [reminds] me of my school days.|這首歌讓我想起學生時代。|remember;reminder
+She [reminded] us that the meeting was moved to Tuesday.|她提醒我們會議改到星期二了。|remember;reminder
+Do I have to [remind] you again to wear your helmet?|還要我再提醒你戴安全帽嗎？|remember;reminder
 
 @pending|adj.|待處理的；尚未決定的|2
 The order is [pending] until we receive your payment.|收到您的付款之前，這張訂單會暫緩處理。|valued;delighted
@@ -1035,21 +1042,28 @@ The supplier did not [inform] us about the change in material.|供應商沒有�
 Customers will be [informed] of the new prices in December.|新價格會在十二月通知客戶。|assume;hesitate
 Please keep me [informed] about the progress of the repair.|維修進度請隨時讓我知道。|assume;hesitate
 
-@advise#1|v.|建議|2
+@advise#1|v.|建議|2|confuse
 Our engineer [advised] us to change the filter every six months.|我們的工程師建議我們每六個月換一次濾心。|assume;overlook
 What would you [advise] us to do about the noise?|關於噪音，你會建議我們怎麼做？|assume;overlook
 We [advise] customers to keep a set of spare seals in stock.|我們建議客戶庫存一組備用油封。|assume;overlook
 The doctor [advised] him not to travel for two weeks.|醫生建議他兩週內不要出遠門。|assume;overlook
 I would [advise] against shipping by sea this time; it's too slow.|這次我不建議走海運，太慢了。|assume;overlook
 Our lawyer [advised] us to read the contract carefully before signing.|我們的律師建議我們簽約前仔細閱讀合約。|assume;overlook
+Travelers are [advised] to arrive at the airport three hours early.|建議旅客提早三小時到機場。|advice;device
+My doctor [advised] me to get more exercise.|醫生建議我多運動。|advice;devise
+What would you [advise] me to do in this situation?|在這種情況下，你會建議我怎麼做？|advice;device
+I strongly [advise] you not to use cheap oil in this pump.|我強烈建議你不要在這台泵浦使用便宜的油。|advice;device
 
-@advise#2|v.|通知；告知（正式）|3
+@advise#2|v.|通知；告知（正式）|3|confuse
 Please [advise] us of your shipping address and contact person.|請告知您的送貨地址和聯絡人。|assume;overlook
 Please be [advised] that our office will be closed on May 1.|謹此通知，本公司 5 月 1 日休息。|assume;overlook
 Kindly [advise] when the goods will be ready for shipment.|請告知貨物何時可以出貨。|assume;overlook
 We will [advise] you of the new delivery date as soon as possible.|我們會盡快告知您新的交期。|assume;hesitate
 Please [advise] whether you want the machine painted gray or blue.|請告知機器要漆成灰色還是藍色。|assume;hesitate
 The bank [advised] us that the payment had been received.|銀行通知我們款項已經收到。|assume;hesitate
+Please [advise] us of the new delivery date.|請通知我們新的交貨日期。|advice;device
+We will [advise] you when the goods are ready to ship.|貨物可以出貨時，我們會通知您。|advice;devise
+Kindly [advise] whether you can accept these terms.|請告知您是否能接受這些條件。|advice;device
 
 @notice#1|n.|通知；預先告知|2
 All prices in this catalog are subject to change without [notice].|本型錄所有價格如有變動，恕不另行通知。|patience;priority
@@ -1115,13 +1129,17 @@ The customer accepted our [invitation] to the trade show.|客戶接受了我們�
 Please bring the [invitation] with you to enter the event.|入場時請攜帶邀請函。|apology;priority
 Did you get the meeting [invitation] I sent this morning?|你有收到我今天早上寄的會議邀請嗎？|apology;priority
 
-@accept|v.|接受|1
+@accept|v.|接受|1|confuse
 We cannot [accept] orders of fewer than 10 pieces.|少於 10 件的訂單我們無法接受。|inquire;hesitate
 The customer [accepted] our offer, so we can start production.|客戶接受了我們的報價，所以可以開始生產了。|inquire;hesitate
 Thank you; I'm happy to [accept] your invitation.|謝謝，我很樂意接受您的邀請。|inquire;hesitate
 Do you [accept] payment by credit card, or only by wire transfer?|你們接受信用卡付款，還是只收電匯？|inquire;hesitate
 We [accept] no responsibility for damage caused by wrong use.|錯誤使用造成的損壞，我們不負任何責任。|inquire;hesitate
 He [accepted] the job offer and will start in March.|他接受了工作邀約，三月開始上班。|inquire;hesitate
+The customer [accepted] the parts after reading the inspection report.|客戶看過檢驗報告後，接受了這批零件。|except;expect
+Do you [accept] credit cards here, or only cash?|你們這裡收信用卡，還是只收現金？|except;expect
+Please [accept] our apology for the late reply.|回覆得晚，請接受我們的道歉。|except;expect
+She was happy to [accept] the job offer.|她很高興地接受了那份工作邀約。|except;expect
 
 @RSVP|abbr.|敬請回覆是否出席|3
 Please [RSVP] by May 10 so we can book enough seats.|請在 5 月 10 日前回覆是否出席，我們才能訂足座位。|cc;bcc
@@ -1166,13 +1184,16 @@ The supplier [regrets] that it cannot meet the delivery date.|供應商很遺憾
 You won't [regret] choosing our machine; it will last for twenty years.|您不會後悔選擇我們的機器，它可以用二十年。|assume;inquire
 We [regret] that we are unable to accept your order at this price.|很遺憾，以這個價格我們無法接受您的訂單。|inquire;hesitate
 
-@patience|n.|耐心|2
+@patience|n.|耐心|2|confuse
 Thank you for your [patience] while we fix the problem.|在我們處理問題期間，謝謝您耐心等候。|apology;priority
 We appreciate your [patience] during the system upgrade.|系統升級期間，感謝您耐心等候。|apology;priority
 Training new operators takes a lot of [patience].|訓練新操作員需要很大的耐心。|apology;priority
 The customer is losing [patience] because the machine is still not working.|機器還是不能用，客戶越來越不耐煩了。|apology;priority
 Thank you for your [patience]; your call is important to us.|謝謝您耐心等候，您的來電對我們很重要。|apology;priority
 With a little more [patience], we found the cause of the leak.|多一點耐心，我們就找到了漏油的原因。|apology;priority
+He has no [patience] with people who are always late.|他對老是遲到的人沒有耐心。|patient;pattern
+Fishing needs [patience], because you may wait for hours.|釣魚需要耐心，因為可能要等上好幾個小時。|patient;pattern
+The customer is losing [patience] with the long delay.|客戶對長時間的延誤漸漸失去耐心。|patient;pattern
 
 @understanding|n.|體諒；理解|2
 Thank you for your [understanding] about the delay.|感謝您體諒延誤的情況。|apology;priority
@@ -1182,13 +1203,16 @@ The engineer has a good [understanding] of hydraulic systems.|這位工程師對
 There seems to be a different [understanding] of the payment terms.|雙方對付款條件的理解似乎不同。|apology;priority
 Thanks for your [understanding]; we will make sure it doesn't happen again.|謝謝您的體諒，我們保證不會再發生。|apology;priority
 
-@assure|v.|向（某人）保證|3
+@assure|v.|向（某人）保證|3|confuse
 I can [assure] you that the problem will not happen again.|我可以向您保證，這個問題不會再發生。|hesitate;overlook
 The supplier [assured] us that the parts would arrive on time.|供應商向我們保證零件會準時到。|hesitate;overlook
 Please be [assured] that we are doing our best to fix the machine.|請放心，我們正盡全力修好機器。|hesitate;overlook
 We want to [assure] our customers that prices will not change this year.|我們要向客戶保證今年價格不會變動。|hesitate;overlook
 He [assured] me the drawing was the latest version, but it wasn't.|他跟我保證這是最新版的圖，結果不是。|hesitate;overlook
 Rest [assured] that your information will be kept confidential.|請放心，您的資料會保密。|hesitate;overlook
+He [assured] his wife that he would be home by seven.|他向太太保證七點前會到家。|ensure;insure
+The manager [assured] the customer that the leak was fixed.|經理向客戶保證洩漏已經修好了。|ensure;insure
+She [assured] me that there was nothing to worry about.|她向我保證沒什麼好擔心的。|ensure;insure
 
 @issue#1|n.|問題；議題|1
 We found an [issue] with the hydraulic pump during the test.|測試時我們發現油壓泵有問題。|apology;attention
@@ -1262,13 +1286,16 @@ Most customer complaints are [resolved] within one week.|大部分客訴會在�
 The two companies [resolved] the dispute without going to court.|兩家公司沒上法院就解決了糾紛。|assume;hesitate
 If the problem is not [resolved] by Friday, we will send an engineer.|如果週五前問題還沒解決，我們會派工程師過去。|assume;hesitate
 
-@cooperation|n.|合作；配合|2
+@cooperation|n.|合作；配合|2|confuse
 Thank you for your [cooperation] during the audit.|感謝您在稽核期間的配合。|apology;priority
 We look forward to long-term [cooperation] with your company.|期待與貴公司長期合作。|apology;priority
 The project was a success thanks to the [cooperation] of all departments.|多虧各部門的合作，專案很成功。|apology;priority
 Your [cooperation] in reducing noise in the office is appreciated.|感謝大家配合降低辦公室的噪音。|apology;congratulations
 Good [cooperation] between design and production saves time and money.|設計和生產之間配合良好，能省時又省錢。|apology;priority
 We need the customer's [cooperation] to finish the installation on time.|我們需要客戶配合，才能準時完成安裝。|apology;priority
+Without the [cooperation] of every department, we would have missed the deadline.|沒有各部門的配合，我們就會趕不上期限。|corporation;correction
+Good [cooperation] between the two teams saved a lot of time.|兩個團隊合作良好，省下了很多時間。|corporation;correction
+The police asked for the public's [cooperation] in finding the man.|警方請求民眾協助尋找那名男子。|corporation;correction
 
 @effort|n.|努力；心力|1
 Thank you for all your [efforts] on this project.|謝謝你為這個專案付出的所有努力。|apology;priority

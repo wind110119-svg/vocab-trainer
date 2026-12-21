@@ -431,7 +431,7 @@ I have two [points] to add to what Mr. Chen said.|關於陳先生說的，我有
 The [point] is that we can't deliver on time without more people.|重點是，沒有更多人手我們就無法準時交貨。|calendar;majority
 That's not the [point]; the real problem is the design.|那不是重點，真正的問題在設計。|handout;venue
 
-@raise#1|v.|提出（問題、議題）|2|verb
+@raise#1|v.|提出（問題、議題）|2|verb,confuse
 I'd like to [raise] a question about the test method.|我想針對測試方法提出一個問題。|object;hesitate
 The customer [raised] concerns about the noise level.|客戶對噪音大小提出了疑慮。|object;participate
 If you have any problems, please [raise] them at the meeting.|如果有任何問題，請在會議上提出。|object;reply
@@ -440,6 +440,9 @@ She [raised] an important point that nobody had considered.|她提出了一個�
 This issue was [raised] last month, but nothing has changed.|這個問題上個月就提出過了，但什麼都沒變。|attend;object
 Please [raise] your hand if you have a question.|有問題請舉手。|object;participate
 Don't be afraid to [raise] problems early, even small ones.|不要怕提早提出問題，就算是小問題也一樣。|object;attend
+I'd like to [raise] one more point before we finish.|結束之前，我想再提出一點。|rise;arise
+Nobody [raised] any objections to the plan, so we started.|沒有人對這個計畫提出異議，所以我們就開始了。|rise;arise
+She [raised] the issue of overtime with her manager.|她向主管提出加班的問題。|rise;arise
 
 @bring up|v.|提出；提起（話題）|2|phv
 I didn't want to [bring up] the price again, but we had to.|我不想再提價格的事，但我們不得不提。|call off;put off
@@ -741,7 +744,7 @@ Write down every [idea], even the crazy ones.|把每個點子都寫下來，就�
 The [idea] for this fixture came from an operator.|這個治具的點子來自一位操作員。|projector;quorum
 It's not a good [idea] to change the design so close to delivery.|離交貨這麼近才改設計不是好主意。|calendar;projector
 
-@propose|v.|提議；提出|2
+@propose|v.|提議；提出|2|confuse
 I [propose] that we meet every Monday instead of every day.|我提議我們改成每週一開會，而不是每天開。|attend;adjourn
 The engineers [proposed] a new layout for the assembly line.|工程師們提出了組裝線的新配置。|adjourn;digress
 What do you [propose] we do about the delay?|你提議我們怎麼處理延遲的問題？|digress;convene
@@ -750,6 +753,9 @@ She [proposed] using a cheaper material for the cover.|她提議外蓋用比較�
 The changes you [proposed] were approved by the manager.|你提出的修改已經經理核准了。|adjourn;digress
 May I [propose] a short break before we continue?|我可以提議先休息一下再繼續嗎？|digress;convene
 We [proposed] three options, but the customer liked none of them.|我們提出了三個方案，但客戶一個都不喜歡。|convene;reply
+I [propose] that we test one sample first.|我提議先測試一個樣品。|purpose;suppose
+The engineer [proposed] a cheaper design to the customer.|工程師向客戶提出一個較便宜的設計。|purpose;suppose
+He [proposed] to his girlfriend on a beach in Bali.|他在峇里島的海灘向女友求婚。|purpose;suppose
 
 @option|n.|選項；方案|1
 We have three [options]: repair, replace, or wait.|我們有三個選擇：修、換，或是等。|attendee;facilitator
@@ -897,13 +903,16 @@ Can this software really [solve] our production scheduling problems?|這套軟�
 The problem was [solved] by changing the oil.|換了油之後問題就解決了。|attend;adjourn
 Talking won't [solve] anything; we need to test it.|光說解決不了什麼，我們得測試。|adjourn;digress
 
-@purpose|n.|目的；用途|1
+@purpose|n.|目的；用途|1|confuse
 The [purpose] of this meeting is to choose a supplier.|這次會議的目的是選出供應商。|attendee;projector
 What's the [purpose] of this hole in the bracket?|支架上這個孔是做什麼用的？|projector;whiteboard
 The extra pressure test was done for safety [purposes] only.|額外的壓力測試只是基於安全目的而做的。|whiteboard;presenter
 Please explain the [purpose] of the change in the ECN.|請在工程變更通知中說明變更的目的。|presenter;attendee
 He did it on [purpose] to see if the alarm would work.|他是故意這樣做的，想看看警報會不會響。|attendee;projector
 The main [purpose] of the guard is to protect the operator.|護蓋的主要用途是保護操作員。|projector;whiteboard
+What is the [purpose] of this small hole?|這個小孔的用途是什麼？|propose;proposal
+The [purpose] of the test is to find leaks.|這項測試的目的是找出洩漏。|propose;proposal
+He didn't do it on [purpose]; it was an accident.|他不是故意的，那是意外。|propose;proposal
 
 @action item|n.|待辦事項；行動項目|2
 Each [action item] needs an owner and a due date.|每個待辦事項都需要負責人和期限。|projector;presenter
