@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>易混淆字手冊</title>
+<title>/*NAME*/手冊</title>
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f6f5f1,#121316);--card:light-dark(#fff,#1c1d22);--ink:light-dark(#1b1d22,#ecebe6);--mute:light-dark(#6b6d74,#9c9ea6);--line:light-dark(#e3e1da,#2c2e35);--acc:light-dark(#2448d8,#8fa6ff);--hot:light-dark(#c0392b,#ff8f7f)}
@@ -13,7 +13,7 @@ body{display:flex;flex-direction:column;height:100dvh;background:var(--bg);color
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation}
 #book{flex:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
 #book::-webkit-scrollbar{display:none}
-section{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;padding:calc(18px + env(safe-area-inset-top)) max(16px,calc(50% - 330px)) 20px}
+section{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;padding:14px max(16px,calc(50% - 330px)) 20px}
 h1{font-size:21px;line-height:1.3;margin:0 0 6px;padding-bottom:10px;border-bottom:2px solid var(--acc);color:var(--acc)}
 .grid{display:grid;grid-template-columns:max-content max-content 1fr 44px;column-gap:12px}
 .row{display:grid;grid-template-columns:subgrid;grid-column:1/-1;align-items:center;padding:10px 0 8px;border-bottom:1px solid var(--line)}
@@ -22,6 +22,7 @@ h1{font-size:21px;line-height:1.3;margin:0 0 6px;padding-bottom:10px;border-bott
 .ex{grid-column:1/-1;text-align:left;padding:4px 0;font-size:16px}.ex b{color:var(--hot)}.ex small{display:block;font-size:14px;color:var(--mute)}
 .say.on{border:2px solid var(--acc)}.ex.on{text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:4px}
 @media(max-width:480px){.long .grid{grid-template-columns:max-content 1fr 44px}.long .w{grid-area:1/1}.long .k{grid-area:2/1}.long .z{grid-area:1/2/3/3}.long .say{grid-area:1/3/3/4}.long .ex{grid-row:3}}
+header{display:flex;justify-content:space-between;align-items:center;padding:env(safe-area-inset-top) 16px 0;font-size:15px;color:var(--mute);border-bottom:1px solid var(--line)}header a{display:flex;align-items:center;min-height:44px;padding-right:20px;color:var(--acc);text-decoration:none}
 nav{display:flex;justify-content:space-between;align-items:center;padding:6px 12px calc(6px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--card)}
 nav button{min-width:64px;height:44px}nav button:disabled{opacity:.3}
 dialog{width:min(560px,94vw);max-height:80dvh;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
@@ -31,13 +32,14 @@ em{display:inline-block;width:2.6em;font-style:normal;font-size:13px;color:var(-
 </style>
 </head>
 <body>
+<header><a href="handbook.html">‹ 選主題</a><span>/*NAME*/</span></header>
 <main id="book">/*PAGES*/</main>
 <nav><button id="prev">‹ 上一組</button><button id="list" aria-label="目錄">目錄　<span id="no"></span></button><button id="next">下一組 ›</button></nav>
 <dialog id="toc">/*TOC*/</dialog>
 <script>
 const $ = id => document.getElementById(id), book = $('book'), N = book.children.length;
 let cur = 0;
-function show(){ $('no').textContent = `${cur + 1} / ${N}`; $('prev').disabled = !cur; $('next').disabled = cur === N - 1; try { localStorage.setItem('confuse-book', cur); } catch (e) {} }
+function show(){ $('no').textContent = `${cur + 1} / ${N}`; $('prev').disabled = !cur; $('next').disabled = cur === N - 1; try { localStorage.setItem('/*KEY*/', cur); } catch (e) {} }
 function go(n, smooth){ cur = Math.max(0, Math.min(N - 1, n)); book.scrollTo({left: cur * book.clientWidth, behavior: smooth ? 'smooth' : 'instant'}); show(); }
 let timer; book.addEventListener('scroll', () => { clearTimeout(timer); timer = setTimeout(() => { cur = Math.round(book.scrollLeft / book.clientWidth); show(); }, 90); });
 addEventListener('resize', () => go(cur));
@@ -54,7 +56,7 @@ book.onclick = e => {
   u = new SpeechSynthesisUtterance(b.dataset.t); u.lang = 'en-US'; const v = voice(); if (v) u.voice = v; u.rate = .9;
   b.classList.add('on'); u.onend = u.onerror = () => b.classList.remove('on'); syn.speak(u);
 };
-let s = 0; try { s = +localStorage.getItem('confuse-book') || 0; } catch (e) {}
+let s = 0; try { s = +localStorage.getItem('/*KEY*/') || 0; } catch (e) {}
 go(s);
 </script>
 </body>

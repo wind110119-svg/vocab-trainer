@@ -59,6 +59,7 @@ h2{font-size:15px;font-weight:600;margin:28px 0 10px;color:var(--mute)}
 .chip[aria-pressed=true]{background:var(--accbg);border-color:var(--acc);color:var(--acc)}
 .chip[aria-pressed=true] small{color:inherit;opacity:.8}
 .chip.soon{opacity:.5;border-style:dashed}
+.hb{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin:28px 0 -22px;padding-top:6px;border-top:1px solid var(--line);font-weight:600;color:var(--mute);text-decoration:none}
 details.set{margin-top:28px;border-top:1px solid var(--line);padding-top:6px}
 details.set summary{min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--mute);cursor:pointer;list-style:none}
 details.set summary::after{content:"＋";margin-left:auto}
@@ -97,6 +98,7 @@ textarea{width:100%;min-height:110px;font:13px/1.4 ui-monospace,Menlo,monospace;
   <h2>新字難度</h2>
   <div class="chips" id="lvs"></div>
 
+  <a class="hb" href="handbook.html">單字手冊<span>›</span></a>
   <details class="set">
     <summary>設定</summary>
     <div class="row"><label for="per">每次題數</label><select id="per"><option>10</option><option>20</option><option>30</option><option>40</option></select></div>
