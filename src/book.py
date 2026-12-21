@@ -2,6 +2,7 @@
 用法：python3 src/book.py [只做含這些字的組…]   （需要 pip install cmudict）
 做完要再執行 python3 src/build.py，sw.js 版本更新後手機才會抓到新手冊。"""
 import re, sys, glob, os, html
+sys.dont_write_bytecode = True
 import kk
 SRC = os.path.dirname(os.path.abspath(__file__)); C = {}; k = None
 for f in glob.glob(SRC + '/words/*.txt'):
