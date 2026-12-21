@@ -1,0 +1,31 @@
+import cmudict,re
+D=cmudict.dict()
+M=dict(zip("AA AE AO AW AY B CH D DH EH EY F G HH IH IY JH K L M N NG OW OY P R S SH T TH UH UW V W Y Z ZH".split(),"ɑ æ ɔ aʊ aɪ b tʃ d ð ɛ e f g h ɪ i dʒ k l m n ŋ o ɔɪ p r s ʃ t θ ʊ u v w j z ʒ".split()))
+ON={tuple(x.split()) for x in "P R,P L,B R,B L,T R,D R,K R,K L,G R,G L,F R,F L,TH R,SH R,S P,S T,S K,S M,S N,S L,S W,T W,K W,D W,S P R,S T R,S K R,S P L,S K W,K Y,P Y,B Y,M Y,F Y,V Y,HH Y,S P Y,S K Y".split(',')}
+# 同形異音或需指定讀音的字：第幾個讀音，或直接寫音標
+FIX={'lead':'lid','live':'lɪv','alternate':'ˋɔltɚˏnet','compliment':'ˋkɑmpləmənt','cost':'kɔst','damage':'ˋdæmɪdʒ','hire':'haɪr','tired':'taɪrd',
+'used':'just','personal':'ˋpɝsənəl','refuse':'rɪˋfjuz','your':'jʊr','every':'ˋɛvri','everyday':'ˋɛvrɪˋde','research':'rɪˋsɝtʃ','remind':'rɪˋmaɪnd',
+'especially':'əˋspɛʃəli','ideal':'aɪˋdiəl','ensure':'ɪnˋʃʊr','stationary':'ˋsteʃənˏɛri','stationery':'ˋsteʃənˏɛri','advice':'ədˋvaɪs','advise':'ədˋvaɪz','accept':'əkˋsɛpt'}
+def one(w):
+    if w in FIX and isinstance(FIX[w],str): return FIX[w]
+    p=[]
+    q=D[w][0]
+    for i,x in enumerate(q):  # 弱音 ɚ 後接母音時寫成 ər
+        p+=['AH0','R'] if x=='ER0' and i+1<len(q) and q[i+1][-1].isdigit() else [x]
+    v=[i for i,x in enumerate(p) if x[-1].isdigit()]
+    st={}
+    for n,i in enumerate(v):
+        if n==0: st[i]=0;continue
+        a=v[n-1]+1; c=p[a:i]; k=0
+        while k<len(c) and not (len(c)-k==1 and c[k]!='NG' or tuple(c[k:]) in ON): k+=1
+        st[i]=a+k
+    mark={st[i]:{'1':'ˋ','2':'ˏ'}.get(p[i][-1],'') for i in v} if len(v)>1 else {}
+    pr=[n for n,i in enumerate(v) if p[i][-1]=='1']
+    for n,i in enumerate(v):  # 緊鄰主重音的次重音不標
+        if p[i][-1]=='2' and any(abs(n-m)==1 for m in pr): mark[st[i]]=''
+    o=''
+    for i,x in enumerate(p):
+        b=x.rstrip('012'); s=x[-1]
+        o+=mark.get(i,'')+({'AH':'ə' if s=='0' else 'ʌ','ER':'ɚ' if s=='0' else 'ɝ'}.get(b) or M[b])
+    return o
+def kk(w): return '['+' '.join(one(x) for x in w.lower().split())+']'
