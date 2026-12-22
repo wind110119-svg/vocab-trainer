@@ -1,0 +1,783 @@
+# 出貨與物流
+@ship|v.|出貨；寄送|1
+We will [ship] the machine on Friday by sea.|我們星期五會用海運把機器出貨。|arrive;count
+Your order was [shipped] yesterday, and it should reach you in three days.|您的訂單昨天已經出貨，三天內應該會送到。|arrive;expire
+We can't [ship] the order until we receive the payment.|收到貨款之前，我們不能出貨。|arrive;exceed
+This item [ships] from our warehouse in Taichung within 24 hours.|這個品項 24 小時內會從我們台中的倉庫出貨。|expire;stack
+Most of our presses are [shipped] in wooden crates.|我們的壓床大多是裝在木箱裡出貨。|arrive;sail
+When can you [ship] the spare parts to our customer in Vietnam?|你們什麼時候可以把備品寄給我們的越南客戶？|arrive;notify
+They [shipped] us the wrong model, so we sent it back.|他們寄錯型號給我們，所以我們退回去了。|arrive;sail
+It costs more to [ship] one large crate than ten small boxes.|寄一個大木箱比寄十個小箱子還貴。|arrive;expire
+
+@shipment|n.|（一批）貨；出貨|1
+The [shipment] left our factory this morning and will arrive next Tuesday.|這批貨今天早上離開我們工廠，下星期二會到。|permit;signature
+We received the [shipment], but two boxes were missing.|我們收到貨了，但是少了兩箱。|route;deadline
+Please send us photos of the [shipment] before the container is closed.|貨櫃關門之前，請把這批貨的照片傳給我們。|lead time;tariff
+This [shipment] includes three machines and one box of spare parts.|這批貨包含三台機器和一箱備品。|address;route
+The customer wants to inspect the machine before [shipment].|客戶想在出貨前檢驗機器。|address;quantity
+The first [shipment] of 500 valves will go out on March 10.|第一批 500 顆閥會在 3 月 10 日出貨。|signature;lead time
+
+@shipping|n.|運送；運費|1
+[Shipping] is free for all orders over NT$3,000 this month.|這個月訂單滿 3,000 元都免運費。|weight;address
+How much is [shipping] to Germany for a 20 kg box?|一個 20 公斤的箱子寄到德國，運費要多少？|weight;storage
+The price does not include [shipping] or installation.|這個價格不含運費和安裝費。|address;route
+The surface was scratched during [shipping] because the film came off.|保護膜在運送途中脫落，所以表面刮傷了。|address;quantity
+Express [shipping] costs twice as much, but it takes only two days.|快遞運送的費用是兩倍，但只要兩天。|warehouse;weight
+We asked the [shipping] department to send the documents today.|我們請船務部門今天把文件寄出去。|arrival;fragile
+
+@goods|n.|貨物；商品|1
+Please check the [goods] carefully before you sign the delivery note.|簽送貨單之前，請仔細檢查貨物。|typhoon;congestion
+The [goods] were damaged by water during the trip.|貨物在運送途中泡水受損。|route;lead time
+We will pay the balance after we receive the [goods].|我們收到貨之後會付尾款。|typhoon;border
+All [goods] must be kept dry and off the floor.|所有貨物都必須保持乾燥，而且不能直接放在地上。|route;arrival
+The buyer found that some of the [goods] did not match the order.|買方發現有些貨和訂單不符。|port;border
+Imported [goods] must go through customs before they can be sold.|進口貨物必須先通關才能販售。|warehouse;route
+
+@deliver|v.|送貨；交付|1
+We will [deliver] the machine to your factory next Thursday.|我們下星期四會把機器送到貴公司工廠。|arrive;sail
+The courier [delivered] the wrong box to our office.|快遞送錯箱子到我們辦公室。|arrive;expire
+Can you [deliver] before noon? The line is waiting for these parts.|中午前可以送到嗎？產線在等這些零件。|exceed;rust
+The supplier promised to [deliver] the castings by the end of May.|供應商答應在五月底前交鑄件。|arrive;expire
+Your package was [delivered] at 10:32 and signed for by the front desk.|您的包裹已在 10:32 送達，由櫃台簽收。|arrive;exceed
+They always [deliver] on time, so we trust them with urgent orders.|他們總是準時交貨，所以急單我們都放心交給他們。|rust;expire
+
+@arrive|v.|抵達；送到|1
+The container will [arrive] at Rotterdam port on June 12.|貨櫃會在 6 月 12 日抵達鹿特丹港。|receive;exceed
+Please call me as soon as the parts [arrive] at your factory.|零件一送到貴公司工廠，請立刻打電話給我。|receive;deliver
+The samples [arrived] in good condition, and we have started testing them.|樣品送到時狀況良好，我們已經開始測試。|receive;insure
+The truck [arrived] two hours late because of heavy traffic.|因為嚴重塞車，卡車晚了兩小時才到。|receive;notify
+Your order should [arrive] within five working days.|您的訂單應該會在五個工作天內送達。|receive;notify
+When the goods [arrive], our staff will check the quantity first.|貨物到的時候，我們的人員會先核對數量。|receive;pack
+
+@tracking number|n.|追蹤號碼；物流單號|1
+Here is the [tracking number], so you can check where the package is.|這是追蹤號碼，你可以查包裹目前在哪裡。|gross weight;lead time
+Enter the [tracking number] on the carrier's website to see the latest status.|在貨運公司的網站輸入追蹤號碼，就能看到最新狀態。|gross weight;delivery note
+The [tracking number] shows that the box is still in Hong Kong.|用追蹤號碼查到，箱子還在香港。|net weight;letter of credit
+I can't follow the package because nobody gave me a [tracking number].|我沒辦法追蹤包裹，因為沒有人給我物流單號。|commercial invoice;certificate of origin
+Every parcel has its own [tracking number], usually printed under the barcode.|每件包裹都有自己的追蹤號碼，通常印在條碼下方。|lead time;storage
+The courier found the lost box in an hour by using the [tracking number].|快遞公司用追蹤號碼，一小時內就找到了遺失的箱子。|surcharge;lead time
+
+@truck|n.|卡車；貨車|1
+The [truck] will be at our gate at 8 a.m. for loading.|卡車早上八點會到我們廠門口裝貨。|port;address
+It takes a 15-ton [truck] to carry this press.|載這台壓床需要一台 15 噸的卡車。|warehouse;port
+The driver parked the [truck] next to the loading dock.|司機把卡車停在裝卸平台旁邊。|warehouse;pallet
+We send small orders by [truck] and large ones by train.|小訂單我們用卡車送，大訂單用火車送。|warehouse;carton
+The [truck] broke down on the highway, so the delivery was late.|卡車在高速公路上拋錨，所以送貨晚了。|carton;address
+Please tie down the machine so it doesn't move on the [truck].|請把機器綁牢，免得在卡車上移動。|route;arrival
+
+@typhoon|n.|颱風|1
+The [typhoon] closed the port for two days, and our ship could not leave.|颱風讓港口關閉兩天，我們的船沒辦法開。|surcharge;label
+All flights were canceled because of the [typhoon].|因為颱風，所有航班都取消了。|signature;carton
+A strong [typhoon] is coming, so move the crates inside the warehouse.|強烈颱風要來了，把木箱搬進倉庫。|route;lead time
+The [typhoon] brought heavy rain, and water got into the warehouse.|颱風帶來大雨，倉庫進水了。|truck;surcharge
+Shipping in August is often delayed by [typhoons].|八月出貨常常因為颱風而延誤。|label;discount
+After the [typhoon] passed, the trucks were able to run again.|颱風過後，貨車又可以上路了。|warehouse;label
+
+@freight|n.|運費；貨運|2
+[Freight] from Keelung to Los Angeles has gone up by 30%.|基隆到洛杉磯的運費漲了 30%。|storage;signature
+Who pays the [freight], the buyer or the seller?|運費由誰付，買方還是賣方？|carton;address
+We compared the [freight] rates of three shipping companies.|我們比較了三家船公司的運費費率。|signature;border
+The [freight] train carries steel coils from the port to the mill.|貨運列車把鋼捲從港口載到鋼廠。|typhoon;signature
+For heavy machines, the [freight] is a big part of the total cost.|重型機器的運費占總成本很大一部分。|address;label
+Please add the [freight] and insurance to the quote.|請把運費和保險費加進報價。|route;border
+
+@cargo|n.|（船、飛機、貨車載運的）貨物|2
+The ship can carry 20,000 tons of [cargo].|這艘船可以載兩萬噸的貨物。|route;port
+The workers unloaded the [cargo] from the plane in the rain.|工人在雨中把貨物從飛機上卸下來。|route;border
+Some of the [cargo] fell into the sea during the storm.|暴風雨中有一部分貨物掉進海裡。|tariff;route
+This type of plane carries only [cargo], not passengers.|這種飛機只載貨，不載客。|terminal;route
+Heavy [cargo] should be placed at the bottom of the container.|重的貨物應該放在貨櫃底部。|surcharge;route
+The captain checked that the [cargo] was tied down before leaving port.|離港前，船長確認貨物都已經綁牢。|tariff;route
+
+@shipper|n.|託運人；出貨人|2
+The [shipper] must sign the export documents before the truck leaves.|卡車離開之前，託運人必須在出口文件上簽名。|carton;vessel
+On the air waybill, the [shipper] is the company that sends the goods.|空運提單上的託運人，就是寄出貨物的公司。|consignee;carrier
+If the packing is poor, the [shipper] is responsible for the damage.|如果包裝不良，貨損由託運人負責。|container;typhoon
+Our company is the [shipper], so our name goes in the "From" box.|我們公司是出貨人，所以名稱要填在「寄件人」那一欄。|consignee;recipient
+The carrier asked the [shipper] to confirm the weight of each crate.|貨運公司請託運人確認每個木箱的重量。|address;label
+The [shipper] paid the freight, so the consignee pays nothing on delivery.|託運人已經付了運費，所以收貨人收貨時不用付錢。|label;vessel
+
+@carrier|n.|運輸公司；承運人|2
+Our [carrier] moves the goods by truck and by ship.|我們配合的運輸公司用卡車和船來運貨。|consignee;label
+We changed to another [carrier] because the old one lost two of our boxes.|我們換了一家貨運公司，因為原本那家弄丟了我們兩箱貨。|label;permit
+The [carrier] charges extra for anything longer than three meters.|超過三公尺的東西，貨運公司會加收費用。|carton;consignee
+Which [carrier] do you use for shipments to Japan, FedEx or DHL?|你們寄貨到日本是用哪家貨運公司，FedEx 還是 DHL？|warehouse;port
+The [carrier] will pick up the pallets at 4 p.m. and drive them to the port.|貨運公司下午四點會來載棧板，送到港口。|label;crate
+Air [carriers] have raised their prices for the busy season.|航空貨運公司在旺季調漲了價格。|label;border
+
+@courier|n.|快遞（公司、人員）|2
+The [courier] is downstairs and needs your signature.|快遞在樓下，需要你簽名。|vessel;carton
+Send the signed contract by [courier], because the customer needs the original tomorrow.|簽好的合約請用快遞寄，因為客戶明天就要正本。|vessel;sea freight
+The [courier] rang the bell, but nobody was in the office.|快遞按了門鈴，但辦公室裡沒有人。|crate;customs
+We gave the small parcel to a [courier], and it arrived the next morning.|我們把小包裹交給快遞，隔天早上就送到了。|vessel;forklift
+The [courier] won't accept boxes that weigh more than 30 kg.|快遞公司不收超過 30 公斤的箱子。|label;signature
+Local [couriers] on motorcycles can deliver documents within two hours.|本地的機車快遞兩小時內就能把文件送到。|container;vessel
+
+@logistics|n.|物流|2
+Our [logistics] team plans the transport for every machine we export.|我們的物流團隊負責規劃每一台外銷機器的運輸。|signature;moisture
+Good [logistics] means the right parts arrive at the right place on time.|好的物流，就是讓對的零件準時送到對的地方。|moisture;weight
+She studied [logistics] and now manages a large warehouse.|她念的是物流，現在管理一座大型倉庫。|pallet;moisture
+The [logistics] of moving a 40-ton press are complicated.|搬運一台 40 噸壓床的物流作業很複雜。|tariff;address
+We hired a [logistics] company to handle storage and delivery for us.|我們請了一家物流公司幫忙處理倉儲和配送。|moisture;fragile
+High fuel prices have increased our [logistics] costs this year.|油價高漲，讓我們今年的物流成本增加。|fragile;upright
+
+@express#2|n./adj.|快遞；特快的|2
+Please send the spare parts by [express]; the customer's line is down.|請用快遞寄備品，客戶的產線停擺了。|storage;pallet
+[Express] delivery takes one day, but normal delivery takes four.|快遞一天就到，一般配送要四天。|fragile;overdue
+We paid for [express] service so the samples would arrive before the show.|我們付費用了快遞服務，讓樣品能在展覽前送到。|overdue;fragile
+The documents went out by [express] yesterday, and they should reach you today.|文件昨天用快遞寄出了，今天應該會送到你那裡。|storage;signature
+The [express] fee is high because the box is large, even though it is light.|箱子雖然輕，但體積大，所以快遞費很高。|fragile;upright
+An [express] parcel under 500 grams costs about NT$900 to Japan.|500 公克以下的快遞包裹，寄到日本大約 900 元。|upright;overdue
+
+@dispatch|v./n.|發貨；派送；派（人、車）|2
+Your order was [dispatched] from our warehouse this morning.|您的訂單今天早上已從我們倉庫發貨。|arrive;sail
+We [dispatch] all orders before 5 p.m. on the same day.|我們所有訂單都會在當天下午五點前發貨。|arrive;exceed
+The company [dispatched] a truck to collect the damaged goods.|公司派了一輛卡車去把受損的貨載回來。|arrive;declare
+You will receive an email with the tracking number on [dispatch].|發貨時，您會收到附有追蹤號碼的電子郵件。|weight;address
+The [dispatch] date is on the label, and it says May 3.|發貨日期寫在標籤上，是 5 月 3 日。|weight;fragile
+They [dispatched] a driver right away when we reported the missing box.|我們一通報少了一箱，他們就立刻派司機過來。|arrive;exceed
+
+@transit|n.|運送途中；過境|2
+The goods are in [transit] and should reach you on Monday.|貨物正在運送途中，星期一應該會到。|address;advance
+The pump was damaged in [transit], so we sent a new one.|泵浦在運送途中受損，所以我們另外寄了一台新的。|advance;bulk
+The [transit] time from Taiwan to Germany by sea is about 40 days.|從台灣海運到德國，運送時間大約 40 天。|signature;weight
+The box was lost in [transit] somewhere between Osaka and Taipei.|箱子在大阪到台北的途中遺失了。|advance;bulk
+Strong packing protects the machine from shocks during [transit].|堅固的包裝能在運送途中保護機器不受撞擊。|signature;quantity
+The container is in [transit] through Singapore and will change ships there.|貨櫃正經由新加坡轉運，會在那裡換船。|advance;stock
+
+@estimated|adj.|預計的；估計的|2
+The [estimated] delivery date is August 15, but it may change.|預計交貨日是 8 月 15 日，但可能會變動。|fragile;prepaid
+The [estimated] weight of the crate is 800 kg; we will weigh it tomorrow.|木箱估計重 800 公斤，我們明天會秤重。|prepaid;overseas
+What is the [estimated] time of arrival at Hamburg?|預計什麼時候抵達漢堡港？|fragile;oversized
+The [estimated] shipping cost is $1,200, and the final number may be a little higher.|預估運費是 1,200 美元，最後的金額可能會高一點。|fragile;upright
+These are only [estimated] figures, not the real ones.|這些只是估計的數字，不是實際數字。|prepaid;inbound
+The ship left three days after its [estimated] departure date.|船比預計的啟航日晚了三天才開。|fragile;prepaid
+
+@ETA|n.|預計抵達時間|2
+What is the [ETA] of the container? The customer wants to know when it will get here.|貨櫃預計什麼時候到？客戶想知道何時會送來。|packing list;ETD
+The ship is late, so the new [ETA] is May 20.|船誤點了，所以新的預計抵達日是 5 月 20 日。|HS code;net weight
+The driver's [ETA] is 3:30, so let's clear the dock now.|司機預計 3:30 到，我們現在先把裝卸平台清空。|net weight;HS code
+Please update the [ETA] in the system whenever the arrival date changes.|只要到貨日期有變，就請更新系統裡的預計抵達時間。|HS code;gross weight
+The ship left yesterday, and its [ETA] in Los Angeles is two weeks from now.|船昨天開了，預計兩週後抵達洛杉磯。|HS code;permit
+The [ETA] is Friday, so the goods should reach our warehouse before the weekend.|預計星期五到，所以貨應該週末前就會進到我們倉庫。|net weight;tracking number
+
+@sail|v.|啟航；航行|2
+The ship [sails] from Kaohsiung to Osaka every Wednesday.|這艘船每週三從高雄開往大阪。|declare;stack
+The vessel will [sail] on Saturday, so we need to deliver the goods by Thursday.|船星期六開，所以我們星期四前要把貨送到。|exceed;rust
+The ship couldn't [sail] because of the typhoon.|因為颱風，船沒辦法出航。|expire;insure
+It takes about 35 days to [sail] from Asia to northern Europe.|從亞洲航行到北歐大約要 35 天。|stack;insure
+The ship had already [sailed] when our truck reached the port.|我們的卡車到港口時，船已經開走了。|receive;notify
+Some ships now [sail] around Africa because the short route is not safe.|有些船現在繞道非洲航行，因為短的航線不安全。|declare;stack
+
+@air freight|n.|空運；空運費|2
+We used [air freight] because the customer needed the parts in three days.|因為客戶三天內就要零件，所以我們用空運。|sea freight;storage
+[Air freight] costs much more than sea freight, but it is faster.|空運比海運貴很多，但比較快。|storage;insurance
+The 5-ton mold is too heavy to send by [air freight].|這套 5 噸重的模具太重，沒辦法空運。|lead time;storage
+The goods went by [air freight] and landed in Frankfurt the next morning.|貨物走空運，隔天早上就到法蘭克福了。|sea freight;storage
+For small urgent orders, [air freight] is better than a slow ship.|小量的急單，用空運比搭慢船好。|sea freight;storage
+The plane was full, so our [air freight] had to wait for the next flight.|飛機滿載，所以我們的空運貨得等下一班。|sea freight;warehouse
+
+@sea freight|n.|海運；海運費|2
+[Sea freight] is cheap, but it takes about a month.|海運便宜，但大約要一個月。|air freight;express
+Heavy machines usually go by [sea freight] in a container.|重型機器通常裝進貨櫃走海運。|courier;storage
+The ship was delayed, so our [sea freight] will arrive a week late.|船誤點了，所以我們的海運貨會晚一週到。|air freight;warehouse
+We switched from air freight to [sea freight] to save money.|為了省錢，我們從空運改成海運。|express;storage
+[Sea freight] rates went up because many ships had to take a longer route.|因為很多船必須繞遠路，海運費率上漲了。|air freight;moisture
+If you can wait 40 days, [sea freight] is the cheapest choice.|如果你可以等 40 天，海運是最便宜的選擇。|air freight;express
+
+@on board|adv./prep.|在船上；在（飛機、車）上|2
+All the containers are [on board], and the ship will leave tonight.|所有貨櫃都已經上船，船今晚就會開。|door-to-door;in person
+There are 22 crew members [on board] the ship.|船上有 22 名船員。|on time;in advance
+The bill of lading shows the date when the goods were loaded [on board].|提單上會寫貨物裝上船的日期。|in person;on leave
+There was a fire [on board] the ship, but the cargo was safe.|船上發生火災，但貨物沒事。|on time;on hold
+Once the machine is [on board], the buyer takes the risk under FOB.|在 FOB 條件下，機器一上船，風險就由買方承擔。|in person;on leave
+Is our cargo already [on board], or is it still waiting at the port?|我們的貨已經上船了，還是還在港口等？|door-to-door;in person
+
+@door-to-door|adj./adv.|到府（運送）的；門到門|2
+We offer [door-to-door] service, from your factory to the customer's warehouse.|我們提供門到門服務，從貴公司工廠一路送到客戶的倉庫。|on board;overdue
+The courier delivers [door-to-door], so you don't need to go to the port.|快遞會直接送到府，所以你不用跑一趟港口。|on board;on hold
+The [door-to-door] price includes pickup, freight, customs, and final delivery.|門到門的價格包含取貨、運費、報關和最後的配送。|fragile;overdue
+With [door-to-door] shipping, the forwarder picks up and delivers the goods for you.|選擇門到門運送的話，貨代會幫你取貨和送貨。|overdue;fragile
+Sending the box [door-to-door] takes five days, but you don't have to do anything.|箱子門到門運送要五天，但你什麼都不用做。|in stock;on leave
+Is the quote only to the port, or is it [door-to-door]?|這個報價只到港口，還是送到府？|fragile;on hold
+
+@drop off|phr. v.|送到；放下（貨、人）|2|phv
+You can [drop off] the samples at our front desk before 6 p.m.|你可以在晚上六點前把樣品送到我們櫃台。|hang up;fill in
+The driver [dropped off] two pallets and picked up the empty boxes.|司機送來兩個棧板的貨，再把空箱載走。|hang up;speak up
+I'll [drop off] the parcel at the post office on my way home.|我回家路上會順便把包裹拿到郵局寄。|fill in;sum up
+The truck will [drop off] your order first and then go to Hsinchu.|卡車會先送你們的貨，再去新竹。|sum up;plug in
+Where should we [drop off] the machine, at the front gate or the back door?|機器要卸在哪裡，前門還是後門？|sum up;speak up
+The shuttle bus [dropped off] the visitors in front of the factory.|接駁車讓訪客在工廠前面下車。|fill in;sum up
+
+@sign for|phr. v.|簽收|2|phv
+Please [sign for] the package when the courier arrives.|快遞來的時候，請幫忙簽收包裹。|fill in;hang up
+Nobody was there to [sign for] the delivery, so the driver took it back.|現場沒有人簽收，所以司機把貨載回去了。|sum up;hang up
+Who [signed for] this box? The name is hard to read.|這箱是誰簽收的？名字很難辨認。|speak up;call off
+Don't [sign for] the goods until you have checked them for damage.|先檢查貨物有沒有損壞，再簽收。|hang up;sum up
+The guard [signed for] the parcel at 7 p.m. after everyone had left.|晚上七點大家都走了以後，警衛簽收了包裹。|speak up;fill in
+An adult must [sign for] this item because it is valuable.|這件物品很貴重，必須由成年人簽收。|sum up;speak up
+
+@distribution|n.|配送；經銷|2
+Our [distribution] center in Taoyuan ships to stores all over Taiwan.|我們桃園的配送中心出貨到全台灣的門市。|moisture;weight
+The company handles both the production and the [distribution] of its tools.|這家公司自己生產工具，也自己負責經銷。|moisture;border
+A wide [distribution] network helps us deliver spare parts quickly.|完整的配送網路讓我們能快速送出備品。|fragile;overdue
+We signed a [distribution] agreement with a dealer in Thailand.|我們和泰國的一家代理商簽了經銷合約。|moisture;weight
+Poor [distribution] means that some customers wait weeks for their orders.|配送做得不好，有些客戶就得等好幾週才拿到貨。|vessel;border
+They opened a new warehouse to improve [distribution] in the south.|他們新開了一座倉庫，改善南部的配送。|moisture;typhoon
+
+@replacement|n.|替換品；更換|2
+The motor was damaged in shipping, so we will send a [replacement] for free.|馬達在運送時受損，我們會免費寄一顆新的替換。|signature;tariff
+When can we expect the [replacement] for the broken part?|損壞零件的替換品什麼時候會到？|route;border
+The customer asked for either a [replacement] or a full refund.|客戶要求換一個新的，不然就全額退款。|moisture;vessel
+This valve is no longer made, but we have found a [replacement].|這款閥已經停產，但我們找到了替代品。|tariff;shortage
+Please return the old unit after you receive the [replacement].|收到替換品後，請把舊的寄回來。|route;congestion
+The [replacement] of the damaged crate took only an hour.|更換損壞的木箱只花了一小時。|address;signature
+
+@border|n.|邊境；國界|2
+The truck waited six hours at the [border] between Vietnam and China.|卡車在越南和中國的邊境等了六個小時。|label;carton
+Drivers must show their papers when they cross the [border].|司機通過邊境時必須出示證件。|pallet;surcharge
+The new rules make it harder to move goods across the [border].|新規定讓貨物更難通過邊境。|lead time;signature
+The factory is near the [border], only 10 km from Germany.|這座工廠靠近國界，離德國只有 10 公里。|surcharge;signature
+The [border] was closed for two days, so the trucks could not cross into Thailand.|邊境關閉了兩天，所以卡車進不了泰國。|carton;quantity
+Fresh food is checked at the [border] before it enters the country.|生鮮食品入境前會先在邊境檢查。|signature;lead time
+
+@overseas|adj./adv.|海外的；到國外；在國外|2
+About 70% of our machines are sold [overseas].|我們大約有七成的機器銷往海外。|overdue;upright
+Our [overseas] customers usually pay by letter of credit.|我們的海外客戶通常用信用狀付款。|fragile;estimated
+Shipping [overseas] takes longer than shipping inside Taiwan.|寄到國外比在台灣境內寄送花更多時間。|upright;overdue
+She works [overseas] and comes back to Taiwan twice a year.|她在國外工作，一年回台灣兩次。|overdue;upright
+We have two [overseas] offices, one in Japan and one in India.|我們有兩個海外辦事處，一個在日本，一個在印度。|overdue;fragile
+Machines going [overseas] need stronger packing than local orders.|出口到國外的機器，包裝要比國內訂單更堅固。|overdue;estimated
+
+@consignee|n.|收貨人|3
+The [consignee] is the company that receives the goods.|收貨人就是收到貨物的公司。|shipper;carrier
+Please write the [consignee]'s name and address on the shipping label.|請把收貨人的名稱和地址寫在出貨標籤上。|vessel;carton
+The [consignee] must show the bill of lading to collect the cargo.|收貨人必須出示提單才能領貨。|shipper;vessel
+If the [consignee] refuses the goods, we have to ship them back.|如果收貨人拒收，我們就得把貨運回來。|shipper;vessel
+The notice was sent to the [consignee] when the goods arrived at the destination port.|貨物抵達目的港時，通知就寄給收貨人了。|typhoon;carton
+The [consignee] is our customer in Turkey, and we are the shipper.|收貨人是我們的土耳其客戶，我們是出貨人。|vessel;port
+
+@freight forwarder|n.|貨運承攬業者；貨代|3
+Our [freight forwarder] books the ship and handles the export documents for us.|我們的貨代會幫忙訂船，並處理出口文件。|packing list;tracking number
+We asked two [freight forwarders] for quotes on shipping a press to Mexico.|我們請兩家貨運承攬業者報價，要把一台壓床運到墨西哥。|bill of lading;tracking number
+The [freight forwarder] told us that there is no space on this week's ship.|貨代告訴我們，這週的船沒有艙位了。|packing list;forklift
+A good [freight forwarder] can find a cheaper route for your goods.|好的貨代能幫你的貨找到更便宜的路線。|commercial invoice;container
+The [freight forwarder] will pick up the crates and take them to the port.|貨代會來取木箱，再送到港口。|packing list;bubble wrap
+Call the [freight forwarder] and ask when the goods will be loaded.|打電話給貨代，問貨什麼時候會裝船。|packing list;air waybill
+
+@ETD|n.|預計出發時間|3
+The ship's [ETD] from Kaohsiung is June 3, so we must load it by June 2.|船預計 6 月 3 日從高雄開，所以我們最晚 6 月 2 日要裝完。|net weight;ETA
+The [ETD] was moved back two days, so the ship will leave on Friday.|預計開船日延後兩天，所以船會在星期五開。|ETA;HS code
+What is the [ETD]? I want to know when the ship leaves.|預計開船時間是什麼時候？我想知道船何時開。|ETA;HS code
+The booking shows the vessel name, the voyage number, and the [ETD] from Keelung.|訂艙單上有船名、航次，還有從基隆出發的預計時間。|ETA;HS code
+With an [ETD] of May 1 and 30 days at sea, the ship should arrive around May 31.|預計 5 月 1 日開船，航程 30 天，船大約 5 月 31 日會到。|ETA;HS code
+Because of the typhoon, the ship couldn't leave on its [ETD].|因為颱風，船沒辦法在預計的時間出發。|HS code;ETA
+
+@vessel|n.|船舶；大船|3
+The [vessel] will leave Keelung on Sunday night and reach Tokyo on Thursday.|船星期日晚上離開基隆，星期四抵達東京。|warehouse;depot
+The booking shows the name of the [vessel] and the voyage number.|訂艙單上有船名和航次。|moisture;carton
+A larger [vessel] can carry more than 20,000 containers.|更大型的船可以載兩萬個以上的貨櫃。|truck;forklift
+The [vessel] was damaged in a storm in the Pacific Ocean.|這艘船在太平洋遇到暴風雨受損。|depot;border
+Our container missed the first [vessel] and went on the next one.|我們的貨櫃沒趕上第一艘船，改搭下一艘。|depot;warehouse
+The captain reported that the [vessel] had engine trouble at sea.|船長回報說，船在海上引擎故障。|depot;crate
+
+@depot|n.|貨櫃場；（貨物、車輛）集散站|3
+The empty container must be returned to the [depot] within seven days.|空櫃必須在七天內還到貨櫃場。|tariff;surcharge
+The driver picked up an empty container at the [depot] this morning.|司機今天早上在貨櫃場領了一個空櫃。|invoice;tariff
+The bus [depot] is across the road from our warehouse.|公車總站就在我們倉庫對面。|surcharge;cargo
+Trucks leave the [depot] at 6 a.m. to start their deliveries.|貨車早上六點離開集散站，開始送貨。|typhoon;congestion
+The company has a small [depot] near the port where it keeps containers.|這家公司在港口附近有一個小貨櫃場，用來放貨櫃。|forklift;carton
+All parcels are sorted at the [depot] before they go out for delivery.|所有包裹都會先在集散站分類，再送出去配送。|tariff;surcharge
+
+@outbound|adj.|出貨的；往外的|3
+The [outbound] shipment left our warehouse at noon.|要出的那批貨中午離開了我們倉庫。|inbound;upright
+We check every [outbound] order before it goes to the customer.|每一筆出貨訂單在送往客戶之前，我們都會檢查。|inbound;upright
+The [outbound] dock is for goods leaving the factory.|出貨平台是給要離開工廠的貨使用的。|inbound;overdue
+Keep the [outbound] boxes here, because the truck will take them away at three.|要出貨的箱子放這裡，因為卡車三點會來載走。|inbound;estimated
+Our [outbound] freight costs rose because we are sending more goods overseas.|我們寄到國外的貨變多，所以出貨運費增加了。|inbound;upright
+The [outbound] flight leaves Taipei at 9 a.m., and the return flight is on Friday.|去程班機早上九點從台北起飛，回程是星期五。|inbound;overdue
+
+@inbound|adj.|進貨的；往內的|3
+The [inbound] goods are checked as soon as they reach our warehouse.|進來的貨一到我們倉庫就會檢查。|outbound;estimated
+The [inbound] dock is where suppliers unload their trucks.|進貨平台是供應商卸貨的地方。|outbound;overdue
+An [inbound] container from Japan will arrive tomorrow with our raw material.|明天會有一個從日本進來的貨櫃，裝的是我們的原料。|outbound;upright
+We need more space for [inbound] parts because three suppliers are delivering today.|今天有三家供應商要交貨，我們需要更多空間放進貨的零件。|outbound;upright
+[Inbound] shipments go to the receiving area for inspection first.|進貨要先送到收貨區檢驗。|outbound;upright
+The buyer tracks all [inbound] orders from our suppliers.|採購會追蹤供應商要送進來的所有訂單。|outbound;fragile
+
+@congestion|n.|壅塞；塞港|3
+Port [congestion] delayed our container by ten days.|塞港讓我們的貨櫃晚了十天。|moisture;signature
+There is heavy [congestion] at the port, and ships are waiting outside for a week.|港口嚴重壅塞，船在外面要等一個星期。|moisture;discount
+To avoid traffic [congestion], the trucks leave at 5 a.m.|為了避開塞車，卡車清晨五點就出發。|insurance;moisture
+The carrier added a [congestion] surcharge because ships wait too long in port.|因為船在港口等太久，船公司加收了塞港附加費。|moisture;signature
+Because of the [congestion], we sent the goods to a quieter port.|因為塞港，我們把貨改送到比較不擠的港口。|signature;discount
+The new road has reduced traffic [congestion] around the harbor.|新的道路減少了港區周邊的塞車。|signature;insurance
+
+@transshipment|n.|轉運；轉船|3
+This route has one [transshipment] in Singapore, where the goods change ships.|這條航線會在新加坡轉運一次，貨物在那裡換船。|duty;signature
+Direct shipping is faster because there is no [transshipment] on the way.|直航比較快，因為途中不用轉船。|address;insurance
+The container was left behind at the [transshipment] port and took another ship.|貨櫃在轉運港沒跟上原本的船，改搭另一艘。|moisture;signature
+Each [transshipment] adds time and increases the risk of damage.|每轉運一次，就會多花時間，也增加貨損的風險。|signature;label
+The contract says that [transshipment] is not allowed, so we need a direct ship.|合約規定不可轉運，所以我們需要直達船。|insurance;weight
+With a [transshipment] in Busan, the trip takes five days longer.|如果在釜山轉船，航程會多五天。|signature;tariff
+
+@port#2|n.|港口|1
+The ship will reach the [port] of Rotterdam on Monday.|船星期一會抵達鹿特丹港。|carton;pallet
+Our factory is only 20 km from the [port], so trucking is cheap.|我們工廠離港口只有 20 公里，所以卡車運費很便宜。|label;typhoon
+The [port] was closed for two days because of the typhoon.|港口因為颱風關閉了兩天。|carton;label
+Thousands of containers pass through this [port] every day.|每天有數千個貨櫃經過這個港口。|pallet;signature
+The crate was dropped by a crane at the [port].|木箱在港口被吊車摔到地上。|surcharge;weight
+Which [port] do you want us to ship to, Osaka or Tokyo?|你們要我們運到哪個港口，大阪還是東京？|carton;typhoon
+
+# 包裝與搬運
+@container|n.|貨櫃；容器|1
+One 40-foot [container] is big enough to hold both machines.|一個 40 呎貨櫃就夠裝這兩台機器。|label;strap
+The [container] was opened by customs for inspection.|貨櫃被海關打開檢查。|typhoon;route
+We loaded 20 pallets into the [container] this morning.|我們今天早上把 20 個棧板裝進貨櫃。|label;carton
+Please make sure that the [container] is clean and dry before loading.|裝貨前請確認貨櫃是乾淨、乾燥的。|deadline;route
+There was a hole in the [container], and rain got in.|貨櫃上有個洞，雨水跑進去了。|route;weight
+We need a special [container] with an open top for this tall machine.|這台機器很高，我們需要特殊的開頂櫃。|label;tariff
+Keep the cleaning oil in a closed metal [container].|清洗油要放在密閉的金屬容器裡。|route;border
+The empty [container] must go back to the port by Friday.|空櫃必須在星期五前還到港口。|signature;lead time
+
+@package|n.|包裹|1
+A [package] came for you this morning; it's on your desk.|今天早上有你的包裹，放在你桌上。|warehouse;truck
+The [package] was too big for the mailbox, so I went to the post office.|包裹太大，放不進信箱，所以我去了郵局一趟。|address;route
+Open the [package] carefully, because there is glass inside.|小心打開包裹，裡面有玻璃。|deadline;route
+The [package] weighs 3 kg, so air shipping is not expensive.|包裹重 3 公斤，所以空運不貴。|address;warehouse
+Someone sent us a [package] without a return address.|有人寄了一個沒寫寄件人地址的包裹給我們。|warehouse;weight
+Is my [package] still at the post office, or has the courier picked it up?|我的包裹還在郵局，還是快遞已經取走了？|border;lead time
+
+@tape|n./v.|膠帶；用膠帶黏貼|1
+Use strong [tape] to close the top and bottom of the box.|用強力膠帶把箱子的上下都封好。|moisture;weight
+[Tape] the bag of screws to the inside of the crate.|用膠帶把那包螺絲黏在木箱內側。|count;sail
+The [tape] came off, and the box opened during shipping.|膠帶脫落，箱子在運送途中打開了。|weight;port
+We need two more rolls of [tape] to finish packing these cartons.|我們還需要兩捲膠帶，才能把這些紙箱包完。|pallet;crate
+Put red [tape] across the lid so we can see if someone opened it.|在蓋子上貼紅色膠帶，這樣就看得出有沒有人打開過。|moisture;weight
+He [taped] the packing list to the outside of the box.|他用膠帶把裝箱單貼在箱子外面。|unload;sail
+
+@return|v./n.|退回；歸還；退貨|1
+You can [return] the parts within 14 days if they don't fit.|零件如果裝不上，14 天內可以退貨。|arrive;sail
+Please [return] the damaged pump to us for inspection.|請把損壞的泵浦退回給我們檢驗。|arrive;exceed
+We accept [returns] only if the package has not been opened.|包裝沒有拆封，我們才接受退貨。|typhoon;border
+The customer [returned] ten valves because they were the wrong size.|客戶退回十顆閥，因為尺寸不對。|arrive;sail
+The [return] address is printed on the back of the box.|退件地址印在箱子背面。|fragile;overdue
+Who pays for the shipping when we [return] the goods to the supplier?|我們把貨退給供應商時，運費由誰付？|arrive;exceed
+
+@count|v./n.|清點；計數；盤點|1
+Please [count] the boxes again; I think one is missing.|請再清點一次箱子，我覺得少了一箱。|sail;arrive
+We [counted] 48 cartons, but the packing list says 50.|我們清點是 48 箱，但裝箱單上寫 50 箱。|arrive;expire
+The stock [count] at the end of the year took two days.|年底盤點庫存花了兩天。|port;address
+[Count] the screws before you close the bag.|封袋之前，先清點螺絲的數量。|sail;exceed
+The driver lost [count] after 100 boxes and had to start over.|司機數到 100 箱之後就數亂了，只好重新數。|signature;address
+Don't sign anything until you have [counted] all the pallets.|棧板全部清點完之前，什麼都不要簽。|arrive;exceed
+
+@crate|n.|木箱；板條箱|2
+The machine was packed in a strong wooden [crate].|機器裝在堅固的木箱裡。|tape;label
+We need a crowbar to open the [crate].|我們需要撬棒才能打開這個木箱。|moisture;label
+The bottom of the [crate] has space for the forks of a forklift.|木箱底部留有空間，讓堆高機的牙叉可以伸進去。|signature;label
+Write "This Side Up" on every side of the [crate].|在木箱的每一面都寫上「此面朝上」。|route;moisture
+The [crate] broke when the crane dropped it, but the motor inside was fine.|吊車把木箱摔到地上，箱子破了，但裡面的馬達沒事。|label;signature
+Build the [crate] 10 cm longer than the machine.|木箱要做得比機器長 10 公分。|moisture;tariff
+
+@carton|n.|紙箱|2
+Each [carton] holds 24 filters, so we need five of them.|每個紙箱裝 24 個濾芯，所以我們需要五箱。|surcharge;label
+The paper [cartons] got wet in the rain and fell apart.|紙箱淋到雨，都爛掉了。|warehouse;truck
+We shipped 30 [cartons] of small parts on two pallets.|我們用兩個棧板出了 30 箱小零件。|port;vessel
+Fold the empty [cartons] flat and put them in the recycling bin.|把空紙箱折平，放進回收桶。|vessel;warehouse
+Use a stronger [carton], because this one can't hold 25 kg.|換堅固一點的紙箱，這個撐不住 25 公斤。|label;address
+The [carton] is marked "Fragile," so please put it on top.|這個紙箱上標示「易碎」，請放在最上面。|weight;border
+
+@packaging|n.|包裝（材料、方式）|2
+Better [packaging] would protect the surface from scratches.|包裝做好一點，就能避免表面刮傷。|address;weight
+Please keep the original [packaging] in case you need to return the product.|請保留原包裝，以免之後需要退貨。|destination;lead time
+The [packaging] is made from recycled paper, so it can be recycled again.|這個包裝是用再生紙做的，所以還能再回收。|tariff;weight
+We changed the [packaging] because too many parts were breaking on the way.|我們改了包裝，因為太多零件在途中損壞。|signature;border
+Remove all the [packaging] before you turn on the machine.|開機前，請先拆掉所有包裝材料。|address;weight
+[Packaging] adds about 3% to the total cost of each unit.|包裝讓每台的總成本增加約 3%。|border;signature
+
+@packing list|n.|裝箱單|2
+The [packing list] shows what is inside each box.|裝箱單會列出每箱裡面有什麼。|tracking number;letter of credit
+Please check the parts against the [packing list] when you open the crate.|開箱時，請對照裝箱單核對零件。|tracking number;exchange rate
+The [packing list] says ten bearings, but I found only nine.|裝箱單上寫十顆軸承，但我只找到九顆。|air freight;bubble wrap
+Put one copy of the [packing list] inside the crate and one outside.|一份裝箱單放木箱裡，一份貼在外面。|forklift;lead time
+Customs asked for the invoice and the [packing list].|海關要求提供發票和裝箱單。|bubble wrap;forklift
+The weight and size of each box are written on the [packing list].|每箱的重量和尺寸都寫在裝箱單上。|tracking number;exchange rate
+You forgot to include the spare seals on the [packing list].|你的裝箱單上漏列了備用油封。|tracking number;bubble wrap
+
+@wrap|v.|包；裹|2
+[Wrap] each shaft in oil paper before you put it in the box.|每支軸先用油紙包好，再放進箱子。|unload;sail
+The pallet was [wrapped] with plastic film to keep the boxes dry.|棧板用塑膠膜包起來，避免箱子受潮。|sail;count
+Please [wrap] the glass parts one by one so they don't break.|玻璃零件請一個一個包好，才不會破。|sail;exceed
+We [wrapped] the machine in foam and then put it in a crate.|我們用泡棉把機器包起來，再裝進木箱。|arrive;count
+Don't [wrap] the parts while they are still wet, or they will rust.|零件還濕的時候不要包起來，不然會生鏽。|sail;declare
+It takes ten minutes to [wrap] one pallet with the machine.|用機器包一個棧板要十分鐘。|expire;notify
+
+@bubble wrap|n.|氣泡布；氣泡紙|2
+Cover the gauge with [bubble wrap] before you put it in the box.|壓力錶先用氣泡布包好再放進箱子。|tracking number;forklift
+We ran out of [bubble wrap], so we used old newspaper instead.|氣泡布用完了，所以我們改用舊報紙。|lead time;storage
+Two layers of [bubble wrap] protected the screen from damage.|兩層氣泡布保護了螢幕，沒有受損。|sea freight;packing list
+Please put some [bubble wrap] between the glass plates.|請在玻璃板之間放一些氣泡布。|lead time;warehouse
+Children love to pop the [bubble wrap] that comes in packages.|小朋友很愛捏包裹裡的氣泡紙。|packing list;pallet
+The [bubble wrap] around the sensor was too thin, and the lens broke.|感測器外面的氣泡布包得太薄，鏡片破了。|net weight;delivery note
+
+@foam|n.|泡棉；發泡材|2
+We cut the [foam] to fit the shape of the pump.|我們照著泵浦的形狀裁切泡棉。|surcharge;address
+The box is filled with soft [foam] so the parts can't move.|箱子裡塞滿軟泡棉，零件就不會移動。|rust;tariff
+Put a sheet of [foam] under the machine before you close the crate.|封箱之前，在機器底下墊一片泡棉。|surcharge;moisture
+The [foam] is light and absorbs shocks during transport.|泡棉很輕，運送時可以吸收衝擊。|crane;forklift
+The old [foam] broke into small pieces and got inside the valve.|老舊的泡棉碎成小塊，跑進閥裡面了。|address;route
+This black [foam] protects electronic parts from static electricity.|這種黑色泡棉可以保護電子零件，避免靜電。|rust;moisture
+
+@cushion|v./n.|緩衝；緩衝墊|2
+Air bags inside the box [cushion] the product during shipping.|箱子裡的空氣袋能在運送時緩衝產品受到的撞擊。|declare;unload
+Put rubber blocks under the machine as a [cushion] against vibration.|在機器下面放橡膠塊，當作防震的緩衝墊。|surcharge;label
+The paper balls don't [cushion] the heavy parts well enough.|紙團對重零件的緩衝效果不夠。|unload;declare
+We need a thicker [cushion] at the bottom of the box.|箱子底部需要更厚的緩衝墊。|surcharge;signature
+The foam [cushioned] the fall, so nothing was broken.|泡棉緩衝了掉落的力道，所以什麼都沒壞。|insure;declare
+Leave 5 cm on each side for the [cushion] material.|每一邊留 5 公分放緩衝材料。|surcharge;arrival
+
+@strap|n./v.|綁帶；用帶子固定|2
+Use two steel [straps] to hold the motor on the pallet.|用兩條鋼帶把馬達固定在棧板上。|label;surcharge
+[Strap] the boxes to the pallet so they don't fall.|用帶子把箱子綁在棧板上，才不會掉下來。|declare;sail
+One of the [straps] broke, and the crate moved inside the truck.|其中一條綁帶斷了，木箱在車廂裡移位了。|address;signature
+Pull the [strap] tight and lock the buckle.|把綁帶拉緊，再扣上扣環。|moisture;address
+The machine was [strapped] to the floor of the container.|機器用綁帶固定在貨櫃地板上。|sail;declare
+Check that every [strap] is tight before the truck leaves.|卡車出發前，檢查每條綁帶都有綁緊。|address;label
+
+@bundle|n./v.|（一）捆；捆在一起|2
+The steel bars were shipped in [bundles] of 20.|鋼棒是以 20 支一捆的方式出貨。|surcharge;border
+[Bundle] the long pipes together with wire before you lift them.|吊起長管子之前，先用鐵線把它們捆在一起。|sail;arrive
+Each [bundle] of tubes has a tag that shows the size and quantity.|每捆管子都有吊牌，標示尺寸和數量。|signature;border
+The crane lifted one [bundle] of pipes at a time.|吊車一次吊一捆管子。|moisture;route
+Please [bundle] the cables and tie them with plastic straps.|請把電纜捆在一起，用束帶綁好。|arrive;exceed
+He cut the strap, and the whole [bundle] of wood rolled onto the floor.|他剪斷綁帶，整捆木材就滾到地上了。|address;route
+
+@upright|adj./adv.|直立的；直立地|2
+Keep the gas bottles [upright] during transport; do not lay them down.|運送時氣瓶要保持直立，不要平放。|overdue;overseas
+The cabinet must stand [upright] in the truck; never lay it on its side.|控制櫃在卡車上必須直立，絕對不能側放。|overdue;prepaid
+The arrows on the box show that it must stay [upright].|箱子上的箭頭表示必須保持直立。|prepaid;inbound
+If the drum is not [upright], oil may leak from the cap.|油桶如果沒有直立，油可能會從蓋子漏出來。|prepaid;overdue
+The machine was shipped lying down and then set [upright] at the site.|機器平躺著運送，到現場再立起來。|overseas;estimated
+Store the rolls in an [upright] position to save floor space.|把捲材直立存放，可以節省地面空間。|overdue;estimated
+
+@unload|v.|卸貨|2
+It took four hours to [unload] the container by hand.|用人工卸這個貨櫃花了四個小時。|arrive;expire
+We need a crane to [unload] the press from the truck.|我們需要吊車才能把壓床從卡車上卸下來。|arrive;sail
+The driver is waiting for someone to [unload] the pallets.|司機在等人來卸棧板。|sail;exceed
+[Unload] the heavy crates first, and then the small boxes.|先卸重的木箱，再卸小箱子。|arrive;exceed
+The ship is being [unloaded] now, so our goods will be ready tomorrow.|船正在卸貨，所以我們的貨明天就可以領。|arrive;expire
+Be careful when you [unload] the truck, because the boxes may fall.|從卡車卸貨時要小心，箱子可能會掉下來。|arrive;exceed
+
+@gross weight|n.|毛重（含包裝）|2
+The [gross weight] includes the machine, the crate, and the pallet.|毛重包含機器、木箱和棧板。|net weight;tracking number
+The [gross weight] is 1,250 kg: 1,100 kg for the machine and 150 kg for the crate.|毛重 1,250 公斤：機器 1,100 公斤，木箱 150 公斤。|net weight;lead time
+Write the [gross weight] on the crate so the crane operator knows how heavy it is.|把毛重寫在木箱上，吊車操作員才知道有多重。|HS code;lead time
+The forwarder needs the [gross weight], with all the packing included.|貨代要的是毛重，包含所有包裝。|net weight;tracking number
+The net weight is 80 kg, and the [gross weight] with the box is 86 kg.|淨重 80 公斤，加上箱子的毛重是 86 公斤。|lead time;HS code
+The truck's limit is five tons, and the [gross weight] of the load is only four.|卡車限重五噸，這批貨的毛重只有四噸。|tracking number;storage
+
+@net weight|n.|淨重（不含包裝）|2
+The [net weight] is the weight of the product without the packaging.|淨重就是產品不含包裝的重量。|gross weight;air freight
+The bag says [net weight] 25 kg, so that number does not include the bag.|袋子上寫淨重 25 公斤，所以這個數字不含袋子。|gross weight;lead time
+To get the [net weight], subtract the weight of the box from the gross weight.|毛重減掉箱子的重量，就是淨重。|lead time;packing list
+The gross weight is 500 kg, and the [net weight] is 460 kg without the crate.|毛重 500 公斤，不含木箱的淨重是 460 公斤。|lead time;HS code
+Duty on this material is based on its [net weight], not counting the packing.|這種材料的關稅是依淨重計算，不算包裝。|gross weight;lead time
+Don't count the pallet when you fill in the [net weight].|填淨重時，不要把棧板算進去。|gross weight;tracking number
+
+@cubic meter|n.|立方公尺（CBM）|2
+The crate takes up about six [cubic meters] in the container.|這個木箱在貨櫃裡大約占六立方公尺。|net weight;lead time
+Sea freight for small shipments is charged per [cubic meter].|小批貨的海運費是按立方公尺計算。|lead time;packing list
+A 20-foot container holds around 28 [cubic meters] of cargo.|一個 20 呎貨櫃大約可以裝 28 立方公尺的貨。|lead time;tracking number
+One [cubic meter] is 1 m long, 1 m wide, and 1 m high.|一立方公尺就是長、寬、高各 1 公尺。|net weight;packing list
+The shipment is 3.5 [cubic meters] in volume and weighs 900 kg.|這批貨體積 3.5 立方公尺，重 900 公斤。|net weight;HS code
+How many [cubic meters] will the five boxes take up in total?|這五箱總共會占幾立方公尺？|lead time;HS code
+
+@oversized|adj.|超大的；超過尺寸的|2
+The press is [oversized], so it needs a special truck and a permit.|這台壓床尺寸超大，所以需要特殊卡車和許可證。|prepaid;overdue
+The airline charges extra for [oversized] boxes that are longer than two meters.|航空公司對長度超過兩公尺的超大箱子加收費用。|prepaid;estimated
+[Oversized] cargo that is wider than the container must go on an open deck.|比貨櫃還寬的超大貨物，必須放在開放的甲板上。|fragile;prepaid
+The [oversized] crate did not fit through the warehouse door.|這個超大的木箱進不了倉庫門。|prepaid;estimated
+The police must guide the truck when it carries an [oversized] load.|卡車載運超大貨物時，必須由警察引導。|overdue;estimated
+We cut the frame into two parts to avoid [oversized] freight charges.|我們把機架分成兩段，免得被收超大件運費。|upright;fragile
+
+@moisture|n.|濕氣；水分|2
+The plastic bag keeps [moisture] away from the metal parts.|塑膠袋可以讓金屬零件不受潮。|signature;weight
+[Moisture] inside the container can cause rust during a long sea trip.|長途海運時，貨櫃裡的濕氣會造成生鏽。|signature;freight
+Keep the resin in a dry room, because it absorbs [moisture] from the air.|塑膠粒要放在乾燥的房間，因為會吸收空氣中的水分。|freight;surcharge
+The card turns pink when there is too much [moisture] in the box.|箱子裡濕氣太重時，卡片會變成粉紅色。|storage;signature
+We put bags in the crate to absorb the [moisture].|我們在木箱裡放了吸濕氣的小袋子。|route;tariff
+The boxes felt soft because of the [moisture] in the warehouse.|倉庫裡很潮濕，箱子摸起來都軟軟的。|signature;tariff
+
+@shipping mark|n.|嘜頭（外箱標記）|3
+The [shipping mark] on each carton shows the buyer's name and the box number.|每個紙箱上的嘜頭會標示買方名稱和箱號。|lead time;air freight
+Please print the [shipping mark] on two sides of the box.|請把嘜頭印在箱子的兩側。|sea freight;lead time
+The customer sent us the [shipping mark] to put on the crates.|客戶把要印在木箱上的嘜頭傳給我們了。|lead time;warehouse
+Without a [shipping mark], workers can't tell which boxes are ours.|沒有嘜頭，工人就分不出哪些箱子是我們的。|lead time;forklift
+The [shipping mark] was washed off by rain, so nobody knew where the box was going.|嘜頭被雨水沖掉了，所以沒人知道這箱要送去哪裡。|sea freight;depot
+Use black ink for the [shipping mark] so that it is easy to read.|嘜頭請用黑色墨水，才看得清楚。|air freight;lead time
+
+@dock|n./v.|碼頭；裝卸平台；（船）靠岸|3
+The truck is waiting at the loading [dock].|卡車正在裝卸平台等候。|surcharge;strap
+Our warehouse has four [docks], so we can load four trucks at the same time.|我們倉庫有四個裝卸平台，所以可以同時裝四輛卡車。|surcharge;strap
+The ship will [dock] at Kaohsiung at six tomorrow morning.|船明天早上六點會停靠高雄港。|wrap;declare
+Keep the [dock] clear, because a container is coming at two.|裝卸平台請淨空，兩點有貨櫃要來。|surcharge;signature
+The forklift drove off the edge of the [dock] and was badly damaged.|堆高機從裝卸平台邊緣衝出去，嚴重損壞。|surcharge;route
+The cargo sat on the [dock] for three days because no truck came.|因為沒有卡車來載，貨在碼頭放了三天。|lead time;tariff
+
+@consolidate|v.|併貨；合併|3
+We can [consolidate] your three small orders into one shipment.|我們可以把您的三張小訂單併成一批出貨。|insure;exceed
+The forwarder [consolidates] goods from many shippers in one container.|貨代把好幾家出貨人的貨併在同一個貨櫃裡。|exceed;expire
+To save freight, let's [consolidate] both orders and ship them together.|為了省運費，我們把兩張訂單合併，一起出貨吧。|exceed;sail
+The boxes are [consolidated] in Taichung before they go to the port.|箱子會先在台中併貨，再送到港口。|arrive;sail
+The company [consolidated] its two warehouses into one big site.|公司把兩座倉庫合併成一個大型據點。|declare;dispatch
+If you [consolidate] these five parcels, the shipping cost will be much lower.|如果把這五個包裹合併寄送，運費會低很多。|exceed;scratch
+
+@partial shipment|n.|分批出貨|3
+We can send a [partial shipment] now and the rest next week.|我們可以先出一部分，剩下的下週再出。|tracking number;lead time
+The letter of credit does not allow [partial shipments], so we must ship everything together.|信用狀不允許分批出貨，所以我們必須全部一起出。|tracking number;packing list
+The customer agreed to a [partial shipment] of 60 units, with 40 more in May.|客戶同意先分批出 60 台，另外 40 台五月再出。|lead time;net weight
+Because only half of the order is ready, we suggest a [partial shipment].|因為訂單只完成一半，我們建議分批出貨。|certificate of origin;tracking number
+Two [partial shipments] will cost more than sending all the goods at once.|分兩批出貨會比一次全部出貨還貴。|net weight;packing list
+This is only a [partial shipment]; the other ten valves will be sent on Friday.|這只是第一批，另外十顆閥星期五會寄出。|lead time;tracking number
+
+@desiccant|n.|乾燥劑|3
+Put two bags of [desiccant] in the box to keep the parts dry.|在箱子裡放兩包乾燥劑，讓零件保持乾燥。|rust;moisture
+The [desiccant] absorbs moisture from the air inside the crate.|乾燥劑會吸收木箱內空氣中的濕氣。|label;strap
+Don't eat the [desiccant]; it is only there to keep the food dry.|乾燥劑不能吃，那只是用來讓食物保持乾燥的。|label;surcharge
+For sea freight, we hang bags of [desiccant] inside the container.|走海運時，我們會在貨櫃裡掛幾包乾燥劑。|rust;moisture
+The [desiccant] changes color when it is full of water.|乾燥劑吸飽水分時會變色。|surcharge;strap
+Without [desiccant], water may form on the metal during the trip.|如果沒放乾燥劑，運送途中金屬表面可能會結水珠。|freight;congestion
+
+@fumigation|n.|燻蒸（除蟲）處理|3
+Wooden crates need [fumigation] to kill insects before export.|木箱在出口前需要燻蒸處理來殺蟲。|congestion;insurance
+The [fumigation] of the pallets takes 24 hours.|棧板的燻蒸處理需要 24 小時。|tariff;weight
+Australia asked for a [fumigation] certificate for our wooden packaging.|澳洲要求我們的木製包裝附上燻蒸證明。|congestion;typhoon
+We switched to plastic pallets, so we don't need [fumigation] anymore.|我們改用塑膠棧板，所以不用再做燻蒸了。|freight;signature
+No one may enter the room during [fumigation], because the gas is toxic.|燻蒸期間任何人都不能進入房間，因為氣體有毒。|congestion;arrival
+Without [fumigation], insects in the wood could enter the country.|如果沒有燻蒸，木材裡的蟲可能會進入國內。|congestion;insurance
+
+@FCL|n.|整櫃（full container load）|3
+The order fills a whole container, so we will ship it as [FCL].|這張訂單可以裝滿一整櫃，所以我們會用整櫃出貨。|LCL;ETA
+[FCL] means that one shipper uses the whole container.|整櫃的意思是由一家出貨人使用整個貨櫃。|LCL;ETD
+With [FCL], your goods don't share the container with anyone else's.|走整櫃的話，你的貨不會和別人的貨放在同一個貨櫃。|LCL;CIF
+We have 25 cubic meters of goods, enough for a 20-foot [FCL].|我們有 25 立方公尺的貨，夠裝一個 20 呎整櫃。|LCL;ETA
+[FCL] is safer than LCL because nobody opens the container on the way.|整櫃比併櫃安全，因為途中不會有人開櫃。|ETA;ETD
+Our small box can't fill a container, so [FCL] would be a waste of money.|我們的小箱子裝不滿一個貨櫃，走整櫃太浪費錢了。|LCL;ETD
+
+@LCL|n.|併櫃（less than container load）|3
+Our goods are only two cubic meters, so we will ship them as [LCL].|我們的貨只有兩立方公尺，所以會用併櫃出貨。|FCL;ETA
+With [LCL], several companies share the space in one container.|併櫃就是好幾家公司共用一個貨櫃的空間。|FCL;ETD
+[LCL] takes longer because the forwarder must collect goods from many shippers.|併櫃比較花時間，因為貨代要收齊很多出貨人的貨。|FCL;ETA
+The order is too small to fill a container, so [LCL] is cheaper.|這張訂單裝不滿一個貨櫃，所以併櫃比較便宜。|FCL;ETD
+In an [LCL] shipment, your boxes travel with other people's cargo.|併櫃出貨時，你的箱子會和別人的貨一起運送。|FCL;ETA
+We changed from [LCL] to FCL because we now fill a whole container every month.|我們從併櫃改成整櫃，因為現在每個月都能裝滿一個貨櫃。|ETA;ETD
+
+@dangerous goods|n.|危險品|3
+Lithium batteries are [dangerous goods], so the airline has special rules for them.|鋰電池屬於危險品，所以航空公司有特別規定。|net weight;partial shipment
+You must declare [dangerous goods] before you ship them by air.|空運危險品之前必須先申報。|storage;lead time
+The paint is flammable, so it must be shipped as [dangerous goods].|這種油漆易燃，所以必須以危險品方式出貨。|net weight;raw material
+The driver needs a special license to carry [dangerous goods].|司機需要特殊執照才能載運危險品。|tracking number;lead time
+This airline doesn't accept [dangerous goods] such as gas bottles.|這家航空公司不收氣瓶之類的危險品。|packing list;air waybill
+Put the red flammable label on all [dangerous goods] that can catch fire.|所有會著火的危險品都要貼上紅色易燃標籤。|packing list;customs clearance
+
+# 報關、貿易條件、單據
+@commercial invoice|n.|商業發票|2
+Customs uses the [commercial invoice] to decide how much duty you pay.|海關依據商業發票來決定你要付多少關稅。|packing list;tracking number
+The [commercial invoice] shows the price of each item and the total value.|商業發票上會列出每個品項的價格和總金額。|packing list;air waybill
+Please put three signed copies of the [commercial invoice] with the goods.|請隨貨附上三份簽好名的商業發票。|tracking number;forklift
+The value on the [commercial invoice] must match the letter of credit.|商業發票上的金額必須和信用狀一致。|tracking number;shipping mark
+Send us the [commercial invoice] and packing list before the ship leaves.|開船之前，請把商業發票和裝箱單寄給我們。|customs clearance;lead time
+The price on the [commercial invoice] was wrong, so customs stopped the goods.|商業發票上的價格有誤，所以海關把貨攔下來了。|tracking number;shipping mark
+
+@booking|n.|訂艙；預訂|2
+The forwarder confirmed our [booking] on the ship that leaves on May 8.|貨代已經確認我們 5 月 8 日那班船的訂艙。|moisture;duty
+We made a [booking] for two 40-foot containers.|我們訂了兩個 40 呎貨櫃的艙位。|duty;damage
+The [booking] was canceled because the ship was full.|因為船已滿載，訂艙被取消了。|moisture;address
+Please give me the [booking] number so I can check the sailing date.|請給我訂艙號碼，我才能查開船日期。|moisture;weight
+It's the busy season, so make your [booking] at least three weeks early.|現在是旺季，請至少提早三週訂艙。|address;duty
+Our [booking] was moved to the next ship without any notice.|我們的訂艙在沒有通知的情況下，被改到下一班船。|duty;signature
+
+@original|adj./n.|原本的；正本|2
+The bank needs the [original] bill of lading, not a copy.|銀行要的是提單正本，不是影本。|prepaid;estimated
+Please send the [originals] by courier and a scan by email.|正本請用快遞寄，掃描檔用電子郵件傳。|typhoon;border
+The signed [original] stays with us, and you keep the copy.|簽好的正本由我們保留，影本由您留存。|typhoon;weight
+Put the part back in its [original] box before you return it.|退貨前，請把零件放回原本的盒子裡。|overdue;estimated
+The [original] plan was to ship in May, but we moved it to June.|原本的計畫是五月出貨，但我們改到六月了。|fragile;upright
+We have one [original] and two copies of the certificate.|這份證明我們有一份正本和兩份影本。|border;depot
+
+@release#3|v./n.|放行；放貨|2
+Customs [released] the container after checking the documents.|海關查驗文件後，放行了貨櫃。|sail;expire
+The goods won't be [released] until the duty is paid.|關稅付清之前，貨物不會放行。|exceed;sail
+The carrier will [release] the cargo only to the person with the bill of lading.|船公司只會把貨放給持有提單的人。|arrive;sail
+We are still waiting for the [release] of our goods from customs.|我們還在等海關放行我們的貨。|weight;tariff
+After two weeks, the port finally [released] our machine.|兩週後，港口終於放行了我們的機器。|arrive;expire
+Please pay the freight today so that we can [release] your shipment.|請今天付清運費，我們才能把貨放給您。|arrive;exceed
+
+@seal#2|n./v.|封條；封箱；上封條|2
+Check the number on the container [seal] before you open the doors.|開櫃門之前，先核對貨櫃封條上的號碼。|moisture;typhoon
+The [seal] was broken, so someone may have opened the container.|封條斷了，所以可能有人開過貨櫃。|route;deadline
+Customs cut the [seal], looked inside, and put on a new one.|海關剪開封條，檢查裡面，再換上新的封條。|route;address
+After loading, the driver closed the doors and [sealed] the container.|裝完貨後，司機關上櫃門，把貨櫃上了封條。|arrive;exceed
+Please write the [seal] number on the bill of lading after the doors are closed.|櫃門關上後，請把封條號碼寫在提單上。|moisture;border
+The box was [sealed] with special tape to show if anyone opened it.|箱子用特殊膠帶封好，有沒有人打開過一看就知道。|arrive;sail
+
+@customs clearance|n.|通關；清關|3
+[Customs clearance] usually takes two days if the documents are correct.|文件正確的話，通關通常要兩天。|gross weight;shipping mark
+Our broker handles the [customs clearance] of all imported parts.|所有進口零件的通關都由我們的報關行處理。|net weight;tracking number
+The goods have arrived, but they are still waiting for [customs clearance].|貨已經到了，但還在等通關。|lead time;sea freight
+A mistake on the invoice delayed [customs clearance] for a week.|發票上的一個錯誤讓通關晚了一週。|gross weight;lead time
+After [customs clearance], the truck can take the container to our factory.|通關完成後，卡車就可以把貨櫃載到我們工廠。|net weight;tracking number
+Which documents do you need for [customs clearance] in Brazil?|在巴西通關需要哪些文件？|bubble wrap;lead time
+
+@declaration|n.|申報（單）；聲明（書）|3
+The export [declaration] must be sent to customs before the ship leaves.|出口報單必須在開船前送交海關。|vessel;moisture
+The value on the customs [declaration] was lower than the real price.|報關單上的金額比實際價格低。|typhoon;border
+Please sign this [declaration] that the box contains no batteries.|請簽這份聲明書，聲明箱內沒有電池。|surcharge;depot
+A false [declaration] can lead to a large fine.|申報不實可能會被罰一大筆錢。|border;vessel
+The broker filled in the import [declaration] for our machine parts.|報關行幫我們的機器零件填了進口報單。|moisture;congestion
+Check the product code on the [declaration] before you submit it.|送出申報單之前，先核對上面的產品編號。|typhoon;vessel
+
+@duty|n.|關稅|3
+You have to pay 5% [duty] on imported motors.|進口馬達要付 5% 的關稅。|weight;delivery
+There is no [duty] on these parts because of the trade agreement.|因為有貿易協定，這些零件免關稅。|moisture;arrival
+The import [duty] is based on the value of the goods.|進口關稅是依貨物的價值計算。|vessel;border
+Who pays the [duty], the buyer in Canada or us?|關稅由誰付，加拿大的買方還是我們？|weight;address
+Customs won't release the goods until the [duty] is paid.|關稅付清之前，海關不會放行。|route;address
+High [duties] make our machines too expensive in that market.|高額的關稅讓我們的機器在那個市場賣得太貴。|route;signature
+
+@customs broker|n.|報關行；報關員|3
+Our [customs broker] prepares all the import papers for us.|我們的報關行會幫我們準備所有進口文件。|packing list;lead time
+Ask the [customs broker] which code to use for this valve.|問一下報關行，這顆閥要用哪個稅則號列。|tracking number;gross weight
+The [customs broker] charges NT$3,000 for each shipment.|報關行每批貨收費 3,000 元。|packing list;HS code
+We need a new [customs broker] who knows the rules for machinery.|我們需要換一家熟悉機械類法規的報關行。|packing list;HS code
+The [customs broker] called and said that one document was missing.|報關行打電話來，說少了一份文件。|tracking number;commercial invoice
+A good [customs broker] can get your goods through customs faster.|好的報關行能讓你的貨更快通關。|sea freight;shipping mark
+
+@HS code|n.|稅則號列（國際商品分類碼）|3
+The [HS code] tells customs what kind of product it is.|稅則號列讓海關知道這是哪一類產品。|ETA;lead time
+Please check the [HS code], because it decides the duty rate.|請確認稅則號列，因為關稅稅率由它決定。|ETA;tracking number
+Hydraulic cylinders and electric motors have different [HS codes].|油壓缸和電動馬達的稅則號列不同。|customs broker;ETA
+We used the wrong [HS code] and paid too much duty.|我們用錯稅則號列，多付了關稅。|ETA;tracking number
+The first six digits of the [HS code] are the same in most countries.|稅則號列的前六碼在大多數國家都一樣。|tracking number;net weight
+What is the [HS code] for a pressure gauge? I need it for the import form.|壓力錶的稅則號列是多少？我填進口單要用。|customs broker;congestion
+
+@detain|v.|扣留|3
+Customs [detained] the shipment because the papers were not correct.|因為文件不正確，海關扣留了這批貨。|sail;exceed
+The goods were [detained] at the port for two weeks.|貨物在港口被扣留了兩週。|exceed;arrive
+If the label is wrong, customs may [detain] your goods.|如果標籤有誤，海關可能會扣留你的貨。|sail;arrive
+The police [detained] the driver because he had no license.|司機沒有駕照，所以被警察扣留。|unload;consolidate
+Our container was [detained] for a full inspection.|我們的貨櫃被扣下來做全面檢查。|exceed;expire
+They can [detain] the ship until the fine is paid.|罰款付清之前，他們可以扣留這艘船。|exceed;wrap
+
+@demurrage|n.|滯櫃費；滯港費|3
+We had to pay [demurrage] because the container stayed at the port too long.|貨櫃在港口放太久，我們必須付滯櫃費。|moisture;packaging
+[Demurrage] is charged for every day after the free time ends.|免費期結束後，滯櫃費會按日計收。|moisture;congestion
+Pick up the container before Friday, or we will have to pay [demurrage].|星期五前要去領櫃，不然我們就得付滯櫃費。|moisture;border
+The [demurrage] was $150 a day, and we were five days late.|滯櫃費一天 150 美元，而我們晚了五天。|weight;moisture
+The customs problem cost us $2,000 in [demurrage].|海關的問題讓我們多花了 2,000 美元的滯櫃費。|weight;congestion
+Who pays the [demurrage] if the buyer does not collect the container?|如果買方不來領櫃，滯櫃費由誰付？|route;moisture
+
+@Incoterms|n.|國貿條規；貿易條件|3
+[Incoterms] explain who pays for freight, insurance, and duty.|國貿條規說明了運費、保險和關稅由誰負擔。|shipping mark;air waybill
+FOB and CIF are two of the most common [Incoterms].|FOB 和 CIF 是最常見的兩種貿易條件。|HS code;vessel
+Please write the [Incoterms] and the port name clearly in the contract.|請在合約裡清楚寫明貿易條件和港口名稱。|moisture;congestion
+[Incoterms] 2020 has eleven rules, and each one has three letters.|2020 年版國貿條規有 11 種條件，每種都用三個字母表示。|HS code;ETA
+We need to agree on the [Incoterms] before we calculate the freight.|計算運費之前，我們得先談好貿易條件。|moisture;typhoon
+New sales staff should learn the [Incoterms], because they decide who takes the risk.|新進業務應該學會貿易條件，因為那決定了風險由誰承擔。|typhoon;vessel
+
+@FOB|n.|船上交貨（裝上船後由買方負擔運費）|3
+Our price is [FOB] Keelung, so the buyer pays the sea freight from there.|我們的價格是 FOB 基隆，所以從基隆起的海運費由買方付。|CIF;DDP
+Under [FOB], the seller's job ends when the goods are loaded on the ship.|在 FOB 條件下，貨物裝上船，賣方的責任就結束了。|EXW;DDP
+With [FOB], you choose the ship and pay for the ocean freight yourself.|FOB 的話，由你自己選船，並負擔海運費。|CIF;DDP
+The quote is [FOB] Kaohsiung: we load the goods on the ship, and you pay the rest.|報價是 FOB 高雄：我們負責把貨裝上船，其餘費用由您負擔。|EXW;DDP
+If you buy [FOB], you must buy the sea insurance yourself.|如果你用 FOB 條件購買，海運保險要自己買。|CIF;DDP
+We changed from EXW to [FOB]: the seller loads the ship, but the buyer still pays the freight.|我們從 EXW 改成 FOB：賣方負責裝船，但運費還是買方付。|CIF;DDP
+
+@CIF|n.|成本＋保險費＋運費（賣方付到目的港）|3
+The [CIF] price includes the cost of the goods, insurance, and freight.|CIF 價格包含貨物成本、保險費和運費。|FOB;EXW
+Under [CIF], the seller pays for the insurance and the freight to the buyer's port.|在 CIF 條件下，賣方負擔保險費和到買方港口的運費。|FOB;EXW
+We quoted [CIF] Rotterdam, so the sea freight is already in the price.|我們報的是 CIF 鹿特丹，所以價格已經含海運費。|FOB;EXW
+[CIF] covers freight and insurance to the port, but the buyer pays the import duty.|CIF 包含到港的運費和保險，但進口關稅由買方付。|DDP;EXW
+The [CIF] price is higher than the FOB price because it includes freight and insurance.|CIF 價格比 FOB 高，因為包含運費和保險費。|EXW;ETD
+With [CIF] Hamburg, the buyer only needs to arrange customs and the truck from the port.|CIF 漢堡的話，買方只需要安排通關和從港口出發的卡車。|EXW;FOB
+
+@EXW|n.|工廠交貨（買方自行到廠取貨）|3
+With [EXW], the buyer picks up the goods at our factory and pays all transport costs.|EXW 的話，買方到我們工廠取貨，並負擔所有運輸費用。|CIF;DDP
+Our [EXW] price does not include any transport, not even the truck to the port.|我們的 EXW 價格不含任何運輸，連到港口的卡車費都不含。|FOB;CIF
+Under [EXW], the seller only has to make the goods ready at the factory.|在 EXW 條件下，賣方只需要在工廠把貨備好。|FOB;DDP
+The customer will send his own truck to our factory, so we quoted [EXW].|客戶會自己派車到我們工廠，所以我們報 EXW。|DDP;CIF
+[EXW] is the least work for the seller, because the buyer arranges all the shipping.|EXW 對賣方來說最省事，因為運輸全由買方安排。|DDP;FOB
+The [EXW] price looks low, but you must also pay the freight from the factory door.|EXW 價格看起來低，但從工廠門口開始的運費都要自己付。|CIF;DDP
+
+@DDP|n.|完稅後交貨（賣方全包到府）|3
+Under [DDP], the seller pays the freight, the duty, and the delivery to the buyer's door.|在 DDP 條件下，運費、關稅和送到買方門口的費用都由賣方付。|FOB;EXW
+The price is [DDP], so you don't have to pay any import duty.|這個價格是 DDP，所以您不用付任何進口關稅。|CIF;FOB
+[DDP] is the most work for the seller, who must also pay duty in the buyer's country.|DDP 對賣方來說最麻煩，連買方國家的關稅都要付。|EXW;CIF
+The customer wants [DDP] because he doesn't want to deal with customs or taxes.|客戶想用 DDP，因為他不想處理報關和稅金。|EXW;FOB
+We don't offer [DDP], because we can't handle import duty in your country.|我們不提供 DDP，因為我們沒辦法處理貴國的進口關稅。|EXW;FOB
+With [DDP], the goods arrive at your factory with all duties already paid.|DDP 的話，貨送到貴公司工廠時，所有關稅都已經付清。|FOB;CIF
+
+@bill of lading|n.|（海運）提單（B/L）|3
+The carrier issues the [bill of lading] after the goods are loaded on the ship.|貨物裝上船之後，船公司會開立提單。|air waybill;certificate of origin
+The buyer needs the original [bill of lading] to collect the goods at the port.|買方需要提單正本，才能到港口領貨。|tracking number;shipping mark
+Please check the draft of the [bill of lading] and tell us if anything is wrong.|請核對提單草稿，有錯請告訴我們。|sea freight;customs broker
+The ship's name and the loading port are on the [bill of lading].|船名和裝貨港都寫在提單上。|air waybill;lead time
+We sent the [bill of lading] to the bank to get paid under the letter of credit.|我們把提單送到銀行，依信用狀領取貨款。|freight forwarder;lead time
+If you lose the [bill of lading], the shipping company won't release the cargo.|如果提單弄丟了，船公司不會放貨。|gross weight;lead time
+
+@air waybill|n.|空運提單（AWB）|3
+The [air waybill] number lets you track a shipment that goes by plane.|用空運提單號碼，就能追蹤走空運的貨。|bill of lading;packing list
+The airline issued the [air waybill] after it received the goods.|航空公司收到貨之後，開立了空運提單。|bill of lading;certificate of origin
+Stick a copy of the [air waybill] on the box before it goes to the airport.|箱子送到機場之前，貼一份空運提單在上面。|sea freight;lead time
+For sea freight, the document is a bill of lading; for air freight, it is the [air waybill].|海運用的單據是海運提單，空運用的是空運提單。|shipping mark;proof of delivery
+The flight number and the arrival airport are written on the [air waybill].|班機號碼和抵達機場都寫在空運提單上。|bill of lading;gross weight
+Please send us the [air waybill] so that we can pick up the goods at the airport.|請把空運提單寄給我們，我們才能到機場領貨。|bill of lading;lead time
+
+@certificate of origin|n.|產地證明|3
+The [certificate of origin] proves that the machine was made in Taiwan.|產地證明可以證明這台機器是台灣製造的。|packing list;air waybill
+With a [certificate of origin], the buyer can pay a lower duty.|有產地證明，買方就可以付較低的關稅。|shipping mark;tracking number
+We applied for the [certificate of origin] at the chamber of commerce.|我們向商會申請了產地證明。|tracking number;sea freight
+Customs checks the [certificate of origin] to see which country made the parts.|海關會查看產地證明，確認零件是哪個國家製造的。|packing list;air waybill
+The [certificate of origin] says "Made in Japan," but the label says "China."|產地證明上寫「日本製」，標籤上卻寫「中國」。|net weight;lead time
+It takes one day to get a [certificate of origin] from the trade office.|向貿易主管機關申請產地證明要一天。|gross weight;customs broker
+
+@notify party|n.|（到貨）受通知人|3
+The [notify party] is the person the carrier calls when the goods arrive.|受通知人就是到貨時船公司會聯絡的人。|shipper;vessel
+Please put our customs broker as the [notify party] on the bill of lading.|提單上的受通知人請填我們的報關行。|gross weight;vessel
+The [notify party] did not get the arrival notice because the email address was wrong.|受通知人沒收到到貨通知，因為電子郵件地址寫錯了。|shipping mark;vessel
+The consignee is the bank, and the [notify party] is the buyer.|收貨人是銀行，受通知人是買方。|shipping mark;gross weight
+We need the phone number of the [notify party] for the shipping documents.|出貨文件上需要受通知人的電話號碼。|shipping mark;HS code
+When the ship gets close to the port, the carrier will contact the [notify party].|船快到港時，船公司會聯絡受通知人。|shipping mark;cubic meter
+
+@cut-off|n.|結關；截止（時間）|3
+The [cut-off] is Thursday at 5 p.m.; cargo that arrives later must wait for the next ship.|結關時間是星期四下午五點，之後才到的貨必須等下一班船。|moisture;depot
+We missed the [cut-off] by one hour, so our container did not get on the ship.|我們晚了一小時，沒趕上結關，所以貨櫃沒上船。|moisture;surcharge
+What is the [cut-off] time for this vessel? The truck leaves at noon.|這班船的結關時間是什麼時候？卡車中午出發。|moisture;fragile
+The crates must be at the port before the [cut-off] date.|木箱必須在結關日之前送到港口。|moisture;vessel
+The [cut-off] was moved up one day because of the holiday.|因為放假，結關提前了一天。|weight;moisture
+Orders placed after the 3 p.m. [cut-off] will ship the next day.|下午三點截止之後才下的訂單，會隔天出貨。|weight;depot
+
+@prepaid|adj.|預付的|3
+The freight is [prepaid], so you don't have to pay the driver.|運費已經預付了，所以你不用付錢給司機。|overdue;fragile
+Please use the [prepaid] label in the box to return the part for free.|請用箱子裡的預付運費標籤，免費把零件寄回。|overdue;estimated
+"Freight [prepaid]" means that the shipper has already paid for the transport.|「Freight prepaid」表示出貨人已經付了運費。|overdue;estimated
+The bill of lading says freight [prepaid], not freight collect.|提單上寫的是運費預付，不是運費到付。|upright;fragile
+I bought a [prepaid] SIM card at the airport for my business trip.|我在機場買了一張出差要用的預付卡。|fragile;slippery
+All charges were [prepaid] by the seller before the goods left.|貨物出發前，賣方已經預付了所有費用。|fragile;upright
+
+@proof of delivery|n.|送達證明；簽收證明|3
+The driver needs your signature as [proof of delivery].|司機需要您的簽名，作為送達證明。|customs clearance;lead time
+The customer said the box never came, so we asked the courier for [proof of delivery].|客戶說沒收到箱子，所以我們向快遞索取簽收證明。|lead time;air freight
+The photo of the box at your door is the [proof of delivery].|箱子放在您門口的照片，就是送達證明。|net weight;lead time
+We can't send the invoice until we have [proof of delivery] from the carrier.|拿到貨運公司的簽收證明之前，我們不能寄請款單。|sea freight;congestion
+The [proof of delivery] shows that Mr. Lin signed for the goods on May 6.|簽收證明顯示，林先生在 5 月 6 日簽收了貨物。|shipping mark;HS code
+Please keep the [proof of delivery] in case the customer says nothing arrived.|請保留簽收證明，以防客戶說沒收到貨。|sea freight;lead time
+
+@arrival notice|n.|到貨通知|3
+The carrier's [arrival notice] came two days before the ship reached the port.|船進港前兩天，我們就收到船公司的到貨通知。|gross weight;cubic meter
+After you get the [arrival notice], please arrange a truck to collect the container.|收到到貨通知後，請安排卡車去領櫃。|net weight;lead time
+The [arrival notice] tells you when the goods will reach the port.|到貨通知會告訴你貨物什麼時候到港。|shipping mark;net weight
+We never received the [arrival notice], so nobody knew that the container was here.|我們一直沒收到到貨通知，所以沒人知道貨櫃已經到了。|sea freight;net weight
+The local charges that you must pay are also listed on the [arrival notice].|你要付的當地費用也會列在到貨通知上。|shipping mark;lead time
+Please forward the [arrival notice] to our broker so he can start customs clearance.|請把到貨通知轉給我們的報關行，他才能開始辦理通關。|lead time;storage

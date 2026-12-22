@@ -25,7 +25,7 @@ The buyer issued a [purchase order] for 200 valves.|採購員開了 200 個閥�
 Please check the quantity on the [purchase order] before shipping.|出貨前請確認採購單上的數量。|catalog;budget
 Our [purchase order] was sent on March 3, but we have not received a confirmation.|我們的採購單 3 月 3 日就寄出了，但還沒收到確認。|sample;budget
 
-@lead time|n.|交期；前置時間|1
+@lead time|n.|交期；前置時間|1|ship
 The [lead time] for this valve is six weeks.|這個閥的交期是六週。|budget;discount
 The [lead time] is too long. We need the parts next week.|交期太長了，我們下週就需要零件。|budget;deposit
 Can you shorten the [lead time] to three weeks?|可以把交期縮短到三週嗎？|budget;discount
@@ -111,7 +111,7 @@ Can you lower the [minimum order quantity] for our first order?|我們第一次�
 Small companies often have problems with a high [minimum order quantity].|小公司常常被過高的最小訂購量困擾。|deadline;catalog
 This supplier has no [minimum order quantity], so we can buy just ten pieces.|這家供應商沒有最小訂購量，所以我們可以只買十個。|unit price;lead time
 
-@delivery|n.|交貨；送貨|1
+@delivery|n.|交貨；送貨|1|ship
 We need [delivery] to our factory, not to the port.|我們需要送到工廠，而不是港口。|discount;deposit
 We offer free [delivery] for orders over $1,000 in Taiwan.|在台灣，訂單超過 1,000 美元我們提供免費送貨。|deposit;receipt
 Please confirm the [delivery] address before we send the machine.|我們寄送機器前，請確認送貨地址。|deposit;discount
@@ -195,7 +195,7 @@ We offer [bulk] pricing for orders over 1,000 pieces.|超過 1,000 件的訂單�
 [Bulk] buyers usually get better payment terms than small customers.|大宗買家通常比小客戶拿到更好的付款條件。|urgent;valid
 Buying in [bulk] saves money, but it ties up a lot of cash.|大量購買可以省錢，但會壓住很多現金。|stock;budget
 
-@bulk#2|n./adj.|散裝|3
+@bulk#2|n./adj.|散裝|3|ship
 The oil is shipped in [bulk], not in small bottles.|油是散裝出貨，不是小瓶裝。|stock;advance
 Cement is usually transported in [bulk] by truck.|水泥通常用卡車散裝運送。|stock;advance
 [Bulk] cargo is loaded directly into the ship without boxes.|散裝貨物不裝箱，直接裝進船艙。|urgent;valid
@@ -227,7 +227,7 @@ Standard parts are usually [in stock], so we can ship tomorrow.|標準件通常�
 Only items that are [in stock] can be delivered this week.|只有現貨品項可以在本週交貨。|valid;competitive
 If the motor is not [in stock], the lead time is eight weeks.|如果馬達沒有現貨，交期是八週。|valid;urgent
 
-@backorder|n./v.|缺貨待補；延後交貨的訂單|3
+@backorder|n./v.|缺貨待補；延後交貨的訂單|3|ship
 This item is on [backorder] and will ship in three weeks.|這個品項缺貨待補，三週後出貨。|budget;sample
 We have 20 orders on [backorder] because of the material shortage.|因為缺料，我們有 20 張訂單在等補貨。|budget;discount
 Sorry, the hoses are [backordered] until next month.|抱歉，軟管缺貨到下個月。|sample;budget
@@ -251,7 +251,7 @@ Accounting needs the taxi [receipt] to pay you back.|會計需要計程車收據
 Please email me a copy of the [receipt].|請 email 收據副本給我。|deposit;discount
 Without a [receipt], the company will not pay you back.|沒有收據，公司不會報帳給你。|quote;deposit
 
-@receipt#2|n.|收到（正式用語）|3|mail
+@receipt#2|n.|收到（正式用語）|3|mail,ship
 We confirm [receipt] of your payment and will ship the goods tomorrow.|我們確認已收到您的款項，明天會出貨。|deposit;invoice
 Please confirm [receipt] of this email and the attached drawings.|請確認已收到這封信和附件圖面。|deposit;invoice
 Payment is due within 30 days of [receipt] of the goods.|貨物收到後 30 天內付款。|deposit;sample
@@ -339,7 +339,7 @@ Don't accept the first price; make a [counteroffer].|不要接受第一次報價
 The supplier accepted our [counteroffer] after two days.|供應商兩天後接受了我們的還價。|catalog;receipt
 After several [counteroffers], both sides agreed on $45 per piece.|來回還價幾次後，雙方同意每個 45 美元。|receipt;catalog
 
-@surcharge|n.|附加費|3
+@surcharge|n.|附加費|3|ship
 There is a 3% [surcharge] for payment by credit card.|用信用卡付款要加收 3% 附加費。|deposit;subtotal
 The supplier added a fuel [surcharge] because oil prices went up.|油價上漲，所以供應商加了燃油附加費。|discount;deposit
 Orders below the MOQ have a [surcharge] of NT$500.|低於最小訂購量的訂單要加收新台幣 500 元。|subtotal;rebate
@@ -613,7 +613,7 @@ The machine broke down, so we placed a [rush order] for a new pump.|機器壞了
 Too many [rush orders] usually mean poor planning in the factory.|急單太多通常代表工廠計畫做得不好。|trial order;repeat order
 A [rush order] is usually shipped by air.|急單通常走空運。|blanket order;trial order
 
-@expedite|v.|加急；催趕（交期）|3
+@expedite|v.|加急；催趕（交期）|3|ship
 Can you [expedite] the order? The customer moved the date forward.|這張單可以加急嗎？客戶把日期提前了。|acknowledge;bargain
 We paid an extra NT$5,000 to [expedite] the shipping.|我們多付了新台幣 5,000 元讓運送加急。|acknowledge;reconcile
 Please [expedite] the machining of these five parts.|請加快這五個零件的加工。|acknowledge;bargain
@@ -733,7 +733,7 @@ The two materials are [equivalent] in strength, but one is much cheaper.|這兩�
 Please confirm that the new valve is fully [equivalent] before we change the drawing.|改圖之前，請確認新閥和原規格完全等同。|overpriced;itemized
 In Taiwan dollars, the price is [equivalent] to about NT$30,000.|換算成台幣，價格約合新台幣 3 萬元。|overpriced;itemized
 
-@on-time delivery|n.|準時交貨（率）|2
+@on-time delivery|n.|準時交貨（率）|2|ship
 Their [on-time delivery] rate was only 70% last year.|他們去年的準時交貨率只有 70%。|volume discount;cost breakdown
 [On-time delivery] is more important to us than a low price.|對我們來說，準時交貨比低價更重要。|cost breakdown;subtotal
 We check [on-time delivery] every month for each supplier.|我們每個月檢查每家供應商的準時交貨率。|subtotal;cost breakdown
@@ -781,7 +781,7 @@ How much is [due] to our suppliers this month?|這個月要付給供應商多少
 The deposit is paid now, and the balance is [due] before shipping.|訂金現在付，尾款在出貨前支付。|exclusive;equivalent
 The rent was [due] yesterday, but we haven't paid it.|房租昨天就該付了，但我們還沒付。|itemized;exclusive
 
-@overdue|adj.|逾期的；過期未付的|2|adj
+@overdue|adj.|逾期的；過期未付的|2|adj,ship
 This invoice is 45 days [overdue], and we have sent two reminders.|這張請款單已經逾期 45 天，我們已經寄了兩次提醒。|exclusive;itemized
 Please pay the [overdue] amount immediately, or we will stop shipping.|請立即支付逾期金額，否則我們會停止出貨。|exclusive;affordable
 We will stop deliveries until the [overdue] invoices are paid.|在逾期的請款單付清之前，我們會暫停出貨。|exclusive;affordable
@@ -829,7 +829,7 @@ The [advance payment] will be deducted from the final invoice.|預付款會從�
 We don't make [advance payments] above 30% of the order value.|我們預付款不會超過訂單金額的 30%。|cost breakdown;order confirmation
 Without [advance payment], they will not start production.|沒有預付款，他們不會開始生產。|cost breakdown;volume discount
 
-@letter of credit|n.|信用狀（L/C）|3
+@letter of credit|n.|信用狀（L/C）|3|ship
 The customer will pay by [letter of credit].|客戶會用信用狀付款。|order confirmation;price list
 The bank opened the [letter of credit] yesterday.|銀行昨天開出了信用狀。|order confirmation;price list
 The shipping documents must match the [letter of credit] exactly.|貨運文件必須和信用狀完全相符。|price list;volume discount
@@ -1005,13 +1005,15 @@ The confidentiality [clause] lasts for five years after the contract ends.|保�
 Under this [clause], either side can end the contract with 60 days' notice.|依照這一條，任何一方都可以在 60 天前通知終止合約。|requisition;SKU
 A price adjustment [clause] protects us when steel prices go up.|價格調整條款在鋼價上漲時保護我們。|requisition;SKU
 
-@signature|n.|簽名|2
+@signature|n.|簽名|2|ship
 The contract is not valid without the manager's [signature].|沒有主管的簽名，合約無效。|requisition;surcharge
 Please put your [signature] at the bottom of page 3.|請在第 3 頁底部簽名。|requisition;subtotal
 We need two [signatures] for payments over $10,000.|超過一萬美元的付款需要兩個人簽名。|requisition;surcharge
 Electronic [signatures] are accepted for purchase orders under NT$200,000.|新台幣 20 萬元以下的採購單接受電子簽名。|requisition;surcharge
 The [signature] on the delivery note proves that we received the goods.|送貨單上的簽名證明我們收到了貨。|requisition;SKU
 Is this the director's real [signature], or did someone else sign?|這是處長本人的簽名嗎？還是別人代簽的？|requisition;SKU
+The courier won't leave the box without a [signature].|沒有簽名，快遞不會把箱子留下。|typhoon;vessel
+Your [signature] on this form shows that all ten boxes arrived.|您在這張單子上簽名，表示十箱都收到了。|surcharge;depot
 
 @breach|n./v.|違約；違反|3
 Under this agreement, late delivery is a [breach] of contract.|依照這份協議，延遲交貨構成違約。|concession;rebate
@@ -1053,7 +1055,7 @@ Under the contract, it is our [obligation] to provide spare parts for ten years.
 Both sides must meet their [obligations] under the agreement.|雙方都必須履行協議中的義務。|concession;rebate
 Paying on time is a basic [obligation] of the buyer.|準時付款是買方的基本義務。|concession;rebate
 
-@claim#1|n./v.|索賠；求償|3
+@claim#1|n./v.|索賠；求償|3|ship
 We made a [claim] against the supplier for the damaged goods.|我們針對受損的貨物向供應商提出索賠。|rebate;surcharge
 The insurance company paid our [claim] within a month.|保險公司一個月內就賠付了我們的申請。|concession;surcharge
 Quality [claims] must be made within 30 days of delivery.|品質索賠必須在交貨後 30 天內提出。|concession;surcharge
@@ -1085,7 +1087,7 @@ Their [commitment] to quality is the reason we chose them.|他們對品質的堅
 We can't make any [commitments] until the budget is approved.|預算核准前，我們無法做任何承諾。|surcharge;SKU
 The supplier kept its [commitment] and delivered on time.|供應商信守承諾，準時交貨。|surcharge;SKU
 
-@stock#2|n.|庫存；存貨|1
+@stock#2|n.|庫存；存貨|1|ship
 We have 50 pumps in [stock] and can ship them tomorrow.|我們有 50 台泵浦庫存，明天就能出貨。|transaction;rebate
 Our [stock] of bearings is running low, so please reorder today.|我們的軸承庫存快不夠了，請今天就補訂。|rebate;transaction
 We keep two weeks of [stock] for each customer.|我們為每個客戶保有兩週的庫存。|rebate;transaction
@@ -1152,7 +1154,7 @@ The paint was past its [shelf life], so we threw it away.|油漆過了保存期�
 Products with a short [shelf life] should be used first.|保存期限短的產品要先用。|lump sum;subtotal
 The supplier must print the [shelf life] on each container.|供應商必須在每個容器上印保存期限。|lump sum;subtotal
 
-@storage|n.|存放；儲存|2
+@storage|n.|存放；儲存|2|ship
 The parts need dry [storage] to prevent rust.|零件要存放在乾燥處以防生鏽。|transaction;remittance
 [Storage] in the rented warehouse costs us NT$20,000 a month.|租來的倉庫每個月存放費用要新台幣 2 萬元。|transaction;requisition
 We don't have enough [storage] space for a large order.|我們沒有足夠的存放空間放大訂單的貨。|transaction;requisition
@@ -1192,7 +1194,7 @@ We paid the deposit based on the [proforma invoice].|我們依照預開發票付
 The final invoice may be different from the [proforma invoice].|正式發票可能會和預開發票不同。|delivery note;credit note
 Customs asked for a copy of the [proforma invoice].|海關要求提供預開發票的副本。|credit note;request for quotation
 
-@delivery note|n.|送貨單；出貨單|2
+@delivery note|n.|送貨單；出貨單|2|ship
 Please sign the [delivery note] when you receive the goods.|收到貨時請在送貨單上簽名。|credit note;proforma invoice
 The [delivery note] says 100 pieces, but we only received 95.|送貨單上寫 100 個，但我們只收到 95 個。|credit note;price list
 A copy of the [delivery note] must be attached to the invoice.|請款單必須附上送貨單副本。|price list;request for quotation

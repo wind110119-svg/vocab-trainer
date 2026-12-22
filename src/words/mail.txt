@@ -76,13 +76,15 @@ Be careful: if a [bcc] recipient clicks "Reply All," everyone will know they wer
 The newsletter was sent with all customers in [bcc] to protect their privacy.|電子報寄出時把所有客戶放在密件副本，以保護他們的隱私。|cc;typo
 Please don't [bcc] people secretly in internal disputes; it damages trust.|內部有爭議時，請不要偷偷密件副本給別人，這會破壞信任。|cc;attach
 
-@recipient|n.|收件人|2
+@recipient|n.|收件人|2|ship
 Please check the [recipient] list before you send the price list.|寄出價目表前，請先檢查收件人名單。|signature;typo
 The email could not be delivered because the [recipient]'s address was wrong.|因為收件人地址錯誤，這封信無法寄達。|attachment;subject line
 Only the [recipient] can open this encrypted file with the password.|只有收件人能用密碼打開這個加密檔案。|attachment;inbox
 Each [recipient] will receive a separate copy of the invoice.|每位收件人會各收到一份請款單。|attachment;signature
 You can add up to 50 [recipients] in one email.|一封信最多可以加 50 位收件人。|typo;subject line
 If you are not the intended [recipient], please delete this email.|如果您不是這封信指定的收件人，請將它刪除。|sender;attachment
+Please write the [recipient]'s phone number on the parcel so the courier can call.|請在包裹上寫收件人的電話，快遞才能聯絡。|vessel;tariff
+The courier could not find the [recipient], so the parcel came back to us.|快遞找不到收件人，所以包裹退回我們這裡。|duty;moisture
 
 @sender|n.|寄件人|1
 Do not open attachments from an unknown [sender].|不要打開不明寄件人寄來的附件。|recipient;inbox
@@ -1022,7 +1024,7 @@ We are waiting for approval. [In the meantime], we have started buying materials
 Your laptop will be repaired in three days; [in the meantime], you can use this one.|你的筆電三天後修好，這段期間你可以先用這台。|on behalf of;in charge of
 I'll be on leave until May 3. [In the meantime], please contact Amy.|我休假到 5 月 3 日，這段期間請聯絡 Amy。|on behalf of;in charge of
 
-@notify|v.|通知|2|verb
+@notify|v.|通知|2|verb,ship
 Please [notify] us immediately if the goods arrive damaged.|貨物送達時如有損壞，請立即通知我們。|assume;overlook
 We will [notify] you by email when your order is shipped.|您的訂單出貨時，我們會用 email 通知您。|assume;overlook
 The customer was not [notified] about the price change.|價格變動沒有通知客戶。|assume;overlook
@@ -1093,7 +1095,7 @@ Please [keep in mind] the time difference when you call the customer.|打電話�
 One thing to [keep in mind]: the oil must be warm before the test.|要記住一件事：測試前油溫必須夠高。|look forward to;in charge of
 [Keep in mind] that customers read the first line of an email most carefully.|要記得，客戶讀信時最仔細看的是第一行。|look forward to;on behalf of
 
-@arrange|v.|安排|1|verb
+@arrange|v.|安排|1|verb,ship
 Could you [arrange] a meeting with your engineers next week?|你可以安排下週和你們的工程師開會嗎？|inquire;overlook
 We will [arrange] a hotel and a car for your visit.|我們會為您的來訪安排飯店和車子。|inquire;overlook
 I've [arranged] for the samples to be sent by express.|我已經安排用快遞寄送樣品。|inquire;overlook
@@ -1250,7 +1252,7 @@ The problem [concerns] only the machines made before 2020.|這個問題只涉及
 Please forward this to anyone it may [concern].|請把這封信轉給任何相關的人。|apologize;hesitate
 The meeting [concerned] the budget for next year's trade shows.|那場會議談的是明年參展的預算。|apologize;hesitate
 
-@address#1|n.|地址|1
+@address#1|n.|地址|1|ship
 Please send the samples to the [address] below.|請把樣品寄到下方的地址。|patience;priority
 Our office has moved; please update our [address] in your system.|我們辦公室搬家了，請在系統中更新我們的地址。|patience;priority
 The email bounced back because the email [address] had a typo.|信被退回了，因為信箱地址打錯了。|patience;priority

@@ -55,23 +55,27 @@ The [gate] change was announced, but I didn't hear it.|登機門更改有廣播�
 Hurry up! Boarding has already started at [gate] 12.|快點！12 號登機門已經開始登機了。|lounge;aisle
 Your [gate] number will appear on the screen about an hour before departure.|大約起飛前一小時，你的登機門號碼會顯示在螢幕上。|fare;visa
 
-@departure|n.|出發；起飛|1
+@departure|n.|出發；起飛|1|ship
 [Departure] is at 10:15, so we should leave the hotel by seven.|起飛時間是 10:15，所以我們七點前要離開飯店。|layover;customs
 Check the [departure] board for any changes to your flight.|看一下出發航班看板，確認班機有沒有異動。|customs;layover
 Please arrive at the airport two hours before [departure].|請在起飛前兩小時抵達機場。|arrival;turbulence
 The [departure] lounge was full, so we sat on the floor.|候機室滿了，所以我們坐在地上。|customs;layover
 Our [departure] was put off by three hours because of heavy fog.|我們的起飛時間因為濃霧延後了三小時。|customs;visa
 Go to the [departure] hall on the third floor to check in.|到三樓的出境大廳辦理報到。|arrival;customs
+The forwarder confirmed the ship's [departure] from Kaohsiung on May 3.|貨代確認船在 5 月 3 日從高雄出發。|signature;tariff
+The goods must be at the port three days before the vessel's [departure].|貨物必須在開船前三天送到港口。|weight;address
 
-@arrival|n.|抵達；入境|1
+@arrival|n.|抵達；入境|1|ship
 Our [arrival] time in Seoul is 3:20 p.m. local time.|我們抵達首爾的時間是當地下午 3:20。|visa;customs
 The driver will wait for you in the [arrival] hall after customs.|司機會在過海關後的入境大廳等你。|departure;layover
 Please call me on [arrival] so I know you are safe.|到了請打電話給我，讓我知道你平安。|departure;customs
 The [arrival] of the train was delayed by heavy snow.|火車因為大雪延遲抵達。|visa;layover
 Fill in this form before [arrival] and hand it to the immigration officer.|抵達前填好這張表格，交給入境審查官員。|turbulence;layover
 Most passengers can get a visa on [arrival] in this country.|在這個國家，大多數旅客可以辦落地簽。|departure;layover
+Please inspect the crates on [arrival] and report any damage.|木箱一到請馬上檢查，有損壞就回報。|weight;signature
+The carrier will tell you the [arrival] date of the container.|船公司會告訴你貨櫃的抵達日期。|fragile;moisture
 
-@delay|n./v.|延誤；延遲|1
+@delay|n./v.|延誤；延遲|1|ship
 Sorry for the [delay]. We are waiting for a gate to open.|抱歉延誤了，我們在等空出登機門。|upgrade;fare
 Our flight was [delayed] by two hours because of bad weather.|我們的班機因為天氣不好延誤了兩小時。|cancel;board
 Heavy traffic [delayed] us, and we almost missed the train.|塞車耽誤了我們，我們差點錯過火車。|cancel;upgrade
@@ -80,6 +84,8 @@ If there is any [delay], please let the client know.|如果有任何延誤，請
 Don't [delay] — the ticket prices go up next week.|別拖了，票價下週就要漲了。|declare;land
 The [delay] cost us our connecting flight in Hong Kong.|延誤害我們錯過了在香港的轉機航班。|upgrade;aisle
 The train was [delayed] for forty minutes because of a signal problem.|火車因為號誌問題延誤了四十分鐘。|cancel;overbook
+Port congestion caused a ten-day [delay] in our shipment.|塞港讓我們的貨延誤了十天。|signature;label
+The ship was [delayed] by a storm, so the parts will arrive late.|船因為暴風雨延誤，所以零件會晚到。|declare;wrap
 
 @cancel|v.|取消|1
 The airline [canceled] our flight because of the typhoon.|航空公司因為颱風取消了我們的班機。|upgrade;declare
@@ -89,13 +95,15 @@ The meeting in Osaka was [canceled], so I don't need to fly there.|大阪的會�
 If you [cancel] less than three days before the tour, there is a fee.|如果在出團前三天內取消，要收手續費。|board;land
 Several trains were [canceled] after the earthquake this morning.|今天早上地震後，好幾班火車都停駛了。|upgrade;declare
 
-@on time|adv.|準時|1|prep,idiom
+@on time|adv.|準時|1|prep,idiom,ship
 The flight left [on time], even with the rain.|雖然下雨，班機還是準時起飛。|duty-free;one-way
 In Japan, the trains are almost always [on time].|在日本，火車幾乎都很準時。|one-way;duty-free
 Please be [on time] for the tour bus; it won't wait for anyone.|請準時上遊覽車，它不會等任何人。|abroad;one-way
 Is the 6:15 train to Taichung running [on time] today?|往台中 6:15 的火車今天準時嗎？|one-way;duty-free
 We arrived [on time] for the factory visit, despite the traffic.|雖然塞車，我們還是準時趕到工廠參訪。|abroad;duty-free
 Only 70 percent of flights arrived [on time] last month.|上個月只有七成的航班準時抵達。|abroad;one-way
+The goods will arrive [on time] only if they catch Friday's ship.|貨要趕上星期五的船，才能準時到。|in person;overdue
+The shipment did not leave [on time] because one document was missing.|因為少了一份文件，這批貨沒有準時出發。|in stock;upright
 
 @layover|n.|轉機停留；中途停留|2
 We have a three-hour [layover] in Singapore before our flight to London.|我們飛倫敦之前，在新加坡有三小時的轉機停留。|departure;turbulence
@@ -211,7 +219,7 @@ The customer sent an invitation letter for my [visa] application.|客戶寄了�
 Some countries offer an electronic [visa] that you can apply for online.|有些國家提供可以線上申請的電子簽證。|luggage;layover
 You can't work in the country on a tourist [visa].|持觀光簽證不能在那個國家工作。|passport;luggage
 
-@customs|n.|海關|2|confuse
+@customs|n.|海關|2|confuse,ship
 After you collect your bags, you go through [customs].|領完行李後，要通過海關。|fare;layover
 [Customs] officers opened my suitcase and checked the food I brought.|海關人員打開我的行李箱，檢查我帶的食物。|lounge;layover
 You must pay [customs] duty on items worth more than 20,000 NT dollars.|價值超過兩萬元台幣的物品要繳關稅。|lounge;layover
@@ -221,6 +229,8 @@ Don't bring fresh fruit to Taiwan; [customs] will take it away.|別帶新鮮水�
 The shipment is stuck at [customs] because a document is missing.|因為少了一份文件，貨物卡在海關。|custom;consumer
 We went through [customs] and then looked for a taxi.|我們通過海關後就去找計程車。|custom;consumer
 The [customs] officer asked me to open my suitcase.|海關人員要我打開行李箱。|custom;consumer
+Our container has been held at [customs] for a week because of a wrong code.|因為編號寫錯，我們的貨櫃在海關卡了一週。|carrier;vessel
+The forwarder sends the invoice to [customs] before the goods arrive.|貨物抵達前，貨代會先把發票送給海關。|moisture;typhoon
 
 @immigration|n.|入境審查；移民署|2
 The line at [immigration] was so long that it took an hour.|入境審查排隊太長，花了一個小時。|turbulence;aisle
@@ -230,13 +240,15 @@ At Taoyuan Airport, foreign visitors use the left lanes at [immigration].|在桃
 Some countries take your fingerprints and photo at [immigration].|有些國家在入境審查時會採集指紋和拍照。|baggage claim;lounge
 Taiwanese passport holders can use the e-Gate at [immigration] in Taoyuan.|持台灣護照的人在桃園入境時可以走自動通關。|lounge;aisle
 
-@declare|v.|申報（海關）|2
+@declare|v.|申報（海關）|2|ship
 At customs, the officer asked if I had anything to [declare].|在海關，官員問我有沒有東西要申報。|land;board
 You must [declare] cash over 100,000 NT dollars when you enter Taiwan.|入境台灣時，超過十萬元台幣的現金必須申報。|land;cancel
 I forgot to [declare] the beef jerky and had to pay a fine.|我忘了申報牛肉乾，結果被罰款。|cancel;board
 Goods for business use should be [declared] at customs.|商業用途的貨物應該在海關申報。|cancel;fasten
 If you [declare] the item, you may only need to pay a small tax.|如果你申報這項物品，可能只需要繳一點稅。|land;board
 Items that are not [declared] can be taken away by customs.|未申報的物品可能被海關沒收。|board;fasten
+You must [declare] the full value of the machine on the export form.|你必須在出口單上申報機器的全額價值。|unload;sail
+The shipper [declared] the batteries as dangerous goods.|出貨人把電池申報為危險品。|arrive;exceed
 
 @security check|n.|安全檢查；安檢|2
 Take your laptop out of your bag at the [security check].|在安檢時把筆電從包包拿出來。|jet lag;time zone
@@ -350,13 +362,15 @@ If the 8 a.m. train is full, put me on [standby] for it.|如果早上八點的�
 We flew [standby] and didn't know if we would get seats until the last minute.|我們搭候補，直到最後一刻才知道有沒有位子。|duty-free;layover
 There are twelve people on the [standby] list ahead of you.|候補名單上你前面還有十二個人。|voucher;layover
 
-@compensation|n.|賠償；補償|3
+@compensation|n.|賠償；補償|3|ship
 Passengers can get [compensation] if the flight is delayed more than three hours.|班機延誤超過三小時，旅客可以獲得賠償。|turbulence;layover
 The airline offered 200 euros in [compensation] for the canceled flight.|航空公司為取消的班機提供 200 歐元的賠償。|turbulence;customs
 I asked the hotel for [compensation] after they lost my laundry.|飯店弄丟我送洗的衣服後，我要求賠償。|turbulence;layover
 You need to fill in this form to claim [compensation] for lost luggage.|要申請行李遺失賠償，需要填這張表。|turbulence;immigration
 As [compensation] for the noise, the hotel gave us free breakfast.|為了補償噪音的困擾，飯店招待我們免費早餐。|turbulence;customs
 The travel agency paid [compensation] when the tour was canceled.|行程取消時，旅行社支付了賠償。|turbulence;layover
+The carrier paid us [compensation] for the crate that it lost.|貨運公司弄丟了一個木箱，賠償了我們。|signature;congestion
+We asked for [compensation] because the goods arrived broken.|因為貨到時已經壞了，我們要求賠償。|moisture;transit
 
 @voucher|n.|兌換券；抵用券；餐券|3
 The airline gave us a meal [voucher] for 300 NT dollars because of the delay.|因為延誤，航空公司給我們 300 元台幣的餐券。|visa;layover
@@ -398,13 +412,15 @@ The [domestic] terminal is a five-minute walk from the international terminal.|�
 [Domestic] tourists fill the hot springs on long weekends.|連假時溫泉區擠滿國內遊客。|duty-free;one-way
 Taiwan's [domestic] flights mostly go to outer islands like Penghu and Kinmen.|台灣的國內航班大多飛往澎湖、金門等離島。|international;round-trip
 
-@international|adj.|國際的|1|adj
+@international|adj.|國際的|1|adj,ship
 Please arrive three hours early for [international] flights.|搭國際線請提早三小時到。|duty-free;one-way
 Taoyuan is Taiwan's main [international] airport, about 40 minutes from Taipei.|桃園是台灣主要的國際機場，離台北約 40 分鐘。|one-way;duty-free
 You can apply for the [international] driving permit at the DMV in one day.|國際駕照可以在監理站當天申請。|duty-free;round-trip
 The [international] departures area is on the third floor.|國際線出境區在三樓。|one-way;round-trip
 Our company attends two [international] trade shows every year.|我們公司每年參加兩個國際展覽。|one-way;duty-free
 Prices for [international] calls from the hotel room are very high.|從飯店房間打國際電話很貴。|one-way;round-trip
+We use an [international] courier to send samples to Germany.|我們用國際快遞把樣品寄到德國。|overdue;upright
+This carrier handles both local and [international] shipments.|這家貨運公司國內和國際的貨都送。|fragile;estimated
 
 @jet lag|n.|時差（造成的疲勞）|2
 I had bad [jet lag] and woke up at 3 a.m. every night.|我時差很嚴重，每晚凌晨三點就醒來。|turbulence;layover
@@ -440,7 +456,7 @@ Make sure the child seat is [fastened] properly before you drive.|開車前確�
 Keep your belt loosely [fastened] even when the sign is off.|即使指示燈熄了，也請讓安全帶保持鬆鬆地扣著。|declare;board
 The driver waited until all of us had [fastened] our seat belts.|司機等到我們都繫好安全帶才開車。|declare;cancel
 
-@reschedule|v.|改期；重新安排時間|2|call,meeting
+@reschedule|v.|改期；重新安排時間|2|call,meeting,ship
 Can we [reschedule] our call to Thursday morning?|我們可以把通話改到週四早上嗎？|disconnect;unmute
 Sorry to [reschedule] again. Something urgent came up.|抱歉又要改期，臨時有急事。|disconnect;unmute
 Can we [reschedule] the factory visit to next Tuesday?|我們可以把工廠參訪改到下週二嗎？|overbook;fasten
@@ -449,6 +465,8 @@ The airline [rescheduled] us onto a flight the next morning.|航空公司把我�
 You can [reschedule] your train ticket to another date once for free.|火車票可以免費改期一次。|land;declare
 Because of the typhoon, the tour was [rescheduled] for Sunday.|因為颱風，行程改到星期天。|declare;land
 If you need to [reschedule], please tell us 24 hours in advance.|如果需要改期，請提前 24 小時通知我們。|declare;overbook
+The truck is full, so we have to [reschedule] the pickup for Monday.|卡車滿了，所以我們得把取貨改到星期一。|arrive;exceed
+Please tell us early if you need to [reschedule] the delivery.|如果需要更改送貨時間，請提早告訴我們。|expire;sail
 
 # B. 飯店住宿
 @reservation|n.|預約；預訂；訂位|1
@@ -789,13 +807,15 @@ Trains come every three minutes during [rush hour].|尖峰時段火車每三分�
 Let's leave the factory at 4:30 to beat the [rush hour].|我們四點半離開工廠，避開尖峰時段。|timetable;toll
 Tolls on some roads are higher during [rush hour].|有些道路在尖峰時段的通行費比較高。|timetable;crosswalk
 
-@route|n.|路線；航線|2
+@route|n.|路線；航線|2|ship
 What's the fastest [route] from the hotel to the exhibition center?|從飯店到展覽中心最快的路線是哪一條？|toll;platform
 This bus [route] goes past most of the main attractions.|這條公車路線經過大部分的主要景點。|timetable;toll
 We took the coastal [route] because the views are amazing.|我們走海岸路線，因為風景超美。|toll;platform
 The GPS found a shorter [route], but it was full of narrow roads.|GPS 找到一條比較短的路線，但都是窄路。|toll;timetable
 Airlines are adding new [routes] to Southeast Asia this year.|航空公司今年增加了飛東南亞的新航線。|toll;timetable
 Our guide planned a walking [route] that covers five temples in one day.|導遊規劃了一條一天走完五座寺廟的步行路線。|toll;platform
+The shortest sea [route] to Europe goes through the Suez Canal.|到歐洲最短的海運航線要經過蘇伊士運河。|label;pallet
+The truck driver changed his [route] because the bridge was closed.|橋封閉了，所以卡車司機改了路線。|surcharge;tariff
 
 @shuttle|n.|接駁車|2
 A free [shuttle] runs between the hotel and the airport every 30 minutes.|飯店和機場之間每 30 分鐘有一班免費接駁車。|toll;platform
@@ -951,13 +971,15 @@ Please check the [itinerary] and let me know if any times need to change.|請看
 The travel agency changed our [itinerary] because of the typhoon.|旅行社因為颱風更改了我們的行程。|souvenir;admission
 Print a copy of your [itinerary] in case your phone battery dies.|把行程表印一份，以防手機沒電。|souvenir;scenery
 
-@destination|n.|目的地|2
+@destination|n.|目的地|2|ship
 Japan is the most popular [destination] for Taiwanese tourists.|日本是台灣觀光客最熱門的目的地。|itinerary;admission
 We reached our [destination] after a twelve-hour journey.|經過十二小時的旅程，我們抵達目的地。|souvenir;admission
 Please enter your final [destination] on the form.|請在表格上填寫你的最終目的地。|souvenir;scenery
 The bus shows its [destination] on a sign above the windshield.|公車會在擋風玻璃上方的牌子顯示目的地。|souvenir;scenery
 Bali has been a popular honeymoon [destination] for many years.|峇里島多年來一直是熱門的蜜月地點。|souvenir;admission
 Our bags were sent to the wrong [destination].|我們的行李被送到錯的目的地。|scenery;admission
+The final [destination] of this container is our customer's plant in Poland.|這個貨櫃的最終目的地是我們客戶在波蘭的工廠。|weight;signature
+Please write the [destination] port in large letters on every crate.|請在每個木箱上用大字寫上目的港。|moisture;weight
 
 @business trip|n.|出差|1
 I'm going on a [business trip] to Germany next week.|我下週要去德國出差。|time zone;jet lag
@@ -1120,13 +1142,15 @@ Our tour [guide] recommended a small restaurant near the harbor.|我們的導遊
 Follow the [guide] with the yellow flag, and don't fall behind.|跟著拿黃旗的導遊走，不要落後。|souvenir;scenery
 
 # F. 行前準備、金錢與出差行政
-@pack|v.|打包（行李）；帶上|1
+@pack|v.|打包（行李、貨物）；裝箱；帶上|1|ship
 I [packed] my suitcase the night before the flight.|我在搭機前一晚把行李箱打包好。|declare;cancel
 Don't forget to [pack] an umbrella; it rains a lot in Tokyo in June.|別忘了帶雨傘，東京六月常下雨。|declare;cancel
 She [packs] light and only brings a carry-on.|她行李帶得很少，只帶隨身行李。|declare;extend
 Have you finished [packing]? The taxi is coming in ten minutes.|你打包好了嗎？計程車十分鐘後就到。|declare;extend
 [Pack] the samples carefully so they don't break on the plane.|把樣品小心包好，才不會在飛機上弄壞。|declare;extend
 I always [pack] my laptop charger first because I often forget it.|我總是先把筆電充電器打包，因為我常會忘記。|declare;extend
+We [pack] small valves in cartons and large ones in wooden crates.|小的閥我們用紙箱裝，大的用木箱裝。|arrive;exceed
+The parts were badly [packed], so some of them broke on the way.|零件沒有包裝好，所以有些在途中壞了。|sail;arrive
 
 @suitcase|n.|行李箱|1
 My [suitcase] is too heavy; I need to take some things out.|我的行李箱太重了，得拿一些東西出來。|passport;ticket
@@ -1184,13 +1208,15 @@ Please submit your [expense] report within a week of your return.|請在回來�
 Meals with customers are a business [expense], not a personal one.|跟客戶吃飯算公司費用，不是個人開銷。|souvenir;scenery
 We shared the [expenses] for the rental car and gas.|我們分攤了租車和油錢的費用。|scenery;admission
 
-@insurance|n.|保險|2
+@insurance|n.|保險|2|ship
 Buy travel [insurance] in case you get sick abroad.|買旅遊保險，以防在國外生病。|voucher;scenery
 The rental car comes with basic [insurance], but you can pay for more.|租車附基本保險，但你可以加購。|scenery;admission
 My credit card includes free travel [insurance] if I use it to buy the ticket.|如果用信用卡買機票，就附免費旅遊保險。|scenery;admission
 Does your [insurance] cover lost luggage and flight delays?|你的保險有理賠行李遺失和班機延誤嗎？|voucher;admission
 The company buys [insurance] for every employee on a business trip.|公司為每位出差員工投保。|scenery;admission
 Medical bills in the US are very high, so don't travel without [insurance].|美國的醫療費用很高，所以沒保險別去。|scenery;admission
+We bought [insurance] for the shipment in case it gets damaged at sea.|我們替這批貨買了保險，以防在海上受損。|moisture;congestion
+The [insurance] covers loss and damage from our factory to yours.|這份保險涵蓋從我們工廠到貴公司工廠的遺失和損壞。|typhoon;route
 
 @pharmacy|n.|藥局；藥妝店|2
 Is there a [pharmacy] near the hotel? I need something for a headache.|飯店附近有藥局嗎？我需要頭痛藥。|embassy;lobby

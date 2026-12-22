@@ -212,7 +212,7 @@ The general [notes] are listed above the title block.|一般註記列在標題�
 I missed the [note] about the thread depth and made it too shallow.|我漏看了螺紋深度的註記，結果做得太淺。|arrow;arc
 Please make a [note] of the customer's request in the meeting minutes.|請把客戶的要求記在會議記錄裡。|arrow;arc
 
-@label|n./v.|標籤；標示；貼標籤|1|safety
+@label|n./v.|標籤；標示；貼標籤|1|safety,ship
 Each view has a [label] such as "SECTION A-A".|每個視圖都有一個標示，例如「SECTION A-A」。|arc;edge
 Put a [label] with the part number on the box.|在箱子上貼一張寫有料號的標籤。|arc;fillet
 The [label] under the detail view shows its scale.|局部放大圖下方的標示寫出了它的比例。|fillet;arc
@@ -221,6 +221,8 @@ The warning [label] on the guard is missing.|護罩上的警告標籤不見了�
 The view [label] is too close to the dimensions.|視圖標示離尺寸太近了。|fillet;taper
 Read the warning [label] on the drum before you open it.|打開桶子前先看上面的警告標籤。|posture;bandage
 Every chemical container must have a [label] that shows its hazards.|每個化學品容器都必須貼有標示危害的標籤。|posture;bandage
+Stick the shipping [label] on the top of the box, not on the side.|出貨標籤請貼在箱子上面，不要貼側面。|truck;port
+Boxes without a clear [label] often go to the wrong place.|標籤不清楚的箱子常常會送錯地方。|typhoon;border
 
 @symbol|n.|符號|1
 The [symbol] for diameter is a circle with a line through it.|直徑的符號是一個圓中間畫一條斜線。|label;arrow
@@ -1215,13 +1217,15 @@ The [reference] number on the quote is Q-2412.|報價單上的參考編號是 Q-
 Keep a printed copy on the shop floor for quick [reference].|在現場留一份印出來的，方便快速查閱。|deviation;offset
 Section 5 of the manual has a [reference] table of torque values.|手冊第 5 節有一張扭力值參考表。|deviation;offset
 
-@discrepancy|n.|不一致；差異|3
+@discrepancy|n.|不一致；差異|3|ship
 There is a [discrepancy] between the drawing and the 3D model.|圖面和 3D 模型之間有不一致的地方。|interference;markup
 Report any [discrepancy] on the drawing to engineering before machining.|加工前發現圖面上有任何不一致，都要回報工程部。|interference;tolerance zone
 The inspector found a [discrepancy] in the hole positions.|檢驗員發現孔位有差異。|markup;quantity
 The [discrepancy] between the BOM and the drawing caused the wrong order.|BOM 和圖面的不一致導致訂錯料。|interference;quantity
 We need to resolve this [discrepancy] before we ship.|出貨前我們必須解決這個不一致的問題。|quantity;drafter
 A small [discrepancy] in the stock count was found during the audit.|稽核時發現庫存盤點有一點差異。|interference;drafter
+We found a [discrepancy] between the packing list and the goods we received.|我們發現裝箱單和實際收到的貨不一致。|typhoon;border
+The bank refused the documents because of a [discrepancy] in the dates.|因為日期不一致，銀行拒收這些文件。|pallet;vessel
 
 @ambiguous|adj.|模稜兩可的；不明確的|3|adj
 The note is [ambiguous]; it could mean either side of the plate.|這條註記不明確，可能指板子的任何一面。|interchangeable;metric
@@ -1231,7 +1235,7 @@ An [ambiguous] drawing leads to parts that do not fit.|不明確的圖面會做�
 Writing the word "approximately" in a note makes the tolerance [ambiguous].|在註記裡寫「大約」這個詞，會讓公差變得不明確。|interchangeable;metric
 If anything on the drawing is [ambiguous], ask before you cut metal.|圖面上有任何不明確的地方，開始加工前先問清楚。|interchangeable;metric
 
-@missing|adj.|缺少的；遺漏的；不見的|1|adj
+@missing|adj.|缺少的；遺漏的；不見的|1|adj,ship
 A dimension is [missing] for the slot width.|長槽孔寬度少標了一個尺寸。|horizontal;metric
 Two bolts were [missing] from the shipment, so we could not finish the assembly.|這批貨少了兩顆螺栓，所以我們沒辦法完成組裝。|horizontal;metric
 The [missing] tolerance caused an argument with the supplier.|漏標的公差引起跟供應商的爭執。|horizontal;tangent
