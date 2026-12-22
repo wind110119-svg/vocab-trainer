@@ -174,14 +174,14 @@ The [gauge] needle is shaking.|錶的指針在晃動。|filter;regulator
 Check the oil level [gauge] on the tank.|檢查油箱上的油位計。|filter;port
 This [gauge] is not accurate; please calibrate it.|這個錶不準，請校正。|filter;port
 
-@viscosity|n.|黏度|3
+@viscosity|n.|黏度|3|chem
 Oil [viscosity] decreases when the temperature rises.|溫度上升時油的黏度會下降。|contamination;stroke
 We use ISO VG 46, a medium-[viscosity] oil.|我們用 ISO VG 46，一種中黏度的油。|contamination;stroke
 Oil with high [viscosity] is too thick in winter.|高黏度的油在冬天太稠。|contamination;pressure
 The wrong oil [viscosity] can damage the pump.|油的黏度不對可能損壞泵浦。|stroke;bore
 [Viscosity] is a measure of how thick a fluid is.|黏度是衡量流體濃稠程度的指標。|contamination;pressure
 
-@contamination|n.|污染（油品）|3
+@contamination|n.|污染（油品）|3|chem
 Most hydraulic failures are caused by oil [contamination].|大多數液壓故障是油污染造成的。|viscosity;stroke
 Water [contamination] makes the oil look milky.|進水污染會讓油看起來像牛奶般混濁。|viscosity;pressure
 Use a clean funnel to avoid [contamination].|用乾淨的漏斗避免污染。|viscosity;pressure

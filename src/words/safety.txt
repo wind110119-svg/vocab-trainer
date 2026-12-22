@@ -9,7 +9,7 @@ This chemical is a [hazard] to both people and the environment.|這種化學品�
 A [hazard] is anything that could cause harm, such as a sharp edge or a hot pipe.|危害是任何可能造成傷害的東西，例如銳利的邊角或高溫管路。|precaution;posture
 Moving the boxes out of the aisle removed the tripping [hazard].|把箱子從走道移開，就排除了絆倒的危險。|precaution;exposure
 
-@hazardous|adj.|有害的；危險的|2
+@hazardous|adj.|有害的；危險的|2|chem
 Used oil from the machines is classified as [hazardous] waste.|機器的廢油被歸類為有害廢棄物。|slippery;dizzy
 Workers handling [hazardous] chemicals must wear gloves and goggles.|處理有害化學品的作業員必須戴手套和護目鏡。|slippery;dizzy
 The area behind the robot is [hazardous] when the machine is running.|機器運轉時，機器人後方的區域很危險。|toxic;flammable
@@ -69,7 +69,7 @@ The safety officer reviews each [risk assessment] once a year.|安全人員每�
 According to the [risk assessment], operators must wear face shields here.|根據風險評估，作業員在這裡必須戴面罩。|pinch point;moving parts
 We used a simple table for the [risk assessment]: likelihood times severity.|我們用一張簡單的表做風險評估：可能性乘以嚴重度。|pinch point;moving parts
 
-@exposure|n.|暴露；接觸|2
+@exposure|n.|暴露；接觸|2|chem
 [Exposure] to welding fumes should be kept as low as possible.|接觸焊接煙霧的程度應盡量降低。|precaution;hazard
 Limit your [exposure] to noise by wearing earplugs.|戴耳塞來減少噪音的暴露。|precaution;posture
 Long-term [exposure] to dust can damage the lungs.|長期接觸粉塵可能傷肺。|precaution;posture
@@ -85,7 +85,7 @@ Never [expose] your skin to the cleaning acid.|絕對不要讓皮膚接觸清洗
 The cable was damaged and the copper wire was [exposed].|電線受損，銅線露出來了。|inhale;evacuate
 Night-shift workers are [exposed] to more fatigue risk.|夜班作業員面臨較高的疲勞風險。|protect;inhale
 
-@toxic|adj.|有毒的|2|adj
+@toxic|adj.|有毒的|2|adj,chem
 Burning plastic gives off [toxic] gases, so never burn scrap parts.|燃燒塑膠會釋放有毒氣體，所以絕對不要焚燒廢料。|protective;slippery
 Keep [toxic] chemicals away from food and drinks.|把有毒化學品遠離食物和飲料。|protective;slippery
 The fumes are [toxic], so the room needs good ventilation.|這些煙霧有毒，所以房間需要良好通風。|protective;slippery
@@ -93,7 +93,7 @@ Lead is [toxic] even in small amounts, so we avoid lead-based solder.|鉛即使�
 The [toxic] waste is collected by a licensed company.|有毒廢棄物由合格廠商收運。|slippery;protective
 Some cleaning products become [toxic] when mixed with bleach.|有些清潔用品跟漂白水混合後會產生毒性。|protective;slippery
 
-@flammable|adj.|易燃的|2
+@flammable|adj.|易燃的|2|chem
 Keep [flammable] liquids away from the welding area.|讓易燃液體遠離焊接區。|unconscious;dizzy
 Paint thinner is highly [flammable], so keep it away from sparks.|油漆稀釋劑極度易燃，所以要遠離火花。|protective;unconscious
 [Flammable] materials must be stored in a fire-resistant cabinet.|易燃物必須存放在防火櫃裡。|protective;unconscious
@@ -101,7 +101,7 @@ The warning label says "[Flammable] gas" in red letters.|警告標籤用紅字�
 Do not smoke near [flammable] materials such as paint and oil.|不要在油漆、油料等易燃物附近抽菸。|protective;unconscious
 Oily rags are [flammable], so put them in a metal bin with a lid.|沾油的抹布易燃，要放進有蓋的金屬桶。|protective;unconscious
 
-@combustible|adj.|可燃的|3
+@combustible|adj.|可燃的|3|chem
 Wood pallets and cardboard are [combustible] materials, so do not store them near the oven.|木棧板和紙箱是可燃材料，所以不要放在烤箱旁邊。|unconscious;dizzy
 Remove all [combustible] materials within ten meters of the welding work.|清除焊接作業十公尺內的所有可燃物。|unconscious;dizzy
 Fine metal dust can be [combustible] in the air.|細微的金屬粉塵在空氣中可能可燃。|unconscious;dizzy
@@ -117,7 +117,7 @@ The pressure vessel has a relief valve to prevent an [explosion].|壓力容器�
 Nobody was hurt in the [explosion], but the machine was destroyed.|爆炸中沒有人受傷，但機器毀了。|exposure;posture
 Electrical equipment in this area must be [explosion]-proof.|這個區域的電氣設備必須是防爆型的。|exposure;posture
 
-@corrosive|adj.|腐蝕性的|3
+@corrosive|adj.|腐蝕性的|3|chem
 Battery acid is [corrosive] and can burn your skin.|電池酸液具腐蝕性，可能灼傷皮膚。|protective;unconscious
 Always wear rubber gloves and goggles when handling [corrosive] chemicals.|處理腐蝕性化學品時一定要戴橡膠手套和護目鏡。|protective;unconscious
 The [corrosive] liquid ate a hole in the steel tray.|那種腐蝕性液體把鋼製托盤蝕出一個洞。|protective;unconscious
@@ -125,7 +125,7 @@ The [corrosive] liquid ate a hole in the steel tray.|那種腐蝕性液體把鋼
 The symbol shows a hand being burned, which means the product is [corrosive].|那個圖示是一隻手被灼傷，表示產品具腐蝕性。|protective;unconscious
 Sea air is [corrosive], so the parts are painted for export.|海風具腐蝕性，所以外銷零件都有上漆。|protective;unconscious
 
-@fumes|n.|煙霧；燻煙（有害氣體）|2
+@fumes|n.|煙霧；燻煙（有害氣體）|2|chem
 Welding [fumes] should be removed with a local exhaust fan.|焊接煙霧應該用局部排風扇抽走。|bruise;earplugs
 The paint [fumes] in the spray room gave me a bad headache.|噴漆房裡的油漆味讓我頭很痛。|bruise;earplugs
 Open the windows to let the [fumes] out.|打開窗戶讓煙霧散出去。|bruise;earplugs
@@ -385,7 +385,7 @@ Even a small burn from chemicals may need [medical attention].|即使是小小�
 He refused [medical attention] and said he was fine.|他拒絕就醫，說自己沒事。|fire drill;ventilation
 The SDS tells you when to get [medical attention] after exposure.|安全資料表會告訴你接觸後什麼情況要就醫。|fire drill;ventilation
 
-@rinse|v.|沖洗；清洗|2
+@rinse|v.|沖洗；清洗|2|chem
 [Rinse] your eyes with clean water for 15 minutes.|用清水沖洗眼睛 15 分鐘。|inhale;ignite
 If the chemical touches your skin, [rinse] it off at once.|化學品碰到皮膚，要馬上沖掉。|inhale;ignite
 [Rinse] the parts with water after cleaning them in acid.|零件用酸洗過後要用水沖洗。|inhale;ignite
@@ -915,7 +915,7 @@ Each shift has a leader for [emergency response].|每一班都有一位緊急應
 The [emergency response] equipment is stored in the red cabinet.|緊急應變器材存放在紅色櫃子裡。|hot work;manual handling
 We practice [emergency response] with the local fire department every year.|我們每年和當地消防隊一起演練緊急應變。|hot work;manual handling
 
-@ignite|v.|點燃；著火|3
+@ignite|v.|點燃；著火|3|chem
 A small spark can [ignite] the solvent vapor.|一個小火花就能點燃溶劑蒸氣。|rinse;evacuate
 The oil [ignited] when it touched the hot surface.|油碰到高溫表面就著火了。|rinse;evacuate
 Dust in the air can [ignite] and cause an explosion.|空氣中的粉塵可能著火並引起爆炸。|rinse;evacuate
@@ -955,7 +955,7 @@ Please [put out] your cigarette before you enter the factory.|進工廠前請把
 The sprinklers [put out] the fire before it spread.|灑水系統在火勢蔓延前就把火撲滅了。|tip over;watch out
 Use a fire blanket to [put out] a fire in a small container.|用防火毯撲滅小容器裡的火。|tip over;watch out
 
-@spill|n./v.|溢出；溢漏；灑出|2
+@spill|n./v.|溢出；溢漏；灑出|2|chem
 Clean up the oil [spill] right away so nobody slips.|立刻清理溢出的油，免得有人滑倒。|flame;smoke
 Use the spill kit to stop a chemical [spill] from spreading.|用溢漏處理包阻止化學品溢漏擴散。|flame;smoke
 Be careful not to [spill] the acid when you pour it.|倒酸液時小心不要灑出來。|ignite;inhale
@@ -963,7 +963,7 @@ Report any large [spill] to the safety officer.|任何大量溢漏都要報告�
 Coolant [spilled] all over the floor when the hose broke.|軟管破裂時，切削液灑了一地。|ignite;inhale
 Put a tray under the drum to catch any [spills].|在桶子下面放托盤，接住可能溢出的液體。|flame;smoke
 
-@ventilation|n.|通風|2
+@ventilation|n.|通風|2|chem
 Good [ventilation] is needed when you use solvents.|使用溶劑時需要良好的通風。|exposure;posture
 The paint room has poor [ventilation], so the fumes stay inside.|噴漆房通風不良，所以煙霧一直留在裡面。|exposure;posture
 Check the [ventilation] before anyone enters the tank.|任何人進入槽體前先檢查通風。|exposure;posture
@@ -979,7 +979,7 @@ Soapy water helps you find a small [gas leak].|肥皂水可以幫你找到微小
 The building was evacuated because of a [gas leak] in the kitchen.|因為廚房瓦斯外洩，整棟建築物都疏散了。|fire drill;first aid
 After the [gas leak] was fixed, the area was checked again.|瓦斯外洩修好之後，該區又重新檢查了一次。|fire drill;first aid
 
-@chemical|n./adj.|化學品；化學的|1
+@chemical|n./adj.|化學品；化學的|1|chem
 Store each [chemical] in its own labeled container.|每種化學品都要存放在貼有標籤的專用容器裡。|bandage;padlock
 Never mix two different cleaning [chemicals] together in one bucket.|絕對不要把兩種不同的清潔化學品混在同一個桶子裡。|bandage;padlock
 The [chemical] storage room must have good ventilation.|化學品倉庫必須通風良好。|bandage;posture
@@ -987,7 +987,7 @@ He got a [chemical] burn on his hand from the cleaning acid.|他的手被清洗�
 Read the label before you use any [chemical] in the workshop.|在工廠使用任何化學品之前，先看標籤。|bandage;padlock
 All [chemicals] must be listed in the factory's chemical inventory.|所有化學品都必須列在工廠的化學品清冊裡。|bandage;padlock
 
-@safety data sheet|n.|安全資料表（SDS）|3
+@safety data sheet|n.|安全資料表（SDS）|3|chem
 Read the [safety data sheet] before you use a new chemical.|使用新化學品前，先閱讀安全資料表。|hot work;fire drill
 The [safety data sheet] tells you what to do if the chemical gets in your eyes.|安全資料表會告訴你化學品噴到眼睛時該怎麼處理。|hot work;fire drill
 Ask the supplier to send the [safety data sheet] with the first delivery.|請供應商隨第一批貨附上安全資料表。|hot work;first aid
@@ -1011,7 +1011,7 @@ Handle the gas cylinders with great [caution] and never drop them.|搬運鋼瓶�
 [Caution] is needed because the floor near the press is oily.|壓床附近地板有油，所以需要小心。|posture;exposure
 The manual uses the word "[caution]" for risks that can cause minor injury.|手冊用「注意」這個字表示可能造成輕微傷害的風險。|posture;exposure
 
-@dispose of|phr. v.|處理掉；丟棄|2
+@dispose of|phr. v.|處理掉；丟棄|2|chem
 [Dispose of] used oil through a licensed waste company.|廢油要透過合格的廢棄物處理公司處理。|watch out;put on
 Do not [dispose of] batteries in the normal trash.|不要把電池丟進一般垃圾。|watch out;tip over
 How should we [dispose of] the empty paint cans?|空油漆罐我們該怎麼處理？|watch out;tip over

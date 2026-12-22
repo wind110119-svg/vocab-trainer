@@ -425,7 +425,7 @@ We [wasted] a whole day because the drawing was wrong.|因為圖面錯誤，我�
 Too much inventory on the shop floor is a hidden [waste].|現場庫存太多是一種隱藏的浪費。|bottleneck;foreman
 Walking across the factory to get tools is a [waste] of the operator's time.|走過整個工廠去拿工具，是在浪費作業員的時間。|bottleneck;throughput
 
-@waste#2|n.|廢料；廢棄物|2|safety
+@waste#2|n.|廢料；廢棄物|2|safety,chem
 Used coolant must be handled as industrial [waste].|用過的切削液必須當作事業廢棄物處理。|throughput;foreman
 Put oily rags in the [waste] bin with the red label.|沾油的抹布要丟進貼紅色標籤的廢棄物桶。|throughput;bottleneck
 A licensed company collects our [waste] oil every month.|一家合格的公司每個月來收我們的廢油。|throughput;foreman
@@ -619,7 +619,7 @@ Measure the [workpiece] while it is still on the machine.|趁工件還在機台�
 The tool touched the [workpiece] at the wrong angle.|刀具以錯誤的角度碰到工件。|foreman;bottleneck
 Each [workpiece] is marked with its lot number.|每個工件都標有批號。|kanban;foreman
 
-@coolant|n.|切削液；冷卻液|2
+@coolant|n.|切削液；冷卻液|2|chem
 Check the [coolant] level in the machine every morning.|每天早上檢查機台的切削液液位。|kanban;manpower
 The [coolant] smells bad, so it is time to change it.|切削液有臭味，該換了。|kanban;manpower
 Use plenty of [coolant] when drilling deep holes.|鑽深孔時要用充足的切削液。|kanban;manpower
@@ -891,7 +891,7 @@ The cover was [riveted] instead of bolted to save cost.|為了省成本，蓋板
 Drill out the [rivet] if you need to remove the panel.|如果要拆下面板，就把鉚釘鑽掉。|kanban;feeder
 Aluminum [rivets] are light but not very strong.|鋁鉚釘很輕，但強度不太高。|kanban;feeder
 
-@adhesive|n.|黏著劑；膠|2
+@adhesive|n.|黏著劑；膠|2|chem
 Apply the [adhesive] to both surfaces and wait five minutes.|在兩個表面都塗上膠，等五分鐘。|coolant;kanban
 The rubber pad is attached with a strong [adhesive].|橡膠墊是用強力黏著劑黏上去的。|coolant;kanban
 This [adhesive] needs 24 hours to reach full strength.|這種膠需要 24 小時才能達到完全強度。|coolant;feeder
@@ -955,7 +955,7 @@ The [nitriding] layer is thin, so do not grind too much after it.|氮化層很�
 Gas [nitriding] of these screws takes about 40 hours.|這些螺桿的氣體氮化大約需要 40 小時。|brazing;roughing
 The piston rods are hard chrome plated, but the screws are treated by [nitriding].|活塞桿是鍍硬鉻，螺桿則做氮化處理。|brazing;roughing
 
-@surface treatment|n.|表面處理|2
+@surface treatment|n.|表面處理|2|chem
 Please specify the [surface treatment] on the drawing.|請在圖面上註明表面處理。|work order;due date
 Painting and plating are the most common [surface treatments] in our factory.|噴漆和電鍍是我們工廠最常見的表面處理。|work order;due date
 The parts rusted because the [surface treatment] was skipped.|因為漏做表面處理，零件生鏽了。|work order;unit cost
@@ -963,7 +963,7 @@ The parts rusted because the [surface treatment] was skipped.|因為漏做表面
 Which [surface treatment] is best for parts used near the sea?|哪種表面處理最適合在海邊使用的零件？|due date;work order
 We send the parts to an outside supplier for [surface treatment].|我們把零件送到外面的供應商做表面處理。|work order;labor cost
 
-@plating|n.|電鍍|2
+@plating|n.|電鍍|2|chem
 Hard chrome [plating] protects the piston rod from wear and rust.|鍍硬鉻能保護活塞桿不磨耗、不生鏽。|kaizen;roughing
 The [plating] is peeling off near the threads.|螺紋附近的鍍層正在剝落。|kaizen;roughing
 Leave room for the [plating] thickness when you set the tolerance.|訂公差時要預留電鍍層的厚度。|kaizen;roughing
@@ -987,7 +987,7 @@ Only aluminum and a few other metals can be [anodized].|只有鋁和少數幾種
 Hard [anodizing] adds about 25 microns to each surface.|硬陽處理在每個面增加大約 25 微米。|rivet;automate
 Mask the threads before the parts are [anodized].|零件做陽極處理之前，要先把螺紋遮蔽起來。|rivet;automate
 
-@paint|n./v.|油漆；塗裝|1
+@paint|n./v.|油漆；塗裝|1|chem
 The machine is [painted] in the customer's company color.|機器漆成客戶公司的代表色。|idle;automate
 The [paint] on the frame is peeling because the surface was oily.|機架上的漆在剝落，因為表面有油。|coolant;adhesive
 [Paint] the inside of the tank with oil-resistant paint.|油箱內部要塗耐油漆。|idle;automate
@@ -1011,7 +1011,7 @@ Wear a full mask when you [sandblast] in the booth.|在噴砂房噴砂時要戴�
 We [sandblast] the castings to clean off the sand.|我們把鑄件噴砂，清除殘砂。|rivet;anodize
 Cover the machined holes before you [sandblast] the part.|零件噴砂前，先把加工好的孔遮起來。|rivet;automate
 
-@black oxide|n.|發黑處理|3
+@black oxide|n.|發黑處理|3|chem
 The small screws have a [black oxide] finish.|小螺絲做的是發黑處理。|die casting;laser cutting
 [Black oxide] gives only light protection against rust.|發黑處理只能提供輕微的防鏽保護。|die casting;laser cutting
 We use [black oxide] on parts that must keep their exact size.|需要維持精確尺寸的零件，我們用發黑處理。|work order;due date
