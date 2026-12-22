@@ -126,7 +126,7 @@ It is hard to find skilled [labor] in this area.|這一帶很難找到熟練的�
 Automation can reduce [labor] costs, but the investment is high.|自動化可以降低人工成本，但投資很高。|inertia;resonance
 Each unit takes about 40 hours of [labor] to assemble.|每台大約需要 40 個工時來組裝。|friction;resonance
 
-@skilled|adj.|熟練的；有技術的|2
+@skilled|adj.|熟練的；有技術的|2|adj
 Grinding this part to size needs a [skilled] operator.|把這個零件研磨到尺寸，需要熟練的作業員。|loose;axial
 [Skilled] welders are hard to find these days.|現在很難找到熟練的焊工。|loose;radial
 He is highly [skilled] at setting up the five-axis machine.|他非常擅長五軸機台的架機作業。|loose;axial
@@ -214,7 +214,7 @@ Unplanned [downtime] was reduced by 40% this year.|今年非計畫停機時間�
 Keep spare seals in stock to shorten [downtime].|庫存要備有油封，以縮短停機時間。|inertia;backlash
 Please record the reason for every [downtime] longer than ten minutes.|超過十分鐘的停機都要記錄原因。|clearance;inertia
 
-@idle|adj./v.|閒置的；空轉|2|confuse
+@idle|adj./v.|閒置的；空轉|2|confuse,adj
 The lathe was [idle] for three days because there was no material.|因為沒料，車床閒置了三天。|rigid;axial
 Do not let the engine [idle] for a long time.|不要讓引擎長時間空轉。|mount;align
 [Idle] machines still cost money for space and maintenance.|閒置的機器還是要花空間和保養費用。|rigid;axial
@@ -329,7 +329,7 @@ The [ERP] calculates material needs from the BOM and the sales orders.|ERP 根�
 Inventory in the [ERP] does not match what is on the shelf.|ERP 裡的庫存跟架上的實物對不起來。|ECN;HMI
 Our [ERP] and PDM are not connected, so we enter part numbers twice.|我們的 ERP 跟 PDM 沒有串接，所以料號要輸入兩次。|HMI;PLC
 
-@in-house|adj./adv.|自製的；公司內部|2
+@in-house|adj./adv.|自製的；公司內部|2|adj
 We do all machining [in-house] but outsource the painting.|我們所有加工都自己做，但噴漆外包。|axial;radial
 [In-house] production gives us better control over quality.|自製讓我們對品質有更好的掌控。|axial;radial
 The welding fixture was designed and built [in-house] last year.|這套焊接治具是去年我們自己設計製作的。|axial;elastic
@@ -491,7 +491,7 @@ The wiring diagram is in chapter 6 of the [manual].|配線圖在手冊第 6 章�
 The customer lost the [manual], so we emailed a PDF copy.|客戶把說明書弄丟了，所以我們用 email 寄了一份 PDF。|kanban;bottleneck
 Please update the [manual] after we change the control panel.|操作面板改了之後，請更新手冊。|foreman;bottleneck
 
-@manual#2|adj.|手動的；人工的|1
+@manual#2|adj.|手動的；人工的|1|adj
 Switch the machine to [manual] mode before you adjust the tool.|調整刀具之前，先把機器切到手動模式。|skilled;rigid
 Some steps are still [manual] because they are hard to automate.|有些步驟仍是人工作業，因為很難自動化。|rigid;axial
 [Manual] welding takes longer but is good for small batches.|人工焊接比較花時間，但適合小批量。|rigid;axial

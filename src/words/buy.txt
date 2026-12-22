@@ -155,7 +155,7 @@ Has the sample been [approved], or is the customer still testing it?|樣品核�
 Please [approve] this purchase order so we can send it.|請核准這張採購單，我們才能送出。|estimate;deliver
 Engineering must [approve] any change to the material.|材料有任何變更都必須經工程部核准。|estimate;deliver
 
-@valid|adj.|有效的|2
+@valid|adj.|有效的|2|adj
 This price is [valid] until the end of the month.|這個價格在月底前有效。|urgent;competitive
 Your password is no longer [valid], so please set a new one.|你的密碼已經失效了，請設定新的密碼。|urgent;competitive
 The quote is [valid] for 30 days from the date on the first page.|報價自首頁日期起 30 天內有效。|urgent;bulk
@@ -179,7 +179,7 @@ We will print a new [catalog] for the trade show.|我們會為展覽印新的型
 Our online [catalog] has prices and 3D drawings for every model.|我們的線上型錄有每個型號的價格和 3D 圖。|deposit;receipt
 This model is no longer in the [catalog] because it was discontinued.|這個型號已經停產，所以不在型錄裡了。|invoice;deposit
 
-@competitive|adj.|有競爭力的；競爭的|2
+@competitive|adj.|有競爭力的；競爭的|2|adj
 Their prices are very [competitive], about 10% lower than others.|他們的價格很有競爭力，比別家低約 10%。|urgent;valid
 It's a very [competitive] market with many suppliers from China.|這是一個非常競爭的市場，有很多來自中國的供應商。|valid;urgent
 We need a more [competitive] offer to win this customer.|要贏得這個客戶，我們需要更有競爭力的報價。|valid;urgent
@@ -259,7 +259,7 @@ We will inspect the parts upon [receipt] and report any damage.|零件一收到�
 On [receipt] of your order, we will start production.|一收到您的訂單，我們就會開始生產。|deposit;discount
 Goods must be checked within seven days of [receipt].|貨物須在收到後七天內檢查。|budget;discount
 
-@urgent|adj.|緊急的|1|mail
+@urgent|adj.|緊急的|1|mail,adj
 This is an [urgent] order. Please ship today.|這是急單，請今天出貨。|competitive;valid
 Please reply as soon as possible. It's [urgent].|請盡快回覆，這很緊急。|valid;competitive
 We have an [urgent] problem with the main pump.|主泵浦有緊急問題。|valid;competitive
@@ -371,7 +371,7 @@ We use the [cost breakdown] to find where we can save money.|我們用成本明�
 The supplier refused to give a detailed [cost breakdown].|供應商不肯提供詳細的成本明細。|deadline;lead time
 According to the [cost breakdown], heat treatment costs NT$15 per piece.|根據成本明細，熱處理每個要新台幣 15 元。|lead time;deadline
 
-@affordable|adj.|負擔得起的；價格實惠的|2
+@affordable|adj.|負擔得起的；價格實惠的|2|adj
 This machine is more [affordable] than the German one.|這台機器的價格比德國那台實惠。|urgent;valid
 We need an [affordable] solution for small customers.|我們需要一個小客戶負擔得起的方案。|valid;itemized
 The new model is smaller and more [affordable].|新機型更小，價格也更實惠。|urgent;valid
@@ -379,7 +379,7 @@ Prices are still [affordable] even after the increase.|就算漲價了，價格�
 That company makes good-quality tools at [affordable] prices for small workshops.|那家公司為小工作坊做品質好、價格實惠的工具。|urgent;itemized
 Leasing makes expensive equipment more [affordable] for small factories.|租賃讓小工廠比較負擔得起昂貴的設備。|urgent;valid
 
-@reasonable|adj.|合理的|1
+@reasonable|adj.|合理的|1|adj
 The price is a little high, but it is [reasonable] for this quality.|價格有點高，但以這個品質來說還算合理。|urgent;itemized
 Two weeks is a [reasonable] lead time for custom parts.|客製件交期兩週算合理。|itemized;exclusive
 We are willing to pay a [reasonable] price for good service.|為了好的服務，我們願意付合理的價格。|urgent;itemized
@@ -395,7 +395,7 @@ We think the quote is [overpriced] by about 20%.|我們認為這份報價高了�
 Hotels near the trade show are always [overpriced].|展場附近的飯店總是貴得離譜。|affordable;itemized
 If our product is [overpriced], we will lose market share.|如果我們的產品定價太高，就會失去市佔率。|affordable;competitive
 
-@cost-effective|adj.|划算的；具成本效益的|2
+@cost-effective|adj.|划算的；具成本效益的|2|adj
 Buying a used machine is more [cost-effective] than buying a new one.|買二手機器比買新的划算。|urgent;itemized
 Laser cutting is the most [cost-effective] method for small batches.|雷射切割是小批量最划算的方法。|urgent;overpriced
 We need a [cost-effective] way to reduce downtime.|我們需要一個具成本效益的方法來減少停機時間。|overpriced;itemized
@@ -709,7 +709,7 @@ The [approved vendor list] is updated after every annual audit.|合格供應商�
 Two suppliers were removed from the [approved vendor list] because of late deliveries.|有兩家供應商因交貨延誤被移出合格名單。|price list;order confirmation
 Please check the [approved vendor list] before you send an RFQ.|發詢價單前請先查合格供應商名單。|order confirmation;subtotal
 
-@alternative|n./adj.|替代方案；替代的|2
+@alternative|n./adj.|替代方案；替代的|2|adj
 If this valve is not available, please suggest an [alternative].|如果這個閥沒貨，請建議替代品。|concession;rebate
 We need an [alternative] supplier in case the main one fails.|我們需要一家替代供應商，以防主要那家出問題。|itemized;exclusive
 For this cover, aluminum is a lighter [alternative] to steel.|對這個蓋板來說，鋁是比鋼更輕的替代材料。|concession;rebate
@@ -725,7 +725,7 @@ The supplier [substituted] a different brand of motor without telling us.|供應
 There is no [substitute] for regular maintenance if you want the machine to last.|想讓機器耐用，定期保養是無可替代的。|concession;rebate
 We had to find a [substitute] because the old part was discontinued.|舊零件停產了，所以我們得找替代品。|concession;rebate
 
-@equivalent|adj./n.|同等的；同等品|2
+@equivalent|adj./n.|同等的；同等品|2|adj
 The drawing says to use an SKF 6205 bearing or [equivalent].|圖面上寫使用 SKF 6205 軸承或同等品。|exclusive;itemized
 Is this Chinese bearing [equivalent] to the Japanese one?|這款大陸軸承跟日本那款同等級嗎？|exclusive;itemized
 We can supply an [equivalent] part at a lower price.|我們可以用較低的價格提供同等品。|itemized;overpriced
@@ -749,7 +749,7 @@ She is the [sales representative] for southern Taiwan.|她是負責南台灣的�
 A good [sales representative] understands the customer's technical needs.|好的業務代表了解客戶的技術需求。|requisition;rebate
 The [sales representative] brought samples and a new catalog.|業務代表帶了樣品和新型錄來。|requisition;SKU
 
-@exclusive|adj.|獨家的；專屬的|3
+@exclusive|adj.|獨家的；專屬的|3|adj
 They are our [exclusive] distributor in Japan, so we don't sell there directly.|他們是我們在日本的獨家經銷商，所以我們不在那裡直接銷售。|itemized;overpriced
 We have [exclusive] rights to sell this brand in Taiwan.|我們擁有在台灣銷售這個品牌的獨家權利。|itemized;overpriced
 The [exclusive] agreement means we can't sell to other dealers.|獨家協議表示我們不能賣給其他經銷商。|itemized;overpriced
@@ -773,7 +773,7 @@ The last [payment] of 10% is due after installation and training.|最後 10% 的
 The supplier stopped shipping because of late [payment].|因為付款延遲，供應商停止出貨。|rebate;concession
 Please send proof of [payment] so we can release the goods.|請寄付款證明，我們才能放貨。|rebate;concession
 
-@due|adj.|到期的；應付的；預定的|2
+@due|adj.|到期的；應付的；預定的|2|adj
 The invoice is [due] on March 31, so please pay before then.|這張請款單 3 月 31 日到期，所以請在那之前付款。|exclusive;itemized
 According to the contract, payment is [due] 30 days after delivery.|依照合約，交貨後 30 天付款。|itemized;equivalent
 The next shipment from Japan is [due] next Monday.|下一批日本來的貨預定下週一到。|itemized;exclusive
@@ -781,7 +781,7 @@ How much is [due] to our suppliers this month?|這個月要付給供應商多少
 The deposit is paid now, and the balance is [due] before shipping.|訂金現在付，尾款在出貨前支付。|exclusive;equivalent
 The rent was [due] yesterday, but we haven't paid it.|房租昨天就該付了，但我們還沒付。|itemized;exclusive
 
-@overdue|adj.|逾期的；過期未付的|2
+@overdue|adj.|逾期的；過期未付的|2|adj
 This invoice is 45 days [overdue], and we have sent two reminders.|這張請款單已經逾期 45 天，我們已經寄了兩次提醒。|exclusive;itemized
 Please pay the [overdue] amount immediately, or we will stop shipping.|請立即支付逾期金額，否則我們會停止出貨。|exclusive;affordable
 We will stop deliveries until the [overdue] invoices are paid.|在逾期的請款單付清之前，我們會暫停出貨。|exclusive;affordable
@@ -1117,7 +1117,7 @@ Our [warehouse] staff check the quantity of every delivery.|我們的倉管人�
 We rent a second [warehouse] near the port.|我們在港口附近另外租了一間倉庫。|requisition;SKU
 The [warehouse] is open from 8 a.m. to 5 p.m. for deliveries.|倉庫收貨時間是早上 8 點到下午 5 點。|requisition;transaction
 
-@excess|adj./n.|過多的；過剩|2|confuse
+@excess|adj./n.|過多的；過剩|2|confuse,adj
 We have [excess] stock of this motor, so we are selling it at a discount.|這款馬達庫存過多，所以我們打折出售。|exclusive;itemized
 [Excess] inventory costs money to store and may become obsolete.|過多的庫存存放要花錢，還可能變成呆料。|exclusive;itemized
 The supplier shipped 20 pieces in [excess] of the order.|供應商出貨比訂單多了 20 個。|concession;rebate
@@ -1243,7 +1243,7 @@ Because it is [single source], we cannot negotiate the price much.|因為是單�
 The motor is [single source], so we keep three months of stock.|這款馬達只有單一來源，所以我們備三個月的庫存。|second source;lump sum
 Engineering should avoid designing in [single source] parts.|工程設計應避免使用單一來源的零件。|second source;credit note
 
-@qualified|adj.|合格的；經認證的|2|qc
+@qualified|adj.|合格的；經認證的|2|qc,adj
 Only [qualified] suppliers on our list can receive our RFQs.|只有名單上的合格供應商能收到我們的詢價單。|overdue;itemized
 The new supplier is not [qualified] yet; we are still testing its samples.|新供應商還沒通過認證，我們還在測試樣品。|overdue;itemized
 We need a [qualified] welder for this job.|這個工作需要一位有證照的焊工。|overdue;itemized

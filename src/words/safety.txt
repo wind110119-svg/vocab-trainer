@@ -27,7 +27,7 @@ The old wiring is a fire [danger], so we must replace it.|舊線路有火災危�
 He did not realize the [danger] of working alone at night.|他沒有意識到夜間獨自作業的危險。|precaution;ventilation
 Children are kept away from the machines because of the [danger].|因為有危險，所以讓小孩遠離機器。|posture;bandage
 
-@dangerous|adj.|危險的|1
+@dangerous|adj.|危險的|1|adj
 It is [dangerous] to reach into the machine while it is running.|在機器運轉時把手伸進去很危險。|protective;corrosive
 Climbing on the racks is [dangerous] and not allowed.|攀爬貨架很危險，是不允許的。|protective;slippery
 Removing the guard makes the press very [dangerous] to use.|拆掉護罩會讓這台壓床用起來非常危險。|protective;corrosive
@@ -35,7 +35,7 @@ Some chemicals become [dangerous] when they are mixed together.|有些化學品�
 The [dangerous] part of the job is lifting the mold into the machine.|這份工作危險的部分是把模具吊進機器。|protective;combustible
 Driving the forklift too fast is [dangerous] in a busy area.|在人多的區域開堆高機開太快很危險。|protective;corrosive
 
-@unsafe|adj.|不安全的|1
+@unsafe|adj.|不安全的|1|adj
 Stop the work immediately if conditions become [unsafe].|如果狀況變得不安全，立刻停止作業。|protective;unconscious
 The ladder is broken and [unsafe] to use.|這把梯子壞了，使用起來不安全。|protective;toxic
 He was warned twice about his [unsafe] behavior on the line.|他在產線上的不安全行為已經被警告兩次了。|protective;corrosive
@@ -43,7 +43,7 @@ The inspector marked the old crane as [unsafe].|檢查員把那台舊吊車判�
 Most accidents come from [unsafe] acts, not from bad luck.|大多數事故來自不安全的行為，而不是運氣不好。|protective;corrosive
 It is [unsafe] to work under a load that is held only by the hydraulic cylinder.|在只靠油壓缸撐住的負載下方作業並不安全。|protective;toxic
 
-@harmful|adj.|有害的|2
+@harmful|adj.|有害的|2|adj
 The fumes from heated plastic can be [harmful] to your lungs.|塑膠加熱產生的煙對肺可能有害。|protective;slippery
 Long exposure to loud noise is [harmful] to hearing.|長時間暴露在大噪音下對聽力有害。|protective;slippery
 The label warns that this coolant is [harmful] if swallowed.|標籤警告這種切削液吞食有害。|protective;slippery
@@ -85,7 +85,7 @@ Never [expose] your skin to the cleaning acid.|絕對不要讓皮膚接觸清洗
 The cable was damaged and the copper wire was [exposed].|電線受損，銅線露出來了。|inhale;evacuate
 Night-shift workers are [exposed] to more fatigue risk.|夜班作業員面臨較高的疲勞風險。|protect;inhale
 
-@toxic|adj.|有毒的|2
+@toxic|adj.|有毒的|2|adj
 Burning plastic gives off [toxic] gases, so never burn scrap parts.|燃燒塑膠會釋放有毒氣體，所以絕對不要焚燒廢料。|protective;slippery
 Keep [toxic] chemicals away from food and drinks.|把有毒化學品遠離食物和飲料。|protective;slippery
 The fumes are [toxic], so the room needs good ventilation.|這些煙霧有毒，所以房間需要良好通風。|protective;slippery
@@ -200,7 +200,7 @@ The broken floor tile is a [trip hazard] near the door.|門口附近破掉的地
 We removed every [trip hazard] from the emergency route.|我們清除了緊急逃生路線上所有會絆倒人的東西。|risk assessment;confined space
 Uneven floors are a common [trip hazard] in old factories.|地面不平是老工廠常見的絆倒危險。|risk assessment;confined space
 
-@slippery|adj.|濕滑的；滑的|1
+@slippery|adj.|濕滑的；滑的|1|adj
 The floor is [slippery] after it is washed.|地板洗過之後很滑。|toxic;fatal
 Be careful; the steps are [slippery] in the rain.|小心，下雨時樓梯很滑。|toxic;fatal
 Oil makes the handle [slippery], so wipe it first.|油會讓把手變滑，所以先擦乾淨。|toxic;fatal
@@ -1093,7 +1093,7 @@ It is hard to [enforce] the speed limit for forklifts without cameras.|沒有監
 The government [enforces] safety laws through labor inspections.|政府透過勞動檢查來執行安全法規。|ignite;inhale
 We started to [enforce] lockout/tagout after the accident last year.|去年的事故之後，我們開始落實上鎖掛牌。|ignite;inhale
 
-@mandatory|adj.|強制的；必須的|2
+@mandatory|adj.|強制的；必須的|2|adj
 Safety glasses are [mandatory] in all machining areas.|所有加工區都必須戴安全眼鏡。|corrosive;unconscious
 The fire drill is [mandatory] for everyone, including managers.|消防演練所有人都必須參加，包括主管。|corrosive;unconscious
 A health check is [mandatory] for workers in noisy areas.|在吵雜區域工作的勞工必須做健康檢查。|corrosive;unconscious
@@ -1125,7 +1125,7 @@ The company pays for the yearly [health check].|公司支付年度健康檢查�
 His [health check] showed some hearing loss in one ear.|他的健康檢查顯示一隻耳朵有些聽力損失。|fire drill;hot work
 Please fast for eight hours before the [health check].|健康檢查前請空腹八小時。|fire drill;hot work
 
-@careless|adj.|粗心的；不小心的|1
+@careless|adj.|粗心的；不小心的|1|adj
 One [careless] moment can cost you a finger.|一時粗心可能讓你失去一根手指。|mandatory;corrosive
 He was [careless] and left the guard open.|他很粗心，讓護罩開著沒關。|mandatory;corrosive
 [Careless] driving in the warehouse is not accepted.|在倉庫裡不小心駕駛是不被允許的。|mandatory;corrosive
@@ -1197,7 +1197,7 @@ The safety inspection gave our area a low score for [housekeeping].|安全檢查
 5S is a simple system for workplace [housekeeping].|5S 是一套簡單的工作場所整理整頓制度。|ventilation;posture
 Oily rags on the floor show bad [housekeeping].|地上有沾油的抹布，表示整理整頓做得不好。|ventilation;posture
 
-@sharp#2|adj.|銳利的；尖銳的|1
+@sharp#2|adj.|銳利的；尖銳的|1|adj
 Be careful; the edges of the cut sheet metal are very [sharp].|小心，剪好的鈑金邊緣非常銳利。|dizzy;unconscious
 Deburr all [sharp] corners before the parts go to assembly.|零件送去組裝前，把所有銳利的角都去毛邊。|dizzy;unconscious
 Keep the knife blade [sharp]; a dull blade is more dangerous.|刀刃要保持鋒利，鈍的刀更危險。|dizzy;unconscious

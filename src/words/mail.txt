@@ -373,7 +373,7 @@ Please give the factory a [heads-up] before you send a large order.|下大單之
 Without any [heads-up], the supplier changed the material of the seal.|供應商事先完全沒說，就換了油封的材質。|typo;priority
 A quick [heads-up]: the customer will visit our factory on Tuesday.|先跟你說一聲：客戶週二會來工廠參觀。|typo;priority
 
-@pleased|adj.|高興的；樂意的|1
+@pleased|adj.|高興的；樂意的|1|adj
 We are [pleased] to inform you that your order has been shipped.|很高興通知您，您的訂單已經出貨。|pending;previous
 I'm [pleased] to hear that the machine is working well.|很高興聽到機器運作良好。|pending;formal
 The customer was very [pleased] with the quality of the samples.|客戶對樣品的品質非常滿意。|pending;previous
@@ -381,7 +381,7 @@ We would be [pleased] to arrange a factory visit for your team.|我們很樂意�
 I'm [pleased] to introduce our new service manager, Mr. Chang.|很高興向您介紹我們新的服務經理，張先生。|pending;previous
 Our manager was not [pleased] when the order was canceled.|訂單被取消時，我們經理很不高興。|pending;formal
 
-@delighted|adj.|非常高興的|2
+@delighted|adj.|非常高興的|2|adj
 We are [delighted] to welcome you to our factory next week.|我們很高興下週能歡迎您來工廠。|pending;formal
 I'd be [delighted] to show you our new production line.|我很樂意帶您看看我們的新生產線。|pending;timely
 The customer was [delighted] with how fast we solved the problem.|客戶對我們解決問題的速度非常滿意。|pending;formal
@@ -506,7 +506,7 @@ The oil level is [below] the minimum line, so please add more oil.|油位低於�
 Our office is on the third floor, right [below] the meeting room on the fourth.|我們辦公室在三樓，就在四樓會議室的正下方。|above;over
 Sales were 8% [below] the target, so nobody got a bonus.|業績比目標低 8%，所以沒有人拿到獎金。|above;over
 
-@previous|adj.|先前的；上一個的|1
+@previous|adj.|先前的；上一個的|1|adj
 As I said in my [previous] email, the price includes shipping.|如我上一封信所說，價格包含運費。|valued;pending
 The new model is 20% faster than the [previous] one.|新機型比上一代快 20%。|latest;valued
 Please ignore my [previous] message; it had the wrong price.|請忽略我前一封訊息，價格寫錯了。|valued;delighted
@@ -514,7 +514,7 @@ Our [previous] supplier could not meet our quality requirements.|我們之前的
 Do you still have the [previous] revision of this drawing?|你還有這張圖的前一版嗎？|valued;delighted
 The problem did not happen with the [previous] batch of seals.|上一批油封沒有發生這個問題。|valued;delighted
 
-@latest|adj.|最新的|1
+@latest|adj.|最新的|1|adj
 Please make sure you are using the [latest] version of the drawing.|請確認你用的是最新版的圖面。|valued;pending
 Here is the [latest] update on the delivery schedule.|這是交貨時程的最新進度。|valued;pending
 Our [latest] model uses 30% less energy than the old one.|我們最新的機型比舊機型省電 30%。|valued;pending
@@ -683,7 +683,7 @@ In his email, he [highlighted] the need for better packaging.|他在信中強調
 I'd like to [highlight] one important point about safety.|我想強調一個關於安全的重點。|hesitate;inquire
 The new features are [highlighted] in red in the brochure.|新功能在型錄裡用紅色標出來。|hesitate;inquire
 
-@brief#1|adj.|簡短的|2
+@brief#1|adj.|簡短的|2|adj
 Please keep your reply [brief]; the manager only reads the first few lines.|請簡短回覆，經理只看前幾行。|valued;delighted
 Here is a [brief] summary of the problem.|以下是問題的簡短摘要。|valued;delighted
 We had a [brief] meeting with the customer after lunch.|午餐後我們和客戶開了個簡短的會。|valued;delighted
@@ -707,7 +707,7 @@ Please use the exact [wording] from the standard in your report.|請在報告中
 The customer did not like the [wording] of our apology letter.|客戶不喜歡我們道歉信的措辭。|patience;priority
 Careful [wording] can avoid a lot of misunderstandings.|用字謹慎可以避免很多誤會。|patience;priority
 
-@formal|adj.|正式的|2
+@formal|adj.|正式的|2|adj
 Use a [formal] tone when you write to a new customer.|寫信給新客戶時，要用正式的語氣。|pending;delighted
 We need a [formal] quotation with your company stamp.|我們需要一份蓋有貴公司章的正式報價單。|delighted;valued
 "Dear Sir or Madam" is very [formal]; "Hi Tom" is more casual.|「Dear Sir or Madam」很正式，「Hi Tom」比較隨意。|delighted;pending
@@ -742,7 +742,7 @@ We [appreciate] your business and look forward to serving you again.|感謝您�
 I [appreciate] that you came to the factory on a Sunday.|很感謝你星期天還特地來工廠。|hesitate;inquire
 The customer [appreciated] our honest explanation of the problem.|客戶很感謝我們誠實說明了問題。|hesitate;inquire
 
-@grateful|adj.|感激的|2
+@grateful|adj.|感激的|2|adj
 We are very [grateful] for your support this year.|我們非常感謝您今年的支持。|pending;formal
 I'd be [grateful] if you could send the documents today.|如果您今天能寄出文件，我會很感激。|pending;formal
 The customer was [grateful] that our engineer came on the weekend.|客戶很感謝我們的工程師週末還過去。|pending;formal
@@ -911,7 +911,7 @@ The [response] from the market has been better than we expected.|市場的反應
 Please send your [response] to all three questions by Monday.|請在週一前回覆這三個問題。|apology;patience
 A fast [response] to complaints helps keep customers happy.|快速回應客訴能讓客戶滿意。|apology;patience
 
-@prompt|adj.|迅速的；及時的|2
+@prompt|adj.|迅速的；及時的|2|adj
 Thank you for your [prompt] reply to our inquiry about spare parts.|謝謝您迅速回覆我們詢問備品的信。|pending;delighted
 We would appreciate [prompt] payment of the attached invoice.|若能盡快支付附件的請款單，我們將不勝感激。|pending;delighted
 His [prompt] action stopped the oil leak before it got worse.|他迅速處理，讓漏油沒有變得更嚴重。|pending;delighted
@@ -919,7 +919,7 @@ The supplier is always [prompt] with delivery and documents.|這家供應商交�
 [Prompt] service is one reason why customers choose us.|服務迅速是客戶選擇我們的原因之一。|pending;delighted
 Please be [prompt]; the meeting starts exactly at nine.|請準時，會議九點整開始。|pending;valued
 
-@timely|adj.|及時的|3
+@timely|adj.|及時的|3|adj
 Thank you for the [timely] reminder about the payment deadline.|謝謝你及時提醒付款期限。|pending;delighted
 [Timely] maintenance can prevent costly breakdowns of the hydraulic system.|及時保養可以避免液壓系統發生代價高昂的故障。|delighted;valued
 We were not informed in a [timely] manner about the design change.|設計變更沒有及時通知我們。|delighted;valued
@@ -970,7 +970,7 @@ This song [reminds] me of my school days.|這首歌讓我想起學生時代。|r
 She [reminded] us that the meeting was moved to Tuesday.|她提醒我們會議改到星期二了。|remember;reminder
 Do I have to [remind] you again to wear your helmet?|還要我再提醒你戴安全帽嗎？|remember;reminder
 
-@pending#1|adj.|待處理的；尚未決定的|2
+@pending#1|adj.|待處理的；尚未決定的|2|adj
 The order is [pending] until we receive your payment.|收到您的付款之前，這張訂單會暫緩處理。|valued;delighted
 There are still three [pending] issues on the new machine.|新機器還有三個待處理的問題。|valued;delighted
 Your request is [pending] approval from our general manager.|您的申請正在等總經理核准。|valued;delighted
@@ -1109,7 +1109,7 @@ The installation is [scheduled] for the first week of May.|安裝排在五月的
 I'll check my [schedule] and let you know when I'm free.|我看一下我的行程，再告訴你我什麼時候有空。|patience;apology
 We have [scheduled] the training for 20 operators next Tuesday.|我們已經把 20 位操作員的教育訓練排在下週二。|inquire;overlook
 
-@available#1|adj.|有空的|1
+@available#1|adj.|有空的|1|adj
 Are you [available] for a short call tomorrow morning?|你明天早上有空簡短通個電話嗎？|pending;valued
 I'm not [available] next week because I'll be at the trade show.|我下週沒空，因為要去參展。|pending;valued
 Our engineer will be [available] to visit your site on Thursday.|我們的工程師週四可以去您的現場。|pending;valued
@@ -1117,7 +1117,7 @@ Please let me know when you are [available] to discuss the drawing.|請告訴我
 The manager is not [available] right now; can I take a message?|經理現在不方便，需要幫您留言嗎？|pending;delighted
 I'll be [available] all afternoon if you want to call.|如果你想打電話，我整個下午都有空。|pending;valued
 
-@available#2|adj.|可取得的；可供應的|1
+@available#2|adj.|可取得的；可供應的|1|adj
 This cylinder model is [available] in three different stroke lengths.|這款油壓缸有三種不同的行程可選。|pending;valued
 The new catalog is now [available] on our website.|新型錄現在可以在我們網站上下載。|pending;valued
 Spare parts are [available] for ten years after the machine is discontinued.|機器停產後十年內仍可提供備品。|pending;valued

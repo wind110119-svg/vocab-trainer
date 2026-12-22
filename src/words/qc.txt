@@ -332,7 +332,7 @@ Bearing [failure] is often caused by poor lubrication.|軸承損壞通常是潤�
 A [failure] of this valve could stop the whole line.|這個閥一旦故障，可能讓整條產線停擺。|quality;accuracy
 The machine has run for two years without a single [failure].|這台機器運轉了兩年，一次故障都沒有。|accuracy;resolution
 
-@acceptable|adj.|可接受的；允收的|1
+@acceptable|adj.|可接受的；允收的|1|adj
 A small scratch on the back side is [acceptable].|背面有一點小刮傷是可以接受的。|traceable;oversize
 The hardness is lower than the drawing, but still [acceptable] for this use.|硬度比圖面要求低，但用在這裡還可以接受。|defective;traceable
 Is a 0.05 mm step on this surface [acceptable]?|這個面上有 0.05 mm 的段差，可以接受嗎？|traceable;oversize
@@ -390,7 +390,7 @@ Our goal is zero [defects] at the customer.|我們的目標是客戶端零不良
 The [defect] was caused by a worn cutting tool.|這個不良是刀具磨損造成的。|defective;inspector
 Every [defect] found at final inspection is recorded.|最終檢驗發現的每個不良都要記錄下來。|defective;inspector
 
-@defective|adj.|有缺陷的；不良的|2
+@defective|adj.|有缺陷的；不良的|2|adj
 Please return the [defective] parts and we will replace them.|請把不良品退回，我們會換新的給你們。|defect;inspect
 The machine stopped because of a [defective] sensor.|機器因為一顆故障的感測器停了下來。|defect;inspection
 Three of the 50 valves in this shipment were [defective].|這批貨的 50 個閥裡有三個是不良品。|defect;inspection
@@ -808,7 +808,7 @@ The [Cpk] is low because the process is not centered.|Cpk 偏低，是因為製�
 Please calculate the [Cpk] from the 30 measurements.|請用這 30 筆量測值計算 Cpk。|FMEA;PDCA
 A high Cp but a low [Cpk] means the process has shifted to one side.|Cp 高但 Cpk 低，表示製程偏向一邊。|FMEA;SPC
 
-@average|n./adj.|平均；平均值；平均的|1
+@average|n./adj.|平均；平均值；平均的|1|adj
 The [average] diameter of the 30 parts is 25.012 mm.|30 個零件的平均直徑是 25.012 mm。|variation;tolerance
 The [average] is close to the nominal size, but the variation is large.|平均值接近公稱尺寸，但變異很大。|variation;tolerance
 Measure the diameter three times and take the [average].|直徑量三次，取平均值。|variation;tolerance
@@ -856,7 +856,7 @@ The [histogram] has shifted to the right, so the process is running high.|直方
 Each bar of the [histogram] shows how many parts fall in that size range.|直方圖的每一根長條，代表落在那個尺寸區間的零件數量。|fishbone diagram;Pareto chart
 From the [histogram], we can see the shape of the distribution.|從直方圖可以看出分布的形狀。|fishbone diagram;Pareto chart
 
-@consistent|adj.|一致的；穩定的|2
+@consistent|adj.|一致的；穩定的|2|adj
 The supplier's quality is not [consistent]; some lots are good and some are bad.|供應商的品質不穩定，有的批次好，有的批次差。|traceable;oversize
 Our test results are [consistent] with the supplier's report.|我們的測試結果跟供應商的報告一致。|traceable;undersize
 Use the same gauge every time to get [consistent] results.|每次都用同一個量具，結果才會一致。|cosmetic;oversize
@@ -864,7 +864,7 @@ Use the same gauge every time to get [consistent] results.|每次都用同一個
 The hardness is [consistent] across the whole surface.|整個表面的硬度都很均勻。|cosmetic;traceable
 His measurements of the same part are not [consistent] with mine.|他量同一個零件的結果跟我的不一致。|traceable;cosmetic
 
-@stable|adj.|穩定的|2
+@stable|adj.|穩定的|2|adj
 The process is [stable], so we can reduce inspection.|製程很穩定，所以我們可以減少檢驗。|defective;nonconforming
 The pressure becomes [stable] after about two minutes.|大約兩分鐘後，壓力就會穩定下來。|defective;traceable
 Keep the room temperature [stable] while you measure precision parts.|量測精密零件時，要讓室溫保持穩定。|defective;traceable
