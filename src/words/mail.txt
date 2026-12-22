@@ -261,7 +261,7 @@ She [reached out] to several suppliers before choosing one.|她在選定之前�
 Don't hesitate to [reach out] to me directly if anything is unclear.|如果有任何不清楚，請直接跟我聯絡。|bounce back;loop in
 Thank you for [reaching out]; I'll pass your question to our engineer.|感謝您來信，我會把您的問題轉給我們的工程師。|bounce back;fill in
 
-@on behalf of|phr.|代表（某人或公司）|2|idiom
+@on behalf of|phr.|代表（某人或公司）|2|idiom,prep
 I am writing [on behalf of] our general manager, who is traveling this week.|我代表本週出差的總經理寫這封信。|in charge of;further to
 [On behalf of] the whole team, thank you for your support.|我謹代表全體團隊感謝您的支持。|in charge of;as discussed
 She signed the contract [on behalf of] the company yesterday.|她昨天代表公司簽了合約。|in charge of;further to
@@ -269,7 +269,7 @@ Our agent will attend the meeting [on behalf of] us.|我們的代理商會代表
 I'd like to apologize [on behalf of] our shipping department.|我想代表我們出貨部門致歉。|in charge of;further to
 Please do not make promises [on behalf of] the factory without asking first.|沒有先問過，請不要代表工廠做出承諾。|in charge of;further to
 
-@in charge of|phr.|負責|2|idiom
+@in charge of|phr.|負責|2|idiom,prep
 Mr. Lee is [in charge of] all orders from Japan.|李先生負責所有日本的訂單。|on behalf of;in response to
 Who is [in charge of] the new hydraulic press project?|新的油壓機專案是誰負責的？|on behalf of;in response to
 I'm [in charge of] the design, but Amy handles the testing.|設計由我負責，測試則由 Amy 處理。|on behalf of;as per
@@ -406,7 +406,7 @@ Dear [valued] customer, our office will be closed during the holidays.|親愛的
 Long-term suppliers are [valued] for their stable quality and service.|長期供應商因為品質和服務穩定而受到重視。|pending;timely
 
 # C 指涉與引用
-@with regard to|prep.|關於|2|idiom
+@with regard to|prep.|關於|2|idiom,prep
 I am writing [with regard to] your order for 20 cylinders.|來信是關於您訂購的 20 支油壓缸。|in charge of;no later than
 [With regard to] payment, we accept wire transfers only.|關於付款，我們只接受電匯。|no later than;in charge of
 Do you have any questions [with regard to] the installation?|關於安裝，您有任何問題嗎？|no later than;in charge of
@@ -414,7 +414,7 @@ We have made some changes [with regard to] the safety cover.|關於安全護蓋�
 [With regard to] your complaint, our engineer will visit you on Monday.|關於您的客訴，我們的工程師週一會去拜訪。|no later than;on leave
 There is no new information [with regard to] the shipping schedule.|關於出貨時程，目前沒有新的消息。|no later than;in charge of
 
-@in response to|phr.|回覆；針對…|2|idiom
+@in response to|phr.|回覆；針對…|2|idiom,prep
 [In response to] your inquiry, please find our quotation attached.|針對您的詢價，附上我們的報價單。|in charge of;on leave
 I'm writing [in response to] your email of June 5.|這封信是回覆您 6 月 5 日的來信。|in charge of;on leave
 The design was changed [in response to] customer feedback.|設計是根據客戶的意見修改的。|in charge of;on leave
@@ -422,7 +422,7 @@ The design was changed [in response to] customer feedback.|設計是根據客戶
 We received many emails [in response to] our new product announcement.|我們發布新產品消息後，收到很多回信。|in charge of;on leave
 [In response to] your question, the machine can run 24 hours a day.|回覆您的問題：這台機器可以 24 小時運轉。|in charge of;on track
 
-@further to|prep.|承接先前的…|3
+@further to|prep.|承接先前的…|3|prep
 [Further to] our phone call this morning, I am sending you the revised drawing.|承接今天早上的電話，寄上修改後的圖面。|in charge of;on leave
 [Further to] my email of last week, I would like to confirm the delivery date.|承接我上週的信，想跟您確認交期。|in charge of;on leave
 [Further to] our meeting on Tuesday, please find the minutes attached.|承接週二的會議，附上會議記錄。|in charge of;on track
@@ -430,7 +430,7 @@ We received many emails [in response to] our new product announcement.|我們發
 [Further to] the customer's complaint, we inspected the returned valve.|針對客戶的客訴，我們檢查了退回來的閥。|in charge of;on track
 [Further to] our earlier discussion, the price will remain the same until June.|承接我們先前的討論，價格到六月前都維持不變。|in charge of;on leave
 
-@as per|prep.|依照；根據|3
+@as per|prep.|依照；根據|3|prep
 [As per] your request, we have changed the color to blue.|依照您的要求，我們已把顏色改成藍色。|in charge of;on leave
 The parts were made [as per] the drawing you sent last month.|零件是依照你上個月寄來的圖面製作的。|in charge of;on leave
 Payment should be made [as per] the terms in the contract.|請依照合約條款付款。|in charge of;on leave
@@ -486,7 +486,7 @@ Please don't [mention] the price to other customers.|請不要跟其他客戶提
 Did he [mention] when he will be back from Japan?|他有提到什麼時候從日本回來嗎？|notify;remind
 The leak was [mentioned] in the inspection report.|檢驗報告裡有提到漏油的問題。|notify;remind
 
-@following|adj.|以下的；下列的；接下來的|1
+@following#1|adj.|以下的；下列的；接下來的|1
 Please send us the [following] documents: invoice, packing list, and certificate.|請寄給我們下列文件：請款單、裝箱單和證書。|valued;delighted
 The [following] parts are out of stock until next month.|以下零件到下個月前都缺貨。|valued;delighted
 Please answer the [following] questions before we prepare the quote.|在我們準備報價前，請先回答以下問題。|valued;delighted
@@ -494,13 +494,17 @@ The meeting is on Monday, and the [following] day we will visit the factory.|會
 Please note the [following] changes to the delivery schedule.|請注意交貨時程的下列變更。|valued;delighted
 The [following] steps explain how to replace the filter.|以下步驟說明如何更換濾心。|valued;delighted
 
-@below|adv.|在下方；如下|1
+@below|adv./prep.|在下方；如下；低於|1|prep
 Please see my comments [below] in red, next to each question.|我的意見用紅字寫在下面每個問題旁邊。|via;upon
 The new price list for 2027 is shown [below].|2027 年的新價目表如下。|via;upon
 Please fill in the form [below] and send it back.|請填寫下方的表格並寄回。|via;upon
 You can find our bank details [below] this message.|我們的銀行資料在這段訊息下方。|via;upon
 As shown in the table [below], prices increased by 5%.|如下表所示，價格上漲了 5%。|via;upon
 Please read the customer's email [below] before you call him.|打電話給客戶之前，請先看下面他寄來的信。|via;upon
+The oil temperature must stay [below] 50 degrees, or the seals will fail.|油溫必須保持在 50 度以下，不然油封會壞掉。|above;over
+The oil level is [below] the minimum line, so please add more oil.|油位低於最低刻度線，請再加油。|above;over
+Our office is on the third floor, right [below] the meeting room on the fourth.|我們辦公室在三樓，就在四樓會議室的正下方。|above;over
+Sales were 8% [below] the target, so nobody got a bonus.|業績比目標低 8%，所以沒有人拿到獎金。|above;over
 
 @previous|adj.|先前的；上一個的|1
 As I said in my [previous] email, the price includes shipping.|如我上一封信所說，價格包含運費。|valued;pending
@@ -521,7 +525,7 @@ According to the [latest] news, the port will reopen on Monday.|根據最新消�
 @upon|prep.|一…就；在…時（正式）|3|prep
 Payment is due [upon] receipt of the invoice, not after delivery.|收到請款單時即須付款，而不是交貨後才付。|via;below
 [Upon] arrival at the factory, please report to the security office.|抵達工廠後，請先到警衛室報到。|via;below
-Samples and test reports are available [upon] request from our sales team.|樣品和測試報告可以向我們業務團隊索取。|below;following
+Samples and test reports are available [upon] request from our sales team.|樣品和測試報告可以向我們業務團隊索取。|below;via
 [Upon] completion of the installation, the customer will sign the acceptance form.|安裝完成時，客戶會簽署驗收單。|via;below
 The parts will be inspected [upon] arrival at our warehouse.|零件到我們倉庫時會先進行檢驗。|via;below
 [Upon] checking the drawing again, we found a wrong dimension.|再次檢查圖面時，我們發現一個尺寸錯了。|via;below
@@ -966,7 +970,7 @@ This song [reminds] me of my school days.|這首歌讓我想起學生時代。|r
 She [reminded] us that the meeting was moved to Tuesday.|她提醒我們會議改到星期二了。|remember;reminder
 Do I have to [remind] you again to wear your helmet?|還要我再提醒你戴安全帽嗎？|remember;reminder
 
-@pending|adj.|待處理的；尚未決定的|2
+@pending#1|adj.|待處理的；尚未決定的|2
 The order is [pending] until we receive your payment.|收到您的付款之前，這張訂單會暫緩處理。|valued;delighted
 There are still three [pending] issues on the new machine.|新機器還有三個待處理的問題。|valued;delighted
 Your request is [pending] approval from our general manager.|您的申請正在等總經理核准。|valued;delighted
