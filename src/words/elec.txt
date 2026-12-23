@@ -384,13 +384,16 @@ We added a second [cooling fan] because the cabinet was too hot in summer.|夏�
 The noise is coming from a worn bearing in the [cooling fan].|噪音來自散熱風扇裡磨損的軸承。|light bulb;power strip
 The motor has a [cooling fan] on the back end of the shaft.|馬達軸的後端有一個散熱風扇。|power strip;circuit board
 
-@heater|n.|加熱器；發熱管|1
+@heater|n.|加熱器；發熱管|1|plastic
 The mold [heater] takes about 30 minutes to reach 80°C.|模具加熱器大約要 30 分鐘才能加熱到 80°C。|buzzer;encoder
 One of the barrel [heaters] is not working, so the temperature is low.|料管有一支加熱器不熱，所以溫度偏低。|buzzer;encoder
 The oil tank [heater] keeps the oil warm on cold mornings.|油箱加熱器讓油在寒冷的早晨保持溫熱。|buzzer;encoder
 Turn off the tank [heater] before the oil level drops below it.|油位降到加熱器以下之前，要先關掉加熱器。|buzzer;encoder
 A cabinet [heater] prevents water from forming inside in winter.|電控箱加熱器可防止冬天箱內產生水氣。|buzzer;encoder
 The [heater] draws 9 A, so it needs its own breaker.|這支加熱器電流 9 A，所以需要獨立的斷路器。|buzzer;encoder
+The front [heater] on the barrel burned out, and the plastic there did not melt.|料管前段的加熱器燒壞了，那裡的塑膠沒有熔化。|fuse;encoder
+The [heater] in the hot runner keeps the plastic from freezing before it reaches the gate.|熱澆道裡的加熱器能防止塑膠在到達澆口前凝固。|relay;cooling fan
+Check that every barrel [heater] draws current, or one zone will stay cold.|檢查料管的每個加熱器都有電流，不然會有一區是冷的。|probe;magnet
 
 @light bulb|n.|燈泡|1
 The [light bulb] in the meeting room burned out again.|會議室的燈泡又燒掉了。|power strip;wire harness
@@ -929,13 +932,16 @@ The [photoelectric sensor] and the reflector must be lined up.|光電感測器�
 Strong sunlight from the window confuses the [photoelectric sensor].|窗外的強烈陽光會讓光電感測器誤判。|power factor;voltage drop
 We installed a [photoelectric sensor] to check that the part is in place.|我們裝了一個光電感測器確認零件是否到位。|power factor;voltage drop
 
-@thermocouple|n.|熱電偶|3
+@thermocouple|n.|熱電偶|3|plastic
 The [thermocouple] measures the temperature of the barrel.|熱電偶量測料管的溫度。|potentiometer;contactor
 If the [thermocouple] breaks, the controller shows an open circuit.|熱電偶斷掉的話，控制器會顯示斷路。|potentiometer;buzzer
 Use a K-type [thermocouple] for temperatures up to 1,000°C.|溫度到 1,000°C 用 K 型熱電偶。|potentiometer;contactor
 The [thermocouple] was not fully inserted, so the reading was too low.|熱電偶沒有插到底，所以讀值偏低。|potentiometer;contactor
 Do not use normal copper wire to extend a [thermocouple].|熱電偶不能用一般銅線延長。|potentiometer;contactor
 Each heating zone has its own [thermocouple] and controller.|每個加熱區都有自己的熱電偶和溫控器。|potentiometer;buzzer
+A [thermocouple] in the mold tells us how hot the steel really is.|模具裡的熱電偶會告訴我們鋼材實際有多熱。|capacitor;relay
+The [thermocouple] came out of the barrel, so the controller kept heating and burned the resin.|熱電偶從料管脫落，控制器一直加熱，結果把塑膠燒焦了。|battery;encoder
+Push the [thermocouple] fully into its hole, or the nozzle temperature will read too low.|熱電偶要完全插進孔裡，不然噴嘴溫度讀值會偏低。|fuse;switch
 
 @thermostat|n.|溫控開關；恆溫器|2
 The [thermostat] turns the heater off at 60°C.|溫控開關在 60°C 時會關掉加熱器。|encoder;potentiometer

@@ -163,13 +163,16 @@ The [trainee] made a mistake because the work instruction was unclear.|新人出
 After six months, the [trainees] can set up the lathe by themselves.|六個月後，學員就能自己架設車床。|flange;gasket
 Give the [trainee] a simple part to practice on first.|先給新人一個簡單的零件練習。|bracket;flange
 
-@cycle time|n.|週期時間；循環時間|2
+@cycle time|n.|週期時間；循環時間|2|plastic
 The [cycle time] for this part is 90 seconds.|這個零件的週期時間是 90 秒。|bolt circle;title block
 A new fixture cut the [cycle time] by 20%.|新治具讓週期時間縮短了 20%。|bolt circle;leader line
 We measured the [cycle time] at each workstation with a stopwatch.|我們用碼錶量測每個工站的週期時間。|title block;leader line
 Faster tool changes will shorten the [cycle time].|換刀變快，週期時間就會縮短。|bolt circle;title block
 If the [cycle time] is longer than the takt time, we cannot meet demand.|如果週期時間比節拍時間長，產量就跟不上需求。|bolt circle;leader line
 Please include the loading and unloading time in the [cycle time].|請把上下料時間也算進週期時間。|title block;bolt circle
+Cooling takes 60% of the [cycle time], so start there if you want faster production.|冷卻占週期時間的 60%，所以想加快生產就從那裡著手。|labor;lead time
+With a robot taking out the parts, the [cycle time] dropped from 35 to 28 seconds.|改由機器人取件後，週期時間從 35 秒降到 28 秒。|tool life;overtime
+The [cycle time] runs from one mold closing to the next.|週期時間是指從這一次合模到下一次合模的時間。|shift;tool life
 
 @takt time|n.|節拍時間|3
 With 480 minutes and 96 machines a day, the [takt time] is five minutes.|一天 480 分鐘要做 96 台，節拍時間就是五分鐘。|bolt circle;title block
@@ -353,13 +356,16 @@ The [setup] of the new line was finished in three days.|新產線三天就架設
 Fewer [setups] mean better accuracy because the part is not moved.|裝夾次數越少，精度越好，因為零件不必移動。|backlash;resonance
 Take a photo of the [setup] so the next shift can repeat it.|把架機狀態拍照起來，下一班才能照著做。|resonance;inertia
 
-@changeover|n.|換線；換模|3
+@changeover|n.|換線；換模|3|plastic
 A [changeover] from one product to another takes 40 minutes.|從一種產品換到另一種要 40 分鐘。|backlash;clearance
 We plan [changeovers] at the start of each shift.|我們把換線排在每班的開頭。|backlash;clearance
 Shorter [changeovers] let us run smaller batches without losing output.|換線時間縮短，就能跑較小的批量而不損失產量。|backlash;clearance
 The [changeover] of the press die needs two people and a crane.|壓床換模需要兩個人加一台天車。|backlash;inertia
 We filmed the [changeover] to find steps we can remove.|我們把換線過程錄影下來，找出可以省略的步驟。|clearance;inertia
 Quick [changeover] is important when we have many small orders.|小訂單多的時候，快速換線很重要。|backlash;resonance
+A mold [changeover] takes two hours, because the new mold must also be heated.|換模要兩小時，因為新模具還得加熱。|warranty;yield
+Preheat the next mold during production to make the [changeover] faster.|在生產時先預熱下一副模具，可以加快換模。|inventory;coolant
+Run light colors before dark ones, so each color [changeover] needs less cleaning.|先跑淺色再跑深色，這樣每次換色需要的清潔較少。|shift;uptime
 
 @lean manufacturing|n.|精實生產|3
 [Lean manufacturing] focuses on removing waste from every process.|精實生產著重於消除每個流程中的浪費。|work in progress;finished goods
@@ -470,13 +476,16 @@ The data collection is [automated], so nobody has to write it down.|資料蒐集
 I wrote a script to [automate] the monthly report.|我寫了一個腳本，讓月報表自動產生。|undo;scroll
 You can [automate] this boring copy-and-paste work with a small program.|這種無聊的複製貼上，用一個小程式就能自動化。|scroll;log in
 
-@robot|n.|機器人|1
+@robot|n.|機器人|1|plastic
 The [robot] loads the parts into the machine 24 hours a day.|機器人全天 24 小時把零件放進機台。|bottleneck;foreman
 We bought a welding [robot] to improve quality.|我們買了一台焊接機器人來提升品質。|bottleneck;kaizen
 Keep out of the [robot] area when the robot is running.|機器人運轉時不要進入它的工作區域。|bottleneck;kaizen
 The [robot] stopped because the safety fence door was opened.|機器人停了下來，因為安全圍欄的門被打開。|bottleneck;foreman
 Programming the [robot] for a new part takes about a day.|為新零件寫機器人程式大約要一天。|bottleneck;kaizen
 Two [robots] work together to lift the heavy frame.|兩台機器人一起把沉重的機架抬起來。|bottleneck;foreman
+The [robot] takes the hot parts out of the mold and puts them on a conveyor.|機器人把熱零件從模具取出，放到輸送帶上。|furnace;shift
+Our [robot] places metal nuts in the mold before each shot, so no one reaches inside.|每一模之前，由機器人把金屬螺帽放進模具，所以沒有人需要把手伸進去。|pallet;vise
+The [robot] dropped a part, so the mold did not close and the alarm rang.|機器人掉了一個零件，所以模具沒有合上，警報響了。|coolant;routing
 
 @robotic arm|n.|機械手臂|2
 The [robotic arm] picks up the part and places it on the conveyor.|機械手臂抓起零件，放到輸送帶上。|bolt circle;title block
@@ -761,29 +770,38 @@ Wear a mask during [grinding] because of the fine dust.|研磨時會有細粉塵
 We send the long rods out for [grinding] because our machine is too short.|長桿要送外面研磨，因為我們的機器長度不夠。|kanban;kaizen
 Too much heat during [grinding] can cause small cracks.|研磨時溫度太高，可能會產生細微裂紋。|kaizen;throughput
 
-@polish|v./n.|拋光|2
+@polish|v./n.|拋光|2|plastic
 [Polish] the piston rod until it shines like a mirror.|把活塞桿拋光到像鏡面一樣亮。|idle;automate
 The mold surface was [polished] by hand for two days.|模具表面花了兩天手工拋光。|idle;automate
 We [polish] the sealing surface to stop small leaks.|我們拋光密封面，防止微小的洩漏。|idle;automate
 Use a finer paste for the final [polish].|最後的拋光要用更細的研磨膏。|kanban;kaizen
 [Polishing] takes a long time, so add it to the quote.|拋光很花時間，所以要算進報價裡。|kaizen;foreman
 The customer wants a [polished] finish on all stainless parts.|客戶要求所有不鏽鋼零件都做拋光處理。|idle;automate
+[Polish] the cavity in the direction of ejection, so the part slides out easily.|模穴要順著脫模方向拋光，零件才容易滑出。|weld;drill
+A lens mold must be [polished] until you can see your face in it.|鏡片模具必須拋光到能照出你的臉。|rivet;quench
+Deep tool marks in the mold must be removed before the final [polish].|模具上較深的刀痕，必須在最後拋光前去除。|forging;overtime
 
-@EDM|n.|放電加工|3
+@EDM|n.|放電加工|3|plastic
 Sharp inside corners can only be made by [EDM].|尖銳的內角只能用放電加工做出來。|OEE;ERP
 Wire [EDM] can cut hardened steel very accurately.|線切割放電加工可以非常精準地切割淬硬鋼。|OEE;BOM
 [EDM] is slow, so we use it only when milling is not possible.|放電加工很慢，所以只在不能銑削時才用。|OEE;ERP
 The punch was cut by wire [EDM] after heat treatment.|沖頭在熱處理之後用線切割做出來。|OEE;ERP
 We outsource [EDM] work to a mold shop nearby.|我們把放電加工外包給附近的模具廠。|OEE;BOM
 The [EDM] machine uses a thin brass wire as the electrode.|放電加工機用細黃銅線當電極。|OEE;ERP
+The deep, narrow slots for the ribs were burned into the mold by [EDM].|模具上用來做肋的窄深槽，是用放電加工燒出來的。|stamping;forging
+After [EDM], the cavity surface is dull and rough, so it must be polished.|放電加工後，模穴表面暗沉粗糙，所以必須拋光。|assembly;polish
+A copper electrode shaped like the part is used for [EDM] of the cavity.|模穴的放電加工要用形狀和零件一樣的銅電極。|weld;casting
 
-@tooling|n.|工裝；治模具|3
+@tooling|n.|工裝；治模具|3|plastic
 New [tooling] for this part will cost about 300,000 NT dollars.|這個零件的新治模具大約要 30 萬台幣。|throughput;bottleneck
 The customer pays for the [tooling], and we own the process.|治模具費用由客戶支付，製程由我們掌握。|throughput;bottleneck
 We store all [tooling] in a rack with labels.|我們把所有工裝都放在有標籤的架子上。|throughput;bottleneck
 Special [tooling] is needed to press the bearing into the housing.|把軸承壓入殼體需要專用的工裝。|throughput;bottleneck
 The lead time for [tooling] is six weeks.|治模具的交期是六週。|throughput;bottleneck
 Good [tooling] makes setups faster and parts more consistent.|好的工裝讓架機更快，零件品質更一致。|throughput;bottleneck
+Injection [tooling] is expensive, but the price of each part is very low.|射出模具很貴，但每個零件的價格很低。|coolant;overtime
+The [tooling] belongs to the customer, but the molder stores and maintains it.|模具屬於客戶，但由成型廠保管和維護。|shift;overtime
+Aluminum [tooling] can be made in two weeks, but it wears faster than steel.|鋁製模具兩週就能做好，但磨損比鋼模快。|labor;coolant
 
 @jig|n.|治具；鑽模|3
 The welding [jig] holds the frame in the correct shape.|焊接治具把機架固定在正確的形狀。|coolant;overtime
@@ -929,13 +947,16 @@ The drawing calls for quenching and [tempering] to HRC 30–35.|圖面要求調�
 A higher [tempering] temperature gives a softer but tougher part.|回火溫度越高，零件越軟但越韌。|brazing;roughing
 Skipping the [tempering] step can cause the part to crack later.|省略回火步驟，零件之後可能會裂開。|brazing;roughing
 
-@anneal|v.|退火|3
+@anneal|v.|退火|3|plastic
 We [anneal] the welded frame to remove stress before machining.|加工前，我們把焊接機架退火來消除應力。|rivet;fabricate
 [Annealed] steel is soft and easy to machine.|退火後的鋼材很軟，容易加工。|rivet;fabricate
 Copper tubes are [annealed] so they can be bent easily.|銅管經過退火，所以很容易彎曲。|rivet;fabricate
 The part became too hard after welding, so we had to [anneal] it.|零件焊接後變得太硬，所以我們必須把它退火。|rivet;fabricate
 The castings are [annealed] in a furnace for eight hours.|鑄件在爐裡退火八個小時。|rivet;fabricate
 [Annealing] reduces hardness and makes the metal easier to form.|退火能降低硬度，讓金屬更容易成形。|rivet;fabricate
+We [anneal] the clear parts at 80°C for two hours so they do not crack later.|我們把透明件以 80°C 退火兩小時，之後才不會裂。|paint;drill
+[Anneal] the thick nylon part slowly in hot oil to remove the stress inside.|把厚尼龍件放在熱油中慢慢退火，以消除內部應力。|stamp;rivet
+After the parts are [annealed] in the oven, their size changes slightly but stays stable.|零件在烤箱裡退火後，尺寸會稍微改變，但之後就保持穩定。|punch;shear
 
 @harden|v.|硬化；淬硬|2
 The guide rails are [hardened] to resist wear.|導軌經過硬化處理以耐磨耗。|rivet;fabricate

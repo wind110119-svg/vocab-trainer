@@ -171,13 +171,16 @@ We clean the parts with [steam] to remove the grease.|我們用蒸汽清洗工�
 When water boils, it turns into [steam] and rises into the air.|水沸騰後會變成蒸汽，往上飄到空中。|crystal;residue
 The [steam] pipe must be insulated to save energy.|蒸汽管要包保溫才能節省能源。|crystal;purity
 
-@melt|v.|熔化；融化|1
+@melt|v.|熔化；融化|1|plastic
 The plastic cover [melted] because it was too close to the heater.|塑膠蓋離加熱器太近，熔掉了。|evaporate;condense
 Lead [melts] at about 327°C, which is much lower than steel.|鉛大約在 327°C 熔化，比鋼低得多。|condense;dilute
 The ice [melted] and water got into the box.|冰融化了，水跑進了箱子裡。|condense;dilute
 Solder [melts] quickly when you touch it with a hot iron.|烙鐵一碰，焊錫很快就熔化了。|condense;dissolve
 If the oven is too hot, the coating will [melt] and drip.|烤爐太熱的話，塗層會熔化滴下來。|condense;dilute
 Wax begins to [melt] at around 60 degrees.|蠟大約在 60 度開始融化。|condense;dilute
+The heaters and the turning screw [melt] the pellets before injection.|射出之前，加熱器和旋轉的螺桿會把塑膠粒熔化。|freeze;condense
+Nylon [melts] at about 260 degrees, so the barrel must be hotter than that.|尼龍大約在 260 度熔化，所以料管溫度必須更高。|freeze;rust
+Some pellets did not [melt] completely, so there are hard lumps in the part.|有些塑膠粒沒有完全熔化，所以零件裡有硬塊。|dry;float
 
 @boil|v.|沸騰；煮沸|1
 Water [boils] at 100°C at sea level, but at a lower temperature on high mountains.|在海平面，水在 100°C 沸騰，但在高山上沸騰的溫度比較低。|melt;condense
@@ -203,13 +206,16 @@ The cooler [condenses] the solvent vapor so we can reuse it.|冷卻器把溶劑�
 Water [condenses] in the air line, so we installed a drain valve.|空氣管路裡會凝結出水，所以我們裝了洩水閥。|evaporate;boil
 Drops formed on the window as the moisture [condensed].|濕氣凝結，窗戶上出現了水珠。|evaporate;boil
 
-@solidify|v.|凝固；固化|3
+@solidify|v.|凝固；固化|3|plastic
 The molten metal [solidifies] as it cools in the mold.|熔融金屬在模具中冷卻時凝固。|evaporate;dilute
 Water [solidifies] into ice at zero degrees Celsius.|水在攝氏零度凝結成冰。|evaporate;dilute
 Wait until the wax has [solidified] before you remove the part.|等蠟凝固之後，再把工件取出來。|evaporate;dilute
 The grease [solidified] in the cold, and the machine would not start.|潤滑脂在低溫下凝固，機器啟動不了。|evaporate;dilute
 Molten plastic [solidifies] quickly when it touches the cold mold.|熔融的塑膠一碰到冷模具就迅速固化。|evaporate;dilute
 The resin will [solidify] if the bottle is left open.|瓶子開著不蓋，樹脂就會固化。|dilute;condense
+The gate [solidifies] first, and then no more plastic can enter the cavity.|澆口最先凝固，之後塑膠就無法再進入模穴。|boil;evaporate
+If the melt [solidifies] in the nozzle, the next shot cannot be injected.|如果熔膠在噴嘴裡凝固，下一模就射不出來。|dissolve;evaporate
+Thin walls [solidify] faster than thick ones, so they need less cooling.|薄壁比厚壁更快凝固，所以需要的冷卻較少。|corrode;absorb
 
 @cure|v.|（膠、漆）固化；硬化|3
 The epoxy needs 24 hours to [cure] at room temperature.|環氧樹脂在室溫下需要 24 小時才會固化。|dilute;dissolve
@@ -235,13 +241,16 @@ Brake fluid needs a high [boiling point] so it does not boil when the brakes get
 Under higher pressure, the [boiling point] of water goes up.|壓力越高，水的沸點越高。|purity;humidity
 The [boiling point] of this coolant is 120°C under pressure.|這種冷卻液加壓後的沸點是 120°C。|purity;humidity
 
-@density|n.|密度|2
+@density|n.|密度|2|plastic
 Aluminum has a much lower [density] than steel.|鋁的密度比鋼低很多。|humidity;viscosity
 Oil floats on water because its [density] is lower.|油會浮在水面上，因為它的密度比較低。|viscosity;purity
 The [density] of water is about 1 gram per cubic centimeter.|水的密度大約是每立方公分 1 公克。|viscosity;humidity
 High-[density] foam gives the parts better protection during shipping.|高密度泡棉在運送時能給零件更好的保護。|purity;humidity
 Divide the weight by the volume to get the [density].|重量除以體積就得到密度。|viscosity;humidity
 Lead is used for counterweights because of its high [density].|鉛因為密度高，被拿來做配重。|purity;humidity
+PP floats because its [density] is only 0.9 grams per cubic centimeter.|PP 會浮起來，因為它的密度每立方公分只有 0.9 克。|purity;concentration
+Foamed plastic has gas bubbles inside, so its [density] is much lower.|發泡塑膠裡面有氣泡，所以密度低很多。|boiling point;frequency
+We use the [density] to turn the part volume into the part weight.|我們用密度把零件體積換算成零件重量。|humidity;odor
 
 @crystal|n.|晶體；結晶|2
 White salt [crystals] formed on the tank as the water dried.|水乾掉之後，槽子上形成了白色鹽結晶。|vapor;fumes
@@ -251,13 +260,16 @@ If the solution gets too cold, [crystals] may form at the bottom.|溶液溫度�
 Under a microscope, you can see that snow is made of tiny ice [crystals].|在顯微鏡下可以看到，雪是由微小的冰晶組成的。|vapor;fumes
 The [crystal] structure of steel changes during heat treatment.|鋼的晶體結構在熱處理時會改變。|vapor;fumes
 
-@transparent|adj.|透明的|2
+@transparent|adj.|透明的|2|plastic
 The cover is made of [transparent] plastic so you can see the oil level.|蓋子是用透明塑膠做的，這樣才看得到油位。|brittle;porous
 Clean water should be [transparent], with no color.|乾淨的水應該是透明無色的。|sticky;brittle
 The coating is [transparent], so the color of the metal still shows.|塗層是透明的，所以還看得到金屬本來的顏色。|brittle;porous
 Glass is hard and [transparent], so it is used for sight windows.|玻璃又硬又透明，所以用來做觀察窗。|sticky;porous
 The oil is no longer [transparent]; it looks milky because of water.|油已經不透明了，因為混到水而呈乳白色。|brittle;porous
 A [transparent] window lets the operator watch the process.|透明視窗讓操作員可以看到加工過程。|sticky;porous
+PMMA is as [transparent] as glass, so it is used for lenses and light covers.|PMMA 和玻璃一樣透明，所以用來做鏡片和燈罩。|porous;corrosive
+Any dust in the resin is easy to see in a [transparent] part.|塑膠原料裡只要有灰塵，在透明零件上就很容易看到。|viscous;opaque
+Do not mix regrind into [transparent] parts, or they will look yellow and cloudy.|透明零件不要混入二次料，不然會看起來又黃又霧。|black;explosive
 
 @viscous|adj.|黏稠的|3
 Honey is more [viscous] than water, so it pours very slowly.|蜂蜜比水黏稠，所以倒的時候流得很慢。|transparent;brittle
@@ -275,13 +287,16 @@ My hands were [sticky] after I cleaned the glue nozzle.|清完膠嘴之後，我
 Use alcohol to remove the [sticky] residue left by the label.|用酒精把標籤留下的殘膠清掉。|brittle;porous
 The floor near the glue machine is always [sticky].|上膠機附近的地板總是黏黏的。|brittle;transparent
 
-@brittle|adj.|脆的；易碎的|2
+@brittle|adj.|脆的；易碎的|2|plastic
 Cast iron is hard but [brittle], so it can crack if you drop it.|鑄鐵硬但是脆，摔到可能會裂。|sticky;viscous
 Rubber becomes [brittle] after years in the sun.|橡膠在太陽下曬了幾年會變脆。|viscous;transparent
 This plastic is [brittle] at low temperatures and breaks easily.|這種塑膠在低溫下很脆，很容易斷。|sticky;viscous
 Too much hardening makes the steel [brittle], so it may crack.|硬化過頭會讓鋼變脆，可能會裂開。|sticky;viscous
 Glass is [brittle], so pack the pressure gauges carefully.|玻璃很脆，所以壓力錶要小心包裝。|sticky;viscous
 The old hose was so [brittle] that it cracked when we bent it.|那條舊軟管脆到一彎就裂。|sticky;transparent
+The nylon clips were too dry and [brittle], so they snapped during assembly.|尼龍卡扣太乾、太脆，所以組裝時就斷了。|elastic;sticky
+PS is stiff but [brittle], so a cup made of it cracks when you squeeze it.|PS 又硬又脆，所以用它做的杯子一捏就裂。|flexible;soluble
+Resin that stays too long in the hot barrel gives [brittle] parts that break easily.|在熱料管裡停留太久的塑膠，做出來的零件很脆、容易斷。|tough;transparent
 
 @porous|adj.|多孔的|3
 Cast iron is slightly [porous], so oil can soak into it.|鑄鐵有一點多孔，油會滲進去。|transparent;sticky
@@ -379,7 +394,7 @@ Keep the resin and hardener in a [proportion] of 2 to 1.|樹脂和硬化劑的�
 Only a small [proportion] of the parts showed corrosion.|只有一小部分零件出現腐蝕。|density;humidity
 If you change the [proportion], the glue may not cure.|比例一改，膠可能就不會固化。|density;humidity
 
-@additive|n.|添加劑|2|hyd
+@additive|n.|添加劑|2|hyd,plastic
 The oil contains an [additive] that prevents rust.|這種油含有一種防鏽添加劑。|residue;beaker
 Too much [additive] can make the plastic brittle.|添加劑加太多會讓塑膠變脆。|sediment;beaker
 This fuel [additive] keeps the injectors clean and improves engine performance.|這種燃油添加劑能讓噴油嘴保持乾淨，並提升引擎效能。|residue;humidity
@@ -389,14 +404,20 @@ Check that the [additives] in the oil are approved by the pump maker.|確認油�
 An anti-wear [additive] in the hydraulic oil protects the pump at high pressure.|液壓油裡的抗磨添加劑能在高壓下保護泵浦。|sludge;moisture
 When the [additives] are used up, the oil starts to foam and must be changed.|添加劑耗盡時，油會開始起泡，就必須更換。|vapor;beaker
 Do not pour your own [additive] into the tank, because it may damage the seals.|不要自行在油箱裡加添加劑，因為可能會損壞油封。|odor;humidity
+An [additive] in the plastic protects it from sunlight.|塑膠裡的一種添加劑，能保護它不受陽光傷害。|sediment;pollution
+Mix 1% of this [additive] into the resin to help the parts slide out of the mold.|在樹脂中混入 1% 這種添加劑，幫助零件滑出模具。|wastewater;rust
+Which [additive] should we use to reduce static on the plastic trays?|我們該用哪種添加劑來減少塑膠托盤上的靜電？|pollution;thermometer
 
-@residue|n.|殘留物|2
+@residue|n.|殘留物|2|plastic
 Wipe off any oil [residue] before you apply the label.|貼標籤前，先把殘留的油擦乾淨。|additive;ingredient
 The cleaner leaves no [residue] on the surface.|這款清潔劑不會在表面留下殘留物。|additive;ingredient
 A white [residue] remained after the water dried.|水乾了之後留下一層白色殘留物。|additive;ingredient
 Soap [residue] can stop the paint from sticking.|肥皂殘留會讓油漆附著不上去。|catalyst;formula
 Carbon [residue] built up inside the nozzle and blocked the flow.|噴嘴內積了碳渣，把流道堵住了。|additive;formula
 Rinse the parts well so no acid [residue] is left.|工件要沖乾淨，不要留下酸的殘留。|additive;formula
+Burnt [residue] on the screw breaks off and causes black dots in the parts.|螺桿上燒焦的殘留物剝落後，會在零件上造成黑點。|vapor;oxygen
+Gas from the plastic leaves a sticky [residue] on the mold surface.|塑膠產生的氣體會在模面留下黏黏的殘留物。|beaker;temperature
+Clean the vents every week, because [residue] slowly fills them.|排氣槽每週要清潔，因為殘留物會慢慢把它堵住。|purity;oxygen
 
 @sediment|n.|沉澱物；沉積物|3
 There is a layer of [sediment] at the bottom of the oil tank.|油箱底部有一層沉積物。|vapor;steam
@@ -630,13 +651,16 @@ Too much [catalyst] makes the resin cure too fast.|催化劑加太多，樹脂�
 Platinum is used as a [catalyst] in many chemical plants.|鉑在許多化工廠被當作催化劑使用。|solvent;residue
 The [catalyst] must be stored in a cool, dark place.|催化劑必須存放在陰涼避光的地方。|sediment;oxide
 
-@decompose|v.|分解|3
+@decompose|v.|分解|3|plastic
 This plastic [decomposes] when it is heated above 300°C.|這種塑膠加熱到 300°C 以上會分解。|condense;dilute
 The oil [decomposes] at high temperatures and forms sludge.|油在高溫下會分解並形成油泥。|condense;dilute
 Some chemicals [decompose] in sunlight, so keep them in dark bottles.|有些化學品照到陽光會分解，所以要裝在深色瓶子裡。|condense;stir
 Paper and wood [decompose] slowly in the ground.|紙和木頭在土裡會慢慢分解。|condense;stir
 When it [decomposes], the material gives off toxic gas.|這種材料分解時會放出有毒氣體。|condense;stir
 Hydrogen peroxide slowly [decomposes] into water and oxygen in the bottle.|過氧化氫在瓶子裡會慢慢分解成水和氧氣。|condense;stir
+PVC [decomposes] in an overheated barrel and gives off acid gas.|PVC 在過熱的料管裡會分解，放出酸性氣體。|solidify;freeze
+If the plastic smells sharp and turns brown, it has begun to [decompose].|如果塑膠發出刺鼻味又變成咖啡色，就是開始分解了。|condense;freeze
+Keep the melt below 220 degrees, because POM [decomposes] above that and releases gas.|熔膠要保持在 220 度以下，因為 POM 超過這個溫度就會分解並放出氣體。|freeze;condense
 
 @inert|adj.|惰性的（不易起化學反應）|3
 Nitrogen is an [inert] gas, so it does not help things burn.|氮是惰性氣體，不會助燃。|flammable;toxic
@@ -701,6 +725,9 @@ Rubber from trees is a natural [polymer], while nylon is man-made.|樹上採的�
 This seal is made of a special [polymer] that resists oil.|這個油封是用耐油的特殊高分子材料做的。|oxide;electrolyte
 Many [polymers] become brittle in cold weather and crack easily.|許多高分子材料在寒冷天氣下會變脆，容易裂開。|electrolyte;oxide
 The new [polymer] bearing does not need grease.|新的高分子軸承不需要上潤滑脂。|oxide;electrolyte
+Each [polymer] is a long chain made of thousands of small molecules joined together.|每種聚合物都是由好幾千個小分子連成的長鏈。|pigment;solvent
+Heat and moisture can break the long chains of a [polymer] and make the part weak.|熱和水分會打斷聚合物的長鏈，使零件變弱。|metal;oxide
+Glass fiber is mixed into the [polymer] before it is made into pellets.|玻璃纖維先混進聚合物裡，再做成塑膠粒。|gasket;furnace
 
 @rubber|n.|橡膠|1|plastic
 After ten years, the [rubber] seal became hard and cracked.|過了十年，橡膠油封變硬裂開了。|wax;fiber
@@ -709,6 +736,9 @@ Always wear [rubber] gloves when you handle acid or alkaline cleaners.|處理酸
 Natural [rubber] does not resist oil well, so we use NBR for oil seals.|天然橡膠不太耐油，所以油封用的是 NBR。|ceramic;carbon
 The [rubber] hose is soft and flexible, so it is easy to install.|橡膠軟管又軟又有彈性，所以很好安裝。|ceramic;carbon
 Sunlight makes [rubber] dry and cracked over time.|陽光會讓橡膠久了變乾裂開。|ceramic;carbon
+The phone case has a soft [rubber] edge molded over a hard plastic frame.|這個手機殼在硬塑膠框外，包覆了一圈柔軟的橡膠邊。|steel;glass
+Unlike plastic, [rubber] springs back to its shape after you stretch it to twice its length.|橡膠和塑膠不同，拉到兩倍長之後還會彈回原狀。|cement;copper
+Small pieces of [rubber] are mixed into brittle plastic so that it can take a hit.|把小顆粒的橡膠混進脆的塑膠裡，讓它能承受撞擊。|glass;ceramic
 
 @silicone|n.|矽膠；矽利康；矽油|2|plastic
 [Silicone] stays flexible from minus 50 to plus 200 degrees.|矽膠在零下 50 度到 200 度之間都能保持柔軟。|ceramic;carbon
@@ -717,6 +747,9 @@ Seal the gap with [silicone] to keep the water out.|用矽利康把縫隙封起�
 The oven door has a [silicone] gasket that can take high heat.|烤箱門有一圈耐高溫的矽膠墊片。|nitrogen;sulfur
 Food machines use [silicone] seals because they are safe.|食品機械使用矽膠密封件，因為很安全。|sulfur;nitrogen
 [Silicone] spray helps the rubber parts slide easily.|矽油噴劑能讓橡膠件滑動順暢。|sulfur;nitrogen
+Soft [silicone] parts can be pulled off the core by hand, even with deep undercuts.|柔軟的矽膠件即使有很深的倒勾，也能用手從模仁上拉下來。|steel;ceramic
+Baby bottle nipples are molded from [silicone], because it is soft and can be boiled.|奶嘴是用矽膠成型的，因為它柔軟又可以煮沸消毒。|brass;wax
+Liquid [silicone] is pumped into a hot mold, where it cures in about 30 seconds.|液態矽膠被打進熱模具，大約 30 秒就固化。|aluminum;paper
 
 @glue|n./v.|膠水；黏貼|1
 Put a little [glue] on both surfaces and press them together.|兩面都塗一點膠，再把它們壓在一起。|wax;foam

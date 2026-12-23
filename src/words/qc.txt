@@ -421,7 +421,7 @@ The [yield] dropped sharply when the humidity was high.|濕度高的時候，良
 We improved the [yield] by adjusting the welding parameters.|我們調整焊接參數，提高了良率。|torque;backlash
 Our target is a [yield] of 98% on the new line.|新產線的目標良率是 98%。|backlash;torque
 
-@scrap|v./n.|報廢；廢料|2|mfg
+@scrap|v./n.|報廢；廢料|2|mfg,plastic
 These parts cannot be repaired, so we have to [scrap] them.|這些零件沒辦法修，只能報廢。|rework;inspect
 We put the [scrap] in the metal bin behind the factory.|我們把廢料放到工廠後面的金屬回收桶。|rework;sampling
 The whole lot was [scrapped] because of the wrong material.|整批因為用錯材料而報廢。|inspect;calibrate
@@ -430,6 +430,9 @@ Is it cheaper to rework these parts or to [scrap] them?|這些零件重工比較
 The engineer must sign before any part is [scrapped].|任何零件報廢之前，都必須經過工程師簽核。|calibrate;dent
 The [scrap] rate on this line is less than 1%.|這條線的報廢率不到 1%。|backlash;inertia
 We sell our steel [scrap] to a recycling company every month.|我們每個月把廢鐵賣給回收公司。|backlash;inertia
+Runners and bad parts are plastic [scrap], but we can grind and use them again.|流道料和不良品是塑膠廢料，但我們可以粉碎後再使用。|checklist;procedure
+We [scrap] the first twenty shots until the color and weight are stable.|在顏色和重量穩定之前，我們會把前二十模報廢。|certify;borrow
+Thermoset [scrap] cannot be melted again, so we pay someone to take it away.|熱固性塑膠的廢料不能再熔化，所以我們付錢請人載走。|audit;specification
 
 @rework|v./n.|重工；返工|2|mfg
 The holes are too small, so we will [rework] them with a reamer.|孔太小，所以我們會用鉸刀重工。|scrap;inspect
@@ -499,7 +502,7 @@ The new cutting tool leaves fewer [burrs] on the edges.|新刀具在邊緣留下
 Drilling always leaves a [burr] on the exit side of the hole.|鑽孔一定會在孔的出口側留下毛邊。|kanban;feeder
 [Burrs] on the threads can make the nut hard to turn.|螺紋上的毛邊會讓螺帽很難轉動。|kanban;feeder
 
-@scratch|n./v.|刮痕；刮傷|1|ship,hyd
+@scratch|n./v.|刮痕；刮傷|1|ship,hyd,plastic
 There is a deep [scratch] on the sealing surface.|密封面上有一道很深的刮痕。|burr;porosity
 Be careful not to [scratch] the chrome rod.|小心不要刮傷鍍鉻活塞桿。|rust;sort
 Light [scratches] on the cover are a cosmetic defect.|蓋板上的輕微刮痕屬於外觀缺陷。|porosity;rework
@@ -509,6 +512,9 @@ Use soft gloves so that you don't [scratch] the polished surface.|戴軟手套�
 A deep [scratch] on the rod cuts the seal each time the cylinder moves.|活塞桿上的深刮痕，在油壓缸每次動作時都會割傷油封。|sample;checklist
 Even a small [scratch] inside the cylinder tube causes internal leakage.|缸筒內壁即使有一道小刮痕，也會造成內洩。|label;audit
 Protect the rod with a cover so that metal chips do not [scratch] it.|用護套保護活塞桿，才不會被鐵屑刮傷。|inspect;approve
+The parts [scratch] each other when they fall into the box, so use a soft conveyor.|零件掉進箱子時會互相刮傷，所以要用軟質輸送帶。|inspect;certify
+Vertical [scratches] on the wall show that the draft angle is too small.|壁面的垂直刮痕表示拔模角太小。|audit;sample
+Never clean the mold with a steel tool, because it will [scratch] the polished cavity.|絕對不要用鋼製工具清潔模具，因為會刮傷拋光的模穴。|calibrate;approve
 
 @dent|n./v.|凹痕；壓傷|2|ship
 The box was dropped, and now the cover has a [dent].|箱子摔過，現在蓋板上有一個凹痕。|burr;porosity
@@ -534,13 +540,16 @@ The parts [rusted] because they were left outside in the rain.|零件放在外�
 Light [rust] can be removed with fine sandpaper.|輕微的鏽可以用細砂紙去除。|porosity;dent
 Sea shipping can cause [rust] if the parts are not packed well.|零件沒包好的話，海運可能讓它們生鏽。|porosity;dent
 
-@discoloration|n.|變色|3
+@discoloration|n.|變色|3|plastic
 [Discoloration] near the weld shows that the area was overheated.|焊道附近的變色，表示那裡過熱了。|porosity;burr
 The anodized parts showed [discoloration] after the salt spray test.|陽極處理的零件在鹽霧測試後出現變色。|burr;dent
 Blue [discoloration] on the bearing means it ran too hot.|軸承上出現藍色的變色，表示它運轉時溫度過高。|burr;dent
 Slight [discoloration] is acceptable on the inside surfaces.|內側表面輕微變色可以接受。|burr;dent
 The paint shows [discoloration] after a few months in the sun.|烤漆曬了幾個月太陽後出現變色。|burr;porosity
 Heat treatment caused [discoloration], but the hardness is correct.|熱處理造成變色，不過硬度是對的。|burr;dent
+Yellow [discoloration] on the white parts means the melt was too hot.|白色零件發黃變色，表示熔膠溫度太高。|sampling;calibration
+We saw brown [discoloration] near the gate after the machine had stopped for an hour.|機台停了一小時後，我們看到澆口附近有咖啡色的變色。|audit;undersize
+UV light causes [discoloration] in plastic, so the old white cover now looks yellow.|紫外線會使塑膠變色，所以那個舊的白色蓋子現在看起來是黃的。|traceability;sampling
 
 @flaw|n.|瑕疵；缺陷|2
 The inspector found a small [flaw] in the paint.|檢驗員在烤漆上發現一個小瑕疵。|lot;AQL

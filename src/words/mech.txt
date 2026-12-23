@@ -242,13 +242,16 @@ The cover [plate] protects the gears from dust.|蓋板保護齒輪不受灰塵�
 A thin [plate] will bend under this load, so use a thicker one.|薄板在這個負載下會彎，所以要用厚一點的。|gear;bearing
 The name [plate] shows the model and the serial number.|銘牌上有型號和序號。|knob;shaft
 
-@housing|n.|殼體；外殼；座|2
+@housing|n.|殼體；外殼；座|2|plastic
 The bearing [housing] is bolted to the frame.|軸承座鎖在機架上。|key;washer
 The gearbox [housing] is made of cast iron.|齒輪箱殼體是鑄鐵製的。|belt;washer
 Water got into the motor because the [housing] was cracked.|殼體裂了，所以水跑進馬達。|spring;shaft
 The pump [housing] gets hot after a long run.|泵浦殼體長時間運轉後會變熱。|shim;washer
 Seal the [housing] so that dust cannot get in.|把殼體密封好，讓灰塵進不去。|gear;shaft
 The sensor has a stainless steel [housing] for wet areas.|這個感測器有不鏽鋼外殼，適合潮濕環境。|spring;shaft
+The drill [housing] is molded in two halves and joined with six screws.|電鑽外殼分成兩半成型，再用六支螺絲接合。|friction;torque
+ABS is often used for the [housing] of a printer, because it is strong and easy to color.|印表機的外殼常用 ABS，因為它堅固又容易染色。|inertia;grease
+The ribs inside the plastic [housing] keep the battery in place.|塑膠外殼裡的肋能把電池固定住。|vibration;ratio
 
 @cover#1|n./v.|蓋；護蓋；覆蓋|1
 Remove the top [cover] to reach the belt.|拆下上蓋才碰得到皮帶。|spring;shaft
@@ -494,7 +497,7 @@ Weld [nuts] are welded onto thin sheet metal parts.|焊接螺帽是焊在薄鈑�
 An M12 [nut] needs a 19 mm wrench.|M12 螺帽要用 19 mm 的扳手。|washer;gasket
 Put a washer between the [nut] and the plate.|在螺帽和板子之間放一個墊圈。|spring;key
 
-@screw|n./v.|螺絲；鎖（螺絲、蓋子）|1
+@screw#1|n./v.|螺絲；鎖（螺絲、蓋子）|1
 Use four M4 [screws] to fix the cover.|用四支 M4 螺絲固定護蓋。|washer;belt
 This small [screw] needs a Phillips screwdriver, not a flat one.|這支小螺絲要用十字起子，不是一字的。|washer;nut
 The [screw] is stripped, so the screwdriver just slips.|螺絲滑牙了，起子一直打滑。|washer;nut
@@ -1054,13 +1057,16 @@ The pump ran without oil and [seized] within five minutes.|泵浦在無油狀態
 Dirt in the narrow gap can make the spool [seize] in the valve body.|狹窄間隙裡的髒東西可能讓閥芯在閥體內卡死。|drain;rotate
 The motor cannot turn because the hydraulic pump has [seized].|液壓泵浦咬死了，所以馬達轉不動。|tighten;evaporate
 
-@crack|n./v.|裂痕；裂縫；破裂|2|qc
+@crack|n./v.|裂痕；裂縫；破裂|2|qc,plastic
 There is a small [crack] in the weld.|焊道上有一條小裂痕。|ratio;inertia
 The plastic housing [cracked] when it was dropped.|塑膠外殼摔到地上就裂了。|rotate;align
 Check the casting carefully for [cracks] before you start machining.|開始加工前，仔細檢查鑄件有沒有裂痕。|ratio;torque
 Over-tightening a plastic fitting can easily [crack] its body.|塑膠接頭鎖太緊很容易讓本體裂開。|align;lubricate
 The [crack] grew a little more after each load cycle.|每次負載循環後，裂縫就再擴大一些。|inertia;ratio
 A [crack] in the frame must be repaired before use.|機架上的裂縫必須修好才能使用。|inertia;ratio
+The boss [cracked] when we tightened the screw into the cold plastic.|我們把螺絲鎖進冰冷的塑膠時，螺絲柱裂開了。|lubricate;rotate
+Small [cracks] appeared on the clear cover after it was cleaned with alcohol.|透明蓋用酒精清潔後，出現了細小的裂紋。|torque;spring
+A [crack] in the mold lets cooling water leak into the cavity.|模具上的裂縫讓冷卻水漏進模穴。|gear;ratio
 
 @fracture#1|n./v.|斷裂；斷口|3
 The [fracture] surface shows that the shaft failed from fatigue.|從斷面可以看出軸是疲勞破壞。|efficiency;pitch
@@ -1132,7 +1138,7 @@ One failed [component] can stop the whole production system.|一個元件故障�
 Check that all [components] are listed in the BOM.|確認所有元件都有列在 BOM 裡。|friction;ratio
 The kit includes all the [components] you need.|這套套件包含你需要的所有元件。|inertia;ratio
 
-@prototype|n.|原型；樣機|2|mfg,expo
+@prototype|n.|原型；樣機|2|mfg,expo,plastic
 We will build a [prototype] before mass production.|量產之前，我們會先做一台樣機。|inertia;efficiency
 The first [prototype] showed several design problems we had not expected.|第一台原型機暴露出好幾個我們沒預料到的設計問題。|hardness;efficiency
 The [prototype] parts were made with a 3D printer.|原型件是用 3D 列印做的。|resonance;efficiency
@@ -1142,6 +1148,9 @@ We changed the bracket design after the [prototype] test.|樣機測試之後，�
 The machine at our booth is only a [prototype]; we will start selling it next year.|我們攤位上的機器只是原型機，明年才會開始販售。|slogan;banquet
 Visitors tested the [prototype] and told us what they would change.|參觀者試用了原型機，並告訴我們他們會改哪些地方。|banquet;audience
 Please don't take photos of the [prototype], because the design is not final.|設計還沒定案，請不要拍原型機的照片。|refreshments;seminar
+We milled a [prototype] from solid plastic, because the mold was not ready.|因為模具還沒好，我們用實心塑膠銑出一個原型。|lever;grease
+The 3D printed [prototype] looks right, but it is weaker than a molded part.|3D 列印的原型外觀沒問題，但強度比成型件差。|tension;fatigue
+Check the snap-fit on the [prototype] before we spend money on the mold.|花錢開模之前，先在原型上確認卡扣。|friction;grease
 
 @layout|n.|配置；布置；版面|2|mfg,expo
 The machine [layout] must leave space for maintenance.|機台配置必須保留維修空間。|inertia;fatigue
@@ -1170,13 +1179,16 @@ A small [radius] at the corner causes high stress.|轉角的圓角太小會造�
 The bend [radius] of this sheet must be at least 3 mm.|這片鈑金的折彎半徑至少要 3 mm。|pitch;torque
 The robot can reach any point within a [radius] of 1.5 meters.|機器人可以到達 1.5 公尺半徑範圍內的任何一點。|hardness;pitch
 
-@thickness|n.|厚度|1|drawing
+@thickness|n.|厚度|1|drawing,plastic
 The plate [thickness] is 12 mm, so use longer bolts.|板厚是 12 mm，所以要用長一點的螺栓。|torque;ratio
 Measure the [thickness] of the paint with a gauge.|用儀器量測漆膜厚度。|diameter;torque
 Increase the wall [thickness] to make the tube stronger.|加大管壁厚度，讓管子更堅固。|diameter;ratio
 The [thickness] of the sheet metal is 1.5 mm.|鈑金的厚度是 1.5 mm。|diameter;torque
 Check the brake pad [thickness] and replace the pads below 3 mm.|檢查煞車來令片厚度，低於 3 mm 就要更換。|diameter;torque
 The [thickness] of the shim is marked on its surface.|墊片厚度標在它的表面上。|torque;backlash
+If the wall [thickness] is not even, the part will bend as it cools.|如果壁厚不均勻，零件冷卻時就會彎曲。|torque;friction
+A [thickness] of 2 to 3 mm is normal for ABS covers.|ABS 蓋子的厚度通常是 2 到 3 mm。|speed;pressure
+The cooling time depends mostly on the [thickness] of the part.|冷卻時間主要取決於零件的厚度。|backlash;torque
 
 @groove|n.|溝槽；凹槽|2|drawing,hyd
 The O-ring sits in a [groove] on the piston.|O 型環裝在活塞上的溝槽裡。|flange;hub
@@ -1272,13 +1284,16 @@ The bright yellow color shows that this fitting is made of [brass].|這個接頭
 Use [brass] screws near the magnet because they are not magnetic.|在磁鐵附近要用黃銅螺絲，因為它不導磁。|steel;cast iron
 [Brass] slowly turns brown when it is exposed to air.|黃銅接觸空氣後會慢慢變成褐色。|aluminum;stainless steel
 
-@hardness|n.|硬度|2|qc
+@hardness|n.|硬度|2|qc,plastic
 The [hardness] of the shaft surface is HRC 58.|軸表面硬度是 HRC 58。|strength;stiffness
 Heat treatment increases the [hardness] of the gear teeth.|熱處理會提高齒面的硬度。|inertia;efficiency
 Use a [hardness] tester to check the part after heat treatment.|熱處理後用硬度計檢查零件。|ratio;efficiency
 Higher surface [hardness] usually gives the part better wear resistance.|表面硬度越高，零件通常越耐磨。|backlash;efficiency
 The [hardness] of rubber is usually measured in Shore A.|橡膠的硬度通常以 Shore A 表示。|pitch;inertia
 The [hardness] is too high, so the part cracked during machining.|硬度太高，所以零件在加工時裂了。|inertia;efficiency
+Mold steel for glass-filled nylon needs a [hardness] of at least HRC 50.|用於加玻纖尼龍的模具鋼，硬度至少要 HRC 50。|length;torque
+Soft plastic grips have a [hardness] of about 60 Shore A.|軟塑膠握把的硬度大約是 60 Shore A。|speed;diameter
+The mold wore out early, because the steel [hardness] was too low.|模具太早磨損，因為鋼材的硬度太低。|noise;friction
 
 @sheet metal|n.|鈑金|2
 The cover is made of 1.2 mm [sheet metal].|護蓋是用 1.2 mm 鈑金做的。|cast iron;grease

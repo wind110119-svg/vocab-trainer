@@ -200,13 +200,16 @@ Check the oil level [gauge] on the tank.|檢查油箱上的油位計。|port;pis
 This [gauge] is not accurate; please calibrate it.|這個錶不準，請校正。|hose;fluid
 The [gauge] still shows 50 bar, so there is pressure left in the line.|錶上仍顯示 50 bar，表示管路裡還有壓力。|reservoir;breather
 
-@viscosity|n.|黏度|3|chem
+@viscosity|n.|黏度|3|chem,plastic
 Oil [viscosity] decreases when the temperature rises.|溫度上升時油的黏度會下降。|contamination;leakage
 We use ISO VG 46, a medium-[viscosity] oil.|我們用 ISO VG 46，一種中黏度的油。|leakage;stroke
 Oil with high [viscosity] is too thick in winter.|高黏度的油在冬天太稠。|contamination;pressure
 The wrong oil [viscosity] can damage the pump.|油的黏度不對可能損壞泵浦。|stroke;leakage
 [Viscosity] is a measure of how thick a fluid is.|黏度是衡量流體濃稠程度的指標。|pressure;filtration
 In cold weather, use oil with a lower [viscosity] so that the pump can start easily.|天冷時要用黏度較低的油，泵浦才容易啟動。|thrust;leakage
+Hot plastic has a lower [viscosity], so it fills thin walls more easily.|高溫塑膠的黏度較低，所以比較容易充填薄壁。|filtration;clearance
+The melt is as thick as honey because its [viscosity] is high.|熔膠像蜂蜜一樣濃稠，因為它的黏度高。|velocity;thrust
+Faster injection lowers the [viscosity] of the melt, so it flows more like water.|射出越快，熔膠黏度越低，流動起來就越像水。|filtration;stroke
 
 @contamination|n.|污染（油品）|3|chem
 Most hydraulic failures are caused by oil [contamination].|大多數液壓故障是油污染造成的。|viscosity;filtration
@@ -580,7 +583,7 @@ The dump truck's cylinder turns on two [trunnions], one on each side.|砂石車�
 Side load bent the [trunnion], and the cylinder could no longer swing freely.|側向負載把耳軸壓彎了，油壓缸無法再自由擺動。|fluid;suction
 Lubricate both [trunnions] so the cylinder can swing without noise.|兩個耳軸都要潤滑，油壓缸擺動時才不會有噪音。|sight glass;silencer
 
-@barrel|n.|缸筒|2
+@barrel#1|n.|缸筒|2
 The piston slides inside the [barrel] of the cylinder.|活塞在油壓缸的缸筒內滑動。|wiper;tie rod
 The [barrel] is a steel tube with a very smooth inner surface.|缸筒是一根內壁非常光滑的鋼管。|piston;bladder
 A deep scratch inside the [barrel] lets oil pass the piston.|缸筒內壁有深刮痕，油就會從活塞旁邊漏過去。|breather;wiper
@@ -751,13 +754,16 @@ Choose a [bladder] made of a rubber that suits the oil.|選擇橡膠材質適合
 No gas comes out of the valve, so the [bladder] must have a hole in it.|氣閥沒有氣體出來，所以氣囊一定破洞了。|viscosity;spool
 
 # 參數
-@back pressure|n.|背壓|2
+@back pressure|n.|背壓|2|plastic
 A long return line creates [back pressure] on the outlet side.|太長的回油管會在出口側產生背壓。|filtration;stroke
 High [back pressure] in the return line works against the piston and slows it down.|回油管的背壓太高，會抵抗活塞、讓它變慢。|displacement;consumption
 The [back pressure] in the return line should stay below 5 bar.|回油管裡的背壓應該保持在 5 bar 以下。|stroke;bore
 A little [back pressure] makes the downward movement smoother.|一點點背壓可以讓下降動作更平順。|contamination;leakage
 A blocked return filter causes [back pressure] behind it, and the shaft seal may fail.|回油濾網堵塞會造成背壓，軸封可能因此損壞。|clearance;stroke
 We removed two elbows from the return line, and the [back pressure] fell to 2 bar.|我們拿掉回油管上的兩個彎頭，背壓就降到 2 bar。|bore;viscosity
+[Back pressure] pushes against the screw as it moves back, so the melt mixes better.|螺桿後退時，背壓會頂住它，讓熔膠混合得更好。|suction;vacuum
+Raise the [back pressure] a little if the color is not mixed well.|如果顏色混合不均，就把背壓稍微調高。|flow rate;stroke
+Too much [back pressure] breaks the glass fibers while the screw is turning.|背壓太大會在螺桿轉動時把玻璃纖維打斷。|consumption;suction
 
 @working pressure|n.|工作壓力；使用壓力|1
 The normal [working pressure] of this machine is 160 bar.|這台機器的正常工作壓力是 160 bar。|flow rate;stroke
@@ -864,21 +870,27 @@ Let the oil rest for an hour, and the [foam] will disappear.|讓油靜置一小�
 Good hydraulic oil has an additive that keeps it from [foaming].|好的液壓油含有防止起泡的添加劑。|retract;lubricate
 Because it is full of air, [foam] cannot carry pressure like normal oil.|因為充滿空氣，泡沫無法像正常的油那樣傳遞壓力。|debris;nitrogen
 
-@bubble#2|n.|氣泡|2
+@bubble#2|n.|氣泡|2|plastic
 Small air [bubbles] in the oil make the cylinder move unevenly.|油裡的小氣泡會讓油壓缸動作不順。|orifice;pressure
 Soapy water forms [bubbles] where the air is leaking.|漏氣的地方，肥皂水會冒出氣泡。|sludge;debris
 Wait until no more [bubbles] come out of the bleed screw, then close it.|等排氣螺絲不再冒出氣泡，再把它鎖緊。|orifice;thread
 We put the valve under water at 6 bar and saw no [bubbles], so it is airtight.|我們把閥放進水中加壓到 6 bar，沒看到氣泡，所以它是氣密的。|debris;setting
 The [bubbles] rise to the surface when the oil stands in the tank.|油在油箱裡靜置時，氣泡會浮到表面。|sediment;setting
 Vapor [bubbles] collapse near the pump blades and damage the metal.|蒸氣氣泡在泵浦葉片附近破裂，損壞金屬。|seal;orifice
+Water in the resin turns to steam and leaves tiny [bubbles] in the clear part.|原料裡的水變成蒸氣，在透明件裡留下小氣泡。|thread;valve
+There is a [bubble] inside the thick lens, so light does not pass straight through.|厚鏡片裡有一個氣泡，所以光線無法直直穿過。|hose;gauge
+Dry the pellets well and raise the back pressure to get rid of the [bubbles].|把塑膠粒烘乾並提高背壓，就能消除氣泡。|piston;port
 
-@degrade|v.|劣化；變質|3
+@degrade|v.|劣化；變質|3|plastic
 Hydraulic oil [degrades] quickly when it runs above 80°C.|液壓油在 80°C 以上運轉時會很快劣化。|retract;freeze
 Water and heat [degrade] the oil and shorten its life.|水和高溫會讓油劣化，縮短使用壽命。|refill;improve
 The rubber seals [degraded] after years of contact with the wrong oil.|橡膠油封長年接觸不適合的油，已經劣化了。|synchronize;improve
 Oil that has [degraded] turns dark and smells burnt.|劣化的油顏色會變深，還有焦味。|freeze;extend
 Sunlight slowly [degrades] the plastic tubing, so it becomes hard and cracks.|陽光會讓塑膠管慢慢劣化，變硬而且龜裂。|lubricate;tighten
 Test the oil every six months to see whether it has started to [degrade].|每六個月化驗一次油，看看是否開始劣化。|retract;buckle
+The resin [degrades] if it stays in the hot barrel during a long break.|如果在長時間休息時留在熱料管裡，塑膠就會劣化。|retract;pressurize
+Each time plastic is melted again, it [degrades] a little and loses strength.|塑膠每重新熔化一次，就會劣化一點、強度下降。|extend;synchronize
+UV light [degrades] the garden chair, and its surface turns white and powdery.|紫外線讓庭園椅劣化，表面變白、起粉。|lubricate;refill
 
 @micron|n.|微米|2
 This filter stops particles larger than 10 [microns].|這個濾網能攔住大於 10 微米的顆粒。|liter;volt
@@ -1066,13 +1078,16 @@ The [drain] is at the lowest point of the tank.|排放口在油箱的最低點�
 Let the oil [drain] completely, then clean the bottom of the tank.|讓油完全排光，再清理油箱底部。|refill;freeze
 The filter bowl [drains] automatically when it is full of water.|濾杯積滿水時會自動排水。|seize;extend
 
-@vent|v./n.|排氣；通氣；通氣孔|2
+@vent|v./n.|排氣；通氣；通氣孔|2|plastic
 [Vent] the air from the cylinder before you remove the hose.|拆軟管之前，先把氣缸裡的空氣排掉。|tighten;lubricate
 A small [vent] in the cover lets the air out of the tank.|蓋子上的小通氣孔讓桶內的空氣排出。|spool;leakage
 The valve [vents] the air line when the emergency stop is pressed.|按下緊急停止時，這個閥會把空氣管路的氣排掉。|lubricate;extend
 If the [vent] is blocked, air cannot escape and the tank will not fill.|如果通氣孔堵住，空氣排不出去，桶子就裝不滿。|spool;setting
 The gas must be [vented] outdoors, not into the workshop.|這種氣體必須排到室外，不能排進廠房。|pressurize;tighten
 Spring-side air escapes through a [vent] hole in a single-acting cylinder.|單動缸彈簧側的空氣會從通氣孔排出去。|thread;foam
+The [vent] is only 0.02 mm deep, so air can leave the mold but plastic cannot.|排氣槽只有 0.02 mm 深，所以空氣能離開模具，塑膠卻跑不出去。|piston;reservoir
+Cut a [vent] at the last place to fill, or the trapped air will burn the part.|在最後充填的位置開一道排氣槽，不然困住的空氣會燒焦零件。|spool;hose
+The mold is not [vented] well, so gas stays inside and the corner does not fill.|模具排氣不良，所以氣體留在裡面，角落填不滿。|refill;retract
 
 @refill|v./n.|補充；重新加滿|1
 [Refill] the tank with new oil after you clean it.|油箱清理完後，重新加滿新油。|drain;clog

@@ -663,13 +663,16 @@ The [countersink] is too deep, so the screw sits below the surface.|錐形沉頭
 On the drawing, the [countersink] symbol looks like a V.|在圖面上，錐形沉頭孔的符號看起來像 V。|counterbore;fillet
 Use a [countersink] so the screw head is flush with the cover.|用錐形沉頭孔，讓螺絲頭和蓋板齊平。|fillet;arc
 
-@fillet|n.|圓角（內角）|2
+@fillet|n.|圓角（內角）|2|plastic
 Add a 5 mm [fillet] to the inside corner to reduce stress.|在內角加 5 mm 的圓角，降低應力。|offset;knurl
 Sharp inside corners crack easily, so use a [fillet].|內側尖角容易裂，所以要做圓角。|offset;knurl
 The [fillet] radius is not shown on the drawing.|圖面上沒標圓角半徑。|offset;knurl
 A [fillet] weld joins two plates at a right angle.|角焊（填角焊）把兩塊板以直角接合。|offset;knurl
 All [fillets] on this casting are R2 unless otherwise specified.|除非另有規定，這個鑄件上的所有圓角皆為 R2。|knurl;offset
 The end mill leaves a small [fillet] in the corner of the pocket.|端銑刀會在凹槽轉角留下小圓角。|knurl;offset
+Plastic flows more smoothly around a [fillet] than around a sharp corner.|塑膠流過圓角比流過尖角更順暢。|revision;legend
+The clip broke at its base because there was no [fillet] in the corner.|卡扣從根部斷裂，因為轉角處沒有圓角。|hatching;symbol
+Add a 0.5 mm [fillet] where the rib meets the wall to spread the stress.|在肋和壁面的交接處加 0.5 mm 圓角，以分散應力。|label;hidden line
 
 @edge|n.|邊；邊緣|1
 Break all sharp [edges] to protect the operator's hands.|所有銳邊都要倒鈍，保護操作員的手。|arc;hole
@@ -687,13 +690,16 @@ Clamp the part on its flat bottom [surface].|用零件平整的底面來夾持�
 Rust appeared on the [surface] after one week in storage.|在倉庫放了一週，表面就生鏽了。|angle;offset
 The bearing [surface] of the shaft must be hardened.|軸的軸承配合面必須淬硬。|angle;offset
 
-@rib|n.|肋；加強肋|2
+@rib|n.|肋；加強肋|2|plastic
 Add a [rib] to make the bracket stiffer.|加一條肋讓支架更硬。|knurl;taper
 The [ribs] on the casting stop it from bending.|鑄件上的肋可以防止它彎曲。|knurl;taper
 A thin [rib] is not hatched in a section view.|剖視圖中薄肋不畫剖面線。|knurl;taper
 The plastic housing has [ribs] inside to support the circuit board.|塑膠殼內有肋用來支撐電路板。|knurl;taper
 Weld two triangular [ribs] between the plate and the base.|在板子和底座之間焊兩片三角肋。|knurl;taper
 The [rib] should be thinner than the wall to avoid sink marks.|肋要比壁厚薄，才能避免縮痕。|knurl;taper
+A [rib] adds stiffness to the plastic panel without making the whole wall thicker.|肋可以增加塑膠面板的剛性，又不必加厚整個壁面。|scale;balloon
+The [rib] is 60% as thick as the wall, so no sink mark shows on the outside.|肋的厚度是壁厚的 60%，所以外側看不到縮水痕。|title block;arc
+A deep [rib] is hard to fill and may stick in the mold, so add some draft.|深肋不容易充填，也可能黏在模具裡，所以要加一點拔模角。|centerline;sheet
 
 @taper|n./v.|錐度；漸縮|2
 The shaft end has a 1:10 [taper] for the hub.|軸端做了 1:10 的錐度來裝輪轂。|knurl;rib
@@ -711,13 +717,16 @@ A straight [knurl] can also be used to make a press fit tighter.|直紋滾花也
 The operator's gloves slip because the [knurl] is too fine.|滾花太細，操作員戴手套會滑。|taper;rib
 We [knurled] the end of the pin before pressing it into the plastic part.|我們先在銷的末端滾花，再把它壓進塑膠件。|mirror;zoom
 
-@undercut|n.|退刀槽；倒勾（成型）|3
+@undercut|n.|退刀槽；倒勾（成型）|3|plastic
 Add an [undercut] at the end of the thread so the nut can screw all the way.|在螺紋末端加退刀槽，讓螺帽可以鎖到底。|offset;outline
 The grinding wheel needs an [undercut] at the shoulder.|研磨砂輪在軸肩處需要退刀槽。|offset;outline
 The [undercut] at the shoulder lets the bearing sit flat against it.|軸肩的退刀槽讓軸承可以平貼上去。|offset;outline
 In molding, an [undercut] prevents the part from coming out of the mold.|在成型中，倒勾會讓零件無法脫模。|outline;offset
 The [undercut] is too deep and weakens the shaft.|退刀槽太深，削弱了軸的強度。|outline;offset
 A detail view at 5:1 shows the [undercut] dimensions.|一張 5:1 的局部放大圖標出退刀槽的尺寸。|tolerance zone;drafter
+The hook on the side is an [undercut], so the mold needs a slide to release it.|側面的勾子是倒勾，所以模具需要滑塊才能脫模。|annotation;template
+If we remove this [undercut], the part can come straight out and the mold will be cheaper.|如果拿掉這個倒勾，零件就能直接脫出，模具也會比較便宜。|title block;tolerance
+A soft plastic part can be pulled over a small [undercut] without damage.|軟塑膠件可以強行脫過小倒勾而不受損。|revision;front view
 
 @pocket|n.|凹槽；凹穴|2
 Mill a 5 mm deep [pocket] to make the plate lighter.|銑一個 5 mm 深的凹槽，讓板子變輕。|rib;fillet
@@ -852,13 +861,16 @@ Tell visitors about the three main [features], not every small detail.|跟參觀
 The new [feature] that visitors liked most was the automatic mold change.|參觀者最喜歡的新功能是自動換模。|leaflet;accent
 A sign next to the machine lists its [features] in three languages.|機器旁邊的牌子用三種語言列出它的特色。|audience;gesture
 
-@extrude|v.|擠出（CAD）；擠製|2
+@extrude|v.|擠出（CAD）；擠製|2|plastic
 [Extrude] the sketch 20 mm to create the plate.|把草圖擠出 20 mm，做出板子。|revolve;deburr
 The aluminum profile is [extruded] and then cut to length.|鋁型材先擠製成形，再裁切成所需長度。|revolve;mirror
 Use an [extrude] cut to make the pocket in the plate.|用擠出切除在板子上做出凹槽。|zoom;deburr
 [Extrude] in both directions so the part is symmetric.|往兩個方向擠出，讓零件對稱。|zoom;deburr
 Select the closed profile before you [extrude] it.|擠出之前，要先選取封閉的輪廓。|zoom;deburr
 The rib was [extruded] from a single line in the sketch.|這條肋是用草圖上的一條線擠出來的。|zoom;deburr
+We [extrude] the PVC through a die to make window frames.|我們把 PVC 擠過模頭來製造窗框。|zoom;mirror
+The plastic is [extruded] into long strings, cooled in water, and cut into pellets.|塑膠被擠成長條，在水中冷卻後切成塑膠粒。|revise;sketch
+A machine [extrudes] a hot tube, and then the mold closes around it.|機器擠出一條熱管，接著模具在它周圍合上。|obsolete;specify
 
 @revolve|v.|旋轉成形（CAD）；旋轉|3
 [Revolve] the profile 360° around the axis to make the shaft.|把輪廓繞軸旋轉 360°，做出軸。|extrude;deburr
