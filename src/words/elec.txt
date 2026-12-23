@@ -59,7 +59,7 @@ The [power] switch is on the back of the machine.|電源開關在機器後面。
 Unplug the [power] cord when the tester is not in use.|測試機不用時，把電源線拔掉。|polarity;frequency
 A UPS keeps the server running if the main [power] fails.|主電源故障時，UPS 能讓伺服器繼續運作。|polarity;frequency
 
-@circuit|n.|電路；迴路|1
+@circuit|n.|電路；迴路|1|hyd
 The lights and the machines should be on different [circuits].|照明和機台應該接在不同的迴路上。|pulse;polarity
 There is a break somewhere in the [circuit], so the lamp won't light.|電路某處斷了，所以燈不會亮。|polarity;frequency
 The control [circuit] runs on 24 V, not 220 V.|控制迴路用 24 V，不是 220 V。|polarity;frequency
@@ -68,6 +68,9 @@ Each [circuit] in the panel has its own breaker.|配電盤裡每個迴路都有�
 The current stops flowing when the [circuit] is open.|電路斷開時，電流就停止流動。|polarity;frequency
 Please mark the [circuit] number on every cable.|請在每條電纜上標示迴路編號。|polarity;voltage
 A safety [circuit] stops the machine when the door opens.|門一打開，安全迴路就會讓機器停止。|polarity;frequency
+Oil in this [circuit] flows from the pump through the valve to the cylinder and back to the tank.|這個油壓迴路的油從泵浦經過閥流到油壓缸，再回到油箱。|gripper;reservoir
+Add a check valve to the hydraulic [circuit] so that the load cannot fall.|在油壓迴路裡加一個單向閥，負載才不會掉下來。|viscosity;voltage
+The clamp has its own [circuit], so its pressure stays constant when the main cylinder moves.|夾具有自己的迴路，所以主油壓缸動作時，夾具的壓力仍保持不變。|leakage;stroke
 
 @resistance|n.|電阻|2
 The [resistance] of this heater should be about 32 ohms.|這個加熱器的電阻應該大約是 32 歐姆。|voltage;current
@@ -205,7 +208,7 @@ Medical devices must have a very low [leakage current].|醫療設備的漏電流
 We measured the [leakage current] to the frame during the safety test.|安全測試時，我們量了流到機殼的漏電流。|power factor;power consumption
 Long inverter cables can create [leakage current] that trips the breaker.|過長的變頻器電纜可能產生漏電流，讓斷路器跳脫。|power factor;power consumption
 
-@fluctuate|v.|波動；上下變動|3|buy
+@fluctuate|v.|波動；上下變動|3|buy,hyd
 The voltage [fluctuates] when the welding machines are running.|電焊機在運轉時，電壓會波動。|dissipate;discharge
 The motor speed [fluctuated] between 1,450 and 1,500 rpm.|馬達轉速在 1,450 到 1,500 rpm 之間波動。|dissipate;isolate
 The sensor reading keeps [fluctuating], so check the shield of the cable.|感測器讀值一直跳動，檢查一下電纜的屏蔽。|isolate;dissipate
@@ -214,6 +217,9 @@ Copper prices [fluctuate] a lot, so the cable quote is valid for only one week.|
 The current [fluctuated] wildly before the motor finally burned out.|馬達最後燒掉之前，電流劇烈波動。|dissipate;isolate
 The exchange rate has [fluctuated] between 30 and 33 this year.|今年匯率在 30 到 33 之間波動。|replenish;reconcile
 Lead times [fluctuate] depending on how busy the supplier is.|交期會依供應商忙碌程度而變動。|replenish;reconcile
+The pressure [fluctuates] between 90 and 110 bar because air is trapped in the oil.|油裡困住了空氣，所以壓力在 90 到 110 bar 之間波動。|retract;drain
+If the air supply [fluctuates], the gripper may lose its hold.|如果供氣壓力不穩，夾爪可能會夾不住。|tighten;extend
+The gauge needle [fluctuated] so much that we could not read the pressure.|壓力錶的指針晃動得太厲害，我們讀不出壓力。|evaporate;leak
 
 @energy|n.|能源；能量|1
 Inverters can save a lot of [energy] on pumps and fans.|變頻器可以讓泵浦和風扇省下很多能源。|polarity;resistance
@@ -239,13 +245,16 @@ The [capacitor] stores energy and releases it very quickly.|電容儲存能量�
 Old electrolytic [capacitors] often cause power supply failures.|老化的電解電容常是電源供應器故障的原因。|plug;switch
 Check the value printed on the [capacitor] before you order a new one.|訂新品之前，先確認電容上印的規格值。|plug;fuse
 
-@coil|n.|線圈|2
+@coil|n.|線圈|2|hyd
 The relay clicks when its [coil] is energized.|繼電器線圈一通電就會發出喀噠聲。|plug;fuse
 The solenoid valve [coil] is hot because the voltage is too high.|電壓太高，所以電磁閥線圈很燙。|plug;outlet
 Measure the resistance of the [coil] to see if it is burned out.|量線圈的電阻，看看是不是燒掉了。|outlet;plug
 We ordered a 24 V DC [coil] for the contactor.|我們幫電磁接觸器訂了 24 V 直流線圈。|plug;outlet
 The motor has three [coils] wound around the stator.|馬達有三組線圈繞在定子上。|plug;outlet
 A [coil] of copper wire becomes a magnet when current flows through it.|銅線繞成的線圈通電後會變成磁鐵。|fuse;plug
+The [coil] pulls the spool of the valve when current flows through it.|電流通過時，線圈會吸動閥芯。|breather;hose
+You can change the [coil] of the solenoid valve without draining the oil.|更換電磁閥的線圈時，不需要把油排掉。|reservoir;pipe
+The valve does not click, so the [coil] may have no power.|閥沒有發出喀噠聲，可能是線圈沒有電。|orifice;piston
 
 @diode|n.|二極體|3
 A [diode] lets current flow in only one direction.|二極體只讓電流往一個方向流。|capacitor;transformer
@@ -484,7 +493,7 @@ Unroll the whole [extension cord] before using it with a heater.|延長線接加
 A 30-meter [extension cord] lets us use the grinder outside.|有一條 30 公尺的延長線，我們就能在外面用砂輪機。|heat sink;terminal block
 The safety officer removed the damaged [extension cord] from the workshop.|安全管理員把破損的延長線從工廠拿走了。|heat sink;circuit board
 
-@plug|n.|插頭|1
+@plug#1|n.|插頭|1
 The [plug] does not fit the outlet in this hotel.|這個插頭插不進這家飯店的插座。|fuse;relay
 The pins on the [plug] are bent, so it will not go in.|插頭的插腳彎了，插不進去。|fuse;relay
 Pull the [plug] out of the socket before you clean the machine.|清潔機器前，先把插頭從插座拔出來。|magnet;buzzer
@@ -508,7 +517,7 @@ If the device freezes, [unplug] it for ten seconds and try again.|如果設備�
 We [unplugged] all the computers before the typhoon arrived.|颱風來之前，我們把所有電腦的插頭都拔了。|energize;trigger
 Do not [unplug] the cable while the data is being transferred.|資料傳輸中不要拔掉線。|energize;trigger
 
-@outlet|n.|插座|1
+@outlet#1|n.|插座|1
 There is no [outlet] near the machine, so we need an extension cord.|機器附近沒有插座，所以我們需要延長線。|fuse;relay
 Each workbench has two 110 V [outlets] and one 220 V outlet.|每張工作台有兩個 110 V 插座和一個 220 V 插座。|fuse;relay
 The [outlet] is loose and sparks when you plug something in.|這個插座鬆了，插東西進去會冒火花。|relay;fuse
@@ -588,13 +597,16 @@ Keep a printed copy of the [wiring diagram] inside the cabinet door.|在電控�
 The [wiring diagram] shows that the sensor goes to terminal 12.|配線圖顯示這顆感測器接到 12 號端子。|power factor;solar panel
 We updated the [wiring diagram] after adding the second pump.|加裝第二台泵浦之後，我們更新了配線圖。|power factor;solar panel
 
-@schematic|n.|電路圖；示意圖|3
+@schematic|n.|電路圖；示意圖|3|hyd
 The [schematic] shows how each part of the circuit is connected.|電路圖顯示電路的每個部分是怎麼連接的。|thermostat;buzzer
 I cannot repair the board without the [schematic].|沒有電路圖，我沒辦法修這片板子。|thermostat;buzzer
 Find the safety relay on the [schematic] and check its inputs.|在電路圖上找到安全繼電器，檢查它的輸入。|thermostat;buzzer
 The engineer drew a quick [schematic] on the whiteboard.|工程師在白板上快速畫了一張電路圖。|buzzer;thermostat
 Page 12 of the [schematic] shows the emergency stop circuit.|電路圖第 12 頁是緊急停止迴路。|buzzer;thermostat
 Our [schematics] are drawn in EPLAN and checked by a second engineer.|我們的電路圖用 EPLAN 繪製，再由另一位工程師檢查。|buzzer;thermostat
+On the hydraulic [schematic], a triangle inside a circle means a pump.|在油壓迴路圖上，圓圈裡有三角形代表泵浦。|reservoir;pressure
+Follow the red line on the [schematic] to see how oil gets from the pump to the cylinder.|沿著迴路圖上的紅線看，就知道油怎麼從泵浦流到油壓缸。|viscosity;accumulator
+The [schematic] shows two relief valves, but the machine has only one.|迴路圖上畫了兩個釋壓閥，但機器上只有一個。|coolant;stroke
 
 @neutral wire|n.|中性線（零線）|2
 The [neutral wire] is usually blue in European cables.|歐洲電纜的中性線通常是藍色的。|light bulb;solar panel
@@ -706,13 +718,16 @@ Set the [overcurrent] protection to 110 percent of the rated current.|把過電�
 Repeated [overcurrent] events can damage the motor windings.|一再發生過電流，可能損壞馬達繞組。|polarity;continuity
 The PLC records the time of every [overcurrent] trip.|PLC 會記錄每次過電流跳脫的時間。|polarity;continuity
 
-@overheat|v.|過熱|2
+@overheat|v.|過熱|2|hyd
 The motor [overheated] because the cooling fan was blocked.|散熱風扇被擋住，所以馬達過熱了。|fluctuate;connect
 If the cabinet [overheats], the inverter will stop automatically.|電控箱一過熱，變頻器就會自動停機。|fluctuate;connect
 Do not run the pump dry, or it will [overheat].|泵浦不要空轉，否則會過熱。|fluctuate;connect
 The cable [overheated] because it was too thin for the load.|電纜對這個負載來說太細，所以過熱了。|fluctuate;connect
 The power supply shuts down when it starts to [overheat].|電源供應器開始過熱時就會自動關機。|fluctuate;connect
 A temperature sensor stops the heater before it [overheats].|溫度感測器會在加熱器過熱前讓它停止。|fluctuate;connect
+The oil [overheats] when the relief valve stays open for a long time.|釋壓閥長時間開著時，油就會過熱。|retract;freeze
+If the cooler is dirty, the hydraulic system will [overheat] in summer.|冷卻器如果髒了，液壓系統夏天就會過熱。|freeze;extend
+The tank is too small, so the oil [overheats] after two hours of work.|油箱太小，所以工作兩小時後油就過熱。|rust;retract
 
 @surge protector|n.|突波保護器|3
 Install a [surge protector] to protect the PLC from lightning.|裝一個突波保護器，保護 PLC 不受雷擊損害。|heat sink;terminal block
@@ -746,21 +761,27 @@ We [isolated] the faulty circuit so the rest of the factory could keep running.|
 Use an [isolating] switch near the motor for safe maintenance.|在馬達附近裝一個隔離開關，保養時比較安全。|overheat;fluctuate
 The fault was hard to [isolate] because it only happened at night.|這個故障只在晚上發生，所以很難找出來。|overheat;fluctuate
 
-@energize|v.|通電；使帶電|2
+@energize|v.|通電；使帶電|2|hyd
 When the coil is [energized], the relay contacts close.|線圈通電時，繼電器接點會閉合。|isolate;dissipate
 Do not [energize] the panel until all the covers are installed.|所有蓋板裝好之前，不要讓配電盤通電。|dissipate;fluctuate
 The PLC output [energizes] the solenoid valve to extend the cylinder.|PLC 輸出讓電磁閥通電，使油壓缸伸出。|dissipate;fluctuate
 The brake is released when the brake coil is [energized].|煞車線圈通電時，煞車就會放開。|dissipate;fluctuate
 We [energized] the new transformer for the first time on Monday.|我們在週一第一次讓新變壓器送電。|dissipate;fluctuate
 Check that the circuit is not [energized] before you touch the wires.|碰電線之前，確認迴路沒有帶電。|dissipate;fluctuate
+[Energize] coil A to extend the cylinder and coil B to retract it.|讓線圈 A 通電，油壓缸就伸出；讓線圈 B 通電，它就縮回。|drain;lubricate
+The valve stays open only while its solenoid is [energized].|只有在電磁線圈通電時，閥才會保持打開。|contaminate;clog
+If you [energize] both coils at the same time, one of them may burn out.|如果同時讓兩個線圈通電，其中一個可能會燒掉。|refill;filter
 
-@de-energize|v.|斷電；使不帶電|3|safety
+@de-energize|v.|斷電；使不帶電|3|safety,hyd
 [De-energize] the circuit before you work on it.|在迴路上作業之前，先把它斷電。|fluctuate;dissipate
 The valve returns to the center when the coil is [de-energized].|線圈斷電時，閥會回到中位。|fluctuate;dissipate
 The safety relay [de-energizes] the motor when the door opens.|門一打開，安全繼電器就會讓馬達斷電。|fluctuate;dissipate
 All equipment must be [de-energized] and tested before maintenance.|所有設備在保養前都必須斷電並驗電。|fluctuate;dissipate
 If the power fails, the magnet is [de-energized] and drops the load.|如果停電，電磁鐵就會失電，讓吊物掉下來。|fluctuate;dissipate
 The brake engages automatically when the motor is [de-energized].|馬達斷電時，煞車會自動作動。|fluctuate;dissipate
+When you [de-energize] the solenoid valve, the spring pushes the spool back.|電磁閥斷電時，彈簧會把閥芯推回去。|lubricate;refill
+The clamp stays closed even when the coil is [de-energized], so the part cannot fall during a power cut.|就算線圈斷電，夾具仍保持夾緊，所以停電時零件不會掉下來。|clog;evaporate
+This coil gets hot, so [de-energize] it when the cylinder is not moving.|這個線圈會發熱，所以油壓缸不動作時要讓它斷電。|pressurize;refill
 
 @burn out|v.|燒毀；燒壞|2|phv
 The motor will [burn out] if it runs with one phase missing.|馬達缺相運轉的話會燒掉。|plug in;unplug
@@ -881,13 +902,16 @@ This incremental [encoder] gives 1,000 pulses per revolution.|這顆增量型編
 Mount the [encoder] on the end of the roller to measure the length of the material.|把編碼器裝在滾輪末端來量測材料長度。|thermostat;buzzer
 Dirt inside the [encoder] caused the servo alarm.|編碼器內部的髒汙引起了伺服警報。|thermostat;buzzer
 
-@limit switch|n.|極限開關；限位開關|2
+@limit switch|n.|極限開關；限位開關|2|hyd
 The [limit switch] stops the table at the end of its travel.|極限開關讓工作台在行程終點停下來。|power strip;solar panel
 Adjust the [limit switch] so the cylinder stops 5 mm before the end.|調整限位開關，讓油壓缸在終點前 5 mm 停住。|power strip;solar panel
 The lever of the [limit switch] was bent by the moving part.|限位開關的擺桿被移動的零件撞彎了。|power strip;solar panel
 A broken [limit switch] let the crane hit the end stop.|限位開關壞了，讓吊車撞上止擋。|power strip;solar panel
 The door is closed, but the [limit switch] still shows it as open.|門已經關了，但限位開關還是顯示開著。|power strip;solar panel
 We use a [limit switch] at each end of the slide for safety.|為了安全，我們在滑軌兩端各裝一個極限開關。|power strip;solar panel
+When the rod is fully out, it touches the [limit switch] and the valve closes.|活塞桿完全伸出時會碰到極限開關，閥就關閉。|breather;thermostat
+Oil got inside the [limit switch], so the PLC never knew the cylinder had arrived.|油跑進極限開關裡，所以 PLC 一直不知道油壓缸已經到位。|accumulator;reservoir
+The press ram goes back up as soon as it hits the lower [limit switch].|壓床滑塊一碰到下方的極限開關，就立刻往上回升。|strainer;relief valve
 
 @proximity sensor|n.|近接感測器；近接開關|2
 The [proximity sensor] detects metal parts without touching them.|近接感測器不用接觸就能偵測金屬零件。|power strip;cooling fan
@@ -1212,13 +1236,16 @@ An overload damaged the [load cell], so the readings are wrong.|超載損壞了�
 The [load cell] signal is very small, so it needs an amplifier.|荷重元的訊號很小，所以需要放大器。|light bulb;power strip
 Do not stand on the [load cell] or hit it with a hammer.|不要站在荷重元上，也不要用鐵鎚敲它。|light bulb;power strip
 
-@pressure switch|n.|壓力開關|2
+@pressure switch|n.|壓力開關|2|hyd
 The [pressure switch] stops the compressor at 8 bar.|壓力開關在 8 bar 時讓空壓機停止。|power strip;solar panel
 If the oil pressure is too low, the [pressure switch] gives an alarm.|油壓太低時，壓力開關會發出警報。|power strip;solar panel
 Adjust the [pressure switch] with the screw on top.|用頂端的螺絲調整壓力開關。|power strip;solar panel
 The pump keeps running because the [pressure switch] is stuck.|壓力開關卡住了，所以泵浦一直運轉。|power strip;solar panel
 We use a [pressure switch] to confirm that the clamp is closed.|我們用壓力開關確認夾具已經夾緊。|power strip;solar panel
 The [pressure switch] has a normally open and a normally closed contact.|這個壓力開關有一組常開接點和一組常閉接點。|power strip;solar panel
+When the oil reaches 150 bar, the [pressure switch] sends a signal and the pump stops.|油壓達到 150 bar 時，壓力開關會送出訊號，泵浦就停止。|check valve;breather
+Set the [pressure switch] to 6 bar so the machine stops if the air supply fails.|把壓力開關設定在 6 bar，供氣中斷時機器就會停下來。|suction cup;extension cord
+The clogged filter raised the pressure, and the [pressure switch] turned on a warning light.|濾網堵塞使壓力上升，壓力開關就點亮了警示燈。|strainer;end cap
 
 @float switch|n.|浮球開關；液位開關|3
 The [float switch] turns on the pump when the water level rises.|水位上升時，浮球開關會啟動泵浦。|heat sink;cable gland

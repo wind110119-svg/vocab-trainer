@@ -258,13 +258,16 @@ The [cover] is held by four quarter-turn fasteners.|護蓋用四個快拆扣件�
 A clear [cover] lets the operator see the moving parts.|透明護蓋讓操作員能看到運動件。|spring;shaft
 The gear [cover] has an opening for checking the oil.|齒輪護蓋上有一個檢查油的開口。|spring;washer
 
-@flange|n.|法蘭；凸緣|2
+@flange|n.|法蘭；凸緣|2|hyd
 The two pipes are joined with bolted [flanges].|兩支管子用螺栓法蘭接合。|belt;bushing
 The motor [flange] fits directly onto the gearbox.|馬達法蘭直接裝在齒輪箱上。|spring;bushing
 Line up the bolt holes of the two [flanges] before you insert the bolts.|插入螺栓前，先對齊兩片法蘭的螺栓孔。|spring;bearing
 The [flange] has six bolt holes on a 120 mm circle.|法蘭在 120 mm 圓周上有六個螺栓孔。|caster;bushing
 A [flange] on the bushing stops it from sliding through the hole.|襯套上的凸緣能防止它從孔中滑出。|chain;keyway
 Tighten the [flange] bolts evenly in a cross pattern.|以對角順序均勻鎖緊法蘭螺栓。|spring;bearing
+The large hose is fixed to the pump by a [flange] with four bolts.|大口徑軟管是用四支螺栓的法蘭固定在泵浦上。|piston;reservoir
+An O-ring sits in the face of the [flange] to stop oil from leaking.|法蘭面上裝有 O 型環，防止漏油。|belt;chain
+Bolt the front [flange] of the cylinder to the machine frame.|把油壓缸的前法蘭用螺栓鎖在機架上。|pressure;chain
 
 @beam|n.|樑|2
 The crane runs along a steel [beam] under the roof.|吊車沿著屋頂下的鋼樑移動。|hinge;washer
@@ -412,13 +415,16 @@ The [knob] has a scale from 0 to 10.|旋鈕上有 0 到 10 的刻度。|hinge;wa
 The plastic [knob] broke off its shaft, so we need a new one.|塑膠旋鈕從軸上斷掉了，所以要換一個新的。|hinge;gasket
 A clamping [knob] lets you lock the arm without tools.|夾緊旋鈕讓你不用工具就能鎖住擺臂。|washer;gasket
 
-@clamp|n./v.|夾鉗；夾具；夾緊|2
+@clamp|n./v.|夾鉗；夾具；夾緊|2|hyd
 Use a [clamp] to hold the part while the glue dries.|膠還沒乾之前，用夾鉗把零件夾住。|hinge;bearing
 The hose [clamp] is loose, so water is leaking.|管束鬆了，所以在漏水。|hinge;bearing
 [Clamp] the workpiece firmly before you start drilling.|開始鑽孔前，先把工件夾緊。|lubricate;rotate
 A toggle [clamp] holds the part with one quick movement.|肘夾一個動作就能把工件夾住。|hinge;bearing
 The pneumatic [clamp] opens when the cycle ends.|一個循環結束時，氣動夾具就會打開。|bearing;gasket
 Too much [clamping] force can bend the thin part.|夾持力太大會把薄零件壓彎。|lubricate;align
+The hydraulic [clamp] holds the workpiece with a force of 20 kN.|油壓夾具以 20 kN 的力夾住工件。|reservoir;strainer
+If the oil pressure drops, the [clamp] may let go of the part.|如果油壓下降，夾具可能會鬆開零件。|breather;pulley
+Two air cylinders [clamp] the pipe while it is being cut.|切割管子時，兩支氣缸會把它夾緊。|lubricate;drain
 
 @spring|n.|彈簧|1
 The [spring] pushes the valve back when the power is off.|斷電時，彈簧會把閥推回原位。|gasket;washer
@@ -530,13 +536,16 @@ The gear moved because the [retaining ring] was missing.|少了扣環，所以�
 An internal [retaining ring] fits into a groove in the bore.|孔用扣環卡在內孔的溝槽中。|washer;flange
 A [retaining ring] is cheaper than a nut and takes less space.|扣環比螺帽便宜，也比較不佔空間。|washer;gasket
 
-@thread#1|n.|螺紋；牙|2
+@thread#1|n.|螺紋；牙|2|hyd
 The bolt has a fine [thread] with a 1.0 mm pitch.|這支螺栓是螺距 1.0 mm 的細牙。|groove;flange
 The [thread] in the hole is damaged, so the screw will not go in.|孔裡的螺紋壞了，所以螺絲鎖不進去。|flange;keyway
 Apply grease to the [threads] before you tighten the bolt.|鎖螺栓前在螺紋上塗潤滑脂。|flange;keyway
 Pipe fittings use a tapered [thread] to seal.|管接頭用錐形螺紋來密封。|flange;keyway
 Cut a [thread] on the end of the shaft for the lock nut.|在軸端車出螺紋，用來鎖防鬆螺帽。|flange;hinge
 Is this an M8 coarse [thread] or a fine one?|這是 M8 粗牙還是細牙？|flange;keyway
+The fitting will not screw in because the port has a different [thread].|接頭鎖不進去，因為油口的螺紋規格不同。|viscosity;pressure
+Wrap tape around the [thread] of the air fitting to stop the leak.|在空氣接頭的螺紋上纏止洩帶來防止漏氣。|pressure;piston
+Do not let bits of tape get past the last [thread] and into the valve.|不要讓止洩帶碎屑越過最後一牙，跑進閥裡。|gauge;pump
 
 @thread#2|n.|（郵件、討論的）串；討論串|2|mail
 Please reply in the same email [thread] so we can follow the history.|請在同一個郵件串裡回覆，方便我們追蹤來龍去脈。|invoice;catalog
@@ -593,13 +602,16 @@ The [Allen key] is rounded, so it slips in the screw head.|六角扳手磨圓了
 A T-handle [Allen key] lets you turn the screw faster.|T 型握把的六角扳手能讓你更快轉動螺絲。|clamp;caster
 Insert the [Allen key] fully into the hex socket before turning.|轉動之前，把六角扳手完全插進六角孔。|wrench;clamp
 
-@gasket|n.|墊片；襯墊|2
+@gasket|n.|墊片；襯墊|2|hyd
 Replace the [gasket] every time you open the cover.|每次打開蓋子都要換新的墊片。|handle;hinge
 The oil leak comes from a damaged [gasket].|漏油是因為墊片損壞。|spacer;knob
 A rubber [gasket] seals the door of the cabinet.|橡膠墊片讓機櫃門保持密封。|spacer;bolt
 Put a [gasket] between the two flanges before you bolt them.|兩片法蘭鎖上之前，中間先放一片墊片。|hinge;chain
 The [gasket] between the pump and the tank must be resistant to hot oil.|泵浦和油箱之間的墊片必須耐熱油。|hinge;lever
 Cut the [gasket] from a 2 mm sheet of rubber.|用 2 mm 橡膠板裁出墊片。|spring;key
+Put a new [gasket] under the tank cover so that oil does not leak out.|油箱蓋底下要放新的墊片，油才不會漏出來。|gauge;piston
+The [gasket] between the valve and the manifold was torn, and oil ran down the side.|閥和油路板之間的墊片破了，油沿著側面流下來。|viscosity;knob
+Scrape off the old paper [gasket] before you close the pump housing.|裝回泵浦外殼之前，先把舊的紙墊片刮乾淨。|coil;lever
 
 @pitch#1|n.|螺距；節距；間距|3|drawing
 An M10 coarse thread has a [pitch] of 1.5 mm.|M10 粗牙的螺距是 1.5 mm。|diameter;thickness
@@ -617,7 +629,7 @@ Her [pitch] was clear and confident, but the customer still wanted a lower price
 Practice your [pitch] several times before the trade show.|展覽前把你的推銷說詞多練習幾次。|quote;deposit
 The customer liked our [pitch] and asked for a demo.|客戶喜歡我們的提案，要求安排展示。|deposit;deadline
 
-@force|n.|力|1
+@force|n.|力|1|hyd
 The cylinder pushes with a [force] of 5 kN.|油壓缸以 5 kN 的力推動。|torque;stiffness
 More [force] is needed to press the bearing into the housing.|要把軸承壓入殼體，需要更大的力。|torque;stiffness
 The clamping [force] must be high enough to hold the part during cutting.|夾持力必須夠大，才能在切削時夾住工件。|stiffness;hardness
@@ -626,8 +638,11 @@ Do not use [force] to fit the part; check the size first.|不要硬把零件塞�
 The spring [force] increases as the spring is compressed.|彈簧被壓縮得越多，彈簧力就越大。|inertia;efficiency
 A small [force] on a long lever creates a large torque.|在長槓桿上施加小小的力，就能產生很大的扭力。|efficiency;hardness
 The cutting [force] depends on the depth of cut and the feed rate.|切削力取決於切削深度和進給量。|hardness;inertia
+At 100 bar, an 80 mm cylinder pushes with a [force] of about 50 kN.|在 100 bar 時，80 mm 的油壓缸推出的力大約是 50 kN。|stroke;flow rate
+The pulling [force] is smaller because the rod takes up part of the piston area.|因為活塞桿占去部分活塞面積，所以拉力比較小。|leakage;diameter
+Raise the oil pressure if the press needs more [force] to bend the plate.|如果壓床需要更大的力才能折彎鋼板，就提高油壓。|clearance;viscosity
 
-@load#1|n./v.|負載；負荷；裝載|1|ship
+@load#1|n./v.|負載；負荷；裝載|1|ship,hyd
 The bearing can carry a [load] of 10 kN.|這顆軸承能承受 10 kN 的負載。|torque;ratio
 The motor gets hot when the [load] is too heavy.|負載太重時馬達會發熱。|pitch;ratio
 [Load] the parts onto the pallet carefully and wrap them.|小心把零件裝上棧板，再包好。|lubricate;align
@@ -638,6 +653,9 @@ The motor runs at 80% of its full [load] most of the time.|馬達大部分時間
 Spread the [load] over four casters instead of two.|把負載分散到四個腳輪上，而不是兩個。|ratio;pitch
 It took two hours to [load] the machine onto the truck.|把機器裝上卡車花了兩小時。|arrive;sail
 The truck was [loaded] with six tons of steel plates.|卡車載了六噸的鋼板。|arrive;declare
+The check valve holds the [load] when the hose breaks.|軟管破裂時，單向閥能撐住負載。|viscosity;stroke
+With no [load], the cylinder moves at only 10 bar.|沒有負載時，油壓缸只要 10 bar 就會動。|fluid;port
+The pressure rises when the [load] on the lifting cylinder gets heavier.|舉升油壓缸上的負載變重時，壓力就會上升。|seal;clearance
 
 @torque|n.|扭力；扭矩|2
 The motor produces a [torque] of 20 N·m.|馬達產生 20 N·m 的扭力。|force;friction
@@ -723,7 +741,7 @@ A [fatigue] test runs the part through 10 million load cycles.|疲勞測試讓�
 Long shifts cause [fatigue], and tired workers make more mistakes.|長班會造成疲勞，而疲累的作業員更容易出錯。|posture;ventilation
 Take a short break when you feel [fatigue] during night work.|夜班工作感到疲勞時，要稍微休息一下。|posture;ventilation
 
-@friction|n.|摩擦；摩擦力|2
+@friction|n.|摩擦；摩擦力|2|hyd
 Grease reduces [friction] between the moving parts of the slide.|潤滑脂減少滑台運動件之間的摩擦。|torque;stiffness
 [Friction] turns some of the energy into heat and noise.|摩擦會把部分能量轉成熱和噪音。|torque;stiffness
 A ball bearing has much less [friction] than a bushing.|滾珠軸承的摩擦比襯套小很多。|torque;stiffness
@@ -732,8 +750,11 @@ High [friction] in the guide made the table move unevenly.|導軌的摩擦太大
 The [friction] coefficient between oiled steel surfaces is about 0.15.|上油的鋼表面之間，摩擦係數約 0.15。|stiffness;efficiency
 Too much [friction] in the bearing causes overheating.|軸承摩擦太大會導致過熱。|stiffness;pitch
 Rubber has high [friction], so the parts do not slide on the belt.|橡膠摩擦力大，所以零件不會在皮帶上滑動。|stiffness;backlash
+Seal [friction] makes the cylinder jump when it starts to move slowly.|油封的摩擦力會讓油壓缸在慢速起動時跳動。|diameter;capacity
+Oil gets hot because of the [friction] between the oil and the wall of a long pipe.|油和長管管壁之間的摩擦會讓油溫升高。|diameter;clearance
+Low-[friction] seals let the air cylinder start at only 0.2 bar.|低摩擦的油封讓氣缸只要 0.2 bar 就能起動。|thread;diameter
 
-@wear#1|n./v.|磨耗；磨損|2
+@wear#1|n./v.|磨耗；磨損|2|hyd
 Check the guide rails for [wear] every six months.|每半年檢查一次導軌的磨耗。|inertia;efficiency
 Dirt in the oil speeds up [wear] of the gears.|油中的髒污會加速齒輪磨耗。|hardness;efficiency
 The brake pads [wear] faster when the load is heavy.|負載重時，煞車來令片磨損得較快。|rotate;lubricate
@@ -742,6 +763,9 @@ Normal [wear] is not covered by the warranty.|正常磨耗不在保固範圍內�
 The chain will [wear] quickly if you run it without oil.|鏈條如果沒上油就運轉，會很快磨損。|rotate;align
 Uneven [wear] on the tire shows that the wheel is not aligned.|輪胎磨損不均，表示輪子沒有對正。|efficiency;pitch
 The cheap bronze bushing will [wear] instead of the expensive shaft.|會磨損的是便宜的青銅襯套，而不是昂貴的軸。|lubricate;align
+Dirty oil causes [wear] on the pump gears and the valve spools.|髒油會造成泵浦齒輪和閥芯磨損。|capacity;stroke
+Metal powder in the filter is a sign of [wear] inside the pump.|濾網裡有金屬粉末，是泵浦內部磨損的徵兆。|suction;capacity
+A side load on the rod makes the seal [wear] on one side.|活塞桿承受側向負載時，油封會單邊磨損。|drain;rotate
 
 @wear#2|v.|穿戴；穿著|1|safety
 [Wear] safety glasses when you use the grinder.|使用砂輪機時要戴安全眼鏡。|mount;tighten
@@ -751,13 +775,16 @@ Do not [wear] loose clothing near rotating machines.|靠近旋轉機械時不要
 He always [wears] a suit when he meets customers.|他跟客戶見面時總是穿西裝。|mount;tighten
 Please [wear] your ID badge at all times in the office.|在辦公室裡請隨時配戴識別證。|mount;tighten
 
-@vibration|n.|振動|2
+@vibration|n.|振動|2|hyd
 The machine has strong [vibration] when the spindle runs at 8,000 rpm.|主軸轉到 8,000 rpm 時，機器振動很大。|pitch;stiffness
 An unbalanced fan causes [vibration] and noise at high speed.|不平衡的風扇在高速時會造成振動和噪音。|efficiency;stiffness
 Rubber mounts reduce the [vibration] that reaches the floor.|橡膠避震腳減少傳到地面的振動。|hardness;efficiency
 Constant [vibration] can loosen bolts and screws over time.|持續振動久了會讓螺栓和螺絲鬆脫。|efficiency;stiffness
 We measured the [vibration] on the bearing housing with a sensor.|我們用感測器量測軸承座上的振動。|stiffness;ratio
 High [vibration] is often the first sign of bearing failure.|振動變大常常是軸承損壞的第一個徵兆。|efficiency;stiffness
+Air in the pump causes strong [vibration] and a loud noise.|泵浦裡有空氣會造成強烈的振動和很大的噪音。|lubrication;hardness
+A flexible hose keeps the pump's [vibration] from reaching the pipes.|軟管可以避免泵浦的振動傳到管路。|diameter;capacity
+The [vibration] was so strong that two pipe fittings came loose.|振動太強，導致兩個管接頭鬆脫。|clearance;hardness
 
 @resonance|n.|共振|3
 At 1,200 rpm the frame shakes badly because of [resonance].|在 1,200 rpm 時，機架因共振而劇烈搖晃。|friction;efficiency
@@ -775,7 +802,7 @@ You can feel the [backlash] as a small free movement when you turn the gear back
 Adjust the center distance of the gears to reduce the [backlash].|調整齒輪中心距來減少背隙。|hardness;inertia
 [Backlash] causes a small error every time the axis changes direction.|每次軸換向時，背隙都會造成小誤差。|efficiency;hardness
 
-@clearance|n.|間隙；淨空|2
+@clearance|n.|間隙；淨空|2|hyd
 Leave 0.5 mm of [clearance] between the gear and the housing.|齒輪和殼體之間留 0.5 mm 的間隙。|torque;hardness
 The [clearance] in the bearing is too large, so the shaft wobbles.|軸承游隙太大，所以軸會晃。|hardness;stiffness
 There is not enough [clearance] for the wrench to turn.|空間不夠，扳手轉不動。|hardness;torque
@@ -784,6 +811,9 @@ Check the [clearance] between the two parts with a feeler gauge.|用厚薄規檢
 The door hits the frame because the [clearance] is too small.|間隙太小，所以門會撞到門框。|hardness;pitch
 The truck needs 4 meters of [clearance] under the bridge.|卡車需要橋下有 4 公尺的淨空高度。|hardness;inertia
 Increase the [clearance] so that the parts do not rub when they get hot.|把間隙加大，零件受熱時才不會互相摩擦。|hardness;torque
+The [clearance] between the spool and the valve body is only 5 microns.|閥芯和閥體之間的間隙只有 5 微米。|viscosity;pressure
+A larger [clearance] around the piston lets more oil leak past it.|活塞周圍的間隙越大，漏過去的油就越多。|friction;torque
+When the pump gears wear, the [clearance] grows and the flow drops.|泵浦齒輪磨損後，間隙會變大，流量也會下降。|hardness;stiffness
 
 @preload|n./v.|預壓；預負荷|3
 The bearings are [preloaded] to remove internal clearance.|軸承經過預壓，以消除內部游隙。|lubricate;rotate
@@ -833,13 +863,16 @@ Reduce the [acceleration] so the parts do not fall off the conveyor.|降低加�
 The sensor measured the [acceleration] of the machine during the earthquake.|感測器量測了地震時機器的加速度。|efficiency;backlash
 Newton's law says force equals mass times [acceleration].|牛頓定律說，力等於質量乘以加速度。|efficiency;friction
 
-@efficiency|n.|效率|2|mfg
+@efficiency|n.|效率|2|mfg,hyd
 The [efficiency] of this pump drops when the oil is too hot.|油溫太高時，這台泵浦的效率會下降。|inertia;backlash
 A worm gear has lower [efficiency] than a spur gear.|蝸桿蝸輪的效率比正齒輪低。|preload;resonance
 The new motor improved the energy [efficiency] by 10%.|新馬達讓能源效率提升了 10%。|pitch;backlash
 Friction losses reduce the [efficiency] of the machine.|摩擦損失會降低機器的效率。|inertia;backlash
 We need to improve production [efficiency] to meet the deadline.|我們需要提高生產效率才能趕上期限。|friction;backlash
 High [efficiency] means less heat and lower power costs.|效率高代表發熱少、電費低。|inertia;backlash
+Internal leakage lowers the [efficiency] of an old hydraulic pump.|內洩會降低老舊液壓泵浦的效率。|vibration;clearance
+Only 70% of the motor's power reaches the cylinder, so the [efficiency] is low.|馬達的動力只有 70% 傳到油壓缸，所以效率偏低。|hardness;diameter
+A piston pump has an [efficiency] of over 90%, while a gear pump has about 80%.|柱塞泵的效率超過 90%，齒輪泵大約是 80%。|displacement;clearance
 
 @ratio|n.|比；比率|2
 The gear [ratio] between the motor and the output is 3 to 1.|馬達到輸出端的齒輪比是 3 比 1。|torque;pitch
@@ -865,13 +898,16 @@ The [rated] speed of this bearing is 6,000 rpm.|這顆軸承的額定轉速是 6
 At [rated] load, the motor current is 4.8 A.|在額定負載下，馬達電流是 4.8 A。|loose;compact
 The hoist is [rated] at 500 kg, so do not lift more than that.|這台吊具的額定負重是 500 kg，所以不要吊超過。|mount;loosen
 
-@overload|n./v.|過載；超載|2|elec
+@overload|n./v.|過載；超載|2|elec,hyd
 The motor stopped suddenly because of an [overload] on the conveyor.|輸送機過載，馬達突然停了下來。|axis;efficiency
 Do not [overload] the cart; the limit is 150 kg.|推車不要超載，上限是 150 kg。|lubricate;align
 The [overload] clutch slips to protect the gearbox.|過載離合器會打滑，以保護齒輪箱。|resonance;efficiency
 An [overload] relay cuts the power when the current is too high.|電流過大時，過載繼電器會切斷電源。|inertia;efficiency
 The old bridge was damaged by [overloaded] trucks carrying steel.|那座舊橋被載鋼材的超載卡車壓壞了。|lubricate;align
 A short [overload] is acceptable, but not for more than one minute.|短時間過載可以接受，但不能超過一分鐘。|resonance;efficiency
+The relief valve opens to protect the system from [overload].|釋壓閥會打開，保護系統不會過載。|lubrication;stroke
+If you [overload] the lifting table, the cylinder cannot raise it.|如果升降台超載，油壓缸就舉不起來。|lubricate;drain
+An [overload] of 30% bent the cylinder rod.|超載 30% 讓油壓缸的活塞桿彎掉了。|viscosity;clearance
 
 @safety factor|n.|安全係數|3
 We use a [safety factor] of 3 for the lifting hook.|吊鉤我們用 3 倍的安全係數。|pitch;efficiency
@@ -921,13 +957,16 @@ The sensor output is [linear] from 0 to 10 mm.|感測器輸出在 0 到 10 mm �
 The [linear] speed of the belt is 30 meters per minute.|皮帶的線速度是每分鐘 30 公尺。|rotary;elastic
 Stress and strain have a [linear] relationship in the elastic range.|在彈性範圍內，應力與應變呈線性關係。|rotary;compact
 
-@rotary|adj.|旋轉的；迴轉的|2
+@rotary|adj.|旋轉的；迴轉的|2|hyd
 A [rotary] table turns the part to the next position.|旋轉台把工件轉到下一個位置。|linear;elastic
 The motor gives [rotary] motion, and the ball screw changes it to linear motion.|馬達提供旋轉運動，滾珠螺桿再把它轉成直線運動。|elastic;compact
 A [rotary] encoder measures the angle of the shaft.|旋轉編碼器量測軸的角度。|linear;durable
 The [rotary] joint lets water flow into the turning drum.|旋轉接頭讓水流進轉動中的滾筒。|linear;compact
 We use a [rotary] actuator to turn the gripper 180 degrees.|我們用旋轉致動器把夾爪轉 180 度。|linear;elastic
 [Rotary] cutting tools must be balanced for high speed.|旋轉刀具必須做好平衡才能高速運轉。|linear;elastic
+A [rotary] actuator uses air pressure to turn the arm 90 degrees.|旋轉致動器利用氣壓把手臂轉 90 度。|linear;airtight
+A hydraulic motor changes oil pressure into [rotary] movement.|液壓馬達把油壓轉換成旋轉運動。|linear;milky
+Use a [rotary] joint so that the hose does not twist when the table turns.|使用旋轉接頭，工作台轉動時軟管才不會扭到。|brittle;linear
 
 @reciprocating|adj.|往復的|3
 A [reciprocating] saw moves its blade back and forth.|往復鋸讓鋸片前後來回移動。|rotary;elastic
@@ -995,13 +1034,16 @@ Too tight a [press fit] can crack the housing.|壓入配合太緊會讓殼體破
 We changed the [press fit] to a slip fit so the part can be removed.|我們把壓入配合改成滑配，讓零件可以拆下來。|backlash;vibration
 The gear is held on the shaft by a [press fit] and a key.|齒輪靠壓入配合和鍵固定在軸上。|backlash;resonance
 
-@seize|v.|咬死；卡死|3
+@seize|v.|咬死；卡死|3|hyd
 The bearing [seized] because it ran without oil.|軸承因為沒油運轉而咬死了。|align;mount
 If the piston [seizes], the engine stops suddenly.|活塞如果咬死，引擎會突然停止。|align;tighten
 Stainless steel bolts can [seize] in stainless nuts.|不鏽鋼螺栓鎖不鏽鋼螺帽時可能會咬死。|align;mount
 Put copper paste on the threads so they do not [seize] at high temperature.|在螺紋上塗銅膏，讓它在高溫下不會咬死。|lubricate;mount
 The shaft [seized] in the bushing after the oil ran out.|油用完後，軸在襯套裡卡死了。|align;mount
 A [seized] bearing can break the motor shaft.|咬死的軸承可能扭斷馬達軸。|align;mount
+The pump ran without oil and [seized] within five minutes.|泵浦在無油狀態下運轉，五分鐘內就咬死了。|leak;evaporate
+Dirt in the narrow gap can make the spool [seize] in the valve body.|狹窄間隙裡的髒東西可能讓閥芯在閥體內卡死。|drain;rotate
+The motor cannot turn because the hydraulic pump has [seized].|液壓泵浦咬死了，所以馬達轉不動。|tighten;evaporate
 
 @crack|n./v.|裂痕；裂縫；破裂|2|qc
 There is a small [crack] in the weld.|焊道上有一條小裂痕。|ratio;inertia
@@ -1121,13 +1163,16 @@ The [thickness] of the sheet metal is 1.5 mm.|鈑金的厚度是 1.5 mm。|diame
 Check the brake pad [thickness] and replace the pads below 3 mm.|檢查煞車來令片厚度，低於 3 mm 就要更換。|diameter;torque
 The [thickness] of the shim is marked on its surface.|墊片厚度標在它的表面上。|torque;backlash
 
-@groove|n.|溝槽；凹槽|2|drawing
+@groove|n.|溝槽；凹槽|2|drawing,hyd
 The O-ring sits in a [groove] on the piston.|O 型環裝在活塞上的溝槽裡。|flange;hub
 Cut a [groove] near the shaft end for the retaining ring.|在軸端附近車一條溝槽來裝扣環。|flange;washer
 The V-belt runs in the [groove] of the pulley.|V 型皮帶在皮帶輪的溝槽裡運轉。|flange;hub
 Dirt collects in the [groove], so clean it often.|溝槽裡會積灰塵，所以要常清理。|preload;resonance
 The oil [groove] carries oil to the bushing surface.|油溝把油帶到襯套表面。|flange;hub
 The [groove] is 2 mm wide and 1 mm deep.|溝槽寬 2 mm、深 1 mm。|flange;hub
+Clean the seal [groove] before you put in the new O-ring.|裝入新的 O 型環之前，先清潔油封溝槽。|hose;bolt
+The [groove] is 0.5 mm too deep, so the seal does not touch the cylinder wall.|溝槽深了 0.5 mm，所以油封碰不到缸壁。|pressure;pulley
+The sharp edge of the [groove] cut the seal during assembly.|組裝時，溝槽的銳邊割傷了油封。|fluid;pressure
 
 @slot|n.|長槽孔；槽；插槽|2|drawing
 The bracket has [slots] so you can adjust its position.|支架上有長槽孔，所以可以調整位置。|flange;hub

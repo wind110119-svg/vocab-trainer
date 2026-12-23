@@ -1,217 +1,1147 @@
 # 液壓與氣壓
 @hydraulic|adj.|液壓的；油壓的|1
-This press uses a [hydraulic] system to produce 200 tons of force.|這台壓床用液壓系統產生 200 噸的力。|pneumatic;regulator
-Check the [hydraulic] oil level every morning.|每天早上檢查液壓油油位。|pneumatic;viscosity
-[Hydraulic] systems can produce very large forces.|液壓系統能產生非常大的力。|pneumatic;bleed
-The [hydraulic] fluid must be kept clean.|液壓油必須保持乾淨。|pneumatic;compressor
-A [hydraulic] cylinder lifts the 5-ton table.|一支液壓缸舉升 5 噸重的工作台。|viscosity;manifold
+This press uses a [hydraulic] system to produce 200 tons of force.|這台壓床用液壓系統產生 200 噸的力。|pneumatic;airtight
+Check the [hydraulic] oil level every morning.|每天早上檢查液壓油油位。|pneumatic;jerky
+[Hydraulic] systems use oil under high pressure to produce very large forces.|液壓系統利用高壓油產生非常大的力。|pneumatic;disposable
+The [hydraulic] fluid must be kept clean.|液壓油必須保持乾淨。|airtight;single-acting
+A [hydraulic] cylinder lifts the 5-ton table.|一支液壓缸舉升 5 噸重的工作台。|residual;milky
+The excavator's arm is moved by [hydraulic] cylinders, so an oil leak can stop the work.|挖土機的手臂靠油壓缸帶動，所以一漏油就可能停工。|pneumatic;disposable
+Air is easy to compress, but [hydraulic] oil is not, so the cylinder holds its position better.|空氣容易被壓縮，液壓油則不會，所以油壓缸更能保持位置。|pneumatic;magnetic
 
 @pneumatic|adj.|氣壓的；氣動的|1
-[Pneumatic] systems use compressed air.|氣壓系統使用壓縮空氣。|hydraulic;viscosity
-The robot has a [pneumatic] gripper powered by air.|機器人有一個靠空氣驅動的氣動夾爪。|hydraulic;manifold
-[Pneumatic] tools are light and easy to use.|氣動工具輕巧好用。|hydraulic;viscosity
-The air leak in the [pneumatic] line makes a hissing sound.|氣壓管路漏氣會發出嘶嘶聲。|hydraulic;viscosity
-A [pneumatic] cylinder moves fast but is not very precise.|氣壓缸動作快但不太精準。|hydraulic;accumulator
+[Pneumatic] systems use compressed air.|氣壓系統使用壓縮空氣。|hydraulic;magnetic
+The robot has a [pneumatic] gripper powered by air.|機器人有一個靠空氣驅動的氣動夾爪。|hydraulic;milky
+[Pneumatic] tools only need an air hose, so they are light and easy to use.|氣動工具只需要接一條空氣管，所以輕巧好用。|hydraulic;digital
+The air leak in the [pneumatic] line makes a hissing sound.|氣壓管路漏氣會發出嘶嘶聲。|hydraulic;airtight
+A [pneumatic] cylinder moves fast, but the air inside it compresses, so it is hard to stop precisely.|氣壓缸動作快，但裡面的空氣會被壓縮，所以很難精準停住。|hydraulic;brittle
+We use [pneumatic] cylinders on the food line because leaking oil could spoil the products.|食品產線我們用氣壓缸，因為漏油可能會污染產品。|hydraulic;viscous
 
 @cylinder|n.|油壓缸；氣缸；缸|1
-The [cylinder] pushes the mold closed.|油壓缸推動模具合模。|valve;filter
-Oil is leaking from the [cylinder] rod.|油從油壓缸的活塞桿漏出來。|filter;gauge
-We need a [cylinder] with a 100 mm bore.|我們需要缸徑 100 mm 的油壓缸。|valve;gauge
-The [cylinder] moves too slowly when the oil is cold.|油冷時油壓缸動作太慢。|gauge;filter
-Replace the seals inside the [cylinder].|更換油壓缸內部的油封。|gauge;filter
+The [cylinder] pushes the mold closed.|油壓缸推動模具合模。|filter;sight glass
+Oil is leaking from the [cylinder] rod.|油從油壓缸的活塞桿漏出來。|hose;reservoir
+We need a [cylinder] with a 100 mm bore.|我們需要缸徑 100 mm 的油壓缸。|gauge;air dryer
+The [cylinder] moves too slowly when the oil is cold.|油冷時油壓缸動作太慢。|reservoir;manifold
+Replace the seals inside the [cylinder].|更換油壓缸內部的油封。|hose;viscosity
+When oil enters the rear port, the [cylinder] extends and lifts the platform.|油從後端油口進入時，油壓缸伸出並舉起平台。|accumulator;breather
 
 @piston|n.|活塞|2
-The [piston] moves inside the cylinder.|活塞在缸筒內移動。|hose;gauge
-Oil pressure pushes the [piston] forward.|油壓把活塞往前推。|gauge;reservoir
-The [piston] seal was worn out.|活塞油封磨損了。|reservoir;gauge
-The [piston] is connected to the rod.|活塞與活塞桿相連。|filter;reservoir
-Scratches on the [piston] can cause internal leakage.|活塞上的刮痕可能造成內洩。|filter;reservoir
+The [piston] moves inside the cylinder.|活塞在缸筒內移動。|end cap;elbow
+Oil pressure pushes the [piston] forward.|油壓把活塞往前推。|reservoir;strainer
+The [piston] seal was worn out.|活塞油封磨損了。|gauge;viscosity
+The [piston] is connected to the rod.|活塞與活塞桿相連。|breather;heat exchanger
+Scratches on the [piston] can cause internal leakage.|活塞上的刮痕可能造成內洩。|gauge;silencer
+The [piston] divides the inside of the cylinder into a rod side and a cap side.|活塞把油壓缸內部分成有桿側和無桿側。|wiper;strainer
 
 @valve|n.|閥|1
 Open the [valve] slowly to release the pressure.|慢慢打開閥門來釋放壓力。|gauge;piston
-This [valve] controls the direction of the oil flow.|這個閥控制油的流向。|gauge;reservoir
-A check [valve] allows flow in only one direction.|單向閥只允許流體往一個方向流動。|filter;port
-The [valve] is stuck because the oil is dirty.|油太髒，閥卡住了。|gauge;reservoir
-Close the [valve] before you remove the hose.|拆軟管前先把閥關閉。|gauge;filter
+This [valve] controls the direction of the oil flow.|這個閥控制油的流向。|reservoir;accumulator
+A check [valve] allows flow in only one direction.|單向閥只允許流體往一個方向流動。|gripper;elbow
+The [valve] is stuck because the oil is dirty.|油太髒，閥卡住了。|hose;viscosity
+Close the [valve] before you remove the hose.|拆軟管前先把閥關閉。|strainer;piston
+The operator turned the [valve] by hand to stop the oil flow.|操作員用手轉動閥門，把油流關掉。|manifold;breather
 
 @pump|n.|泵浦；幫浦|1
-The [pump] sends oil from the tank to the system.|泵浦把油從油箱送到系統。|gauge;cylinder
-The [pump] is very noisy; maybe it is sucking air.|泵浦很吵，可能吸到空氣了。|gauge;reservoir
-A gear [pump] is simple and cheap.|齒輪泵構造簡單又便宜。|gauge;filter
-Turn on the [pump] and wait for the pressure to rise.|啟動泵浦，等待壓力上升。|gauge;filter
-The motor drives the [pump] at 1,500 rpm.|馬達以 1,500 rpm 驅動泵浦。|gauge;reservoir
+The [pump] sends oil from the tank to the system.|泵浦把油從油箱送到系統。|gauge;breather
+The [pump] is very noisy; maybe it is sucking air.|泵浦很吵，可能吸到空氣了。|reservoir;elbow
+A gear [pump] is simple and cheap.|齒輪泵構造簡單又便宜。|hose;seal
+Turn on the [pump] and wait for the pressure to rise.|啟動泵浦，等待壓力上升。|port;strainer
+The motor drives the [pump] at 1,500 rpm.|馬達以 1,500 rpm 驅動泵浦。|reservoir;valve
+Never run the [pump] dry, because the oil also lubricates its moving parts.|絕對不要讓泵浦無油空轉，因為油也負責潤滑裡面的運動零件。|hose;sight glass
 
 @pressure|n.|壓力|1
 The system [pressure] is 210 bar.|系統壓力是 210 bar。|viscosity;stroke
-Release the [pressure] before opening the valve.|打開閥之前先釋放壓力。|viscosity;contamination
-High [pressure] can make the hose burst.|高壓可能讓軟管爆裂。|viscosity;stroke
-The [pressure] gauge shows zero.|壓力錶顯示為零。|viscosity;stroke
-Set the relief valve 10% above the working [pressure].|將釋壓閥設定在比工作壓力高 10%。|viscosity;stroke
+Release the [pressure] before opening the valve.|打開閥之前先釋放壓力。|displacement;stroke
+High [pressure] can make the hose burst.|高壓可能讓軟管爆裂。|leakage;micron
+The [pressure] gauge shows zero.|壓力錶顯示為零。|piston;sludge
+Set the relief valve 10% above the working [pressure].|將釋壓閥設定在比工作壓力高 10%。|stroke;fluid
+If the [pressure] is too low, the clamp cannot hold the workpiece.|如果壓力太低，夾具就夾不住工件。|leakage;contamination
 
 @flow rate|n.|流量|1
 The pump has a [flow rate] of 40 liters per minute.|這台泵浦的流量是每分鐘 40 公升。|pressure;viscosity
-A higher [flow rate] makes the cylinder move faster.|流量越大，油壓缸動作越快。|pressure;viscosity
-We reduced the [flow rate] to slow down the press.|我們降低流量來讓壓床變慢。|viscosity;stroke
+A higher [flow rate] makes the cylinder move faster.|流量越大，油壓缸動作越快。|viscosity;leakage
+We reduced the [flow rate] to slow down the press.|我們降低流量來讓壓床變慢。|stroke;contamination
 Measure the [flow rate] in L/min.|用 L/min 量測流量。|pressure;stroke
-A dirty filter reduces the [flow rate].|髒的濾網會降低流量。|stroke;bore
+A dirty filter reduces the [flow rate].|髒的濾網會降低流量。|bore;viscosity
+The cylinder needs a [flow rate] of 60 L/min to reach that speed.|油壓缸需要每分鐘 60 公升的流量才能達到那個速度。|back pressure;bore
 
 @seal#1|n./v.|油封；密封|1
-Replace the [seal] if you see oil leaking.|如果看到漏油，就更換油封。|gauge;port
-The O-ring [seals] the gap between the two parts.|O 型環密封兩個零件之間的間隙。|filter;gauge
-High temperature makes the [seal] hard and brittle.|高溫會讓油封變硬變脆。|gauge;port
-We use Viton [seals] for high-temperature oil.|高溫油我們用 Viton 材質的油封。|gauge;port
-A damaged [seal] causes internal leakage.|損壞的油封會造成內洩。|gauge;port
+Replace the [seal] if you see oil leaking.|如果看到漏油，就更換油封。|silencer;gauge
+The O-ring [seals] the gap between the two parts.|O 型環密封兩個零件之間的間隙。|drain;flush
+High temperature makes the [seal] hard and brittle.|高溫會讓油封變硬變脆。|fluid;manifold
+We use Viton [seals] for high-temperature oil.|高溫油我們用 Viton 材質的油封。|reservoir;pressure
+A damaged [seal] causes internal leakage.|損壞的油封會造成內洩。|sight glass;breather
+Put a little oil on the rubber [seal] before you push it into the groove.|把橡膠油封壓進溝槽前，先塗一點油。|elbow;spool
 
 @leak|n./v.|洩漏；漏（油、氣）|1
-There is an oil [leak] under the machine.|機器底下有漏油。|bleed;stroke
-Air is [leaking] from the fitting.|空氣從接頭漏出來。|seal;stroke
-Check all connections for [leaks].|檢查所有接頭是否有洩漏。|stroke;bore
-A small [leak] can become a big problem.|小洩漏可能變成大問題。|stroke;bore
-The cylinder [leaks] when the pressure is above 150 bar.|壓力超過 150 bar 時油壓缸就會漏油。|seal;bore
+There is an oil [leak] under the machine.|機器底下有漏油。|stroke;thrust
+Air is [leaking] from the fitting.|空氣從接頭漏出來。|seal;retract
+Check all connections for [leaks].|檢查所有接頭是否有洩漏。|thrust;cushioning
+A small [leak] can become a big problem.|小洩漏可能變成大問題。|port;stroke
+The cylinder [leaks] when the pressure is above 150 bar.|壓力超過 150 bar 時油壓缸就會漏油。|refill;flush
+We found the air [leak] by spraying soapy water on the joints.|我們在接頭噴肥皂水，找到了漏氣的地方。|consumption;bore
 
 @hose|n.|軟管|1
-The [hose] burst because the pressure was too high.|壓力太高，軟管爆了。|gauge;filter
-Use a longer [hose] so it doesn't pull on the fitting.|用長一點的軟管，才不會拉扯接頭。|gauge;reservoir
-Don't bend the [hose] too sharply.|軟管不要彎太急。|gauge;port
-The [hose] is rubbing against the frame.|軟管跟機架摩擦。|port;gauge
-Connect the [hose] to the pump outlet.|將軟管接到泵浦出口。|piston;bore
+The [hose] burst because the pressure was too high.|壓力太高，軟管爆了。|suction;fluid
+Use a longer [hose] so it doesn't pull on the fitting.|用長一點的軟管，才不會拉扯接頭。|port;breather
+Don't bend the [hose] too sharply.|軟管不要彎太急。|reservoir;manifold
+The [hose] is rubbing against the frame.|軟管跟機架摩擦。|viscosity;orifice
+Connect the [hose] to the pump outlet.|將軟管接到泵浦出口。|piston;wiper
+The [hose] is flexible, so it can follow the moving arm of the machine.|軟管有彈性，所以能跟著機器的手臂移動。|manifold;end cap
 
 @fitting|n.|接頭；管件|2
-Tighten the [fitting] to stop the leak.|鎖緊接頭來止漏。|gauge;piston
-This [fitting] connects the hose to the valve.|這個接頭把軟管接到閥上。|gauge;piston
-The [fitting] thread is 1/4" BSPP.|這個接頭的螺紋是 1/4" BSPP。|piston;reservoir
-Use a 90-degree [fitting] to save space.|用 90 度接頭節省空間。|piston;gauge
-Don't overtighten the [fitting]; you may crack it.|接頭不要鎖太緊，可能會裂。|piston;reservoir
+Tighten the [fitting] to stop the leak.|鎖緊接頭來止漏。|piston;fluid
+This [fitting] connects the hose to the valve.|這個接頭把軟管接到閥上。|strainer;wiper
+The [fitting] thread is 1/4" BSPP.|這個接頭的螺紋是 1/4" BSPP。|wiper;seal kit
+Use a 90-degree [fitting] to save space.|用 90 度接頭節省空間。|spool;reservoir
+Don't overtighten the [fitting]; you may crack it.|接頭不要鎖太緊，可能會裂。|fluid;bladder
+The hose is fine, but the [fitting] at its end is cracked and needs to be replaced.|軟管沒問題，但末端的接頭裂了，需要更換。|reservoir;piston
 
 @reservoir|n.|油箱；儲槽|2
-The oil [reservoir] holds 200 liters.|油箱容量 200 公升。|filter;port
-Fill the [reservoir] to the upper mark.|把油箱加到上限刻度。|gauge;piston
-The return line brings oil back to the [reservoir].|回油管把油送回油箱。|gauge;piston
-A larger [reservoir] helps cool the oil.|較大的油箱有助於冷卻油。|gauge;piston
-Clean the bottom of the [reservoir] once a year.|每年清理一次油箱底部。|gauge;port
+The oil [reservoir] holds 200 liters.|油箱容量 200 公升。|orifice;spool
+Fill the [reservoir] to the upper mark.|把油箱加到上限刻度。|fitting;gripper
+The return line brings oil back to the [reservoir].|回油管把油送回油箱。|breather;rod
+A larger [reservoir] helps cool the oil.|較大的油箱有助於冷卻油。|wiper;sight glass
+Clean the bottom of the [reservoir] once a year.|每年清理一次油箱底部。|pressure;O-ring
+Foam is forming in the [reservoir] because the oil level is too low.|油位太低，油箱裡開始產生泡沫。|tie rod;silencer
 
 @filter#1|n./v.|濾網；過濾器；過濾|1
-Change the oil [filter] every 1,000 hours.|每 1,000 小時更換濾網。|gauge;port
-The [filter] is blocked, so the pressure drop is high.|濾網堵塞，所以壓降很大。|gauge;piston
-A 10-micron [filter] removes small particles.|10 微米的濾網可以去除細小顆粒。|gauge;valve
-The indicator shows that the [filter] needs to be replaced.|指示器顯示濾網需要更換。|gauge;port
-We [filter] the oil before filling the tank.|加油到油箱前我們會先過濾。|seal;bleed
+Change the oil [filter] every 1,000 hours.|每 1,000 小時更換濾網。|port;reservoir
+The [filter] is blocked, so the pressure drop is high.|濾網堵塞，所以壓降很大。|gauge;rod
+A 10-micron [filter] removes small particles.|10 微米的濾網可以去除細小顆粒。|hose;accumulator
+The indicator shows that the [filter] needs to be replaced.|指示器顯示濾網需要更換。|setting;port
+We [filter] the oil before filling the tank.|加油到油箱前我們會先過濾。|seal;retract
+Metal particles were caught in the [filter] before they reached the pump.|金屬顆粒還沒到泵浦，就被濾網攔住了。|gauge;actuator
 
 @accumulator|n.|蓄壓器|3
-The [accumulator] stores energy under pressure.|蓄壓器在壓力下儲存能量。|filter;gauge
-Before maintenance, discharge the [accumulator].|維修前要先洩放蓄壓器的壓力。|filter;gauge
-The [accumulator] is charged with nitrogen.|蓄壓器內充填氮氣。|filter;gauge
-An [accumulator] can provide extra flow for fast movements.|蓄壓器可以在快速動作時提供額外流量。|filter;regulator
-Check the [accumulator]'s pre-charge pressure every six months.|每六個月檢查蓄壓器的預充壓力。|filter;gauge
+The [accumulator] stores energy under pressure.|蓄壓器在壓力下儲存能量。|strainer;heat exchanger
+Before maintenance, discharge the [accumulator].|維修前要先洩放蓄壓器的壓力。|fitting;wiper
+The [accumulator] is charged with nitrogen.|蓄壓器內充填氮氣。|reservoir;filter
+An [accumulator] can provide extra flow for fast movements.|蓄壓器可以在快速動作時提供額外流量。|O-ring;orifice
+Check the [accumulator]'s pre-charge pressure every six months.|每六個月檢查蓄壓器的預充壓力。|silencer;actuator
+If the pump stops, the [accumulator] can still supply enough oil to close the gate.|泵浦停止時，蓄壓器仍能供應足夠的油來關上閘門。|breather;relief valve
 
 @relief valve|n.|釋壓閥；安全閥|2|safety
-The [relief valve] opens when the pressure is too high.|壓力過高時釋壓閥會打開。|solenoid valve;filter
-Set the [relief valve] to 250 bar.|將釋壓閥設定在 250 bar。|solenoid valve;filter
-The [relief valve] protects the pump from overload.|釋壓閥保護泵浦不會過載。|solenoid valve;gauge
-The oil is getting hot because the [relief valve] is always open.|油溫升高是因為釋壓閥一直開著。|gauge;filter
-Never block the [relief valve].|絕對不要把釋壓閥堵住。|gauge;piston
+The [relief valve] opens when the pressure is too high.|壓力過高時釋壓閥會打開。|heat exchanger;ball valve
+Set the [relief valve] to 250 bar.|將釋壓閥設定在 250 bar。|ball valve;strainer
+The [relief valve] protects the pump from overload.|釋壓閥保護泵浦不會過載。|solenoid valve;sight glass
+The oil is getting hot because the [relief valve] is always open.|油溫升高是因為釋壓閥一直開著。|heat exchanger;O-ring
+Never block the [relief valve], because nothing else limits the maximum pressure.|絕對不要把釋壓閥堵住，因為沒有其他東西會限制最高壓力。|sight glass;solenoid valve
+When the cylinder reaches its end, the extra oil flows back to the tank through the [relief valve].|油壓缸到達終點時，多餘的油會經由釋壓閥流回油箱。|transducer;accumulator
 
 @solenoid valve|n.|電磁閥|2|elec
-The PLC sends a signal to the [solenoid valve].|PLC 送出訊號給電磁閥。|relief valve;reservoir
-The [solenoid valve] switches the oil flow when the coil is energized.|線圈通電時，電磁閥切換油路。|relief valve;accumulator
-The [solenoid valve] coil burned out.|電磁閥的線圈燒掉了。|relief valve;filter
-Check the 24V power to the [solenoid valve].|檢查電磁閥的 24V 電源。|relief valve;reservoir
-A 4/3 [solenoid valve] controls the cylinder direction.|4/3 電磁閥控制油壓缸方向。|relief valve;regulator
+The PLC sends a signal to the [solenoid valve].|PLC 送出訊號給電磁閥。|check valve;breather
+The [solenoid valve] switches the oil flow when the coil is energized.|線圈通電時，電磁閥切換油路。|relief valve;check valve
+The [solenoid valve] coil burned out.|電磁閥的線圈燒掉了。|ball valve;heat exchanger
+Check the 24V power to the [solenoid valve].|檢查電磁閥的 24V 電源。|relief valve;strainer
+A 4/3 [solenoid valve] controls the cylinder direction.|4/3 電磁閥控制油壓缸方向。|relief valve;heat exchanger
+If the power fails, a spring moves the [solenoid valve] back to its center position.|斷電時，彈簧會把電磁閥推回中間位置。|quick coupler;accumulator
 
 @actuator|n.|致動器；執行元件|2|elec
-A cylinder is a linear [actuator].|油壓缸是一種線性致動器。|regulator;reservoir
-A hydraulic motor is a rotary [actuator].|液壓馬達是一種旋轉致動器。|regulator;filter
-The [actuator] opens and closes the gate.|致動器負責開關閘門。|gauge;filter
-We chose an electric [actuator] instead of a pneumatic one.|我們選了電動致動器而不是氣動的。|gauge;reservoir
-The [actuator] did not reach the end position.|致動器沒有到達終點位置。|gauge;filter
+A cylinder is a linear [actuator].|油壓缸是一種線性致動器。|filter;reservoir
+A hydraulic motor is a rotary [actuator].|液壓馬達是一種旋轉致動器。|orifice;silencer
+The [actuator] opens and closes the gate.|致動器負責開關閘門。|manifold;sight glass
+We chose an electric [actuator] instead of a pneumatic one.|我們選了電動致動器而不是氣動的。|cushioning;strainer
+The [actuator] did not reach the end position.|致動器沒有到達終點位置。|regulator;fitting
+The valve only directs the oil; the [actuator] does the actual work.|閥只負責引導油的流向，真正做功的是致動器。|heat exchanger;gauge
 
 @stroke|n.|行程|2
-The cylinder moves 300 mm, so its [stroke] is 300 mm.|油壓缸移動 300 mm，所以行程是 300 mm。|bore;port
-A longer [stroke] needs a thicker rod to avoid buckling.|較長的行程需要較粗的活塞桿以避免挫屈。|bore;port
-Use a sensor to detect the end of the [stroke].|用感測器偵測行程終點。|bore;port
-The press makes 20 [strokes] per minute.|壓床每分鐘 20 個行程。|bore;port
-We need to shorten the [stroke] by 50 mm.|我們需要把行程縮短 50 mm。|bore;port
+The cylinder moves 300 mm, so its [stroke] is 300 mm.|油壓缸移動 300 mm，所以行程是 300 mm。|bore;thrust
+A longer [stroke] needs a thicker rod to avoid buckling.|較長的行程需要較粗的活塞桿以避免挫屈。|port;viscosity
+Use a sensor to detect the end of the [stroke].|用感測器偵測行程終點。|manifold;fluid
+The press makes 20 [strokes] per minute.|壓床每分鐘 20 個行程。|bore;seal
+We need to shorten the [stroke] by 50 mm.|我們需要把行程縮短 50 mm。|bore;setting
+The cylinder is strong enough, but its [stroke] is too short to lift the table to the top.|油壓缸力量夠，但行程太短，無法把工作台升到最高。|pressure;leakage
 
 @bore#1|n.|缸徑；內孔|3
-A larger [bore] gives more force at the same pressure.|缸徑越大，在同樣壓力下出力越大。|stroke;port
-The cylinder [bore] is 80 mm and the rod diameter is 45 mm.|缸徑 80 mm，活塞桿直徑 45 mm。|port;regulator
-The inside of the [bore] must be very smooth.|缸筒內壁必須非常光滑。|stroke;gauge
-Scratches in the [bore] will damage the piston seal.|缸筒內的刮痕會損壞活塞油封。|stroke;port
-Measure the [bore] diameter with a gauge.|用量規量測內孔直徑。|stroke;viscosity
+A larger [bore] gives more force at the same pressure.|缸徑越大，在同樣壓力下出力越大。|stroke;leakage
+The cylinder [bore] is 80 mm and the rod diameter is 45 mm.|缸徑 80 mm，活塞桿直徑 45 mm。|pressure;viscosity
+The inside of the [bore] must be very smooth.|缸筒內壁必須非常光滑。|stroke;fluid
+Scratches in the [bore] will damage the piston seal.|缸筒內的刮痕會損壞活塞油封。|stroke;suction
+Measure the [bore] diameter with a gauge.|用量規量測內孔直徑。|stroke;pressure
+To get twice the force at the same pressure, we need a cylinder with a larger [bore].|要在同樣壓力下得到兩倍的力，我們需要缸徑更大的油壓缸。|stroke;port
 
 @bore#2|n./v.|無聊的人或事；使厭煩|2
-The meeting was a complete [bore].|那場會議無聊透頂。|deadline;challenge
-Filling in forms is such a [bore].|填表格真是件苦差事。|deadline;sample
-Long safety training videos [bore] everyone.|冗長的安全訓練影片讓每個人都覺得無聊。|deliver;negotiate
+The meeting was a complete [bore].|那場會議無聊透頂。|deadline;sample
+Filling in forms is such a [bore].|填表格真是件苦差事。|deadline;budget
+Long safety training videos [bore] everyone.|冗長的安全訓練影片讓每個人都覺得無聊。|deliver;postpone
 I won't [bore] you with the details.|我就不拿細節來煩你了。|negotiate;approve
-Don't invite him; he is a real [bore] at parties.|別邀他，他在派對上真的很無趣。|budget;catalog
+Don't invite him; he is a real [bore] at parties.|別邀他，他在派對上真的很無趣。|catalog;budget
+His two-hour speech [bored] the audience, and several people fell asleep.|他兩小時的演講讓聽眾無聊到有好幾個人睡著了。|approve;assemble
 
 @rod|n.|活塞桿；桿|2
-The piston [rod] is chrome-plated.|活塞桿有鍍硬鉻。|port;gauge
-Dirt on the [rod] can damage the seal.|活塞桿上的灰塵會損壞油封。|port;gauge
-The [rod] is bent, so the cylinder leaks.|活塞桿彎了，所以油壓缸漏油。|port;gauge
-Clean the [rod] before you push it back in.|推回去之前先把活塞桿擦乾淨。|port;gauge
-The [rod] end has an M20 thread.|活塞桿端是 M20 螺紋。|port;gauge
+The piston [rod] is chrome-plated.|活塞桿有鍍硬鉻。|fluid;viscosity
+Dirt on the [rod] can damage the seal.|活塞桿上的灰塵會損壞油封。|gauge;silencer
+The [rod] is bent, so the cylinder leaks.|活塞桿彎了，所以油壓缸漏油。|port;fluid
+Clean the [rod] before you push it back in.|推回去之前先把活塞桿擦乾淨。|reservoir;manifold
+The [rod] end has an M20 thread.|活塞桿端是 M20 螺紋。|seal;viscosity
+As the cylinder extends, the [rod] comes out through the front cover.|油壓缸伸出時，活塞桿會從前蓋伸出來。|piston;manifold
 
 @compressor|n.|空壓機；壓縮機|2
-The air [compressor] supplies 7 bar to the whole factory.|空壓機供應 7 bar 給全廠。|reservoir;filter
-Drain the water from the [compressor] tank every day.|每天排放空壓機儲氣桶的水。|regulator;cylinder
-The [compressor] runs all the time; there must be an air leak.|空壓機一直在運轉，一定是哪裡漏氣。|regulator;gauge
-A screw [compressor] is quieter than a piston type.|螺旋式空壓機比活塞式安靜。|regulator;gauge
-The [compressor] is too small for all these machines.|空壓機太小，供應不了這麼多機器。|gauge;filter
+The air [compressor] supplies 7 bar to the whole factory.|空壓機供應 7 bar 給全廠。|silencer;gripper
+Drain the water from the [compressor] tank every day.|每天排放空壓機儲氣桶的水。|silencer;piston
+The [compressor] runs all the time; there must be an air leak.|空壓機一直在運轉，一定是哪裡漏氣。|air tank;gauge
+A screw [compressor] is quieter than a piston type.|螺旋式空壓機比活塞式安靜。|silencer;regulator
+The [compressor] is too small for all these machines.|空壓機太小，供應不了這麼多機器。|gauge;gripper
+The [compressor] takes in air from the room and pushes it into the tank.|空壓機從室內吸入空氣，再壓進儲氣桶。|regulator;suction cup
 
 @regulator#1|n.|調壓閥；調節器|2
-Set the air [regulator] to 5 bar.|把空氣調壓閥設定在 5 bar。|accumulator;filter
-The [regulator] keeps the outlet pressure constant.|調壓閥保持出口壓力穩定。|compressor;filter
-Turn the [regulator] knob clockwise to increase the pressure.|順時針轉調壓閥旋鈕可提高壓力。|filter;cylinder
+Set the air [regulator] to 5 bar.|把空氣調壓閥設定在 5 bar。|silencer;filter
+The [regulator] keeps the outlet pressure constant.|調壓閥保持出口壓力穩定。|filter;check valve
+Turn the [regulator] knob clockwise to increase the pressure.|順時針轉調壓閥旋鈕可提高壓力。|filter;suction cup
 A filter-[regulator] unit cleans the air and controls its pressure.|過濾調壓組合可清潔空氣並控制壓力。|compressor;actuator
-Each machine has its own air pressure [regulator].|每台機器都有自己的空氣調壓閥。|filter;actuator
+Each machine has its own air pressure [regulator].|每台機器都有自己的空氣調壓閥。|gripper;piston
+The factory air is 7 bar, so we use a [regulator] to reduce it to 4 bar for the gripper.|工廠的空氣壓力是 7 bar，所以我們用調壓閥降到 4 bar 給夾爪用。|compressor;reed switch
 
 @gauge|n.|錶；計；量規|2
-The pressure [gauge] reads 180 bar.|壓力錶讀數是 180 bar。|filter;regulator
-Install a [gauge] so the operator can see the pressure.|裝一個錶讓操作員可以看到壓力。|filter;regulator
-The [gauge] needle is shaking.|錶的指針在晃動。|filter;regulator
-Check the oil level [gauge] on the tank.|檢查油箱上的油位計。|filter;port
-This [gauge] is not accurate; please calibrate it.|這個錶不準，請校正。|filter;port
+The pressure [gauge] reads 180 bar.|壓力錶讀數是 180 bar。|filter;reservoir
+Install a [gauge] so the operator can see the pressure.|裝一個錶讓操作員可以看到壓力。|regulator;manifold
+The [gauge] needle is shaking.|錶的指針在晃動。|filter;hose
+Check the oil level [gauge] on the tank.|檢查油箱上的油位計。|port;piston
+This [gauge] is not accurate; please calibrate it.|這個錶不準，請校正。|hose;fluid
+The [gauge] still shows 50 bar, so there is pressure left in the line.|錶上仍顯示 50 bar，表示管路裡還有壓力。|reservoir;breather
 
 @viscosity|n.|黏度|3|chem
-Oil [viscosity] decreases when the temperature rises.|溫度上升時油的黏度會下降。|contamination;stroke
-We use ISO VG 46, a medium-[viscosity] oil.|我們用 ISO VG 46，一種中黏度的油。|contamination;stroke
+Oil [viscosity] decreases when the temperature rises.|溫度上升時油的黏度會下降。|contamination;leakage
+We use ISO VG 46, a medium-[viscosity] oil.|我們用 ISO VG 46，一種中黏度的油。|leakage;stroke
 Oil with high [viscosity] is too thick in winter.|高黏度的油在冬天太稠。|contamination;pressure
-The wrong oil [viscosity] can damage the pump.|油的黏度不對可能損壞泵浦。|stroke;bore
-[Viscosity] is a measure of how thick a fluid is.|黏度是衡量流體濃稠程度的指標。|contamination;pressure
+The wrong oil [viscosity] can damage the pump.|油的黏度不對可能損壞泵浦。|stroke;leakage
+[Viscosity] is a measure of how thick a fluid is.|黏度是衡量流體濃稠程度的指標。|pressure;filtration
+In cold weather, use oil with a lower [viscosity] so that the pump can start easily.|天冷時要用黏度較低的油，泵浦才容易啟動。|thrust;leakage
 
 @contamination|n.|污染（油品）|3|chem
-Most hydraulic failures are caused by oil [contamination].|大多數液壓故障是油污染造成的。|viscosity;stroke
-Water [contamination] makes the oil look milky.|進水污染會讓油看起來像牛奶般混濁。|viscosity;pressure
-Use a clean funnel to avoid [contamination].|用乾淨的漏斗避免污染。|viscosity;pressure
-The lab found metal particles; the [contamination] level is high.|實驗室發現金屬顆粒，污染程度很高。|viscosity;pressure
-Keep the tank closed to prevent [contamination].|油箱保持封閉以防污染。|viscosity;stroke
+Most hydraulic failures are caused by oil [contamination].|大多數液壓故障是油污染造成的。|viscosity;filtration
+Water [contamination] makes the oil look milky.|進水污染會讓油看起來像牛奶般混濁。|pressure;suction
+Use a clean funnel to avoid [contamination].|用乾淨的漏斗避免污染。|viscosity;consumption
+The lab found metal particles; the [contamination] level is high.|實驗室發現金屬顆粒，污染程度很高。|filtration;setting
+Keep the tank closed to prevent [contamination].|油箱保持封閉以防污染。|flow rate;filtration
+After the pump broke, metal [contamination] spread through the whole system.|泵浦損壞後，金屬污染物擴散到整個系統。|filtration;thrust
 
 @port#1|n.|油口；接口|2
-Connect the pressure line to [port] P.|把壓力管接到 P 口。|gauge;piston
-The valve has four [ports]: P, T, A and B.|這個閥有四個油口：P、T、A、B。|gauge;piston
-Plug the unused [port] with a cap.|用蓋子塞住沒用到的油口。|piston;gauge
-The [port] size is G1/2.|油口尺寸是 G1/2。|piston;gauge
-Oil flows out of the A [port] to the cylinder.|油從 A 口流向油壓缸。|piston;gauge
+Connect the pressure line to [port] P.|把壓力管接到 P 口。|rod;stroke
+The valve has four [ports]: P, T, A and B.|這個閥有四個油口：P、T、A、B。|stroke;piston
+Plug the unused [port] with a cap.|用蓋子塞住沒用到的油口。|rod;gauge
+The [port] size is G1/2.|油口尺寸是 G1/2。|wiper;viscosity
+Oil flows out of the A [port] to the cylinder.|油從 A 口流向油壓缸。|gauge;spool
+The inlet [port] is too small, so the pump cannot draw in enough oil.|入口的油口太小，泵浦吸不到足夠的油。|rod;seal
 
 @manifold|n.|油路板；歧管|3
-All the valves are mounted on one [manifold].|所有的閥都裝在同一塊油路板上。|gauge;piston
-A [manifold] reduces the number of hoses.|油路板可以減少軟管數量。|gauge;filter
-The [manifold] block has drilled passages for the oil.|油路板本體內鑽有油道。|gauge;piston
-We designed a custom [manifold] for this machine.|我們為這台機器設計了客製油路板。|gauge;bleed
-Oil leaks between the valve and the [manifold].|閥與油路板之間漏油。|gauge;piston
+All the valves are mounted on one [manifold].|所有的閥都裝在同一塊油路板上。|hose;gauge
+A [manifold] reduces the number of hoses.|油路板可以減少軟管數量。|filter;seal kit
+The [manifold] block has drilled passages for the oil.|油路板本體內鑽有油道。|strainer;viscosity
+We designed a custom [manifold] that holds all eight valves in one block.|我們設計了一塊客製油路板，把八個閥全部裝在同一塊上。|hose;breather
+Oil leaks between the valve and the [manifold].|閥與油路板之間漏油。|sight glass;piston
+The oil passages are drilled inside the [manifold], so there are fewer pipes to install.|油道都鑽在油路板裡面，所以要安裝的管子比較少。|O-ring;wiper
 
 @bleed|v.|排氣；放氣|3
-[Bleed] the air from the system before starting.|啟動前要先排除系統內的空氣。|seal;stroke
-If the cylinder moves unevenly, you may need to [bleed] it.|如果油壓缸動作不順，可能需要排氣。|stroke;bore
-Open the [bleed] screw slowly.|慢慢打開排氣螺絲。|stroke;bore
-We [bled] the brakes after changing the fluid.|換油後我們把剎車排了空氣。|seal;filter
-Air bubbles in the oil mean you need to [bleed] the lines.|油裡有氣泡表示你需要排除管路的空氣。|seal;stroke
+[Bleed] the air from the system before starting.|啟動前要先排除系統內的空氣。|seal;actuate
+If the cylinder moves unevenly, you may need to [bleed] it.|如果油壓缸動作不順，可能需要排氣。|extend;buckle
+Open the [bleed] screw slowly.|慢慢打開排氣螺絲。|stroke;kink
+We [bled] the brakes after changing the fluid.|換油後我們把剎車排了空氣。|filter;synchronize
+Air bubbles in the oil mean you need to [bleed] the lines.|油裡有氣泡表示你需要排除管路的空氣。|pressurize;extend
+[Bleed] the new cylinder by moving it in and out slowly until no air comes out.|讓新油壓缸慢慢來回伸縮，直到沒有空氣跑出來，把空氣排乾淨。|buckle;clog
 
 @pressure drop|n.|壓降|2
-A long, thin hose causes a large [pressure drop].|又長又細的軟管會造成很大的壓降。|flow rate;viscosity
-The [pressure drop] across the filter is 2 bar.|濾網前後壓降是 2 bar。|flow rate;stroke
-We measured the [pressure drop] between the pump and the cylinder.|我們量測了泵浦到油壓缸之間的壓降。|viscosity;stroke
-A high [pressure drop] wastes energy and heats the oil.|壓降大會浪費能量並使油溫上升。|stroke;bore
-Use larger pipes to reduce the [pressure drop].|用較粗的管子來降低壓降。|stroke;viscosity
+A long, thin hose causes a large [pressure drop].|又長又細的軟管會造成很大的壓降。|flow rate;stroke
+The [pressure drop] across the filter is 2 bar.|濾網前後壓降是 2 bar。|flow rate;viscosity
+We measured the [pressure drop] between the pump and the cylinder.|我們量測了泵浦到油壓缸之間的壓降。|contamination;thrust
+A high [pressure drop] wastes energy and heats the oil.|壓降大會浪費能量並使油溫上升。|bore;filtration
+Use larger pipes to reduce the [pressure drop].|用較粗的管子來降低壓降。|viscosity;stroke
+The [pressure drop] is 15 bar: the pump gives 100 bar, but only 85 bar reaches the cylinder.|壓降是 15 bar：泵浦輸出 100 bar，但到油壓缸只剩 85 bar。|working pressure;back pressure
+
+# 閥
+@check valve|n.|單向閥；止回閥|2
+The [check valve] lets the oil flow forward but never back.|單向閥讓油往前流，但絕不會倒流。|ball valve;relief valve
+Someone installed the [check valve] backwards, so no oil can get through.|有人把單向閥裝反了，所以油完全過不去。|reservoir;heat exchanger
+A [check valve] keeps the load from falling when the pump stops.|泵浦停止時，單向閥可以防止負載掉下來。|sight glass;breather
+A simple [check valve] needs no electricity; the oil flow itself opens it.|簡單的單向閥不需要電，靠油流本身就能打開。|solenoid valve;transducer
+Dirt on the seat of the [check valve] lets oil flow back into the pump at night.|單向閥的閥座上有髒東西，晚上油就會倒流回泵浦。|air dryer;tie rod
+We added a [check valve] at the pump outlet to stop reverse flow.|我們在泵浦出口加了一個單向閥，防止逆流。|gauge;strainer
+
+@directional valve|n.|方向閥；換向閥|2
+The [directional valve] decides whether the cylinder moves out or back.|方向閥決定油壓缸是伸出還是縮回。|relief valve;heat exchanger
+Shift the [directional valve] to the left position to lower the table.|把方向閥切到左邊位置，工作台就會下降。|reservoir;strainer
+In the center position, this [directional valve] blocks all four ports.|在中間位置時，這個方向閥會封住四個油口。|accumulator;sight glass
+The cylinder extends but will not retract, so check the [directional valve] first.|油壓缸能伸出卻縮不回來，所以先檢查方向閥。|breather;strainer
+A lever-operated [directional valve] lets the driver switch between lifting and lowering.|手柄式方向閥讓駕駛可以切換上升和下降。|check valve;heat exchanger
+Port A and port B were connected to the wrong sides of the [directional valve], so the motor turned backwards.|方向閥的 A 口和 B 口接反了，所以馬達反轉。|intensifier;air tank
+
+@flow control valve|n.|流量控制閥；調速閥|2
+Turn the [flow control valve] slightly to make the cylinder move more slowly.|稍微轉動流量控制閥，讓油壓缸動作慢一點。|check valve;strainer
+The two cylinders move at different speeds, so please adjust each [flow control valve].|兩支油壓缸速度不同，請分別調整各自的流量控制閥。|accumulator;sight glass
+We put a [flow control valve] in the return line to limit the lowering speed.|我們在回油管裝了流量控制閥，限制下降速度。|pressure switch;breather
+A [flow control valve] sets how many liters per minute reach the motor.|流量控制閥設定每分鐘有多少公升的油進到馬達。|relief valve;transducer
+After someone opened the [flow control valve] fully, the door began to slam.|有人把流量控制閥全開之後，門關上時就開始猛撞。|heat exchanger;gauge
+Screwing in the [flow control valve] makes the opening smaller and slows the gripper.|把流量控制閥往內旋，開口會變小，夾爪也會變慢。|silencer;air dryer
+
+@ball valve|n.|球閥|2
+Turn the handle of the [ball valve] 90 degrees to close the line.|把球閥的把手轉 90 度，就能關閉管路。|check valve;strainer
+The handle of the [ball valve] is parallel to the pipe, so the line is open.|球閥的把手和管子平行，表示管路是開的。|solenoid valve;filter
+A [ball valve] is good for fully open or fully closed, not for fine speed control.|球閥適合全開或全關，不適合精細調速。|flow control valve;servo valve
+Close the [ball valve] under the tank before you remove the pump.|拆泵浦之前，先關掉油箱下方的球閥。|breather;sight glass
+Someone left the [ball valve] half closed, and the pump could not get enough oil.|有人讓球閥半關著，泵浦吸不到足夠的油。|gauge;reservoir
+Inside a [ball valve], a round part with a hole turns to open the way.|球閥裡面有一個帶孔的球體，轉動後就會打開通道。|vane pump;bladder
+
+@proportional valve|n.|比例閥|3
+A [proportional valve] can open 10%, 50% or 100%, depending on the electrical signal.|比例閥可以依電氣訊號打開 10%、50% 或 100%。|check valve;ball valve
+Unlike an on-off valve, a [proportional valve] changes the speed smoothly.|和只有開關兩段的閥不同，比例閥能平順地改變速度。|pressure switch;check valve
+The amplifier card sends 0 to 10 volts to the [proportional valve].|放大器卡送出 0 到 10 伏特的訊號給比例閥。|ball valve;heat exchanger
+With a [proportional valve], the operator can set the pressing speed on the screen.|有了比例閥，操作員就能在螢幕上設定壓製速度。|sight glass;ball valve
+The [proportional valve] is only 30% open, so the table is rising slowly.|比例閥只開了 30%，所以工作台上升得很慢。|gauge;accumulator
+We replaced the on-off valve with a [proportional valve] to avoid a hard stop.|我們把開關式的閥換成比例閥，避免急停時的衝擊。|strainer;tie rod
+
+@servo valve|n.|伺服閥|3
+The [servo valve] responds within 5 milliseconds, so the position error is very small.|伺服閥在 5 毫秒內就能反應，所以位置誤差很小。|ball valve;strainer
+A [servo valve] is expensive and needs very clean oil.|伺服閥很貴，而且需要非常乾淨的油。|ball valve;drip pan
+The controller compares the position with the target and corrects the [servo valve] at once.|控制器把位置和目標比較後，立刻修正伺服閥。|check valve;reservoir
+For high-speed closed-loop control, we chose a [servo valve] with feedback.|為了高速閉迴路控制，我們選了帶回授的伺服閥。|check valve;breather
+Even a 5-micron particle can jam the small gap in a [servo valve].|即使是 5 微米的顆粒，也可能卡住伺服閥裡的小間隙。|air tank;ball valve
+The testing machine uses a [servo valve] to repeat the same force curve exactly.|試驗機使用伺服閥，精確重現相同的出力曲線。|relief valve;sight glass
+
+@throttle|v./n.|節流；調小流量；節流閥|3
+[Throttle] the return oil to slow the cylinder down.|把回油節流，讓油壓缸慢下來。|lubricate;weld
+The speed is controlled by [throttling] the oil at the outlet.|速度是靠在出口處節流來控制的。|contaminate;replace
+When we [throttle] the flow too much, the oil becomes hot.|流量節流得太小時，油就會變熱。|extend;assemble
+Open the [throttle] a little more if the motor turns too slowly.|如果馬達轉太慢，就把節流閥再開大一點。|piston;reservoir
+The valve [throttles] the air leaving the cylinder, so the piston moves gently.|這個閥把離開氣缸的空氣節流，所以活塞動作很柔和。|clamp;energize
+Instead of [throttling] the pump flow, we now change the motor speed to save energy.|我們現在改變馬達轉速來省能源，而不是對泵浦流量節流。|polish;install
+
+@cartridge valve|n.|插式閥；插裝閥|3
+The [cartridge valve] screws directly into a hole in the manifold.|插式閥直接旋入油路板的孔裡。|heat exchanger;hose
+Machine a cavity in the block for each [cartridge valve].|在油路板上為每個插式閥加工一個安裝孔。|air tank;reservoir
+To replace a [cartridge valve], just unscrew it from the block and put in a new one.|要更換插式閥，只要從油路板旋出，再裝上新的就好。|reservoir;tubing
+[Cartridge valves] have no body of their own, so the block can be very compact.|插式閥本身沒有閥體，所以油路板可以做得很小。|power unit;air tank
+The O-rings on the [cartridge valve] seal it inside the manifold hole.|插式閥上的 O 型環讓它在油路板孔內保持密封。|return line;sight glass
+We put twelve [cartridge valves] into one small aluminum block.|我們把十二個插式閥裝進一塊小鋁塊裡。|power unit;reservoir
+
+@counterbalance valve|n.|平衡閥；抗衡閥|3
+A [counterbalance valve] stops the heavy load from dropping too fast.|平衡閥可以防止重物下降太快。|strainer;sight glass
+Without a [counterbalance valve], the vertical cylinder falls faster than the pump can fill it.|沒有平衡閥，垂直的油壓缸會掉得比泵浦補油還快。|breather;heat exchanger
+Set the [counterbalance valve] about 30% higher than the pressure caused by the load.|平衡閥的設定要比負載產生的壓力高約 30%。|check valve;reservoir
+The crane arm shook on the way down until we adjusted the [counterbalance valve].|吊臂下降時會抖動，直到我們調整了平衡閥才改善。|strainer;gauge
+If the hose breaks, the [counterbalance valve] on the cylinder holds the load in place.|如果軟管破裂，油壓缸上的平衡閥會把負載固定在原位。|breather;silencer
+The [counterbalance valve] creates back pressure to support the weight of the press head.|平衡閥產生背壓，支撐壓床壓頭的重量。|suction cup;filter
+
+@spool|n.|閥芯；滑軸|3
+The [spool] slides inside the valve body to open and close the ports.|閥芯在閥體內滑動，開啟或關閉油口。|hose;reservoir
+A tiny metal chip jammed the [spool], and the valve could not shift.|一小片金屬屑卡住閥芯，閥就無法切換。|viscosity;air tank
+The solenoid pushes the [spool] to the right.|電磁線圈把閥芯推向右邊。|manifold;reservoir
+The gap between the [spool] and the valve body is only a few microns.|閥芯和閥體之間的間隙只有幾微米。|pressure;suction cup
+A little oil always leaks past the [spool], so this valve cannot hold a load for hours.|總會有一點油從閥芯旁邊漏過去，所以這個閥無法連續幾小時撐住負載。|stroke;gripper
+Take the [spool] out of the valve and check it for scratches.|把閥芯從閥裡取出來，檢查有沒有刮痕。|reservoir;flow rate
+
+@poppet|n.|提動閥芯；錐閥芯|3
+The spring presses the [poppet] against its seat to stop the flow.|彈簧把提動閥芯壓在閥座上，擋住油流。|hose;gauge
+When the [poppet] lifts off its seat, oil can pass through the valve.|提動閥芯離開閥座時，油就能通過閥。|reservoir;tie rod
+A [poppet] valve seals tightly, while a spool valve always leaks a little.|提動式閥能緊密密封，而滑軸式閥總會有一點洩漏。|hose;viscosity
+The cone-shaped [poppet] was worn, so the relief valve kept leaking.|錐形的提動閥芯磨損了，所以釋壓閥一直漏。|hose;bladder
+Dirt under the [poppet] keeps the check valve from closing completely.|提動閥芯底下有髒東西，讓單向閥無法完全關閉。|gripper;tubing
+Oil pressure pushes the [poppet] up against the spring and opens the valve.|油壓克服彈簧力把提動閥芯往上推，閥就打開了。|breather;manifold
+
+@pilot|n./adj.|先導；引導（用小壓力控制大閥）|3
+A small [pilot] pressure moves the large main spool.|用小小的先導壓力，就能推動大的主閥芯。|waste;sludge
+The [pilot] line is thin because it carries only a control signal.|先導管路很細，因為它只傳送控制訊號。|suction;return
+Send [pilot] pressure to port X to open the check valve in reverse.|把先導壓力送到 X 口，就能讓單向閥反向打開。|atmospheric;foam
+This large valve is [pilot]-operated because a solenoid alone is too weak to move it.|這個大型閥是先導式的，因為光靠電磁線圈推不動。|residual;noise
+On the schematic, the dashed line shows the [pilot] oil that controls the main valve.|在油路圖上，虛線表示控制主閥的先導油。|waste;foam
+The main valve will not shift if the [pilot] pressure is below 5 bar.|如果先導壓力低於 5 bar，主閥就不會切換。|noise;leakage
+
+@manual override|n.|手動操作鈕；手動強制操作|3
+If the power fails, push the [manual override] to shift the valve by hand.|如果停電，按手動操作鈕就能用手切換閥。|pressure switch;sight glass
+Use the [manual override] on the solenoid valve to test the cylinder without the PLC.|用電磁閥上的手動操作鈕，不經 PLC 就能測試油壓缸。|heat exchanger;seal kit
+The cylinder moved when we pressed the [manual override], so the problem is electrical.|按手動操作鈕時油壓缸會動，所以是電氣問題。|end cap;dew point
+Do not press the [manual override] while someone's hands are near the clamp.|有人的手靠近夾具時，不要按手動操作鈕。|tie rod;reservoir
+The [manual override] is a small pin at the end of the valve that you push with a screwdriver.|手動操作鈕是閥末端的一個小銷，要用螺絲起子按。|accumulator;return line
+Lock the [manual override] so that nobody can move the valve by finger.|把手動操作鈕鎖住，免得有人用手指切換閥。|flow rate;breather
+
+# 泵浦與動力
+@gear pump|n.|齒輪泵|2
+Two gears turn inside the [gear pump] and carry the oil to the outlet.|齒輪泵裡有兩個齒輪轉動，把油帶到出口。|vane pump;piston pump
+A [gear pump] is cheap and simple, but its teeth make a lot of noise.|齒輪泵便宜又簡單，但輪齒運轉時噪音很大。|heat exchanger;accumulator
+The [gear pump] has a fixed displacement, so the flow depends on the motor speed.|齒輪泵的排量固定，所以流量由馬達轉速決定。|bladder;reservoir
+The teeth of the [gear pump] were worn, and the flow dropped by 20%.|齒輪泵的輪齒磨損，流量下降了 20%。|vane pump;air dryer
+For this small lift, a low-cost [gear pump] gives enough oil flow.|這台小型升降機用低價的齒輪泵，油流量就夠了。|relief valve;heat exchanger
+We opened the [gear pump] and found a broken tooth.|我們打開齒輪泵，發現一個斷齒。|vane pump;suction cup
+
+@vane pump|n.|葉片泵；輪葉泵|3
+In a [vane pump], thin plates slide in and out of the turning rotor.|在葉片泵裡，薄薄的葉片會在轉動的轉子裡滑進滑出。|gear pump;heat exchanger
+The vanes stuck in their slots, so the [vane pump] could not build pressure.|葉片卡在槽裡，所以葉片泵建立不了壓力。|gear pump;air tank
+We chose a [vane pump] because its sliding vanes run more quietly than gears.|我們選葉片泵，因為滑動的葉片運轉起來比齒輪安靜。|gear pump;relief valve
+Dirty oil quickly wears the tips of the blades in a [vane pump].|髒油會讓葉片泵的葉片尖端很快磨損。|gear pump;bladder
+Replace all twelve vanes when you repair the [vane pump].|修理葉片泵時，十二片葉片要全部更換。|piston pump;gripper
+Springs push the vanes of the [vane pump] against the outer ring at low speed.|低速時，彈簧會把葉片泵的葉片推向外環。|gear pump;silencer
+
+@piston pump|n.|柱塞泵；活塞泵|2
+Nine small pistons move back and forth inside this [piston pump].|這台柱塞泵裡有九支小柱塞來回運動。|gear pump;vane pump
+A [piston pump] can work at 350 bar, but its small pistons need clean oil.|柱塞泵可以在 350 bar 下工作，但裡面的小柱塞需要乾淨的油。|vane pump;air tank
+The angle of the plate decides how far the pistons move in the [piston pump].|斜盤的角度決定柱塞泵裡柱塞移動的距離。|gear pump;heat exchanger
+One worn piston made the [piston pump] shake and lose flow.|一支磨損的柱塞讓柱塞泵抖動，流量也變小。|gear pump;silencer
+We use a variable [piston pump], which sends less oil when the machine is waiting.|我們使用可變排量的柱塞泵，機器待機時送出的油會比較少。|reservoir;check valve
+The [piston pump] costs three times as much because each piston must be ground precisely.|柱塞泵貴三倍，因為每支柱塞都要精密研磨。|vane pump;breather
+
+@displacement|n.|排量|3
+The pump has a [displacement] of 28 cc per revolution.|這台泵浦的排量是每轉 28 cc。|pressure;viscosity
+The flow of a pump equals its [displacement] multiplied by its speed.|泵浦的流量等於排量乘以轉速。|contamination;pressure
+A motor with a larger [displacement] turns more slowly but gives more torque.|排量較大的馬達轉得較慢，但扭力較大。|leak;contamination
+The controller reduces the pump's [displacement] to zero when no oil is needed.|不需要用油時，控制器會把泵浦的排量降到零。|viscosity;port
+To find the pump's [displacement], check how many cc of oil it moves in one turn.|要知道泵浦的排量，就看它轉一圈送出多少 cc 的油。|pressure;clearance
+At the same speed, a pump with twice the [displacement] delivers twice as much oil.|在同樣轉速下，排量兩倍的泵浦會送出兩倍的油。|noise;contamination
+
+@suction|n.|吸入；吸力|2
+Oil enters the pump through the [suction] line.|油經由吸油管進入泵浦。|exhaust;return
+A blocked [suction] filter makes the pump noisy because it cannot draw in enough oil.|吸油濾網堵塞會讓泵浦很吵，因為吸不到足夠的油。|exhaust;return
+The [suction] is too weak to pick up the glass sheet.|吸力太弱，吸不起玻璃板。|viscosity;contamination
+Keep the [suction] pipe short and wide so the pump can fill easily.|吸油管要短而粗，泵浦才容易吸滿油。|exhaust;pilot
+Air is entering on the [suction] side, where the pump pulls the oil in.|空氣從吸入側跑進來，也就是泵浦把油吸進去的那一側。|outlet;exhaust
+The end of the [suction] pipe must stay below the oil level, or the pump will take in air.|吸油管的末端必須保持在油面下，否則泵浦會吸到空氣。|exhaust;pilot
+
+@strainer|n.|粗濾網；吸油濾網|3
+The [strainer] in the tank stops large pieces of dirt before they enter the pump.|油箱裡的粗濾網會在大塊髒東西進入泵浦前攔下來。|gauge;sight glass
+Wash the wire mesh of the [strainer] and put it back.|把粗濾網的金屬網洗乾淨再裝回去。|O-ring;gauge
+A [strainer] catches only large particles, so we still need a fine filter.|粗濾網只能攔住大顆粒，所以我們還需要細濾網。|heat exchanger;accumulator
+We found pieces of a rag blocking the [strainer] at the end of the suction pipe.|我們發現吸油管末端的粗濾網被抹布碎片堵住了。|viscosity;gauge
+The holes in this [strainer] are 0.15 mm wide.|這個粗濾網的孔徑是 0.15 mm。|tie rod;piston
+Pour new oil through a [strainer] to keep dirt out of the tank.|倒新油時要經過濾網，避免髒東西進入油箱。|gauge;piston
+
+@breather|n.|通氣器；呼吸器|3
+The [breather] lets air in and out of the tank as the oil level changes.|油位變化時，通氣器讓空氣進出油箱。|sight glass;wiper
+If the [breather] is blocked, a vacuum forms in the tank when the oil goes out.|如果通氣器堵住，油流出去時油箱內會形成真空。|gauge;end cap
+Dust enters the tank with the air when the [breather] has no filter.|通氣器沒有濾網時，灰塵會隨空氣進入油箱。|gauge;tie rod
+Put a [breather] on top of the reservoir so the tank can take in clean air.|在油箱上方裝一個通氣器，讓油箱能吸入乾淨的空氣。|spool;gripper
+This [breather] also removes moisture from the air entering the tank.|這個通氣器還能去除進入油箱空氣中的水氣。|sight glass;accumulator
+Do not cover the [breather], because the tank needs to take in air.|不要蓋住通氣器，因為油箱需要吸入空氣。|end cap;backup ring
+
+@heat exchanger|n.|熱交換器；冷卻器|2
+The [heat exchanger] uses water to cool the hydraulic oil.|熱交換器用水來冷卻液壓油。|accumulator;strainer
+The oil reached 70°C because the [heat exchanger] was full of dust.|熱交換器積滿灰塵，油溫因此升到 70°C。|sight glass;gauge
+Hot oil goes into the [heat exchanger] at 60°C and comes out at 45°C.|熱油以 60°C 進入熱交換器，出來時是 45°C。|strainer;relief valve
+A fan blows air through the [heat exchanger] to keep the oil cool.|風扇把空氣吹過熱交換器，讓油保持低溫。|check valve;manifold
+We need a bigger [heat exchanger], since the oil overheats every summer.|我們需要更大的熱交換器，因為每年夏天油都會過熱。|pressure switch;strainer
+Water got into the oil through a crack in the [heat exchanger].|水從熱交換器的裂縫滲進油裡。|dew point;gripper
+
+@power unit|n.|動力單元；油壓站|2
+The [power unit] includes a motor, a pump, a tank and valves.|動力單元包含馬達、泵浦、油箱和閥件。|seal kit;fitting
+Place the [power unit] outside the room to reduce noise.|把動力單元放在室外，以降低噪音。|viscosity;setting
+One [power unit] supplies oil to all three presses.|一套動力單元供油給三台壓床。|sight glass;return line
+The whole [power unit] sits on a steel frame and weighs 600 kg.|整套動力單元裝在鋼架上，重 600 公斤。|seal kit;reed switch
+Start the [power unit] and let the oil warm up for ten minutes.|啟動動力單元，讓油熱機十分鐘。|end cap;drip pan
+The customer wants a [power unit] with two motors, one as a backup.|客戶想要一套有兩台馬達的動力單元，其中一台備用。|seal kit;check valve
+
+# 管路與油口
+@pipe|n.|管子；硬管|1
+The oil flows through a steel [pipe] along the wall.|油流經沿著牆面的鋼管。|gauge;piston
+Weld the [pipe] to the flange and clean the inside.|把管子焊到法蘭上，並清潔內部。|hose;fluid
+The [pipe] is too narrow for this flow rate.|這根管子對這個流量來說太細了。|gauge;viscosity
+Support the long [pipe] with clamps every two meters.|長管子每兩公尺要用管夾固定。|piston;fluid
+The water froze in winter, and the [pipe] cracked.|冬天水結冰，管子就裂開了。|pressure;flow rate
+A steel [pipe] cannot bend like a hose, so the machine must not move.|鋼管不能像軟管那樣彎曲，所以機器不能移動。|sensor;fluid
+
+@tubing|n.|管材；細管|3
+Use 8 mm plastic [tubing] for the air lines.|空氣管路使用 8 mm 的塑膠管。|gauge;viscosity
+Cut the [tubing] straight, or the push-in fitting will leak.|管子要切平，否則快插接頭會漏氣。|reservoir;pressure
+We bent the stainless steel [tubing] around the machine frame.|我們把不鏽鋼管沿著機架折彎配管。|reservoir;bearing
+Ten meters of blue [tubing] are left on the roll.|捲盤上還剩十公尺的藍色管子。|pressure;manifold
+Push the [tubing] all the way into the fitting and pull it to check.|把管子完全插進接頭，再拉一下確認。|gauge;reservoir
+Mark each piece of [tubing] with a number so you can connect it to the right valve.|在每段管子上標號碼，才能接到正確的閥。|viscosity;suction
+
+@quick coupler|n.|快速接頭|2
+With a [quick coupler], you can connect the hose by hand in seconds.|用快速接頭，幾秒內就能徒手接上軟管。|check valve;relief valve
+Pull back the ring on the [quick coupler] to release the hose.|把快速接頭的套環往後拉，就能鬆開軟管。|breather;reservoir
+The [quick coupler] closes by itself, so very little oil spills when you disconnect the hose.|快速接頭會自動關閉，所以拆開軟管時只會漏出一點點油。|sight glass;strainer
+We change the mold every day, so we use a [quick coupler] on each hose.|我們每天換模，所以每條軟管都用快速接頭。|heat exchanger;accumulator
+You cannot push the two halves of the [quick coupler] together while the line is under pressure.|管路有壓力時，快速接頭的兩半是推不進去的。|sight glass;gauge
+Clean both ends of the [quick coupler] before you join them.|接合之前，先清潔快速接頭的兩端。|stroke;fluid
+
+@elbow|n.|彎頭（管件）|2
+Use a 90-degree [elbow] where the pipe turns the corner.|管子轉彎的地方用 90 度彎頭。|end cap;gauge
+Each [elbow] in the line adds some pressure drop, so keep the pipe straight.|管路上每個彎頭都會增加壓降，所以管子盡量走直線。|sensor;setting
+The hose was twisted near the port, so we added an [elbow] to change its direction.|軟管在油口附近扭到了，所以我們加了一個彎頭改變方向。|gauge;end cap
+Two 45-degree [elbows] make a smoother turn than one sharp corner.|兩個 45 度彎頭比一個直角轉彎更順。|filter;piston
+There was no room for a straight hose, so we turned it with an [elbow].|空間不夠讓軟管直直拉出來，所以我們用彎頭讓它轉向。|end cap;gauge
+We ran out of straight fittings and have only [elbows] left.|直通接頭用完了，只剩下彎頭。|leak;pressure
+
+@plug#2|n./v.|堵頭；塞住；堵住|2
+Put a [plug] in the unused port to keep the dirt out.|在沒用到的油口裝上堵頭，防止髒東西進入。|stroke;leak
+Remove the drain [plug] and let the old oil run out.|拆下洩油堵頭，讓舊油流出來。|gauge;pressure
+[Plug] the open hoses so that no oil drips on the floor.|把開口的軟管塞住，才不會有油滴到地上。|lubricate;tighten
+The [plug] at the end of the drilled hole came loose, and oil sprayed out.|鑽孔末端的堵頭鬆脫，油就噴了出來。|viscosity;gauge
+Dirt can [plug] the small hole and stop the flow.|髒東西可能堵住小孔，讓油流不過去。|lubricate;extend
+We forgot to [plug] the test port after we removed the gauge.|我們拆下壓力錶後，忘了把測試口塞住。|weld;extend
+
+@line#6|n.|（油、氣的）管路|1
+The air [line] to the gripper is too long.|通往夾爪的空氣管路太長了。|piston;pressure
+Release the pressure in the [line] before you loosen the fitting.|鬆開接頭之前，先釋放管路裡的壓力。|spool;gauge
+There is a crack in the oil [line] between the pump and the valve.|泵浦和閥之間的油管有裂縫。|viscosity;stroke
+Run the pressure [line] away from the hot motor.|壓力管路要避開高溫的馬達。|viscosity;gauge
+Blow out the air [line] to remove any water.|把空氣管路吹乾淨，去除裡面的水。|consumption;gauge
+A second [line] carries oil back to the tank.|第二條管路把油送回油箱。|piston;stroke
+
+@return line|n.|回油管；回油管路|2
+Used oil flows back to the tank through the [return line].|用過的油經由回油管流回油箱。|sight glass;suction cup
+The filter in the [return line] cleans the oil before it enters the tank.|回油管上的濾網會在油進入油箱前先過濾。|tie rod;accumulator
+The [return line] should end below the oil level so it does not make foam.|回油管的末端應該在油面下，才不會產生泡沫。|sight glass;breather
+A closed valve in the [return line] stopped the oil from going back to the tank.|回油管上有個閥關著，油就回不了油箱。|gripper;air tank
+The pressure in the [return line] is only about 3 bar.|回油管裡的壓力大約只有 3 bar。|seal kit;tie rod
+Use a wide pipe for the [return line], since the oil goes back at low pressure.|回油管要用粗管，因為油是以低壓流回去的。|piston;dew point
+
+@inlet|n.|入口；進口|1
+Oil enters the pump through the [inlet].|油從入口進入泵浦。|outlet;exhaust
+The [inlet] of the pump is larger so that it can take in oil easily.|泵浦的入口比較大，這樣才容易吸油。|outlet;gauge
+Put a filter before the air [inlet] so that no dust gets in.|在進氣口前裝濾網，灰塵才不會跑進去。|exhaust;outlet
+Fresh air comes in through the [inlet] at the bottom.|新鮮空氣從底部的入口進來。|exhaust;outlet
+Measure the pressure at both the [inlet] and the outlet.|入口和出口的壓力都要量。|viscosity;stroke
+The filter's [inlet] is marked "IN," and oil must enter there.|濾網的入口標示著「IN」，油必須從那裡進去。|outlet;gauge
+
+@outlet#2|n.|（流體的）出口；排出口|1
+High-pressure oil leaves the pump through the [outlet].|高壓油從出口離開泵浦。|inlet;gauge
+The pressure is 7 bar at the inlet but only 6 bar at the [outlet].|入口的壓力是 7 bar，但出口只有 6 bar。|suction;stroke
+The water leaves the cooler at the top [outlet].|水從上方的出口離開冷卻器。|inlet;suction
+Someone closed the valve at the pump [outlet], so no oil could get out.|有人把泵浦出口的閥關了，油就出不去。|viscosity;stroke
+Clean oil comes out of the filter's [outlet].|乾淨的油從濾網的出口流出來。|inlet;gauge
+Connect the inlet to the tank and the [outlet] to the cylinder.|把入口接到油箱，出口接到油壓缸。|suction;gauge
+
+@passage|n.|通道；油道|2
+Oil flows through a drilled [passage] inside the block.|油流過油路板內部鑽出的油道。|bearing;gauge
+A metal chip is blocking the narrow [passage] in the valve.|一片金屬屑堵住了閥裡狹窄的油道。|viscosity;gauge
+The two [passages] cross inside the manifold, which is a design mistake.|兩條油道在油路板內部相交，這是設計錯誤。|gauge;setting
+Blow air through each [passage] to remove the chips after drilling.|鑽孔後，用空氣吹每一條油道，把鐵屑清掉。|stroke;setting
+This [passage] connects port P to the relief valve.|這條油道連接 P 口和釋壓閥。|stroke;pressure
+The cooling water runs through a long [passage] in the mold.|冷卻水流過模具裡長長的水道。|magnet;stroke
+
+@drip pan|n.|接油盤；滴油盤|2
+Put a [drip pan] under the valve to catch the leaking oil.|在閥的下方放一個接油盤，接住漏出來的油。|gauge;end cap
+The [drip pan] under the pump is full; please empty it.|泵浦下方的接油盤滿了，請把它倒掉。|gauge;tie rod
+Without a [drip pan], oil falls straight onto the floor.|沒有接油盤，油就會直接滴到地上。|regulator;thread
+We welded a [drip pan] to the frame to keep the workshop floor clean.|我們在機架上焊了接油盤，讓廠房地面保持乾淨。|pressure switch;setting
+There is oil in the [drip pan], so one of the fittings above it must be leaking.|接油盤裡有油，所以上方一定有接頭在漏。|silencer;reed switch
+Wipe the [drip pan] with a cloth every Friday so that new leaks are easy to see.|每週五用布把接油盤擦乾淨，這樣有新的漏油就容易看到。|dew point;pressure drop
+
+# 油壓缸零件
+@O-ring|n.|O 型環|1
+The [O-ring] is a round rubber seal that sits in a groove.|O 型環是裝在溝槽裡的圓形橡膠密封件。|spool;tie rod
+Put some grease on the [O-ring] so it does not twist during assembly.|在 O 型環上塗點油脂，組裝時才不會扭轉。|pressure;gauge
+The [O-ring] was cut by a sharp edge, and oil leaked out.|O 型環被銳邊割破，油就漏出來了。|pressure;tie rod
+Use a new [O-ring] every time you open the joint, because old rubber stays flat.|每次拆開接合處都要換新的 O 型環，因為舊橡膠壓扁後不會回彈。|elbow;gauge
+This [O-ring] is made of NBR rubber and has a 3 mm cross-section.|這個 O 型環是 NBR 橡膠材質，截面直徑 3 mm。|piston;ball valve
+The groove is too deep, so the [O-ring] is not squeezed enough to seal.|溝槽太深，O 型環的壓縮量不夠，無法密封。|spool;sight glass
+
+@wiper|n.|刮塵圈；防塵圈|3
+The [wiper] cleans dust off the rod as it goes back into the cylinder.|活塞桿縮回油壓缸時，刮塵圈會把上面的灰塵刮乾淨。|cushioning;breather
+Without a good [wiper], dirt on the rod is pulled into the cylinder.|沒有好的刮塵圈，活塞桿上的髒東西就會被帶進油壓缸。|gauge;accumulator
+The [wiper] sits at the outer end of the gland and scrapes mud off the rod.|刮塵圈裝在前蓋最外側，把泥土從活塞桿上刮掉。|piston;backup ring
+In a dusty cement plant, the rod [wiper] wears out in six months.|在灰塵很多的水泥廠，活塞桿的刮塵圈六個月就磨壞了。|pressure;reservoir
+The lip of the [wiper] faces outward to keep dirt outside.|刮塵圈的唇口朝外，把髒東西擋在外面。|heat exchanger;tie rod
+Ice on the rod tore the [wiper] when the cylinder retracted.|油壓缸縮回時，活塞桿上的冰把刮塵圈刮破了。|end cap;viscosity
+
+@backup ring|n.|擋圈；背托環|3
+The [backup ring] stops the O-ring from being pushed into the gap.|擋圈可以防止 O 型環被擠進間隙。|wiper;strainer
+Above 200 bar, add a hard plastic [backup ring] behind each O-ring.|超過 200 bar 時，每個 O 型環後面要加一個硬質塑膠擋圈。|suction cup;sight glass
+The O-ring was damaged at high pressure because nobody installed the [backup ring].|因為沒人裝擋圈，O 型環在高壓下損壞了。|breather;reed switch
+Place the [backup ring] on the low-pressure side of the O-ring.|把擋圈放在 O 型環的低壓側。|accumulator;end cap
+A PTFE [backup ring] supports the soft rubber but does not seal by itself.|PTFE 擋圈可以支撐軟橡膠，但本身沒有密封作用。|bladder;tubing
+If pressure comes from both sides, the O-ring needs a [backup ring] on each side.|如果兩側都會受壓，O 型環兩邊都要各加一個擋圈。|check valve;tie rod
+
+@end cap|n.|端蓋|2
+The [end cap] closes the end of the cylinder tube.|端蓋封住缸筒的一端。|bladder;suction cup
+Remove the four bolts and take off the [end cap] to reach the piston.|拆下四支螺栓、取下端蓋，就能碰到活塞。|dew point;fluid
+The rear port is machined into the [end cap] of the cylinder.|後端油口加工在油壓缸的端蓋上。|wiper;stroke
+At full stroke the piston hit the [end cap] hard and cracked it.|活塞在行程終點猛撞端蓋，把它撞裂了。|reservoir;pressure
+An O-ring seals the gap between the tube and the [end cap].|O 型環密封缸筒和端蓋之間的間隙。|fluid;stroke
+The [end cap] is screwed onto the barrel instead of welded.|端蓋是用螺紋鎖在缸筒上，而不是焊接。|bore;suction
+
+@tie rod|n.|繫桿；拉桿|3
+Four [tie rods] hold the two end caps tightly against the tube.|四支繫桿把兩個端蓋緊緊夾在缸筒兩端。|O-ring;piston
+Tighten the nuts on each [tie rod] evenly, in a cross pattern.|以對角順序平均鎖緊每支繫桿上的螺帽。|wiper;spool
+A long [tie rod] stretches a little when the cylinder is under pressure.|油壓缸受壓時，長繫桿會稍微伸長。|reservoir;elbow
+One [tie rod] broke, and the end cap opened on that side.|有一支繫桿斷了，那一側的端蓋就鬆開了。|suction;breather
+This cylinder has a welded body, so it does not need a [tie rod].|這支油壓缸是焊接式缸體，所以不需要繫桿。|piston;fluid
+Each [tie rod] is a long steel bar with threads at both ends.|每支繫桿都是一根兩端有螺紋的長鋼棒。|bladder;O-ring
+
+@cushioning|n.|（行程末端的）緩衝|3
+End [cushioning] slows the piston just before it hits the cover.|末端緩衝會在活塞撞到端蓋之前讓它減速。|suction;filtration
+Turn the screw to adjust the [cushioning] at the end of the stroke.|轉動螺絲來調整行程終點的緩衝。|contamination;viscosity
+The cylinder bangs loudly at each end because it has no [cushioning].|這支油壓缸沒有緩衝，所以每次到終點都會大聲撞擊。|leakage;contamination
+With too much [cushioning], the piston moves very slowly over the last 20 mm.|緩衝調太強時，活塞在最後 20 mm 會動得很慢。|leakage;filtration
+For loads moving faster than 0.1 m/s, we recommend a cylinder with [cushioning].|負載速度超過 0.1 m/s 時，我們建議使用有緩衝的油壓缸。|cavitation;contamination
+Good [cushioning] reduces shock and makes the machine last longer.|良好的緩衝可以減少衝擊，讓機器更耐用。|cavitation;leakage
+
+@clevis|n.|U 形接頭；雙耳座|3
+The [clevis] has two ears with a pin through them.|U 形接頭有兩個耳片，中間穿一支插銷。|bladder;spool
+Put the pin through the [clevis] and lock it with a clip.|把插銷穿過 U 形接頭，再用扣環鎖住。|sight glass;fluid
+A rear [clevis] mount lets the cylinder swing as the arm moves.|後端雙耳座安裝方式，讓油壓缸能隨著手臂擺動。|tubing;breather
+The hole in the [clevis] became oval after two years of use.|用了兩年後，U 形接頭上的孔變成橢圓形。|viscosity;wiper
+We screwed a [clevis] onto the rod end to connect it to the lever.|我們在活塞桿端鎖上 U 形接頭，好和拉桿連接。|reservoir;end cap
+Grease the pin of the [clevis] every week, or it will squeak.|U 形接頭的插銷每週要上油脂，不然會吱吱叫。|tubing;fluid
+
+@trunnion|n.|耳軸；樞軸|3
+The cylinder swings on a [trunnion] welded to the middle of its body.|油壓缸靠焊在缸體中段的耳軸擺動。|wiper;sight glass
+Each [trunnion] is a short round shaft that turns in a bearing block.|每個耳軸都是在軸承座裡轉動的短圓軸。|bladder;breather
+We chose a [trunnion] mount because the long cylinder must rotate around its center.|我們選耳軸式安裝，因為這支長油壓缸必須繞著中央轉動。|seal kit;tubing
+The dump truck's cylinder turns on two [trunnions], one on each side.|砂石車的油壓缸靠左右兩側各一個耳軸轉動。|strainer;O-ring
+Side load bent the [trunnion], and the cylinder could no longer swing freely.|側向負載把耳軸壓彎了，油壓缸無法再自由擺動。|fluid;suction
+Lubricate both [trunnions] so the cylinder can swing without noise.|兩個耳軸都要潤滑，油壓缸擺動時才不會有噪音。|sight glass;silencer
+
+@barrel|n.|缸筒|2
+The piston slides inside the [barrel] of the cylinder.|活塞在油壓缸的缸筒內滑動。|wiper;tie rod
+The [barrel] is a steel tube with a very smooth inner surface.|缸筒是一根內壁非常光滑的鋼管。|piston;bladder
+A deep scratch inside the [barrel] lets oil pass the piston.|缸筒內壁有深刮痕，油就會從活塞旁邊漏過去。|breather;wiper
+The [barrel] must be thick enough to hold 300 bar.|缸筒壁厚必須足以承受 300 bar。|stroke;wiper
+The outside of the [barrel] is painted gray, but the inside is polished.|缸筒外面漆成灰色，內部則經過拋光。|O-ring;viscosity
+Something heavy fell on the cylinder and dented the [barrel].|有重物掉在油壓缸上，把缸筒砸凹了。|suction;flow rate
+
+@chamber|n.|腔室；油室|2
+Oil fills the rear [chamber] and pushes the piston forward.|油充滿後側腔室，把活塞往前推。|wiper;stroke
+The piston separates the two [chambers] of the cylinder.|活塞把油壓缸的兩個腔室隔開。|stroke;port
+Air is trapped in the upper [chamber], so the movement is not smooth.|空氣困在上方腔室裡，所以動作不順。|rod;tie rod
+The bladder divides the accumulator into a gas side and an oil [chamber].|氣囊把蓄壓器分成氣體側和油室。|gauge;spool
+When the rod-side [chamber] is full, the cylinder is fully retracted.|有桿側腔室充滿油時，油壓缸就完全縮回。|bearing;viscosity
+We measured the pressure in both [chambers] to check for internal leakage.|我們量測兩個腔室的壓力，檢查有沒有內洩。|stroke;wiper
+
+@seal kit|n.|油封包；密封件組|2
+The [seal kit] contains all the O-rings and seals for one cylinder.|油封包裡有一支油壓缸所需的全部 O 型環和油封。|power unit;drip pan
+Order a [seal kit] with the correct bore and rod size.|訂購油封包時，缸徑和桿徑要正確。|dew point;fluid
+We always send a spare [seal kit] with each new cylinder.|每支新油壓缸出貨時，我們都會附一份備用油封包。|flow rate;pressure
+The rubber parts in this [seal kit] are five years old, so do not use them.|這份油封包裡的橡膠件已經放了五年，不要使用。|heat exchanger;gauge
+One [seal kit] is enough to repair the leaking cylinder.|一份油封包就夠修好這支漏油的油壓缸。|bore;power unit
+The technician replaced every seal, using the [seal kit] from the storeroom.|技師用倉庫裡的油封包，把所有油封都換掉了。|strainer;clevis
+
+@intensifier|n.|增壓器；增壓缸|3
+The [intensifier] turns 7 bar of air pressure into 200 bar of oil pressure.|增壓器把 7 bar 的空氣壓力變成 200 bar 的油壓。|silencer;heat exchanger
+An [intensifier] uses a large piston to push a small one and raise the pressure.|增壓器用大活塞推動小活塞，把壓力提高。|strainer;bladder
+Water jet cutting needs 4,000 bar, so the machine has an [intensifier].|水刀切割需要 4,000 bar，所以機器裝有增壓器。|breather;regulator
+The pump gives only 100 bar; the [intensifier] increases it to 400 bar.|泵浦只能提供 100 bar，增壓器再把它提高到 400 bar。|relief valve;reservoir
+The clamp needs higher pressure than the pump can give, so we added an [intensifier].|夾具需要的壓力高於泵浦能提供的，所以我們加了增壓器。|breather;strainer
+With a ratio of 10 to 1, the [intensifier] makes 60 bar from 6 bar.|增壓比 10 比 1 時，增壓器可以把 6 bar 變成 60 bar。|filter;silencer
+
+# 氣壓
+@vacuum|n.|真空；負壓|2
+The pump removes the air from the box to create a [vacuum].|幫浦把箱子裡的空氣抽掉，形成真空。|leak;sludge
+If there is a small leak, the [vacuum] disappears and the part falls.|只要有一點漏氣，真空就會消失，零件也會掉下來。|fluid;stroke
+The robot uses [vacuum] to pick up glass sheets.|機器人利用真空吸取玻璃板。|contamination;sludge
+A blocked breather creates a [vacuum] in the tank as the oil goes out.|通氣器堵塞時，油流出去後油箱內會形成真空。|pinhole;stroke
+Check that the [vacuum] reaches minus 80 kPa before lifting the panel.|吊起面板之前，先確認真空度達到負 80 kPa。|viscosity;dew point
+Air rushed in and broke the [vacuum] when we opened the valve.|我們一打開閥，空氣就衝進去，破壞了真空。|gripper;contamination
+
+@suction cup|n.|吸盤|2
+The rubber [suction cup] sticks to the flat glass and lifts it.|橡膠吸盤吸住平整的玻璃，把它吊起來。|air tank;silencer
+A [suction cup] cannot hold a rough or dusty surface.|吸盤吸不住粗糙或有灰塵的表面。|regulator;reed switch
+Four [suction cups] pick up the cardboard box from above.|四個吸盤從上方吸起紙箱。|air dryer;check valve
+The edge of the [suction cup] is cracked, so it loses its grip.|吸盤邊緣裂了，所以吸不住東西。|flow rate;regulator
+Use a larger [suction cup] for heavy metal sheets.|較重的金屬板要用大一點的吸盤。|sight glass;silencer
+The [suction cup] left a round mark on the painted panel.|吸盤在烤漆面板上留下一圈圓形痕跡。|dew point;air tank
+
+@gripper|n.|夾爪|2
+The robot's [gripper] closes and picks up the part.|機器人的夾爪合起來，把零件夾起。|silencer;compressor
+The [gripper] dropped the bottle because the air pressure was too low.|氣壓太低，夾爪把瓶子弄掉了。|air dryer;reservoir
+Its two fingers are too short, so we need a bigger [gripper].|它的兩支爪指太短，我們需要更大的夾爪。|regulator;silencer
+Add rubber pads to the [gripper] so it does not scratch the product.|在夾爪上加橡膠墊，才不會刮傷產品。|dew point;compressor
+The sensor tells the robot whether the [gripper] is holding a part.|感測器會告訴機器人夾爪有沒有夾到零件。|breather;air tank
+When the [gripper] opens, the box falls onto the conveyor.|夾爪打開時，箱子就落到輸送帶上。|pressure drop;regulator
+
+@air dryer|n.|空氣乾燥機|2
+The [air dryer] removes water from the compressed air.|空氣乾燥機去除壓縮空氣中的水分。|air tank;silencer
+Water came out of the air tools because the [air dryer] had failed.|空氣乾燥機故障，所以氣動工具噴出水來。|gripper;silencer
+Install the [air dryer] after the tank so that only dry air enters the factory.|把空氣乾燥機裝在儲氣桶後面，讓進廠的空氣都是乾的。|suction cup;reed switch
+The [air dryer] cools the air to 3°C, and the water turns into drops.|空氣乾燥機把空氣冷卻到 3°C，水氣就凝結成水滴。|regulator;intensifier
+In the rainy season, the [air dryer] has to remove much more moisture.|雨季時，空氣乾燥機要去除的水氣多很多。|silencer;gripper
+Rust in the air pipes shows that we need an [air dryer].|空氣管路生鏽，表示我們需要一台空氣乾燥機。|suction cup;reed switch
+
+@silencer|n.|消音器|2
+Screw a [silencer] into the exhaust port to reduce the noise.|在排氣口鎖上消音器來降低噪音。|sight glass;reed switch
+Without a [silencer], the air valve is painfully loud.|沒有消音器，氣閥的聲音大到刺耳。|suction cup;air tank
+The [silencer] is full of dust, so the air cannot get out quickly.|消音器積滿灰塵，空氣無法快速排出。|dew point;reed switch
+This small bronze [silencer] cuts the exhaust noise by 20 decibels.|這個小小的青銅消音器能把排氣噪音降低 20 分貝。|air dryer;regulator
+Someone removed the [silencer], and now the machine hisses loudly at each cycle.|有人把消音器拆掉，現在機器每個循環都發出很大的嘶嘶聲。|gauge;suction cup
+A new [silencer] on each exhaust made the workshop much quieter.|每個排氣口都裝上新的消音器後，廠房安靜多了。|pressure switch;gauge
+
+@air tank|n.|儲氣桶|1
+The [air tank] stores compressed air for the whole workshop.|儲氣桶儲存整個廠房要用的壓縮空氣。|air dryer;regulator
+Open the valve at the bottom of the [air tank] to drain the water.|打開儲氣桶底部的閥，把水排掉。|suction cup;gripper
+A larger [air tank] means the compressor starts less often.|儲氣桶越大，空壓機啟動的次數就越少。|dew point;silencer
+The [air tank] holds 500 liters at 8 bar.|這個儲氣桶容量 500 公升，壓力 8 bar。|regulator;reed switch
+By law, a pressurized [air tank] must be inspected regularly.|依法規定，受壓的儲氣桶必須定期檢查。|dew point;exhaust
+After the compressor stopped, there was enough air in the [air tank] for ten minutes.|空壓機停止後，儲氣桶裡的空氣還夠用十分鐘。|silencer;suction cup
+
+@compressed air|n.|壓縮空氣|1
+[Compressed air] is stored in a tank and drives the pneumatic tools.|壓縮空氣存在儲氣桶裡，用來驅動氣動工具。|mineral oil;condensate
+Never point [compressed air] at your skin or eyes.|絕對不要把壓縮空氣對著皮膚或眼睛吹。|back pressure;dew point
+We use [compressed air] to blow chips off the finished parts.|我們用壓縮空氣吹掉成品上的鐵屑。|mineral oil;vacuum
+[Compressed air] is expensive, so fix every leak you can hear.|壓縮空氣很貴，所以聽得到的漏氣都要修好。|dew point;sludge
+The compressor makes [compressed air] at 7 bar for the packing line.|空壓機為包裝線製造 7 bar 的壓縮空氣。|mineral oil;vacuum
+Dry the part with [compressed air] after you wash it.|零件洗完後，用壓縮空氣吹乾。|mineral oil;condensate
+
+@exhaust|n./v.|排氣；排出（廢氣）|2
+The used air leaves the valve through the [exhaust] port.|用過的空氣從排氣口離開閥。|inlet;suction
+Do not block the [exhaust], or the cylinder will not move.|不要堵住排氣口，否則氣缸不會動。|stroke;setting
+The noise comes from the [exhaust] when the air leaves the valve.|空氣離開閥時，噪音是從排氣口來的。|inlet;vacuum
+The valve [exhausts] the air from the front chamber as the piston moves out.|活塞伸出時，閥會把前側腔室的空氣排出去。|refill;pressurize
+Oil mist from the [exhaust] makes the wall dirty.|排氣中的油霧把牆壁弄髒了。|inlet;stroke
+We lead the [exhaust] outside through a pipe, so the cleanroom stays clean.|我們用管子把排氣引到室外，讓無塵室保持乾淨。|inlet;stroke
+
+@condensate|n.|冷凝水|3
+Drain the [condensate] from the air tank every morning.|每天早上把儲氣桶裡的冷凝水排掉。|dew point;thrust
+Warm, wet air cools down in the pipe and turns into [condensate].|溫暖潮濕的空氣在管子裡冷卻，變成冷凝水。|vacuum;sludge
+The automatic drain valve lets the [condensate] out every 30 minutes.|自動排水閥每 30 分鐘排出一次冷凝水。|vacuum;stroke
+[Condensate] in the air line can rust the valves and cylinders.|空氣管路裡的冷凝水會讓閥和氣缸生鏽。|nitrogen;velocity
+The bowl under the air filter is full of [condensate].|空氣過濾器下方的水杯積滿了冷凝水。|vacuum;velocity
+The [condensate] from an oil-type compressor contains oil, so do not pour it down the sink.|有油式空壓機的冷凝水含油，不要倒進水槽。|dew point;stroke
+
+@dew point|n.|露點|3
+Water starts to form when the air cools to its [dew point].|空氣冷卻到露點時，水就會開始凝結。|flash point;flow rate
+The dryer keeps the air at a [dew point] of 3°C.|乾燥機把空氣的露點維持在 3°C。|displacement;flow rate
+A lower [dew point] means the compressed air is drier.|露點越低，表示壓縮空氣越乾燥。|flow rate;viscosity
+For painting, we need very dry air with a [dew point] of minus 40°C.|噴漆需要非常乾燥、露點為零下 40°C 的空氣。|working pressure;consumption
+If the pipe is colder than the [dew point], water drops will appear inside it.|如果管子的溫度低於露點，裡面就會出現水滴。|flash point;thrust
+The sensor measures the [dew point] to show how much moisture is in the air.|感測器量測露點，顯示空氣中有多少水氣。|displacement;back pressure
+
+@reed switch|n.|磁簧開關|3
+The magnet on the piston turns on the [reed switch].|活塞上的磁鐵會讓磁簧開關導通。|pressure switch;silencer
+Slide the [reed switch] along the cylinder until its light comes on.|沿著氣缸移動磁簧開關，直到燈亮起。|end cap;silencer
+The [reed switch] tells the PLC that the cylinder is fully extended.|磁簧開關會通知 PLC 氣缸已經完全伸出。|dew point;suction cup
+A strong magnetic field nearby can make the [reed switch] give a false signal.|附近的強磁場可能讓磁簧開關發出錯誤訊號。|check valve;strainer
+The [reed switch] is outside the cylinder and feels the magnet through the wall.|磁簧開關裝在氣缸外面，隔著缸壁感應磁鐵。|pressure switch;piston
+We moved the [reed switch] 5 mm because the signal came too early.|訊號來得太早，所以我們把磁簧開關移了 5 mm。|air tank;condensate
+
+@shock absorber|n.|緩衝器；避震器|2
+The [shock absorber] stops the moving table gently at the end.|緩衝器讓移動的工作台在終點平穩停下。|limit switch;air dryer
+Replace the [shock absorber] when the slide starts to bang.|滑台開始發出撞擊聲時，就要更換緩衝器。|sight glass;dew point
+A [shock absorber] turns the energy of the moving load into heat.|緩衝器把移動負載的能量轉成熱。|reed switch;ball valve
+The slide hits too hard; please install a bigger [shock absorber].|滑台撞得太大力，請裝大一點的緩衝器。|air tank;pressure switch
+Oil leaked out of the [shock absorber], so it no longer softens the impact.|緩衝器漏油，所以無法再緩和衝擊。|silencer;reed switch
+Calculate the weight and speed of the load before choosing a [shock absorber].|選緩衝器之前，先計算負載的重量和速度。|dew point;sight glass
+
+@airtight|adj.|氣密的；不漏氣的|2
+The box must be [airtight], or the vacuum will be lost.|箱子必須氣密，否則真空會消失。|pneumatic;residual
+Use sealing tape on the threads to make the joint [airtight].|在螺紋上纏止洩帶，讓接頭不漏氣。|loose;pneumatic
+We put soapy water on the joint and saw no bubbles, so it is [airtight].|我們在接頭塗肥皂水，沒看到氣泡，所以它是氣密的。|loose;worn
+An old rubber gasket is no longer [airtight] after it dries and cracks.|舊橡膠墊片乾裂之後就不再氣密了。|brittle;flammable
+Store the powder in an [airtight] container to keep moisture out.|粉末要存放在密封不透氣的容器裡，避免受潮。|hydraulic;worn
+The tank lost no pressure overnight, which proves that it is [airtight].|桶子放了一夜壓力都沒掉，證明它是氣密的。|rotary;stuck
+
+# 量測與試驗
+@sight glass|n.|油位視窗；視液窗|2
+Look at the [sight glass] on the side of the tank to check the oil level.|看油箱側面的油位視窗來確認油位。|breather;strainer
+I can see bubbles in the oil through the [sight glass].|透過油位視窗可以看到油裡有氣泡。|check valve;end cap
+The [sight glass] is so dirty that nobody can see the oil inside.|油位視窗太髒，沒人看得到裡面的油。|suction cup;accumulator
+The oil level should be in the middle of the [sight glass].|油位應該在油位視窗的中間。|heat exchanger;quick coupler
+Milky oil in the [sight glass] tells you that water has entered the tank.|油位視窗裡的油呈乳白色，表示有水進到油箱。|tie rod;silencer
+The clear plastic [sight glass] cracked, and oil ran down the tank.|透明塑膠油位視窗裂了，油沿著油箱流下來。|manifold;check valve
+
+@transducer|n.|傳感器；換能器|3
+The [transducer] changes pressure into a 4–20 mA signal.|傳感器把壓力轉換成 4–20 mA 的訊號。|relief valve;gauge
+Connect the pressure [transducer] to the PLC with a shielded cable.|用屏蔽電纜把壓力傳感器接到 PLC。|orifice;fluid
+The screen shows zero because the wire to the [transducer] is broken.|因為傳感器的電線斷了，螢幕顯示為零。|check valve;heat exchanger
+A position [transducer] inside the cylinder sends the exact rod position to the controller.|油壓缸內的位置傳感器會把活塞桿的精確位置傳給控制器。|cushioning;strainer
+Unlike a simple gauge, a [transducer] lets the computer record the pressure.|和簡單的壓力錶不同，傳感器能讓電腦記錄壓力。|strainer;breather
+The output of the [transducer] was 2% too high, so we calibrated it.|傳感器的輸出偏高 2%，所以我們做了校正。|reservoir;tie rod
+
+@test bench|n.|試驗台|2
+Every pump runs on the [test bench] for one hour before delivery.|每台泵浦交貨前都要在試驗台上運轉一小時。|drip pan;end cap
+Mount the cylinder on the [test bench] and raise the pressure to 300 bar.|把油壓缸裝到試驗台上，把壓力升到 300 bar。|sight glass;air dryer
+The [test bench] records the pressure, flow and temperature of each valve.|試驗台會記錄每個閥的壓力、流量和溫度。|drip pan;seal kit
+We could not repeat the customer's problem on our [test bench].|我們在自己的試驗台上無法重現客戶的問題。|tie rod;viscosity
+Our new [test bench] can check four cylinders at the same time.|我們的新試驗台可以同時測試四支油壓缸。|seal kit;reservoir
+The valve passed on the [test bench] but failed on the real machine.|這個閥在試驗台上通過測試，裝到實機卻故障。|stroke;viscosity
+
+@bladder|n.|（蓄壓器的）氣囊；皮囊|3
+The rubber [bladder] inside the accumulator holds the nitrogen.|蓄壓器裡的橡膠氣囊裝著氮氣。|spool;strainer
+The [bladder] broke, and nitrogen mixed with the oil.|氣囊破了，氮氣混進油裡。|sight glass;heat exchanger
+Fill the [bladder] with nitrogen slowly, or it may tear.|慢慢把氮氣充進氣囊，否則可能會撕裂。|gauge;tie rod
+When oil enters the accumulator, the [bladder] is squeezed and the gas pressure rises.|油進入蓄壓器時，氣囊受到擠壓，氣體壓力就上升。|breather;wiper
+Choose a [bladder] made of a rubber that suits the oil.|選擇橡膠材質適合這種油的氣囊。|power unit;tie rod
+No gas comes out of the valve, so the [bladder] must have a hole in it.|氣閥沒有氣體出來，所以氣囊一定破洞了。|viscosity;spool
+
+# 參數
+@back pressure|n.|背壓|2
+A long return line creates [back pressure] on the outlet side.|太長的回油管會在出口側產生背壓。|filtration;stroke
+High [back pressure] in the return line works against the piston and slows it down.|回油管的背壓太高，會抵抗活塞、讓它變慢。|displacement;consumption
+The [back pressure] in the return line should stay below 5 bar.|回油管裡的背壓應該保持在 5 bar 以下。|stroke;bore
+A little [back pressure] makes the downward movement smoother.|一點點背壓可以讓下降動作更平順。|contamination;leakage
+A blocked return filter causes [back pressure] behind it, and the shaft seal may fail.|回油濾網堵塞會造成背壓，軸封可能因此損壞。|clearance;stroke
+We removed two elbows from the return line, and the [back pressure] fell to 2 bar.|我們拿掉回油管上的兩個彎頭，背壓就降到 2 bar。|bore;viscosity
+
+@working pressure|n.|工作壓力；使用壓力|1
+The normal [working pressure] of this machine is 160 bar.|這台機器的正常工作壓力是 160 bar。|flow rate;stroke
+Choose a hose with a [working pressure] higher than that of the system.|選用使用壓力高於系統壓力的軟管。|viscosity;consumption
+The test pressure is 1.5 times the [working pressure].|測試壓力是工作壓力的 1.5 倍。|viscosity;flow rate
+If you raise the [working pressure] from 100 to 200 bar, the force doubles.|如果把工作壓力從 100 提高到 200 bar，力就加倍。|stroke;dew point
+The maximum [working pressure], 250 bar, is printed on the hose.|最高使用壓力 250 bar 印在軟管上。|leakage;displacement
+The cylinder was damaged because the [working pressure] was 80 bar over the limit.|因為工作壓力超過上限 80 bar，油壓缸損壞了。|flow rate;dew point
+
+@thrust|n.|推力|3
+The cylinder produces a [thrust] of 50 kN when it pushes.|油壓缸推出時產生 50 kN 的推力。|stroke;flow rate
+To calculate the [thrust], multiply the pressure by the piston area.|把壓力乘以活塞面積，就能算出推力。|stroke;viscosity
+The pushing [thrust] is larger than the pulling force because of the rod.|因為有活塞桿，推力比拉力大。|clearance;leakage
+We need more [thrust] to push the heavy block up the slope.|我們需要更大的推力，才能把沉重的物塊推上斜坡。|leakage;viscosity
+At only 5 bar, the air cylinder does not have enough [thrust] to press the pin in.|只有 5 bar 時，氣缸的推力不夠把銷子壓進去。|stroke;exhaust
+A bigger bore increases the [thrust] at the same pressure.|缸徑越大，同樣壓力下的推力就越大。|viscosity;velocity
+
+@velocity|n.|速度；流速|3
+The oil [velocity] in the suction pipe should be below 1 meter per second.|吸油管內的油流速應該低於每秒 1 公尺。|viscosity;pressure
+A narrow pipe increases the [velocity] of the oil and makes more noise.|管子越細，油的流速越快，噪音也越大。|viscosity;filtration
+The [velocity] of the piston depends on the flow and the piston area.|活塞的速度取決於流量和活塞面積。|viscosity;contamination
+The sensor shows a [velocity] of 0.3 m/s as the cylinder moves out.|油壓缸伸出時，感測器顯示速度是 0.3 m/s。|displacement;pressure
+Reduce the [velocity] near the end so the load does not hit the stop.|在接近終點時降低速度，負載才不會撞上止擋。|clearance;contamination
+We doubled the flow, and the rod's [velocity] also doubled.|我們把流量加倍，活塞桿的速度也跟著加倍。|stroke;viscosity
+
+@pulsation|n.|脈動|3
+Every piston in the pump causes a small pressure [pulsation].|泵浦裡的每支柱塞都會造成微小的壓力脈動。|consumption;setting
+The gauge needle shakes because of the [pulsation] from the pump.|泵浦造成的脈動讓壓力錶指針抖動。|viscosity;consumption
+An accumulator near the pump makes the [pulsation] smaller and the flow smoother.|泵浦附近的蓄壓器能減少脈動，讓油流更平穩。|passage;viscosity
+Flow [pulsation] makes the pipes shake and hum.|流量脈動會讓管子震動並嗡嗡作響。|filtration;setting
+A pump with more pistons has less [pulsation], so it runs more quietly.|柱塞數越多的泵浦脈動越小，運轉也越安靜。|displacement;filtration
+On the screen, the [pulsation] looks like small, regular waves on the pressure line.|在螢幕上，脈動看起來像壓力曲線上規律的小波浪。|cushioning;leakage
+
+@pressure spike|n.|壓力突波；瞬間高壓|3
+Closing the valve too fast causes a [pressure spike].|閥關得太快會造成壓力突波。|pressure drop;dew point
+The [pressure spike] lasted only 10 milliseconds but reached 400 bar.|壓力突波只持續 10 毫秒，卻高達 400 bar。|flow rate;pressure drop
+Hoses fail early when each cycle has a [pressure spike] far above the normal level.|如果每個循環都有遠高於正常值的壓力突波，軟管就會提早損壞。|pressure drop;setting
+We added an accumulator to absorb the [pressure spike] when the cylinder stops suddenly.|我們加了蓄壓器，吸收油壓缸突然停止時的壓力突波。|flow rate;stroke
+The slow gauge did not show the [pressure spike], but the fast sensor did.|反應慢的壓力錶沒顯示出壓力突波，但高速感測器測到了。|orifice;viscosity
+A [pressure spike] broke the gauge, although the system normally runs at 150 bar.|雖然系統平常在 150 bar 運轉，一個壓力突波還是弄壞了壓力錶。|pressure drop;vacuum
+
+@orifice|n.|節流孔；小孔口|3
+Only a little oil can flow through the tiny [orifice] in the valve.|閥裡的節流孔很小，只能讓一點點油流過。|spool;gauge
+A 0.8 mm [orifice] limits the flow to the cylinder.|0.8 mm 的節流孔限制流到油壓缸的流量。|O-ring;reservoir
+Dirt blocked the [orifice], and no oil could pass.|髒東西堵住節流孔，油就過不去了。|stroke;viscosity
+Drill a larger [orifice] if the cylinder moves too slowly.|如果油壓缸動作太慢，就把節流孔鑽大一點。|spool;pressure
+The [orifice] is so small that you need a pin to clean it.|這個節流孔小到要用針才能清理。|reservoir;viscosity
+Oil gets hot when it is forced through a narrow [orifice].|油被擠過狹窄的節流孔時會變熱。|gauge;tie rod
+
+@setting|n.|設定；設定值|1
+The [setting] of the relief valve is 200 bar.|釋壓閥的設定值是 200 bar。|stroke;leakage
+Someone changed the pressure [setting] without telling anyone.|有人沒告訴任何人就改了壓力設定。|contamination;leakage
+Write down the old [setting] before you turn the screw.|轉螺絲之前，先記下原本的設定值。|contamination;fluid
+Return the regulator to its original [setting] after the test.|測試後，把調壓閥調回原來的設定。|sludge;stroke
+The correct [setting] for each valve is listed in the manual.|每個閥的正確設定值都列在手冊裡。|leakage;condensate
+A low [setting] is fine for thin plates, but thick plates need more pressure.|薄板用低設定就好，但厚板需要更大的壓力。|leakage;sludge
+
+@consumption|n.|消耗量；耗用|2
+The air [consumption] of this machine is 200 liters per minute.|這台機器的空氣消耗量是每分鐘 200 公升。|contamination;viscosity
+Fixing the leaks reduced our power [consumption] by 15%.|修好漏氣後，我們的耗電量減少了 15%。|contamination;stroke
+Add up the air [consumption] of all the tools before choosing a compressor.|選空壓機之前，先把所有工具的空氣消耗量加總。|exhaust;viscosity
+The new pump cuts energy [consumption] because it stops when no oil is needed.|新泵浦不需要供油時會停止，因此能降低耗能。|filtration;leakage
+Oil [consumption] went up, so there must be a leak somewhere.|油的消耗量增加，一定是哪裡在漏。|viscosity;filtration
+Our monthly report compares the electricity [consumption] of each production line.|我們的月報比較每條產線的用電量。|displacement;contamination
+
+# 油品
+@fluid|n.|流體；油液|1
+The [fluid] in the system carries power from the pump to the cylinder.|系統裡的油液把動力從泵浦傳到油壓缸。|breather;end cap
+Do not mix two types of hydraulic [fluid] in the same tank.|不要把兩種液壓油混在同一個油箱裡。|tubing;spool
+Hydraulic [fluid] also lubricates and cools the moving parts.|液壓油也能潤滑和冷卻運動零件。|vacuum;leakage
+If the [fluid] looks dark and smells burnt, change it.|如果油液顏色變深、有焦味，就要更換。|setting;thrust
+A [fluid] can be a liquid or a gas, such as oil or air.|流體可以是液體或氣體，例如油或空氣。|sludge;orifice
+Near the furnace, we use a fire-resistant [fluid] instead of mineral oil.|在爐子附近，我們使用抗燃油液，而不用礦物油。|pressure;vacuum
+
+@sludge|n.|油泥|3
+Thick black [sludge] covered the bottom of the old oil tank.|舊油箱底部覆蓋著一層又黑又稠的油泥。|vacuum;exhaust
+Old oil and water can form [sludge], which blocks the filter.|老化的油和水會形成油泥，堵住濾網。|suction;velocity
+We had to scrape the [sludge] out of the tank with a plastic shovel.|我們得用塑膠鏟把油泥從油箱裡刮出來。|pressure;pulsation
+The oil was not changed for ten years, so the valves were full of [sludge].|油十年沒換，閥裡積滿了油泥。|nitrogen;thrust
+[Sludge] is soft and sticky, unlike hard metal particles.|油泥又軟又黏，和堅硬的金屬顆粒不同。|debris;exhaust
+Changing the oil on time prevents [sludge] from building up in the reservoir.|按時換油可以防止油泥在油箱裡堆積。|filtration;suction
+
+@debris|n.|碎屑；雜質|2
+Metal [debris] from the broken pump spread through all the pipes.|損壞泵浦的金屬碎屑擴散到所有管子裡。|pressure;condensate
+Clean the [debris] out of the manifold after drilling.|鑽孔後把油路板裡的碎屑清乾淨。|flow rate;thrust
+The strainer catches large [debris] such as chips and bits of rubber.|粗濾網會攔住較大的雜質，例如鐵屑和橡膠碎片。|foam;moisture
+A piece of [debris] got under the valve seat, so it could not close.|有一片碎屑跑到閥座底下，所以閥關不起來。|suction;pressure
+Cover the open ports so that no [debris] falls in while you work.|把開著的油口蓋住，作業時才不會有碎屑掉進去。|leakage;back pressure
+We found hard [debris] in the filter: small pieces of a broken bearing.|我們在濾網裡發現堅硬的碎屑，是破損軸承的小碎片。|sludge;foam
+
+@milky|adj.|乳白色的；像牛奶般混濁的|2
+[Milky] oil usually means that water has mixed with it.|油呈乳白色通常表示混到水了。|pneumatic;airtight
+The oil in the sight glass turned from clear yellow to [milky] white.|油位視窗裡的油從清澈的黃色變成乳白色。|rotary;brittle
+After the cooler leaked, the hydraulic oil became [milky].|冷卻器漏水後，液壓油變成乳白色。|airtight;brittle
+Change the oil if it stays [milky] after standing overnight.|如果靜置一夜後油還是乳白混濁，就要換油。|transparent;jerky
+The oil looked [milky], so the lab checked how much water was in it.|油看起來呈乳白色，所以實驗室檢查了裡面的含水量。|double-acting;loose
+Good oil is clear, not [milky] like coffee with cream.|好的油是清澈的，不會像加了奶精的咖啡那樣混濁。|transparent;tight
+
+@foam#2|n./v.|泡沫；起泡|2
+White [foam] on top of the oil shows that air is getting in.|油面上的白色泡沫表示有空氣跑進去。|debris;thrust
+The oil [foams] when the return line ends above the oil level.|回油管末端高於油面時，油就會起泡。|seize;retract
+A layer of [foam] 5 cm thick was floating in the tank.|油箱裡浮著一層 5 公分厚的泡沫。|suction;pressure
+Let the oil rest for an hour, and the [foam] will disappear.|讓油靜置一小時，泡沫就會消失。|orifice;scratch
+Good hydraulic oil has an additive that keeps it from [foaming].|好的液壓油含有防止起泡的添加劑。|retract;lubricate
+Because it is full of air, [foam] cannot carry pressure like normal oil.|因為充滿空氣，泡沫無法像正常的油那樣傳遞壓力。|debris;nitrogen
+
+@bubble#2|n.|氣泡|2
+Small air [bubbles] in the oil make the cylinder move unevenly.|油裡的小氣泡會讓油壓缸動作不順。|orifice;pressure
+Soapy water forms [bubbles] where the air is leaking.|漏氣的地方，肥皂水會冒出氣泡。|sludge;debris
+Wait until no more [bubbles] come out of the bleed screw, then close it.|等排氣螺絲不再冒出氣泡，再把它鎖緊。|orifice;thread
+We put the valve under water at 6 bar and saw no [bubbles], so it is airtight.|我們把閥放進水中加壓到 6 bar，沒看到氣泡，所以它是氣密的。|debris;setting
+The [bubbles] rise to the surface when the oil stands in the tank.|油在油箱裡靜置時，氣泡會浮到表面。|sediment;setting
+Vapor [bubbles] collapse near the pump blades and damage the metal.|蒸氣氣泡在泵浦葉片附近破裂，損壞金屬。|seal;orifice
+
+@degrade|v.|劣化；變質|3
+Hydraulic oil [degrades] quickly when it runs above 80°C.|液壓油在 80°C 以上運轉時會很快劣化。|retract;freeze
+Water and heat [degrade] the oil and shorten its life.|水和高溫會讓油劣化，縮短使用壽命。|refill;improve
+The rubber seals [degraded] after years of contact with the wrong oil.|橡膠油封長年接觸不適合的油，已經劣化了。|synchronize;improve
+Oil that has [degraded] turns dark and smells burnt.|劣化的油顏色會變深，還有焦味。|freeze;extend
+Sunlight slowly [degrades] the plastic tubing, so it becomes hard and cracks.|陽光會讓塑膠管慢慢劣化，變硬而且龜裂。|lubricate;tighten
+Test the oil every six months to see whether it has started to [degrade].|每六個月化驗一次油，看看是否開始劣化。|retract;buckle
+
+@micron|n.|微米|2
+This filter stops particles larger than 10 [microns].|這個濾網能攔住大於 10 微米的顆粒。|liter;volt
+One [micron] is one thousandth of a millimeter.|一微米是千分之一公釐。|liter;bubble
+The gap between the spool and the body is only 5 [microns] wide.|閥芯和閥體之間的間隙只有 5 微米寬。|liter;horsepower
+A human hair is about 70 [microns] thick.|人的頭髮大約 70 微米粗。|horsepower;liter
+Servo valves need a 3-[micron] filter because their gaps are very small.|伺服閥需要 3 微米的濾網，因為它的間隙非常小。|volt;stroke
+The chrome layer on the rod is 25 [microns] thick.|活塞桿上的鍍鉻層厚 25 微米。|horsepower;volt
+
+@filtration|n.|過濾|3
+Better [filtration] keeps the oil clean and doubles the life of the pump.|更好的過濾能保持油的清潔，讓泵浦壽命加倍。|cavitation;leakage
+Fine [filtration] removes particles that you cannot see.|精密過濾能去除肉眼看不到的顆粒。|cushioning;leakage
+The servo system needs 3-micron [filtration] to protect its valves.|伺服系統需要 3 微米的過濾來保護閥件。|leakage;cavitation
+After 24 hours of [filtration], the oil was clean enough to use again.|過濾 24 小時後，油就乾淨到可以再次使用。|contamination;leakage
+Poor [filtration] let dirt reach the valves, and three of them got stuck.|過濾不良讓髒東西跑到閥裡，結果有三個閥卡住了。|cushioning;vacuum
+We added a side loop with its own pump for oil [filtration] while the machine is off.|我們加了一組獨立泵浦的旁路，機器停機時也能過濾油。|cushioning;cavitation
+
+# 故障
+@cavitation|n.|空蝕；氣蝕|3
+[Cavitation] happens when the pump cannot get enough oil and vapor bubbles form.|泵浦吸不到足夠的油、產生蒸氣氣泡時，就會發生空蝕。|filtration;cushioning
+The pump sounds as if it is full of small stones, which is a sign of [cavitation].|泵浦聽起來像裝滿小石頭，這是空蝕的徵兆。|filtration;cushioning
+[Cavitation] left hundreds of tiny holes in the metal surface of the pump.|空蝕在泵浦的金屬表面留下數百個小孔。|lubrication;consumption
+Use a larger suction pipe to prevent [cavitation].|用較粗的吸油管來防止空蝕。|filtration;displacement
+Oil that is too cold and thick can cause [cavitation] at the pump inlet.|油太冷太稠，可能在泵浦入口造成空蝕。|cushioning;compressed air
+Clean the blocked suction filter now, or [cavitation] will destroy the pump.|現在就清理堵塞的吸油濾網，否則空蝕會毀掉泵浦。|filtration;displacement
+
+@burst|v./n.|爆裂；爆開|2
+The old hose [burst] and sprayed oil all over the floor.|舊軟管爆裂，油噴得滿地都是。|retract;refill
+If the pressure goes above 600 bar, the pipe may [burst].|如果壓力超過 600 bar，管子可能會爆裂。|retract;seize
+A [burst] hose can injure anyone standing near the machine.|爆裂的軟管可能傷到站在機器附近的人。|residual;airtight
+We raised the pressure until the test pipe [burst] at 900 bar.|我們一直加壓，直到測試管在 900 bar 時爆裂。|retract;drain
+The tank could [burst] if the safety valve does not open.|如果安全閥沒有打開，桶子可能會爆裂。|retract;synchronize
+With a loud bang, the air hose [burst] and whipped across the room.|隨著一聲巨響，空氣軟管爆開並在室內亂甩。|retract;refill
+
+@chafe|v.|磨擦損傷；磨破|3
+The hose [chafes] against the frame every time the arm moves.|手臂每次移動，軟管都會跟機架磨擦。|clog;refill
+Put a plastic cover on the hose where it might [chafe].|在軟管可能磨到的地方套上塑膠護套。|refill;foam
+Two hoses [chafed] against each other until the steel wire showed.|兩條軟管互相磨擦，磨到鋼絲都露出來了。|vent;drain
+Clamp the hoses apart so that they cannot rub and [chafe].|用管夾把軟管分開，讓它們不會互相磨破。|retract;refill
+The outer rubber was [chafed] by the sharp edge of the bracket.|外層橡膠被支架的銳邊磨破了。|vent;pressurize
+Check whether any cable or hose is [chafing] on the moving parts.|檢查有沒有電纜或軟管在運動零件上磨擦。|flush;clog
+
+@kink|n./v.|（管子的）折彎；扭結|3
+There is a [kink] in the hose, so the air cannot pass.|軟管有一處折到了，空氣過不去。|thrust;fitting
+Do not [kink] the tubing when you bend it around the corner.|管子繞過轉角時，不要把它折到。|drain;pressurize
+The plastic tube [kinked] and stopped the air to the gripper.|塑膠管折到了，通往夾爪的空氣就斷了。|foam;vent
+Straighten the [kink] in the hose and the flow will return.|把軟管折到的地方弄直，流量就會恢復。|fitting;debris
+The hose was bent too sharply and now has a permanent [kink].|軟管彎得太急，現在有一個無法復原的折痕。|vacuum;orifice
+Use a larger bend radius so that the hose does not [kink].|用大一點的彎曲半徑，軟管才不會折到。|refill;synchronize
+
+@pinhole|n.|針孔；小孔|3
+Oil sprayed out through a [pinhole] in the hose.|油從軟管上的一個針孔噴出來。|thrust;magnet
+Never use your hand to look for a [pinhole], because high-pressure oil can go through your skin.|絕對不要用手去找針孔，因為高壓油會穿透皮膚。|setting;thread
+The leak came from a [pinhole] in the weld that we could hardly see.|漏油來自焊道上一個幾乎看不見的針孔。|bracket;kink
+Hold a piece of cardboard near the hose to find a [pinhole] leak safely.|拿一塊紙板靠近軟管，就能安全地找出針孔洩漏。|cushion;spool
+Rust made a [pinhole] in the pipe, and water drips from it.|生鏽在管子上蝕出一個小孔，水從那裡滴出來。|flange;kink
+Even a [pinhole] as small as 0.2 mm can waste a lot of compressed air.|即使是小到 0.2 mm 的針孔，也會浪費很多壓縮空氣。|flange;filter
+
+@drip|v./n.|滴；滴漏|2
+Oil is [dripping] from the valve, about one drop every minute.|油從閥上滴下來，大約每分鐘一滴。|burst;retract
+We heard water [drip] slowly from the pipe all night.|我們整晚都聽到水從管子慢慢滴下來。|clog;seize
+The slow [drip] under the pump left a small oil spot on the floor.|泵浦下方緩慢的滴漏在地上留下一小塊油漬。|vacuum;kink
+Put a cloth under the fitting to stop oil from [dripping] on the motor.|在接頭下方墊一塊布，防止油滴到馬達上。|rust;extend
+One [drip] per second adds up to many liters of oil a year.|每秒一滴，一年累積下來就是好幾公升的油。|stroke;hose
+Condensate [drips] from the cold pipe onto the electrical box.|冷凝水從冰冷的管子滴到電箱上。|burst;extend
+
+@leakage|n.|洩漏；洩漏量|2
+Internal [leakage] makes the cylinder move slowly even though no oil is seen outside.|內洩會讓油壓缸動作變慢，但外面看不到油。|filtration;cushioning
+The [leakage] of this valve must be less than 0.5 mL per minute.|這個閥的洩漏量必須小於每分鐘 0.5 mL。|setting;bore
+Worn seals increase the [leakage] past the piston.|磨損的油封會讓活塞處的洩漏量增加。|filtration;thrust
+We tested the cylinder for ten minutes and found no [leakage].|我們把油壓缸測試了十分鐘，沒有發現洩漏。|stroke;displacement
+The customer complained about oil [leakage] at the rod seal.|客戶抱怨活塞桿油封處漏油。|displacement;filtration
+A small amount of [leakage] through the spool is normal.|閥芯有少量洩漏是正常的。|thrust;setting
+
+@clog|v.|堵塞；塞住|2
+Dirt [clogged] the filter, and the oil could not pass through.|髒東西堵住濾網，油過不去。|lubricate;flush
+The small hole [clogs] easily, so use only clean oil.|這個小孔很容易堵住，所以只能用乾淨的油。|retract;burst
+If the breather gets [clogged] with dust, the tank cannot take in air.|通氣器如果被灰塵塞住，油箱就吸不到空氣。|pressurize;lubricate
+Do not wear out the pump by running it with a [clogged] suction filter.|不要在吸油濾網堵塞時運轉泵浦，那會加速磨損。|airtight;milky
+Thread tape came off and [clogged] the narrow passage in the valve.|止洩帶脫落，塞住了閥裡狹窄的油道。|flush;actuate
+Paint had [clogged] the spray nozzle, so nothing came out.|油漆塞住了噴嘴，所以什麼都噴不出來。|flush;extend
+
+@stuck|adj.|卡住的；動不了的|1
+The spool is [stuck], so the cylinder will not change direction.|閥芯卡住了，所以油壓缸不會換向。|airtight;smooth
+The valve got [stuck] because there was dirt in the oil.|因為油裡有髒東西，閥卡住了。|airtight;magnetic
+The piston is [stuck] halfway and will not move in or out.|活塞卡在一半，進退都動不了。|loose;residual
+I pushed the lever hard, but it was [stuck].|我用力推拉桿，但它卡住了。|loose;milky
+A [stuck] relief valve cannot open and protect the system.|卡住的釋壓閥無法打開來保護系統。|smooth;reliable
+The gauge needle is [stuck] at 50 bar even when the pump is off.|就算泵浦關了，錶的指針還是卡在 50 bar。|jerky;loose
+
+@drift|v./n.|（未操作時）緩慢下滑；漂移|3
+The table [drifts] down about 2 mm per hour when the pump is off.|泵浦關閉時，工作台每小時會慢慢下滑約 2 mm。|burst;clog
+Internal leakage lets the cylinder [drift] slowly under load.|內洩會讓油壓缸在負載下慢慢滑動。|refill;clog
+To stop the [drift], we added a check valve near the cylinder.|為了防止下滑，我們在油壓缸附近加了單向閥。|filtration;thrust
+The raised arm had [drifted] 5 cm lower by the next morning.|到了隔天早上，舉起的手臂已經下滑了 5 公分。|refill;pressurize
+Measure the [drift] by marking the rod position and checking it an hour later.|在活塞桿上做位置記號，一小時後再檢查，就能量出下滑量。|filtration;foam
+The load must not [drift] while a worker is under it, so lock it with a pin.|有人在負載下方時，負載絕對不能下滑，所以要用插銷鎖住。|clog;drain
+
+@jerky|adj.|一頓一頓的；不平順的|3
+Air in the oil makes the cylinder's movement [jerky].|油裡有空氣會讓油壓缸的動作一頓一頓的。|smooth;milky
+The table moves in a [jerky] way: it stops, jumps, and stops again.|工作台動作一頓一頓的：停一下、跳一下，又停下來。|steady;smooth
+At very low speed, dry seals cause [jerky] motion.|在極低速時，乾澀的油封會造成動作不順。|smooth;airtight
+The [jerky] movement of the arm made the load swing.|手臂一頓一頓的動作讓負載搖晃。|milky;steady
+After we bled the air, the motion was no longer [jerky].|我們排掉空氣後，動作就不再一頓一頓的了。|smooth;brittle
+A [jerky] start shakes the glass, so set a slower ramp on the valve.|啟動時一頓一頓會震動玻璃，所以把閥的斜坡時間調慢一點。|gentle;airtight
+
+@worn|adj.|磨損的；磨耗的|2
+The lip of this seal is thin and [worn] after five years of use.|這個油封用了五年，唇口已經磨薄、磨損了。|brand-new;airtight
+The pump is ten years old, and its gears are badly [worn].|這台泵浦用了十年，齒輪磨損得很嚴重。|airtight;milky
+A [worn] piston ring lets oil pass from one side to the other.|磨損的活塞環會讓油從一側漏到另一側。|airtight;brand-new
+The tires of the forklift are [worn] smooth.|堆高機的輪胎已經磨平了。|jerky;magnetic
+If the wiper is [worn], dust will get into the cylinder.|如果刮塵圈磨損，灰塵就會跑進油壓缸。|airtight;single-acting
+The coupling teeth were so [worn] that the pump shaft slipped.|聯軸器的齒磨損得太厲害，泵浦軸都打滑了。|sharp;hydraulic
+
+@buckle|v.|挫屈；受壓彎曲|3
+A long, thin rod may [buckle] under a heavy push load.|細長的活塞桿在很大的推力負載下可能會挫屈。|leak;shorten
+The rod [buckled] because the load was too heavy for its length.|以那個長度來說負載太重，活塞桿就挫屈了。|clog;evaporate
+Use a thicker rod so that it does not [buckle] at full stroke.|用較粗的活塞桿，才不會在全行程時挫屈。|clog;foam
+Pulling cannot make a rod [buckle]; only pushing can.|拉力不會讓活塞桿挫屈，只有推力才會。|stretch;rust
+The steel columns [buckled] when the crane dropped its load on the roof.|吊車把重物掉在屋頂上，鋼柱就被壓彎了。|drain;refill
+We checked by calculation that the 2-meter rod will not [buckle].|我們用計算確認這支 2 公尺的活塞桿不會挫屈。|clog;drip
+
+@swell|v.|膨脹；腫脹|3
+The rubber seal [swelled] in the wrong oil and got stuck in the groove.|橡膠油封在不適合的油裡膨脹，卡在溝槽裡。|shrink;evaporate
+Some oils make rubber [swell], so check the material first.|有些油會讓橡膠膨脹，所以要先確認材質。|freeze;drip
+The O-ring had [swollen] and was now too thick for its groove.|O 型環已經膨脹，變得太粗，裝不進溝槽了。|shrink;drain
+Wood [swells] when it takes in water.|木頭吸水後會膨脹。|shrink;melt
+We put the seal in oil for a week to see how much it would [swell].|我們把油封泡在油裡一週，看它會膨脹多少。|seize;drip
+The hose [swells] a little each time the pressure goes up.|每次壓力上升，軟管都會微微脹大。|shrink;clog
+
+# 動作與操作
+@retract|v.|縮回；收回|2
+The rod [retracts] into the cylinder, and the table goes down.|活塞桿縮回油壓缸內，工作台就下降。|extend;drain
+Press the button again to [retract] the rod into the cylinder.|再按一次按鈕，讓活塞桿縮回油壓缸內。|extend;flush
+Air pushes the rod out, and a spring [retracts] it when the air is released.|空氣把活塞桿推出去，空氣排掉後，彈簧再讓它縮回。|extend;pressurize
+Wait until the punch has fully [retracted] before you take out the part.|等沖頭完全縮回後，再把零件取出來。|extend;clog
+The rod came out but would not [retract], so the part stayed clamped.|活塞桿伸出來後縮不回去，所以零件一直被夾著。|extend;leak
+The cylinder takes 3 seconds to push out and 2 seconds to [retract].|油壓缸推出要 3 秒，縮回要 2 秒。|extend;drain
+
+@extend#2|v.|（油壓缸、活塞桿）伸出|2
+When oil enters the rear port, the rod [extends].|油從後端油口進入時，活塞桿就會伸出。|retract;drain
+The cylinder [extends] 200 mm to push the box off the belt.|油壓缸伸出 200 mm，把箱子推離皮帶。|retract;leak
+Do not leave the rod [extended] outdoors, because the chrome can rust.|不要讓活塞桿在戶外保持伸出狀態，因為鍍鉻層可能生鏽。|flush;pressurize
+[Extend] the cylinder fully and check the rod for scratches.|讓油壓缸完全伸出，檢查活塞桿有沒有刮痕。|retract;refill
+As the rod [extends], the platform rises.|活塞桿伸出時，平台就上升。|drain;degrade
+The cylinder retracts normally but [extends] too slowly.|油壓缸縮回正常，但伸出太慢。|retract;foam
+
+@actuate|v.|致動；驅動（使動作）|3
+A solenoid [actuates] the valve when the PLC sends a signal.|PLC 送出訊號時，電磁線圈會讓閥動作。|lubricate;contaminate
+The clamp is [actuated] by a small air cylinder.|夾具由一支小氣缸驅動。|contaminate;lubricate
+Press the foot pedal to [actuate] the press.|踩下腳踏板，讓壓床動作。|refill;degrade
+This gate is too heavy to move by hand, so we [actuate] it with oil pressure.|這道閘門重到用手推不動，所以我們用油壓驅動。|drain;clog
+The valve can be [actuated] by a lever, a button or a solenoid.|這個閥可以用拉桿、按鈕或電磁線圈來操作。|degrade;refill
+Both hands must be on the buttons to [actuate] the machine.|必須雙手都按在按鈕上，才能讓機器動作。|flush;contaminate
+
+@pressurize|v.|加壓；使受壓|2
+[Pressurize] the cylinder to 300 bar and look for leaks.|把油壓缸加壓到 300 bar，檢查有沒有洩漏。|drain;lubricate
+Do not open the tank while it is [pressurized].|桶子有壓力時不要打開。|drain;vent
+Nitrogen is used to [pressurize] the accumulator before use.|使用前要用氮氣為蓄壓器加壓。|lubricate;drain
+The pump needs ten seconds to [pressurize] the whole system to 100 bar.|泵浦需要十秒才能把整個系統加壓到 100 bar。|drain;actuate
+Check that every fitting is tight before you [pressurize] the line.|管路加壓之前，先確認每個接頭都鎖緊。|drain;lubricate
+Slowly [pressurize] the hose with water until it reaches the test pressure.|慢慢用水為軟管加壓，直到達到測試壓力。|drain;depressurize
+
+@depressurize|v.|洩壓；釋放壓力|2
+[Depressurize] the system before you loosen any fitting.|鬆開任何接頭之前，先讓系統洩壓。|pressurize;lubricate
+The gauge must read zero after you [depressurize] the line.|管路洩壓後，壓力錶讀數必須是零。|pressurize;actuate
+Turn off the pump and open this valve to [depressurize] the accumulator.|關掉泵浦並打開這個閥，讓蓄壓器洩壓。|pressurize;refill
+He was hurt because the hose was not [depressurized] before he removed it.|他受傷是因為拆軟管之前沒有先洩壓。|pressurize;degrade
+Once the tank is [depressurized], it is safe to take off the cover.|桶子洩壓之後，就可以安全地打開蓋子。|pressurize;clog
+We [depressurize] every machine at the end of the day so that no line stays under pressure.|我們每天下班前會讓每台機器洩壓，不讓任何管路留有壓力。|pressurize;lubricate
+
+@flush|v.|沖洗（管路）|2
+[Flush] the new pipes with clean oil before you connect the valves.|接上閥之前，先用乾淨的油沖洗新管子。|clog;weld
+We [flushed] the system for eight hours to remove the metal chips.|我們沖洗系統八小時，把金屬屑清掉。|pressurize;synchronize
+After the pump failed, the whole system had to be [flushed].|泵浦損壞後，整個系統都必須沖洗。|clog;contaminate
+Use a high flow rate to [flush] the dirt out of the pipes.|用大流量把管子裡的髒東西沖出來。|refill;regulate
+Do not use water to [flush] a hydraulic system, because it causes rust.|不要用水沖洗液壓系統，因為會生鏽。|actuate;clog
+The filter turned black while we were [flushing] the lines.|我們沖洗管路時，濾網都變黑了。|extend;clog
+
+@drain|v./n.|排放；排掉；排放口|2
+[Drain] the old oil into a bucket before you change the filter.|換濾網之前，先把舊油排到桶子裡。|refill;tighten
+Open the valve to [drain] the water from the air tank.|打開閥，把儲氣桶裡的水排掉。|pressurize;refill
+It takes an hour to [drain] 500 liters of oil from the tank.|把油箱裡的 500 公升油排完要一個小時。|lubricate;synchronize
+The [drain] is at the lowest point of the tank.|排放口在油箱的最低點。|foam;setting
+Let the oil [drain] completely, then clean the bottom of the tank.|讓油完全排光，再清理油箱底部。|refill;freeze
+The filter bowl [drains] automatically when it is full of water.|濾杯積滿水時會自動排水。|seize;extend
+
+@vent|v./n.|排氣；通氣；通氣孔|2
+[Vent] the air from the cylinder before you remove the hose.|拆軟管之前，先把氣缸裡的空氣排掉。|tighten;lubricate
+A small [vent] in the cover lets the air out of the tank.|蓋子上的小通氣孔讓桶內的空氣排出。|spool;leakage
+The valve [vents] the air line when the emergency stop is pressed.|按下緊急停止時，這個閥會把空氣管路的氣排掉。|lubricate;extend
+If the [vent] is blocked, air cannot escape and the tank will not fill.|如果通氣孔堵住，空氣排不出去，桶子就裝不滿。|spool;setting
+The gas must be [vented] outdoors, not into the workshop.|這種氣體必須排到室外，不能排進廠房。|pressurize;tighten
+Spring-side air escapes through a [vent] hole in a single-acting cylinder.|單動缸彈簧側的空氣會從通氣孔排出去。|thread;foam
+
+@refill|v./n.|補充；重新加滿|1
+[Refill] the tank with new oil after you clean it.|油箱清理完後，重新加滿新油。|drain;clog
+The oil level is low again, although we [refilled] the tank last week.|雖然我們上週才補滿油箱，油位又變低了。|drain;depressurize
+When the lubricator is empty, [refill] it with thin oil.|給油器空了的時候，補充低黏度的油。|drain;vent
+Turn off the pump before you [refill] the reservoir.|補油到油箱之前，先關掉泵浦。|lubricate;extend
+Use a filter cart to [refill] the system so that the new oil goes in clean.|用濾油車補油，讓新油乾淨地加進系統。|drain;depressurize
+We ordered two drums of oil for the next [refill].|我們訂了兩桶油，準備下次補油時用。|leak;stroke
+
+@shut off|phr. v.|關閉；切斷（供應）|1
+[Shut off] the air supply before you change the hose.|換軟管之前，先關掉供氣。|fill in;hang up
+The pump [shuts off] when the pressure reaches 200 bar.|壓力達到 200 bar 時，泵浦會自動關閉。|fill in;follow up
+This ball valve [shuts off] the oil so we can remove the pump.|這個球閥能切斷油路，讓我們可以拆泵浦。|tip over;look into
+He forgot to [shut off] the main valve, and oil ran out all night.|他忘了關主閥，油流了一整晚。|hang up;follow up
+In an emergency, press the red button to [shut off] the power.|緊急時，按紅色按鈕切斷電源。|fill in;dispose of
+The water was [shut off] for two hours while they repaired the pipe.|修理水管期間，停水了兩個小時。|hang up;pass on
+
+@regulate|v.|調節；控制|2
+This valve [regulates] the air pressure and keeps it at 5 bar.|這個閥調節空氣壓力，讓它保持在 5 bar。|contaminate;clog
+A thermostat [regulates] the oil temperature by turning the fan on and off.|溫控器藉由開關風扇來調節油溫。|drain;degrade
+Turn the screw to [regulate] the speed of the cylinder.|轉動螺絲來調節油壓缸的速度。|flush;weld
+The flow is [regulated] by a needle in the valve.|流量由閥裡的針閥來調節。|contaminate;lubricate
+We need a better way to [regulate] the pressure, because it changes all the time.|壓力一直在變，我們需要更好的方法來調節。|refill;degrade
+The controller [regulates] the pump so that it gives only the oil we need.|控制器調節泵浦，讓它只供應我們需要的油量。|drain;contaminate
+
+@synchronize|v.|同步；使同步|3
+The two cylinders must be [synchronized], or the table will tilt.|兩支油壓缸必須同步，否則工作台會傾斜。|drain;depressurize
+A flow divider [synchronizes] the left and right cylinders.|分流器讓左右兩支油壓缸同步。|clog;contaminate
+It is hard to [synchronize] four cylinders when each one carries a different load.|當每支油壓缸的負載都不同時，很難讓四支同步。|refill;lubricate
+We use position sensors to [synchronize] both sides to within 0.1 mm.|我們用位置感測器讓兩側同步，誤差在 0.1 mm 以內。|flush;degrade
+The conveyor and the robot are not [synchronized], so parts fall on the floor.|輸送帶和機器人沒有同步，所以零件掉到地上。|pressurize;clog
+A steel bar joins both arms and [synchronizes] their movement.|一根鋼棒連接兩支手臂，讓它們同步動作。|leak;vent
+
+@single-acting|adj.|單動的|3
+A [single-acting] cylinder is pushed by oil in only one direction.|單動缸只有一個方向是靠油推動的。|double-acting;rotary
+The spring returns the rod in this [single-acting] cylinder.|這支單動缸靠彈簧讓活塞桿復位。|double-acting;disposable
+Because it is [single-acting], the jack goes down only by the weight of the load.|因為是單動的，這支千斤頂只能靠負載的重量下降。|double-acting;airtight
+A [single-acting] cylinder needs just one hose.|單動缸只需要一條軟管。|double-acting;milky
+The dump truck uses a [single-acting] cylinder: oil lifts the bed, and gravity lowers it.|砂石車使用單動缸：油把車斗舉起，再靠重力降下。|double-acting;brittle
+[Single-acting] cylinders use less air because they are powered on one side only.|單動缸只有單側供氣，所以耗氣量較少。|double-acting;hydraulic
+
+@double-acting|adj.|雙動的；複動的|3
+A [double-acting] cylinder uses oil pressure to push and also to pull.|雙動缸利用油壓來推，也利用油壓來拉。|single-acting;magnetic
+A [double-acting] cylinder has two ports, one at each end.|雙動缸有兩個油口，兩端各一個。|single-acting;brittle
+We need strong force in both directions, so choose a [double-acting] cylinder.|我們兩個方向都需要很大的力，所以要選雙動缸。|single-acting;disposable
+In a [double-acting] cylinder, air drives the piston both out and back.|在雙動缸裡，空氣驅動活塞伸出，也驅動它縮回。|single-acting;hydraulic
+Since there is no return spring, this [double-acting] cylinder needs air on both sides.|這支雙動缸沒有復位彈簧，所以兩側都需要供氣。|single-acting;residual
+Connect two hoses to the [double-acting] cylinder: one to extend it and one to retract it.|雙動缸要接兩條軟管：一條讓它伸出，一條讓它縮回。|single-acting;milky
+
+@normally closed|adj.|常閉的|2
+A [normally closed] valve blocks the flow until the coil is energized.|常閉閥在線圈通電之前會擋住流體。|double-acting;residual
+When the power is off, the [normally closed] valve stays shut.|沒電時，常閉閥會保持關閉。|rotary;jerky
+For safety, we chose a [normally closed] valve so that no oil flows if the power fails.|為了安全，我們選了常閉閥，斷電時油就不會流動。|double-acting;worn
+The valve opened with no power, so it is not [normally closed].|這個閥沒通電就打開了，所以它不是常閉的。|double-acting;rotary
+The spring keeps this [normally closed] valve shut when nobody presses the button.|沒有人按按鈕時，彈簧會讓這個常閉閥保持關閉。|residual;milky
+A [normally closed] contact opens when the switch is pressed.|按下開關時，常閉接點就會斷開。|hydraulic;double-acting
+
+@residual|adj.|殘留的；剩餘的|3
+The pump was off, but some [residual] pressure still remained in the oil line.|泵浦已經關掉，但油管裡仍有一些殘留壓力。|pneumatic;airtight
+Release any [residual] air before you take the cylinder apart.|拆解氣缸之前，先把殘留的空氣排掉。|hydraulic;worn
+Even with the power off, [residual] pressure can move the cylinder suddenly.|即使斷電，殘留壓力也可能讓油壓缸突然動作。|atmospheric;brittle
+Wipe the [residual] oil off the part after you drain it.|零件瀝乾後，把殘留的油擦掉。|airtight;rotary
+We measured 3 bar of [residual] pressure in the tank an hour after shutdown.|停機一小時後，我們在桶內量到 3 bar 的殘留壓力。|jerky;atmospheric
+Some [residual] cleaning liquid was still in the pipes and mixed with the new oil.|管子裡還有一些殘留的清洗液，混進了新油裡。|airtight;single-acting
+
+@transmit|v.|傳遞；傳送|3
+Oil [transmits] the force from the pump to the cylinder.|油把力從泵浦傳遞到油壓缸。|clog;contaminate
+In a closed system, a liquid [transmits] pressure equally in all directions.|在密閉系統中，液體會把壓力均勻地傳遞到各個方向。|drain;filter
+Hoses can [transmit] power to a moving arm more easily than gears.|要把動力傳到移動的手臂，軟管比齒輪容易。|flush;retract
+The sensor [transmits] the pressure data to the control room every second.|感測器每秒把壓力資料傳到控制室。|lubricate;drain
+Rubber mounts stop the pump from [transmitting] its vibration to the frame.|橡膠避震腳可以防止泵浦把振動傳到機架。|refill;clog
+Air is easy to compress, so it cannot [transmit] force as precisely as oil.|空氣容易壓縮，所以傳遞力量不如油精準。|contaminate;evaporate
