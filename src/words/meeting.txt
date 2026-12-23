@@ -1016,13 +1016,14 @@ In the first phase, we delivered all the [deliverables] on time.|在第一階段
 Please list the [deliverables] in the project plan.|請在專案計畫中列出交付項目。|quorum;majority
 The final [deliverable] of this project is a working prototype.|這個專案最終的交付項目是一台可以運作的原型機。|quorum;attendee
 
-@implement|v.|實施；執行|2|verb
+@implement|v.|實施；執行|2|verb,it
 We will [implement] the new process next month.|我們下個月會實施新流程。|respond;adjourn
 The changes were [implemented] on all three lines.|三條產線都已實施這些變更。|adjourn;digress
 It's easy to make a plan, but hard to [implement] it.|訂計畫容易，執行難。|digress;invite
 The supplier has [implemented] a better quality system.|供應商已經導入了更好的品質系統。|invite;hesitate
 How long will it take to [implement] the new software?|導入新軟體要花多久時間？|reply;adjourn
 None of the auditor's suggestions have been [implemented] yet.|稽核員的建議一項都還沒落實。|adjourn;digress
+The developer needs two days to [implement] the new search function.|開發人員需要兩天來實作新的搜尋功能。|scroll;log in
 
 @carry out|v.|執行；進行|2|phv
 We will [carry out] the pressure test tomorrow.|我們明天會進行壓力測試。|move on;make sense
@@ -1240,13 +1241,16 @@ I [reported] the problem to my manager right away.|我馬上向主管報告了�
 The monthly sales [report] is attached to this email.|每月的業績報告在這封信的附件裡。|venue;quorum
 In your new position, who do you [report] to?|在你的新職位上，你的直屬主管是誰？|participate;digress
 
-@data|n.|數據；資料|1
+@data|n.|數據；資料|1|it
 We need more [data] before we can decide.|我們需要更多數據才能做決定。|milestone;venue
 The test [data] shows that the temperature is too high.|測試數據顯示溫度太高。|venue;milestone
 This looks strange. Where did you get this [data]?|這看起來很奇怪，這些數據你是從哪裡來的？|quorum;majority
 Please put the [data] into a chart before the meeting.|開會前請把數據做成圖表。|venue;agenda
 The sensor collects [data] every second and sends it to the PC.|感測器每秒收集一次數據並傳到電腦。|attendance;feedback
 Our [data] doesn't match the supplier's test results at all.|我們的數據跟供應商的測試結果完全不一樣。|agenda;venue
+Enter the [data] carefully, because one wrong number changes the result.|請仔細輸入資料，因為一個數字錯了，結果就會不同。|attendee;keyboard
+The phone lost all its [data] when it fell into the water.|手機掉進水裡，所有資料都沒了。|attendee;shortcut
+Personal [data] must be stored safely and deleted after two years.|個人資料必須安全保存，並在兩年後刪除。|keyboard;quorum
 
 @figure|n.|數字；數據|2
 The sales [figures] for March were better than expected.|三月的銷售數字比預期好。|venue;agenda
@@ -1256,13 +1260,15 @@ I don't have the exact [figures] with me right now.|我現在手邊沒有確切�
 According to the latest [figures], scrap has dropped by 30%.|根據最新數字，報廢減少了 30%。|agenda;venue
 Please update the [figures] in the table before the meeting.|開會前請更新表格裡的數字。|quorum;majority
 
-@chart|n.|圖表|1
+@chart|n.|圖表|1|it
 This [chart] shows our monthly output for the past year.|這張圖表顯示我們過去一年每個月的產量。|venue;agenda
 Can you make a [chart] from these numbers?|你可以用這些數字做一張圖表嗎？|venue;quorum
 As you can see in the [chart], sales went up in the second quarter.|從圖表可以看到，業績在第二季上升了。|agenda;venue
 A bar [chart] would be easier to read than a table.|長條圖會比表格好讀。|venue;agenda
 The red line in the [chart] is the pressure.|圖表上的紅線是壓力。|agenda;quorum
 Please add a title and units to each [chart] in the report.|請在報告中的每張圖表加上標題和單位。|venue;agenda
+Select the two columns in Excel and insert a line [chart].|在 Excel 選取這兩欄，插入折線圖。|keyboard;password
+The [chart] updates by itself when you change the numbers in the table.|你更改表格裡的數字時，圖表會自動更新。|password;keyboard
 
 @analysis|n.|分析|2|qc
 Our [analysis] shows that most failures happen in winter.|我們的分析顯示，大部分故障發生在冬天。|agenda;venue
@@ -1320,13 +1326,15 @@ The new layout is a big [improvement] over the old one.|新配置比舊的好很
 We made several small [improvements] to the fixture.|我們對治具做了幾個小改善。|quorum;majority
 Continuous [improvement] is part of our quality system.|持續改善是我們品質系統的一部分。|objection;venue
 
-@performance|n.|性能；表現；績效|2
+@performance|n.|性能；表現；績效|2|it
 The [performance] of the new pump is better than the old one.|新泵浦的性能比舊的好。|quorum;majority
 Your [performance] this year has been excellent, and the team noticed.|你今年的表現非常好，團隊都看在眼裡。|venue;quorum
 We tested the machine's [performance] at high temperature.|我們測試了機器在高溫下的性能。|agenda;venue
 The company's financial [performance] improved in the second half.|公司下半年的財務表現改善了。|agenda;quorum
 Supplier [performance] is reviewed every quarter at the purchasing meeting.|供應商的績效每季在採購會議上評核一次。|venue;quorum
 Poor [performance] in winter is caused by thick oil.|冬天表現不佳是因為油太黏。|attendance;venue
+Adding memory improved the computer's [performance] a lot.|加了記憶體之後，電腦的效能提升很多。|username;agenda
+Turn off the shadows to get better [performance] with large assemblies.|處理大型組立件時，關掉陰影可以提升效能。|username;quorum
 
 @achieve|v.|達成；實現|2|verb
 We [achieved] our sales target in November, a month early.|我們在十一月達成了業績目標，提早了一個月。|apologize;object

@@ -661,7 +661,7 @@ The wedding [reception] is at a hotel in Taichung.|婚宴在台中的一家飯�
 Are you going to the [reception] tonight?|你今晚會去酒會嗎？|transcript;passcode
 The [reception] starts at 7 p.m. in the main hall.|招待會晚上七點在大廳開始。|transcript;passcode
 
-@connection#1|n.|（網路、電話）連線|1
+@connection#1|n.|（網路、電話）連線|1|it
 My internet [connection] is slow today, so I'll turn off my camera.|我今天網路連線很慢，所以我會關掉鏡頭。|battery;passcode
 The [connection] dropped twice during the meeting.|開會時連線斷了兩次。|battery;passcode
 Check your [connection] before the video call starts.|視訊開始前先檢查你的連線。|transcript;echo
@@ -733,7 +733,7 @@ My favorite band [broke up] in 2010 after twenty years.|我最喜歡的樂團成
 I heard Tom and Lisa [broke up].|我聽說 Tom 跟 Lisa 分手了。|cut out;hang up
 It's hard to [break up] with someone you work with.|跟同事分手很難。|cut out;step out
 
-@disconnect|v.|斷線；斷開（電源、管路）|2
+@disconnect|v.|斷線；斷開（電源、管路）|2|it
 We got [disconnected]. Let me call you again.|我們斷線了，我再打給你一次。|reconnect;unmute
 [Disconnect] the power before you open the cabinet.|打開電箱前先切斷電源。|reconnect;unmute
 The call was [disconnected] after ten minutes.|通話十分鐘後就斷線了。|unmute;spell
@@ -741,7 +741,7 @@ If you don't move the mouse, the system will [disconnect] you after 30 minutes.|
 [Disconnect] the hose slowly to release the pressure.|慢慢拆開軟管，讓壓力釋放。|unmute;reconnect
 Sorry, I was [disconnected] from the meeting for a minute.|抱歉，我剛剛從會議斷線了一分鐘。|unmute;spell
 
-@reconnect|v.|重新連線；重新接上|2
+@reconnect|v.|重新連線；重新接上|2|it
 I lost the connection. Give me a minute to [reconnect].|我斷線了，給我一分鐘重新連上。|disconnect;unmute
 After the update, [reconnect] the printer to the network.|更新完後，把印表機重新連上網路。|disconnect;unmute
 We [reconnected] the hoses after cleaning the filter.|清完濾網後，我們把軟管重新接回去。|unmute;spell
@@ -749,7 +749,7 @@ The system will [reconnect] automatically when the signal comes back.|訊號恢�
 Please wait while we try to [reconnect] you.|請稍候，我們正在嘗試重新為您連線。|disconnect;spell
 It took him three tries to [reconnect] to the video call.|他試了三次才重新連上視訊會議。|disconnect;unmute
 
-@lag#1|n./v.|（畫面、聲音）延遲|2
+@lag#1|n./v.|（畫面、聲音）延遲|2|it
 There's a two-second [lag] on the video, so we keep talking over each other.|視訊有兩秒延遲，所以我們一直搶話。|static;volume
 The screen [lags] when too many people share video.|太多人開視訊的時候，畫面就會延遲。|mute;echo
 Is there a [lag] on your side, or is it just me?|你那邊有延遲嗎，還是只有我這樣？|transcript;volume

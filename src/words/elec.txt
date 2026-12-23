@@ -407,13 +407,14 @@ The sensor is [connected] to input X5 on the PLC.|這顆感測器接在 PLC 的 
 Is the machine [connected] to the factory network yet?|機器已經連上工廠網路了嗎？|dissipate;fluctuate
 We [connected] the two panels with a 10-meter cable.|我們用一條 10 公尺的電纜把兩個電控箱連起來。|dissipate;fluctuate
 
-@display|n./v.|顯示器；顯示|1
+@display|n./v.|顯示器；顯示|1|it
 The [display] on the inverter shows the output frequency.|變頻器的顯示器上顯示輸出頻率。|buzzer;fuse
 The screen [displays] an alarm message when the door is open.|門開著時，螢幕會顯示警報訊息。|dissipate;isolate
 The temperature controller has a red LED [display].|這個溫控器有紅色的 LED 顯示幕。|buzzer;fuse
 The [display] went black, but the machine is still running.|顯示器黑掉了，但機器仍在運轉。|buzzer;fuse
 Can the HMI [display] the cycle time in seconds?|人機介面能以秒為單位顯示週期時間嗎？|dissipate;isolate
 The counter [displays] the number of parts produced today.|計數器顯示今天生產的零件數量。|dissipate;fluctuate
+The app [displays] prices in NT dollars by default.|這個 app 預設用新台幣顯示價格。|log in;encrypt
 
 @electric vehicle|n.|電動車|2
 An [electric vehicle] has fewer moving parts than a gasoline car.|電動車的運動零件比汽油車少。|power strip;light bulb
@@ -837,13 +838,16 @@ The [control panel] has a touch screen and three push buttons.|操作面板有�
 Move the [control panel] to the other side so the operator can see the mold.|把操作面板移到另一側，作業員才看得到模具。|power strip;solar panel
 The air conditioner keeps the [control panel] cool in summer.|冷氣讓控制盤在夏天保持涼爽。|power strip;solar panel
 
-@input|n.|輸入（點）|1
+@input|n.|輸入；輸入點|1|it
 The sensor is connected to [input] X3 on the PLC.|感測器接在 PLC 的 X3 輸入點。|polarity;continuity
 The PLC has no free [inputs] left, so we need an extension module.|PLC 已經沒有空的輸入點了，所以需要擴充模組。|polarity;continuity
 The [input] voltage range of this power supply is 100 to 240 V.|這個電源供應器的輸入電壓範圍是 100 到 240 V。|polarity;continuity
 The [input] LED is on, but the program does not see the signal.|輸入燈有亮，但程式沒有讀到訊號。|polarity;continuity
 Each analog [input] accepts a 4–20 mA signal.|每個類比輸入點接受 4–20 mA 的訊號。|polarity;continuity
 Check the [input] status on the HMI to see if the switch is working.|在人機介面上看輸入狀態，確認開關有沒有作用。|polarity;continuity
+The program waits for user [input] before it continues.|程式會等使用者輸入之後才繼續執行。|keyboard;fuse
+Check the user's [input] so nobody can enter letters in a number field.|要檢查使用者的輸入，才不會有人在數字欄位輸入字母。|browser;fuse
+If the [input] is wrong, the result will be wrong too.|輸入錯了，結果也會是錯的。|fuse;cursor
 
 @inverter|n.|變頻器|2
 The [inverter] controls the speed of the conveyor motor.|變頻器控制輸送帶馬達的轉速。|rectifier;thermostat
@@ -941,7 +945,7 @@ Replace the bulb in the [indicator light] on the door.|換掉門上指示燈的�
 The [indicator light] blinks while the pump is warming up.|泵浦暖機時，指示燈會閃爍。|terminal block;heat sink
 Each heater zone has an [indicator light] that turns on when it is heating.|每個加熱區都有一盞指示燈，加熱時會亮。|terminal block;heat sink
 
-@touch screen|n.|觸控螢幕|1
+@touch screen|n.|觸控螢幕|1|it
 The operator sets the speed on the [touch screen].|作業員在觸控螢幕上設定速度。|terminal block;heat sink
 The [touch screen] does not respond when you wear thick gloves.|戴厚手套時，觸控螢幕沒有反應。|terminal block;heat sink
 Clean the [touch screen] with a soft cloth, not with solvent.|用軟布清潔觸控螢幕，不要用溶劑。|terminal block;heat sink
@@ -981,7 +985,7 @@ Keep [analog] signal cables away from the motor cables.|類比訊號線要遠離
 The inverter speed is set by a 0–10 V [analog] voltage.|變頻器的速度由 0–10 V 的類比電壓設定。|rechargeable;waterproof
 [Analog] signals are more sensitive to noise than on/off signals.|類比訊號比開關訊號更容易受雜訊影響。|rechargeable;waterproof
 
-@digital|adj.|數位的|1
+@digital|adj.|數位的|1|it
 The [digital] display shows the temperature to one decimal place.|數位顯示器顯示溫度到小數點後一位。|three-phase;rechargeable
 A [digital] input is either on or off, with nothing in between.|數位輸入只有開或關，沒有中間值。|three-phase;rechargeable
 We switched from paper records to a [digital] system.|我們從紙本紀錄改成數位系統。|three-phase;rechargeable
@@ -1005,13 +1009,16 @@ The camera needs a 24 V [trigger] signal from the PLC.|相機需要 PLC 送出 2
 Vibration from the press sometimes [triggers] the door sensor by mistake.|壓床的振動有時會誤觸門的感測器。|isolate;dissipate
 What [triggered] the emergency stop at 3 a.m.?|凌晨三點是什麼觸發了緊急停止？|isolate;dissipate
 
-@reset|v./n.|重置；復歸|1
+@reset|v./n.|重置；復歸|1|it
 Press the [reset] button after you clear the jam.|排除卡料後，按下復歸鈕。|phase;fuse
 The breaker cannot be [reset] until it cools down.|斷路器要等冷卻後才能復歸。|fluctuate;dissipate
 If the screen freezes, [reset] the HMI by turning the power off and on.|如果畫面當住，把人機介面關掉再開來重置。|fluctuate;dissipate
 The counter [resets] to zero at the start of every shift.|計數器在每班開始時歸零。|fluctuate;dissipate
 A power failure [reset] all the parameters to the factory default.|一次停電讓所有參數都重置成出廠預設值。|dissipate;isolate
 The alarm comes back right after the [reset], so the fault is still there.|一復歸警報馬上又出現，所以故障還在。|pulse;phase
+Click "Forgot password" to [reset] your password.|點「忘記密碼」來重設密碼。|scroll;paste
+IT can [reset] your account if it is locked.|帳號被鎖住的話，IT 可以幫你重設。|paste;scroll
+After a factory [reset], everything on the phone is deleted.|恢復原廠設定之後，手機裡的東西會全部刪除。|fuse;password
 
 @jog|v./n.|寸動|3
 [Jog] the axis slowly until the tool touches the part.|慢慢寸動這一軸，直到刀具碰到工件。|dissipate;fluctuate
@@ -1117,7 +1124,7 @@ Our maintenance team has two [electricians] and one mechanic.|我們的保養團
 The [electrician] brought his own multimeter and tools.|電工帶了自己的三用電錶和工具。|investor;broker
 We hired an outside [electrician] to install the new transformer.|我們請了外面的電工來安裝新變壓器。|investor;broker
 
-@wireless|adj.|無線的|2
+@wireless|adj.|無線的|2|it
 The new sensors are [wireless], so we do not need to run cables.|新的感測器是無線的，所以不用拉線。|three-phase;rechargeable
 A [wireless] remote control lets the operator move the crane safely.|無線遙控器讓作業員能安全地操作吊車。|three-phase;analog
 The [wireless] network does not reach the back of the warehouse.|無線網路收不到倉庫後面。|three-phase;analog

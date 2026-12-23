@@ -627,7 +627,7 @@ The spring [force] increases as the spring is compressed.|彈簧被壓縮得越�
 A small [force] on a long lever creates a large torque.|在長槓桿上施加小小的力，就能產生很大的扭力。|inertia;efficiency
 The cutting [force] depends on the depth of cut and the feed rate.|切削力取決於切削深度和進給量。|efficiency;inertia
 
-@load|n./v.|負載；負荷；裝載|1|ship
+@load#1|n./v.|負載；負荷；裝載|1|ship
 The bearing can carry a [load] of 10 kN.|這顆軸承能承受 10 kN 的負載。|torque;ratio
 The motor gets hot when the [load] is too heavy.|負載太重時馬達會發熱。|pitch;ratio
 [Load] the parts onto the pallet carefully and wrap them.|小心把零件裝上棧板，再包好。|lubricate;align
@@ -1356,10 +1356,13 @@ Design the machine so that daily [maintenance] is easy.|設計機器時要讓日
 The [maintenance] team changes the oil every six months.|保養團隊每半年換一次油。|machining;heat treatment
 Preventive [maintenance] costs less than repairs after a breakdown.|預防保養的成本比故障後再修理低。|machining;heat treatment
 
-@install|v.|安裝|1|service
+@install|v.|安裝|1|service,it
 The technician will [install] the machine next Monday.|技術人員下週一會來安裝機器。|lubricate;loosen
 [Install] the bearing with the seal facing out.|安裝軸承時，密封面要朝外。|loosen;lubricate
 We need a crane to [install] the press on the foundation.|我們需要吊車把壓床安裝到基礎上。|loosen;lubricate
 The software was [installed] on the new computer.|軟體已經安裝在新電腦上了。|loosen;lubricate
 Make sure there is enough space to [install] the guard.|確認有足夠空間安裝護罩。|loosen;lubricate
 It took two days to [install] and test the line.|安裝並測試這條產線花了兩天。|loosen;lubricate
+[Install] the update tonight so nobody has to stop working.|今晚安裝更新，大家就不用停下工作。|scroll;undo
+You need permission from the IT department to [install] new software.|安裝新軟體需要 IT 部門的許可。|type;scroll
+I [installed] the app on my phone, but it asks for a license key.|我在手機上裝了這個 app，但它要求輸入授權碼。|type;scroll

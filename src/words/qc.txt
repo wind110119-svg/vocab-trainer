@@ -462,7 +462,7 @@ Please record the final [disposition] on the nonconformance report.|請把最後
 The engineer's [disposition] was to rework the holes.|工程師的處置是把孔重工。|AQL;checklist
 What is the [disposition] of the 50 rusty shafts?|那 50 根生鏽的軸要怎麼處置？|AQL;Cpk
 
-@sort|v.|挑選；分類|2
+@sort#1|v.|挑選；分類|2
 We need two people to [sort] 3,000 parts by tomorrow.|我們需要兩個人在明天之前挑完 3,000 件零件。|calibrate;fail
 The supplier sent a team to [sort] the parts at our warehouse.|供應商派了一組人到我們倉庫挑料。|calibrate;fail
 [Sort] out the parts with burrs and put them in this box.|把有毛邊的零件挑出來，放進這個箱子。|calibrate;fail
@@ -1017,21 +1017,27 @@ Our [specification] for paint thickness is 60 to 80 microns.|我們的漆膜厚�
 The customer changed the [specification] after we had ordered the material.|我們訂了材料之後，客戶才改規格。|evidence;finding
 Every purchase order must state the material [specification].|每張採購單都必須註明材料規格。|evidence;finding
 
-@requirement|n.|要求；規定|2
+@requirement|n.|要求；規定|2|it
 The customer's [requirement] is a Cpk of 1.33 or higher.|客戶的要求是 Cpk 1.33 以上。|evidence;finding
 This part does not meet the hardness [requirement].|這個零件不符合硬度要求。|evidence;finding
 Read the customer's [requirements] carefully before you quote.|報價前，先仔細讀過客戶的要求。|evidence;finding
 Packaging [requirements] are listed in the purchase order.|包裝要求列在採購單上。|evidence;finding
 ISO 9001 has clear [requirements] for document control and records.|ISO 9001 對文件管制和紀錄有明確的要求。|evidence;outlier
 Safety is a basic [requirement] for every machine we sell.|安全是我們賣出的每台機器的基本要求。|evidence;outlier
+List all your [requirements] before you ask the developer to write the program.|請開發人員寫程式之前，先列出你所有的需求。|firewall;keyboard
+The system [requirements] say that you need Windows 11 and 16 GB of memory.|系統需求寫明要 Windows 11 和 16 GB 記憶體。|cursor;firewall
+The customer changed the [requirements] twice, so the software is late.|客戶改了兩次需求，所以軟體延遲了。|keyboard;cursor
 
-@record#2|n./v.|紀錄；記錄|1
+@record#2|n./v.|紀錄；記錄|1|it
 Keep a [record] of every measurement you take on this part.|這個零件你量的每一筆數值都要留下紀錄。|evidence;finding
 Please [record] the results on the inspection sheet.|請把結果記錄在檢驗表上。|evidence;finding
 Calibration [records] must be kept for five years.|校正紀錄必須保存五年。|finding;outlier
 The auditor found that some training [records] were missing.|稽核員發現有些訓練紀錄不見了。|finding;outlier
 The test machine [records] the pressure and temperature every second.|測試機每秒記錄一次壓力和溫度。|evidence;finding
 If it is not [recorded], the auditor will say it was not done.|如果沒有記錄，稽核員就會說你沒做。|evidence;finding
+The database has 500 customer [records], but some are out of date.|資料庫裡有五百筆客戶紀錄，但有些已經過期。|browser;keyboard
+Search for the [record] by its part number and update the price.|用料號搜尋那筆紀錄，然後更新價格。|keyboard;browser
+The system does not let you delete a [record] after it is approved.|紀錄核准之後，系統就不讓你刪除。|browser;cursor
 
 @control plan|n.|管制計畫|3
 The [control plan] lists what to check, how often, and with which gauge.|管制計畫列出要檢查什麼、多久檢查一次，以及用哪個量具。|fishbone diagram;Pareto chart
@@ -1057,13 +1063,16 @@ The customer's [complaint] was about the noise of the pump.|客戶抱怨的是�
 We handled the [complaint] by sending a technician the next day.|我們隔天就派技術人員去處理這件客訴。|specification;outlier
 Most [complaints] are about paint damage during shipping.|大部分客訴都跟運送時烤漆受損有關。|specification;outlier
 
-@test|n./v.|測試；試驗|1
+@test|n./v.|測試；試驗|1|it
 Every machine runs a two-hour [test] before shipment.|每台機器出貨前都要做兩小時的測試。|outlier;finding
 We [tested] the valve at 1.5 times the working pressure.|我們用工作壓力的 1.5 倍測試這個閥。|retain;recur
 The samples did not pass the [test], so we cannot place an order.|樣品沒有通過測試，所以我們不能下單。|outlier;finding
 Please [test] the new seals before we change suppliers.|換供應商之前，請先測試新的油封。|recur;occur
 The [test] results will be ready on Friday.|測試結果週五會出來。|outlier;finding
 This sensor has been [tested] for one million cycles.|這顆感測器做過一百萬次循環的測試。|recur;occur
+We [test] every new version on one computer before we install it everywhere.|每個新版本都先在一台電腦上測試，再全面安裝。|log in;scroll
+Write a small [test] for each function so you can find bugs early.|每個函式都寫一個小測試，才能早點發現 bug。|keyboard;username
+Ten users helped us [test] the system for two weeks.|十位使用者幫我們測試系統兩個星期。|encrypt;scroll
 
 @leak test|n.|洩漏測試|2
 Every cylinder gets a [leak test] at 250 bar.|每支油壓缸都要做 250 bar 的洩漏測試。|salt spray test;histogram

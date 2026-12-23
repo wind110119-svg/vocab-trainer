@@ -238,13 +238,16 @@ You can't [expect] to learn a language in one week.|你不能期待一個星期�
 She looked surprised because she didn't [expect] to see me there.|她看起來很驚訝，因為她沒料到會在那裡見到我。|accept;except
 I [expect] to hear from the customer by tomorrow morning.|我預期明天早上之前會收到客戶的消息。|accept;except
 
-@select|v.|選擇；挑選|1
+@select|v.|選擇；挑選|1|it
 Please [select] the correct voltage before turning on the power.|開電源前請先選擇正確的電壓。|consist;rely
 We [selected] this bearing because of its high load capacity.|我們選這顆軸承是因為它的負載能力高。|depend;participate
 Only three suppliers were [selected] for the final round.|只有三家供應商入選最後一輪。|insist;comply
 [Select] "Save as" from the File menu.|從檔案選單選擇「另存新檔」。|occur;depend
 How do you [select] the right motor size?|你怎麼挑選合適的馬達尺寸？|interfere;hesitate
 Each sample is randomly [selected] from the batch.|每個樣品都是從這批貨中隨機抽取的。|apologize;fluctuate
+[Select] all the files and drag them into the new folder.|選取所有檔案，拖進新資料夾。|encrypt;log in
+Hold the Ctrl key to [select] more than one part.|按住 Ctrl 鍵可以選取多個零件。|undo;log in
+You must [select] a printer from the list before you can print.|必須先從清單選擇印表機才能列印。|scroll;type
 
 @create|v.|建立；創造；造成|1
 We [created] a new template for test reports.|我們做了一個新的測試報告範本。|soar;plunge
@@ -573,13 +576,16 @@ All welds are [examined] by an X-ray test.|所有焊道都用 X 光檢查。|lag
 The committee will [examine] each proposal in detail.|委員會會詳細審查每一份提案。|rise;object
 After [examining] the data, we found the sensor was faulty.|檢查數據後，我們發現感測器故障。|occur;consist
 
-@execute|v.|執行|2
+@execute|v.|執行|2|it
 The PLC [executes] the program every 10 milliseconds.|PLC 每 10 毫秒執行一次程式。|depend;rely
 The plan was well designed but poorly [executed].|這個計畫設計得很好，但執行得很差。|occur;participate
 We need someone to [execute] the project on site.|我們需要一個人在現場執行這個專案。|participate;insist
 The order will be [executed] once we receive your deposit.|收到訂金後我們就會執行這張訂單。|comply;interfere
 Please [execute] the test steps in the order shown.|請依照列出的順序執行測試步驟。|hesitate;apologize
 The robot [executes] the same motion thousands of times a day.|機器人一天重複執行同一個動作幾千次。|fluctuate;soar
+The computer [executes] the commands one by one, from top to bottom.|電腦會由上到下一個一個執行指令。|scroll;log in
+Windows blocked the file and would not let me [execute] it.|Windows 擋住這個檔案，不讓我執行。|log in;scroll
+The script [executes] every night at midnight and sends a report.|腳本每天半夜執行，並寄出一份報告。|paste;undo
 
 @expand|v.|擴大；擴展；膨脹|2
 We plan to [expand] our factory next year.|我們計畫明年擴廠。|plunge;rebound
@@ -589,13 +595,16 @@ We [expanded] the product line to include smaller presses.|我們擴充產品線
 The warehouse will be [expanded] to store more raw materials.|倉庫會擴建，以存放更多原料。|consist;rely
 Leave a small gap so the pipe can [expand] freely.|留一點間隙，讓管子可以自由膨脹。|consist;contain
 
-@generate|v.|產生；創造|2
+@generate|v.|產生；創造|2|it
 The motor [generates] a lot of heat at full load.|馬達滿載時會產生大量的熱。|depend;participate
 This report is automatically [generated] by the system every Monday.|這份報表每週一由系統自動產生。|insist;comply
 The new product line [generated] NT$30 million in sales last year.|新產品線去年創造了新台幣 3,000 萬元的營收。|interfere;hesitate
 Fast valve closing can [generate] a pressure spike.|閥門關得太快會產生壓力突波。|prevent;apologize
 Click here to [generate] a new part number.|點這裡產生一個新料號。|fluctuate;soar
 The trade show [generated] more than 50 sales leads.|這次展覽帶來五十多個潛在客戶。|plunge;rebound
+The AI tool can [generate] a picture from a short description.|這個 AI 工具可以用一小段描述產生圖片。|log in;scroll
+Use a password manager to [generate] a strong password for each site.|用密碼管理工具替每個網站產生高強度密碼。|scroll;log in
+The program [generates] a QR code for every machine we ship.|這個程式會替我們出貨的每台機器產生 QR 碼。|scroll;log in
 
 @illustrate|v.|說明；圖解|2
 The diagram [illustrates] how the oil flows through the system.|這張圖說明油在系統中如何流動。|rise;lag
@@ -621,13 +630,14 @@ We have [initiated] an investigation into the failure.|我們已經對這次故�
 The return process is [initiated] by filling in an online form.|退貨流程從填寫線上表單開始。|fluctuate;lag
 Fatigue cracks usually [initiate] at sharp corners.|疲勞裂痕通常從尖角開始產生。|consist;rely
 
-@integrate|v.|整合|2
+@integrate|v.|整合|2|it
 We need to [integrate] the new robot with the existing line.|我們需要把新的機器手臂整合到現有產線。|soar;plunge
 The software [integrates] easily with most ERP systems.|這套軟體很容易跟大多數 ERP 系統整合。|consist;depend
 The valve and pump are [integrated] into one compact unit.|閥和泵浦整合成一個精簡的單元。|rebound;rise
 It took three months to fully [integrate] the two teams.|花了三個月才把兩個團隊完全整合起來。|digress;object
 Can the sensor data be [integrated] into our monitoring system?|感測器數據可以整合進我們的監控系統嗎？|consist;occur
 We [integrated] the control panel into the machine frame.|我們把控制盤整合在機架裡。|rely;depend
+We want to [integrate] the PDM system with the ERP so data is entered only once.|我們想把 PDM 和 ERP 整合起來，資料就只需要輸入一次。|scroll;print
 
 @interpret|v.|解讀；理解；口譯|2
 How do you [interpret] these test results?|你怎麼解讀這些測試結果？|participate;insist
@@ -655,15 +665,17 @@ The price increase is [justified] by the higher quality.|品質提升，漲價�
 How do you [justify] a 20% price difference?|20% 的價差你要怎麼解釋？|soar;plunge
 The savings will [justify] the investment within two years.|省下的成本兩年內就能讓這筆投資回本。|avoid;rebound
 
-@launch|v.|推出；發起；啟動|2
+@launch|v.|推出；發起；啟動|2|it
 We will [launch] the new model at the trade show in April.|我們會在四月的展覽上推出新機型。|rise;digress
 The company [launched] a cost reduction program last year.|公司去年推出了降低成本的計畫。|object;occur
 Our new website was [launched] last week.|我們的新網站上週上線了。|consist;rely
 They plan to [launch] the product in Europe first.|他們計畫先在歐洲推出這個產品。|depend;participate
 The customer has [launched] an investigation into the failure.|客戶已經針對這次故障展開調查。|insist;comply
 Click "Start" to [launch] the program.|點「開始」啟動程式。|interfere;hesitate
+It takes a full minute to [launch] the CAD program on this old computer.|在這台舊電腦上，啟動 CAD 程式要整整一分鐘。|paste;encrypt
+Double-click the icon to [launch] the app.|在圖示上連點兩下就能啟動應用程式。|paste;type
 
-@minimize|v.|降到最低；減到最少|2
+@minimize#1|v.|降到最低；減到最少|2
 We need to [minimize] downtime during the upgrade.|升級期間我們需要把停機時間降到最低。|increase;apologize
 The design [minimizes] the number of parts.|這個設計把零件數量減到最少。|fluctuate;soar
 To [minimize] the risk of damage, the machine is shipped in a wooden crate.|為了把損壞的風險降到最低，機器裝在木箱裡出貨。|maximize;increase
@@ -679,7 +691,7 @@ The blades are shaped to [maximize] airflow.|葉片的形狀是為了讓風量�
 To [maximize] battery life, turn off the screen when not in use.|為了讓電池使用時間最長，不用時請關閉螢幕。|minimize;rely
 We arranged the parts to [maximize] the number per sheet.|我們調整排版，讓每張板子能排最多的零件。|minimize;depend
 
-@monitor|v.|監控；監測；追蹤|2
+@monitor#1|v.|監控；監測；追蹤|2
 The system [monitors] oil temperature and pressure in real time.|系統即時監控油溫和壓力。|participate;insist
 We will [monitor] the machine for two weeks after the repair.|維修後我們會觀察這台機器兩週。|comply;interfere
 Please [monitor] the noise level and report any change.|請注意噪音大小，有任何變化就回報。|hesitate;apologize
@@ -719,13 +731,15 @@ Cooling the samples helps [preserve] their properties.|樣品冷藏有助於保�
 It is important to [preserve] good relations with local suppliers.|跟本地供應商保持良好關係很重要。|participate;insist
 Please [preserve] the damaged part for the insurance company.|請保留損壞的零件給保險公司看。|interfere;comply
 
-@recover|v.|恢復；回收（成本）；救回|2
+@recover|v.|恢復；回收（成本）；救回|2|it
 The pressure [recovered] quickly after the valve was opened.|閥打開後壓力很快就恢復了。|obtain;contain
 It will take two years to [recover] the cost of the new machine.|新機器的成本要兩年才能回收。|hesitate;apologize
 Demand has not [recovered] since the pandemic.|疫情之後需求一直沒有恢復。|obtain;contain
 We managed to [recover] the data from the old hard drive.|我們設法從舊硬碟救回了資料。|fluctuate;soar
 The company [recovered] from a difficult year with strong sales.|公司靠亮眼的業績走出了艱難的一年。|obtain;include
 Oil from the cleaning process is [recovered] and reused.|清洗製程中的油會回收再利用。|plunge;rebound
+Can you [recover] a file after the recycle bin has been emptied?|資源回收筒清空之後，檔案還救得回來嗎？|log in;type
+The program tries to [recover] unsaved drawings after a crash.|程式當掉之後，會嘗試救回未存檔的圖面。|log in;print
 
 @resume|v.|恢復；重新開始；繼續|2
 Production will [resume] on Monday after the holiday.|連假過後，週一恢復生產。|obtain;include
@@ -920,13 +934,16 @@ Local law [prohibits] the use of this chemical.|當地法律禁止使用這種�
 Entry is [prohibited] without safety shoes.|沒穿安全鞋禁止進入。|encourage;insist
 We [prohibit] operators from removing the guard.|我們禁止操作員拆下護罩。|allow;encourage
 
-@restore|v.|恢復；修復；還原|2
+@restore|v.|恢復；修復；還原|2|it
 Power was [restored] after two hours.|兩小時後恢復供電。|comply;interfere
 We [restored] the old machine and sold it to a small workshop.|我們把舊機器整修好，賣給一家小工廠。|hesitate;apologize
 Click "Reset" to [restore] the factory settings.|點「重置」恢復原廠設定。|fluctuate;soar
 It will take time to [restore] the customer's trust.|要恢復客戶的信任需要時間。|plunge;rebound
 The system was [restored] from a backup.|系統從備份還原了。|rise;lag
 Replacing the worn seal [restored] the cylinder's full force.|換掉磨損的油封後，油壓缸恢復了全部出力。|reduce;digress
+IT [restored] the deleted folder from last night's backup.|IT 用昨晚的備份還原了被刪除的資料夾。|scroll;print
+Right-click the file in the recycle bin and choose "[Restore]."|在資源回收筒的檔案上按右鍵，選「還原」。|log in;type
+It took six hours to [restore] the database after the server failed.|伺服器故障後，花了六小時才還原資料庫。|log in;scroll
 
 @restrict|v.|限制|2
 Access to the server room is [restricted] to IT staff.|機房只限 IT 人員進入。|consist;rely

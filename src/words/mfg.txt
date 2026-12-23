@@ -134,13 +134,15 @@ We need more [skilled] workers before we can add another shift.|我們需要更�
 Even a [skilled] technician needs two days to adjust this machine.|即使是熟練的技術員，也要兩天才能調好這台機器。|axial;radial
 The job pays well because it requires [skilled] hands.|這份工作需要熟練的技術，所以待遇不錯。|loose;axial
 
-@technician|n.|技術員|2
+@technician|n.|技術員|2|it
 The service [technician] will arrive at the customer's site on Monday.|維修技術員週一會到客戶現場。|flange;gasket
 Only a trained [technician] may adjust the safety valve.|只有受過訓練的技術員可以調整安全閥。|flange;bracket
 Our [technicians] set up the new machine in two days.|我們的技術員兩天就把新機器架設好了。|flange;gasket
 Ask the maintenance [technician] to check the spindle noise.|請保養技術員檢查主軸的異音。|gasket;bracket
 She started as an operator and is now a senior [technician].|她從作業員做起，現在是資深技術員。|flange;gasket
 The [technician] replaced the worn belt and tested the machine.|技術員換掉磨損的皮帶，並測試了機器。|bracket;flange
+The IT [technician] replaced my hard drive and saved all my files.|IT 技術人員幫我換了硬碟，檔案也都保住了。|firewall;keyboard
+Ask a [technician] to check the network cable in the meeting room.|請技術人員檢查會議室的網路線。|browser;password
 
 @foreman|n.|領班|3
 The [foreman] assigns jobs to each worker in the morning.|領班每天早上分派工作給每位作業員。|bracket;flywheel
@@ -337,7 +339,7 @@ Is it cheaper to make this part [in-house] or to buy it?|這個零件自製還�
 We have an [in-house] heat treatment furnace for small parts.|我們有一座自己的熱處理爐，處理小零件。|axial;elastic
 The training is given by our [in-house] engineers.|訓練由我們公司自己的工程師負責。|radial;elastic
 
-@setup|n.|準備作業；架設；架機|2
+@setup#1|n.|準備作業；架設；架機|2
 The [setup] for this part takes almost two hours.|這個零件的架機要將近兩個小時。|backlash;inertia
 We reduced [setup] time by half with quick-change fixtures.|我們用快換治具把架機時間減少了一半。|backlash;resonance
 Check the [setup] carefully before you machine the first part.|加工第一件之前，要仔細檢查架機設定。|forklift;hoist
@@ -443,21 +445,24 @@ A [foolproof] design prevents workers from installing the valve backward.|防呆
 Different connector shapes make the wiring of the panel [foolproof].|不同形狀的接頭讓控制盤配線具有防呆功能。|semi-finished;idle
 Engineers should try to make every critical assembly step [foolproof].|工程師應該盡量讓每個關鍵組裝步驟都有防呆。|skilled;semi-finished
 
-@automation|n.|自動化|2
+@automation|n.|自動化|2|it
 [Automation] helps us deal with the shortage of workers.|自動化幫我們解決缺工的問題。|bottleneck;downtime
 The welding line has a high level of [automation].|焊接線的自動化程度很高。|bottleneck;downtime
 Factory [automation] needs both mechanical and electrical skills.|工廠自動化需要機械和電機兩方面的技能。|bottleneck;downtime
 We invested in [automation] to reduce labor costs.|我們投資自動化來降低人工成本。|downtime;bottleneck
 Full [automation] is not worth it for small batches.|小批量生產不值得做到全自動化。|bottleneck;throughput
 The [automation] engineer programmed the robot and the PLC.|自動化工程師撰寫了機器人和 PLC 的程式。|bottleneck;downtime
+Office [automation] can save us hours of typing every week.|辦公室自動化每週可以省下好幾小時的打字時間。|keyboard;password
 
-@automate|v.|使自動化|2
+@automate|v.|使自動化|2|it
 We plan to [automate] the loading of the CNC machines.|我們計畫讓 CNC 機台的上下料自動化。|idle;lubricate
 The packing line at the end of the factory is fully [automated].|工廠末端的包裝線已經全自動化了。|idle;standardize
 It is hard to [automate] tasks that need human judgment.|需要人為判斷的工作很難自動化。|idle;lubricate
 [Automated] inspection checks every part, not just samples.|自動化檢測會檢查每一個零件，而不只是抽樣。|idle;lubricate
 Which process should we [automate] first to save the most labor?|要省最多人力，我們應該先把哪個製程自動化？|lubricate;quench
 The data collection is [automated], so nobody has to write it down.|資料蒐集已經自動化，不必有人手寫記錄。|idle;lubricate
+I wrote a script to [automate] the monthly report.|我寫了一個腳本，讓月報表自動產生。|undo;scroll
+You can [automate] this boring copy-and-paste work with a small program.|這種無聊的複製貼上，用一個小程式就能自動化。|scroll;log in
 
 @robot|n.|機器人|1
 The [robot] loads the parts into the machine 24 hours a day.|機器人全天 24 小時把零件放進機台。|bottleneck;foreman
@@ -723,7 +728,7 @@ The holes were [drilled] in the wrong position.|孔鑽錯位置了。|idle;lubri
 Use a center [drill] first so the hole starts in the right place.|先用中心鑽，讓孔從正確的位置開始。|kanban;feeder
 It is easier to [drill] the holes before welding.|焊接之前先鑽孔比較容易。|idle;lubricate
 
-@tap|n./v.|螺絲攻；攻牙|2
+@tap#1|n./v.|螺絲攻；攻牙|2
 [Tap] the hole with an M8 thread after drilling.|鑽孔後把這個孔攻成 M8 螺紋。|idle;lubricate
 The [tap] broke inside the hole, and the part had to be scrapped.|螺絲攻斷在孔裡，零件只好報廢。|kanban;feeder
 Use cutting oil when you [tap] stainless steel.|攻不鏽鋼的牙時要用切削油。|idle;lubricate

@@ -314,13 +314,17 @@ A [business class] ticket costs three times as much as economy.|商務艙機票�
 I used my miles to upgrade to [business class].|我用里程升等到商務艙。|economy class;baggage claim
 The client flew [business class] and arrived well rested.|客戶搭商務艙，抵達時精神很好。|jet lag;time zone
 
-@upgrade|v./n.|升等；升級|2
+@upgrade|v./n.|升等；升級|2|it
 The airline [upgraded] me to business class because economy was full.|因為經濟艙客滿，航空公司把我升等到商務艙。|cancel;declare
 Can I use my points to [upgrade] my room to a suite?|我可以用點數把房間升等成套房嗎？|cancel;declare
 We got a free room [upgrade] because it was our anniversary.|因為是我們的週年紀念，我們獲得免費客房升等。|delay;layover
 Is it worth paying 5,000 NT dollars to [upgrade] to premium economy?|花五千元台幣升等到豪華經濟艙值得嗎？|declare;cancel
 Ask at the counter if any [upgrades] are available on this flight.|在櫃台問問看這班飛機有沒有升等機會。|delay;visa
 The rental company [upgraded] us to a bigger car at no extra cost.|租車公司免費幫我們升級成更大的車。|declare;cancel
+We need to [upgrade] the software because the old version is no longer supported.|舊版已經不再支援，所以我們必須升級軟體。|cancel;declare
+The [upgrade] to the new version took three hours, and nobody could use the system.|升級到新版花了三小時，這段時間大家都不能用系統。|layover;visa
+[Upgrade] the memory to 32 GB if the CAD program is too slow.|如果 CAD 跑太慢，就把記憶體升級到 32 GB。|cancel;declare
+Do not [upgrade] Inventor until all the plugins support the new version.|等所有外掛都支援新版之後，再升級 Inventor。|declare;fasten
 
 @duty-free|adj./n.|免稅的；免稅店|2
 I bought a bottle of whisky at the [duty-free] shop for my boss.|我在免稅店買了一瓶威士忌給老闆。|one-way;round-trip
@@ -710,7 +714,7 @@ There's a [subway] station right under our hotel.|我們飯店正下方就有地
 During rush hour, the [subway] is so crowded that you can't move.|尖峰時段地鐵擠到動不了。|toll;crosswalk
 I bought a [subway] pass for three days of unlimited rides.|我買了三天無限搭乘的地鐵票卡。|toll;detour
 
-@ticket|n.|票；車票；機票|1
+@ticket#1|n.|票；車票；機票|1
 I bought a train [ticket] from the machine at the station.|我在車站的售票機買了火車票。|platform;toll
 Your [ticket] includes one checked bag of up to 23 kilograms.|你的機票含一件 23 公斤以內的託運行李。|timetable;platform
 Keep your [ticket] until you leave the station; you need it at the exit.|車票要留到出站，出口要用。|timetable;toll
@@ -783,7 +787,7 @@ Many tourists don't know how to use [public transportation] in a new city.|很�
 [Public transportation] stops running at midnight in this town.|這個小鎮的大眾運輸午夜就停駛了。|toll;detour
 The government wants more people to take [public transportation] to work.|政府希望更多人搭大眾運輸上班。|toll;parking
 
-@platform|n.|月台|2
+@platform#1|n.|月台|2
 The train to Kyoto leaves from [platform] 3.|往京都的火車從第 3 月台出發。|toll;crosswalk
 Stand behind the yellow line on the [platform].|請站在月台黃線後方。|toll;timetable
 The [platform] was so crowded that we let the first train go.|月台太擠了，我們讓第一班車先走。|toll;timetable
@@ -906,7 +910,7 @@ The restaurant is at the [intersection] of Main Street and Fifth Avenue.|餐廳�
 Wait at the [intersection] until the light turns green.|在路口等到綠燈再走。|landmark;timetable
 Busy [intersections] in Taipei have traffic police at rush hour.|台北繁忙的路口在尖峰時段有交通警察。|timetable;platform
 
-@block|n.|街區|2
+@block#1|n.|街區|2
 The hotel is two [blocks] from the subway station.|飯店離地鐵站兩個街區。|landmark;toll
 Walk one more [block] and turn left at the bank.|再走一個街區，在銀行那裡左轉。|landmark;detour
 We walked around the [block] to look for a parking space.|我們繞著街區走一圈找停車位。|landmark;toll

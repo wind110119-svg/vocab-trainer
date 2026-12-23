@@ -170,7 +170,7 @@ We are missing [sheet] 2 of 4 in the PDF.|PDF 裡少了第 2 張（共 4 張）�
 Print each [sheet] of the drawing on A3 paper for the review.|審查用的話，圖面每一張都印成 A3。|edge;hole
 The title block appears on every [sheet] of the drawing.|圖面的每一張圖紙上都有標題欄。|edge;arc
 
-@template|n.|範本；樣板|2
+@template|n.|範本；樣板|2|it
 Start every new drawing from the company [template].|每張新圖面都要從公司範本開始。|tolerance;taper
 The [template] already includes our title block and border.|範本裡已經有我們的標題欄和圖框。|edge;taper
 I created a new part [template] with the default material set to steel.|我建了一個新的零件範本，預設材質設成鋼。|edge;taper
@@ -953,7 +953,7 @@ The drawing border has a [grid] of letters and numbers to help locate areas.|圖
 Snap the points to the [grid] so they line up.|把點鎖到格線上，讓它們對齊。|parameter;attribute
 A fine [grid] makes the sketch hard to see.|格線太密會讓草圖不容易看清楚。|origin;parameter
 
-@zoom|v.|縮放（畫面）；拉近|1
+@zoom|v.|縮放（畫面）；拉近|1|it
 [Zoom] in on the corner to see the small chamfer.|把轉角放大，看那個小倒角。|mirror;extrude
 [Zoom] out until the whole assembly fits on the screen.|把畫面縮小，直到整個組立都放得進螢幕。|mirror;extrude
 You can use the mouse wheel to [zoom] in and out.|你可以用滑鼠滾輪放大縮小。|mirror;extrude
@@ -985,29 +985,33 @@ If the [design intent] is to keep the holes centered, dimension them from the ce
 Write a short note to explain the [design intent] of this groove.|寫一條簡短註記，說明這個溝槽的設計意圖。|bolt circle;title block
 GD&T helps communicate the [design intent] to inspection.|GD&T 能幫助把設計意圖傳達給檢驗單位。|bolt circle;title block
 
-@export#1|v./n.|匯出|1
+@export#1|v./n.|匯出|1|it
 [Export] the drawing as a PDF and send it to the supplier.|把圖面匯出成 PDF 寄給供應商。|mirror;revolve
 The laser shop needs us to [export] the flat pattern as a DXF.|雷射切割廠要我們把展開圖匯出成 DXF。|mirror;revolve
 I [exported] the assembly as one STEP file.|我把組立匯出成一個 STEP 檔。|mirror;revolve
 The [export] failed because the file name has a special character.|因為檔名有特殊字元，匯出失敗了。|mirror;revolve
 [Export] the BOM to Excel so purchasing can use it.|把 BOM 匯出到 Excel 給採購用。|mirror;revolve
 Can you [export] the model in an older Inventor format?|你可以把模型匯出成舊版的 Inventor 格式嗎？|mirror;revolve
+[Export] the customer list from the ERP as a CSV file.|把客戶名單從 ERP 匯出成 CSV 檔。|scroll;log in
+You can [export] the report to PDF or print it directly.|你可以把報表匯出成 PDF，或直接列印。|scroll;type
 
-@convert|v.|轉換|2|verb
+@convert|v.|轉換|2|verb,it
 [Convert] the inch dimensions on the old drawing to millimeters.|把舊圖面上的英制尺寸轉換成公釐。|mirror;zoom
 We [converted] the old 2D drawings into 3D models.|我們把舊的 2D 圖面轉成 3D 模型。|zoom;mirror
 Use a free tool to [convert] the DWG file to PDF.|用免費工具把 DWG 檔轉成 PDF。|zoom;mirror
 The pump [converts] mechanical energy into hydraulic energy.|泵浦把機械能轉換成液壓能。|zoom;mirror
 Some details were lost when the file was [converted].|檔案轉換時遺失了一些細節。|zoom;deburr
 [Convert] these sketch lines to construction lines so they are not extruded.|把這些草圖線轉換成建構線，它們就不會被擠出。|zoom;deburr
+This website can [convert] a PDF into a Word file in seconds.|這個網站幾秒就能把 PDF 轉成 Word 檔。|zoom;log in
 
-@file format|n.|檔案格式|2
+@file format|n.|檔案格式|2|it
 The supplier cannot open our [file format], so send a STEP file.|供應商打不開我們的檔案格式，所以改寄 STEP 檔。|bolt circle;title block
 DXF is a common [file format] for laser cutting.|DXF 是雷射切割常用的檔案格式。|bolt circle;design intent
 Which [file format] do you need: PDF, DWG, or STEP?|你需要哪種檔案格式：PDF、DWG 還是 STEP？|bolt circle;design intent
 Inventor saves parts in its own [file format], IPT.|Inventor 用自己的檔案格式 IPT 來存零件。|bolt circle;design intent
 Convert the drawing to a [file format] that the customer can open.|把圖面轉成客戶打得開的檔案格式。|bolt circle;design intent
 A neutral [file format] like STEP works in any CAD software.|像 STEP 這種中性檔案格式，任何 CAD 軟體都能用。|bolt circle;design intent
+The program accepts only one [file format], which is CSV.|這個程式只接受一種檔案格式，就是 CSV。|recycle bin;hard drive
 
 # ── F. 圖面管理與變更 ──
 
@@ -1270,10 +1274,12 @@ Do you know who [modified] this file last?|你知道最後是誰修改了這個�
 The customer asked us to [modify] the guard for easier cleaning.|客戶要求我們修改護罩，方便清潔。|zoom;knurl
 If you [modify] the model, the drawing changes too.|如果你修改模型，圖面也會跟著改。|zoom;knurl
 
-@update|v./n.|更新；最新消息|1|verb
+@update|v./n.|更新；最新消息|1|verb,it
 Please [update] the BOM after the ECN is approved.|ECN 核准後，請更新 BOM。|zoom;knurl
 The drawing views did not [update] after the model changed.|模型改了之後，圖面視圖沒有更新。|knurl;deburr
 Download the latest software [update] before the test.|測試前先下載最新的軟體更新。|knurl;deburr
 I will send you an [update] on the delivery date tomorrow.|我明天會告訴你交期的最新狀況。|offset;arc
 Remember to [update] the revision letter in the title block.|記得更新標題欄裡的版次字母。|knurl;deburr
 Our price list for spare parts is [updated] every January.|我們的備品價目表每年一月更新。|knurl;deburr
+The app will close for a minute to install the [update].|app 會關閉一分鐘來安裝更新。|keyboard;password
+Windows [updated] itself last night and restarted my computer.|Windows 昨晚自動更新，還把我的電腦重新啟動。|scroll;print

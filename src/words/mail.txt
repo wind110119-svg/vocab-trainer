@@ -190,7 +190,7 @@ This [document] is confidential; do not share it outside the company.|這份文�
 Which [document] shows the latest revision of the part?|哪一份文件有這個零件的最新版次？|recipient;sender
 The customer asked for a [document] that explains the test method.|客戶要一份說明測試方法的文件。|recipient;typo
 
-@scan|v./n.|掃描|1
+@scan|v./n.|掃描|1|it
 Please [scan] the signed contract and email it to me.|請把簽好的合約掃描後寄給我。|inquire;reply
 I [scanned] the delivery note, but the copy is not very clear.|我掃描了送貨單，但掃出來不太清楚。|inquire;remind
 Can you send me a [scan] of your passport for the visa application?|你可以寄護照的掃描檔給我辦簽證嗎？|typo;recipient
@@ -585,13 +585,14 @@ Just for [clarification], does the price include the hydraulic oil?|想確認清
 The customer's [clarification] showed that we had used the wrong drawing.|客戶的說明顯示我們用錯了圖面。|apology;inconvenience
 If anything is unclear, please ask for [clarification] before you start.|如果有任何不清楚的地方，開始前請先問清楚。|apology;congratulations
 
-@verify|v.|核實；查證|2|verb,qc
+@verify|v.|核實；查證|2|verb,qc,it
 Please [verify] the bank details before you make the payment.|付款前請先核對銀行資料。|apologize;hesitate
 We could not [verify] the supplier's ISO certificate.|我們無法查證那家供應商的 ISO 證書。|apologize;hesitate
 The engineer [verified] that the pressure was within the limit.|工程師確認了壓力在限值以內。|apologize;hesitate
 Our quality team will [verify] the dimensions of every first article.|我們的品保團隊會核對每個首件的尺寸。|apologize;remind
 Could you [verify] the part number with your warehouse?|你可以跟倉庫核對一下料號嗎？|apologize;hesitate
 Fake emails often ask you to [verify] your password.|假冒的郵件常常要你驗證密碼。|apologize;hesitate
+The website sent me an email to [verify] my new account.|網站寄了一封信給我，用來驗證我的新帳號。|hesitate;apologize
 
 @double-check|v.|再確認一次|2
 Please [double-check] the quantity before you send the order.|送出訂單前，請再確認一次數量。|inquire;hesitate
@@ -776,13 +777,15 @@ I owe you a [favor] for helping me last week.|上週你幫了我，我欠你一�
 Asking for a [favor] by email is easier than asking in person.|用 email 請人幫忙比當面開口容易。|patience;priority
 As a [favor] to an old customer, we will waive the handling fee.|看在老客戶的份上，我們會免收手續費。|patience;priority
 
-@permission|n.|許可|2
+@permission|n.|許可|2|it
 Do we have [permission] to use your logo in our brochure?|我們可以在型錄上使用貴公司的商標嗎？|patience;attention
 Please ask for [permission] before you share the drawings with a third party.|把圖面給第三方之前，請先取得許可。|patience;priority
 Visitors need [permission] to take photos in the workshop.|訪客要經過許可才能在現場拍照。|patience;priority
 He forwarded my email to the customer without my [permission].|他沒經過我同意，就把我的信轉寄給客戶。|patience;priority
 We got [permission] from the customer to delay the shipment by one week.|我們已取得客戶同意，出貨延後一週。|patience;priority
 You don't have [permission] to open this folder.|你沒有開啟這個資料夾的權限。|patience;priority
+Ask the administrator to give you [permission] to edit the drawings.|請系統管理員給你編輯圖面的權限。|priority;patience
+The app asked for [permission] to use my location.|這個 app 要求取得我的位置權限。|priority;patience
 
 @feedback|n.|意見；回饋|1|meeting
 Thank you for your [feedback] on our new manual.|謝謝您對我們新手冊提供意見。|patience;priority
@@ -913,7 +916,7 @@ The [response] from the market has been better than we expected.|市場的反應
 Please send your [response] to all three questions by Monday.|請在週一前回覆這三個問題。|apology;patience
 A fast [response] to complaints helps keep customers happy.|快速回應客訴能讓客戶滿意。|apology;patience
 
-@prompt|adj.|迅速的；及時的|2|adj
+@prompt#1|adj.|迅速的；及時的|2|adj
 Thank you for your [prompt] reply to our inquiry about spare parts.|謝謝您迅速回覆我們詢問備品的信。|pending;delighted
 We would appreciate [prompt] payment of the attached invoice.|若能盡快支付附件的請款單，我們將不勝感激。|pending;delighted
 His [prompt] action stopped the oil leak before it got worse.|他迅速處理，讓漏油沒有變得更嚴重。|pending;delighted
@@ -1032,13 +1035,14 @@ You must [notify] the supplier within seven days of finding a defect.|發現瑕�
 The system [notifies] the manager when stock is too low.|庫存太低時，系統會通知主管。|assume;hesitate
 Please [notify] the front desk if you will check out late.|如果您會晚退房，請通知櫃檯。|assume;hesitate
 
-@notification|n.|通知|2
+@notification|n.|通知|2|it
 You will receive a [notification] when your package is delivered.|包裹送達時，您會收到通知。|apology;priority
 I turned off email [notifications] because I got too many.|因為收到太多，我把郵件通知關掉了。|apology;priority
 We received official [notification] that the port will be closed for two days.|我們收到正式通知，港口將關閉兩天。|apology;priority
 Did you get a [notification] about the system update tonight?|你有收到今晚系統更新的通知嗎？|apology;priority
 The app sends a [notification] when the machine stops.|機器停止運轉時，app 會發出通知。|apology;priority
 Please send written [notification] if you want to cancel the contract.|如果要解除合約，請以書面通知。|apology;priority
+A [notification] appears on my phone when the backup is finished.|備份完成時，我的手機會跳出通知。|username;hard copy
 
 @inform|v.|通知；告知|1|verb
 We are pleased to [inform] you that your order has been shipped.|很高興通知您，您的訂單已經出貨。|assume;hesitate
