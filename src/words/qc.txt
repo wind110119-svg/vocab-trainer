@@ -139,7 +139,7 @@ The [CMM] probe touched the surface at 25 points.|三次元的探針在表面上
 Hole positions are best measured on a [CMM].|孔位最好用三次元量。|thread gauge;plug gauge
 
 @accuracy|n.|準確度；精度|2
-The [accuracy] of this gauge is ±0.01 mm.|這個量具的準確度是 ±0.01 mm。|traceability;inspection
+The [accuracy] of this gauge is ±0.01 mm.|這個量具的準確度是 ±0.01 mm。|inspection;outlier
 Regular calibration keeps our instruments at the required [accuracy].|定期校正讓我們的儀器維持在要求的準確度。|traceability;reading
 The new CMM greatly improved our measurement [accuracy] on large parts.|新的三次元大幅提升了我們量測大型零件的準確度。|reading;inspector
 We have doubts about the [accuracy] of the supplier's test report.|我們懷疑供應商測試報告的準確性。|reading;caliper
@@ -147,20 +147,20 @@ The positioning [accuracy] of the machine is within 0.005 mm.|機台的定位精
 Please check the [accuracy] of the data before you send the report.|寄出報告前，請先確認數據正確。|caliper;inspector
 
 @repeatability|n.|重複性；重複精度|3
-The gauge has good [repeatability]; it gives the same reading every time.|這個量具的重複性很好，每次量出來的讀值都一樣。|traceability;inspector
+The gauge has good [repeatability]; it gives the same reading every time.|這個量具的重複性很好，每次量出來的讀值都一樣。|inspector;evidence
 Poor [repeatability] means the same person gets different results on the same part.|重複性差，表示同一個人量同一個零件會得到不同結果。|traceability;inspection
-We tested the [repeatability] of the robot by moving it to the same point 100 times.|我們讓機械手臂移動到同一點 100 次，來測試它的重複精度。|traceability;checklist
+We tested the [repeatability] of the robot by moving it to the same point 100 times.|我們讓機械手臂移動到同一點 100 次，來測試它的重複精度。|checklist;severity
 A [repeatability] study is needed before we use the new gauge.|新量具使用前，需要先做重複性研究。|caliper;checklist
 The [repeatability] of this sensor is ±0.002 mm.|這顆感測器的重複精度是 ±0.002 mm。|traceability;inspection
-Clamping the part the same way every time improves [repeatability].|每次都用同樣的方式夾持零件，可以提高重複性。|traceability;inspector
+Clamping the part the same way every time improves [repeatability].|每次都用同樣的方式夾持零件，可以提高重複性。|inspector;severity
 
 @resolution#2|n.|解析度；最小刻度|3
-This caliper has a [resolution] of 0.01 mm.|這把卡尺的解析度是 0.01 mm。|traceability;inspector
+This caliper has a [resolution] of 0.01 mm.|這把卡尺的解析度是 0.01 mm。|inspector;waiver
 A gauge with a [resolution] of 0.01 mm cannot check a tolerance of ±0.005 mm.|解析度 0.01 mm 的量具，沒辦法檢驗 ±0.005 mm 的公差。|traceability;inspector
 The digital indicator has a higher [resolution] than the old dial type.|數位量錶的解析度比舊的指針式高。|traceability;inspector
-The display [resolution] is 0.001 mm, but the accuracy is only 0.005 mm.|顯示解析度是 0.001 mm，但準確度只有 0.005 mm。|traceability;repeatability
+The display [resolution] is 0.001 mm, but the accuracy is only 0.005 mm.|顯示解析度是 0.001 mm，但準確度只有 0.005 mm。|repeatability;lot number
 Choose a gauge whose [resolution] is about one tenth of the tolerance.|選用解析度大約是公差十分之一的量具。|traceability;inspector
-The camera's [resolution] is too low to see such small scratches.|相機的解析度太低，看不到這麼小的刮痕。|traceability;calibration
+The camera's [resolution] is too low to see such small scratches.|相機的解析度太低，看不到這麼小的刮痕。|inspector;severity
 
 @calibration|n.|校正|2
 The [calibration] of this gauge expired last month.|這個量具的校正上個月就到期了。|calibrate;inspector
@@ -201,16 +201,16 @@ Use only [traceable] reference standards when you calibrate our gauges.|校正�
 @visual inspection|n.|目視檢驗|2
 A [visual inspection] showed rust on the surface.|目視檢驗發現表面有鏽。|calibration;repeatability
 Scratches and dents are found by [visual inspection].|刮傷和凹痕是靠目視檢驗找出來的。|calibration;traceability
-Good lighting is very important for accurate [visual inspection].|良好的照明對準確的目視檢驗非常重要。|calibration;traceability
+Good lighting is very important for accurate [visual inspection].|良好的照明對準確的目視檢驗非常重要。|calibration;outlier
 The welds passed [visual inspection] but failed the X-ray test.|焊道通過了目視檢驗，但 X 光檢測沒過。|calibration;traceability
 [Visual inspection] alone cannot find cracks inside the material.|光靠目視檢驗，找不到材料內部的裂縫。|calibration;traceability
-Do a quick [visual inspection] of the hoses before you start the pump.|啟動泵浦前，先快速目視檢查一下軟管。|calibration;traceability
+Do a quick [visual inspection] of the hoses before you start the pump.|啟動泵浦前，先快速目視檢查一下軟管。|traceability;evidence
 
 @first article inspection|n.|首件檢驗|3
-Mass production cannot start until the [first article inspection] is approved.|首件檢驗核准之前，不能開始量產。|traceability;repeatability
+Mass production cannot start until the [first article inspection] is approved.|首件檢驗核准之前，不能開始量產。|repeatability;lot number
 The [first article inspection] checks every dimension on the drawing.|首件檢驗會檢查圖面上的每一個尺寸。|visual inspection;traceability
 Please send the [first article inspection] report with the first shipment.|第一批出貨時，請附上首件檢驗報告。|repeatability;resolution
-After a tool change, we repeat the [first article inspection].|換刀之後，我們會重做首件檢驗。|traceability;resolution
+After a tool change, we repeat the [first article inspection].|換刀之後，我們會重做首件檢驗。|resolution;waiver
 The [first article inspection] found that two holes were in the wrong position.|首件檢驗發現有兩個孔的位置錯了。|traceability;resolution
 A new supplier must pass a [first article inspection] before mass production.|新供應商在量產前必須通過首件檢驗。|repeatability;traceability
 
@@ -218,7 +218,7 @@ A new supplier must pass a [first article inspection] before mass production.|�
 All purchased parts must pass [incoming inspection] before they enter the warehouse.|所有採購件都必須通過進料檢驗才能入庫。|final inspection;calibration
 [Incoming inspection] found that the supplier had sent the wrong steel grade.|進料檢驗發現供應商送錯了鋼材等級。|calibration;traceability
 Parts from new suppliers get 100% [incoming inspection] for the first three lots.|新供應商的零件，前三批進料都做全檢。|calibration;repeatability
-The [incoming inspection] area is next to the receiving dock.|進料檢驗區就在收貨碼頭旁邊。|traceability;repeatability
+The [incoming inspection] area is next to the receiving dock.|進料檢驗區就在收貨碼頭旁邊。|repeatability;outlier
 If a supplier keeps good quality for a year, we reduce [incoming inspection].|供應商的品質維持一年良好，我們就會減少進料檢驗。|calibration;final inspection
 Our [incoming inspection] rejected 3% of the castings last month.|上個月，我們的進料檢驗退了 3% 的鑄件。|calibration;traceability
 
@@ -233,25 +233,25 @@ We added an [in-process inspection] after the heat treatment step.|我們在熱�
 @final inspection|n.|最終檢驗；成品檢驗|2
 Every machine gets a [final inspection] and a test run before shipping.|每台機器出貨前都要做最終檢驗和試運轉。|incoming inspection;calibration
 The customer will witness the [final inspection] next Tuesday.|客戶下週二會來見證最終檢驗。|incoming inspection;traceability
-Paint damage was found at [final inspection], so the cover was repainted.|最終檢驗時發現烤漆受損，所以蓋板重新噴漆。|traceability;calibration
+Paint damage was found at [final inspection], so the cover was repainted.|最終檢驗時發現烤漆受損，所以蓋板重新噴漆。|calibration;severity
 [Final inspection] is the last chance to stop a bad product.|最終檢驗是攔下不良品的最後機會。|incoming inspection;calibration
 The checklist for [final inspection] has 85 items.|最終檢驗的檢查表有 85 項。|traceability;repeatability
 Only machines that pass [final inspection] get a nameplate and serial number.|只有通過最終檢驗的機器才會裝上銘牌、給序號。|incoming inspection;calibration
 
 @100% inspection|n.|全數檢驗；全檢|2
 Until the cause is found, we will do [100% inspection] on this part.|找到原因之前，這個零件我們會全檢。|traceability;calibration
-[100% inspection] takes a lot of time, so we usually use sampling.|全檢很花時間，所以我們通常用抽樣。|traceability;calibration
+[100% inspection] takes a lot of time, so we usually use sampling.|全檢很花時間，所以我們通常用抽樣。|traceability;severity
 The customer asked for [100% inspection] of the sealing faces.|客戶要求密封面要全數檢驗。|traceability;calibration
-Even [100% inspection] by people can miss some defects.|即使人工全檢，也可能漏掉一些不良。|traceability;calibration
+Even [100% inspection] by people can miss some defects.|即使人工全檢，也可能漏掉一些不良。|calibration;accuracy
 Instead of sampling, the whole lot went through [100% inspection].|那批貨沒有抽樣，而是整批全檢。|traceability;calibration
-After two weeks of [100% inspection] with no defects, we went back to sampling.|全檢兩週都沒有不良，我們就恢復抽樣。|traceability;calibration
+After two weeks of [100% inspection] with no defects, we went back to sampling.|全檢兩週都沒有不良，我們就恢復抽樣。|severity;calibration
 
 @inspection report|n.|檢驗報告|2
-Please attach the [inspection report] to the delivery note.|請把檢驗報告附在送貨單上。|traceability;CMM
+Please attach the [inspection report] to the delivery note.|請把檢驗報告附在送貨單上。|CMM;outlier
 The [inspection report] shows that all dimensions are within tolerance.|檢驗報告顯示所有尺寸都在公差內。|traceability;calibration
-The supplier's [inspection report] did not match our own measurements.|供應商的檢驗報告跟我們自己量的結果不符。|traceability;repeatability
+The supplier's [inspection report] did not match our own measurements.|供應商的檢驗報告跟我們自己量的結果不符。|repeatability;outlier
 Sign and date the [inspection report] after you finish checking.|檢查完後，在檢驗報告上簽名、寫日期。|traceability;repeatability
-We keep a copy of every [inspection report] for ten years.|每份檢驗報告我們都留存副本十年。|traceability;repeatability
+We keep a copy of every [inspection report] for ten years.|每份檢驗報告我們都留存副本十年。|repeatability;caliper
 The [inspection report] lists the measured value of every dimension.|檢驗報告列出每個尺寸的量測值。|traceability;repeatability
 
 @checklist|n.|檢查表|2
@@ -287,9 +287,9 @@ With an [AQL] of 2.5, we can accept up to three defects in this lot.|AQL 是 2.5
 Cosmetic defects usually have a higher [AQL] than safety defects.|外觀缺點的 AQL 通常比安全缺點高。|CMM;lot number
 
 @lot|n.|批；批次|2|mfg
-This [lot] contains 500 pieces, so we will check 50 samples.|這批有 500 件，所以我們會抽 50 件。|AQL;CMM
+This [lot] contains 500 pieces, so we will check 50 samples.|這批有 500 件，所以我們會抽 50 件。|CMM;auditor
 The whole [lot] was rejected because of rust.|整批因為生鏽被判退。|AQL;CMM
-Do not mix parts from different [lots] in the same box.|不同批的零件不要混在同一箱。|AQL;CMM
+Do not mix parts from different [lots] in the same box.|不同批的零件不要混在同一箱。|CMM;waiver
 We found the same defect in the next [lot] from the supplier.|供應商的下一批也發現同樣的不良。|AQL;CMM
 Each [lot] must come with its own material certificate.|每一批都必須附上自己的材質證明。|AQL;checklist
 Only one [lot] was affected by the wrong heat treatment.|只有一批受到熱處理錯誤的影響。|AQL;checklist
@@ -297,10 +297,10 @@ Please write the [lot] number on the inspection report.|請在檢驗報告上寫
 We can trace every part back to its material [lot].|我們可以把每個零件追溯到它的材料批號。|hinge;flywheel
 
 @lot number|n.|批號|2
-Write the [lot number] on every box before it goes to the warehouse.|每一箱入庫前都要寫上批號。|AQL;CMM
+Write the [lot number] on every box before it goes to the warehouse.|每一箱入庫前都要寫上批號。|CMM;burr
 With the [lot number], we can find which steel bar the part came from.|有了批號，就能查出這個零件是用哪根鋼棒做的。|AQL;checklist
 The [lot number] on the label does not match the certificate.|標籤上的批號跟證明書對不起來。|AQL;checklist
-Please tell us the [lot number] of the defective bearings.|請告訴我們不良軸承的批號。|AQL;CMM
+Please tell us the [lot number] of the defective bearings.|請告訴我們不良軸承的批號。|CMM;outlier
 Each [lot number] is recorded in the system when the parts arrive.|零件到貨時，每個批號都會登錄在系統裡。|AQL;checklist
 The [lot number] is printed on the side of the package.|批號印在包裝側面。|CMM;defect rate
 
@@ -368,9 +368,9 @@ The [reject rate] fell from 4% to 1% after the new fixture was installed.|新治
 Please fill in a [nonconformance] report for these parts.|請為這些零件填寫不合格報告。|traceability;repeatability
 Every [nonconformance] must be recorded and reviewed by the quality team.|每一項不合格都必須記錄，並由品保團隊審查。|repeatability;resolution
 The audit found a [nonconformance] in our calibration records.|稽核在我們的校正紀錄中發現一項不符合。|repeatability;resolution
-The supplier must reply to the [nonconformance] within five working days.|供應商必須在五個工作天內回覆這項不合格。|repeatability;traceability
+The supplier must reply to the [nonconformance] within five working days.|供應商必須在五個工作天內回覆這項不合格。|repeatability;caliper
 A major [nonconformance] can lead to the loss of our ISO certificate.|重大不符合可能讓我們失去 ISO 證書。|repeatability;traceability
-The [nonconformance] was caused by a wrong drawing revision.|這項不合格是圖面版次錯誤造成的。|repeatability;traceability
+The [nonconformance] was caused by a wrong drawing revision.|這項不合格是圖面版次錯誤造成的。|severity;repeatability
 
 @nonconforming|adj.|不合格的|3
 [Nonconforming] parts must be kept in the red area.|不合格品必須放在紅色區域。|traceable;acceptable
@@ -402,7 +402,7 @@ Customers will lose trust if we ship [defective] machines.|如果我們出貨不
 
 @defect rate|n.|不良率|2
 The [defect rate] dropped from 3% to 0.5% after we changed the tool.|換了刀具之後，不良率從 3% 降到 0.5%。|lot number;checklist
-Our target [defect rate] is under 500 ppm.|我們的目標不良率是 500 ppm 以下。|lot number;checklist
+Our target [defect rate] is under 500 ppm.|我們的目標不良率是 500 ppm 以下。|lot number;caliper
 The [defect rate] of the night shift is higher than that of the day shift.|夜班的不良率比白班高。|lot number;checklist
 Please report the weekly [defect rate] at Monday's meeting.|請在週一的會議上報告每週不良率。|lot number;AQL
 A high [defect rate] usually means the process is not under control.|不良率高，通常表示製程沒有受控。|lot number;checklist
@@ -455,7 +455,7 @@ Use red boxes to [segregate] rejected parts from good ones.|用紅色箱子把�
 Parts with different lot numbers should be [segregated] in storage.|不同批號的零件，存放時應該分開。|calibrate;pass
 
 @disposition|n.|處置（方式）|3
-The MRB meets every week to decide the [disposition] of rejected parts.|MRB 每週開會，決定判退零件的處置方式。|AQL;traceability
+The MRB meets every week to decide the [disposition] of rejected parts.|MRB 每週開會，決定判退零件的處置方式。|traceability;outlier
 Possible [dispositions] are rework, scrap, return to the supplier, or use as is.|可能的處置方式有重工、報廢、退回供應商或照原樣使用。|AQL;checklist
 The parts stay on hold until the [disposition] is decided.|處置方式決定之前，零件會先暫時保留。|AQL;checklist
 Please record the final [disposition] on the nonconformance report.|請把最後的處置方式記錄在不合格報告上。|AQL;traceability
@@ -481,10 +481,10 @@ The material review board decided that the parts were [use-as-is].|物料審查�
 @waiver|n.|特許；豁免|3
 The supplier asked for a [waiver] because the hardness was slightly low.|硬度稍微偏低，所以供應商申請特許。|checklist;sampling plan
 Without a signed [waiver], we cannot accept these parts.|沒有簽核過的特許，我們不能允收這些零件。|lot number;AQL
-The customer gave us a [waiver] for the first 50 machines only.|客戶只核准前 50 台機器的特許。|lot number;AQL
+The customer gave us a [waiver] for the first 50 machines only.|客戶只核准前 50 台機器的特許。|lot number;burr
 A [waiver] is valid only for the quantity written on it.|特許只對上面寫的數量有效。|lot number;AQL
 We applied for a [waiver] to use a different paint color.|我們申請特許，改用不同的油漆顏色。|lot number;AQL
-The [waiver] expires at the end of this month.|這份特許在本月底到期。|lot number;AQL
+The [waiver] expires at the end of this month.|這份特許在本月底到期。|lot number;burr
 
 @burr|n.|毛邊；毛刺|2|mfg
 Remove the [burrs] from the edge after drilling.|鑽孔後要把邊緣的毛邊去掉。|porosity;dent
@@ -541,10 +541,10 @@ Heat treatment caused [discoloration], but the hardness is correct.|熱處理造
 
 @flaw|n.|瑕疵；缺陷|2
 The inspector found a small [flaw] in the paint.|檢驗員在烤漆上發現一個小瑕疵。|lot;AQL
-A [flaw] in the design caused the bracket to crack.|設計上的缺陷造成支架裂開。|lot;AQL
+A [flaw] in the design caused the bracket to crack.|設計上的缺陷造成支架裂開。|waiver;lot
 No product is completely free of [flaws], but we keep improving.|沒有產品是完全沒有瑕疵的，但我們會持續改善。|lot;AQL
 Ultrasonic testing can find [flaws] inside the material.|超音波檢測可以找出材料內部的瑕疵。|lot;checklist
-This [flaw] is too small to affect the function.|這個瑕疵太小，不會影響功能。|AQL;checklist
+This [flaw] is too small to affect the function.|這個瑕疵太小，不會影響功能。|checklist;inspector
 The customer returned the machine because of a [flaw] in the frame.|客戶因為機架有瑕疵，把機器退了回來。|lot;AQL
 
 @blemish|n.|小瑕疵；斑點|3
@@ -605,18 +605,18 @@ A [cosmetic] standard with photos helps inspectors judge paint defects.|附照�
 
 @appearance|n.|外觀|2
 The function is fine, but the [appearance] of the welds is poor.|功能沒問題，但焊道的外觀很差。|traceability;repeatability
-Customers judge our quality first by the [appearance] of the machine.|客戶最先是從機器外觀來判斷我們的品質。|traceability;repeatability
-Check the [appearance] under good light before packing.|包裝前，在良好的光線下檢查外觀。|traceability;repeatability
+Customers judge our quality first by the [appearance] of the machine.|客戶最先是從機器外觀來判斷我們的品質。|repeatability;lot number
+Check the [appearance] under good light before packing.|包裝前，在良好的光線下檢查外觀。|repeatability;waiver
 The new paint gives the machine a much better [appearance].|新的烤漆讓機器外觀好看很多。|traceability;accuracy
 [Appearance] defects such as scratches are found by visual inspection.|像刮傷這類外觀缺陷，是靠目視檢驗找出來的。|traceability;repeatability
-We made a sample board to show the acceptable [appearance] of the paint.|我們做了一塊樣板，展示烤漆可以接受的外觀。|traceability;repeatability
+We made a sample board to show the acceptable [appearance] of the paint.|我們做了一塊樣板，展示烤漆可以接受的外觀。|traceability;disposition
 
 @root cause|n.|根本原因；真因|2
 We must find the [root cause], not just fix the symptom.|我們必須找出根本原因，而不只是處理表面症狀。|containment;disposition
 The [root cause] was a loose clamp on the fixture.|根本原因是治具上有一個夾鉗鬆了。|containment;disposition
-Use the 5 Whys to get to the [root cause].|用五個為什麼找出真因。|containment;disposition
+Use the 5 Whys to get to the [root cause].|用五個為什麼找出真因。|disposition;lot number
 Until the [root cause] is clear, we will inspect every part.|在真因釐清之前，我們每個零件都會檢查。|containment;waiver
-The supplier's report did not explain the [root cause] of the cracks.|供應商的報告沒有說明裂痕的根本原因。|containment;waiver
+The supplier's report did not explain the [root cause] of the cracks.|供應商的報告沒有說明裂痕的根本原因。|waiver;caliper
 Changing the operator did not help, because the [root cause] was the machine.|換操作員沒有用，因為根本原因出在機器。|containment;disposition
 
 @corrective action|n.|矯正措施|2
@@ -653,11 +653,11 @@ In the 8D report, D3 describes the [containment] actions.|在 8D 報告中，D3 
 
 @recurrence|n.|再發；再次發生|3
 What will you do to prevent [recurrence] of this problem?|你們要怎麼做，防止這個問題再發？|containment;disposition
-There has been no [recurrence] since we changed the tool.|換刀具之後，就沒有再發生過了。|containment;waiver
+There has been no [recurrence] since we changed the tool.|換刀具之後，就沒有再發生過了。|waiver;caliper
 The [recurrence] of the same defect shows that our action did not work.|同樣的不良再次發生，表示我們的對策沒有效。|containment;disposition
 We will monitor the line for three months to check for [recurrence].|我們會觀察產線三個月，確認有沒有再發。|containment;waiver
 The [recurrence] of a problem costs more than the first time.|問題再發的成本比第一次還高。|containment;waiver
-The customer wants proof that there is no risk of [recurrence].|客戶要我們證明沒有再發的風險。|containment;waiver
+The customer wants proof that there is no risk of [recurrence].|客戶要我們證明沒有再發的風險。|containment;repeatability
 
 @recur|v.|再發生|3
 If the problem [recurs], we will stop the line.|如果問題再發生，我們會停線。|segregate;quarantine
@@ -677,27 +677,27 @@ The supplier started an [investigation] as soon as we reported the problem.|我�
 
 @effectiveness|n.|有效性；成效|3
 We will check the [effectiveness] of the corrective action after three months.|三個月後，我們會確認矯正措施的有效性。|containment;recurrence
-The [effectiveness] of the training was measured by a test.|訓練的成效是用測驗來評估的。|containment;recurrence
+The [effectiveness] of the training was measured by a test.|訓練的成效是用測驗來評估的。|recurrence;lot number
 There is no data to prove the [effectiveness] of the new process.|沒有數據可以證明新製程的成效。|containment;recurrence
-The auditor asked how we review the [effectiveness] of our quality system.|稽核員問我們如何檢討品質系統的有效性。|containment;recurrence
+The auditor asked how we review the [effectiveness] of our quality system.|稽核員問我們如何檢討品質系統的有效性。|recurrence;burr
 The [effectiveness] of a countermeasure is shown by a lower defect rate.|對策的有效性，要看不良率有沒有下降。|containment;recurrence
-We doubt the [effectiveness] of more inspection as a long-term solution.|我們懷疑以加強檢驗作為長期解法的成效。|containment;recurrence
+We doubt the [effectiveness] of more inspection as a long-term solution.|我們懷疑以加強檢驗作為長期解法的成效。|containment;disposition
 
 @failure mode|n.|失效模式|3
 The FMEA lists every possible [failure mode] of the valve.|FMEA 列出這個閥所有可能的失效模式。|containment;disposition
-The most common [failure mode] of this seal is wear.|這種油封最常見的失效模式是磨耗。|containment;disposition
+The most common [failure mode] of this seal is wear.|這種油封最常見的失效模式是磨耗。|disposition;caliper
 A crack and a leak are two different [failure modes].|裂開和洩漏是兩種不同的失效模式。|containment;waiver
 For each [failure mode], we rate severity, occurrence, and detection.|針對每一種失效模式，我們評定嚴重度、發生度和偵測度。|containment;waiver
-Fatigue is the main [failure mode] of this spring.|疲勞是這支彈簧主要的失效模式。|containment;disposition
+Fatigue is the main [failure mode] of this spring.|疲勞是這支彈簧主要的失效模式。|disposition;lot number
 The test was designed to find new [failure modes] before mass production.|這項測試是為了在量產前找出新的失效模式。|containment;waiver
 
 @FMEA|n.|失效模式與效應分析|3
-We do an [FMEA] for every new product design.|每個新產品設計，我們都會做 FMEA。|AQL;CMM
-The [FMEA] showed that the seal has the highest risk.|FMEA 顯示油封的風險最高。|AQL;CMM
-Remember to update the [FMEA] after every design change.|每次設計變更後，記得更新 FMEA。|AQL;CMM
+We do an [FMEA] for every new product design.|每個新產品設計，我們都會做 FMEA。|CMM;lot number
+The [FMEA] showed that the seal has the highest risk.|FMEA 顯示油封的風險最高。|CMM;caliper
+Remember to update the [FMEA] after every design change.|每次設計變更後，記得更新 FMEA。|CMM;burr
 A good [FMEA] needs people from design, production, and quality.|好的 FMEA 需要設計、生產和品保的人一起參與。|AQL;CMM
 The customer asked to see our process [FMEA].|客戶要求看我們的製程 FMEA。|AQL;CMM
-In the [FMEA], each failure mode gets a risk score.|在 FMEA 裡，每一種失效模式都會得到一個風險分數。|AQL;CMM
+In the [FMEA], each failure mode gets a risk score.|在 FMEA 裡，每一種失效模式都會得到一個風險分數。|AQL;caliper
 
 @severity|n.|嚴重度；嚴重程度|3
 [Severity] shows how serious the effect of a failure is.|嚴重度表示失效造成的影響有多嚴重。|occurrence;detection
@@ -710,7 +710,7 @@ The [severity] of the leak was high, so we stopped all shipments.|漏油的嚴�
 @occurrence|n.|發生（度）；發生率|3
 [Occurrence] shows how often a failure is likely to happen.|發生度表示失效可能發生的頻率。|severity;detection
 Better cutting tools lowered the [occurrence] of burrs on this part.|更好的刀具降低了這個零件出現毛邊的頻率。|detection;traceability
-The [occurrence] of this defect is about one in a thousand.|這個不良的發生率大約是千分之一。|severity;detection
+The [occurrence] of this defect is about one in a thousand.|這個不良的發生率大約是千分之一。|severity;calibration
 We rate [occurrence] from 1 to 10 based on past data.|我們根據過去的數據，把發生度評為 1 到 10 分。|detection;traceability
 Mistake-proofing on the fixture reduces the [occurrence] of assembly errors.|治具上的防呆可以減少組裝錯誤的發生。|detection;traceability
 Please record the date and time of each [occurrence].|請記錄每次發生的日期和時間。|severity;detection
@@ -725,18 +725,18 @@ A high [detection] score in the FMEA means the problem is hard to find.|FMEA 裡
 
 @8D report|n.|8D 報告|3
 The supplier must submit an [8D report] within 30 days.|供應商必須在 30 天內提交 8D 報告。|AQL;CMM
-The [8D report] has eight steps, from forming a team to closing the case.|8D 報告有八個步驟，從組成團隊到結案。|AQL;CMM
-Please attach photos of the defects to the [8D report].|請在 8D 報告裡附上不良照片。|AQL;CMM
-We rejected the [8D report] because the root cause was not proven.|因為根本原因沒有得到驗證，我們退回了這份 8D 報告。|AQL;CMM
+The [8D report] has eight steps, from forming a team to closing the case.|8D 報告有八個步驟，從組成團隊到結案。|CMM;outlier
+Please attach photos of the defects to the [8D report].|請在 8D 報告裡附上不良照片。|CMM;burr
+We rejected the [8D report] because the root cause was not proven.|因為根本原因沒有得到驗證，我們退回了這份 8D 報告。|AQL;outlier
 The customer asked for an [8D report] after the second complaint.|第二次客訴之後，客戶要求我們提出 8D 報告。|AQL;CMM
 Writing an [8D report] takes teamwork, not just one engineer.|寫 8D 報告需要團隊合作，不是一個工程師就能完成。|AQL;CMM
 
 @5 Whys|n.|五個為什麼（分析法）|3
 Use the [5 Whys] to find the real cause of the problem.|用五個為什麼找出問題的真正原因。|AQL;CMM
-The [5 Whys] is a simple method; you just keep asking "why".|五個為什麼是一種簡單的方法，就是一直問「為什麼」。|AQL;CMM
-After the [5 Whys], we found that the operator had never been trained.|問完五個為什麼，我們發現操作員根本沒受過訓練。|AQL;CMM
+The [5 Whys] is a simple method; you just keep asking "why".|五個為什麼是一種簡單的方法，就是一直問「為什麼」。|CMM;lot number
+After the [5 Whys], we found that the operator had never been trained.|問完五個為什麼，我們發現操作員根本沒受過訓練。|AQL;burr
 Sometimes the [5 Whys] needs more than five questions.|有時候五個為什麼不只要問五次。|AQL;CMM
-We did the [5 Whys] together with the operators on the shop floor.|我們跟現場的操作員一起做了五個為什麼分析。|AQL;CMM
+We did the [5 Whys] together with the operators on the shop floor.|我們跟現場的操作員一起做了五個為什麼分析。|CMM;lot
 The [5 Whys] works best for simple problems with one clear cause.|五個為什麼最適合用在原因單純、明確的問題上。|AQL;CMM
 
 @fishbone diagram|n.|魚骨圖；特性要因圖|3
@@ -757,34 +757,34 @@ We update the [Pareto chart] every month to see the changes.|我們每個月更�
 
 @mistake-proofing|n.|防呆|3
 [Mistake-proofing] makes it impossible to install the part the wrong way.|防呆讓零件不可能裝反。|sampling;containment
-An asymmetric pin is a simple example of [mistake-proofing].|不對稱的定位銷是防呆的簡單例子。|sampling;containment
+An asymmetric pin is a simple example of [mistake-proofing].|不對稱的定位銷是防呆的簡單例子。|repeatability;containment
 We added [mistake-proofing] to the fixture after the third assembly error.|第三次組裝錯誤之後，我們在治具上加了防呆。|sampling;traceability
 [Mistake-proofing] works better than asking operators to be more careful.|防呆比要求操作員更小心來得有效。|sampling;containment
 A sensor that stops the press when a part is missing is a form of [mistake-proofing].|零件沒放好時讓壓床停止的感測器，就是一種防呆設計。|sampling;traceability
-Good [mistake-proofing] costs little but prevents many defects.|好的防呆花費不多，卻能預防很多不良。|sampling;containment
+Good [mistake-proofing] costs little but prevents many defects.|好的防呆花費不多，卻能預防很多不良。|sampling;severity
 
 @PDCA|n.|PDCA 循環|3
 The letters [PDCA] stand for Plan, Do, Check, and Act.|PDCA 這幾個字母代表計畫、執行、查核和行動。|AQL;FMEA
-We use the [PDCA] cycle to improve our processes step by step.|我們用 PDCA 循環一步步改善製程。|AQL;FMEA
+We use the [PDCA] cycle to improve our processes step by step.|我們用 PDCA 循環一步步改善製程。|AQL;Cpk
 The "Check" step of [PDCA] is where we compare the results with the target.|PDCA 的「查核」步驟，就是拿結果跟目標比較。|AQL;FMEA
 ISO 9001 is built on the [PDCA] cycle.|ISO 9001 是以 PDCA 循環為基礎建立的。|AQL;CMM
-After one [PDCA] cycle, the defect rate dropped, so we started a second one.|跑完一輪 PDCA，不良率下降了，所以我們又開始第二輪。|AQL;CMM
+After one [PDCA] cycle, the defect rate dropped, so we started a second one.|跑完一輪 PDCA，不良率下降了，所以我們又開始第二輪。|CMM;Cpk
 Many teams plan and do, but forget the check and act steps of [PDCA].|很多團隊做了計畫和執行，卻忘了 PDCA 的查核和行動步驟。|AQL;FMEA
 
 @variation|n.|變異；差異|2
-There is too much [variation] in the hole size from part to part.|每個零件之間的孔徑變異太大。|accuracy;traceability
+There is too much [variation] in the hole size from part to part.|每個零件之間的孔徑變異太大。|accuracy;AQL
 Temperature changes in the workshop cause [variation] in the measurements.|廠房的溫度變化會造成量測值的變異。|accuracy;traceability
-Our goal is to reduce [variation], not just to meet the tolerance.|我們的目標是降低變異，而不只是符合公差。|accuracy;traceability
+Our goal is to reduce [variation], not just to meet the tolerance.|我們的目標是降低變異，而不只是符合公差。|traceability;evidence
 Some [variation] is normal in every process, even a good one.|每個製程都有一些正常的變異，就算是好的製程也一樣。|accuracy;traceability
-The new fixture reduced the [variation] in flatness.|新治具減少了平面度的變異。|accuracy;traceability
-Different material lots can cause [variation] in hardness.|不同的材料批次可能造成硬度上的差異。|accuracy;traceability
+The new fixture reduced the [variation] in flatness.|新治具減少了平面度的變異。|accuracy;inspector
+Different material lots can cause [variation] in hardness.|不同的材料批次可能造成硬度上的差異。|accuracy;sampling
 
 @SPC|n.|統計製程管制|3
 We use [SPC] to monitor the critical dimensions in real time.|我們用 SPC 即時監控關鍵尺寸。|AQL;FMEA
-[SPC] tells us when a process starts to drift, before parts go out of tolerance.|SPC 能在零件超出公差之前，就告訴我們製程開始偏移了。|AQL;FMEA
-The customer requires [SPC] data for the bore diameter.|客戶要求提供內孔直徑的 SPC 數據。|AQL;FMEA
-The operators were trained to read [SPC] charts.|操作員都受過看懂 SPC 圖表的訓練。|AQL;FMEA
-The [SPC] software collects the data directly from the gauges.|SPC 軟體直接從量具收集數據。|AQL;FMEA
+[SPC] tells us when a process starts to drift, before parts go out of tolerance.|SPC 能在零件超出公差之前，就告訴我們製程開始偏移了。|FMEA;8D report
+The customer requires [SPC] data for the bore diameter.|客戶要求提供內孔直徑的 SPC 數據。|FMEA;burr
+The operators were trained to read [SPC] charts.|操作員都受過看懂 SPC 圖表的訓練。|AQL;dent
+The [SPC] software collects the data directly from the gauges.|SPC 軟體直接從量具收集數據。|FMEA;lot
 With [SPC] in place, we can reduce final inspection.|導入 SPC 之後，我們就可以減少最終檢驗。|AQL;FMEA
 
 @control chart|n.|管制圖|3
@@ -797,11 +797,11 @@ The limits of the [control chart] come from the process data, not from the drawi
 
 @process capability|n.|製程能力|3
 The [process capability] is not good enough for such a tight tolerance.|製程能力不足以應付這麼嚴的公差。|traceability;containment
-We need to study the [process capability] before mass production starts.|量產開始前，我們需要先研究製程能力。|traceability;containment
-Better tools improved the [process capability] of the grinding line.|更好的刀具提升了研磨線的製程能力。|traceability;containment
+We need to study the [process capability] before mass production starts.|量產開始前，我們需要先研究製程能力。|containment;lot number
+Better tools improved the [process capability] of the grinding line.|更好的刀具提升了研磨線的製程能力。|containment;checklist
 [Process capability] compares the spread of the process with the tolerance.|製程能力是拿製程的分布寬度跟公差做比較。|traceability;containment
-The customer asked for [process capability] data on the five key dimensions.|客戶要求提供五個關鍵尺寸的製程能力數據。|traceability;containment
-If the [process capability] is low, we must continue 100% inspection.|製程能力低的話，我們就必須繼續全檢。|traceability;containment
+The customer asked for [process capability] data on the five key dimensions.|客戶要求提供五個關鍵尺寸的製程能力數據。|traceability;burr
+If the [process capability] is low, we must continue 100% inspection.|製程能力低的話，我們就必須繼續全檢。|traceability;outlier
 
 @Cpk|n.|製程能力指數|3
 The customer requires a [Cpk] of at least 1.33.|客戶要求 Cpk 至少要 1.33。|FMEA;SPC
@@ -830,7 +830,7 @@ Spreadsheet software can calculate the [standard deviation] for you.|試算表�
 @upper limit|n.|上限|2
 The pressure must not go above the [upper limit] of 210 bar.|壓力不可以超過 210 bar 的上限。|lower limit;average
 The hole is at the [upper limit], so it is almost too big.|孔徑已經到上限，幾乎要太大了。|lower limit;average
-Set the alarm 5% below the [upper limit].|把警報設在比上限低 5% 的位置。|Cpk;AQL
+Set the alarm 5% below the [upper limit].|把警報設在比上限低 5% 的位置。|Cpk;outlier
 Any reading above the [upper limit] must be reported at once.|任何超過上限的讀值，都必須立刻回報。|lower limit;average
 The temperature reached the [upper limit], so the machine stopped automatically.|溫度到達上限，所以機器自動停了。|lower limit;Cpk
 The [upper limit] of the tolerance is 25.02 mm.|公差上限是 25.02 mm。|Cpk;AQL
@@ -839,7 +839,7 @@ The [upper limit] of the tolerance is 25.02 mm.|公差上限是 25.02 mm。|Cpk;
 The oil level must not drop below the [lower limit].|油位不可以低於下限。|upper limit;average
 The shaft is close to the [lower limit], so it is a little small.|軸接近下限，所以稍微偏小。|upper limit;Cpk
 If the pressure falls below the [lower limit], the pump starts.|壓力低於下限時，泵浦就會啟動。|upper limit;Cpk
-The [lower limit] of the hardness is HRC 55.|硬度下限是 HRC 55。|Cpk;AQL
+The [lower limit] of the hardness is HRC 55.|硬度下限是 HRC 55。|Cpk;burr
 The thickness measured 1.98 mm, which is under the [lower limit] of 2.00 mm.|厚度量到 1.98 mm，低於 2.00 mm 的下限。|Cpk;AQL
 Shafts below the [lower limit] cannot be reworked, so they are scrapped.|低於下限的軸無法重工，所以報廢。|upper limit;Cpk
 
@@ -876,12 +876,12 @@ The quality of this supplier has been [stable] for two years.|這家供應商的
 Make sure the machine is [stable] before you start the test.|開始測試前，先確認機器已經穩定。|cosmetic;oversize
 
 @ISO|n.|ISO（國際標準）|1
-Our company has been certified to [ISO] 9001 since 2015.|我們公司從 2015 年起就通過 ISO 9001 認證。|AQL;CMM
+Our company has been certified to [ISO] 9001 since 2015.|我們公司從 2015 年起就通過 ISO 9001 認證。|CMM;Cpk
 Many customers will only buy from [ISO]-certified suppliers.|很多客戶只跟通過 ISO 認證的供應商買東西。|AQL;CMM
-The [ISO] audit is scheduled for next month.|ISO 稽核排在下個月。|AQL;CMM
+The [ISO] audit is scheduled for next month.|ISO 稽核排在下個月。|CMM;burr
 [ISO] standards are used all over the world.|ISO 標準在全世界通用。|AQL;CMM
-We need to update our procedures for the new [ISO] version.|我們需要因應新版 ISO 更新程序文件。|AQL;CMM
-Keeping our [ISO] certificate takes a lot of paperwork.|要維持 ISO 證書，需要做很多文書工作。|AQL;CMM
+We need to update our procedures for the new [ISO] version.|我們需要因應新版 ISO 更新程序文件。|AQL;dent
+Keeping our [ISO] certificate takes a lot of paperwork.|要維持 ISO 證書，需要做很多文書工作。|CMM;outlier
 
 @audit|n./v.|稽核|2
 The customer will [audit] our factory next week.|客戶下週會來稽核我們工廠。|auditor;inspector
@@ -892,7 +892,7 @@ The [audit] lasted two days and covered every department.|稽核進行了兩天�
 We passed the [audit] with no major findings.|我們通過了稽核，沒有重大缺失。|auditor;checklist
 
 @auditor|n.|稽核員|2
-The [auditor] asked to see our calibration records.|稽核員要求看我們的校正紀錄。|AQL;checklist
+The [auditor] asked to see our calibration records.|稽核員要求看我們的校正紀錄。|caliper;checklist
 She is a certified ISO [auditor] with ten years of experience.|她是有十年經驗的合格 ISO 稽核員。|audit;checklist
 The [auditor] interviewed three operators on the shop floor.|稽核員在現場訪談了三位操作員。|audit;checklist
 An external [auditor] comes every year to check our system.|每年都有外部稽核員來檢查我們的系統。|audit;checklist
@@ -901,35 +901,35 @@ Answer the [auditor]'s questions honestly and show the evidence.|誠實回答稽
 
 @internal audit|n.|內部稽核|3
 We do an [internal audit] of every department once a year.|我們每年對每個部門做一次內部稽核。|containment;disposition
-The [internal audit] found that some workers did not follow the procedure.|內部稽核發現有些作業員沒有照程序做。|containment;disposition
+The [internal audit] found that some workers did not follow the procedure.|內部稽核發現有些作業員沒有照程序做。|disposition;caliper
 [Internal audits] help us find problems before the external auditor does.|內部稽核幫我們在外部稽核員之前先發現問題。|containment;disposition
-You cannot do an [internal audit] of your own department.|你不能對自己的部門做內部稽核。|containment;disposition
+You cannot do an [internal audit] of your own department.|你不能對自己的部門做內部稽核。|containment;burr
 The results of the [internal audit] are reported at the management review.|內部稽核的結果會在管理審查時報告。|containment;disposition
-The [internal audit] schedule is approved by the quality manager.|內部稽核的時程由品保經理核准。|containment;disposition
+The [internal audit] schedule is approved by the quality manager.|內部稽核的時程由品保經理核准。|disposition;outlier
 
 @finding|n.|（稽核）缺失；發現事項|3
 The auditor wrote two [findings] about our calibration records.|稽核員針對我們的校正紀錄開了兩項缺失。|auditor;containment
-Each [finding] must be closed within 30 days.|每一項缺失都必須在 30 天內結案。|auditor;containment
-There were no major [findings] in this year's audit.|今年的稽核沒有重大缺失。|containment;auditor
-The [finding] was that the operators were using an old drawing.|缺失內容是作業員在用舊版圖面。|containment;auditor
-Our [findings] show that the problem started after the supplier changed.|我們的調查發現顯示，問題是在換了供應商之後才開始的。|containment;auditor
+Each [finding] must be closed within 30 days.|每一項缺失都必須在 30 天內結案。|auditor;caliper
+There were no major [findings] in this year's audit.|今年的稽核沒有重大缺失。|containment;calibration
+The [finding] was that the operators were using an old drawing.|缺失內容是作業員在用舊版圖面。|calibration;auditor
+Our [findings] show that the problem started after the supplier changed.|我們的調查發現顯示，問題是在換了供應商之後才開始的。|burr;auditor
 Please reply to each audit [finding] with a corrective action.|請針對每一項稽核缺失提出矯正措施回覆。|containment;auditor
 
 @observation|n.|觀察事項；觀察|3
-The auditor made one [observation] about our labeling.|稽核員對我們的標示提出一項觀察事項。|containment;disposition
+The auditor made one [observation] about our labeling.|稽核員對我們的標示提出一項觀察事項。|disposition;caliper
 An [observation] is not a nonconformance, but it shows a possible risk.|觀察事項不算不符合，但它顯示可能有風險。|containment;disposition
-Based on our [observation] of the operators, the work instruction is hard to follow.|根據我們對作業員的觀察，作業指導書不容易照著做。|containment;disposition
+Based on our [observation] of the operators, the work instruction is hard to follow.|根據我們對作業員的觀察，作業指導書不容易照著做。|containment;burr
 Close [observation] of the process showed that each shift loaded the parts differently.|仔細觀察製程後發現，每一班放置零件的方式都不一樣。|containment;disposition
 Please write your [observations] in the test report.|請把你的觀察寫在測試報告裡。|containment;disposition
-The audit report lists two findings and three [observations].|稽核報告列出兩項缺失和三項觀察事項。|containment;disposition
+The audit report lists two findings and three [observations].|稽核報告列出兩項缺失和三項觀察事項。|disposition;inspector
 
 @evidence|n.|證據；佐證|2
-Please show [evidence] that the operator has been trained.|請出示操作員已經受訓的證據。|disposition;containment
+Please show [evidence] that the operator has been trained.|請出示操作員已經受訓的證據。|disposition;calibration
 The auditor needs objective [evidence], not just your word.|稽核員需要的是客觀證據，而不只是你的說法。|disposition;containment
-We have no [evidence] that the parts were inspected.|我們沒有證據顯示這些零件有被檢驗過。|disposition;containment
-Clear photos are good [evidence] of the damage during shipping.|清楚的照片是運送途中受損的好證據。|disposition;containment
+We have no [evidence] that the parts were inspected.|我們沒有證據顯示這些零件有被檢驗過。|containment;outlier
+Clear photos are good [evidence] of the damage during shipping.|清楚的照片是運送途中受損的好證據。|containment;severity
 The test results are [evidence] that the corrective action works.|測試結果證明了矯正措施有效。|disposition;containment
-Keep the broken part as [evidence] for the claim.|把壞掉的零件留下來，作為索賠的證據。|disposition;containment
+Keep the broken part as [evidence] for the claim.|把壞掉的零件留下來，作為索賠的證據。|disposition;sampling
 
 @procedure|n.|程序；作業程序|2
 Follow the [procedure] when you find a nonconforming part.|發現不合格品時，要照程序處理。|evidence;finding
@@ -966,10 +966,10 @@ Training records are part of the [quality management system].|訓練紀錄是品
 
 @management review|n.|管理審查|3
 The [management review] is held twice a year.|管理審查每年舉行兩次。|containment;outlier
-Customer complaints and audit results are discussed at the [management review].|客訴和稽核結果會在管理審查中討論。|containment;outlier
-The general manager leads the [management review] every June and December.|總經理每年六月和十二月主持管理審查。|containment;outlier
+Customer complaints and audit results are discussed at the [management review].|客訴和稽核結果會在管理審查中討論。|outlier;burr
+The general manager leads the [management review] every June and December.|總經理每年六月和十二月主持管理審查。|containment;caliper
 The [management review] decided to buy a new CMM.|管理審查決定購買一台新的三次元。|containment;outlier
-Keep the minutes of the [management review] as a record.|把管理審查的會議記錄留存下來。|containment;outlier
+Keep the minutes of the [management review] as a record.|把管理審查的會議記錄留存下來。|outlier;dent
 Quality objectives are set and reviewed at the [management review].|品質目標是在管理審查中訂定和檢討的。|containment;outlier
 
 @certificate|n.|證書；證明書|2
@@ -1059,7 +1059,7 @@ Operators must follow the [control plan] at every station.|每一站的操作員
 @PPAP|n.|生產件核准程序|3
 The customer must approve the [PPAP] before we start mass production.|量產之前，客戶必須先核准 PPAP。|SPC;PDCA
 A [PPAP] package includes drawings, test results, and the control plan.|PPAP 文件包含圖面、測試結果和管制計畫。|SPC;PDCA
-We submitted the [PPAP] documents for the new valve body.|我們提交了新閥體的 PPAP 文件。|PDCA;AQL
+We submitted the [PPAP] documents for the new valve body.|我們提交了新閥體的 PPAP 文件。|PDCA;burr
 The [PPAP] was rejected because the Cpk was too low.|因為 Cpk 太低，PPAP 被退回了。|PDCA;AQL
 Any change in material requires a new [PPAP].|材料只要有任何變更，就需要重新提交 PPAP。|PDCA;AQL
 The letters [PPAP] stand for Production Part Approval Process.|PPAP 這幾個字母代表生產件核准程序（Production Part Approval Process）。|PDCA;AQL
@@ -1117,11 +1117,11 @@ The customer is more worried about [reliability] than about price.|客戶比較�
 
 @durability|n.|耐用度；耐久性|2
 The [durability] of the new hose was tested for 100,000 pressure cycles.|新軟管的耐久性經過 10 萬次壓力循環測試。|traceability;outlier
-Stainless steel gives better [durability] in wet environments.|在潮濕環境中，不鏽鋼比較耐用。|traceability;outlier
+Stainless steel gives better [durability] in wet environments.|在潮濕環境中，不鏽鋼比較耐用。|outlier;evidence
 We chose a thicker coating for better [durability].|為了更耐用，我們選了比較厚的塗層。|traceability;outlier
-The [durability] of the seal depends on the oil temperature.|油封的耐久性取決於油溫。|traceability;outlier
+The [durability] of the seal depends on the oil temperature.|油封的耐久性取決於油溫。|traceability;disposition
 Customers expect at least ten years of [durability] from our machines.|客戶期望我們的機器至少能用十年。|traceability;outlier
-The plastic cover looks nice, but its [durability] is poor.|塑膠蓋好看，但不耐用。|traceability;outlier
+The plastic cover looks nice, but its [durability] is poor.|塑膠蓋好看，但不耐用。|sampling;outlier
 
 @validation|n.|確效；驗證|3
 Process [validation] is required for welding and heat treatment.|焊接和熱處理需要做製程確效。|validate;retain
