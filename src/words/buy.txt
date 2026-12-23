@@ -54,19 +54,19 @@ We can [discount] the price by 3% if you pay in cash.|如果付現金，價格�
 Without the [discount], this machine would cost more than our budget.|沒有這個折扣的話，這台機器會超出我們的預算。|deposit;sample
 
 @payment terms|n.|付款條件|2
-Our [payment terms] are 30 days after delivery.|我們的付款條件是交貨後 30 天。|specifications;budget
-Can we change the [payment terms] to 60 days?|可以把付款條件改成 60 天嗎？|specifications;catalog
-Please read the [payment terms] carefully: 50% before shipping, 50% after.|請仔細看付款條件：出貨前付 50%，出貨後付 50%。|specifications;catalog
-We agreed on the price, but not on the [payment terms]. They want to pay after 90 days.|價格談好了，但付款條件還沒談妥，他們想 90 天後才付款。|specifications;lead time
-Under these [payment terms], we receive the money after the machine is installed.|依照這個付款條件，我們要在機器安裝後才收到錢。|specifications;budget
-Small suppliers often ask for shorter [payment terms] to keep cash flowing.|小供應商常要求較短的付款條件，好讓資金周轉。|specifications;catalog
+Our [payment terms] are 30 days after delivery.|我們的付款條件是交貨後 30 天。|specification;budget
+Can we change the [payment terms] to 60 days?|可以把付款條件改成 60 天嗎？|specification;catalog
+Please read the [payment terms] carefully: 50% before shipping, 50% after.|請仔細看付款條件：出貨前付 50%，出貨後付 50%。|specification;catalog
+We agreed on the price, but not on the [payment terms]. They want to pay after 90 days.|價格談好了，但付款條件還沒談妥，他們想 90 天後才付款。|specification;lead time
+Under these [payment terms], we receive the money after the machine is installed.|依照這個付款條件，我們要在機器安裝後才收到錢。|specification;budget
+Small suppliers often ask for shorter [payment terms] to keep cash flowing.|小供應商常要求較短的付款條件，好讓資金周轉。|specification;catalog
 
 @deposit#1|n.|訂金；押金|2
 Please pay a 30% [deposit] before we start production.|開始生產前請先付 30% 訂金。|discount;receipt
 Please note that the [deposit] is not refundable after production starts.|請注意，開始生產後訂金就不退了。|discount;quote
 We received your [deposit] of $3,000 today and will start production.|今天收到您 3,000 美元的訂金，我們會開始生產。|discount;catalog
 Only the [deposit] is paid now; the rest is due after delivery.|現在只付訂金，尾款在交貨後支付。|discount;budget
-If you cancel the order, you will lose the [deposit].|如果取消訂單，訂金就拿不回來了。|catalog;specifications
+If you cancel the order, you will lose the [deposit].|如果取消訂單，訂金就拿不回來了。|catalog;specification
 The customer paid the [deposit], so we ordered the raw materials.|客戶付了訂金，所以我們訂了原料。|catalog;discount
 
 @invoice|n./v.|發票；請款單|1
@@ -84,7 +84,7 @@ We need to find a new [supplier] for hydraulic hoses.|我們需要找新的液�
 Our main [supplier] in Taichung makes all our cylinders.|我們在台中的主要供應商生產所有的油壓缸。|budget;catalog
 The [supplier] raised prices by 8% because of higher steel costs.|因為鋼材成本上漲，供應商漲價 8%。|catalog;budget
 We compare at least three [suppliers] before buying.|購買前我們至少比較三家供應商。|deposit;deadline
-The [supplier] couldn't deliver on time, so we cancelled the order.|供應商無法準時交貨，所以我們取消了訂單。|catalog;budget
+The [supplier] couldn't deliver on time, so we canceled the order.|供應商無法準時交貨，所以我們取消了訂單。|catalog;budget
 We visited the [supplier]'s factory to check their quality system.|我們去供應商的工廠查看他們的品質系統。|catalog;invoice
 
 @negotiate|v.|談判；議價；協商|2
@@ -94,14 +94,6 @@ She [negotiated] the payment terms with the customer.|她跟客戶談妥了付�
 Both sides sat down to [negotiate] the contract terms.|雙方坐下來協商合約條款。|estimate;deliver
 If you order more, we can [negotiate] the unit price.|如果你訂更多，我們可以商量單價。|deliver;sample
 It took two months to [negotiate] a new contract with the distributor.|跟經銷商談新合約花了兩個月。|estimate;deliver
-
-@specifications|n.|規格|1
-Please send us the technical [specifications] of this pump.|請寄給我們這台泵浦的技術規格。|payment terms;invoice
-The parts do not meet our [specifications], so we are sending them back.|這些零件不符合我們的規格，所以我們要退回。|invoice;catalog
-The [specifications] say the maximum pressure is 250 bar.|規格上寫最高壓力是 250 bar。|invoice;payment terms
-The customer changed the [specifications], so we need to redesign.|客戶改了規格，所以我們需要重新設計。|invoice;deposit
-Please check that the size and material match the [specifications].|請確認尺寸和材質符合規格。|invoice;deposit
-Please quote according to the attached [specifications] and drawing.|請依照附件的規格和圖面報價。|invoice;deposit
 
 @minimum order quantity|n.|最小訂購量（MOQ）|2
 The [minimum order quantity] for this part is 500 pieces.|這個零件的最小訂購量是 500 個。|unit price;lead time
@@ -480,7 +472,7 @@ Our prices are [firm]; we don't give discounts.|我們不二價，不打折。|u
 @order#1|n./v.|訂單；訂購|1
 We received an [order] for 15 machines from Vietnam.|我們接到越南 15 台機器的訂單。|catalog;surcharge
 Please [order] 200 more seals before we run out.|在用完之前請再訂 200 個油封。|estimate;negotiate
-The customer cancelled the [order] because of the long lead time.|客戶因為交期太長取消了訂單。|catalog;receipt
+The customer canceled the [order] because of the long lead time.|客戶因為交期太長取消了訂單。|catalog;receipt
 We [ordered] the bearings last week, but they haven't arrived yet.|我們上週就訂了軸承，但還沒到貨。|negotiate;estimate
 This [order] must be shipped by the end of the month.|這張訂單月底前必須出貨。|quote;deadline
 Our biggest [order] this year came from a customer in Thailand.|我們今年最大的一張訂單來自泰國客戶。|catalog;surcharge
@@ -955,7 +947,7 @@ The bank charges NT$30 per [transaction] for online transfers.|網路轉帳銀�
 This was our first [transaction] with the new supplier.|這是我們和新供應商的第一筆交易。|concession;SKU
 Please keep all documents related to the [transaction].|請保存這筆交易的所有相關文件。|concession;SKU
 Large [transactions] over NT$1 million need approval from two managers.|超過新台幣 100 萬元的大筆交易需要兩位主管核准。|concession;SKU
-The [transaction] was cancelled because the card was declined.|因為信用卡被拒，這筆交易取消了。|concession;SKU
+The [transaction] was canceled because the card was declined.|因為信用卡被拒，這筆交易取消了。|concession;SKU
 
 @free of charge|phr.|免費|2
 Samples of standard parts are sent [free of charge].|標準件的樣品免費寄送。|in stock;wholesale
@@ -993,7 +985,7 @@ A [lump sum] quote makes it hard to see the cost of each item.|總價報價讓�
 We signed a three-year supply [agreement] with them.|我們和他們簽了三年的供貨協議。|requisition;surcharge
 Both sides reached an [agreement] on the price.|雙方在價格上達成協議。|concession;requisition
 According to the [agreement], we must buy at least 500 units a year.|根據協議，我們每年至少要買 500 台。|requisition;surcharge
-The [agreement] can be cancelled with 90 days' notice.|協議可以在 90 天前通知解除。|requisition;SKU
+The [agreement] can be canceled with 90 days' notice.|協議可以在 90 天前通知解除。|requisition;SKU
 We are still waiting for the customer to sign the [agreement].|我們還在等客戶簽協議。|requisition;surcharge
 There is no written [agreement], only an email.|沒有書面協議，只有一封 email。|SKU;surcharge
 

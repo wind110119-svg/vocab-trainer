@@ -226,12 +226,16 @@ fixDay();
    vocab-logs  逐題詳細紀錄，保留 60 天
    vocab-hist  精簡複習紀錄，長期保留 */
 const VER = 3, LOGKEY = 'vocab-logs', HISTKEY = 'vocab-hist', KEEP = 60 * DAY, BK_DAYS = 7;
-const OLD = {}; for (const w of WORDS) if (w.sn === 1) OLD[w.id.replace(/-1$/, '')] = w.id;
-function migrate(p){ for (const k in p) if (OLD[k]) { if (!p[OLD[k]]) p[OLD[k]] = p[k]; delete p[k]; } }
+// 卡片改名對照：[新 id, 句子往後移幾句]。拆成多義的字自動對到第一張；合併的卡寫在 OLD 裡
+const OLD = {specifications:['specification', 6]};
+for (const w of WORDS) if (w.sn === 1) OLD[w.id.replace(/-1$/, '')] = [w.id, 0];
+const newer = (a, b) => !b || (a.t||0) > (b.t||0) ? a : b;
+function migrate(p){ for (const k in p) if (OLD[k] && !BYID[k]) { const n = OLD[k][0]; p[n] = newer(p[k], p[n]); delete p[k]; } }
+const migrateFlags = L => (L || []).map(f => OLD[f.w] && !BYID[f.w] ? {...f, w:OLD[f.w][0], s:f.s + OLD[f.w][1]} : f).filter(f => BYID[f.w]);
 migrate(S.p);
 // 舊版會在新字一顯示就記成已學；從沒作答過的卡恢復成新字（「我已經會了」的除外）
 for (const k in S.p) if (!S.p[k].n && !S.p[k].kn) delete S.p[k];
-S.flags = S.flags.filter(f => BYID[f.w]);
+S.flags = migrateFlags(S.flags);
 try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}
 function saveLocal(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('儲存失敗：手機空間不足？'); } }
 function putWord(id){ S.p[id].t = Date.now(); saveLocal(); }
@@ -356,7 +360,7 @@ $('rs').onclick = () => {
     for (const id in j.p) if (BYID[id] && (!S.p[id] || (j.p[id].t||0) > (S.p[id].t||0))) { S.p[id] = j.p[id]; n++; }
     if (j.hist) { const m = {}; for (const h of readJ(HISTKEY).concat(j.hist)) m[h.sid] = h; writeJ(HISTKEY, Object.values(m)); }
     if (j.day && j.day.d === dstr()) S.day = {...j.day, n:Math.max(j.day.n, S.day.n)};
-    if (j.flags) S.flags = j.flags.filter(f => BYID[f.w]); if (j.cfg) S.cfg = {...S.cfg, ...j.cfg}; putCfg(); loadVoices(); renderHome(); toast(`已還原 ${n} 個字的紀錄`);
+    if (j.flags) S.flags = migrateFlags(j.flags); if (j.cfg) S.cfg = {...S.cfg, ...j.cfg}; putCfg(); loadVoices(); renderHome(); toast(`已還原 ${n} 個字的紀錄`);
   } catch (e) { toast('備份內容格式不對'); }
 };
 

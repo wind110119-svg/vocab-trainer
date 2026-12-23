@@ -11,6 +11,7 @@
 - `src/template.html`：頁面程式
 - `src/sw.template.js`：離線快取
 - `docs/content-prompt.md`：製作題庫的規則（給新對話讀）
+- `docs/fix-distractors.md`：重配干擾項的規則
 - `manifest.webmanifest`、`icons/`：主畫面圖示與設定
 
 ## 建置

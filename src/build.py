@@ -62,6 +62,13 @@ def parse(wdir):
             if len(d) != 2 or cur['w'] in d or d[0] == d[1]:
                 errs.append(f'{where}: 干擾項有問題 {d}')
             cur['s'].append({'e': en, 'z': zh, 'd': d})
+    first = {}
+    for w in words:
+        for s in w['s']:
+            k = re.sub(r'[\[\]]', '', s['e']).lower()
+            if k in first:
+                errs.append(f"{w['id']}: 句子和 {first[k]} 重複：{s['e']}")
+            first.setdefault(k, w['id'])
     for w in words:
         if not 5 <= len(w["s"]) <= 15:
             errs.append(f"{w['id']}: {len(w['s'])} 句（需要 5–15）")
@@ -74,6 +81,18 @@ def parse(wdir):
         w['f'] = round(zipf_frequency(w['w'], 'en'), 2)
     return tags, words, gloss, errs
 
+# 同一個干擾項在一個主題檔裡最多佔幾成（功能詞本來字就少，放寬）；看太多次，不懂答案也能用刪去法猜
+LIMIT = {'link': .08, 'prep': .08}
+def overused(words):
+    out = []
+    for t in dict.fromkeys(w['t'][0] for w in words):
+        c = Counter(d for w in words if w['t'][0] == t for s in w['s'] for d in s['d'])
+        n = sum(c.values()); top = int(n * LIMIT.get(t, .04))
+        bad = [f'{d} {v}' for d, v in c.most_common() if v > top]
+        if n >= 300 and bad:
+            out.append(f"⚠ {t}.txt 干擾項重複太多（每個最多 {top} 次）：{'、'.join(bad)}")
+    return out
+
 tags, words, gloss, errs = parse(os.path.join(SRC, 'words'))
 if errs:
     print('\n'.join(errs)); sys.exit(1)
@@ -85,3 +104,4 @@ sw = open(os.path.join(SRC, 'sw.template.js'), encoding='utf-8').read().replace(
 open(os.path.join(ROOT, 'sw.js'), 'w', encoding='utf-8').write(sw)
 print('build', build, '|', len(words), '張卡', sum(len(w['s']) for w in words), '句',
       dict(Counter(t for w in words for t in w['t'])))
+print('\n'.join(overused(words)))
