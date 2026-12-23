@@ -88,13 +88,16 @@ Their coolant uses a secret [formula] that they will not share.|他們的切削�
 The new [formula] dries faster and smells less.|新配方乾得比較快，味道也比較小。|atom;element
 Please write the chemical [formula] on the label of each bottle.|請在每個瓶子的標籤上寫上化學式。|reaction;atom
 
-@ingredient|n.|成分；原料|2
+@ingredient|n.|成分；原料|2|food
 Check the [ingredients] on the label before you buy the cleaner.|買清潔劑之前，先看標籤上的成分。|reaction;atom
 The main [ingredient] of this grease is mineral oil.|這款潤滑脂的主要成分是礦物油。|reaction;formula
 One [ingredient] in the old paint was lead.|舊油漆裡有一種成分是鉛。|reaction;formula
 The active [ingredient] in this rust remover is phosphoric acid.|這款除鏽劑的有效成分是磷酸。|reaction;atom
 We cannot change the formula because one [ingredient] is no longer available.|有一種原料已經買不到了，所以我們必須改配方。|reaction;molecule
 Mix the [ingredients] in the order shown on the data sheet.|按照技術資料表上的順序把原料混合。|reaction;atom
+The main [ingredient] of this dish is eggplant, cooked with garlic and basil.|這道菜的主要食材是茄子，和大蒜、九層塔一起煮。|reaction;napkin
+We buy all our [ingredients] at the morning market, so the food is always fresh.|我們所有食材都在早市買，所以菜色總是新鮮。|formula;tray
+Please tell me the [ingredients] in this sauce, because I'm allergic to shellfish.|請告訴我這醬汁裡有什麼成分，因為我對貝類過敏。|reaction;tray
 
 @composition|n.|成分；組成|2
 The lab report shows the chemical [composition] of the steel.|實驗室報告列出了這批鋼的化學成分。|reaction;density
@@ -163,7 +166,7 @@ Breathing in the paint [vapor] can make you dizzy.|吸入油漆的揮發氣體�
 The [vapor] from the hot cleaning tank fogged up my glasses.|熱清洗槽冒出的蒸氣讓我的眼鏡起霧了。|powder;adhesion
 Gasoline gives off [vapor] even at low temperatures.|汽油即使在低溫下也會揮發出蒸氣。|sediment;crystal
 
-@steam|n.|水蒸汽；蒸汽|2
+@steam#1|n.|水蒸汽；蒸汽|2
 The [steam] from the boiler is used to heat the tank.|鍋爐產生的蒸汽用來加熱槽子。|powder;sediment
 Be careful: hot [steam] can burn your skin.|小心，高溫蒸汽會燙傷皮膚。|sediment;humidity
 [Steam] was coming out of the radiator, so we stopped the car.|散熱器在冒蒸汽，所以我們把車停了下來。|density;humidity
@@ -171,7 +174,7 @@ We clean the parts with [steam] to remove the grease.|我們用蒸汽清洗工�
 When water boils, it turns into [steam] and rises into the air.|水沸騰後會變成蒸汽，往上飄到空中。|crystal;residue
 The [steam] pipe must be insulated to save energy.|蒸汽管要包保溫才能節省能源。|crystal;purity
 
-@melt|v.|熔化；融化|1|plastic
+@melt|v.|熔化；融化|1|plastic,food
 The plastic cover [melted] because it was too close to the heater.|塑膠蓋離加熱器太近，熔掉了。|evaporate;condense
 Lead [melts] at about 327°C, which is much lower than steel.|鉛大約在 327°C 熔化，比鋼低得多。|condense;dilute
 The ice [melted] and water got into the box.|冰融化了，水跑進了箱子裡。|condense;dilute
@@ -181,14 +184,20 @@ Wax begins to [melt] at around 60 degrees.|蠟大約在 60 度開始融化。|co
 The heaters and the turning screw [melt] the pellets before injection.|射出之前，加熱器和旋轉的螺桿會把塑膠粒熔化。|freeze;condense
 Nylon [melts] at about 260 degrees, so the barrel must be hotter than that.|尼龍大約在 260 度熔化，所以料管溫度必須更高。|freeze;rust
 Some pellets did not [melt] completely, so there are hard lumps in the part.|有些塑膠粒沒有完全熔化，所以零件裡有硬塊。|dry;float
+Eat your ice cream quickly before it [melts] in the sun.|冰淇淋快吃，不然會在太陽下融化。|condense;freeze
+The cheese on the pizza [melted] and became soft and stretchy.|披薩上的起司融化了，變得又軟又會牽絲。|evaporate;freeze
+[Melt] the chocolate in a bowl over hot water, and then add the cream.|把巧克力隔水加熱融化，再加入鮮奶油。|freeze;slice
 
-@boil|v.|沸騰；煮沸|1
+@boil|v.|沸騰；煮沸|1|food
 Water [boils] at 100°C at sea level, but at a lower temperature on high mountains.|在海平面，水在 100°C 沸騰，但在高山上沸騰的溫度比較低。|melt;condense
 [Boil] the water first to remove the dissolved air.|先把水煮沸，去除溶在裡面的空氣。|condense;dilute
 If the oil starts to [boil], turn off the heater at once.|油如果開始沸騰，馬上關掉加熱器。|condense;solidify
 The solvent [boils] at a low temperature, so it dries quickly.|這種溶劑沸點低，所以乾得快。|solidify;condense
 The coolant [boiled] over because the engine was too hot.|引擎太熱，冷卻液沸騰溢出來了。|condense;solidify
 Do not let the cleaning tank [boil] dry.|別讓清洗槽燒乾了。|condense;dilute
+[Boil] the eggs in water for eight minutes, then put them in cold water.|把蛋放進水裡煮八分鐘，再放進冷水。|grill;slice
+Add the noodles only after the water starts to [boil].|水滾了之後才能下麵。|condense;melt
+I just want some [boiled] vegetables without any oil.|我只想吃水煮青菜，不要加油。|fry;condense
 
 @evaporate|v.|蒸發；揮發|2
 The solvent [evaporates] quickly, so close the can after use.|溶劑揮發得很快，用完要把罐子蓋好。|condense;solidify
@@ -611,7 +620,7 @@ We do a tape test to check the [adhesion] of the coating.|我們用膠帶測試�
 This primer gives good [adhesion] on galvanized steel.|這種底漆在鍍鋅鋼上的附著力很好。|density;humidity
 Plastic parts often need a special primer for good [adhesion].|塑膠件常常需要專用底漆才能有良好的附著力。|density;humidity
 
-@peel|v.|剝落；撕下|2
+@peel#1|v.|剝落；撕下|2
 The paint started to [peel] after one winter.|才過了一個冬天，油漆就開始剝落了。|stir;rinse
 [Peel] off the protective film only after the machine is installed.|機器安裝好之後，才把保護膜撕掉。|stir;soak
 The plating is [peeling] near the threads on several bolts.|好幾支螺栓的螺紋附近，鍍層都在剝落。|stir;soak
@@ -635,13 +644,16 @@ This cleaner will not [discolor] aluminum, even if you leave it on.|即使留在
 Copper [discolors] after people touch it with their fingers.|銅被手指摸過之後會變色。|dilute;stir
 [Discolored] coolant may mean that oil is leaking into it.|切削液變色，可能表示有油漏進去了。|stir;solidify
 
-@stain|n./v.|污漬；弄髒|2
+@stain|n./v.|污漬；弄髒|2|food
 There is an oil [stain] on the floor under the pump.|泵浦下方的地板上有一塊油漬。|crystal;blister
 The [stains] on the part came from the coolant.|工件上的污漬是切削液造成的。|blister;catalyst
 Rust [stains] can be removed with a mild acid.|鏽斑可以用弱酸去除。|blister;catalyst
 Water [stains] appear on the glass if you let it dry by itself.|玻璃如果讓它自然乾，會留下水痕。|blister;catalyst
 Wear an apron so the paint does not [stain] your clothes.|穿上圍裙，油漆才不會弄髒衣服。|dilute;absorb
 This oil [stains] easily, so be careful near the white covers.|這種油沾到就很難清，在白色外蓋附近要小心。|dilute;peel
+Tomato sauce leaves a red [stain] that is hard to wash out.|番茄醬會留下很難洗掉的紅色污漬。|blister;aroma
+Red wine will [stain] the white tablecloth if you don't clean it at once.|紅酒如果不馬上清，會在白色桌巾上留下污漬。|dilute;digest
+There is a coffee [stain] on my shirt from breakfast.|我襯衫上有早餐沾到的咖啡漬。|crystal;napkin
 
 @catalyst|n.|催化劑；觸媒|3
 A [catalyst] speeds up a reaction without being used up.|催化劑能加速反應，本身卻不會被消耗。|solvent;sediment
@@ -949,21 +961,27 @@ We [spray] the cutting fluid directly onto the tool.|我們把切削液直接噴
 [Spray] the cleaner on a cloth and then wipe the screen.|把清潔劑噴在布上，再擦拭螢幕。|stir;soak
 Hold the can 20 cm away from the surface when you [spray].|噴的時候，罐子要離表面 20 公分。|stir;soak
 
-@wipe|v.|擦；擦拭|1
+@wipe|v.|擦；擦拭|1|food
 [Wipe] the oil off the surface with a clean cloth.|用乾淨的布把表面的油擦掉。|stir;soak
 [Wipe] the sensor lens once a week with a soft cloth.|每週用軟布擦拭一次感測器的鏡頭。|stir;soak
 He [wiped] his hands on a rag before he answered the phone.|他接電話前，先用抹布把手擦乾淨。|stir;soak
 [Wipe] up the spill on the floor before someone slips.|在有人滑倒之前，把地上的溢出物擦乾淨。|stir;peel
 Use a dry cloth to [wipe] the dust off the screen.|用乾布把螢幕上的灰塵擦掉。|stir;soak
 The surface must be [wiped] clean with alcohol before gluing.|上膠前，表面必須先用酒精擦乾淨。|stir;peel
+The waitress [wiped] the table with a wet cloth before we sat down.|我們坐下之前，女服務生先用濕抹布擦了桌子。|soak;bake
+[Wipe] your mouth; you have chocolate on your face.|擦擦嘴，你臉上有巧克力。|peel;boil
+I [wiped] the chopsticks with a napkin before I used them.|我用筷子前先拿餐巾紙擦了擦。|stir;chew
 
-@stir|v.|攪拌|2
+@stir|v.|攪拌|2|food
 [Stir] the paint well before you use it.|使用前要把油漆攪拌均勻。|wipe;peel
 [Stir] the mixture until all of the powder dissolves.|攪拌混合液，直到粉末全部溶解。|wipe;peel
 The tank has a motor that [stirs] the plating solution.|槽子上有一個攪拌電鍍液的馬達。|wipe;peel
 If you do not [stir] it, the solid particles sink to the bottom.|如果不攪拌，固體顆粒會沉到底部。|wipe;peel
 [Stir] slowly so that you do not make air bubbles.|慢慢攪拌，才不會產生氣泡。|wipe;peel
 Use a clean stick to [stir] the two-part glue.|用乾淨的棒子攪拌雙液型膠。|wipe;peel
+[Stir] the soup slowly so that it doesn't burn at the bottom.|慢慢攪動湯，鍋底才不會燒焦。|peel;wipe
+Put two spoons of sugar in the coffee and [stir] it well.|在咖啡裡加兩匙糖，攪拌均勻。|slice;peel
+Keep [stirring] the sauce with a wooden spoon until it gets thick.|用木匙不停攪拌醬汁，直到變濃稠。|wipe;chew
 
 @laboratory|n.|實驗室|1
 The samples were sent to an outside [laboratory] for testing.|樣品已經送到外部實驗室檢測。|beaker;reagent

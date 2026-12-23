@@ -106,7 +106,7 @@ The [salesperson] earns extra money for every television he sells.|這位銷售�
 The [salesperson] kept following me around the shop, so I left without buying anything.|店員一直在店裡跟著我，所以我什麼都沒買就走了。|mannequin;price tag
 Our [salesperson] of the month sold 60 mattresses in four weeks.|我們的本月最佳銷售員四週內賣出了 60 張床墊。|shopper;courier
 
-@customer|n.|顧客；客人|1
+@customer|n.|顧客；客人|1|food
 The shop gives every new [customer] a 10% discount on the first order.|這家店給每位新顧客首購九折的優惠。|cashier;mannequin
 A [customer] returned the kettle because it did not turn off.|一位顧客把熱水壺退回來，因為它不會自動斷電。|cashier;courier
 The café has many regular [customers] who come in every morning.|這家咖啡館有很多每天早上都來的熟客。|coupon;mannequin
@@ -115,6 +115,9 @@ The waiter apologized to the [customer] for bringing the wrong dish.|服務生�
 Business was slow today: only three [customers] came in and bought something.|今天生意清淡，只有三位客人進來買東西。|cashier;salesperson
 Each [customer] can buy only two boxes of masks at this price.|每位顧客只能以這個價格買兩盒口罩。|cashier;seller
 To keep its [customers], the shop answers every complaint within one day.|為了留住顧客，這家店每則客訴都在一天內回覆。|rival;shoplifter
+The [customers] at table five want to pay, so please bring them the bill.|五號桌的客人要結帳，請把帳單拿給他們。|cashier;menu
+A [customer] sent the soup back because there was a fly in it.|一位客人把湯退回去，因為裡面有蒼蠅。|coupon;menu
+The noodle shop is so small that only ten [customers] can sit down to eat.|這家麵店小到只坐得下十位客人。|recipe;coupon
 
 @shopper|n.|購物者；逛街的人|2
 On the first day of the sale, thousands of [shoppers] waited outside for the doors to open.|特賣會第一天，好幾千名購物者在門外等著開門。|mannequin;cashier
@@ -196,7 +199,7 @@ The shoes in the [shop window] are the last pair, but the clerk can take them ou
 A sign in the [shop window] says "Closed until Monday."|櫥窗上的告示寫著「休息至星期一」。|wallet;basket
 Someone broke the [shop window] last night and stole three watches.|昨晚有人打破櫥窗，偷走三支手錶。|loyalty card;escalator
 
-@food court|n.|美食街|2
+@food court|n.|美食街|2|food
 Let's eat at the [food court], where everyone can choose something different.|我們去美食街吃吧，每個人都能選不同的東西。|fitting room;hardware store
 The [food court] in the basement has noodles, curry, and fried chicken.|地下室的美食街有麵、咖哩和炸雞。|hardware store;boutique
 It was noon, and we couldn't find an empty table in the [food court].|那時是中午，我們在美食街找不到空桌。|fitting room;shop window
@@ -204,13 +207,16 @@ After three hours of shopping, we had bubble tea at the [food court].|逛了三�
 Please return your tray and bowls before you leave the [food court].|離開美食街前，請歸還托盤和碗。|clearance sale;boutique
 The smell of beef soup from the [food court] made me hungry.|美食街飄來的牛肉湯香味讓我肚子餓了。|hardware store;checkout
 
-@stall#2|n.|攤子；攤位（市場、路邊）|2
+@stall#2|n.|攤子；攤位（市場、路邊）|2|food
 She sells hand-made soap at a small [stall] in the weekend market.|她在週末市集的小攤子賣手工皂。|shelf;purse
 The fruit [stall] near the temple has the sweetest mangoes.|廟旁邊的水果攤有最甜的芒果。|barcode;escalator
 He sets up his [stall] on the street at five and packs it up at midnight.|他五點在街上擺攤，半夜收攤。|parcel;coupon
 We stopped at a [stall] by the road to buy roasted corn.|我們在路邊的一個攤子停下來買烤玉米。|receipt;shelf
 The [stall] next to mine sells cheap phone cases, and it is always crowded.|我隔壁的攤子賣便宜的手機殼，總是擠滿了人。|coupon;purse
 When it started to rain, the woman covered her [stall] with a plastic sheet.|開始下雨時，那位太太用塑膠布蓋住她的攤子。|wage;escalator
+The fried chicken [stall] at the night market had a line of thirty people.|夜市那攤炸雞排了三十個人。|receipt;napkin
+There are no seats at this food [stall], so we ate standing up.|這個小吃攤沒有座位，所以我們站著吃。|menu;coupon
+The best oyster omelet comes from a little [stall] in front of the temple.|最好吃的蚵仔煎是廟前面那個小攤子賣的。|escalator;recipe
 
 @vending machine|n.|自動販賣機|1
 I put two coins into the [vending machine], but no drink came out.|我投了兩枚硬幣到自動販賣機，飲料卻沒掉出來。|cashier;basket
@@ -245,7 +251,7 @@ I bought ten [hangers] because my new closet has a long rail for shirts.|我買�
 He opened the locked car door with a wire [hanger] from his closet.|他用衣櫃裡的鐵絲衣架打開鎖住的車門。|wallet;belt
 
 # B. 價格、折扣與付款
-@coupon|n.|折價券；優惠券|2
+@coupon|n.|折價券；優惠券|2|food
 I have a [coupon] for 100 NT dollars off my next order.|我有一張下次訂單可折 100 元的折價券。|receipt;price tag
 Cut out the [coupon] in the newspaper and bring it to the shop.|把報紙上的折價券剪下來，帶到店裡。|coin;basket
 This [coupon] expires on December 31, so use it before then.|這張折價券 12 月 31 日到期，請在那之前用掉。|change;shelf
@@ -254,6 +260,9 @@ You can use only one [coupon] per person, even if you have several.|就算你有
 The app sends me a digital [coupon] for free coffee on my birthday.|我生日時，這個 app 會送我一張免費咖啡的電子優惠券。|wallet;complaint
 With the [coupon], the shampoo was 30% cheaper.|用了折價券，洗髮精便宜了三成。|surcharge;basket
 Show the cashier your [coupon] before you pay to get the lower price.|付款前先向收銀員出示折價券，才能享有優惠價。|complaint;purse
+This [coupon] gives you a free dessert when you order a main course.|點主菜時用這張優惠券，可以免費得到一份甜點。|purse;stain
+Show the waiter your [coupon] before you order to get 20% off the buffet.|點餐前先出示優惠券給服務生，自助餐可打八折。|complaint;coin
+Burger shops often send [coupons] to my phone for "buy one, get one free".|漢堡店常傳「買一送一」的優惠券到我手機。|receipt;coin
 
 @on sale|phr.|特價中；打折中|1
 These shoes are [on sale]: they were 3,000, and now they are 1,800.|這雙鞋正在特價：原本 3,000，現在 1,800。|sold out;overpriced
@@ -320,6 +329,10 @@ The credit card [bill] showed two payments that I didn't make.|信用卡帳單�
 My water [bill] comes every two months, and I pay it at a convenience store.|我的水費帳單兩個月來一次，我都去便利商店繳。|coin;coupon
 She opened the envelope and found a hospital [bill] for 20,000 NT dollars.|她打開信封，發現一張兩萬元的醫院帳單。|coupon;coin
 Who is going to pay the [bill] if the dress is damaged?|如果洋裝損壞了，誰要付這筆帳單？|coupon;discount
+Excuse me, could we have the [bill], please? We're ready to leave.|不好意思，可以幫我們結帳嗎？我們要走了。|coupon;recipe
+Let me pay the [bill] this time; you bought dinner last week.|這次讓我付帳吧，上週晚餐是你請的。|recipe;coin
+There's a mistake on our [bill]: we had two beers, not four.|我們的帳單有錯，我們喝了兩瓶啤酒，不是四瓶。|coin;recipe
+The [bill] for the four of us came to 2,400 with the service charge.|我們四個人的帳單含服務費總共 2,400 元。|appetite;coupon
 
 @bill#2|n.|紙鈔；鈔票|2
 Can you break a 1,000-dollar [bill]? I need some hundreds.|你能把千元鈔換開嗎？我需要幾張百元鈔。|coupon;receipt
@@ -329,13 +342,16 @@ The cashier held the paper [bill] up to the light to check that it was real.|收
 He folded a few [bills] and put them in his shirt pocket.|他把幾張鈔票折好，放進襯衫口袋。|coin;hanger
 Someone paid me with a fake 100-dollar [bill], and the bank took it away.|有人用一張百元假鈔付我錢，後來被銀行收走了。|coin;discount
 
-@credit card|n.|信用卡|1
+@credit card|n.|信用卡|1|food
 I paid for the television with my [credit card], and the bill will come next month.|我用信用卡買電視，帳單下個月才會來。|coin;gift card
 He lost his [credit card], so he called the bank to stop it at once.|他的信用卡掉了，所以馬上打電話請銀行停卡。|receipt;coupon
 With a [credit card], you can buy now and pay the bank later.|有了信用卡，你可以現在買，之後再付錢給銀行。|debit card;loyalty card
 You need a [credit card] number to book the hotel online.|在網路上訂飯店需要信用卡號碼。|receipt;price tag
 She pays off her [credit card] in full every month so there is no interest.|她每個月都把信用卡帳單全額繳清，這樣就沒有利息。|loyalty card;gift card
 The limit on my [credit card] is 100,000, so I can't borrow more than that.|我的信用卡額度是十萬元，不能借超過這個數字。|debit card;gift card
+Do you take [credit cards], or do I have to pay for dinner in cash?|可以刷卡嗎？還是晚餐一定要付現？|receipt;coin
+The waiter brought a small machine to our table so I could pay by [credit card].|服務生拿刷卡機到桌邊，讓我可以刷卡付帳。|receipt;price tag
+With this [credit card], you get 10% off at the hotel restaurant.|用這張信用卡，在飯店餐廳消費可打九折。|coin;price tag
 
 @debit card|n.|簽帳金融卡|2
 When you use a [debit card], the money leaves your bank account right away.|使用簽帳金融卡時，錢會馬上從你的銀行帳戶扣掉。|gift card;credit card
@@ -417,13 +433,16 @@ He [spends] half of his salary on rent every month.|他每個月把一半的薪�
 She [spent] the whole afternoon looking for a dress for the wedding.|她花了整個下午找一件參加婚禮的洋裝。|cost;borrow
 How much did you [spend] on groceries this week?|你這週買菜花了多少錢？|cost;weigh
 
-@overcharge|v.|多收錢；超收|3
+@overcharge|v.|多收錢；超收|3|food
 The shop [overcharged] me: the price tag said 50, but I paid 70.|這家店多收我錢：標價 50 元，我卻付了 70 元。|refund;reward
 Check your receipt to make sure they did not [overcharge] you.|檢查你的收據，確認他們沒有多收錢。|reward;congratulate
 The taxi driver [overcharged] the tourists by taking a longer road.|計程車司機繞遠路，向觀光客多收車資。|refund;congratulate
 We paid 90 for a 60-dollar bar of soap, so we were [overcharged] by 30.|60 元的肥皂我們付了 90 元，被多收了 30 元。|thank;refund
 If we have [overcharged] you, we will return the extra money at once.|如果我們多收了您的錢，會馬上退還多收的部分。|thank;remind
 Some stalls near the station [overcharge] foreigners, so ask for the price first.|車站附近有些攤販會多收外國人的錢，所以要先問價格。|restock;resemble
+The restaurant [overcharged] us for a bottle of wine that we never ordered.|餐廳多收了我們一瓶根本沒點的酒錢。|refund;thank
+Look at the bill carefully; I think they [overcharged] us by 200.|仔細看帳單，我覺得他們多收了我們 200 元。|reward;thank
+Seafood restaurants for tourists sometimes [overcharge] people who don't ask the price first.|專做觀光客生意的海鮮餐廳，有時會對沒先問價錢的人亂收費。|resemble;restock
 
 @haggle|v.|討價還價；殺價|3
 You can [haggle] at the night market, but not in a department store.|在夜市可以殺價，但在百貨公司不行。|fold;shrink
@@ -529,13 +548,16 @@ Ice cream [sells] well in summer but not in winter.|冰淇淋夏天賣得好，�
 They [sold] over 500 umbrellas in one day during the typhoon.|颱風期間，他們一天賣出 500 多把雨傘。|wear;spend
 I'm trying to [sell] my sofa because it is too big for my new apartment.|我想把沙發賣掉，因為它對我的新公寓來說太大了。|afford;match
 
-@sold out|adj.|售完的；賣光的|1
+@sold out|adj.|售完的；賣光的|1|food
 The concert tickets were [sold out] in five minutes, so we couldn't get any.|演唱會門票五分鐘就賣光了，我們一張都沒買到。|on sale;in stock
 Sorry, the pineapple cakes are [sold out], but we will bake more tomorrow.|抱歉，鳳梨酥賣完了，不過我們明天會再烤。|on sale;brand-new
 The black ones are [sold out]; only red and white are left.|黑色的賣完了，只剩紅色和白色。|in stock;for sale
 By noon, every size of the new sneakers was [sold out], and people went home with nothing.|到了中午，新款球鞋每個尺寸都賣光了，大家空手而回。|on sale;in stock
 If the blue shirt is [sold out], I'll take the gray one instead.|如果藍色襯衫賣完了，我就改買灰色的。|in stock;on sale
 Come early on Saturday, because the popular bread is usually [sold out] by ten.|星期六要早點來，因為熱門的麵包通常十點前就賣完了。|handmade;brand-new
+Sorry, the roast duck is [sold out], but we still have chicken.|抱歉，烤鴨賣完了，但我們還有雞肉。|in stock;brand-new
+The beef noodles were [sold out] by one o'clock, so I had rice instead.|牛肉麵一點前就賣完了，所以我改吃飯。|on sale;handmade
+Come before noon, because the lunch special is often [sold out] by 12:30.|請中午前來，因為午間特餐常常十二點半就賣完。|for sale;in stock
 
 @restock|v.|補貨；重新進貨|3
 The size you want is gone, but we will [restock] on Friday.|您要的尺寸沒了，不過我們星期五會補貨。|sell out;haggle
@@ -1095,13 +1117,16 @@ Washing machines and other large [appliances] will be delivered and installed fo
 We didn't have a single electric [appliance] in the cabin, not even a fan.|小木屋裡一樣電器都沒有，連電風扇也沒有。|sofa;bill
 The label on each [appliance] shows how much power it uses in a year.|每樣家電上的標籤都標示一年的用電量。|mattress;coat
 
-@refrigerator|n.|冰箱|1
+@refrigerator|n.|冰箱|1|food
 Put the milk back in the [refrigerator], or it will go bad.|把牛奶放回冰箱，不然會壞掉。|washing machine;closet
 The [refrigerator] is empty, so we have to go out for groceries.|冰箱空了，我們得出去買菜。|washing machine;wallet
 Our new [refrigerator] is too tall to fit under the kitchen cabinet.|我們的新冰箱太高，放不進廚房吊櫃下面。|necklace;sofa
 Close the [refrigerator] door quickly to keep the cold air inside.|快點關上冰箱門，別讓冷氣跑掉。|closet;fitting room
 There is some leftover soup in the [refrigerator], so just heat it up.|冰箱裡有些剩下的湯，熱一下就好。|washing machine;basket
 When the power went out, the ice in the [refrigerator] melted.|停電時，冰箱裡的冰塊融化了。|vacuum cleaner;drawer
+Take the drinks from the glass [refrigerator] by yourself, and pay at the counter.|飲料請自己從玻璃冰箱拿，再到櫃檯付錢。|washing machine;oven
+The chef keeps the cakes in the [refrigerator] so the cream stays cold.|主廚把蛋糕放在冰箱裡，讓鮮奶油保持冰涼。|oven;closet
+The [refrigerator] was full of leftovers after the New Year's Eve dinner.|吃完年夜飯後，冰箱裡塞滿了剩菜。|necklace;stove
 
 @washing machine|n.|洗衣機|1
 Put the dirty clothes in the [washing machine] and add some detergent.|把髒衣服放進洗衣機，再加點洗衣精。|refrigerator;fitting room
@@ -1160,21 +1185,27 @@ She raised her hand to scratch her nose at the [auction] and almost bought a vas
 The singer's dress will be [auctioned] to the highest bidder next month.|那位歌手的禮服下個月將拍賣給出價最高的人。|donate;lend
 No one offered more than 5,000, so the [auction] of the watch ended.|沒有人出價超過 5,000 元，手錶的拍賣就結束了。|membership;tax refund
 
-@rating|n.|評分；評價等級|2
+@rating|n.|評分；評價等級|2|food
 The seller has a [rating] of 4.9 stars out of 5, so I trust him.|這位賣家的評分是 4.9 顆星（滿分 5 顆），所以我信任他。|discount;size
 I never buy a product with a [rating] below three stars.|我從不買評分低於三顆星的產品。|price;size
 After ten angry customers gave it one star, the shop's [rating] fell from 4.8 to 3.5.|十位生氣的顧客給了一顆星之後，這家店的評分從 4.8 掉到 3.5。|rent;size
 Please give us a [rating] from one to five after you receive your order.|收到商品後，請給我們一到五分的評分。|refund;coupon
 A high [rating] from only two people doesn't tell you very much.|只有兩個人給的高評分，參考價值不大。|receipt;stain
 Sort the headphones by [rating] to see the ones that buyers liked best.|把耳機依評分排序，就能看到買家最喜歡的款式。|color;weight
+The café has a [rating] of 4.8 stars, but I thought the coffee was bad.|這家咖啡館評分 4.8 顆星，但我覺得咖啡很難喝。|flavor;weight
+Check the restaurant's [rating] on the map before you walk all the way there.|走那麼遠過去之前，先在地圖上看看那家餐廳的評分。|recipe;weight
+Some restaurants give you a free drink if you give them a five-star [rating].|有些餐廳只要你給五星評價，就送免費飲料。|bill;stain
 
-@review#2|n./v.|（顧客）評論；評價|1
+@review#2|n./v.|（顧客）評論；評價|1|food
 I read twenty [reviews] from other buyers before I ordered this rice cooker.|我看了二十則其他買家的評論，才訂這台電鍋。|coupon;barcode
 She wrote a bad [review] because the shoes broke after one week.|她寫了一則負評，因為鞋子穿一週就壞了。|receipt;bill
 Many of the five-star [reviews] on that page are fake and written by the seller.|那個頁面上很多五星評論都是假的，是賣家自己寫的。|parcel;discount
 A customer posted a [review] with photos to show how small the bag really is.|有位顧客發了附照片的評論，讓大家看包包實際上有多小。|refund;coupon
 One [review] says the color is darker than in the picture, so I'm not sure about it.|有一則評論說顏色比照片深，所以我有點猶豫。|coin;discount
 He [reviews] new phones on his channel and tells people which one to buy.|他在自己的頻道上評測新手機，告訴大家該買哪一支。|recycle;return
+The restaurant has over 2,000 [reviews] online, and most people love the noodles.|這家餐廳網路上有兩千多則評論，大多數人都很愛他們的麵。|coupon;recipe
+After one bad meal, he wrote an angry [review] about the slow service.|吃了一次很糟的餐後，他寫了一則怒氣沖沖的評論，批評上菜太慢。|recipe;refund
+She [reviews] restaurants for a food magazine, so she eats out every day.|她幫美食雜誌寫餐廳評論，所以每天都在外面吃。|recycle;swallow
 
 @limited edition|n.|限量版|3
 Only 500 of these [limited edition] watches were made, and each has its own number.|這款限量版手錶只做了 500 支，每支都有專屬編號。|second-hand;free sample

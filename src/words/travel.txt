@@ -87,13 +87,16 @@ The train was [delayed] for forty minutes because of a signal problem.|火車因
 Port congestion caused a ten-day [delay] in our shipment.|塞港讓我們的貨延誤了十天。|signature;label
 The ship was [delayed] by a storm, so the parts will arrive late.|船因為暴風雨延誤，所以零件會晚到。|wrap;withdraw
 
-@cancel|v.|取消|1
+@cancel|v.|取消|1|food
 The airline [canceled] our flight because of the typhoon.|航空公司因為颱風取消了我們的班機。|upgrade;queue
 I need to [cancel] my hotel reservation for Friday night.|我需要取消星期五晚上的飯店訂房。|board;expire
 You can [cancel] for free up to 24 hours before check-in.|入住前 24 小時都可以免費取消。|fasten;expire
 The meeting in Osaka was [canceled], so I don't need to fly there.|大阪的會議取消了，所以我不用飛過去了。|delay;board
 If you [cancel] less than three days before the tour, there is a fee.|如果在出團前三天內取消，要收手續費。|board;land
 Several trains were [canceled] after the earthquake this morning.|今天早上地震後，好幾班火車都停駛了。|upgrade;reimburse
+I'd like to [cancel] my table for tonight, because my son is sick.|我想取消今晚的訂位，因為我兒子生病了。|board;chew
+If you [cancel] the dinner less than a day before, you lose your deposit.|如果晚餐在前一天內才取消，訂金就不退。|board;season
+We waited so long that we [canceled] our order and went to another restaurant.|我們等太久，就取消點餐，去了別家餐廳。|board;swallow
 
 @on time|adv.|準時|1|prep,idiom,ship
 The flight left [on time], even with the rain.|雖然下雨，班機還是準時起飛。|duty-free;one-way
@@ -482,7 +485,7 @@ The truck is full, so we have to [reschedule] the pickup for Monday.|卡車滿�
 Please tell us early if you need to [reschedule] the delivery.|如果需要更改送貨時間，請提早告訴我們。|expire;sail
 
 # B. 飯店住宿
-@reservation|n.|預約；預訂；訂位|1
+@reservation|n.|預約；預訂；訂位|1|food
 I have a [reservation] for two nights under the name Chen.|我用陳的名字訂了兩晚。|minibar;lobby
 Do I need a [reservation] for the high-speed rail, or can I just buy a ticket at the station?|高鐵需要先訂位嗎，還是在車站買票就好？|vacancy;lobby
 We made a [reservation] at the hotel three months ago.|我們三個月前就在那家飯店訂了房。|suite;towel
@@ -491,8 +494,11 @@ Without a [reservation], you may not get a room during the festival.|沒有預�
 I'd like to change my [reservation] from Friday to Saturday.|我想把訂房從星期五改到星期六。|lobby;minibar
 The hotel couldn't find our [reservation], so we had to wait at the front desk.|飯店找不到我們的訂房紀錄，所以我們只好在櫃台等。|vacancy;lobby
 Seat [reservations] on this train cost an extra 500 yen.|這班火車的劃位要另加 500 日圓。|lobby;towel
+Do you have a [reservation], or are you just walking in?|請問有訂位嗎？還是現場候位？|appetite;recipe
+I'd like to make a [reservation] for six people at seven on Saturday night.|我想訂星期六晚上七點，六位。|recipe;complaint
+We lost our [reservation] because we were thirty minutes late, and they gave the table away.|我們遲到三十分鐘，訂位被取消，桌子讓給別人了。|appetite;portion
 
-@book|v.|預訂；訂（票、房）|1
+@book|v.|預訂；訂（票、房）|1|food
 I [booked] a hotel near the exhibition center for three nights.|我在展覽中心附近訂了三晚的飯店。|stay;withdraw
 The hotel is fully [booked] this weekend because of the concert.|這週末因為演唱會，飯店全部客滿。|extend;expire
 Can you [book] me a taxi to the airport for 6 a.m.?|可以幫我叫一台早上六點去機場的計程車嗎？|extend;declare
@@ -501,6 +507,9 @@ We [booked] the meeting room for Tuesday afternoon.|我們訂了星期二下午�
 Sorry, that tour is fully [booked]. Would you like to try Thursday?|抱歉，那個行程已經額滿了，要不要試試星期四？|extend;declare
 Did you [book] the flight yet, or should I do it?|你訂機票了嗎，還是我來訂？|extend;fasten
 If you [book] directly with the hotel, breakfast is free.|直接跟飯店訂房的話，早餐免費。|fasten;withdraw
+You have to [book] a table at this restaurant a month ahead.|這家餐廳要提前一個月訂位。|chew;clean
+I [booked] a quiet table by the window for our anniversary dinner.|我為我們的結婚紀念日晚餐訂了靠窗的安靜位子。|swallow;season
+Did you [book] under your name or mine? The waiter can't find us on the list.|你訂位用你的名字還是我的？服務生在名單上找不到我們。|taste;chew
 
 @check out|v./n.|退房|1
 We need to [check out] by 11 a.m., so let's pack tonight.|我們要在早上十一點前退房，所以今晚先打包。|fasten;overbook
@@ -1112,7 +1121,7 @@ Turn left at the [entrance] of Hall 1, and you will see our booth.|在 1 館入�
 Our driver will wait for you at the main [entrance] of the hotel.|我們的司機會在飯店大門口等您。|snack;handshake
 Two staff members stood at the [entrance] and scanned every badge.|兩位工作人員站在入口掃描每張識別證。|beverage;slogan
 
-@local|adj./n.|當地的；在地的；當地人|1|adj
+@local|adj./n.|當地的；在地的；當地人|1|adj,food
 Try the [local] food; the beef noodles here are famous.|試試當地的食物，這裡的牛肉麵很有名。|opposite;one-way
 The plane landed at 3 p.m. [local] time, an hour late.|飛機在當地時間下午三點降落，晚了一小時。|domestic;crowded
 Ask a [local] which restaurants are good, not the hotel.|問在地人哪家餐廳好吃，不要問飯店。|opposite;crowded
@@ -1121,6 +1130,9 @@ Our [local] agent in Vietnam will meet you at the airport.|我們在越南的當
 The market sells [local] fruit that you can't find in Taipei.|市場賣一些在台北找不到的在地水果。|opposite;one-way
 Most of the [locals] speak some English, so don't worry.|大部分當地人會說一點英文，所以別擔心。|opposite;duty-free
 Pay in [local] currency, not in US dollars, to get a better price.|用當地貨幣付款，不要用美金，價格會比較好。|crowded;one-way
+We asked for [local] beer, made right here in this city.|我們點了在地的啤酒，就在這座城市釀造的。|opposite;crowded
+The restaurant buys its vegetables from [local] farmers just down the road.|這家餐廳的蔬菜是跟附近的在地農夫買的。|duty-free;opposite
+The [locals] eat at this small noodle shop, not at the big restaurants for tourists.|當地人都在這家小麵店吃，而不是去給觀光客的大餐廳。|opposite;one-way
 
 @explore|v.|探索；到處走走看看|2
 We had a free afternoon, so we [explored] the old streets near the river.|我們有一個下午的空檔，所以去河邊老街逛逛。|cancel;expire
@@ -1138,13 +1150,16 @@ The [scenery] around Sun Moon Lake changes with the seasons.|日月潭周圍的�
 Stop the car for a minute; I want to take a photo of the [scenery].|停車一下，我想拍風景。|admission;itinerary
 The flight was long, but the [scenery] over the Alps was worth it.|航程很長，但阿爾卑斯山上空的景色很值得。|admission;itinerary
 
-@crowded|adj.|擁擠的|1|adj
+@crowded|adj.|擁擠的|1|adj,food
 The train was so [crowded] that we had to stand for an hour.|火車太擠了，我們只好站一個小時。|local;complimentary
 Famous temples in Kyoto are very [crowded] on weekends.|京都有名的寺廟週末都很擠。|local;domestic
 Let's go early before the beach gets [crowded].|我們趁海灘人變多之前早點去吧。|local;lost
 The night market is too [crowded] for a stroller.|夜市太擠了，推嬰兒車進不去。|local;opposite
 We stayed at a quiet hotel away from the [crowded] city center.|我們住在遠離擁擠市中心的安靜飯店。|duty-free;one-way
 The museum was less [crowded] than we expected, so we saw everything.|博物館沒有我們預期的那麼擠，所以全部都看到了。|local;lost
+The noodle shop was so [crowded] at noon that we had to share a table.|中午麵店擠到我們得跟別人併桌。|local;delicious
+Let's find a less [crowded] restaurant, where we don't have to wait for seats.|我們找一家人比較少、不用等位子的餐廳吧。|local;hungry
+The night market gets so [crowded] that people can't walk while they hold their food.|夜市擠到大家拿著食物根本走不動。|domestic;ripe
 
 @peak season|n.|旺季|2
 Hotel prices in Okinawa almost double during [peak season].|沖繩的飯店價格在旺季幾乎翻倍。|jet lag;time zone
@@ -1197,7 +1212,7 @@ The [suitcase] that came out first wasn't mine, even though it looked the same.|
 I bought a bigger [suitcase] because I always bring back too many souvenirs.|我買了一個比較大的行李箱，因為我總是帶太多紀念品回來。|passport;ticket
 Write your phone number on a tag and tie it to your [suitcase].|把你的電話寫在吊牌上，綁在行李箱上。|passport;visa
 
-@cash|n.|現金|1|shop
+@cash|n.|現金|1|shop,food
 Many small shops in Japan only accept [cash].|日本很多小店只收現金。|luggage;scenery
 Bring some [cash] for the night market; they don't take cards.|帶點現金去夜市，他們不收卡。|luggage;souvenir
 I always keep a little [cash] in my shoe in case my wallet is stolen.|我總會在鞋子裡藏一點現金，以防皮夾被偷。|luggage;scenery
@@ -1207,6 +1222,9 @@ It's not safe to carry a lot of [cash] when you travel.|旅行時帶大量現金
 The flower stall takes only [cash], so I had to find an ATM.|這個花攤只收現金，所以我得去找提款機。|luggage;visa
 I put 1,000 dollars in [cash] in an envelope and keep it for shopping each week.|我每週把 1,000 元現金放進信封，專門用來買東西。|currency;baggage claim
 The shop gives you 3% off if you pay in [cash] instead of by card.|如果付現不刷卡，這家店會給你 3% 的折扣。|advance;passport
+This noodle shop is [cash] only, so I had to borrow 200 from my friend.|這家麵店只收現金，所以我得跟朋友借 200 元。|luggage;scenery
+Pay for the meal by card, but leave the tip in [cash].|餐費刷卡，但小費請留現金。|scenery;luggage
+Most stalls at the night market take only [cash], but some accept mobile payment now.|夜市大多數攤位只收現金，但現在有些也接受行動支付。|baggage claim;scenery
 
 @adapter|n.|轉接頭|2
 You need a plug [adapter] because the outlets in the UK are different.|你需要插頭轉接頭，因為英國的插座不一樣。|voucher;souvenir
@@ -1266,7 +1284,7 @@ I bought sunscreen and band-aids at a [pharmacy] near the beach.|我在海灘附
 Japanese [pharmacies] also sell snacks, drinks, and cosmetics.|日本的藥妝店也賣零食、飲料和化妝品。|embassy;intersection
 Bring your prescription in case you need to refill it at a local [pharmacy].|帶著處方箋，以防需要在當地藥局補藥。|embassy;lobby
 
-@queue|n./v.|隊伍；排隊|2|shop
+@queue|n./v.|隊伍；排隊|2|shop,food
 There was a long [queue] at immigration, so we waited 40 minutes.|入境審查排了很長的隊，我們等了 40 分鐘。|voucher;scenery
 People in Japan [queue] politely for the train.|日本人搭車時會有禮貌地排隊。|cancel;withdraw
 Please join the [queue] on the left if you have an e-ticket.|如果你有電子票，請排左邊的隊伍。|voucher;scenery
@@ -1276,6 +1294,9 @@ Someone tried to cut in the [queue], and everyone got angry.|有人想插隊，�
 I left the [queue] at the checkout to get some eggs, and I lost my place.|我離開結帳隊伍去拿雞蛋，結果位子就沒了。|luggage;itinerary
 People [queued] all night outside the shop for the new phone.|大家在店外徹夜排隊，等著買新手機。|land;transfer
 Which [queue] is for people who want to pay in cash?|想付現的人要排哪一隊？|fare;souvenir
+The [queue] for the ramen shop went all the way around the corner.|那家拉麵店的隊伍一直排到轉角。|voucher;recipe
+We [queued] for forty minutes outside the restaurant before we got a table.|我們在餐廳外排了四十分鐘才有位子。|declare;digest
+If you order on the app, you can skip the [queue] and just pick up your drink.|用 app 點餐就不用排隊，直接取飲料就好。|scenery;tray
 
 @expire|v.|到期；失效|2
 My passport [expires] in March, so I need to renew it before the trip.|我的護照三月到期，所以出發前要換新。|extend;declare

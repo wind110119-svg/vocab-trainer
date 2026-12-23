@@ -561,7 +561,7 @@ For legal [matters], please contact our lawyer directly.|法律相關事務，�
 It's a private [matter], so I'd rather not discuss it by email.|這是私事，所以我不想在信裡談。|recipient;attention
 
 # D 確認與澄清
-@confirm|v.|確認|1|verb
+@confirm|v.|確認|1|verb,food
 Please [confirm] the delivery date by Friday so we can plan production.|請在週五前確認交期，我們才能安排生產。|remind;apologize
 Could you [confirm] that you have received our payment?|可以確認一下你們已經收到我們的付款嗎？|remind;proceed
 We will ship the order as soon as you [confirm] the drawing.|您一確認圖面，我們就會出貨。|remind;introduce
@@ -570,6 +570,9 @@ The customer has [confirmed] the order for 15 machines.|客戶已確認訂購 15
 Please reply to [confirm] receipt of this purchase order.|請回信確認收到此採購單。|remind;assume
 The test results [confirmed] that the seal was the problem.|測試結果證實了問題出在油封。|remind;apologize
 Your booking has been [confirmed], and the confirmation number is 58213.|您的預訂已確認，確認編號是 58213。|remind;apologize
+I'm calling to [confirm] your dinner reservation for six people tonight at seven.|我打來跟您確認今晚七點六位的晚餐訂位。|remind;swallow
+The restaurant sent me a message and asked me to [confirm] my booking by noon.|餐廳傳訊息請我中午前確認訂位。|remind;digest
+The waiter repeated our order to [confirm] that he had written it correctly.|服務生把我們的餐點複誦一遍，確認他沒寫錯。|apologize;proceed
 
 @confirmation|n.|確認（通知）|2
 We haven't received an order [confirmation] from the supplier yet.|我們還沒收到供應商的訂單確認。|clarification;apology
@@ -829,13 +832,16 @@ The customer [suggested] meeting at the trade show instead of in Taipei.|客戶�
 In the meeting, she [suggested] moving the deadline to May.|會議上，她建議把期限延到五月。|adjourn;attend
 Can anyone [suggest] a better way to test the seal?|有人能建議更好的測試油封方法嗎？|adjourn;digress
 
-@recommend|v.|建議；推薦|1|verb
+@recommend|v.|建議；推薦|1|verb,food
 We [recommend] changing the oil every 2,000 hours.|我們建議每 2,000 小時換一次油。|hesitate;assure
 Can you [recommend] a good hotel near your factory?|你可以推薦一家在你們工廠附近的好飯店嗎？|apologize;assure
 Our agent was [recommended] to us by another customer.|我們的代理商是另一位客戶推薦給我們的。|apologize;enclose
 I would not [recommend] this supplier; their delivery is often late.|我不會推薦這家供應商，他們常常延遲交貨。|assure;remind
 The engineer [recommended] a stronger spring for the valve.|工程師建議這個閥改用更強的彈簧。|apologize;assure
 It is [recommended] that operators wear safety glasses at all times.|建議操作員隨時配戴護目鏡。|apologize;notify
+What do you [recommend] for someone who doesn't eat spicy food?|不吃辣的人，你推薦點什麼？|apologize;swallow
+The waiter [recommended] the fish, and it was the best dish of the night.|服務生推薦了魚，結果那是當晚最棒的一道菜。|apologize;digest
+I'd [recommend] sharing one dessert, because the portions are very big.|我建議一份甜點分著吃，因為份量很大。|apologize;remind
 
 @proposal|n.|提案；建議書|2|meeting
 We will send you a [proposal] for the new production line next week.|我們下週會寄新生產線的提案給您。|patience;permission
@@ -1141,13 +1147,16 @@ Please let me know when you are [available] to discuss the drawing.|請告訴我
 The manager is not [available] right now; can I take a message?|經理現在不方便，需要幫您留言嗎？|pending;delighted
 I'll be [available] all afternoon if you want to call.|如果你想打電話，我整個下午都有空。|pending;valued
 
-@available#2|adj.|可取得的；可供應的|1|adj
+@available#2|adj.|可取得的；可供應的|1|adj,food
 This cylinder model is [available] in three different stroke lengths.|這款油壓缸有三種不同的行程可選。|pending;valued
 The new catalog is now [available] on our website.|新型錄現在可以在我們網站上下載。|pending;valued
 Spare parts are [available] for ten years after the machine is discontinued.|機器停產後十年內仍可提供備品。|valued;formal
 Unfortunately, the 50 mm valve is not [available] until next month.|很可惜，50 mm 的閥要到下個月才有貨。|pending;delighted
 Is a Chinese version of the manual [available]?|有中文版的手冊嗎？|pending;valued
 Material certificates and test reports are [available] on request.|材質證明和測試報告可應要求提供。|pending;valued
+Breakfast is [available] only until 10:30, so we have to hurry.|早餐只供應到十點半，所以我們要快一點。|valued;hungry
+Is this dish [available] without meat? My wife is a vegetarian.|這道菜可以做成不加肉的嗎？我太太吃素。|pending;hungry
+Fresh crab is [available] only in autumn at this restaurant.|這家餐廳只有秋天才供應新鮮螃蟹。|pending;delighted
 
 @invitation|n.|邀請（函）|2|expo
 Thank you for the [invitation] to visit your new factory.|謝謝您邀請我們參觀新工廠。|patience;priority
@@ -1181,7 +1190,7 @@ Did you [RSVP] for the supplier conference next month?|你有回覆下個月供�
 The [RSVP] deadline for the seminar is this Friday.|研討會的出席回覆期限是這週五。|typo;memo
 
 # G 道歉與問題處理
-@apologize|v.|道歉|1
+@apologize|v.|道歉|1|food
 We [apologize] for the delay in shipping your order.|您的訂單延遲出貨，我們深感抱歉。|hesitate;assist
 I [apologize] for not replying sooner; I was traveling all week.|很抱歉沒早點回覆，我整週都在出差。|assume;assure
 The supplier [apologized] and promised to replace the damaged parts.|供應商道了歉，並承諾更換損壞的零件。|assume;enclose
@@ -1190,6 +1199,9 @@ We sincerely [apologize] for any inconvenience this may have caused.|若因此�
 He [apologized] for being late to the meeting.|他為開會遲到道歉。|hesitate;assume
 There is no need to [apologize]; it was not your fault.|不需要道歉，這不是你的錯。|assume;inquire
 I must [apologize] again for the mistake in the drawing.|我必須再次為圖面上的錯誤致歉。|assume;inquire
+The waiter [apologized] for the wrong dish and quickly brought the right one.|服務生為上錯菜道歉，很快就送來正確的餐點。|assume;digest
+The manager came to our table to [apologize] for the long wait.|經理到我們桌邊，為久候致歉。|attach;swallow
+We [apologize], but the kitchen has run out of beef tonight.|很抱歉，廚房今晚的牛肉用完了。|enclose;digest
 
 @apology|n.|道歉|2
 Please accept our [apology] for the late delivery.|對於延遲交貨，請接受我們的道歉。|congratulations;priority

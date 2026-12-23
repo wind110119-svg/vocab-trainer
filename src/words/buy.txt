@@ -46,7 +46,7 @@ The [unit price] went up because steel is more expensive.|因為鋼材變貴，�
 Does this [unit price] include tax, or do we need to add 5%?|這個單價含稅嗎？還是要另外加 5%？|lead time;deadline
 We pay a [unit price] of NT$180 for each bearing.|我們每個軸承的單價是新台幣 180 元。|lead time;catalog
 
-@discount|n./v.|折扣|1|shop
+@discount|n./v.|折扣|1|shop,food
 Can you give us a 5% [discount] for a large order?|大量訂購可以給我們 5% 折扣嗎？|obligation;budget
 We offer a [discount] if you pay within 10 days.|10 天內付款我們就提供折扣。|deposit;sample
 After the [discount], the price is $900 instead of $1,000.|折扣後價格是 900 美元，而不是 1,000 美元。|lead time;sample
@@ -58,6 +58,9 @@ Without the [discount], this machine would cost more than our budget.|沒有這�
 If you buy three shirts, you get a 15% [discount] on all of them.|買三件襯衫，全部可享八五折。|receipt;invoice
 Is there a student [discount] on this laptop, or do I have to pay the full price?|這台筆電有學生優惠嗎？還是我得付原價？|shortage;deposit
 Members get a birthday [discount], so I waited until May to buy the coat.|會員有生日優惠，所以我等到五月才買這件大衣。|penalty;tax
+The restaurant gives a 10% [discount] if you bring your own lunch box.|自備便當盒，這家餐廳就打九折。|deposit;menu
+Students get a [discount] on the buffet from Monday to Thursday.|學生週一到週四吃自助餐有折扣。|deadline;tip
+Sushi at the supermarket has a 50% [discount] after nine in the evening.|超市的壽司晚上九點後打五折。|budget;recipe
 
 @payment terms|n.|付款條件|2
 Our [payment terms] are 30 days after delivery.|我們的付款條件是交貨後 30 天。|specification;budget
@@ -109,13 +112,16 @@ Can you lower the [minimum order quantity] for our first order?|我們第一次�
 Small companies often have problems with a high [minimum order quantity].|小公司常常被過高的最小訂購量困擾。|deadline;catalog
 This supplier has no [minimum order quantity], so we can buy just ten pieces.|這家供應商沒有最小訂購量，所以我們可以只買十個。|unit price;lead time
 
-@delivery|n.|交貨；送貨|1|ship
+@delivery|n.|交貨；送貨|1|ship,food
 We need [delivery] to our factory, not to the port.|我們需要送到工廠，而不是港口。|discount;clause
 We offer free [delivery] for orders over $1,000 in Taiwan.|在台灣，訂單超過 1,000 美元我們提供免費送貨。|receipt;commitment
 Please confirm the [delivery] address before we send the machine.|我們寄送機器前，請確認送貨地址。|deposit;discount
 The [delivery] was late because of the typhoon.|因為颱風，送貨延誤了。|subtotal;discount
 Under our terms, payment is due 30 days after [delivery].|依照我們的條件，交貨後 30 天付款。|discount;budget
 We can promise [delivery] within two weeks of your order.|下單後兩週內，我們可以保證交貨。|discount;deposit
+It's raining, so let's order [delivery] and eat pizza at home.|下雨了，我們叫外送在家吃披薩吧。|discount;recipe
+The [delivery] man left our noodles at the door and sent me a photo.|外送員把我們的麵放在門口，還傳了照片給我。|receipt;recipe
+[Delivery] is free if your food order is over 300 dollars.|餐點滿 300 元免外送費。|budget;appetite
 
 @deadline|n.|截止期限|1
 The [deadline] for the proposal is Friday at 5 p.m.|提案的截止期限是星期五下午五點。|budget;catalog
@@ -312,7 +318,7 @@ The lowest [bid] does not always win; quality also matters.|最低標不一定�
 All [bids] must be received before noon on Friday.|所有標單必須在星期五中午前送達。|discount;catalog
 We decided not to [bid] on this project because the deadline was too short.|因為時間太趕，我們決定不投標這個案子。|estimate;deposit
 
-@tender|n.|招標；投標|3
+@tender#1|n.|招標；投標|3
 The city opened a [tender] for 20 new buses.|市政府為 20 輛新公車公開招標。|deposit;catalog
 We won the [tender] for the hospital's air system.|我們標到了醫院的空調系統案。|deposit;catalog
 The [tender] documents must be submitted in a sealed envelope.|投標文件必須用密封信封遞交。|catalog;deposit
@@ -502,7 +508,7 @@ Please give us a [firm] quote, not an estimate.|請給我們確定的報價，�
 The customer's order is not [firm] until they pay the deposit.|客戶付訂金之前，訂單都不算確定。|itemized;affordable
 Our prices are [firm]; we don't give discounts.|我們不二價，不打折。|urgent;itemized
 
-@order#1|n./v.|訂單；訂購|1|shop
+@order#1|n./v.|訂單；訂購|1|shop,food
 We received an [order] for 15 machines from Vietnam.|我們接到越南 15 台機器的訂單。|catalog;surcharge
 Please [order] 200 more seals before we run out.|在用完之前請再訂 200 個油封。|estimate;negotiate
 The customer canceled the [order] because of the long lead time.|客戶因為交期太長取消了訂單。|catalog;receipt
@@ -512,6 +518,10 @@ Our biggest [order] this year came from a customer in Thailand.|我們今年最�
 I [ordered] a pair of black shoes online, but they sent me brown ones.|我在網路上訂了一雙黑色鞋子，他們卻寄來棕色的。|return;negotiate
 Your [order] has been shipped and will arrive on Thursday, together with the free gift.|您的訂單已出貨，將於星期四連同贈品一起送達。|discount;budget
 We don't have it in the shop, but we can [order] one for you.|店裡沒有，但我們可以幫您訂一個。|refund;approve
+Are you ready to [order], or do you need a few more minutes?|您要點餐了嗎？還是需要再幾分鐘？|negotiate;digest
+May I take your [order]? The kitchen closes in ten minutes.|可以幫您點餐嗎？廚房再十分鐘就收了。|appetite;catalog
+We [ordered] too much food, and half of it was left on the table.|我們點了太多菜，有一半都剩在桌上。|digest;invoice
+The waiter got my [order] wrong and brought me pork instead of beef.|服務生把我的餐點弄錯，送來豬肉而不是牛肉。|appetite;receipt
 
 @place an order|phr.|下訂單|1
 We want to [place an order] for 50 hydraulic cylinders.|我們想下 50 支油壓缸的訂單。|lower;approve
@@ -748,13 +758,16 @@ There is no [alternative]; we have to pay the higher price.|沒有別的選擇�
 Is there a cheaper [alternative] with the same performance?|有沒有性能相同但比較便宜的替代品？|concession;deadline
 The [alternative] motor has a longer shaft, so we must change the coupling.|替代的馬達軸比較長，所以我們得換聯軸器。|itemized;exclusive
 
-@substitute|n./v.|替代品；替換|2
+@substitute|n./v.|替代品；替換|2|food
 Can we [substitute] this bearing with a cheaper one?|這個軸承可以換成比較便宜的嗎？|acknowledge;expedite
 Do not [substitute] any material without written approval.|沒有書面核准，不得替換任何材料。|acknowledge;bargain
 This seal is a good [substitute] for the original one.|這個油封是原廠件很好的替代品。|concession;signature
 The supplier [substituted] a different brand of motor without telling us.|供應商沒告訴我們就換了別牌的馬達。|acknowledge;expedite
 There is no [substitute] for regular maintenance if you want the machine to last.|想讓機器耐用，定期保養是無可替代的。|concession;rebate
 We had to find a [substitute] because the old part was discontinued.|舊零件停產了，所以我們得找替代品。|concession;rebate
+Can I [substitute] a salad for the fries in this set meal?|這份套餐的薯條可以換成沙拉嗎？|swallow;acknowledge
+Honey is a good [substitute] for sugar in this cake.|做這個蛋糕時，蜂蜜可以很好地代替糖。|appetite;concession
+If you have no butter, you can [substitute] oil, but the taste will be different.|如果沒有奶油，可以用油代替，但味道會不同。|digest;expedite
 
 @equivalent|adj./n.|同等的；同等品|2|adj
 The drawing says to use an SKF 6205 bearing or [equivalent].|圖面上寫使用 SKF 6205 軸承或同等品。|exclusive;itemized
@@ -1192,13 +1205,16 @@ Please [replenish] the safety stock before the holiday.|假期前請把安全庫
 Stock is [replenished] automatically when it falls below 50.|庫存低於 50 時會自動補貨。|waive;terminate
 We couldn't [replenish] our stock because of the material shortage.|因為缺料，我們沒辦法補庫存。|waive;terminate
 
-@shelf life|n.|保存期限；儲存壽命|2|chem
+@shelf life|n.|保存期限；儲存壽命|2|chem,food
 This sealant has a [shelf life] of 12 months.|這種密封膠的保存期限是 12 個月。|lump sum;subtotal
 Rubber seals have a limited [shelf life], so don't order too many.|橡膠油封的儲存壽命有限，所以不要訂太多。|lump sum;subtotal
 Please check the [shelf life] before you use the glue.|使用膠水前請先確認保存期限。|lump sum;subtotal
 The paint was past its [shelf life], so we threw it away.|油漆過了保存期限，所以我們丟掉了。|lump sum;subtotal
 Products with a short [shelf life] should be used first.|保存期限短的產品要先用。|lump sum;subtotal
 The supplier must print the [shelf life] on each container.|供應商必須在每個容器上印保存期限。|lump sum;subtotal
+Fresh milk has a [shelf life] of about ten days in the fridge.|鮮奶放冰箱大約可保存十天。|lump sum;set meal
+Canned food has a long [shelf life], so people keep it for typhoon days.|罐頭食品的保存期限很長，所以大家會存著颱風天吃。|side dish;subtotal
+This bread has no preservatives, so its [shelf life] is only three days.|這麵包沒加防腐劑，所以保存期限只有三天。|lump sum;service charge
 
 @storage|n.|存放；儲存|2|ship,it
 The parts need dry [storage] to prevent rust.|零件要存放在乾燥處以防生鏽。|transaction;remittance
