@@ -131,13 +131,16 @@ Our [budget] is tight this year, so we can't buy the new machine.|今年預算�
 Who approved this [budget]? It is much too high.|這筆預算是誰核准的？太高了。|deadline;catalog
 We are still within [budget], with $2,000 left.|我們還在預算內，還剩 2,000 美元。|deadline;stock
 
-@estimate|n./v.|估計；估價|2
+@estimate|n./v.|估計；估價|2|service
 Can you give me a rough [estimate] of the cost?|可以給我一個大概的成本估計嗎？|deposit;receipt
 We [estimate] that the repair will take three days.|我們估計修理要三天。|approve;negotiate
 This is only an [estimate], not a final price.|這只是估價，不是最終價格。|invoice;inquiry
 It is hard to [estimate] the lead time for custom parts.|客製件的交期很難估計。|approve;cancel
 Our first [estimate] was too low; the real cost was double.|我們一開始估得太低，實際成本是兩倍。|catalog;sample
 The engineer [estimated] the cost of the new mold at about NT$800,000.|工程師估計新模具的成本大約新台幣 80 萬元。|approve;deliver
+The technician gave me a repair [estimate] of NT$15,000 before he started.|技術員動工前先給我維修估價，一萬五千元。|symptom;toolbox
+We cannot [estimate] the repair cost until we open the gearbox.|打開齒輪箱之前，我們無法估算維修費用。|reassure;relocate
+The customer approved our [estimate], so we ordered the spare parts.|客戶同意了我們的估價，所以我們就訂了備品。|malfunction;vibration
 
 @approve|v.|核准；批准|1|verb
 The manager must [approve] all orders over $10,000.|超過一萬美元的訂單都需要主管核准。|estimate;deliver
@@ -949,13 +952,16 @@ Please keep all documents related to the [transaction].|請保存這筆交易的
 Large [transactions] over NT$1 million need approval from two managers.|超過新台幣 100 萬元的大筆交易需要兩位主管核准。|concession;SKU
 The [transaction] was canceled because the card was declined.|因為信用卡被拒，這筆交易取消了。|concession;warehouse
 
-@free of charge|phr.|免費|2
+@free of charge|phr.|免費|2|service
 Samples of standard parts are sent [free of charge].|標準件的樣品免費寄送。|in stock;wholesale
 We will replace the broken part [free of charge].|我們會免費更換壞掉的零件。|in stock;wholesale
 Training for two operators is provided [free of charge].|免費提供兩位操作員的訓練。|in stock;wholesale
 Delivery is [free of charge] for orders over NT$10,000.|超過新台幣一萬元的訂單免運費。|in stock;overdue
 Repairs during the warranty period are [free of charge].|保固期間內維修免費。|overdue;in stock
 The supplier sent the extra bolts [free of charge].|供應商免費寄了多的螺栓過來。|in stock;wholesale
+The pump failed after two months, so we repaired it [free of charge].|泵浦兩個月就故障，所以我們免費維修。|out of warranty;beyond repair
+Phone support is [free of charge], but a visit costs NT$3,000.|電話支援免費，但到場服務要 3,000 元。|out of order;beyond repair
+You can use the loaner [free of charge] while we fix your machine.|我們修理您的機器期間，您可以免費使用代用機。|out of stock;beyond repair
 
 @tax ID number|n.|統一編號；稅籍編號|2
 Please put our [tax ID number] on the invoice.|請在發票上打我們的統一編號。|approved vendor list;request for quotation
@@ -1047,13 +1053,16 @@ Under the contract, it is our [obligation] to provide spare parts for ten years.
 Both sides must meet their [obligations] under the agreement.|雙方都必須履行協議中的義務。|rebate;catalog
 Paying on time is a basic [obligation] of the buyer.|準時付款是買方的基本義務。|concession;rebate
 
-@claim#1|n./v.|索賠；求償|3|ship
+@claim#1|n./v.|索賠；求償|3|ship,service
 We made a [claim] against the supplier for the damaged goods.|我們針對受損的貨物向供應商提出索賠。|surcharge;deadline
 The insurance company paid our [claim] within a month.|保險公司一個月內就賠付了我們的申請。|concession;surcharge
 Quality [claims] must be made within 30 days of delivery.|品質索賠必須在交貨後 30 天內提出。|concession;surcharge
 The customer [claimed] NT$500,000 for the two days of downtime.|客戶為兩天的停機要求賠償新台幣 50 萬元。|reconcile;replenish
 We rejected the [claim] because the parts were used incorrectly.|因為零件使用不當，我們拒絕了這項索賠。|concession;surcharge
 Please send photos of the damaged parts to support your [claim].|請寄損壞零件的照片佐證您的索賠。|concession;surcharge
+To make a warranty [claim], send us the serial number and a photo of the fault.|要申請保固理賠，請把序號和故障照片寄給我們。|toolbox;symptom
+We accepted the warranty [claim] and sent a new motor at our own cost.|我們接受了保固求償，並自費寄出一顆新馬達。|nameplate;interval
+The warranty [claim] was refused because the machine had not been maintained.|保固求償被拒絕，因為機器沒有保養。|lifespan;foundation
 
 @dispute|n./v.|爭議；糾紛；對…提出異議|3
 There is a [dispute] about who should pay for the shipping.|關於運費該由誰付有爭議。|concession;rebate
@@ -1173,13 +1182,16 @@ The supplier asked for a deposit to buy the [raw materials].|供應商要求付�
 [Raw material] makes up 60% of the cost of this part.|原料佔這個零件成本的 60%。|lump sum;credit note
 We test every batch of [raw material] before production.|生產前我們會測試每一批原料。|lump sum;credit note
 
-@consumables|n.|耗材|3
+@consumables|n.|耗材|3|service
 Filters, oil and grinding wheels are [consumables] that we buy every month.|濾芯、機油和砂輪是我們每個月都要買的耗材。|remittance;requisition
 The warranty does not cover [consumables] such as seals and belts.|保固不包含油封、皮帶等耗材。|remittance;transaction
 We order [consumables] every month from the same supplier.|我們每個月向同一家供應商訂耗材。|remittance;requisition
 The cost of [consumables] is about NT$5,000 per machine per year.|每台機器每年的耗材費用大約新台幣 5,000 元。|remittance;surcharge
 Please keep enough [consumables] in stock for the night shift.|請備足夜班要用的耗材。|remittance;transaction
 Spare parts and [consumables] are sold separately from the machine.|備品和耗材與機器分開販售。|remittance;requisition
+The technician brought new filters, oil, and other [consumables] for the yearly service.|技術員帶了新濾網、油和其他耗材來做年度保養。|utilities;instructions
+Cleaning cloths and grease are [consumables], so they are charged separately in the service contract.|擦拭布和油脂屬於耗材，在維修合約中另外計費。|procurement;utilities
+We can deliver [consumables] such as belts and lamps every three months.|我們可以每三個月送一次皮帶、燈泡等耗材。|instructions;vendor
 
 @proforma invoice|n.|預開發票；形式發票|3
 Please send a [proforma invoice] so we can arrange payment.|請寄一份預開發票，我們才能安排付款。|credit note;delivery note

@@ -390,7 +390,7 @@ Our goal is zero [defects] at the customer.|我們的目標是客戶端零不良
 The [defect] was caused by a worn cutting tool.|這個不良是刀具磨損造成的。|defective;inspector
 Every [defect] found at final inspection is recorded.|最終檢驗發現的每個不良都要記錄下來。|defective;inspector
 
-@defective|adj.|有缺陷的；不良的|2|adj
+@defective|adj.|有缺陷的；不良的|2|adj,service
 Please return the [defective] parts and we will replace them.|請把不良品退回，我們會換新的給你們。|defect;inspect
 The machine stopped because of a [defective] sensor.|機器因為一顆故障的感測器停了下來。|defect;inspection
 Three of the 50 valves in this shipment were [defective].|這批貨的 50 個閥裡有三個是不良品。|defect;inspection
@@ -399,6 +399,9 @@ The supplier admitted that the material was [defective].|供應商承認材料�
 We found the [defective] bearing by its noise.|我們靠聲音找出那顆壞掉的軸承。|defect;quality
 Always keep [defective] parts away from good parts on the line.|產線上的不良品一定要跟良品分開放。|defect;quality
 Customers will lose trust if we ship [defective] machines.|如果我們出貨不良的機器，客戶會失去信任。|defect;quality
+The customer sent back the [defective] pump, and we gave him a new one.|客戶把有缺陷的泵浦寄回來，我們給了他一台新的。|genuine;dissatisfied
+If the motor is [defective], the warranty covers both the part and the labor.|如果馬達有缺陷，保固會涵蓋零件和工資。|dissatisfied;punctual
+Our technician tested the board and said it was [defective], so we ordered another one.|我們的技術員測試後說板子不良，所以我們另外訂了一塊。|traceable;genuine
 
 @defect rate|n.|不良率|2
 The [defect rate] dropped from 3% to 0.5% after we changed the tool.|換了刀具之後，不良率從 3% 降到 0.5%。|lot number;checklist
@@ -611,13 +614,16 @@ The new paint gives the machine a much better [appearance].|新的烤漆讓機�
 [Appearance] defects such as scratches are found by visual inspection.|像刮傷這類外觀缺陷，是靠目視檢驗找出來的。|traceability;repeatability
 We made a sample board to show the acceptable [appearance] of the paint.|我們做了一塊樣板，展示烤漆可以接受的外觀。|traceability;disposition
 
-@root cause|n.|根本原因；真因|2
+@root cause|n.|根本原因；真因|2|service
 We must find the [root cause], not just fix the symptom.|我們必須找出根本原因，而不只是處理表面症狀。|containment;disposition
 The [root cause] was a loose clamp on the fixture.|根本原因是治具上有一個夾鉗鬆了。|containment;disposition
 Use the 5 Whys to get to the [root cause].|用五個為什麼找出真因。|disposition;lot number
 Until the [root cause] is clear, we will inspect every part.|在真因釐清之前，我們每個零件都會檢查。|containment;waiver
 The supplier's report did not explain the [root cause] of the cracks.|供應商的報告沒有說明裂痕的根本原因。|waiver;caliper
 Changing the operator did not help, because the [root cause] was the machine.|換操作員沒有用，因為根本原因出在機器。|containment;disposition
+The service engineer replaced the fuse, but he did not find the [root cause].|維修工程師換了保險絲，但沒有找到根本原因。|proof of purchase;histogram
+If we don't remove the [root cause], the same breakdown will happen again.|如果不消除根本原因，同樣的故障還會再發生。|spare parts;nameplate
+The customer wants a report on the [root cause] of the failure by Friday.|客戶要我們星期五前提出故障根本原因的報告。|serial number;warranty period
 
 @corrective action|n.|矯正措施|2
 The supplier must send a [corrective action] report within two weeks.|供應商必須在兩週內提出矯正措施報告。|disposition;waiver
@@ -1064,13 +1070,16 @@ The [PPAP] was rejected because the Cpk was too low.|因為 Cpk 太低，PPAP �
 Any change in material requires a new [PPAP].|材料只要有任何變更，就需要重新提交 PPAP。|PDCA;AQL
 The letters [PPAP] stand for Production Part Approval Process.|PPAP 這幾個字母代表生產件核准程序（Production Part Approval Process）。|PDCA;AQL
 
-@complaint|n.|客訴；抱怨|2
+@complaint|n.|客訴；抱怨|2|service
 We received a [complaint] about oil leaks from a customer in Germany.|我們收到一位德國客戶關於漏油的客訴。|requirement;specification
 Every customer [complaint] must be answered within 24 hours.|每一件客訴都必須在 24 小時內回覆。|specification;outlier
 The number of [complaints] dropped by half this year.|今年的客訴件數減少了一半。|specification;outlier
 The customer's [complaint] was about the noise of the pump.|客戶抱怨的是泵浦的噪音。|specification;outlier
 We handled the [complaint] by sending a technician the next day.|我們隔天就派技術人員去處理這件客訴。|specification;outlier
 Most [complaints] are about paint damage during shipping.|大部分客訴都跟運送時烤漆受損有關。|specification;outlier
+We called the customer the same day to talk about his [complaint].|我們當天就打電話給客戶，討論他的客訴。|nameplate;calibration
+The [complaint] was closed after our engineer replaced the noisy pump.|我們工程師更換了吵雜的泵浦後，這件客訴就結案了。|warranty;accuracy
+A quick answer to a [complaint] can turn an angry customer into a loyal one.|快速回覆客訴，可以把生氣的客戶變成忠實客戶。|toolbox;lifespan
 
 @test|n./v.|測試；試驗|1|it
 Every machine runs a two-hour [test] before shipment.|每台機器出貨前都要做兩小時的測試。|outlier;finding

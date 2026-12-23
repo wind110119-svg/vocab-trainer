@@ -1106,13 +1106,16 @@ Please add a short [description] of the change to the revision table.|請在改�
 Search by [description] if you do not know the part number.|不知道料號的話，就用品名搜尋。|quantity;drafter
 The job [description] for this position includes checking drawings.|這個職位的工作說明包括檢圖。|quantity;drafter
 
-@obsolete|adj.|作廢的；停產的；過時的|2|adj
+@obsolete|adj.|作廢的；停產的；過時的|2|adj,service
 Mark the old drawing "[obsolete]" so nobody uses it.|在舊圖面上標示「作廢」，以免有人拿來用。|metric;tangent
 This part is [obsolete]; use the new part number instead.|這個零件已經停用了，改用新料號。|metric;tangent
 The supplier no longer makes this sensor, so it is [obsolete].|供應商已經不生產這個感測器，所以它停產了。|metric;tangent
 [Obsolete] drawings are moved to a separate folder.|作廢的圖面移到另一個資料夾。|tangent;concentric
 The old controller is [obsolete], and spare parts are hard to find.|舊控制器已經過時了，備品很難找。|metric;tangent
 When the ECN is released, the previous revision becomes [obsolete].|ECN 發行後，前一個版次就作廢了。|metric;tangent
+The control board is [obsolete], so we repaired the old one instead of buying a new one.|控制板已經停產，所以我們修理舊的，而不是買新的。|genuine;responsive
+We warned the customer that parts for this model will soon be [obsolete].|我們提醒客戶，這個機型的零件很快就要停產了。|punctual;dissatisfied
+Because the inverter is [obsolete], the technician replaced it with a newer model.|因為變頻器已經停產，技術員換了一台較新的型號。|brand-new;satisfied
 
 @supersede|v.|取代（舊版）|3
 Revision D [supersedes] revision C, so please destroy the old prints.|D 版取代 C 版，所以請把舊的列印圖銷毀。|deburr;knurl

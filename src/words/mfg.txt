@@ -134,7 +134,7 @@ We need more [skilled] workers before we can add another shift.|我們需要更�
 Even a [skilled] technician needs two days to adjust this machine.|即使是熟練的技術員，也要兩天才能調好這台機器。|axial;radial
 The job pays well because it requires [skilled] hands.|這份工作需要熟練的技術，所以待遇不錯。|loose;axial
 
-@technician|n.|技術員|2|it
+@technician|n.|技術員|2|it,service
 The service [technician] will arrive at the customer's site on Monday.|維修技術員週一會到客戶現場。|flange;gasket
 Only a trained [technician] may adjust the safety valve.|只有受過訓練的技術員可以調整安全閥。|flange;bracket
 Our [technicians] set up the new machine in two days.|我們的技術員兩天就把新機器架設好了。|flange;gasket
@@ -143,6 +143,9 @@ She started as an operator and is now a senior [technician].|她從作業員做�
 The [technician] replaced the worn belt and tested the machine.|技術員換掉磨損的皮帶，並測試了機器。|bracket;flange
 The IT [technician] replaced my hard drive and saved all my files.|IT 技術人員幫我換了硬碟，檔案也都保住了。|firewall;keyboard
 Ask a [technician] to check the network cable in the meeting room.|請技術人員檢查會議室的網路線。|browser;password
+The [technician] arrived with his toolbox and fixed the leak in an hour.|技術員帶著工具箱到場，一小時就修好漏油。|nameplate;workpiece
+We will send a [technician] to your plant to replace the faulty valve.|我們會派一位技術員到貴廠更換故障的閥。|nameplate;warranty
+Please sign the service report before the [technician] leaves.|技術員離開前，請在維修報告上簽名。|symptom;foundation
 
 @foreman|n.|領班|3
 The [foreman] assigns jobs to each worker in the morning.|領班每天早上分派工作給每位作業員。|bracket;flywheel
@@ -215,6 +218,9 @@ Most of our [downtime] comes from waiting for material.|我們大部分的停機
 Unplanned [downtime] was reduced by 40% this year.|今年非計畫停機時間減少了 40%。|backlash;clearance
 Keep spare seals in stock to shorten [downtime].|庫存要備有油封，以縮短停機時間。|inertia;backlash
 Please record the reason for every [downtime] longer than ten minutes.|超過十分鐘的停機都要記錄原因。|clearance;inertia
+Our engineer brought the part by train to keep the customer's [downtime] short.|我們工程師搭火車把零件送過去，讓客戶的停機時間縮短。|warranty;throughput
+The customer asked us to pay for two days of [downtime] after the pump failed.|泵浦故障後，客戶要求我們賠償兩天的停機損失。|satisfaction;lifespan
+Remote diagnosis reduces [downtime], because we can find the fault without traveling.|遠端診斷可以減少停機時間，因為我們不用出差就能找出故障。|uptime;utilization
 
 @idle|adj./v.|閒置的；空轉|2|confuse,adj
 The lathe was [idle] for three days because there was no material.|因為沒料，車床閒置了三天。|rigid;axial
@@ -495,6 +501,9 @@ We send an English [manual] with every machine we export.|每台外銷機器我�
 The wiring diagram is in chapter 6 of the [manual].|配線圖在手冊第 6 章。|bottleneck;rivet
 The customer lost the [manual], so we emailed a PDF copy.|客戶把說明書弄丟了，所以我們用 email 寄了一份 PDF。|kanban;bottleneck
 Please update the [manual] after we change the control panel.|操作面板改了之後，請更新手冊。|foreman;furnace
+The technician looked up the fault code in the service [manual].|技術員在維修手冊裡查故障代碼。|warranty;pallet
+Send the customer page 32 of the [manual], which shows how to change the seals.|把手冊第 32 頁寄給客戶，上面有更換油封的方法。|lifespan;technician
+The [manual] says the filter must be replaced every 1,000 hours.|手冊上寫濾網每 1,000 小時必須更換。|workbench;symptom
 
 @manual#2|adj.|手動的；人工的|1|adj
 Switch the machine to [manual] mode before you adjust the tool.|調整刀具之前，先把機器切到手動模式。|skilled;rigid
@@ -1133,6 +1142,9 @@ Good [preventive maintenance] reduces sudden breakdowns and expensive repairs.|�
 Changing the filter on time is part of [preventive maintenance].|按時更換濾芯是預防保養的一部分。|material handling;work order
 We offer a [preventive maintenance] contract to our customers.|我們提供客戶預防保養合約。|material handling;due date
 The [preventive maintenance] checklist for this press has 25 items.|這台壓床的預防保養查檢表有 25 個項目。|material handling;work order
+Our service contract includes [preventive maintenance] every six months.|我們的維修合約包含每六個月一次的預防保養。|user error;mass production
+During [preventive maintenance], the technician found a seal that was about to fail.|做預防保養時，技術員發現一個快要壞掉的油封。|proof of purchase;mass production
+Without [preventive maintenance], small problems grow into expensive repairs.|沒有預防保養，小問題會變成昂貴的維修。|wear and tear;user error
 
 @breakdown|n.|故障；停機|2|service
 A [breakdown] of the main pump stopped the line for a day.|主泵浦故障，讓產線停了一天。|subassembly;workbench
@@ -1141,6 +1153,9 @@ The machine had three [breakdowns] last month, all caused by overheating.|這台
 Record the cause and repair time of every [breakdown].|每次故障的原因和修理時間都要記錄。|subassembly;workbench
 Most [breakdowns] can be avoided by regular maintenance.|大部分的故障都可以靠定期保養避免。|subassembly;workbench
 After the [breakdown], the customer asked for a faster service response.|故障之後，客戶要求更快的服務回應。|subassembly;workbench
+A customer called at midnight to report a [breakdown] of the main press.|一位客戶半夜打來，通報主壓床故障。|warranty;toolbox
+We promise to send an engineer within 24 hours of a [breakdown].|我們承諾故障後 24 小時內派工程師到場。|lifespan;toolbox
+The same [breakdown] happened twice, so we changed the design of the valve.|同樣的故障發生了兩次，所以我們修改了閥的設計。|workbench;handover
 
 @clean room|n.|無塵室|3
 Workers must wear special clothes in the [clean room].|作業員在無塵室裡必須穿特殊的衣服。|torque wrench;work order

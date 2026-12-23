@@ -250,7 +250,7 @@ The pump [housing] gets hot after a long run.|泵浦殼體長時間運轉後會�
 Seal the [housing] so that dust cannot get in.|把殼體密封好，讓灰塵進不去。|gear;shaft
 The sensor has a stainless steel [housing] for wet areas.|這個感測器有不鏽鋼外殼，適合潮濕環境。|spring;shaft
 
-@cover|n./v.|蓋；護蓋；覆蓋|1
+@cover#1|n./v.|蓋；護蓋；覆蓋|1
 Remove the top [cover] to reach the belt.|拆下上蓋才碰得到皮帶。|spring;shaft
 Keep the [cover] closed while the machine is running.|機器運轉時要把護蓋關好。|hub;shaft
 [Cover] the parts with plastic film to keep out dust.|用塑膠膜蓋住零件，防止灰塵。|lubricate;mount
@@ -754,7 +754,7 @@ Seal [friction] makes the cylinder jump when it starts to move slowly.|油封的
 Oil gets hot because of the [friction] between the oil and the wall of a long pipe.|油和長管管壁之間的摩擦會讓油溫升高。|diameter;clearance
 Low-[friction] seals let the air cylinder start at only 0.2 bar.|低摩擦的油封讓氣缸只要 0.2 bar 就能起動。|thread;diameter
 
-@wear#1|n./v.|磨耗；磨損|2|hyd
+@wear#1|n./v.|磨耗；磨損|2|hyd,service
 Check the guide rails for [wear] every six months.|每半年檢查一次導軌的磨耗。|inertia;efficiency
 Dirt in the oil speeds up [wear] of the gears.|油中的髒污會加速齒輪磨耗。|hardness;efficiency
 The brake pads [wear] faster when the load is heavy.|負載重時，煞車來令片磨損得較快。|rotate;lubricate
@@ -766,6 +766,9 @@ The cheap bronze bushing will [wear] instead of the expensive shaft.|會磨損�
 Dirty oil causes [wear] on the pump gears and the valve spools.|髒油會造成泵浦齒輪和閥芯磨損。|capacity;stroke
 Metal powder in the filter is a sign of [wear] inside the pump.|濾網裡有金屬粉末，是泵浦內部磨損的徵兆。|suction;capacity
 A side load on the rod makes the seal [wear] on one side.|活塞桿承受側向負載時，油封會單邊磨損。|drain;rotate
+During the service visit, we measured the [wear] on the guide rails.|到場保養時，我們測量了滑軌的磨耗。|foundation;downtime
+The technician showed the customer photos of the [wear] on the old gear.|技術員把舊齒輪磨損的照片給客戶看。|warranty;downtime
+These seals [wear] quickly at high speed, so keep some spares in stock.|這些油封在高速下磨損很快，所以要備一些庫存。|reassure;recalibrate
 
 @wear#2|v.|穿戴；穿著|1|safety
 [Wear] safety glasses when you use the grinder.|使用砂輪機時要戴安全眼鏡。|mount;tighten
@@ -1018,13 +1021,16 @@ Where should we [mount] the control panel on this machine?|這台機器的操作
 The inspection camera is [mounted] 500 mm above the conveyor.|檢測攝影機裝在輸送帶上方 500 mm 處。|lubricate;loosen
 Use four M6 bolts to [mount] the bracket.|用四支 M6 螺栓安裝支架。|lubricate;rotate
 
-@disassemble|v.|拆解；拆卸|2
+@disassemble|v.|拆解；拆卸|2|service
 [Disassemble] the gearbox and check the gears inside.|拆開齒輪箱，檢查裡面的齒輪。|align;rotate
 The machine was [disassembled] for shipping and put together on site.|機器為了運送而拆解，到現場再組裝起來。|align;lubricate
 Mark each part before you [disassemble] the unit.|拆解這個組件前，先在每個零件上做記號。|seize;align
 This design is easy to [disassemble] for cleaning.|這個設計很容易拆開清洗。|lubricate;slip
 Do not [disassemble] the motor yourself; send it back to the supplier.|馬達不要自己拆，把它寄回供應商。|lubricate;align
 It took two hours to [disassemble] the old press.|拆掉舊壓床花了兩個小時。|lubricate;align
+The technician [disassembled] the valve and found a metal chip inside.|技術員把閥拆開，發現裡面有一片金屬屑。|deteriorate;reassure
+If the customer [disassembles] the pump, the warranty becomes void.|如果客戶自行拆解泵浦，保固就會失效。|complain;expire
+You need a special tool to [disassemble] this coupling without damaging it.|要用專用工具才能拆開這個聯軸器而不弄壞它。|complain;stall
 
 @press fit|n.|壓入配合；緊配|3
 The bearing is installed on the shaft with a [press fit].|軸承以壓入配合裝在軸上。|backlash;resonance
@@ -1273,13 +1279,16 @@ Add a bend to the [sheet metal] to make it stiffer.|在鈑金上加一道折邊�
 The edges of the [sheet metal] are sharp, so wear gloves.|鈑金邊緣很利，要戴手套。|cast iron;hardness
 For large covers, [sheet metal] is cheaper than machined parts.|大型護蓋用鈑金做，比機械加工件便宜。|friction;hardness
 
-@service life|n.|使用壽命|2
+@service life|n.|使用壽命|2|service
 The [service life] of this bearing is about 20,000 hours.|這顆軸承的使用壽命約 20,000 小時。|capacity;efficiency
 Good lubrication extends the [service life] of the gears.|良好的潤滑能延長齒輪的使用壽命。|capacity;efficiency
 The [service life] of the belt is shorter in hot conditions.|在高溫環境下，皮帶的使用壽命比較短。|capacity;inertia
 The customer asked for a [service life] of at least ten years.|客戶要求使用壽命至少十年。|hardness;inertia
 Overloading the motor will shorten its [service life].|讓馬達過載會縮短它的使用壽命。|backlash;capacity
 At the end of its [service life], the part must be replaced.|使用壽命到了，零件就必須更換。|capacity;inertia
+We told the customer that dirty oil shortens the [service life] of the pump.|我們告訴客戶，髒油會縮短泵浦的使用壽命。|serial number;safety factor
+The belt broke after only half of its normal [service life].|皮帶只用到正常壽命的一半就斷了。|handover;safety factor
+Regular checks by our technicians can double the [service life] of the machine.|由我們的技術員定期檢查，可以讓機器的使用壽命加倍。|foundation;serial number
 
 @conveyor|n.|輸送機；輸送帶|2|mfg
 The [conveyor] carries the parts from the press to the packing area.|輸送機把零件從壓床送到包裝區。|flywheel;caster
@@ -1400,6 +1409,9 @@ The [maintenance] schedule is in chapter 5 of the manual.|保養計畫在手冊�
 Design the machine so that daily [maintenance] is easy.|設計機器時要讓日常保養容易進行。|machining;heat treatment
 The [maintenance] team changes the oil every six months.|保養團隊每半年換一次油。|backlash;machining
 Preventive [maintenance] costs less than repairs after a breakdown.|預防保養的成本比故障後再修理低。|machining;heat treatment
+The customer pays NT$60,000 a year for the [maintenance] of three machines.|客戶每年付六萬元，請我們保養三台機器。|malfunction;misalignment
+Our technician showed the operators how to do simple [maintenance] by themselves.|我們的技術員教作業員怎麼自己做簡單的保養。|warranty;vibration
+Poor [maintenance] was the reason for the failure, so the warranty does not apply.|故障原因是保養不良，所以保固不適用。|inertia;satisfaction
 
 @install|v.|安裝|1|service,it
 The technician will [install] the machine next Monday.|技術人員下週一會來安裝機器。|lubricate;loosen
@@ -1411,3 +1423,6 @@ It took two days to [install] and test the line.|安裝並測試這條產線花�
 [Install] the update tonight so nobody has to stop working.|今晚安裝更新，大家就不用停下工作。|scroll;undo
 You need permission from the IT department to [install] new software.|安裝新軟體需要 IT 部門的許可。|type;scroll
 I [installed] the app on my phone, but it asks for a license key.|我在手機上裝了這個 app，但它要求輸入授權碼。|type;scroll
+Our service engineer will [install] the new pump at your plant for free.|我們的服務工程師會到貴廠免費安裝新泵浦。|reassure;deteriorate
+If you [install] the seal backwards, the cylinder will leak.|如果油封裝反了，油壓缸就會漏油。|compensate;escalate
+The new part was [installed] yesterday, and the noise is gone.|新零件昨天裝上去了，噪音也沒了。|complain;expire
