@@ -12,7 +12,7 @@ It costs more to [ship] one large crate than ten small boxes.|寄一個大木箱
 @shipment|n.|（一批）貨；出貨|1
 The [shipment] left our factory this morning and will arrive next Tuesday.|這批貨今天早上離開我們工廠，下星期二會到。|permit;signature
 We received the [shipment], but two boxes were missing.|我們收到貨了，但是少了兩箱。|route;deadline
-Please send us photos of the [shipment] before the container is closed.|貨櫃關門之前，請把這批貨的照片傳給我們。|lead time;tariff
+Please send us photos of the [shipment] before the container is closed.|貨櫃關門之前，請把這批貨的照片傳給我們。|address;tariff
 This [shipment] includes three machines and one box of spare parts.|這批貨包含三台機器和一箱備品。|address;route
 The customer wants to inspect the machine before [shipment].|客戶想在出貨前檢驗機器。|address;quantity
 The first [shipment] of 500 valves will go out on March 10.|第一批 500 顆閥會在 3 月 10 日出貨。|signature;lead time
@@ -50,11 +50,11 @@ Your order should [arrive] within five working days.|您的訂單應該會在五
 When the goods [arrive], our staff will check the quantity first.|貨物到的時候，我們的人員會先核對數量。|receive;pack
 
 @tracking number|n.|追蹤號碼；物流單號|1
-Here is the [tracking number], so you can check where the package is.|這是追蹤號碼，你可以查包裹目前在哪裡。|gross weight;lead time
+Here is the [tracking number], so you can check where the package is.|這是追蹤號碼，你可以查包裹目前在哪裡。|gross weight;signature
 Enter the [tracking number] on the carrier's website to see the latest status.|在貨運公司的網站輸入追蹤號碼，就能看到最新狀態。|gross weight;delivery note
 The [tracking number] shows that the box is still in Hong Kong.|用追蹤號碼查到，箱子還在香港。|net weight;letter of credit
 I can't follow the package because nobody gave me a [tracking number].|我沒辦法追蹤包裹，因為沒有人給我物流單號。|commercial invoice;certificate of origin
-Every parcel has its own [tracking number], usually printed under the barcode.|每件包裹都有自己的追蹤號碼，通常印在條碼下方。|lead time;storage
+Every parcel has its own [tracking number], usually printed under the barcode.|每件包裹都有自己的追蹤號碼，通常印在條碼下方。|address;storage
 The courier found the lost box in an hour by using the [tracking number].|快遞公司用追蹤號碼，一小時內就找到了遺失的箱子。|surcharge;lead time
 
 @truck|n.|卡車；貨車|1
@@ -172,7 +172,7 @@ Some ships now [sail] around Africa because the short route is not safe.|有些�
 @air freight|n.|空運；空運費|2
 We used [air freight] because the customer needed the parts in three days.|因為客戶三天內就要零件，所以我們用空運。|sea freight;storage
 [Air freight] costs much more than sea freight, but it is faster.|空運比海運貴很多，但比較快。|storage;insurance
-The 5-ton mold is too heavy to send by [air freight].|這套 5 噸重的模具太重，沒辦法空運。|lead time;storage
+The 5-ton mold is too heavy to send by [air freight].|這套 5 噸重的模具太重，沒辦法空運。|signature;storage
 The goods went by [air freight] and landed in Frankfurt the next morning.|貨物走空運，隔天早上就到法蘭克福了。|sea freight;storage
 For small urgent orders, [air freight] is better than a slow ship.|小量的急單，用空運比搭慢船好。|sea freight;storage
 The plane was full, so our [air freight] had to wait for the next flight.|飛機滿載，所以我們的空運貨得等下一班。|sea freight;warehouse
@@ -338,7 +338,7 @@ Please make sure that the [container] is clean and dry before loading.|裝貨前
 There was a hole in the [container], and rain got in.|貨櫃上有個洞，雨水跑進去了。|route;weight
 We need a special [container] with an open top for this tall machine.|這台機器很高，我們需要特殊的開頂櫃。|label;tariff
 Keep the cleaning oil in a closed metal [container].|清洗油要放在密閉的金屬容器裡。|route;border
-The empty [container] must go back to the port by Friday.|空櫃必須在星期五前還到港口。|signature;lead time
+The empty [container] must go back to the port by Friday.|空櫃必須在星期五前還到港口。|signature;label
 
 @package|n.|包裹|1
 A [package] came for you this morning; it's on your desk.|今天早上有你的包裹，放在你桌上。|warehouse;truck
@@ -346,7 +346,7 @@ The [package] was too big for the mailbox, so I went to the post office.|包裹�
 Open the [package] carefully, because there is glass inside.|小心打開包裹，裡面有玻璃。|deadline;route
 The [package] weighs 3 kg, so air shipping is not expensive.|包裹重 3 公斤，所以空運不貴。|address;warehouse
 Someone sent us a [package] without a return address.|有人寄了一個沒寫寄件人地址的包裹給我們。|warehouse;weight
-Is my [package] still at the post office, or has the courier picked it up?|我的包裹還在郵局，還是快遞已經取走了？|border;lead time
+Is my [package] still at the post office, or has the courier picked it up?|我的包裹還在郵局，還是快遞已經取走了？|border;route
 
 @tape|n./v.|膠帶；用膠帶黏貼|1
 Use strong [tape] to close the top and bottom of the box.|用強力膠帶把箱子的上下都封好。|moisture;weight
@@ -390,7 +390,7 @@ The [carton] is marked "Fragile," so please put it on top.|這個紙箱上標示
 
 @packaging|n.|包裝（材料、方式）|2
 Better [packaging] would protect the surface from scratches.|包裝做好一點，就能避免表面刮傷。|address;weight
-Please keep the original [packaging] in case you need to return the product.|請保留原包裝，以免之後需要退貨。|destination;lead time
+Please keep the original [packaging] in case you need to return the product.|請保留原包裝，以免之後需要退貨。|destination;ETA
 The [packaging] is made from recycled paper, so it can be recycled again.|這個包裝是用再生紙做的，所以還能再回收。|tariff;weight
 We changed the [packaging] because too many parts were breaking on the way.|我們改了包裝，因為太多零件在途中損壞。|signature;border
 Remove all the [packaging] before you turn on the machine.|開機前，請先拆掉所有包裝材料。|address;weight
@@ -400,7 +400,7 @@ Remove all the [packaging] before you turn on the machine.|開機前，請先拆
 The [packing list] shows what is inside each box.|裝箱單會列出每箱裡面有什麼。|tracking number;letter of credit
 Please check the parts against the [packing list] when you open the crate.|開箱時，請對照裝箱單核對零件。|tracking number;exchange rate
 The [packing list] says ten bearings, but I found only nine.|裝箱單上寫十顆軸承，但我只找到九顆。|air freight;bubble wrap
-Put one copy of the [packing list] inside the crate and one outside.|一份裝箱單放木箱裡，一份貼在外面。|forklift;lead time
+Put one copy of the [packing list] inside the crate and one outside.|一份裝箱單放木箱裡，一份貼在外面。|forklift;typhoon
 Customs asked for the invoice and the [packing list].|海關要求提供發票和裝箱單。|bubble wrap;forklift
 The weight and size of each box are written on the [packing list].|每箱的重量和尺寸都寫在裝箱單上。|tracking number;exchange rate
 You forgot to include the spare seals on the [packing list].|你的裝箱單上漏列了備用油封。|tracking number;bubble wrap
@@ -481,17 +481,17 @@ The truck's limit is five tons, and the [gross weight] of the load is only four.
 The [net weight] is the weight of the product without the packaging.|淨重就是產品不含包裝的重量。|gross weight;air freight
 The bag says [net weight] 25 kg, so that number does not include the bag.|袋子上寫淨重 25 公斤，所以這個數字不含袋子。|gross weight;lead time
 To get the [net weight], subtract the weight of the box from the gross weight.|毛重減掉箱子的重量，就是淨重。|lead time;packing list
-The gross weight is 500 kg, and the [net weight] is 460 kg without the crate.|毛重 500 公斤，不含木箱的淨重是 460 公斤。|lead time;HS code
+The gross weight is 500 kg, and the [net weight] is 460 kg without the crate.|毛重 500 公斤，不含木箱的淨重是 460 公斤。|border;HS code
 Duty on this material is based on its [net weight], not counting the packing.|這種材料的關稅是依淨重計算，不算包裝。|gross weight;lead time
 Don't count the pallet when you fill in the [net weight].|填淨重時，不要把棧板算進去。|gross weight;tracking number
 
 @cubic meter|n.|立方公尺（CBM）|2
-The crate takes up about six [cubic meters] in the container.|這個木箱在貨櫃裡大約占六立方公尺。|net weight;lead time
+The crate takes up about six [cubic meters] in the container.|這個木箱在貨櫃裡大約占六立方公尺。|net weight;route
 Sea freight for small shipments is charged per [cubic meter].|小批貨的海運費是按立方公尺計算。|lead time;packing list
 A 20-foot container holds around 28 [cubic meters] of cargo.|一個 20 呎貨櫃大約可以裝 28 立方公尺的貨。|lead time;tracking number
 One [cubic meter] is 1 m long, 1 m wide, and 1 m high.|一立方公尺就是長、寬、高各 1 公尺。|net weight;packing list
 The shipment is 3.5 [cubic meters] in volume and weighs 900 kg.|這批貨體積 3.5 立方公尺，重 900 公斤。|net weight;HS code
-How many [cubic meters] will the five boxes take up in total?|這五箱總共會占幾立方公尺？|lead time;HS code
+How many [cubic meters] will the five boxes take up in total?|這五箱總共會占幾立方公尺？|ETA;HS code
 
 @oversized|adj.|超大的；超過尺寸的|2
 The press is [oversized], so it needs a special truck and a permit.|這台壓床尺寸超大，所以需要特殊卡車和許可證。|prepaid;overdue
@@ -514,7 +514,7 @@ The dryer takes the [moisture] out of the air before it reaches the cylinders.|�
 
 @shipping mark|n.|嘜頭（外箱標記）|3
 The [shipping mark] on each carton shows the buyer's name and the box number.|每個紙箱上的嘜頭會標示買方名稱和箱號。|lead time;air freight
-Please print the [shipping mark] on two sides of the box.|請把嘜頭印在箱子的兩側。|sea freight;lead time
+Please print the [shipping mark] on two sides of the box.|請把嘜頭印在箱子的兩側。|sea freight;storage
 The customer sent us the [shipping mark] to put on the crates.|客戶把要印在木箱上的嘜頭傳給我們了。|lead time;warehouse
 Without a [shipping mark], workers can't tell which boxes are ours.|沒有嘜頭，工人就分不出哪些箱子是我們的。|lead time;forklift
 The [shipping mark] was washed off by rain, so nobody knew where the box was going.|嘜頭被雨水沖掉了，所以沒人知道這箱要送去哪裡。|sea freight;depot
@@ -580,7 +580,7 @@ We changed from [LCL] to FCL because we now fill a whole container every month.|
 Lithium batteries are [dangerous goods], so the airline has special rules for them.|鋰電池屬於危險品，所以航空公司有特別規定。|net weight;partial shipment
 You must declare [dangerous goods] before you ship them by air.|空運危險品之前必須先申報。|storage;lead time
 The paint is flammable, so it must be shipped as [dangerous goods].|這種油漆易燃，所以必須以危險品方式出貨。|net weight;raw material
-The driver needs a special license to carry [dangerous goods].|司機需要特殊執照才能載運危險品。|tracking number;lead time
+The driver needs a special license to carry [dangerous goods].|司機需要特殊執照才能載運危險品。|tracking number;address
 This airline doesn't accept [dangerous goods] such as gas bottles.|這家航空公司不收氣瓶之類的危險品。|packing list;air waybill
 Put the red flammable label on all [dangerous goods] that can catch fire.|所有會著火的危險品都要貼上紅色易燃標籤。|packing list;customs clearance
 
@@ -631,7 +631,7 @@ Our broker handles the [customs clearance] of all imported parts.|所有進口�
 The goods have arrived, but they are still waiting for [customs clearance].|貨已經到了，但還在等通關。|lead time;sea freight
 A mistake on the invoice delayed [customs clearance] for a week.|發票上的一個錯誤讓通關晚了一週。|gross weight;lead time
 After [customs clearance], the truck can take the container to our factory.|通關完成後，卡車就可以把貨櫃載到我們工廠。|net weight;tracking number
-Which documents do you need for [customs clearance] in Brazil?|在巴西通關需要哪些文件？|bubble wrap;lead time
+Which documents do you need for [customs clearance] in Brazil?|在巴西通關需要哪些文件？|bubble wrap;typhoon
 
 @declaration|n.|申報（單）；聲明（書）|3
 The export [declaration] must be sent to customs before the ship leaves.|出口報單必須在開船前送交海關。|vessel;moisture
@@ -658,7 +658,7 @@ The [customs broker] called and said that one document was missing.|報關行打
 A good [customs broker] can get your goods through customs faster.|好的報關行能讓你的貨更快通關。|sea freight;shipping mark
 
 @HS code|n.|稅則號列（國際商品分類碼）|3
-The [HS code] tells customs what kind of product it is.|稅則號列讓海關知道這是哪一類產品。|ETA;lead time
+The [HS code] tells customs what kind of product it is.|稅則號列讓海關知道這是哪一類產品。|ETA;carton
 Please check the [HS code], because it decides the duty rate.|請確認稅則號列，因為關稅稅率由它決定。|ETA;tracking number
 Hydraulic cylinders and electric motors have different [HS codes].|油壓缸和電動馬達的稅則號列不同。|customs broker;ETA
 We used the wrong [HS code] and paid too much duty.|我們用錯稅則號列，多付了關稅。|ETA;tracking number
@@ -742,7 +742,7 @@ The [certificate of origin] proves that the machine was made in Taiwan.|產地�
 With a [certificate of origin], the buyer can pay a lower duty.|有產地證明，買方就可以付較低的關稅。|shipping mark;tracking number
 We applied for the [certificate of origin] at the chamber of commerce.|我們向商會申請了產地證明。|tracking number;sea freight
 Customs checks the [certificate of origin] to see which country made the parts.|海關會查看產地證明，確認零件是哪個國家製造的。|packing list;air waybill
-The [certificate of origin] says "Made in Japan," but the label says "China."|產地證明上寫「日本製」，標籤上卻寫「中國」。|net weight;lead time
+The [certificate of origin] says "Made in Japan," but the label says "China."|產地證明上寫「日本製」，標籤上卻寫「中國」。|net weight;route
 It takes one day to get a [certificate of origin] from the trade office.|向貿易主管機關申請產地證明要一天。|gross weight;customs broker
 
 @notify party|n.|（到貨）受通知人|3
@@ -772,7 +772,7 @@ All charges were [prepaid] by the seller before the goods left.|貨物出發前�
 @proof of delivery|n.|送達證明；簽收證明|3
 The driver needs your signature as [proof of delivery].|司機需要您的簽名，作為送達證明。|customs clearance;lead time
 The customer said the box never came, so we asked the courier for [proof of delivery].|客戶說沒收到箱子，所以我們向快遞索取簽收證明。|lead time;air freight
-The photo of the box at your door is the [proof of delivery].|箱子放在您門口的照片，就是送達證明。|net weight;lead time
+The photo of the box at your door is the [proof of delivery].|箱子放在您門口的照片，就是送達證明。|net weight;tariff
 We can't send the invoice until we have [proof of delivery] from the carrier.|拿到貨運公司的簽收證明之前，我們不能寄請款單。|sea freight;congestion
 The [proof of delivery] shows that Mr. Lin signed for the goods on May 6.|簽收證明顯示，林先生在 5 月 6 日簽收了貨物。|shipping mark;HS code
 Please keep the [proof of delivery] in case the customer says nothing arrived.|請保留簽收證明，以防客戶說沒收到貨。|sea freight;lead time
@@ -783,4 +783,4 @@ After you get the [arrival notice], please arrange a truck to collect the contai
 The [arrival notice] tells you when the goods will reach the port.|到貨通知會告訴你貨物什麼時候到港。|shipping mark;net weight
 We never received the [arrival notice], so nobody knew that the container was here.|我們一直沒收到到貨通知，所以沒人知道貨櫃已經到了。|sea freight;net weight
 The local charges that you must pay are also listed on the [arrival notice].|你要付的當地費用也會列在到貨通知上。|shipping mark;lead time
-Please forward the [arrival notice] to our broker so he can start customs clearance.|請把到貨通知轉給我們的報關行，他才能開始辦理通關。|lead time;storage
+Please forward the [arrival notice] to our broker so he can start customs clearance.|請把到貨通知轉給我們的報關行，他才能開始辦理通關。|vessel;storage
