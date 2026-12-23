@@ -490,11 +490,11 @@ For small batches, a [semi-automatic] process is often the best choice.|小批�
 
 @manual#1|n.|手冊；說明書|1|service
 Read the operating [manual] before you use the machine.|使用機器前請先閱讀操作手冊。|bottleneck;foreman
-The maintenance [manual] lists the oil type for each part of the machine.|保養手冊列出機器各部位使用的油品。|bottleneck;kanban
+The maintenance [manual] lists the oil type for each part of the machine.|保養手冊列出機器各部位使用的油品。|bottleneck;coolant
 We send an English [manual] with every machine we export.|每台外銷機器我們都附上英文手冊。|bottleneck;foreman
-The wiring diagram is in chapter 6 of the [manual].|配線圖在手冊第 6 章。|bottleneck;kanban
+The wiring diagram is in chapter 6 of the [manual].|配線圖在手冊第 6 章。|bottleneck;rivet
 The customer lost the [manual], so we emailed a PDF copy.|客戶把說明書弄丟了，所以我們用 email 寄了一份 PDF。|kanban;bottleneck
-Please update the [manual] after we change the control panel.|操作面板改了之後，請更新手冊。|foreman;bottleneck
+Please update the [manual] after we change the control panel.|操作面板改了之後，請更新手冊。|foreman;furnace
 
 @manual#2|adj.|手動的；人工的|1|adj
 Switch the machine to [manual] mode before you adjust the tool.|調整刀具之前，先把機器切到手動模式。|skilled;rigid
@@ -505,28 +505,28 @@ We use a [manual] valve to drain the tank.|我們用一個手動閥來排放油�
 In [manual] mode, the robot moves only while you hold the button.|在手動模式下，機器人只有在你按住按鈕時才會動。|rigid;skilled
 
 @feeder|n.|送料機；供料器|3
-The bowl [feeder] sends screws to the robot one at a time.|振動送料機一次送一顆螺絲給機器人。|foreman;kanban
+The bowl [feeder] sends screws to the robot one at a time.|振動送料機一次送一顆螺絲給機器人。|foreman;furnace
 A bar [feeder] lets the lathe run without an operator at night.|有了棒材送料機，車床晚上可以無人運轉。|foreman;bottleneck
-The coil [feeder] pushes the steel strip into the press.|捲料送料機把鋼帶推進沖床。|foreman;kanban
-Clean the [feeder] if the parts start to jam.|如果零件開始卡料，就清潔送料機。|kanban;foreman
+The coil [feeder] pushes the steel strip into the press.|捲料送料機把鋼帶推進沖床。|foreman;rivet
+Clean the [feeder] if the parts start to jam.|如果零件開始卡料，就清潔送料機。|overtime;foreman
 We adjusted the [feeder] speed to match the new cycle time.|我們調整送料機的速度，配合新的週期時間。|bottleneck;foreman
 The [feeder] stopped because it ran out of parts.|送料機因為沒料而停了下來。|kanban;bottleneck
 
 @equipment|n.|設備|1
-We bought new [equipment] for the heat treatment department.|我們為熱處理部門買了新設備。|kanban;manpower
+We bought new [equipment] for the heat treatment department.|我們為熱處理部門買了新設備。|kaizen;manpower
 All lifting [equipment] must be inspected once a year.|所有吊掛設備每年都必須檢查一次。|manpower;kanban
-The old [equipment] cannot hold the tolerance we need.|舊設備做不出我們需要的公差。|manpower;kanban
-Who is responsible for maintaining this [equipment] after it is installed?|這台設備安裝後由誰負責保養？|kanban;manpower
+The old [equipment] cannot hold the tolerance we need.|舊設備做不出我們需要的公差。|manpower;overtime
+Who is responsible for maintaining this [equipment] after it is installed?|這台設備安裝後由誰負責保養？|uptime;manpower
 Production [equipment] makes up most of the factory's assets.|生產設備占工廠資產的大部分。|manpower;kanban
-Turn off all [equipment] before you leave the workshop.|離開車間前，把所有設備關掉。|kanban;manpower
+Turn off all [equipment] before you leave the workshop.|離開車間前，把所有設備關掉。|throughput;manpower
 
 @machine#1|n.|機器；機台|1
-This [machine] can make 300 parts per hour.|這台機器每小時可以做 300 個零件。|kanban;coolant
+This [machine] can make 300 parts per hour.|這台機器每小時可以做 300 個零件。|coolant;rivet
 Turn off the [machine] before you clean it.|清潔機器前要先關機。|kanban;coolant
-We shipped two [machines] to Mexico last week.|我們上週出了兩台機器到墨西哥。|kanban;coolant
-The [machine] makes a strange noise when the spindle runs fast.|主軸高速運轉時，機器會發出怪聲。|kanban;coolant
+We shipped two [machines] to Mexico last week.|我們上週出了兩台機器到墨西哥。|kanban;overtime
+The [machine] makes a strange noise when the spindle runs fast.|主軸高速運轉時，機器會發出怪聲。|kanban;workbench
 Each [machine] has a number painted on its side.|每台機器側面都漆有編號。|kanban;coolant
-The customer wants to see the [machine] running before it ships.|客戶想在出貨前看機器運轉。|kanban;coolant
+The customer wants to see the [machine] running before it ships.|客戶想在出貨前看機器運轉。|coolant;adhesive
 
 @machine#2|v.|（用工具機）加工|2
 We [machine] the frame after welding to keep it accurate.|我們在焊接後再加工機架，以保持精度。|lubricate;idle
@@ -538,25 +538,25 @@ The casting is [machined] by our supplier and then delivered to us.|鑄件由供
 
 @machine tool|n.|工具機|2
 Taiwan is one of the world's major [machine tool] exporters.|台灣是全世界主要的工具機出口國之一。|work order;title block
-Lathes and milling machines are both [machine tools].|車床和銑床都是工具機。|work order;title block
+Lathes and milling machines are both [machine tools].|車床和銑床都是工具機。|title block;furnace
 The [machine tool] industry in Taichung employs thousands of people.|台中的工具機產業雇用了數千人。|work order;bolt circle
-Our [machine tools] are checked for accuracy every six months.|我們的工具機每六個月檢查一次精度。|work order;bolt circle
+Our [machine tools] are checked for accuracy every six months.|我們的工具機每六個月檢查一次精度。|bolt circle;overtime
 The [machine tool] show in Taipei attracts buyers from all over the world.|台北的工具機展吸引世界各地的買家。|work order;title block
-A good [machine tool] needs a rigid frame and a precise spindle.|好的工具機需要剛性高的機架和精密的主軸。|title block;work order
+A good [machine tool] needs a rigid frame and a precise spindle.|好的工具機需要剛性高的機架和精密的主軸。|title block;labor cost
 
 @lathe|n.|車床|2
 The shaft is turned on the [lathe] and then ground.|這支軸先上車床車削，再拿去研磨。|vise;feeder
 Our CNC [lathe] can hold a part up to 300 mm in diameter.|我們的 CNC 車床可以夾持直徑達 300 mm 的工件。|feeder;foreman
-Long sleeves are dangerous when you work on a [lathe].|操作車床時穿長袖很危險。|kanban;foreman
-The old manual [lathe] is used only for simple repairs.|舊的手動車床只拿來做簡單的修補。|kanban;foreman
+Long sleeves are dangerous when you work on a [lathe].|操作車床時穿長袖很危險。|foreman;adhesive
+The old manual [lathe] is used only for simple repairs.|舊的手動車床只拿來做簡單的修補。|foreman;pallet
 Round parts are usually made on a [lathe].|圓形的零件通常用車床加工。|vise;feeder
-The [lathe] operator checks the diameter with a micrometer.|車床作業員用分厘卡檢查外徑。|kanban;coolant
+The [lathe] operator checks the diameter with a micrometer.|車床作業員用分厘卡檢查外徑。|coolant;rivet
 
 @mill|n./v.|銑床；銑削|2
 The flat surfaces are [milled] after the part is turned.|零件車削之後，再銑削平面。|lubricate;idle
-We use a vertical [mill] for small brackets.|小支架我們用立式銑床加工。|feeder;kanban
+We use a vertical [mill] for small brackets.|小支架我們用立式銑床加工。|feeder;rivet
 [Mill] the slot to a depth of 5 mm.|把槽銑到 5 mm 深。|lathe;idle
-This old [mill] is still accurate after 30 years.|這台舊銑床用了 30 年還是很準。|kanban;coolant
+This old [mill] is still accurate after 30 years.|這台舊銑床用了 30 年還是很準。|coolant;overtime
 It is faster to [mill] the pocket than to cut it by hand.|銑出這個凹槽比手工切削快。|lathe;idle
 The face of the block was [milled] flat within 0.02 mm.|塊料的端面被銑平到 0.02 mm 以內。|lubricate;idle
 
@@ -571,10 +571,10 @@ Load the new program into the [CNC] before the night shift.|夜班前把新程�
 @machining center|n.|綜合加工機|3
 The [machining center] can change between 30 tools automatically.|綜合加工機可以在 30 把刀之間自動換刀。|work order;title block
 We bought a five-axis [machining center] for complex parts.|我們買了一台五軸綜合加工機來做複雜零件。|work order;bolt circle
-The valve block is drilled and tapped on the [machining center].|閥塊在綜合加工機上鑽孔和攻牙。|work order;title block
+The valve block is drilled and tapped on the [machining center].|閥塊在綜合加工機上鑽孔和攻牙。|title block;due date
 A horizontal [machining center] can work on four sides of a part.|臥式綜合加工機可以加工零件的四個面。|work order;leader line
 The [machining center] has a tool magazine with 30 tools.|這台綜合加工機的刀庫有 30 把刀。|title block;work order
-We run the [machining center] overnight with a pallet changer.|我們用交換工作台讓綜合加工機整夜運轉。|work order;bolt circle
+We run the [machining center] overnight with a pallet changer.|我們用交換工作台讓綜合加工機整夜運轉。|bolt circle;unit cost
 
 @turning|n.|車削|3
 [Turning] is used to make round parts such as shafts and pins.|車削用來加工軸、銷等圓形零件。|kaizen;downtime
@@ -585,72 +585,72 @@ Rough [turning] removes most of the material quickly.|粗車削能快速去除�
 The [turning] time for each piston rod is about eight minutes.|每支活塞桿的車削時間大約八分鐘。|kaizen;downtime
 
 @spindle|n.|主軸|2
-The [spindle] can run at up to 12,000 rpm.|主軸最高可以運轉到 12,000 rpm。|feeder;vise
-Check the [spindle] bearings if you hear a noise at high speed.|如果高速時有噪音，就檢查主軸軸承。|feeder;kanban
+The [spindle] can run at up to 12,000 rpm.|主軸最高可以運轉到 12,000 rpm。|pallet;vise
+Check the [spindle] bearings if you hear a noise at high speed.|如果高速時有噪音，就檢查主軸軸承。|feeder;adhesive
 The tool holder fits into the [spindle] with a taper.|刀把以錐度裝進主軸。|feeder;vise
-A damaged [spindle] is very expensive to repair.|主軸損壞的話，修理費非常貴。|kanban;coolant
+A damaged [spindle] is very expensive to repair.|主軸損壞的話，修理費非常貴。|coolant;overtime
 Let the [spindle] warm up for ten minutes before precision work.|做精密加工前，先讓主軸暖機十分鐘。|kanban;coolant
 The [spindle] stopped because the tool hit the fixture.|刀具撞到治具，主軸停了下來。|kanban;coolant
 
 @chuck|n.|夾頭|3
-Tighten the part in the [chuck] before you start the lathe.|啟動車床前，先把工件鎖緊在夾頭上。|feeder;kanban
-A three-jaw [chuck] centers round parts automatically when it closes.|三爪夾頭夾緊時會自動把圓形工件定心。|feeder;spindle
-Never leave the key in the [chuck] after you tighten it.|鎖緊之後，絕對不要把扳手留在夾頭上。|feeder;kanban
-We use soft jaws on the [chuck] to protect the finished surface.|我們在夾頭上使用軟爪，以保護已加工面。|spindle;feeder
-The hydraulic [chuck] on this lathe opens and closes automatically.|這台車床的油壓夾頭會自動開閉。|feeder;kanban
+Tighten the part in the [chuck] before you start the lathe.|啟動車床前，先把工件鎖緊在夾頭上。|feeder;furnace
+A three-jaw [chuck] centers round parts automatically when it closes.|三爪夾頭夾緊時會自動把圓形工件定心。|adhesive;spindle
+Never leave the key in the [chuck] after you tighten it.|鎖緊之後，絕對不要把扳手留在夾頭上。|feeder;coolant
+We use soft jaws on the [chuck] to protect the finished surface.|我們在夾頭上使用軟爪，以保護已加工面。|spindle;pallet
+The hydraulic [chuck] on this lathe opens and closes automatically.|這台車床的油壓夾頭會自動開閉。|feeder;rivet
 The part slipped in the [chuck] because the clamping force was too low.|夾持力太小，工件在夾頭裡滑動了。|kanban;coolant
 
 @collet|n.|筒夾|3
-A [collet] holds small round bars more accurately than a chuck.|筒夾夾持小圓棒比夾頭更精準。|feeder;kanban
-Change the [collet] when you switch to a different tool diameter.|換不同柄徑的刀具時，要更換筒夾。|feeder;foreman
+A [collet] holds small round bars more accurately than a chuck.|筒夾夾持小圓棒比夾頭更精準。|feeder;foreman
+Change the [collet] when you switch to a different tool diameter.|換不同柄徑的刀具時，要更換筒夾。|pallet;foreman
 The end mill slipped because the [collet] was dirty.|筒夾太髒，銑刀打滑了。|kanban;coolant
-Each [collet] fits only a small range of diameters.|每個筒夾只適用很小的直徑範圍。|kanban;feeder
-Clean the [collet] and the holder before you insert the tool.|裝刀前先清潔筒夾和刀把。|feeder;foreman
-The [collet] chuck on this lathe is good for long, thin parts.|這台車床的筒夾夾頭適合細長零件。|kanban;feeder
+Each [collet] fits only a small range of diameters.|每個筒夾只適用很小的直徑範圍。|feeder;coolant
+Clean the [collet] and the holder before you insert the tool.|裝刀前先清潔筒夾和刀把。|rivet;foreman
+The [collet] chuck on this lathe is good for long, thin parts.|這台車床的筒夾夾頭適合細長零件。|feeder;rivet
 
 @vise|n.|虎鉗|3
-Clamp the block in the [vise] before you start milling.|開始銑削前，先把塊料夾在虎鉗上。|feeder;kanban
-The [vise] must be aligned with the machine table.|虎鉗必須和機台工作台對齊。|feeder;kanban
-We use a precision [vise] for small parts on the mill.|我們在銑床上用精密虎鉗夾小零件。|feeder;kanban
+Clamp the block in the [vise] before you start milling.|開始銑削前，先把塊料夾在虎鉗上。|feeder;furnace
+The [vise] must be aligned with the machine table.|虎鉗必須和機台工作台對齊。|furnace;kanban
+We use a precision [vise] for small parts on the mill.|我們在銑床上用精密虎鉗夾小零件。|feeder;adhesive
 Do not hit the [vise] handle with a hammer.|不要用鐵鎚敲虎鉗的手柄。|kanban;coolant
-The bench [vise] holds the part while we file the edges.|我們用桌上虎鉗夾住零件來銼邊。|kanban;feeder
+The bench [vise] holds the part while we file the edges.|我們用桌上虎鉗夾住零件來銼邊。|rivet;feeder
 Two [vises] on the table let us machine two parts in one cycle.|工作台上放兩個虎鉗，一次循環就能加工兩個零件。|kanban;coolant
 
 @workpiece|n.|工件|2
-Make sure the [workpiece] is clamped tightly before cutting.|切削前確認工件夾緊。|foreman;kanban
+Make sure the [workpiece] is clamped tightly before cutting.|切削前確認工件夾緊。|foreman;coolant
 The [workpiece] got too hot, so we added more coolant.|工件太燙，所以我們加大切削液。|foreman;kanban
 A heavy [workpiece] must be lifted with the crane.|重的工件必須用天車吊。|foreman;bottleneck
-Measure the [workpiece] while it is still on the machine.|趁工件還在機台上時先量測。|foreman;kanban
+Measure the [workpiece] while it is still on the machine.|趁工件還在機台上時先量測。|foreman;overtime
 The tool touched the [workpiece] at the wrong angle.|刀具以錯誤的角度碰到工件。|foreman;bottleneck
-Each [workpiece] is marked with its lot number.|每個工件都標有批號。|kanban;foreman
+Each [workpiece] is marked with its lot number.|每個工件都標有批號。|foreman;throughput
 
 @coolant|n.|切削液；冷卻液|2|chem
-Check the [coolant] level in the machine every morning.|每天早上檢查機台的切削液液位。|kanban;manpower
+Check the [coolant] level in the machine every morning.|每天早上檢查機台的切削液液位。|foreman;manpower
 The [coolant] smells bad, so it is time to change it.|切削液有臭味，該換了。|kanban;manpower
-Use plenty of [coolant] when drilling deep holes.|鑽深孔時要用充足的切削液。|kanban;manpower
+Use plenty of [coolant] when drilling deep holes.|鑽深孔時要用充足的切削液。|manpower;rivet
 [Coolant] keeps the tool cool and washes away the chips.|切削液讓刀具保持低溫，並把切屑沖走。|kanban;manpower
-Engine [coolant] keeps the water from freezing in winter.|引擎冷卻液能防止水在冬天結凍。|kanban;manpower
-Dry cutting without [coolant] shortens the tool life.|不用切削液的乾切會縮短刀具壽命。|kanban;manpower
+Engine [coolant] keeps the water from freezing in winter.|引擎冷卻液能防止水在冬天結凍。|kaizen;manpower
+Dry cutting without [coolant] shortens the tool life.|不用切削液的乾切會縮短刀具壽命。|kaizen;pallet
 
 @chip#2|n.|切屑|2
 Long [chips] can wrap around the tool and scratch the part.|長條切屑可能會纏住刀具，刮傷工件。|feeder;kanban
-Clean the [chips] off the table before you load the next part.|放下一個工件前，先把工作台上的切屑清乾淨。|feeder;collet
-The chip conveyor carries the [chips] out of the machine.|排屑機把切屑送出機台。|feeder;kanban
-Blue [chips] mean the cutting temperature is very high.|藍色的切屑表示切削溫度非常高。|feeder;kanban
-Wear safety glasses because hot [chips] can fly out.|要戴安全眼鏡，因為熱切屑可能會飛出來。|feeder;collet
+Clean the [chips] off the table before you load the next part.|放下一個工件前，先把工作台上的切屑清乾淨。|pallet;collet
+The chip conveyor carries the [chips] out of the machine.|排屑機把切屑送出機台。|feeder;foreman
+Blue [chips] mean the cutting temperature is very high.|藍色的切屑表示切削溫度非常高。|feeder;foreman
+Wear safety glasses because hot [chips] can fly out.|要戴安全眼鏡，因為熱切屑可能會飛出來。|adhesive;collet
 Aluminum [chips] are collected and sold for recycling.|鋁屑會被收集起來賣給回收商。|kanban;feeder
 
 @feed rate|n.|進給率；進給速度|3
 Reduce the [feed rate] to 0.1 mm per revolution for finishing.|精加工時把進給率降到每轉 0.1 mm。|work order;due date
 A high [feed rate] removes material faster but leaves a rougher surface.|進給率高，去除材料快，但表面比較粗糙。|work order;due date
-The program sets the [feed rate] at 800 mm/min for this cut.|程式把這一刀的進給速度設為 800 mm/min。|work order;labor cost
+The program sets the [feed rate] at 800 mm/min for this cut.|程式把這一刀的進給速度設為 800 mm/min。|labor cost;due date
 If the tool vibrates, try a lower [feed rate].|如果刀具振動，試著降低進給率。|work order;unit cost
 The operator turned down the [feed rate] override to 50%.|作業員把進給倍率調降到 50%。|due date;work order
 Too low a [feed rate] can cause rubbing instead of cutting.|進給率太低，刀具反而會摩擦而不是切削。|unit cost;due date
 
 @cutting speed|n.|切削速度|3
 The recommended [cutting speed] for this steel is 180 m/min.|這種鋼材建議的切削速度是 180 m/min。|work order;due date
-A higher [cutting speed] creates more heat at the tool tip.|切削速度越高，刀尖產生的熱越多。|work order;unit cost
+A higher [cutting speed] creates more heat at the tool tip.|切削速度越高，刀尖產生的熱越多。|unit cost;due date
 Carbide tools allow a much higher [cutting speed] than high-speed steel tools.|碳化物刀具的切削速度可以比高速鋼刀具高很多。|work order;labor cost
 Lower the [cutting speed] when you machine stainless steel.|加工不鏽鋼時要降低切削速度。|due date;work order
 The spindle rpm is calculated from the [cutting speed] and the tool diameter.|主軸轉速是由切削速度和刀具直徑算出來的。|unit cost;due date
@@ -658,106 +658,106 @@ The tool supplier's catalog lists the [cutting speed] for each material.|刀具�
 
 @depth of cut|n.|切削深度；吃刀量|3
 Use a [depth of cut] of 3 mm for roughing.|粗加工時用 3 mm 的切削深度。|work order;due date
-A large [depth of cut] can make the thin part bend.|吃刀量太大，可能讓薄的零件變形。|work order;unit cost
+A large [depth of cut] can make the thin part bend.|吃刀量太大，可能讓薄的零件變形。|unit cost;overtime
 The last pass has a [depth of cut] of only 0.2 mm.|最後一刀的切削深度只有 0.2 mm。|due date;work order
 The machine stalled because the [depth of cut] was too large.|吃刀量太大，機器卡住了。|work order;labor cost
 Reducing the [depth of cut] made the vibration disappear.|減少切削深度後，振動就消失了。|unit cost;due date
 Check the maximum [depth of cut] for the insert before programming.|寫程式前，先查好刀片的最大切削深度。|due date;labor cost
 
 @toolpath|n.|刀具路徑|3
-The CAM software creates the [toolpath] from the 3D model.|CAM 軟體從 3D 模型產生刀具路徑。|kanban;foreman
+The CAM software creates the [toolpath] from the 3D model.|CAM 軟體從 3D 模型產生刀具路徑。|kanban;adhesive
 Check the [toolpath] on the screen before you run the program.|執行程式前，先在螢幕上檢查刀具路徑。|kanban;feeder
-A smooth [toolpath] keeps the load on the tool constant.|平順的刀具路徑能讓刀具負荷保持穩定。|kanban;foreman
+A smooth [toolpath] keeps the load on the tool constant.|平順的刀具路徑能讓刀具負荷保持穩定。|foreman;overtime
 The [toolpath] was too close to the clamp and almost hit it.|刀具路徑太靠近夾具，差點撞上。|kanban;foreman
-We changed the [toolpath] to reduce air cutting time.|我們修改刀具路徑，減少空切時間。|kanban;foreman
+We changed the [toolpath] to reduce air cutting time.|我們修改刀具路徑，減少空切時間。|foreman;furnace
 A simulation of the [toolpath] can find collisions before machining.|模擬刀具路徑可以在加工前找出碰撞。|kanban;foreman
 
 @cutting tool|n.|刀具|2
 Keep spare [cutting tools] next to the machine.|在機台旁邊準備備用刀具。|due date;unit cost
-A dull [cutting tool] makes a poor surface finish.|鈍的刀具會讓表面粗糙度變差。|work order;due date
+A dull [cutting tool] makes a poor surface finish.|鈍的刀具會讓表面粗糙度變差。|due date;foreman
 [Cutting tools] are one of the biggest costs in our machining department.|刀具是加工部門最大的成本之一。|work order;due date
 We buy most of our [cutting tools] from a supplier in Japan.|我們的刀具大多向日本的供應商購買。|work order;labor cost
-Choose the [cutting tool] according to the material and the shape.|依照材料和形狀來選擇刀具。|work order;unit cost
+Choose the [cutting tool] according to the material and the shape.|依照材料和形狀來選擇刀具。|unit cost;overtime
 The [cutting tool] broke because the feed rate was too high.|進給率太高，刀具斷了。|work order;due date
 
 @tool life|n.|刀具壽命|3
 Coolant can double the [tool life] when cutting steel.|切削鋼材時，切削液可以讓刀具壽命延長一倍。|work order;due date
-The [tool life] of this drill is about 500 holes.|這支鑽頭的刀具壽命大約是 500 個孔。|work order;unit cost
+The [tool life] of this drill is about 500 holes.|這支鑽頭的刀具壽命大約是 500 個孔。|unit cost;foreman
 The machine counts the parts and warns us when the [tool life] is reached.|機器會計算件數，到達刀具壽命時發出警告。|due date;work order
-A higher cutting speed gives a shorter [tool life].|切削速度越高，刀具壽命越短。|work order;labor cost
+A higher cutting speed gives a shorter [tool life].|切削速度越高，刀具壽命越短。|labor cost;pallet
 We tested three brands of inserts to compare their [tool life].|我們測試了三個品牌的刀片，比較它們的刀具壽命。|due date;unit cost
 Hard spots in the casting greatly reduced the [tool life].|鑄件裡的硬點大幅縮短了刀具壽命。|work order;due date
 
 @tool wear|n.|刀具磨耗|3
 [Tool wear] causes the hole diameter to get smaller over time.|刀具磨耗會讓孔徑隨時間逐漸變小。|work order;due date
-Check the cutting edge for [tool wear] every 50 parts.|每 50 件檢查一次刀刃的磨耗。|work order;unit cost
+Check the cutting edge for [tool wear] every 50 parts.|每 50 件檢查一次刀刃的磨耗。|unit cost;due date
 Heavy [tool wear] makes the cutting noise louder.|刀具磨耗嚴重時，切削聲會變大。|due date;work order
-The CNC machine automatically adjusts the tool position for [tool wear].|CNC 機台會自動補償刀具磨耗造成的位置偏差。|work order;labor cost
+The CNC machine automatically adjusts the tool position for [tool wear].|CNC 機台會自動補償刀具磨耗造成的位置偏差。|labor cost;overtime
 Hard materials like tool steel cause fast [tool wear].|工具鋼這類硬材料會造成刀具快速磨耗。|due date;unit cost
 We measure [tool wear] under a microscope to find the best cutting conditions.|我們在顯微鏡下量測刀具磨耗，以找出最佳切削條件。|work order;due date
 
 @roughing|n.|粗加工|3
-[Roughing] removes most of the extra material from the part quickly.|粗加工能快速去除零件上大部分多餘的材料。|kanban;kaizen
+[Roughing] removes most of the extra material from the part quickly.|粗加工能快速去除零件上大部分多餘的材料。|kaizen;foreman
 Leave 0.3 mm after [roughing] for the finishing pass.|粗加工後留 0.3 mm 給精加工。|kanban;kaizen
-We use an old, strong machine for [roughing].|我們用一台老但剛性好的機器做粗加工。|kanban;kaizen
+We use an old, strong machine for [roughing].|我們用一台老但剛性好的機器做粗加工。|kaizen;labor cost
 [Roughing] creates heat and stress, so we let the part rest before finishing.|粗加工會產生熱和應力，所以精加工前先讓零件靜置。|kanban;kaizen
-A large tool is best for [roughing] big pockets.|粗加工大凹槽時，最好用大的刀具。|kaizen;kanban
-The [roughing] tool wears faster than the finishing tool.|粗加工刀比精加工刀磨耗得快。|kanban;kaizen
+A large tool is best for [roughing] big pockets.|粗加工大凹槽時，最好用大的刀具。|kaizen;throughput
+The [roughing] tool wears faster than the finishing tool.|粗加工刀比精加工刀磨耗得快。|kanban;foreman
 
 @finishing|n.|精加工|2
-Use a new insert for [finishing] to get a good surface.|精加工要用新刀片，表面才會好。|kanban;kaizen
+Use a new insert for [finishing] to get a good surface.|精加工要用新刀片，表面才會好。|kaizen;overtime
 The [finishing] pass is only 0.1 mm deep.|精加工那一刀只有 0.1 mm 深。|kanban;kaizen
-After [finishing], the bore must be within 0.01 mm of the size.|精加工後，內孔尺寸必須在 0.01 mm 以內。|kanban;kaizen
+After [finishing], the bore must be within 0.01 mm of the size.|精加工後，內孔尺寸必須在 0.01 mm 以內。|kaizen;furnace
 We do the roughing on one machine and the [finishing] on another.|粗加工在一台機器做，精加工在另一台做。|kaizen;kanban
-[Finishing] takes longer than roughing because the feed rate is low.|精加工比粗加工花時間，因為進給率很低。|kanban;kaizen
+[Finishing] takes longer than roughing because the feed rate is low.|精加工比粗加工花時間，因為進給率很低。|kanban;foreman
 Measure the part again after [finishing] and record the result.|精加工後再量一次零件並記錄結果。|kanban;kaizen
 
 @machining allowance|n.|加工裕量；加工預留量|3
 Leave a [machining allowance] of 2 mm on all surfaces of the casting.|鑄件的所有面都要留 2 mm 的加工裕量。|work order;due date
-The [machining allowance] was too small, so some surfaces were not cleaned up.|加工裕量太小，有些面沒有加工到。|work order;unit cost
+The [machining allowance] was too small, so some surfaces were not cleaned up.|加工裕量太小，有些面沒有加工到。|unit cost;due date
 A large [machining allowance] wastes material and machine time.|加工裕量太大會浪費材料和機台時間。|due date;work order
-The forging drawing shows the [machining allowance] in red lines.|鍛件圖用紅線標出加工裕量。|work order;labor cost
+The forging drawing shows the [machining allowance] in red lines.|鍛件圖用紅線標出加工裕量。|labor cost;kanban
 Grinding needs only a small [machining allowance], usually about 0.2 mm.|研磨只需要很小的加工裕量，通常大約 0.2 mm。|unit cost;due date
 Check that the [machining allowance] is even before you clamp the part.|夾持工件之前，先確認加工裕量是否平均。|work order;due date
 
 @drill|n./v.|鑽頭；鑽孔|1
 [Drill] two 10 mm holes in the bracket.|在支架上鑽兩個 10 mm 的孔。|lubricate;idle
-The [drill] broke because the chips could not get out of the hole.|切屑排不出孔，鑽頭就斷了。|kanban;feeder
-We need a longer [drill] for this deep hole.|這個深孔需要更長的鑽頭。|kanban;feeder
+The [drill] broke because the chips could not get out of the hole.|切屑排不出孔，鑽頭就斷了。|feeder;adhesive
+We need a longer [drill] for this deep hole.|這個深孔需要更長的鑽頭。|pallet;rivet
 The holes were [drilled] in the wrong position.|孔鑽錯位置了。|idle;lubricate
-Use a center [drill] first so the hole starts in the right place.|先用中心鑽，讓孔從正確的位置開始。|kanban;feeder
+Use a center [drill] first so the hole starts in the right place.|先用中心鑽，讓孔從正確的位置開始。|feeder;rivet
 It is easier to [drill] the holes before welding.|焊接之前先鑽孔比較容易。|idle;lubricate
 
 @tap#1|n./v.|螺絲攻；攻牙|2
 [Tap] the hole with an M8 thread after drilling.|鑽孔後把這個孔攻成 M8 螺紋。|idle;lubricate
-The [tap] broke inside the hole, and the part had to be scrapped.|螺絲攻斷在孔裡，零件只好報廢。|kanban;feeder
+The [tap] broke inside the hole, and the part had to be scrapped.|螺絲攻斷在孔裡，零件只好報廢。|feeder;foreman
 Use cutting oil when you [tap] stainless steel.|攻不鏽鋼的牙時要用切削油。|idle;lubricate
 All the holes on the cover are drilled and [tapped] on the CNC.|蓋板上所有的孔都在 CNC 上鑽孔和攻牙。|idle;lubricate
-A spiral [tap] pushes the chips out of the top of the hole.|螺旋絲攻會把切屑從孔口排出。|kanban;feeder
+A spiral [tap] pushes the chips out of the top of the hole.|螺旋絲攻會把切屑從孔口排出。|feeder;coolant
 Check the [tapped] holes with a thread gauge.|用螺紋規檢查攻好的牙孔。|idle;lubricate
 
 @reamer|n.|鉸刀|3
-Use a [reamer] to finish the pin hole to 10H7.|用鉸刀把銷孔精加工到 10H7。|feeder;kanban
-The hole is drilled at 9.8 mm and then finished with a [reamer].|孔先鑽 9.8 mm，再用鉸刀精加工。|feeder;foreman
+Use a [reamer] to finish the pin hole to 10H7.|用鉸刀把銷孔精加工到 10H7。|feeder;furnace
+The hole is drilled at 9.8 mm and then finished with a [reamer].|孔先鑽 9.8 mm，再用鉸刀精加工。|furnace;foreman
 A dull [reamer] makes the hole size smaller.|鈍的鉸刀會讓孔徑變小。|feeder;kanban
-Run the [reamer] at a low speed with plenty of coolant.|鉸刀要用低轉速、加充足的切削液。|kanban;feeder
-The [reamer] gives a smooth surface and an accurate diameter.|鉸刀能做出光滑的表面和精準的孔徑。|feeder;foreman
+Run the [reamer] at a low speed with plenty of coolant.|鉸刀要用低轉速、加充足的切削液。|feeder;adhesive
+The [reamer] gives a smooth surface and an accurate diameter.|鉸刀能做出光滑的表面和精準的孔徑。|pallet;foreman
 Do not turn the [reamer] backward when you pull it out.|退出鉸刀時不要反轉。|kanban;feeder
 
 @grinding|n.|研磨|2
-After heat treatment, the shaft needs [grinding] to reach the final size.|熱處理後，軸需要研磨才能達到最終尺寸。|kanban;kaizen
-Surface [grinding] can make a plate flat within a few microns.|平面研磨可以讓板件的平面度達到幾微米以內。|kanban;kaizen
-[Grinding] is slow, but it is very accurate and smooth.|研磨很慢，但非常精準、表面也很光滑。|kanban;kaizen
+After heat treatment, the shaft needs [grinding] to reach the final size.|熱處理後，軸需要研磨才能達到最終尺寸。|kaizen;overtime
+Surface [grinding] can make a plate flat within a few microns.|平面研磨可以讓板件的平面度達到幾微米以內。|kanban;changeover
+[Grinding] is slow, but it is very accurate and smooth.|研磨很慢，但非常精準、表面也很光滑。|kaizen;manpower
 Wear a mask during [grinding] because of the fine dust.|研磨時會有細粉塵，要戴口罩。|kanban;kaizen
 We send the long rods out for [grinding] because our machine is too short.|長桿要送外面研磨，因為我們的機器長度不夠。|kanban;kaizen
-Too much heat during [grinding] can cause small cracks.|研磨時溫度太高，可能會產生細微裂紋。|kaizen;kanban
+Too much heat during [grinding] can cause small cracks.|研磨時溫度太高，可能會產生細微裂紋。|kaizen;throughput
 
 @polish|v./n.|拋光|2
 [Polish] the piston rod until it shines like a mirror.|把活塞桿拋光到像鏡面一樣亮。|idle;automate
 The mold surface was [polished] by hand for two days.|模具表面花了兩天手工拋光。|idle;automate
 We [polish] the sealing surface to stop small leaks.|我們拋光密封面，防止微小的洩漏。|idle;automate
 Use a finer paste for the final [polish].|最後的拋光要用更細的研磨膏。|kanban;kaizen
-[Polishing] takes a long time, so add it to the quote.|拋光很花時間，所以要算進報價裡。|kanban;kaizen
+[Polishing] takes a long time, so add it to the quote.|拋光很花時間，所以要算進報價裡。|kaizen;foreman
 The customer wants a [polished] finish on all stainless parts.|客戶要求所有不鏽鋼零件都做拋光處理。|idle;automate
 
 @EDM|n.|放電加工|3
@@ -777,89 +777,89 @@ The lead time for [tooling] is six weeks.|治模具的交期是六週。|through
 Good [tooling] makes setups faster and parts more consistent.|好的工裝讓架機更快，零件品質更一致。|throughput;bottleneck
 
 @jig|n.|治具；鑽模|3
-The welding [jig] holds the frame in the correct shape.|焊接治具把機架固定在正確的形狀。|kanban;coolant
+The welding [jig] holds the frame in the correct shape.|焊接治具把機架固定在正確的形狀。|coolant;overtime
 We made a drilling [jig] so the holes are always in the same place.|我們做了一個鑽孔治具，讓孔的位置每次都一樣。|kanban;coolant
-Load the parts into the [jig] and clamp them before welding.|焊接前，把零件放進治具並夾緊。|kanban;coolant
-The [jig] was damaged and now the parts do not line up.|治具壞了，現在零件都對不齊。|kanban;coolant
+Load the parts into the [jig] and clamp them before welding.|焊接前，把零件放進治具並夾緊。|kanban;adhesive
+The [jig] was damaged and now the parts do not line up.|治具壞了，現在零件都對不齊。|kanban;throughput
 A simple [jig] can save a lot of measuring time.|一個簡單的治具可以省下大量量測時間。|kanban;coolant
-Each [jig] has a label with the part number it is used for.|每個治具都貼有標籤，寫著它適用的料號。|kanban;coolant
+Each [jig] has a label with the part number it is used for.|每個治具都貼有標籤，寫著它適用的料號。|coolant;foreman
 
 @die|n.|模具（沖壓、壓鑄）|2
-The stamping [die] needs to be sharpened every 50,000 hits.|沖壓模每沖 5 萬次就要研磨一次。|kanban;coolant
-Making a new [die] takes about eight weeks.|做一套新模具大約要八週。|kanban;coolant
+The stamping [die] needs to be sharpened every 50,000 hits.|沖壓模每沖 5 萬次就要研磨一次。|coolant;overtime
+Making a new [die] takes about eight weeks.|做一套新模具大約要八週。|coolant;foreman
 Change the [die] carefully with the crane and two people.|用天車並由兩個人小心地更換模具。|kanban;coolant
-A worn [die] causes burrs on the edge of the part.|模具磨損會讓零件邊緣產生毛邊。|kanban;coolant
-The [die] has four stations: piercing, bending, forming, and cutting.|這套模具有四站：沖孔、折彎、成形和切斷。|kanban;coolant
-We keep the [dies] in a special storage area with oil to prevent rust.|我們把模具放在專門的存放區並上油防鏽。|kanban;coolant
+A worn [die] causes burrs on the edge of the part.|模具磨損會讓零件邊緣產生毛邊。|kanban;throughput
+The [die] has four stations: piercing, bending, forming, and cutting.|這套模具有四站：沖孔、折彎、成形和切斷。|coolant;adhesive
+We keep the [dies] in a special storage area with oil to prevent rust.|我們把模具放在專門的存放區並上油防鏽。|coolant;overtime
 
 @die casting|n.|壓鑄|3
 The pump housing is made by aluminum [die casting].|泵浦殼體是用鋁壓鑄做的。|work order;due date
 [Die casting] is fast and cheap for large quantities.|壓鑄在大量生產時又快又便宜。|work order;due date
-Air bubbles inside the [die casting] can cause leaks.|壓鑄件內部的氣孔可能造成洩漏。|work order;unit cost
+Air bubbles inside the [die casting] can cause leaks.|壓鑄件內部的氣孔可能造成洩漏。|unit cost;due date
 The mold for [die casting] is very expensive.|壓鑄用的模具非常昂貴。|due date;work order
-We switched from machining to [die casting] to reduce cost.|我們從機加工改成壓鑄來降低成本。|work order;labor cost
+We switched from machining to [die casting] to reduce cost.|我們從機加工改成壓鑄來降低成本。|labor cost;overtime
 Zinc [die castings] are used for small handles and covers.|鋅壓鑄件被用來做小把手和蓋子。|work order;due date
 
 @stamping|n.|沖壓；沖壓件|2
 The brackets are made by [stamping] instead of machining.|這些支架是用沖壓而不是機加工做的。|kaizen;kanban
-[Stamping] is very fast once the die is ready.|只要模具做好，沖壓就非常快。|kaizen;kanban
-Our [stamping] supplier delivers 5,000 parts a week.|我們的沖壓供應商每週交貨 5,000 件。|kaizen;kanban
+[Stamping] is very fast once the die is ready.|只要模具做好，沖壓就非常快。|kaizen;overtime
+Our [stamping] supplier delivers 5,000 parts a week.|我們的沖壓供應商每週交貨 5,000 件。|kaizen;throughput
 The [stampings] have sharp edges that need deburring.|沖壓件的邊緣很銳利，需要去毛邊。|kaizen;kanban
-[Stamping] presses are very loud, so ear protection is required.|沖床非常吵，必須戴耳罩。|kaizen;kanban
+[Stamping] presses are very loud, so ear protection is required.|沖床非常吵，必須戴耳罩。|kanban;foreman
 Thin sheet metal is easy to shape by [stamping].|薄鈑金用沖壓很容易成形。|kaizen;kanban
 
 @punch|n./v.|沖頭；沖孔|2
-The [punch] makes a 12 mm hole in the steel plate.|沖頭在鋼板上沖出一個 12 mm 的孔。|kanban;coolant
+The [punch] makes a 12 mm hole in the steel plate.|沖頭在鋼板上沖出一個 12 mm 的孔。|coolant;kaizen
 We [punch] the holes before bending the sheet.|我們先沖孔，再折彎鈑金。|idle;automate
-A broken [punch] stopped the press for two hours.|一支斷掉的沖頭讓壓床停了兩小時。|kanban;coolant
+A broken [punch] stopped the press for two hours.|一支斷掉的沖頭讓壓床停了兩小時。|adhesive;coolant
 The holes were [punched] in the wrong place because the die moved.|模具位移了，孔沖錯了位置。|idle;automate
-Sharpen the [punch] when the burr gets too large.|毛邊變得太大時，就要研磨沖頭。|kanban;coolant
+Sharpen the [punch] when the burr gets too large.|毛邊變得太大時，就要研磨沖頭。|coolant;pallet
 The turret machine can [punch] 30 different hole shapes.|這台轉塔沖床可以沖出 30 種不同形狀的孔。|idle;automate
 
 @bend|v./n.|折彎；彎曲|1
 [Bend] the sheet 90 degrees along the dotted line.|沿著虛線把板子折 90 度。|idle;standardize
 The bracket [bent] when the heavy motor was mounted on it.|裝上沉重的馬達後，支架就彎了。|idle;standardize
-There are four [bends] in this sheet metal part.|這個鈑金件有四道折彎。|kanban;feeder
-A small radius at the [bend] can cause cracks.|折彎處的半徑太小可能會造成裂紋。|kanban;feeder
+There are four [bends] in this sheet metal part.|這個鈑金件有四道折彎。|pallet;foreman
+A small radius at the [bend] can cause cracks.|折彎處的半徑太小可能會造成裂紋。|kanban;pallet
 Thick plates are hard to [bend] by hand.|厚板很難用手折彎。|idle;standardize
-Check the angle of each [bend] with a protractor.|用量角器檢查每道折彎的角度。|kanban;feeder
+Check the angle of each [bend] with a protractor.|用量角器檢查每道折彎的角度。|feeder;overtime
 
 @press brake|n.|折床|3
 The [press brake] can bend plates up to 3 meters long.|這台折床可以折彎長達 3 公尺的板子。|work order;due date
-Set the back gauge of the [press brake] before bending.|折彎前先設定折床的後擋規。|work order;unit cost
+Set the back gauge of the [press brake] before bending.|折彎前先設定折床的後擋規。|unit cost;due date
 Our new CNC [press brake] measures the angle automatically.|我們新的 CNC 折床會自動量測角度。|due date;work order
 Keep your fingers away from the [press brake] tools.|手指遠離折床的模具。|work order;labor cost
-The [press brake] operator follows the bending sequence on the drawing.|折床作業員依照圖面上的折彎順序作業。|unit cost;work order
+The [press brake] operator follows the bending sequence on the drawing.|折床作業員依照圖面上的折彎順序作業。|unit cost;takt time
 We need a bigger [press brake] for the thick base plates.|厚的底板需要更大的折床。|work order;due date
 
 @laser cutting|n.|雷射切割|2
 The sheet metal parts are cut out by [laser cutting].|鈑金件是用雷射切割下料的。|work order;due date
 [Laser cutting] gives a clean edge with almost no burr.|雷射切割的切邊乾淨，幾乎沒有毛邊。|work order;due date
-We send the DXF file to the [laser cutting] supplier.|我們把 DXF 檔寄給雷射切割的供應商。|work order;unit cost
+We send the DXF file to the [laser cutting] supplier.|我們把 DXF 檔寄給雷射切割的供應商。|unit cost;overtime
 [Laser cutting] is fast for thin plates but slow for thick ones.|雷射切割薄板很快，厚板就慢。|unit cost;work order
 The small holes were too close to the edge for [laser cutting].|小孔離邊緣太近，不適合雷射切割。|due date;work order
 The [laser cutting] machine runs all night without an operator.|雷射切割機整夜無人運轉。|work order;labor cost
 
 @shear|v./n.|剪切；剪床|3
 We [shear] the steel sheet into strips before stamping.|沖壓前，我們先把鋼板剪成條狀。|idle;automate
-The [shear] can cut plates up to 6 mm thick.|這台剪床能剪最厚 6 mm 的板子。|feeder;kanban
+The [shear] can cut plates up to 6 mm thick.|這台剪床能剪最厚 6 mm 的板子。|feeder;rivet
 The bolt failed because the load tried to [shear] it.|螺栓斷了，因為負載的作用把它剪斷。|idle;automate
 A sharp [shear] blade gives a straight edge.|鋒利的剪床刀片能剪出平直的邊。|feeder;kanban
 The pin is designed to [shear] off if the load is too high.|這根銷的設計是在負載過大時會被剪斷。|idle;automate
 The plate was [sheared] to size and then sent to bending.|板子先剪成所需尺寸，再送去折彎。|idle;automate
 
 @forging|n.|鍛造；鍛件|3
-[Forging] makes the metal stronger than casting does.|鍛造讓金屬比鑄造更強韌。|kanban;kaizen
+[Forging] makes the metal stronger than casting does.|鍛造讓金屬比鑄造更強韌。|kaizen;overtime
 The crankshaft is made from a steel [forging].|曲軸是用鋼鍛件做的。|kanban;feeder
-Hot [forging] is done at about 1,200 degrees Celsius.|熱鍛大約在攝氏 1,200 度進行。|kaizen;kanban
+Hot [forging] is done at about 1,200 degrees Celsius.|熱鍛大約在攝氏 1,200 度進行。|kaizen;manpower
 [Forgings] need a larger machining allowance than bar stock.|鍛件需要比棒料更大的加工裕量。|kanban;feeder
 The [forging] supplier needs a new die for the bigger flange.|鍛造廠需要一套新模具來做較大的法蘭。|kanban;kaizen
-We changed the lever from a welded part to a [forging].|我們把拉桿從焊接件改成鍛件。|kanban;feeder
+We changed the lever from a welded part to a [forging].|我們把拉桿從焊接件改成鍛件。|pallet;foreman
 
 @casting|n.|鑄造；鑄件|2
-The machine base is a large iron [casting].|機座是一個大型鑄鐵件。|kanban;feeder
-Sand [casting] is good for large parts in small quantities.|砂模鑄造適合少量的大型零件。|kaizen;kanban
-We found holes inside the [casting] after machining.|加工後我們發現鑄件內部有砂孔。|kanban;feeder
+The machine base is a large iron [casting].|機座是一個大型鑄鐵件。|feeder;foreman
+Sand [casting] is good for large parts in small quantities.|砂模鑄造適合少量的大型零件。|kaizen;overtime
+We found holes inside the [casting] after machining.|加工後我們發現鑄件內部有砂孔。|feeder;throughput
 [Castings] are cheaper than welded frames when the quantity is high.|數量多的時候，鑄件比焊接機架便宜。|kanban;feeder
 The [casting] supplier needs the pattern drawing first.|鑄造廠要先拿到木模圖。|kanban;kaizen
 Let the [castings] age outdoors to release stress before machining.|讓鑄件在戶外放置時效，在加工前釋放應力。|kanban;feeder
@@ -873,36 +873,36 @@ The base is [fabricated] by welding several thick plates together.|底座是把�
 Can you [fabricate] the cover in stainless steel?|你們能用不鏽鋼做這個蓋板嗎？|idle;automate
 
 @welder|n.|焊工|2
-The [welder] must wear a mask to protect his eyes.|焊工必須戴面罩保護眼睛。|feeder;kanban
-We need a certified [welder] for the pressure vessel.|壓力容器需要有證照的焊工。|feeder;reamer
-Our best [welder] can weld aluminum and stainless steel.|我們最好的焊工會焊鋁和不鏽鋼。|feeder;kanban
-Two [welders] work on the frame at the same time.|兩名焊工同時焊這個機架。|feeder;reamer
-The [welder] checked the drawing for the weld size.|焊工查看圖面上的焊道尺寸。|feeder;kanban
-Experienced [welders] are retiring, and few young people want the job.|有經驗的焊工陸續退休，願意做這行的年輕人很少。|feeder;kanban
+The [welder] must wear a mask to protect his eyes.|焊工必須戴面罩保護眼睛。|feeder;kaizen
+We need a certified [welder] for the pressure vessel.|壓力容器需要有證照的焊工。|overtime;reamer
+Our best [welder] can weld aluminum and stainless steel.|我們最好的焊工會焊鋁和不鏽鋼。|reamer;throughput
+Two [welders] work on the frame at the same time.|兩名焊工同時焊這個機架。|pallet;reamer
+The [welder] checked the drawing for the weld size.|焊工查看圖面上的焊道尺寸。|feeder;coolant
+Experienced [welders] are retiring, and few young people want the job.|有經驗的焊工陸續退休，願意做這行的年輕人很少。|feeder;furnace
 
 @brazing|n.|硬焊|3
-The copper pipes in the cooling unit are joined by [brazing].|冷卻單元裡的銅管是用硬焊接合的。|kaizen;kanban
-[Brazing] uses a much lower temperature than welding does.|硬焊使用的溫度比熔接低很多。|kaizen;kanban
-Carbide tips are attached to the tool body by [brazing].|碳化物刀尖是用硬焊固定在刀體上的。|kaizen;feeder
+The copper pipes in the cooling unit are joined by [brazing].|冷卻單元裡的銅管是用硬焊接合的。|kaizen;overtime
+[Brazing] uses a much lower temperature than welding does.|硬焊使用的溫度比熔接低很多。|kaizen;foreman
+Carbide tips are attached to the tool body by [brazing].|碳化物刀尖是用硬焊固定在刀體上的。|kaizen;overtime
 Clean the parts well before [brazing], or the joint will be weak.|硬焊前要把零件清乾淨，否則接頭會不牢。|kanban;kaizen
-[Brazing] can join different metals, such as copper and steel.|硬焊可以接合不同的金屬，例如銅和鋼。|kaizen;kanban
+[Brazing] can join different metals, such as copper and steel.|硬焊可以接合不同的金屬，例如銅和鋼。|kaizen;changeover
 The [brazing] furnace heats many parts at once.|硬焊爐一次可以加熱很多零件。|kaizen;kanban
 
 @rivet|n./v.|鉚釘；鉚接|2
-The name plate is fixed to the machine with four [rivets].|銘牌用四顆鉚釘固定在機器上。|kanban;feeder
+The name plate is fixed to the machine with four [rivets].|銘牌用四顆鉚釘固定在機器上。|feeder;coolant
 We [rivet] the thin panels because welding would bend them.|薄板我們用鉚接，因為焊接會讓它們變形。|idle;automate
 A blind [rivet] can be installed from one side only.|盲鉚釘只要從單邊就能安裝。|kanban;feeder
 The cover was [riveted] instead of bolted to save cost.|為了省成本，蓋板用鉚接而不是用螺栓固定。|idle;automate
-Drill out the [rivet] if you need to remove the panel.|如果要拆下面板，就把鉚釘鑽掉。|kanban;feeder
+Drill out the [rivet] if you need to remove the panel.|如果要拆下面板，就把鉚釘鑽掉。|feeder;foreman
 Aluminum [rivets] are light but not very strong.|鋁鉚釘很輕，但強度不太高。|kanban;feeder
 
 @adhesive|n.|黏著劑；膠|2|chem
-Apply the [adhesive] to both surfaces and wait five minutes.|在兩個表面都塗上膠，等五分鐘。|coolant;kanban
-The rubber pad is attached with a strong [adhesive].|橡膠墊是用強力黏著劑黏上去的。|coolant;kanban
-This [adhesive] needs 24 hours to reach full strength.|這種膠需要 24 小時才能達到完全強度。|coolant;feeder
-Clean off the oil first, or the [adhesive] will not stick.|先把油清掉，否則膠會黏不住。|coolant;kanban
-We use a thread-locking [adhesive] on the screws that vibrate.|會振動的螺絲我們會塗螺絲固定膠。|coolant;feeder
-Too much [adhesive] squeezes out and looks messy.|膠塗太多會擠出來，看起來很髒亂。|coolant;kanban
+Apply the [adhesive] to both surfaces and wait five minutes.|在兩個表面都塗上膠，等五分鐘。|kanban;rivet
+The rubber pad is attached with a strong [adhesive].|橡膠墊是用強力黏著劑黏上去的。|coolant;foreman
+This [adhesive] needs 24 hours to reach full strength.|這種膠需要 24 小時才能達到完全強度。|coolant;pallet
+Clean off the oil first, or the [adhesive] will not stick.|先把油清掉，否則膠會黏不住。|feeder;foreman
+We use a thread-locking [adhesive] on the screws that vibrate.|會振動的螺絲我們會塗螺絲固定膠。|coolant;overtime
+Too much [adhesive] squeezes out and looks messy.|膠塗太多會擠出來，看起來很髒亂。|kanban;foreman
 
 @quench|v.|淬火|3
 The gears are heated to 850°C and then [quenched] in oil.|齒輪加熱到 850°C 後，再放進油裡淬火。|rivet;fabricate
@@ -963,10 +963,10 @@ The piston rods are hard chrome plated, but the screws are treated by [nitriding
 @surface treatment|n.|表面處理|2|chem
 Please specify the [surface treatment] on the drawing.|請在圖面上註明表面處理。|work order;due date
 Painting and plating are the most common [surface treatments] in our factory.|噴漆和電鍍是我們工廠最常見的表面處理。|work order;due date
-The parts rusted because the [surface treatment] was skipped.|因為漏做表面處理，零件生鏽了。|work order;unit cost
+The parts rusted because the [surface treatment] was skipped.|因為漏做表面處理，零件生鏽了。|unit cost;due date
 [Surface treatment] adds three days to the lead time.|表面處理會讓交期多三天。|work order;due date
 Which [surface treatment] is best for parts used near the sea?|哪種表面處理最適合在海邊使用的零件？|due date;work order
-We send the parts to an outside supplier for [surface treatment].|我們把零件送到外面的供應商做表面處理。|work order;labor cost
+We send the parts to an outside supplier for [surface treatment].|我們把零件送到外面的供應商做表面處理。|labor cost;overtime
 
 @plating|n.|電鍍|2|chem
 Hard chrome [plating] protects the piston rod from wear and rust.|鍍硬鉻能保護活塞桿不磨耗、不生鏽。|kaizen;roughing
@@ -996,7 +996,7 @@ Mask the threads before the parts are [anodized].|零件做陽極處理之前，
 The machine is [painted] in the customer's company color.|機器漆成客戶公司的代表色。|idle;automate
 The [paint] on the frame is peeling because the surface was oily.|機架上的漆在剝落，因為表面有油。|coolant;adhesive
 [Paint] the inside of the tank with oil-resistant paint.|油箱內部要塗耐油漆。|idle;automate
-Let the [paint] dry for 24 hours before assembly.|組裝前讓油漆乾燥 24 小時。|coolant;kanban
+Let the [paint] dry for 24 hours before assembly.|組裝前讓油漆乾燥 24 小時。|coolant;foreman
 Do not [paint] the machined surfaces or the threads.|不要在加工面或螺紋上噴漆。|idle;automate
 The [paint] color code is written in the title block.|油漆色號寫在標題欄裡。|coolant;kanban
 
@@ -1025,10 +1025,10 @@ Oil the parts after [black oxide] to improve rust resistance.|發黑處理後上
 The customer asked for [black oxide] instead of zinc plating.|客戶要求用發黑處理，而不要鍍鋅。|die casting;laser cutting
 
 @furnace|n.|爐（熱處理爐）|2
-The parts stay in the [furnace] for four hours at 600°C.|零件在 600°C 的爐裡待四個小時。|feeder;workbench
-Our heat treatment [furnace] can hold parts up to two meters long.|我們的熱處理爐能放長達兩公尺的零件。|feeder;kanban
+The parts stay in the [furnace] for four hours at 600°C.|零件在 600°C 的爐裡待四個小時。|pallet;workbench
+Our heat treatment [furnace] can hold parts up to two meters long.|我們的熱處理爐能放長達兩公尺的零件。|feeder;foreman
 Wear heat-resistant gloves when you open the [furnace].|打開爐子時要戴耐熱手套。|feeder;kanban
-The [furnace] temperature is recorded automatically every minute.|爐溫每分鐘自動記錄一次。|feeder;kanban
+The [furnace] temperature is recorded automatically every minute.|爐溫每分鐘自動記錄一次。|workbench;foreman
 A vacuum [furnace] prevents the surface from oxidizing.|真空爐可以防止表面氧化。|feeder;kanban
 The [furnace] takes three hours to heat up from room temperature.|爐子從室溫加熱上來要三個小時。|kanban;feeder
 
@@ -1044,25 +1044,25 @@ Fully [assembled] machines are too big to fit in a container.|完全組裝好的
 
 @subassembly|n.|次組件；次組立|3
 The pump and motor are built as a [subassembly] first.|泵浦和馬達先組成一個次組件。|feeder;furnace
-Each [subassembly] has its own item number in the BOM.|每個次組件在 BOM 裡都有自己的項次。|furnace;feeder
+Each [subassembly] has its own item number in the BOM.|每個次組件在 BOM 裡都有自己的項次。|furnace;overtime
 Testing each [subassembly] early helps us find problems faster.|提早測試每個次組件，能更快發現問題。|feeder;kanban
-The electrical cabinet is a [subassembly] made by another team.|電控箱是另一個小組做的次組件。|furnace;kanban
+The electrical cabinet is a [subassembly] made by another team.|電控箱是另一個小組做的次組件。|furnace;foreman
 We keep a few spare [subassemblies] in stock for quick repairs.|我們庫存備有幾組次組件，方便快速維修。|feeder;furnace
-The final assembly is faster when all [subassemblies] are ready.|所有次組件都備齊時，總組裝會更快。|feeder;kanban
+The final assembly is faster when all [subassemblies] are ready.|所有次組件都備齊時，總組裝會更快。|feeder;kaizen
 
 @torque wrench|n.|扭力扳手|2
 Tighten the cylinder head bolts with a [torque wrench].|用扭力扳手鎖緊缸頭螺栓。|work order;due date
-The [torque wrench] clicks when it reaches the set value.|扭力扳手達到設定值時會發出喀聲。|work order;unit cost
+The [torque wrench] clicks when it reaches the set value.|扭力扳手達到設定值時會發出喀聲。|unit cost;overtime
 All of our [torque wrenches] are calibrated once a year.|我們所有的扭力扳手每年都校正一次。|work order;due date
 Set the [torque wrench] to 80 N·m for these bolts.|這些螺栓要把扭力扳手設定在 80 N·m。|due date;work order
-Do not use the [torque wrench] to loosen bolts.|不要用扭力扳手來鬆開螺栓。|work order;labor cost
+Do not use the [torque wrench] to loosen bolts.|不要用扭力扳手來鬆開螺栓。|labor cost;due date
 Each station has its own [torque wrench] set to the correct value.|每個工站都有一支設定好正確數值的扭力扳手。|unit cost;work order
 
 @workbench|n.|工作台；工作桌|2
-Lay out all the parts on the [workbench] before you start.|開始前，先把所有零件攤在工作台上。|furnace;feeder
-The [workbench] has a vise and a drawer for tools.|工作台上有一個虎鉗和一個放工具的抽屜。|furnace;kanban
-Keep the [workbench] clean so small parts do not get lost.|保持工作台乾淨，小零件才不會弄丟。|furnace;feeder
-We raised the [workbench] so the workers do not have to bend over.|我們把工作台調高，讓作業員不必彎腰。|furnace;kanban
+Lay out all the parts on the [workbench] before you start.|開始前，先把所有零件攤在工作台上。|furnace;pallet
+The [workbench] has a vise and a drawer for tools.|工作台上有一個虎鉗和一個放工具的抽屜。|furnace;foreman
+Keep the [workbench] clean so small parts do not get lost.|保持工作台乾淨，小零件才不會弄丟。|furnace;coolant
+We raised the [workbench] so the workers do not have to bend over.|我們把工作台調高，讓作業員不必彎腰。|furnace;overtime
 The valve is repaired on the [workbench] in the service room.|閥在維修室的工作台上修理。|feeder;furnace
 Each assembler has a [workbench] with good lighting.|每位組裝員都有一張照明良好的工作桌。|furnace;feeder
 
@@ -1077,12 +1077,12 @@ Never stand under the raised forks of a [forklift].|絕對不要站在堆高機�
 Sound the horn when the [forklift] comes to a blind corner.|堆高機開到看不見的轉角時要按喇叭。|ladder;scaffold
 
 @overhead crane|n.|天車；橋式起重機|2
-Use the [overhead crane] to lift the frame onto the machine table.|用天車把機架吊到機台上。|torque wrench;work order
+Use the [overhead crane] to lift the frame onto the machine table.|用天車把機架吊到機台上。|torque wrench;unit cost
 The [overhead crane] in the assembly area can lift ten tons.|組裝區的天車能吊十噸。|torque wrench;due date
 Only trained workers may operate the [overhead crane].|只有受過訓練的人員可以操作天車。|torque wrench;work order
 The [overhead crane] is inspected by an outside company every month.|天車每個月由外部公司檢查一次。|work order;torque wrench
 We had to wait an hour because the [overhead crane] was busy.|天車在忙，我們只好等了一小時。|torque wrench;due date
-Never stand under a load hanging from the [overhead crane].|絕對不要站在天車吊著的貨物下方。|torque wrench;work order
+Never stand under a load hanging from the [overhead crane].|絕對不要站在天車吊著的貨物下方。|torque wrench;labor cost
 
 @hoist|n./v.|吊車；吊起|2|safety
 Use the chain [hoist] to lift the motor.|用鏈條吊車把馬達吊起來。|furnace;workbench
@@ -1100,7 +1100,7 @@ The machine is shipped on a wooden [pallet].|機器放在木棧板上出貨。|f
 Wooden export [pallets] must be heat-treated and stamped.|外銷用的木棧板必須經過熱處理並蓋章。|furnace;workbench
 Do not stack more than three [pallets] on top of each other.|棧板不要疊超過三層。|furnace;feeder
 The forklift moved the [pallet] to the loading dock.|堆高機把棧板移到裝卸平台。|furnace;workbench
-A pallet changer swaps the [pallets] so the machine keeps cutting.|交換工作台裝置會交換托盤，讓機器持續切削。|furnace;workbench
+A pallet changer swaps the [pallets] so the machine keeps cutting.|交換工作台裝置會交換托盤，讓機器持續切削。|furnace;foreman
 
 @bin|n.|料盒；物料箱|2
 Put the screws back in the correct [bin].|把螺絲放回正確的料盒。|furnace;workbench
@@ -1111,17 +1111,17 @@ The parts [bins] are placed within easy reach of the operator.|料盒放在作�
 The washers fell into the wrong [bin], and the assembler used the wrong size.|墊圈掉進錯的料盒，組裝員就用錯了尺寸。|furnace;forklift
 
 @cart|n.|推車；台車|1
-Put the finished parts on the [cart] and push it to inspection.|把完成的零件放上推車，推去檢驗。|furnace;kanban
-The tool [cart] has drawers for wrenches and screwdrivers.|工具推車有放扳手和起子的抽屜。|furnace;kanban
-Heavy parts must not be carried by hand; use a [cart].|重的零件不能用手搬，要用推車。|furnace;kanban
+Put the finished parts on the [cart] and push it to inspection.|把完成的零件放上推車，推去檢驗。|furnace;overtime
+The tool [cart] has drawers for wrenches and screwdrivers.|工具推車有放扳手和起子的抽屜。|kanban;foreman
+Heavy parts must not be carried by hand; use a [cart].|重的零件不能用手搬，要用推車。|furnace;throughput
 Each [cart] holds the parts for one machine.|每台推車放一台機器的零件。|furnace;kanban
-The wheel of the [cart] is broken, so it is hard to push.|推車的輪子壞了，所以很難推。|furnace;kanban
+The wheel of the [cart] is broken, so it is hard to push.|推車的輪子壞了，所以很難推。|kanban;coolant
 We use [carts] to move kits from the warehouse to the line.|我們用推車把配套物料從倉庫送到產線。|furnace;kanban
 
 @material handling|n.|物料搬運|3
 Good [material handling] reduces damage to the parts.|良好的物料搬運能減少零件損傷。|torque wrench;work order
 We bought new carts to improve [material handling] in the warehouse.|我們買了新推車來改善倉庫的物料搬運。|torque wrench;due date
-[Material handling] takes up 20% of the operators' time.|物料搬運占了作業員 20% 的時間。|torque wrench;work order
+[Material handling] takes up 20% of the operators' time.|物料搬運占了作業員 20% 的時間。|torque wrench;due date
 The new layout cut [material handling] distance by half.|新的布置讓物料搬運距離減少一半。|torque wrench;work order
 Cranes, forklifts, and conveyors are all [material handling] equipment.|天車、堆高機和輸送帶都是物料搬運設備。|torque wrench;due date
 Poor [material handling] caused scratches on the polished rods.|物料搬運不當，造成拋光桿表面刮傷。|torque wrench;unit cost
@@ -1129,7 +1129,7 @@ Poor [material handling] caused scratches on the polished rods.|物料搬運不�
 @preventive maintenance|n.|預防保養|2|service
 [Preventive maintenance] is done on every machine on Saturday morning.|每台機器的預防保養都在週六上午進行。|material handling;work order
 The [preventive maintenance] schedule is based on running hours.|預防保養的時程是依運轉時數來排定。|material handling;work order
-Good [preventive maintenance] reduces sudden breakdowns and expensive repairs.|做好預防保養可以減少突發故障和昂貴的維修。|material handling;due date
+Good [preventive maintenance] reduces sudden breakdowns and expensive repairs.|做好預防保養可以減少突發故障和昂貴的維修。|due date;torque wrench
 Changing the filter on time is part of [preventive maintenance].|按時更換濾芯是預防保養的一部分。|material handling;work order
 We offer a [preventive maintenance] contract to our customers.|我們提供客戶預防保養合約。|material handling;due date
 The [preventive maintenance] checklist for this press has 25 items.|這台壓床的預防保養查檢表有 25 個項目。|material handling;work order
@@ -1145,7 +1145,7 @@ After the [breakdown], the customer asked for a faster service response.|故障�
 @clean room|n.|無塵室|3
 Workers must wear special clothes in the [clean room].|作業員在無塵室裡必須穿特殊的衣服。|torque wrench;work order
 The servo valves are assembled in a [clean room].|伺服閥在無塵室裡組裝。|torque wrench;due date
-Dust in the [clean room] is checked every day.|無塵室裡的灰塵每天都要檢測。|torque wrench;work order
+Dust in the [clean room] is checked every day.|無塵室裡的灰塵每天都要檢測。|torque wrench;unit cost
 A [clean room] is expensive to build and to run.|無塵室的建造和運轉成本都很高。|torque wrench;due date
 Chip factories need very large [clean rooms] with strict rules.|晶圓廠需要規定嚴格的超大型無塵室。|torque wrench;work order
 Do not bring paper boxes into the [clean room].|不要把紙箱帶進無塵室。|torque wrench;work order
