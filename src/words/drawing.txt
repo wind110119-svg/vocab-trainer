@@ -212,7 +212,7 @@ The general [notes] are listed above the title block.|一般註記列在標題�
 I missed the [note] about the thread depth and made it too shallow.|我漏看了螺紋深度的註記，結果做得太淺。|arrow;arc
 Please make a [note] of the customer's request in the meeting minutes.|請把客戶的要求記在會議記錄裡。|arrow;arc
 
-@label|n./v.|標籤；標示；貼標籤|1|safety,ship
+@label|n./v.|標籤；標示；貼標籤|1|safety,ship,shop
 Each view has a [label] such as "SECTION A-A".|每個視圖都有一個標示，例如「SECTION A-A」。|arc;edge
 Put a [label] with the part number on the box.|在箱子上貼一張寫有料號的標籤。|arc;fillet
 The [label] under the detail view shows its scale.|局部放大圖下方的標示寫出了它的比例。|fillet;arc
@@ -223,6 +223,9 @@ Read the warning [label] on the drum before you open it.|打開桶子前先看�
 Every chemical container must have a [label] that shows its hazards.|每個化學品容器都必須貼有標示危害的標籤。|posture;bandage
 Stick the shipping [label] on the top of the box, not on the side.|出貨標籤請貼在箱子上面，不要貼側面。|truck;port
 Boxes without a clear [label] often go to the wrong place.|標籤不清楚的箱子常常會送錯地方。|typhoon;border
+The [label] inside the sweater says you must wash it by hand.|毛衣內側的標籤寫著必須手洗。|scale;hole
+Read the [label] on the cream to see if it has anything that is bad for your skin.|看一下面霜上的標籤，確認有沒有對皮膚不好的成分。|radius;thread
+I cut the [label] out of my shirt because it was scratching my neck.|我把襯衫上的標籤剪掉，因為它一直刮我的脖子。|angle;sketch
 
 @symbol|n.|符號|1
 The [symbol] for diameter is a circle with a line through it.|直徑的符號是一個圓中間畫一條斜線。|label;arrow
@@ -354,7 +357,7 @@ A small [deviation] in the bore can cause a leak.|內孔一點小偏差就可能
 Record the [deviation] of each part in the inspection report.|在檢驗報告中記錄每個零件的偏差。|fillet;knurl
 The supplier asked for a [deviation] because the specified material was out of stock.|供應商因為指定材料缺貨，申請了偏差許可（特採）。|fillet;knurl
 
-@fit|n.|配合（孔與軸）|2
+@fit#1|n.|配合（孔與軸）|2
 An H7/g6 [fit] gives a small clearance for a sliding shaft.|H7/g6 配合會給滑動軸留一點小間隙。|offset;knurl
 The bearing needs a press [fit] on the shaft.|軸承在軸上需要壓入配合。|offset;knurl
 The [fit] between the pin and the hole is too tight.|銷和孔之間的配合太緊了。|offset;taper
@@ -728,7 +731,7 @@ The hook on the side is an [undercut], so the mold needs a slide to release it.|
 If we remove this [undercut], the part can come straight out and the mold will be cheaper.|如果拿掉這個倒勾，零件就能直接脫出，模具也會比較便宜。|title block;tolerance
 A soft plastic part can be pulled over a small [undercut] without damage.|軟塑膠件可以強行脫過小倒勾而不受損。|revision;front view
 
-@pocket|n.|凹槽；凹穴|2
+@pocket#1|n.|凹槽；凹穴|2
 Mill a 5 mm deep [pocket] to make the plate lighter.|銑一個 5 mm 深的凹槽，讓板子變輕。|rib;fillet
 The sensor sits in a small [pocket] on the side of the block.|感測器裝在塊件側面的一個小凹槽裡。|rib;taper
 The corners of the [pocket] have the same radius as the end mill.|凹槽轉角的半徑和端銑刀一樣。|rib;taper
@@ -880,7 +883,7 @@ The pulley groove was made by [revolving] a V-shaped sketch.|皮帶輪溝槽是�
 You need an axis line before you can [revolve] the sketch.|要先有軸線才能旋轉草圖。|extrude;deburr
 [Revolve] the profile only 180° to make half a ring.|輪廓只旋轉 180°，做出半個環。|extrude;zoom
 
-@pattern|n./v.|陣列；排列；圖樣|2
+@pattern#1|n./v.|陣列；排列；圖樣|2
 Use a circular [pattern] to copy the hole six times around the flange.|用環形陣列把孔沿法蘭複製成六個。|mirror;layer
 The rectangular [pattern] has 4 rows and 5 columns.|這個矩形陣列有 4 列 5 欄。|layer;mirror
 If you change the first hole, every hole in the [pattern] updates.|改第一個孔，陣列裡的每個孔都會跟著更新。|layer;mirror

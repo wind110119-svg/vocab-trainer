@@ -46,7 +46,7 @@ The [unit price] went up because steel is more expensive.|因為鋼材變貴，�
 Does this [unit price] include tax, or do we need to add 5%?|這個單價含稅嗎？還是要另外加 5%？|lead time;deadline
 We pay a [unit price] of NT$180 for each bearing.|我們每個軸承的單價是新台幣 180 元。|lead time;catalog
 
-@discount|n./v.|折扣|1
+@discount|n./v.|折扣|1|shop
 Can you give us a 5% [discount] for a large order?|大量訂購可以給我們 5% 折扣嗎？|obligation;budget
 We offer a [discount] if you pay within 10 days.|10 天內付款我們就提供折扣。|deposit;sample
 After the [discount], the price is $900 instead of $1,000.|折扣後價格是 900 美元，而不是 1,000 美元。|lead time;sample
@@ -55,6 +55,9 @@ Students and schools get a [discount] on our software licenses.|學生和學校�
 The supplier refused to give us any [discount] on such a small order.|訂單這麼小，供應商不肯給我們任何折扣。|deposit;deadline
 We can [discount] the price by 3% if you pay in cash.|如果付現金，價格可以再折 3%。|approve;deliver
 Without the [discount], this machine would cost more than our budget.|沒有這個折扣的話，這台機器會超出我們的預算。|clause;sample
+If you buy three shirts, you get a 15% [discount] on all of them.|買三件襯衫，全部可享八五折。|receipt;invoice
+Is there a student [discount] on this laptop, or do I have to pay the full price?|這台筆電有學生優惠嗎？還是我得付原價？|shortage;deposit
+Members get a birthday [discount], so I waited until May to buy the coat.|會員有生日優惠，所以我等到五月才買這件大衣。|penalty;tax
 
 @payment terms|n.|付款條件|2
 Our [payment terms] are 30 days after delivery.|我們的付款條件是交貨後 30 天。|specification;budget
@@ -223,13 +226,16 @@ Please read the [contract] carefully before you sign it.|簽名前請仔細閱�
 The [contract] ends in December, so we must renew it.|合約十二月到期，所以我們必須續約。|catalog;sample
 Any change to the price must be written into the [contract].|任何價格變更都必須寫進合約。|sample;deposit
 
-@in stock|phr.|有現貨|2
+@in stock|phr.|有現貨|2|shop
 Is this valve [in stock]? We need it today.|這個閥有現貨嗎？我們今天就要。|valid;competitive
 We have 300 pieces [in stock], so we can ship them today.|我們有 300 個現貨，今天就能出貨。|valid;urgent
 Sorry, this item is not [in stock] right now.|抱歉，這個品項目前沒有現貨。|urgent;competitive
 Standard parts are usually [in stock], so we can ship tomorrow.|標準件通常有現貨，所以我們明天就能出貨。|competitive;valid
 Only items that are [in stock] can be delivered this week.|只有現貨品項可以在本週交貨。|valid;competitive
 If the motor is not [in stock], the lead time is eight weeks.|如果馬達沒有現貨，交期是八週。|valid;urgent
+Do you have this jacket [in stock] in a medium, or only in a large?|這件外套有中號的現貨嗎？還是只有大號？|overdue;out of stock
+The website says there is only one lamp left [in stock], so order it quickly.|網站寫著這盞燈只剩一個現貨，趕快訂。|out of stock;overdue
+We don't have that color [in stock], but we can order it for you.|那個顏色我們沒有現貨，但可以幫您訂。|on time;overdue
 
 @backorder|n./v.|缺貨待補；延後交貨的訂單|3|ship
 This item is on [backorder] and will ship in three weeks.|這個品項缺貨待補，三週後出貨。|budget;sample
@@ -247,13 +253,16 @@ This is the [revised] version of the contract; the old one is no longer valid.|�
 Prices changed, so we need to [revise] our quotation.|價格變動，所以我們需要修改報價。|deliver;sample
 The supplier [revised] its price list after the steel price went up.|鋼價上漲後，供應商修改了價目表。|approve;deliver
 
-@receipt#1|n.|收據|2|travel
+@receipt#1|n.|收據|2|travel,shop
 Please keep the [receipt] for your records in case you need to return it.|請保留收據備查，以防需要退貨。|deposit;discount
 I lost the [receipt], so I can't get my money back.|我把收據弄丟了，所以沒辦法退錢。|quote;sample
 Did the shop give you a [receipt] for the tools?|店家有給你買工具的收據嗎？|inquiry;deposit
 Accounting needs the taxi [receipt] to pay you back.|會計需要計程車收據才能報帳給你。|quote;sample
 Please email me a copy of the [receipt].|請 email 收據副本給我。|commitment;deposit
 Without a [receipt], the company will not pay you back.|沒有收據，公司不會報帳給你。|quote;deposit
+The shirt has a hole, so I'm taking it back with the [receipt] to get my money.|襯衫破了一個洞，所以我要帶著收據拿回去退錢。|discount;tender
+Check your [receipt] before you leave; the cashier scanned the milk twice.|離開前檢查一下收據，收銀員把牛奶掃了兩次。|quote;deposit
+In Taiwan, the number on your [receipt] may win you a prize every two months.|在台灣，你收據上的號碼每兩個月可能會中獎。|budget;catalog
 
 @receipt#2|n.|收到（正式用語）|3|mail,ship
 We confirm [receipt] of your payment and will ship the goods tomorrow.|我們確認已收到您的款項，明天會出貨。|invoice;sample
@@ -375,13 +384,16 @@ We use the [cost breakdown] to find where we can save money.|我們用成本明�
 The supplier refused to give a detailed [cost breakdown].|供應商不肯提供詳細的成本明細。|lead time;signature
 According to the [cost breakdown], heat treatment costs NT$15 per piece.|根據成本明細，熱處理每個要新台幣 15 元。|lead time;deadline
 
-@affordable|adj.|負擔得起的；價格實惠的|2|adj
+@affordable|adj.|負擔得起的；價格實惠的|2|adj,shop
 This machine is more [affordable] than the German one.|這台機器的價格比德國那台實惠。|urgent;valid
 We need an [affordable] solution for small customers.|我們需要一個小客戶負擔得起的方案。|valid;itemized
 The new model is smaller and more [affordable].|新機型更小，價格也更實惠。|urgent;valid
 Prices are still [affordable] even after the increase.|就算漲價了，價格還是負擔得起。|urgent;itemized
 That company makes good-quality tools at [affordable] prices for small workshops.|那家公司為小工作坊做品質好、價格實惠的工具。|urgent;itemized
 Leasing makes expensive equipment more [affordable] for small factories.|租賃讓小工廠比較負擔得起昂貴的設備。|urgent;valid
+This shop has [affordable] clothes for students, with most shirts under 300.|這家店有學生買得起的衣服，大部分襯衫不到 300 元。|overpriced;overdue
+Good shoes don't have to be expensive; this pair is comfortable and [affordable].|好鞋不一定貴，這雙既舒服又買得起。|overpriced;out of stock
+Paying monthly makes the new phone more [affordable] for young people.|按月付款讓年輕人比較買得起新手機。|overdue;wholesale
 
 @reasonable|adj.|合理的|1|adj
 The price is a little high, but it is [reasonable] for this quality.|價格有點高，但以這個品質來說還算合理。|urgent;itemized
@@ -391,13 +403,16 @@ Their request for a 3% increase seems [reasonable].|他們要求漲價 3%，看�
 Please make a [reasonable] offer, and we will consider it.|請提出合理的價格，我們會考慮。|urgent;overpriced
 Is it [reasonable] to ask for a discount on such a small order?|這麼小的訂單要求折扣合理嗎？|urgent;itemized
 
-@overpriced|adj.|定價過高的；太貴的|3
+@overpriced|adj.|定價過高的；太貴的|3|shop
 Their spare parts are [overpriced]; we can buy the same seals for half the price.|他們的備品太貴了，同樣的油封我們用半價就買得到。|affordable;reasonable
 The software is [overpriced] for what it does.|以這套軟體的功能來說，價格太高了。|affordable;urgent
 Customers will not buy an [overpriced] machine, even if the quality is good.|機器就算品質好，價格太高客戶也不會買。|affordable;itemized
 We think the quote is [overpriced] by about 20%.|我們認為這份報價高了大約 20%。|affordable;valid
 Hotels near the trade show are always [overpriced].|展場附近的飯店總是貴得離譜。|affordable;itemized
 If our product is [overpriced], we will lose market share.|如果我們的產品定價太高，就會失去市佔率。|affordable;competitive
+The T-shirts in the museum shop are [overpriced]; the same ones cost half as much outside.|博物館商店的 T 恤賣太貴，外面同樣的只要一半的價錢。|affordable;reasonable
+I think this bag is [overpriced], because it's just plastic with a famous name on it.|我覺得這個包包賣太貴，不過是塑膠加上名牌的名字而已。|affordable;overdue
+Popcorn at the cinema is [overpriced], so we eat before we go.|電影院的爆米花太貴，所以我們去之前會先吃飽。|affordable;wholesale
 
 @cost-effective|adj.|划算的；具成本效益的|2|adj
 Buying a used machine is more [cost-effective] than buying a new one.|買二手機器比買新的划算。|urgent;itemized
@@ -407,13 +422,16 @@ Standard parts are more [cost-effective] than custom parts.|標準件比客製�
 Is it [cost-effective] to repair the old pump, or should we buy a new one?|修舊泵浦划算嗎？還是該買新的？|itemized;overpriced
 The cheapest supplier is not always the most [cost-effective] choice.|最便宜的供應商不一定是最划算的選擇。|overpriced;itemized
 
-@bargain|n./v.|划算的交易；討價還價|2
+@bargain|n./v.|划算的交易；討價還價|2|shop
 At $500, this used drill press is a real [bargain].|這台二手鑽床才 500 美元，真的很划算。|deposit;surcharge
 We tried to [bargain] with the supplier, but the price didn't change.|我們試著跟供應商講價，但價格沒變。|approve;deliver
 Don't expect a [bargain]; their prices are fixed.|別指望撿便宜，他們的價格是固定的。|subtotal;receipt
 He always [bargains] hard when he buys raw materials.|他買原料時總是很會殺價。|approve;estimate
 The old stock was sold at [bargain] prices.|舊庫存以超低價出清。|surcharge;urgent
 Buying the demo machine after the show was a real [bargain].|展覽結束後買下展示機真的很划算。|surcharge;subtotal
+I got these boots for 600 instead of 2,000. What a [bargain]!|這雙靴子原價 2,000，我 600 元就買到了，真划算！|penalty;shortage
+At the flea market, you can [bargain] with the sellers if you buy several things.|在跳蚤市場，如果買好幾樣，可以跟賣家討價還價。|expire;invoice
+She gets up early on sale days to find the best [bargains].|特賣日她都很早起床，去搶最划算的東西。|deadline;contract
 
 @concession|n.|讓步|3
 The supplier made a small [concession] on price to keep our business.|供應商在價格上小小讓步，好留住我們的生意。|surcharge;catalog
@@ -457,13 +475,16 @@ Our distributors earn a [rebate] when they reach their sales target.|經銷商�
 The [rebate] will be deducted from your next order.|回饋金會從您下一張訂單扣抵。|surcharge;subtotal
 We received a [rebate] check of NT$120,000 from our steel supplier.|我們收到鋼材供應商一張新台幣 12 萬元的回饋金支票。|surcharge;subtotal
 
-@deal|n.|交易；生意；划算的價格|1
+@deal|n.|交易；生意；划算的價格|1|shop
 We finally closed the [deal] after three meetings with their manager.|跟他們經理開了三次會後，我們終於談成這筆交易。|surcharge;lead time
 That's a good [deal]: two pumps for the price of one.|兩台泵浦只要一台的價錢，真划算。|surcharge;deposit
 The [deal] includes free training and one year of service.|這筆交易包含免費訓練和一年服務。|surcharge;receipt
 If you pay in cash, we can make a [deal].|如果你付現，我們可以談。|surcharge;subtotal
 The [deal] fell through because the customer's budget was cut.|因為客戶預算被刪，這筆交易沒談成。|surcharge;subtotal
 They signed a five-year supply [deal] with a Korean steel maker.|他們和一家韓國鋼廠簽了五年的供貨合約。|surcharge;subtotal
+Two pizzas for the price of one is a great [deal], so let's get them.|兩個披薩只要一個的價錢，太划算了，我們買吧。|shortage;invoice
+I got a good [deal] on this TV because it was last year's model.|這台電視我買得很划算，因為它是去年的機型。|warehouse;penalty
+The best [deals] are online today, with some phones at half price.|今天網路上最划算，有些手機只要半價。|deadline;clause
 
 @terms and conditions|n.|條款與條件|2
 Please read our [terms and conditions] before placing an order.|下單前請先閱讀我們的條款與條件。|subtotal;deposit
@@ -481,13 +502,16 @@ Please give us a [firm] quote, not an estimate.|請給我們確定的報價，�
 The customer's order is not [firm] until they pay the deposit.|客戶付訂金之前，訂單都不算確定。|itemized;affordable
 Our prices are [firm]; we don't give discounts.|我們不二價，不打折。|urgent;itemized
 
-@order#1|n./v.|訂單；訂購|1
+@order#1|n./v.|訂單；訂購|1|shop
 We received an [order] for 15 machines from Vietnam.|我們接到越南 15 台機器的訂單。|catalog;surcharge
 Please [order] 200 more seals before we run out.|在用完之前請再訂 200 個油封。|estimate;negotiate
 The customer canceled the [order] because of the long lead time.|客戶因為交期太長取消了訂單。|catalog;receipt
 We [ordered] the bearings last week, but they haven't arrived yet.|我們上週就訂了軸承，但還沒到貨。|negotiate;estimate
 This [order] must be shipped by the end of the month.|這張訂單月底前必須出貨。|quote;deadline
 Our biggest [order] this year came from a customer in Thailand.|我們今年最大的一張訂單來自泰國客戶。|catalog;surcharge
+I [ordered] a pair of black shoes online, but they sent me brown ones.|我在網路上訂了一雙黑色鞋子，他們卻寄來棕色的。|return;negotiate
+Your [order] has been shipped and will arrive on Thursday, together with the free gift.|您的訂單已出貨，將於星期四連同贈品一起送達。|discount;budget
+We don't have it in the shop, but we can [order] one for you.|店裡沒有，但我們可以幫您訂一個。|refund;approve
 
 @place an order|phr.|下訂單|1
 We want to [place an order] for 50 hydraulic cylinders.|我們想下 50 支油壓缸的訂單。|lower;approve
@@ -812,13 +836,16 @@ Please pay the remaining [balance] before we ship the machine.|出貨前請付�
 After the deposit, the [balance] of $18,000 is due on delivery.|扣掉訂金後，18,000 美元的尾款在交貨時支付。|SKU;requisition
 The [balance] will be paid by letter of credit.|尾款會以信用狀支付。|SKU;lead time
 
-@installment|n.|分期付款（的一期）|3
+@installment|n.|分期付款（的一期）|3|shop
 We will pay for the machine in three [installments].|我們會分三期支付這台機器的款項。|surcharge;signature
 The first [installment] is due when the order is placed.|第一期款在下單時支付。|catalog;surcharge
 Paying in monthly [installments] helps our cash flow.|按月分期付款對我們的資金周轉有幫助。|rebate;surcharge
 The customer missed the second [installment], so we called them.|客戶沒付第二期款，所以我們打電話給他們。|rebate;surcharge
 The last [installment] is paid after the final inspection.|最後一期款在最終驗收後支付。|SKU;deadline
 Can we pay the balance in two [installments]?|尾款可以分兩期付嗎？|rebate;SKU
+I'm paying for my new phone in 12 monthly [installments] of 2,000 each.|我的新手機分 12 期付款，每期 2,000 元。|discount;receipt
+You can take the sofa home today and pay in six [installments] without interest.|你今天就能把沙發搬回家，分六期零利率付款。|surcharge;catalog
+One more [installment], and the washing machine will be completely paid for.|再繳一期，洗衣機的錢就全部付清了。|refund;sample
 
 @down payment|n.|頭期款；首付|2
 We made a 20% [down payment] on the new press.|我們為新壓床付了 20% 的頭期款。|surcharge;signature
@@ -860,13 +887,16 @@ The [remittance] was sent to the wrong account.|匯款匯到錯的帳戶了。|r
 We check every [remittance] against the open invoices.|我們會把每筆匯款和未結請款單核對。|requisition;SKU
 International [remittances] can take three to five days.|國際匯款可能要三到五天。|requisition;concession
 
-@refund|n./v.|退款；退還|2
+@refund|n./v.|退款；退還|2|shop
 We returned the broken parts and asked for a full [refund].|我們退回壞掉的零件，要求全額退款。|surcharge;commission
 The supplier agreed to [refund] the shipping cost.|供應商同意退還運費。|acknowledge;outsource
 You will get a [refund] within ten working days.|您會在十個工作天內收到退款。|lead time;signature
 The deposit cannot be [refunded] if you cancel the order.|如果取消訂單，訂金不會退還。|outsource;acknowledge
 Instead of a [refund], they offered us a credit for the next order.|他們沒有退款，而是提供下一張訂單可抵用的額度。|surcharge;deadline
 We are still waiting for the [refund] for the overpayment.|我們還在等溢付款項的退款。|surcharge;SKU
+The shoes were too small, so I sent them back and got a full [refund].|鞋子太小，所以我寄回去，拿到全額退款。|invoice;surcharge
+The shop does not give [refunds] on sale items, but you can change the size.|這家店的特價商品不退款，但可以換尺寸。|quote;order
+They [refunded] the money to my credit card three days after I returned the bag.|我退回包包三天後，他們把錢退到我的信用卡。|purchase;negotiate
 
 @credit note|n.|折讓單；貸項通知單|3
 The supplier issued a [credit note] for the damaged parts.|供應商為受損零件開了折讓單。|purchase order;request for quotation
@@ -1108,13 +1138,16 @@ The cylinders will be shipped from [stock] tomorrow.|油壓缸明天會從庫存
 Too much [stock] ties up our cash and takes up space.|庫存太多會積壓資金，也佔空間。|transaction;deadline
 Please check the [stock] before you promise a delivery date.|答應交期之前，請先查一下庫存。|rebate;transaction
 
-@out of stock|phr.|缺貨|1
+@out of stock|phr.|缺貨|1|shop
 Sorry, this valve is [out of stock], but we have a similar model.|抱歉，這個閥缺貨，但我們有類似的型號。|free of charge;itemized
 The motor is [out of stock] until April.|這款馬達缺貨到四月。|free of charge;itemized
 If an item is [out of stock], we will tell you the new delivery date.|如果品項缺貨，我們會告訴您新的交期。|free of charge;itemized
 Because the seals were [out of stock], the machine waited three days.|因為油封缺貨，機器等了三天。|free of charge;itemized
 Popular sizes are often [out of stock], so please order early.|熱門尺寸常常缺貨，所以請提早訂。|free of charge;itemized
 The website shows that this model is [out of stock].|網站上顯示這個型號缺貨。|free of charge;itemized
+Your size is [out of stock] here, but our other shop still has two pairs.|這裡沒有您的尺寸，不過我們另一家店還有兩雙。|on time;affordable
+The toy was [out of stock] everywhere before Christmas, so I couldn't find one.|耶誕節前那款玩具到處都缺貨，所以我找不到。|in stock;negotiable
+Face masks were [out of stock] for weeks, and people lined up when new ones came.|口罩缺貨好幾週，新貨一到大家就去排隊。|affordable;overpriced
 
 @safety stock|n.|安全庫存|3
 We keep a [safety stock] of 100 filters.|我們保有 100 個濾芯的安全庫存。|lump sum;subtotal

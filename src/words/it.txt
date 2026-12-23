@@ -144,13 +144,16 @@ The firewall blocks this [port], so the two programs cannot communicate.|防火�
 Connect the monitor to the HDMI [port] on the left side.|把螢幕接到左側的 HDMI 插孔。|latency;software
 The PLC talks to the PC through a serial [port].|PLC 透過序列埠和電腦通訊。|bandwidth;keyboard
 
-@barcode|n.|條碼|2
+@barcode|n.|條碼|2|shop
 Scan the [barcode] on the box to record the shipment.|掃描箱子上的條碼來登錄出貨。|timeout;webcam
 Each part number has its own [barcode] on the label.|每個料號的標籤上都有自己的條碼。|processor;tablet
 The [barcode] was scratched, so the machine could not read it.|條碼刮花了，機器讀不到。|webcam;processor
 The cashier typed the number by hand because the [barcode] was missing.|條碼不見了，店員只好手動輸入號碼。|loop;cursor
 Print the [barcode] larger so the scanner can read it from far away.|條碼印大一點，掃描器才能從遠處讀到。|docking station;driver
 A [barcode] is a set of black lines that a machine can read.|條碼是一組機器能讀取的黑色線條。|cursor;router
+The [barcode] on the milk wouldn't scan, so the cashier typed in the numbers.|牛奶上的條碼刷不過，收銀員就手動輸入號碼。|password;folder
+At the self-checkout, turn each item until the machine can see its [barcode].|在自助結帳機，把每樣商品轉一轉，直到機器看得到條碼。|browser;password
+Scan the [barcode] with your phone, and the app will show the price in other shops.|用手機掃描條碼，app 就會顯示其他店的價格。|keyboard;username
 
 @QR code|n.|QR 碼；二維條碼|2
 Scan the [QR code] with your phone to open the manual.|用手機掃描 QR 碼就能打開說明書。|checkbox;plugin
@@ -458,7 +461,7 @@ Click the "View" [tab] at the top to change the display.|點上方的「檢視�
 She closed the wrong [tab] and lost the form she was filling in.|她關錯分頁，正在填的表單就不見了。|keyboard;plugin
 Each machine has its own [tab] in the maintenance spreadsheet.|在維修試算表裡，每台機器都有自己的頁籤。|processor;hotspot
 
-@button|n.|按鈕|1
+@button#1|n.|按鈕|1
 Press the red [button] to stop the machine.|按紅色按鈕停止機器。|bandwidth;timeout
 The "Submit" [button] stays gray until you fill in every field.|所有欄位都填好之前，「送出」按鈕會一直是灰色的。|cache;loop
 Which [button] do I click to print the drawing?|列印圖面要按哪個按鈕？|processor;plugin
@@ -546,13 +549,16 @@ I [tapped] the wrong icon and called my boss by mistake.|我點錯圖示，不�
 The operator [taps] "Start" on the tablet to begin each job.|作業員在平板上點「開始」來啟動每張工單。|calculate;log out
 [Tap] and hold the picture for two seconds to save it.|按住圖片兩秒就能儲存。|type;download
 
-@swipe|v.|滑動；刷（卡）|2
+@swipe|v.|滑動；刷（卡）|2|shop
 [Swipe] left with your finger to see the next photo.|用手指往左滑看下一張照片。|compile;type
 You can [swipe] up from the bottom to go back to the home screen.|從底部往上滑就能回到主畫面。|sync;click
 [Swipe] right on the message to reply to it.|在訊息上往右滑就能回覆。|calculate;download
 He [swiped] through the pictures on his phone too quickly.|他手機照片滑得太快了。|compile;type
 The touch screen does not react when I [swipe] with gloves on.|我戴手套滑動時，觸控螢幕沒有反應。|download;print
 [Swipe] down from the top of the screen to see your notifications.|從螢幕頂端往下滑，就能看到通知。|toggle;type
+[Swipe] your card through the machine, and then sign here.|把卡片刷過機器，然後在這裡簽名。|scroll;type
+The cashier [swiped] my credit card three times, but the machine couldn't read it.|收銀員刷了我的信用卡三次，機器都讀不到。|download;print
+You no longer have to [swipe] the card; just hold it above the machine.|現在不用刷卡了，把卡片放在機器上方感應就好。|scroll;upload
 
 @minimize#2|v.|（視窗）最小化|2
 [Minimize] the window if you want to see the desktop.|想看到桌面的話，把視窗最小化。|migrate;type
@@ -603,7 +609,7 @@ Are you sure you want to [delete] this record forever?|你確定要永久刪除�
 Only the administrator can [delete] a user account.|只有管理員可以刪除使用者帳號。|scroll;type
 Select the extra line and press the [Delete] key to remove it.|選取多餘的線，按 Delete 鍵把它刪掉。|save;drag
 
-@save|v.|儲存；存檔|1
+@save#1|v.|儲存；存檔|1
 [Save] your work every ten minutes in case the program crashes.|每十分鐘存一次檔，以免程式當掉。|reboot;delete
 I forgot to [save] the file before the power went out.|停電之前我忘了存檔。|swipe;reboot
 Where did you [save] the test report from last week?|你把上週的測試報告存在哪裡？|minimize;compile
@@ -1077,13 +1083,16 @@ The HMI lost its connection because someone changed the [IP address].|有人改�
 Write the [IP address] of each machine on the network drawing.|把每台機器的 IP 位址寫在網路圖上。|file size;mandatory field
 The router gives each phone an [IP address] automatically.|路由器會自動分配 IP 位址給每支手機。|drop-down menu;recycle bin
 
-@online|adj./adv.|線上的；在線上|1
+@online|adj./adv.|線上的；在線上|1|shop
 You can pay the bill [online] or at a convenience store.|你可以線上繳費，或到便利商店繳。|read-only;blank
 I bought these shoes [online], and they are too small.|這雙鞋是我在網路上買的，結果太小了。|read-only;blank
 The [online] manual is newer than the printed one.|線上說明書比印刷版的新。|blank;corrupted
 All the training courses are [online], so you can study at home.|所有訓練課程都在線上，在家就能學。|offline;corrupted
 The machine must be [online] before we can check it remotely.|機器必須連上網路，我們才能遠端檢查。|offline;blank
 She takes an [online] English class with a teacher in the Philippines.|她上線上英文課，老師在菲律賓。|read-only;corrupted
+I saw the lamp in a shop but bought it [online], because it was cheaper on the website.|我在店裡看到這盞燈，但在網路上買，因為網站上比較便宜。|offline;manually
+Many small shops closed after people started to buy everything [online].|大家開始什麼都在網路上買之後，很多小店就關門了。|offline;upside down
+It's hard to buy shoes [online], because you can't try them on first.|在網路上買鞋很難，因為不能先試穿。|in person;offline
 
 @offline|adj./adv.|離線的；未連線的|2
 Download the map so you can use it [offline] in the mountains.|先下載地圖，在山上沒網路也能用。|online;user-friendly
