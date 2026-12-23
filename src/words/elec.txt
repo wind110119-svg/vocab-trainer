@@ -2,7 +2,7 @@
 @electricity|n.|電；電力|1
 The machine uses a lot of [electricity] when the heaters are on.|加熱器開著時，這台機器很耗電。|resistance;polarity
 Never touch a damaged cable, because [electricity] can still flow through it.|不要碰損壞的電線，電還是可能從裡面流過。|insulation;frequency
-The factory pays more for [electricity] during peak hours in summer.|夏季尖峰時段，工廠的用電費率比較高。|resistance;polarity
+The factory pays more for [electricity] during peak hours in summer.|夏季尖峰時段，工廠的用電費率比較高。|resistance;insulation
 Static [electricity] can damage the chips on the control board.|靜電可能損壞控制板上的晶片。|frequency;insulation
 The typhoon cut off [electricity] to the whole industrial park for six hours.|颱風讓整個工業區停電六個小時。|insulation;resistance
 Our new solar panels produce enough [electricity] for all the office lights.|我們新裝的太陽能板發的電，足夠供應辦公室所有照明。|resistance;polarity
@@ -32,41 +32,41 @@ I use an [electric] toothbrush every morning and every night.|我每天早晚都
 @voltage|n.|電壓|1
 The supply [voltage] in our factory is 380 V, three-phase.|我們工廠的供電電壓是三相 380 V。|frequency;resistance
 Check that the [voltage] at the terminals is 380 V before you connect the motor.|接馬達之前，先確認端子上的電壓是 380 V。|polarity;resistance
-Most control circuits use a low [voltage] of 24 V DC.|大部分控制迴路使用 24 V 直流低電壓。|frequency;resistance
+Most control circuits use a low [voltage] of 24 V DC.|大部分控制迴路使用 24 V 直流低電壓。|frequency;insulation
 High [voltage] can kill, so keep the cabinet door locked.|高壓電會致命，所以電控箱門要上鎖。|frequency;polarity
-The [voltage] dropped to 190 V when the big compressor started.|大型空壓機啟動時，電壓掉到 190 V。|polarity;frequency
+The [voltage] dropped to 190 V when the big compressor started.|大型空壓機啟動時，電壓掉到 190 V。|frequency;solenoid
 This power supply converts 220 V AC into a [voltage] of 24 V DC.|這個電源供應器把 220 V 交流電轉成 24 V 直流電壓。|polarity;resistance
 A multimeter shows the [voltage] between two points in a circuit.|三用電錶可以顯示電路中兩點之間的電壓。|polarity;frequency
-Customers in Japan need a different [voltage] and plug type.|日本客戶需要不同的電壓和插頭規格。|resistance;polarity
+Customers in Japan need a different [voltage] and plug type.|日本客戶需要不同的電壓和插頭規格。|insulation;resistance
 
 @current#1|n.|電流|1
 The motor draws a [current] of 12 A at full load.|馬達在滿載時的電流是 12 A。|voltage;frequency
-Too much [current] will make the fuse blow.|電流太大，保險絲就會燒斷。|polarity;frequency
+Too much [current] will make the fuse blow.|電流太大，保險絲就會燒斷。|frequency;insulation
 Use a clamp meter to measure the [current] in amps without cutting the wire.|用鉤錶就能量出幾安培的電流，不必把電線剪開。|voltage;polarity
-The starting [current] of this motor is six times its rated value.|這顆馬達的啟動電流是額定值的六倍。|voltage;polarity
+The starting [current] of this motor is six times its rated value.|這顆馬達的啟動電流是額定值的六倍。|voltage;conduit
 Electric [current] flows from the positive terminal to the negative terminal.|電流從正極流向負極。|voltage;resistance
 The relay contacts can carry a [current] of up to 10 A.|這個繼電器接點最多可承受 10 A 的電流。|voltage;frequency
-If the [current] keeps rising, the motor is probably overloaded.|如果電流一直上升，馬達大概是過載了。|polarity;resistance
+If the [current] keeps rising, the motor is probably overloaded.|如果電流一直上升，馬達大概是過載了。|resistance;insulation
 A thin wire cannot carry a large [current] safely.|細的電線無法安全地承載大電流。|polarity;frequency
 
 @power#1|n.|電源；電力；功率|1
-Turn off the [power] before you open the control box.|打開控制箱之前，先把電源關掉。|polarity;frequency
+Turn off the [power] before you open the control box.|打開控制箱之前，先把電源關掉。|frequency;insulation
 The motor has a [power] of 7.5 kW.|這顆馬達的功率是 7.5 kW。|voltage;current
 We lost [power] for two hours because of the storm.|因為暴風雨，我們停電兩個小時。|polarity;resistance
 The green light shows that the [power] is on.|綠燈亮表示電源已經開啟。|resistance;frequency
-A bigger heater needs more [power] and a thicker cable.|比較大的加熱器需要更大的功率和更粗的電纜。|polarity;resistance
+A bigger heater needs more [power] and a thicker cable.|比較大的加熱器需要更大的功率和更粗的電纜。|resistance;thermostat
 The [power] switch is on the back of the machine.|電源開關在機器後面。|polarity;frequency
-Unplug the [power] cord when the tester is not in use.|測試機不用時，把電源線拔掉。|polarity;frequency
+Unplug the [power] cord when the tester is not in use.|測試機不用時，把電源線拔掉。|frequency;magnet
 A UPS keeps the server running if the main [power] fails.|主電源故障時，UPS 能讓伺服器繼續運作。|polarity;frequency
 
 @circuit|n.|電路；迴路|1|hyd
 The lights and the machines should be on different [circuits].|照明和機台應該接在不同的迴路上。|pulse;polarity
-There is a break somewhere in the [circuit], so the lamp won't light.|電路某處斷了，所以燈不會亮。|polarity;frequency
+There is a break somewhere in the [circuit], so the lamp won't light.|電路某處斷了，所以燈不會亮。|frequency;setpoint
 The control [circuit] runs on 24 V, not 220 V.|控制迴路用 24 V，不是 220 V。|polarity;frequency
-Our engineer designed a simple [circuit] to test the sensors.|我們的工程師設計了一個簡單的電路來測試感測器。|polarity;frequency
+Our engineer designed a simple [circuit] to test the sensors.|我們的工程師設計了一個簡單的電路來測試感測器。|frequency;voltage
 Each [circuit] in the panel has its own breaker.|配電盤裡每個迴路都有自己的斷路器。|polarity;frequency
-The current stops flowing when the [circuit] is open.|電路斷開時，電流就停止流動。|polarity;frequency
-Please mark the [circuit] number on every cable.|請在每條電纜上標示迴路編號。|polarity;voltage
+The current stops flowing when the [circuit] is open.|電路斷開時，電流就停止流動。|frequency;solder
+Please mark the [circuit] number on every cable.|請在每條電纜上標示迴路編號。|voltage;frequency
 A safety [circuit] stops the machine when the door opens.|門一打開，安全迴路就會讓機器停止。|polarity;frequency
 Oil in this [circuit] flows from the pump through the valve to the cylinder and back to the tank.|這個油壓迴路的油從泵浦經過閥流到油壓缸，再回到油箱。|gripper;reservoir
 Add a check valve to the hydraulic [circuit] so that the load cannot fall.|在油壓迴路裡加一個單向閥，負載才不會掉下來。|viscosity;voltage
@@ -77,7 +77,7 @@ The [resistance] of this heater should be about 32 ohms.|這個加熱器的電�
 A long, thin wire has a higher [resistance] than a short, thick one.|又細又長的電線，電阻比又粗又短的高。|polarity;frequency
 Always measure the [resistance] of a part with the power off.|量零件的電阻時，一定要先斷電。|voltage;current
 If the [resistance] is zero, the coil is shorted.|如果電阻是零，線圈就是短路了。|frequency;polarity
-A loose connection increases the [resistance] and makes the terminal hot.|接觸不良會讓電阻變大，端子因此發熱。|frequency;polarity
+A loose connection increases the [resistance] and makes the terminal hot.|接觸不良會讓電阻變大，端子因此發熱。|frequency;copper
 The motor winding showed an unusually high [resistance] between two phases.|馬達繞組有兩相之間的電阻異常偏高。|frequency;polarity
 
 @short circuit|n.|短路|2
@@ -106,11 +106,11 @@ The bare [conductor] was touching the metal frame.|裸露的導線碰到了金�
 
 @insulation|n.|絕緣；絕緣層|2
 The cable [insulation] near the heater was cracked by the heat.|電纜的絕緣層被高溫弄裂了。|polarity;frequency
-Check the [insulation] resistance of the motor once a year.|每年檢查一次馬達的絕緣電阻。|polarity;frequency
+Check the [insulation] resistance of the motor once a year.|每年檢查一次馬達的絕緣電阻。|frequency;setpoint
 Rats chewed through the [insulation] on the power cable.|老鼠把電源線的絕緣層咬破了。|polarity;resistance
-Poor [insulation] can give someone an electric shock.|絕緣不良可能讓人觸電。|polarity;frequency
+Poor [insulation] can give someone an electric shock.|絕緣不良可能讓人觸電。|resistance;firmware
 Use wires with [insulation] rated for 105°C near the heater.|加熱器附近要用絕緣耐溫 105°C 的電線。|polarity;frequency
-Moisture inside the motor lowered its [insulation] resistance.|馬達內部受潮，使絕緣電阻下降。|polarity;frequency
+Moisture inside the motor lowered its [insulation] resistance.|馬達內部受潮，使絕緣電阻下降。|frequency;charger
 
 @polarity|n.|極性|3
 Check the [polarity] before you connect the battery.|接電池之前先確認極性。|frequency;resistance
@@ -139,9 +139,9 @@ This small fan runs on 12 V [direct current] from the power supply.|這個小風
 @frequency|n.|頻率|2
 The power [frequency] is 60 Hz in Taiwan and 50 Hz in China.|台灣的電源頻率是 60 Hz，中國是 50 Hz。|voltage;polarity
 The inverter changes the [frequency] to control the motor speed.|變頻器改變頻率來控制馬達轉速。|polarity;resistance
-At a higher [frequency], the motor turns faster.|頻率越高，馬達轉得越快。|polarity;resistance
+At a higher [frequency], the motor turns faster.|頻率越高，馬達轉得越快。|insulation;resistance
 Set the output [frequency] to 45 Hz for a lower conveyor speed.|把輸出頻率設在 45 Hz，讓輸送帶速度慢一點。|polarity;resistance
-The sensor sends pulses at a [frequency] of 1 kHz.|感測器以 1 kHz 的頻率發送脈波。|polarity;resistance
+The sensor sends pulses at a [frequency] of 1 kHz.|感測器以 1 kHz 的頻率發送脈波。|resistance;magnet
 Machines exported to Europe must run at a [frequency] of 50 Hz.|外銷歐洲的機器必須能在 50 Hz 的頻率下運轉。|polarity;resistance
 
 @phase#1|n.|相（電源的相）|2
@@ -223,35 +223,35 @@ The gauge needle [fluctuated] so much that we could not read the pressure.|壓�
 
 @energy|n.|能源；能量|1
 Inverters can save a lot of [energy] on pumps and fans.|變頻器可以讓泵浦和風扇省下很多能源。|polarity;resistance
-The company wants to cut its [energy] costs by ten percent this year.|公司今年想把能源成本降低一成。|polarity;frequency
-Solar [energy] provides about 20 percent of the factory's electricity.|太陽能供應工廠大約兩成的電力。|polarity;frequency
+The company wants to cut its [energy] costs by ten percent this year.|公司今年想把能源成本降低一成。|polarity;insulation
+Solar [energy] provides about 20 percent of the factory's electricity.|太陽能供應工廠大約兩成的電力。|frequency;copper
 A capacitor stores electrical [energy] for a short time.|電容會短時間儲存電能。|frequency;polarity
-Turning off idle machines is the easiest way to save [energy].|關掉閒置的機器是最簡單的節能方法。|polarity;resistance
+Turning off idle machines is the easiest way to save [energy].|關掉閒置的機器是最簡單的節能方法。|resistance;ferrule
 The heat from the compressor is wasted [energy] that we could reuse.|空壓機產生的熱是浪費掉的能量，我們可以回收利用。|polarity;frequency
 
 @resistor|n.|電阻器|2
 Add a 1 k-ohm [resistor] in series with the LED.|在 LED 上串聯一個 1 千歐姆的電阻。|transformer;relay
-The color bands on the [resistor] show its value.|電阻上的色環代表它的阻值。|fuse;relay
+The color bands on the [resistor] show its value.|電阻上的色環代表它的阻值。|relay;buzzer
 One [resistor] on the board was burned and turned black.|板子上有一顆電阻燒焦變黑了。|generator;charger
 A brake [resistor] absorbs energy when the inverter slows the motor down.|變頻器讓馬達減速時，煞車電阻會吸收能量。|charger;solar panel
 We replaced the broken [resistor] with one of the same value.|我們換上一顆同阻值的電阻取代壞掉的那顆。|generator;transformer
 The termination [resistor] at the end of the network cable is missing.|網路線末端的終端電阻不見了。|generator;charger
 
 @capacitor|n.|電容|2
-The [capacitor] on the power board swelled and leaked.|電源板上的電容膨脹漏液了。|switch;fuse
+The [capacitor] on the power board swelled and leaked.|電源板上的電容膨脹漏液了。|switch;conduit
 A single-phase motor needs a start [capacitor] to begin turning.|單相馬達需要啟動電容才能開始轉動。|fuse;plug
 Wait five minutes after power-off; the [capacitors] in the inverter are still charged.|斷電後等五分鐘，變頻器裡的電容還帶著電。|switch;plug
 The [capacitor] stores energy and releases it very quickly.|電容儲存能量，並能非常快速地釋放。|fuse;switch
-Old electrolytic [capacitors] often cause power supply failures.|老化的電解電容常是電源供應器故障的原因。|plug;switch
+Old electrolytic [capacitors] often cause power supply failures.|老化的電解電容常是電源供應器故障的原因。|plug;magnet
 Check the value printed on the [capacitor] before you order a new one.|訂新品之前，先確認電容上印的規格值。|plug;fuse
 
 @coil|n.|線圈|2|hyd
-The relay clicks when its [coil] is energized.|繼電器線圈一通電就會發出喀噠聲。|plug;fuse
+The relay clicks when its [coil] is energized.|繼電器線圈一通電就會發出喀噠聲。|plug;insulation
 The solenoid valve [coil] is hot because the voltage is too high.|電壓太高，所以電磁閥線圈很燙。|plug;outlet
 Measure the resistance of the [coil] to see if it is burned out.|量線圈的電阻，看看是不是燒掉了。|outlet;plug
 We ordered a 24 V DC [coil] for the contactor.|我們幫電磁接觸器訂了 24 V 直流線圈。|plug;outlet
 The motor has three [coils] wound around the stator.|馬達有三組線圈繞在定子上。|plug;outlet
-A [coil] of copper wire becomes a magnet when current flows through it.|銅線繞成的線圈通電後會變成磁鐵。|fuse;plug
+A [coil] of copper wire becomes a magnet when current flows through it.|銅線繞成的線圈通電後會變成磁鐵。|plug;conduit
 The [coil] pulls the spool of the valve when current flows through it.|電流通過時，線圈會吸動閥芯。|breather;hose
 You can change the [coil] of the solenoid valve without draining the oil.|更換電磁閥的線圈時，不需要把油排掉。|reservoir;pipe
 The valve does not click, so the [coil] may have no power.|閥沒有發出喀噠聲，可能是線圈沒有電。|orifice;piston
@@ -273,28 +273,28 @@ We use [transistor] outputs for the servo pulse signals.|伺服的脈波訊號�
 A shorted [transistor] kept the valve on all the time.|一顆短路的電晶體讓電磁閥一直處於開啟狀態。|magnet;generator
 
 @circuit board|n.|電路板|1
-The [circuit board] inside the controller is covered with dust.|控制器裡面的電路板布滿灰塵。|power cord;extension cord
+The [circuit board] inside the controller is covered with dust.|控制器裡面的電路板布滿灰塵。|electric shock;voltage drop
 Hold the [circuit board] by its edges and wear a wrist strap.|拿電路板要拿邊緣，而且要戴靜電手環。|power cord;power strip
-Water damaged the [circuit board], so we have to replace it.|電路板泡水壞了，所以我們必須換掉。|power strip;extension cord
-The supplier solders all the chips onto the [circuit board] by machine.|供應商用機器把所有晶片焊到電路板上。|power cord;power strip
+Water damaged the [circuit board], so we have to replace it.|電路板泡水壞了，所以我們必須換掉。|voltage drop;power outage
+The supplier solders all the chips onto the [circuit board] by machine.|供應商用機器把所有晶片焊到電路板上。|power cord;voltage drop
 A burn mark on the [circuit board] showed where the short circuit was.|電路板上的燒痕顯示短路發生的位置。|power strip;extension cord
-Every [circuit board] is tested before it is installed in the machine.|每片電路板在裝進機器之前都要測試。|power cord;extension cord
+Every [circuit board] is tested before it is installed in the machine.|每片電路板在裝進機器之前都要測試。|power outage;magnetic field
 
 @chip#1|n.|晶片|1
 The factory that makes these [chips] needs extremely clean rooms.|製造這些晶片的工廠需要極度潔淨的無塵室。|magnet;fuse
 The main [chip] on the board controls all the inputs and outputs.|板子上的主晶片控制所有輸入輸出。|magnet;fuse
-Taiwan makes most of the world's advanced [chips].|全世界大部分的先進晶片是台灣製造的。|magnet;fuse
-Static electricity can destroy a [chip] in an instant.|靜電可以瞬間毀掉一顆晶片。|magnet;fuse
+Taiwan makes most of the world's advanced [chips].|全世界大部分的先進晶片是台灣製造的。|magnet;electrician
+Static electricity can destroy a [chip] in an instant.|靜電可以瞬間毀掉一顆晶片。|magnet;conduit
 The memory [chip] stores the machine parameters even when the power is off.|記憶體晶片在斷電時也能保存機台參數。|magnet;plug
 This sensor has a small [chip] that processes the signal.|這顆感測器內有一顆小晶片處理訊號。|magnet;plug
 
 @LED|n.|發光二極體；LED|1
-A green [LED] shows that the sensor detects the target.|綠色 LED 亮代表感測器偵測到目標物。|fuse;plug
+A green [LED] shows that the sensor detects the target.|綠色 LED 亮代表感測器偵測到目標物。|plug;magnet
 We replaced all the old lamps in the workshop with [LED] lights.|我們把廠房的舊燈全部換成 LED 燈。|fuse;plug
 The red [LED] on the inverter is blinking, so check the alarm code.|變頻器上的紅色 LED 在閃，檢查一下警報代碼。|fuse;plug
 An [LED] uses much less power than an old light bulb.|LED 的耗電量比舊式燈泡低很多。|fuse;capacitor
-If the power [LED] is off, the module has no power.|如果電源 LED 沒亮，代表模組沒有電。|fuse;plug
-Each input on the PLC has an [LED] that lights up when it is on.|PLC 每個輸入點都有一顆 LED，訊號進來時會亮。|fuse;plug
+If the power [LED] is off, the module has no power.|如果電源 LED 沒亮，代表模組沒有電。|frequency;magnet
+Each input on the PLC has an [LED] that lights up when it is on.|PLC 每個輸入點都有一顆 LED，訊號進來時會亮。|plug;ferrule
 
 @electronic|adj.|電子的|1
 Please keep all [electronic] devices away from the strong magnets.|請讓所有電子設備遠離那些強磁鐵。|three-phase;waterproof
@@ -306,11 +306,11 @@ Old [electronic] waste must be sent to a licensed recycler.|廢棄電子產品�
 
 @electronics|n.|電子產品；電子學；電子電路|2
 The [electronics] in the control box are cooled by a small fan.|控制箱裡的電子電路由一個小風扇散熱。|polarity;insulation
-He studied [electronics] in college before joining our company.|他進公司前在大學念電子。|polarity;insulation
+He studied [electronics] in college before joining our company.|他進公司前在大學念電子。|insulation;voltage drop
 Consumer [electronics] like phones and laptops use very small motors.|手機、筆電這類消費性電子產品用的馬達非常小。|insulation;polarity
 Taiwan's [electronics] industry depends heavily on exports to the U.S.|台灣的電子產業高度依賴對美國的出口。|polarity;insulation
 Moisture is the biggest enemy of [electronics] in a factory.|在工廠裡，濕氣是電子設備最大的敵人。|polarity;frequency
-The machine's [electronics] were designed by our partner in Taichung.|這台機器的電控部分是台中的合作廠商設計的。|polarity;frequency
+The machine's [electronics] were designed by our partner in Taichung.|這台機器的電控部分是台中的合作廠商設計的。|frequency;copper
 
 @transformer|n.|變壓器|2
 The [transformer] steps 380 V down to 220 V for the control circuit.|變壓器把 380 V 降到 220 V 給控制迴路用。|rectifier;generator
@@ -330,10 +330,10 @@ The welding machine has a [rectifier] that gives a steady DC arc.|這台電焊�
 
 @power supply|n.|電源供應器；電源|1
 The 24 V [power supply] for the sensors is in the top left of the cabinet.|感測器用的 24 V 電源供應器在電控箱左上方。|power strip;power cord
-If the 24 V [power supply] fails, the whole control system stops.|24 V 電源供應器一壞，整個控制系統就停了。|heat sink;terminal block
-We need a [power supply] of at least 10 A for all these valves.|這些電磁閥全部加起來，需要至少 10 A 的電源供應器。|power strip;power cord
+If the 24 V [power supply] fails, the whole control system stops.|24 V 電源供應器一壞，整個控制系統就停了。|light bulb;terminal block
+We need a [power supply] of at least 10 A for all these valves.|這些電磁閥全部加起來，需要至少 10 A 的電源供應器。|cable tray;light bulb
 The machine needs a stable [power supply], so we added a voltage stabilizer.|機器需要穩定的電源，所以我們加裝了穩壓器。|extension cord;power strip
-Check the output of the [power supply] with a multimeter.|用三用電錶檢查電源供應器的輸出。|heat sink;cooling fan
+Check the output of the [power supply] with a multimeter.|用三用電錶檢查電源供應器的輸出。|cooling fan;thermostat
 The customer's [power supply] is 440 V, 60 Hz.|客戶端的電源是 440 V、60 Hz。|power strip;power cord
 
 @generator|n.|發電機|2
@@ -347,9 +347,9 @@ The [generator] did not start because its battery was flat.|發電機沒有啟�
 @magnet|n.|磁鐵|2
 A strong [magnet] holds the drawings on the steel cabinet door.|強力磁鐵把圖面吸在鐵製櫃門上。|fuse;diode
 The magnetic sensor detects the [magnet] inside the cylinder piston.|磁簧感測器偵測氣缸活塞裡的磁鐵。|fuse;resistor
-Use a [magnet] to pick up the steel chips from the floor.|用磁鐵把地上的鐵屑吸起來。|fuse;resistor
+Use a [magnet] to pick up the steel chips from the floor.|用磁鐵把地上的鐵屑吸起來。|resistor;relay
 The motor rotor has permanent [magnets] instead of windings.|這顆馬達的轉子用永久磁鐵取代繞組。|fuse;resistor
-Never put a strong [magnet] near a hard disk or a watch.|強磁鐵絕對不要靠近硬碟或手錶。|fuse;resistor
+Never put a strong [magnet] near a hard disk or a watch.|強磁鐵絕對不要靠近硬碟或手錶。|resistor;ferrule
 The [magnet] lost its strength after it was heated to 300°C.|這塊磁鐵加熱到 300°C 之後就失去磁力了。|fuse;capacitor
 
 @magnetic field|n.|磁場|3
@@ -370,19 +370,19 @@ Replace the [solenoid] but keep the valve body on the manifold.|只要換電磁�
 
 @heat sink|n.|散熱片|3
 The power transistor is mounted on an aluminum [heat sink].|功率電晶體裝在一片鋁製散熱片上。|light bulb;power strip
-Dust on the [heat sink] made the inverter overheat.|散熱片上的灰塵讓變頻器過熱了。|power strip;light bulb
+Dust on the [heat sink] made the inverter overheat.|散熱片上的灰塵讓變頻器過熱了。|light bulb;setpoint
 Put a thin layer of thermal paste between the chip and the [heat sink].|在晶片和散熱片之間塗一層薄薄的散熱膏。|power strip;light bulb
 The [heat sink] fins should be vertical so that hot air can rise.|散熱片的鰭片要垂直，熱空氣才能往上排。|power strip;extension cord
-A larger [heat sink] keeps the drive below 60°C.|大一點的散熱片能讓驅動器保持在 60°C 以下。|power strip;light bulb
+A larger [heat sink] keeps the drive below 60°C.|大一點的散熱片能讓驅動器保持在 60°C 以下。|light bulb;ferrule
 The [heat sink] is too hot to touch after an hour of operation.|運轉一小時後，散熱片燙到不能碰。|power strip;extension cord
 
 @cooling fan|n.|散熱風扇|1
-The [cooling fan] on the cabinet door has stopped turning.|電控箱門上的散熱風扇不轉了。|power strip;light bulb
+The [cooling fan] on the cabinet door has stopped turning.|電控箱門上的散熱風扇不轉了。|light bulb;wiring diagram
 Clean the filter of the [cooling fan] every month.|每個月清潔散熱風扇的濾網。|light bulb;power strip
 The inverter shows an alarm when its [cooling fan] fails.|變頻器的散熱風扇故障時，會顯示警報。|light bulb;power strip
-We added a second [cooling fan] because the cabinet was too hot in summer.|夏天電控箱太熱，所以我們加裝了第二個散熱風扇。|power strip;light bulb
+We added a second [cooling fan] because the cabinet was too hot in summer.|夏天電控箱太熱，所以我們加裝了第二個散熱風扇。|power strip;wiring diagram
 The noise is coming from a worn bearing in the [cooling fan].|噪音來自散熱風扇裡磨損的軸承。|light bulb;power strip
-The motor has a [cooling fan] on the back end of the shaft.|馬達軸的後端有一個散熱風扇。|power strip;light bulb
+The motor has a [cooling fan] on the back end of the shaft.|馬達軸的後端有一個散熱風扇。|power strip;circuit board
 
 @heater|n.|加熱器；發熱管|1
 The mold [heater] takes about 30 minutes to reach 80°C.|模具加熱器大約要 30 分鐘才能加熱到 80°C。|buzzer;encoder
@@ -393,20 +393,20 @@ A cabinet [heater] prevents water from forming inside in winter.|電控箱加熱
 The [heater] draws 9 A, so it needs its own breaker.|這支加熱器電流 9 A，所以需要獨立的斷路器。|buzzer;encoder
 
 @light bulb|n.|燈泡|1
-The [light bulb] in the meeting room burned out again.|會議室的燈泡又燒掉了。|heat sink;power strip
-Replace the old [light bulbs] in the warehouse with LED tubes.|把倉庫裡的舊燈泡換成 LED 燈管。|heat sink;cooling fan
-The [light bulb] in the ceiling lamp is too dim for reading drawings.|天花板燈具的燈泡太暗，看圖面不清楚。|heat sink;circuit board
-An old [light bulb] wastes most of its energy as heat.|舊式燈泡把大部分能量浪費成熱。|heat sink;terminal block
+The [light bulb] in the meeting room burned out again.|會議室的燈泡又燒掉了。|power strip;wire harness
+Replace the old [light bulbs] in the warehouse with LED tubes.|把倉庫裡的舊燈泡換成 LED 燈管。|cooling fan;cable tray
+The [light bulb] in the ceiling lamp is too dim for reading drawings.|天花板燈具的燈泡太暗，看圖面不清楚。|circuit board;power outage
+An old [light bulb] wastes most of its energy as heat.|舊式燈泡把大部分能量浪費成熱。|terminal block;cable gland
 The [light bulb] flickers, so the socket may be loose.|燈泡會閃爍，所以燈座可能鬆了。|heat sink;cooling fan
 We keep spare [light bulbs] for the machine work lights in the store room.|機台工作燈的備用燈泡放在倉庫裡。|heat sink;circuit board
 
 @power strip|n.|延長線插座；排插|1
 Do not plug the heater into a [power strip]; use the wall outlet.|加熱器不要插在延長線插座上，要直接插牆壁插座。|heat sink;circuit board
-The [power strip] under my desk has six outlets and a switch.|我桌下的排插有六個插座和一個開關。|heat sink;light bulb
+The [power strip] under my desk has six outlets and a switch.|我桌下的排插有六個插座和一個開關。|light bulb;circuit board
 Too many devices on one [power strip] can cause it to overheat.|一個排插接太多電器，可能會過熱。|heat sink;circuit board
-Buy a [power strip] with surge protection for the computers.|電腦要買有突波保護功能的排插。|heat sink;light bulb
-The [power strip] was melted because someone plugged in a 2,000-watt kettle.|有人插了兩千瓦的熱水壺，排插都熔了。|heat sink;cooling fan
-Switch off the [power strip] before you leave the office for the weekend.|週末離開辦公室前，把排插的開關關掉。|heat sink;terminal block
+Buy a [power strip] with surge protection for the computers.|電腦要買有突波保護功能的排插。|light bulb;cable tray
+The [power strip] was melted because someone plugged in a 2,000-watt kettle.|有人插了兩千瓦的熱水壺，排插都熔了。|cooling fan;light curtain
+Switch off the [power strip] before you leave the office for the weekend.|週末離開辦公室前，把排插的開關關掉。|terminal block;conduit
 
 @connect|v.|連接；接上|1
 [Connect] the red wire to terminal 1 and the black wire to terminal 2.|紅線接 1 號端子，黑線接 2 號端子。|isolate;dissipate
@@ -417,7 +417,7 @@ Is the machine [connected] to the factory network yet?|機器已經連上工廠�
 We [connected] the two panels with a 10-meter cable.|我們用一條 10 公尺的電纜把兩個電控箱連起來。|dissipate;fluctuate
 
 @display|n./v.|顯示器；顯示|1|it
-The [display] on the inverter shows the output frequency.|變頻器的顯示器上顯示輸出頻率。|buzzer;fuse
+The [display] on the inverter shows the output frequency.|變頻器的顯示器上顯示輸出頻率。|buzzer;magnet
 The screen [displays] an alarm message when the door is open.|門開著時，螢幕會顯示警報訊息。|dissipate;isolate
 The temperature controller has a red LED [display].|這個溫控器有紅色的 LED 顯示幕。|buzzer;fuse
 The [display] went black, but the machine is still running.|顯示器黑掉了，但機器仍在運轉。|buzzer;fuse
@@ -428,76 +428,76 @@ The app [displays] prices in NT dollars by default.|這個 app 預設用新台�
 @electric vehicle|n.|電動車|2
 An [electric vehicle] has fewer moving parts than a gasoline car.|電動車的運動零件比汽油車少。|power strip;light bulb
 We installed charging stations for [electric vehicles] in the employee parking lot.|我們在員工停車場裝了電動車充電站。|power strip;light bulb
-The battery is the most expensive part of an [electric vehicle].|電池是電動車最貴的零件。|power strip;solar panel
+The battery is the most expensive part of an [electric vehicle].|電池是電動車最貴的零件。|solar panel;terminal block
 More customers are using our presses to make [electric vehicle] parts.|越來越多客戶用我們的壓床生產電動車零件。|power strip;light bulb
-It takes about eight hours to fully charge the [electric vehicle] at home.|在家把電動車充飽大約要八小時。|power strip;solar panel
-Demand for [electric vehicles] is pushing up the price of copper.|電動車的需求正推高銅價。|power strip;light bulb
+It takes about eight hours to fully charge the [electric vehicle] at home.|在家把電動車充飽大約要八小時。|light bulb;cable tray
+Demand for [electric vehicles] is pushing up the price of copper.|電動車的需求正推高銅價。|power outage;light bulb
 
 @terminal#2|n.|端子；接線端|2
 Tighten every [terminal] in the panel after the machine has run for a month.|機器運轉一個月後，把配電盤裡每個端子都鎖緊一遍。|LED;magnet
-The wire came loose from the [terminal] and caused an alarm.|電線從端子鬆脫，引發警報。|fuse;LED
+The wire came loose from the [terminal] and caused an alarm.|電線從端子鬆脫，引發警報。|magnet;LED
 Connect the positive wire to the red [terminal] of the battery.|正極線接到電池的紅色端子。|fuse;LED
-The motor [terminals] are marked U, V, and W.|馬達的接線端子標示為 U、V、W。|fuse;LED
+The motor [terminals] are marked U, V, and W.|馬達的接線端子標示為 U、V、W。|LED;buzzer
 A burned [terminal] usually means the screw was not tight.|端子燒焦通常代表螺絲沒鎖緊。|fuse;LED
-Use a ring [terminal] on the ground wire so it cannot slip out.|地線要用圓形端子，才不會滑脫。|fuse;LED
+Use a ring [terminal] on the ground wire so it cannot slip out.|地線要用圓形端子，才不會滑脫。|LED;magnet
 
 @interference#2|n.|干擾（電磁、訊號）|3
 Electrical [interference] from the inverter caused the sensor signal to jump.|變頻器的電氣干擾讓感測器訊號亂跳。|continuity;polarity
-Use shielded cable to reduce [interference] on the analog signals.|類比訊號用隔離線來減少干擾。|continuity;polarity
+Use shielded cable to reduce [interference] on the analog signals.|類比訊號用隔離線來減少干擾。|continuity;copper
 Keep signal cables away from power cables to avoid [interference].|訊號線要遠離動力線，以免受到干擾。|continuity;polarity
-The radio [interference] stopped after we installed a noise filter.|裝了雜訊濾波器之後，無線電干擾就消失了。|continuity;polarity
-The machine must pass a test for electromagnetic [interference] before export to Europe.|外銷歐洲之前，機器必須通過電磁干擾測試。|continuity;polarity
+The radio [interference] stopped after we installed a noise filter.|裝了雜訊濾波器之後，無線電干擾就消失了。|polarity;setpoint
+The machine must pass a test for electromagnetic [interference] before export to Europe.|外銷歐洲之前，機器必須通過電磁干擾測試。|polarity;conduit
 Poor grounding is a common cause of signal [interference].|接地不良是訊號干擾常見的原因。|continuity;polarity
 
 @wire|n./v.|電線；配線（接線）|1
-The red [wire] is positive and the black one is negative.|紅色電線是正極，黑色的是負極。|fuse;relay
+The red [wire] is positive and the black one is negative.|紅色電線是正極，黑色的是負極。|relay;magnet
 Use a 2.5 mm² [wire] for this 16 A circuit.|這個 16 A 的迴路用 2.5 平方的電線。|fuse;switch
-One [wire] was pinched between the cover and the frame.|有一條電線被夾在蓋板和機架之間。|fuse;switch
+One [wire] was pinched between the cover and the frame.|有一條電線被夾在蓋板和機架之間。|switch;setpoint
 The ground [wire] must be green and yellow.|地線必須是黃綠色的。|fuse;switch
 Who is going to [wire] the new control panel?|新的控制盤要由誰來配線？|dissipate;fluctuate
 The sensor was [wired] to the wrong input on the PLC.|這顆感測器被接到 PLC 錯誤的輸入點上。|isolate;dissipate
-Strip about 8 mm of insulation from the end of each [wire].|每條電線末端剝掉大約 8 mm 的絕緣皮。|fuse;switch
-Label both ends of every [wire] with the same number.|每條電線的兩端都要標上相同的線號。|fuse;switch
+Strip about 8 mm of insulation from the end of each [wire].|每條電線末端剝掉大約 8 mm 的絕緣皮。|fuse;relay
+Label both ends of every [wire] with the same number.|每條電線的兩端都要標上相同的線號。|relay;buzzer
 
 @cable|n.|電纜；纜線|1
-The power [cable] for the press runs under the floor.|壓床的電源電纜從地板下面走線。|fuse;switch
+The power [cable] for the press runs under the floor.|壓床的電源電纜從地板下面走線。|switch;magnet
 A forklift drove over the [cable] and crushed it.|堆高機從電纜上壓過去，把它壓壞了。|fuse;switch
-Use a shielded [cable] for the encoder signal.|編碼器訊號要用有屏蔽的電纜。|fuse;switch
+Use a shielded [cable] for the encoder signal.|編碼器訊號要用有屏蔽的電纜。|fuse;timer
 The motor [cable] is too short to reach the inverter.|馬達電纜太短，接不到變頻器。|fuse;switch
-Fix the [cables] to the frame with cable ties every 30 cm.|每隔 30 公分用束線帶把電纜固定在機架上。|fuse;switch
-Moving [cables] must be rated for continuous bending.|會移動的電纜必須是耐連續彎折的規格。|fuse;switch
+Fix the [cables] to the frame with cable ties every 30 cm.|每隔 30 公分用束線帶把電纜固定在機架上。|fuse;setpoint
+Moving [cables] must be rated for continuous bending.|會移動的電纜必須是耐連續彎折的規格。|timer;switch
 Please bring a network [cable] so I can connect my laptop to the PLC.|請帶一條網路線，我好把筆電接到 PLC。|fuse;switch
-How many meters of [cable] do we need for the new line?|新產線需要多少公尺的電纜？|fuse;switch
+How many meters of [cable] do we need for the new line?|新產線需要多少公尺的電纜？|timer;magnet
 
 @wiring|n.|配線；線路|1
 The [wiring] inside the cabinet is very neat and easy to follow.|電控箱裡的配線非常整齊，很好追線。|insulation;polarity
-Bad [wiring] is a common cause of electrical fires.|配線不良是電線走火常見的原因。|polarity;frequency
-We need two days to finish the [wiring] of the new machine.|新機器的配線需要兩天才能完成。|polarity;frequency
+Bad [wiring] is a common cause of electrical fires.|配線不良是電線走火常見的原因。|frequency;copper
+We need two days to finish the [wiring] of the new machine.|新機器的配線需要兩天才能完成。|polarity;magnet
 Check the [wiring] against the drawing before you power on.|送電之前，先對照圖面檢查配線。|frequency;insulation
-The old building has dangerous [wiring] that must be replaced.|那棟舊大樓的線路很危險，必須更換。|polarity;frequency
+The old building has dangerous [wiring] that must be replaced.|那棟舊大樓的線路很危險，必須更換。|frequency;setpoint
 Our customer asked for all [wiring] to be done to UL standards.|客戶要求所有配線都要符合 UL 標準。|polarity;frequency
 
 @power cord|n.|電源線|1
-The [power cord] of the drill is damaged, so do not use it.|電鑽的電源線破損了，不要使用。|heat sink;terminal block
+The [power cord] of the drill is damaged, so do not use it.|電鑽的電源線破損了，不要使用。|terminal block;light curtain
 Pull the plug, not the [power cord], when you unplug the tester.|拔測試機插頭時，要抓插頭，不要拉電源線。|heat sink;circuit board
-This [power cord] has a Taiwan plug, but the customer is in Germany.|這條電源線是台灣插頭，但客戶在德國。|heat sink;terminal block
+This [power cord] has a Taiwan plug, but the customer is in Germany.|這條電源線是台灣插頭，但客戶在德國。|terminal block;light bulb
 Do not run the [power cord] across the walkway.|電源線不要橫越走道。|heat sink;circuit board
-I left the [power cord] for my laptop in the meeting room.|我把筆電的電源線留在會議室了。|heat sink;terminal block
-The [power cord] is only 1.5 meters, so we need an extension cord.|電源線只有 1.5 公尺，所以我們需要延長線。|heat sink;circuit board
+I left the [power cord] for my laptop in the meeting room.|我把筆電的電源線留在會議室了。|circuit board;power outage
+The [power cord] is only 1.5 meters, so we need an extension cord.|電源線只有 1.5 公尺，所以我們需要延長線。|circuit board;thermostat
 
 @extension cord|n.|延長線|2
-Use an [extension cord] to reach the outlet on the far wall.|用延長線接到對面牆上的插座。|heat sink;terminal block
-Never plug one [extension cord] into another one in the workshop.|在工廠裡，延長線絕對不要再接延長線。|heat sink;terminal block
+Use an [extension cord] to reach the outlet on the far wall.|用延長線接到對面牆上的插座。|terminal block;light bulb
+Never plug one [extension cord] into another one in the workshop.|在工廠裡，延長線絕對不要再接延長線。|heat sink;cable tray
 The [extension cord] got hot because the welder drew too much current.|電焊機電流太大，延長線都發燙了。|heat sink;solar panel
-Unroll the whole [extension cord] before using it with a heater.|延長線接加熱器之前，要把整捲線全部拉開。|heat sink;circuit board
-A 30-meter [extension cord] lets us use the grinder outside.|有一條 30 公尺的延長線，我們就能在外面用砂輪機。|heat sink;terminal block
+Unroll the whole [extension cord] before using it with a heater.|延長線接加熱器之前，要把整捲線全部拉開。|circuit board;ferrule
+A 30-meter [extension cord] lets us use the grinder outside.|有一條 30 公尺的延長線，我們就能在外面用砂輪機。|terminal block;light bulb
 The safety officer removed the damaged [extension cord] from the workshop.|安全管理員把破損的延長線從工廠拿走了。|heat sink;circuit board
 
 @plug#1|n.|插頭|1
-The [plug] does not fit the outlet in this hotel.|這個插頭插不進這家飯店的插座。|fuse;relay
+The [plug] does not fit the outlet in this hotel.|這個插頭插不進這家飯店的插座。|relay;magnet
 The pins on the [plug] are bent, so it will not go in.|插頭的插腳彎了，插不進去。|fuse;relay
 Pull the [plug] out of the socket before you clean the machine.|清潔機器前，先把插頭從插座拔出來。|magnet;buzzer
-The UK uses a different [plug] with three square pins.|英國用的是三個方形插腳的不同插頭。|fuse;relay
+The UK uses a different [plug] with three square pins.|英國用的是三個方形插腳的不同插頭。|relay;coil
 The [plug] was black and melted where it went into the outlet.|插頭插進插座的地方燒得焦黑熔化。|magnet;buzzer
 We changed the [plug] on the cable to match the customer's outlet.|我們把電纜上的插頭換成配合客戶插座的型式。|switch;relay
 
@@ -518,11 +518,11 @@ We [unplugged] all the computers before the typhoon arrived.|颱風來之前，�
 Do not [unplug] the cable while the data is being transferred.|資料傳輸中不要拔掉線。|energize;trigger
 
 @outlet#1|n.|插座|1
-There is no [outlet] near the machine, so we need an extension cord.|機器附近沒有插座，所以我們需要延長線。|fuse;relay
-Each workbench has two 110 V [outlets] and one 220 V outlet.|每張工作台有兩個 110 V 插座和一個 220 V 插座。|fuse;relay
+There is no [outlet] near the machine, so we need an extension cord.|機器附近沒有插座，所以我們需要延長線。|magnet;relay
+Each workbench has two 110 V [outlets] and one 220 V outlet.|每張工作台有兩個 110 V 插座和一個 220 V 插座。|relay;magnet
 The [outlet] is loose and sparks when you plug something in.|這個插座鬆了，插東西進去會冒火花。|relay;fuse
-Install a waterproof [outlet] in the washing area so we can plug in the pump.|清洗區要裝一個防水插座，讓我們能插泵浦。|relay;fuse
-Is there a free [outlet] where I can charge my phone?|有沒有空的插座可以讓我幫手機充電？|relay;fuse
+Install a waterproof [outlet] in the washing area so we can plug in the pump.|清洗區要裝一個防水插座，讓我們能插泵浦。|fuse;magnet
+Is there a free [outlet] where I can charge my phone?|有沒有空的插座可以讓我幫手機充電？|relay;coil
 The [outlet] in the meeting room is not working, so try the one by the window.|會議室的插座壞了，試試窗邊那個。|relay;fuse
 
 @connector|n.|接頭；連接器|2
@@ -534,9 +534,9 @@ The [connector] was not fully inserted, so the signal was unstable.|接頭沒有
 Order the mating [connector] together with the motor cable.|母端接頭要跟馬達電纜一起訂。|resistor;capacitor
 
 @terminal block|n.|端子台|2
-All field wires go to the [terminal block] at the bottom of the panel.|所有現場配線都接到電控箱底部的端子台。|heat sink;light bulb
+All field wires go to the [terminal block] at the bottom of the panel.|所有現場配線都接到電控箱底部的端子台。|light bulb;solar panel
 Each [terminal block] is numbered to match the wiring diagram.|每個端子台都有編號，對應配線圖。|heat sink;light bulb
-We added ten more [terminal blocks] on the DIN rail for the new sensors.|我們在 DIN 軌道上多加了十個端子台給新的感測器用。|heat sink;light bulb
+We added ten more [terminal blocks] on the DIN rail for the new sensors.|我們在 DIN 軌道上多加了十個端子台給新的感測器用。|light bulb;power outage
 Use a screwdriver to open the spring on the [terminal block].|用一字起子打開端子台上的彈簧夾。|heat sink;light bulb
 The wire burned at the [terminal block] because it was too loose.|電線在端子台燒掉了，因為鎖得太鬆。|heat sink;light bulb
 A fuse [terminal block] combines a terminal and a fuse in one part.|保險絲端子台把端子和保險絲整合在一個零件裡。|heat sink;cooling fan
@@ -558,43 +558,43 @@ Do not breathe in the smoke when you [solder].|焊錫時不要吸入煙霧。|cr
 The sensor stopped working because a [solder] joint broke from vibration.|振動造成一個焊點斷掉，感測器就不動作了。|fuse;magnet
 
 @wire harness|n.|線束|3
-The supplier makes the [wire harness] that connects all the sensors to our control panel.|供應商幫我們做線束，把所有感測器連到控制盤。|heat sink;cooling fan
-A ready-made [wire harness] saves a lot of wiring time during assembly.|現成的線束在組裝時能省下很多配線時間。|heat sink;cooling fan
+The supplier makes the [wire harness] that connects all the sensors to our control panel.|供應商幫我們做線束，把所有感測器連到控制盤。|cooling fan;light bulb
+A ready-made [wire harness] saves a lot of wiring time during assembly.|現成的線束在組裝時能省下很多配線時間。|heat sink;power outage
 The [wire harness] was rubbing against a sharp edge of the sheet metal.|線束一直跟鈑金的利邊摩擦。|heat sink;light bulb
-Each [wire harness] is tested for continuity before shipment.|每條線束出貨前都要做導通測試。|heat sink;light bulb
+Each [wire harness] is tested for continuity before shipment.|每條線束出貨前都要做導通測試。|light bulb;power strip
 Please send us the drawing of the [wire harness] with all wire lengths.|請把標有所有線長的線束圖寄給我們。|heat sink;light bulb
 Every car needs a [wire harness] to connect its lights, sensors, and computers.|每輛車都需要線束來連接車燈、感測器和電腦。|heat sink;light bulb
 
 @conduit|n.|線管；導線管|3
-Run the motor cables through a metal [conduit] to protect them.|馬達電纜要穿過金屬線管加以保護。|fuse;solenoid
+Run the motor cables through a metal [conduit] to protect them.|馬達電纜要穿過金屬線管加以保護。|solenoid;buzzer
 The [conduit] is full, so we cannot pull another cable through it.|線管滿了，沒辦法再穿一條電纜。|fuse;solenoid
-Flexible [conduit] is used where the cable moves with the machine.|電纜會隨機器移動的地方要用軟管。|fuse;solenoid
+Flexible [conduit] is used where the cable moves with the machine.|電纜會隨機器移動的地方要用軟管。|solenoid;thermostat
 Water came into the box through the [conduit] from outside.|水從外面沿著線管流進盒子裡。|fuse;solenoid
-Fix the [conduit] to the wall every one meter.|線管每隔一公尺固定在牆上。|fuse;solenoid
-The electrician bent the steel [conduit] to go around the column.|電工把鋼製線管彎折，繞過柱子。|fuse;solenoid
+Fix the [conduit] to the wall every one meter.|線管每隔一公尺固定在牆上。|fuse;LED
+The electrician bent the steel [conduit] to go around the column.|電工把鋼製線管彎折，繞過柱子。|solenoid;magnet
 
 @cable tray|n.|電纜架；線槽|3
 The power cables run in a [cable tray] above the machines.|電源電纜走在機台上方的電纜架裡。|heat sink;terminal block
-Keep signal cables and power cables on different [cable trays].|訊號線和動力線要放在不同的電纜架上。|heat sink;terminal block
-The [cable tray] is overloaded and starting to bend.|電纜架負載過重，開始變形了。|heat sink;terminal block
+Keep signal cables and power cables on different [cable trays].|訊號線和動力線要放在不同的電纜架上。|terminal block;light bulb
+The [cable tray] is overloaded and starting to bend.|電纜架負載過重，開始變形了。|terminal block;power outage
 We need a cover for the [cable tray] to keep the dust out.|電纜架需要加蓋，避免灰塵進去。|heat sink;terminal block
-The new [cable tray] runs along the ceiling from the main panel to line 3.|新的電纜架沿著天花板從總配電盤拉到 3 號線。|heat sink;terminal block
+The new [cable tray] runs along the ceiling from the main panel to line 3.|新的電纜架沿著天花板從總配電盤拉到 3 號線。|terminal block;circuit board
 Each section of the [cable tray] must be connected to ground.|電纜架的每一段都必須接地。|heat sink;terminal block
 
 @junction box|n.|接線盒|3
 The sensor cables meet in a [junction box] near the conveyor.|感測器電纜在輸送帶旁的接線盒裡匯集。|heat sink;cooling fan
-Open the [junction box] on the motor to check the connections.|打開馬達上的接線盒檢查接線。|heat sink;cooling fan
-Water got into the [junction box] because the cover was not sealed.|接線盒的蓋子沒密封好，所以進水了。|heat sink;cooling fan
-Each [junction box] needs a label with its number and voltage.|每個接線盒都要貼上編號和電壓的標籤。|heat sink;cooling fan
+Open the [junction box] on the motor to check the connections.|打開馬達上的接線盒檢查接線。|cooling fan;light curtain
+Water got into the [junction box] because the cover was not sealed.|接線盒的蓋子沒密封好，所以進水了。|cooling fan;wiring diagram
+Each [junction box] needs a label with its number and voltage.|每個接線盒都要貼上編號和電壓的標籤。|cooling fan;power outage
 We installed a waterproof [junction box] outside the building.|我們在建築物外面裝了一個防水接線盒。|heat sink;cooling fan
-Do not leave loose wires hanging outside the [junction box].|不要讓鬆散的電線垂在接線盒外面。|heat sink;cooling fan
+Do not leave loose wires hanging outside the [junction box].|不要讓鬆散的電線垂在接線盒外面。|heat sink;light bulb
 
 @wiring diagram|n.|配線圖；接線圖|2
 Follow the [wiring diagram] when you connect the motor.|接馬達時要照配線圖接。|power factor;solar panel
-The [wiring diagram] does not match the actual wiring in the cabinet.|配線圖跟電控箱裡實際的接線對不上。|power factor;solar panel
-Please send us the latest [wiring diagram] in PDF.|請把最新版的配線圖以 PDF 寄給我們。|power factor;solar panel
+The [wiring diagram] does not match the actual wiring in the cabinet.|配線圖跟電控箱裡實際的接線對不上。|power factor;power outage
+Please send us the latest [wiring diagram] in PDF.|請把最新版的配線圖以 PDF 寄給我們。|power factor;junction box
 Keep a printed copy of the [wiring diagram] inside the cabinet door.|在電控箱門內放一份紙本的配線圖。|power factor;solar panel
-The [wiring diagram] shows that the sensor goes to terminal 12.|配線圖顯示這顆感測器接到 12 號端子。|power factor;solar panel
+The [wiring diagram] shows that the sensor goes to terminal 12.|配線圖顯示這顆感測器接到 12 號端子。|solar panel;cooling fan
 We updated the [wiring diagram] after adding the second pump.|加裝第二台泵浦之後，我們更新了配線圖。|power factor;solar panel
 
 @schematic|n.|電路圖；示意圖|3|hyd
@@ -613,39 +613,39 @@ The [neutral wire] is usually blue in European cables.|歐洲電纜的中性線�
 A loose [neutral wire] can cause strange voltages in a single-phase circuit.|中性線鬆脫，可能讓單相迴路出現奇怪的電壓。|light bulb;solar panel
 Do not connect the [neutral wire] to the ground terminal.|不要把中性線接到接地端子上。|light bulb;power strip
 The switch should cut the live wire, not the [neutral wire].|開關應該切斷火線，而不是中性線。|light bulb;power strip
-In a balanced three-phase system, almost no current flows in the [neutral wire].|在平衡的三相系統中，中性線幾乎沒有電流。|light bulb;power strip
+In a balanced three-phase system, almost no current flows in the [neutral wire].|在平衡的三相系統中，中性線幾乎沒有電流。|light bulb;wiring diagram
 The inspector found that the [neutral wire] was thinner than the phase wires.|檢查員發現中性線比相線還細。|light bulb;power strip
 
 @live wire|n.|火線；帶電的電線|3|safety
-Never touch a [live wire] even if you think the voltage is low.|即使你覺得電壓很低，也絕對不要碰帶電的電線。|heat sink;solar panel
+Never touch a [live wire] even if you think the voltage is low.|即使你覺得電壓很低，也絕對不要碰帶電的電線。|power factor;wiring diagram
 The fuse must be on the [live wire] side of the circuit.|保險絲必須裝在火線側。|heat sink;solar panel
-Use a voltage tester to find the [live wire] before you work.|作業前，用驗電筆找出火線。|heat sink;solar panel
+Use a voltage tester to find the [live wire] before you work.|作業前，用驗電筆找出火線。|heat sink;wiring diagram
 In Taiwan, the [live wire] is often black and the neutral is white.|在台灣，火線常是黑色，中性線是白色。|heat sink;solar panel
-The cat was killed when it bit a [live wire] behind the machine.|那隻貓咬到機器後面的帶電電線，被電死了。|heat sink;solar panel
-The switch was installed on the neutral instead of the [live wire].|開關被裝在中性線上，而不是火線上。|heat sink;solar panel
+The cat was killed when it bit a [live wire] behind the machine.|那隻貓咬到機器後面的帶電電線，被電死了。|solar panel;light bulb
+The switch was installed on the neutral instead of the [live wire].|開關被裝在中性線上，而不是火線上。|heat sink;power factor
 
 @electrical tape|n.|電火布；絕緣膠帶|2
-Wrap the joint with [electrical tape] after you connect the wires.|接好電線後，用電火布把接點纏起來。|heat sink;solar panel
+Wrap the joint with [electrical tape] after you connect the wires.|接好電線後，用電火布把接點纏起來。|solar panel;circuit breaker
 [Electrical tape] is only a temporary fix for a damaged cable.|電火布只能暫時修補破損的電纜。|heat sink;solar panel
-Use red [electrical tape] to mark the 380 V cables.|用紅色電火布標示 380 V 的電纜。|heat sink;solar panel
+Use red [electrical tape] to mark the 380 V cables.|用紅色電火布標示 380 V 的電纜。|heat sink;power outage
 The [electrical tape] on the old joint was dry and falling off.|舊接頭上的電火布已經乾掉、快脫落了。|heat sink;solar panel
-Bring a roll of [electrical tape] and some cable ties to the site.|帶一捲電火布和一些束線帶到現場。|heat sink;solar panel
-Heat shrink tubing looks neater than [electrical tape].|熱縮套管看起來比電火布整齊。|heat sink;solar panel
+Bring a roll of [electrical tape] and some cable ties to the site.|帶一捲電火布和一些束線帶到現場。|heat sink;cooling fan
+Heat shrink tubing looks neater than [electrical tape].|熱縮套管看起來比電火布整齊。|solar panel;light bulb
 
 @copper|n.|銅|2
 Most power cables are made of [copper] because it conducts well.|大部分電源電纜用銅做，因為導電性好。|rubber;steel
-The price of [copper] went up 20 percent this year.|今年銅價漲了兩成。|insulation;polarity
+The price of [copper] went up 20 percent this year.|今年銅價漲了兩成。|insulation;frequency
 Thieves stole the [copper] cables from the construction site.|小偷偷走了工地的銅電纜。|polarity;insulation
 The motor windings are made of enameled [copper] wire.|馬達繞組是漆包銅線做的。|rubber;insulation
 [Copper] is more expensive than aluminum but has lower resistance.|銅比鋁貴，但電阻比較低。|rubber;insulation
 The ground bar in the panel is a strip of solid [copper].|電控箱裡的接地排是一條實心銅排。|rubber;insulation
 
 @grounding|n.|接地|2|safety
-Proper [grounding] of the machine protects people from electric shock.|機器確實接地，可以保護人員不會觸電。|polarity;frequency
-Check the [grounding] of the machine frame before you turn on the power.|送電之前，先檢查機架有沒有接地。|polarity;frequency
+Proper [grounding] of the machine protects people from electric shock.|機器確實接地，可以保護人員不會觸電。|polarity;voltage drop
+Check the [grounding] of the machine frame before you turn on the power.|送電之前，先檢查機架有沒有接地。|frequency;copper
 Poor [grounding] can cause noise in the sensor signals.|接地不良會讓感測器訊號出現雜訊。|polarity;frequency
-The inspector measured the [grounding] resistance of the whole factory.|檢查員量測了整個工廠的接地電阻。|polarity;frequency
-Every metal cabinet needs its own [grounding] wire.|每個金屬電控箱都需要自己的接地線。|polarity;frequency
+The inspector measured the [grounding] resistance of the whole factory.|檢查員量測了整個工廠的接地電阻。|frequency;solder
+Every metal cabinet needs its own [grounding] wire.|每個金屬電控箱都需要自己的接地線。|polarity;encoder
 The [grounding] rod was buried two meters deep next to the building.|接地棒埋在建築物旁兩公尺深的地方。|polarity;frequency
 
 @electric shock|n.|觸電；電擊|2|safety
@@ -659,26 +659,26 @@ After the [electric shock], the worker was taken to the hospital for a check.|�
 @spark|n./v.|火花；冒火花|2|safety
 I saw a [spark] when I pulled out the plug.|我拔插頭的時候看到一道火花。|fuse;magnet
 The loose terminal was [sparking] inside the cabinet.|鬆脫的端子在電控箱裡冒火花。|dissipate;isolate
-A single [spark] can start a fire near the paint booth.|一點火花就可能在噴漆房附近引起火災。|fuse;magnet
+A single [spark] can start a fire near the paint booth.|一點火花就可能在噴漆房附近引起火災。|magnet;ferrule
 The contacts of the old relay [spark] every time it switches.|那顆舊繼電器每次切換，接點都會冒火花。|dissipate;isolate
-Grinding steel makes a lot of [sparks], so keep the oil away.|研磨鋼材會產生很多火花，所以油要遠離。|fuse;magnet
+Grinding steel makes a lot of [sparks], so keep the oil away.|研磨鋼材會產生很多火花，所以油要遠離。|magnet;copper
 The [spark] from the motor brushes is normal for this type of motor.|這種馬達的碳刷產生火花是正常的。|fuse;magnet
 
 @noise|n.|雜訊；噪音|1|safety
 Electrical [noise] from the welder caused errors in the PLC.|電焊機的電氣雜訊讓 PLC 出現錯誤。|polarity;continuity
-The motor makes a strange [noise] when it slows down.|馬達減速時會發出奇怪的聲音。|polarity;continuity
+The motor makes a strange [noise] when it slows down.|馬達減速時會發出奇怪的聲音。|continuity;setpoint
 A [noise] filter on the power line solved the problem.|在電源線上加裝雜訊濾波器解決了問題。|polarity;continuity
-Shielded cable helps keep [noise] out of the analog signal.|隔離線有助於擋住類比訊號的雜訊。|polarity;continuity
-Customers complained about the high [noise] level of the pump.|客戶抱怨泵浦的噪音太大。|polarity;continuity
+Shielded cable helps keep [noise] out of the analog signal.|隔離線有助於擋住類比訊號的雜訊。|continuity;copper
+Customers complained about the high [noise] level of the pump.|客戶抱怨泵浦的噪音太大。|continuity;setpoint
 The [noise] on the encoder signal disappeared after we fixed the ground.|我們把接地處理好之後，編碼器訊號上的雜訊就消失了。|polarity;continuity
 Long exposure to loud [noise] in the press shop can damage your hearing.|長時間暴露在沖壓廠的大噪音下會傷害聽力。|posture;ventilation
 We put the compressor in a separate room to reduce [noise] in the workshop.|我們把空壓機放在獨立房間，以降低工廠的噪音。|posture;ventilation
 
 @shield|n./v.|屏蔽；隔離層|2
-Connect the cable [shield] to ground at one end only.|電纜的屏蔽層只在一端接地。|fuse;coil
+Connect the cable [shield] to ground at one end only.|電纜的屏蔽層只在一端接地。|coil;buzzer
 The metal cover [shields] the board from electrical noise.|金屬蓋板為電路板隔絕電氣雜訊。|dissipate;fluctuate
 The [shield] of the encoder cable was cut during installation.|編碼器電纜的屏蔽層在安裝時被剪斷了。|fuse;coil
-A braided copper [shield] surrounds the signal wires.|編織銅網屏蔽層包覆著訊號線。|fuse;coil
+A braided copper [shield] surrounds the signal wires.|編織銅網屏蔽層包覆著訊號線。|fuse;relay
 Signal cables near the inverter must be [shielded].|靠近變頻器的訊號線必須加屏蔽。|fluctuate;dissipate
 Twist the [shield] wires together and put them under the ground clamp.|把屏蔽線絞在一起，壓在接地夾下面。|fuse;coil
 
@@ -694,7 +694,7 @@ A slow-blow [fuse] allows a short current peak when the motor starts.|延遲型�
 
 @circuit breaker|n.|斷路器；無熔絲開關|2|safety
 The [circuit breaker] tripped when the heater shorted.|加熱器短路時，斷路器跳掉了。|wiring diagram;power strip
-Reset the [circuit breaker] only after you find the cause of the trip.|找到跳脫原因之後，才可以把斷路器復歸。|wiring diagram;power strip
+Reset the [circuit breaker] only after you find the cause of the trip.|找到跳脫原因之後，才可以把斷路器復歸。|wiring diagram;light bulb
 Each machine has its own [circuit breaker] in the main panel.|每台機器在總配電盤裡都有自己的斷路器。|wiring diagram;solar panel
 Lock the [circuit breaker] in the OFF position before maintenance.|保養前把斷路器鎖在 OFF 位置。|wiring diagram;solar panel
 A 3-pole [circuit breaker] protects the three-phase motor.|三極斷路器保護三相馬達。|wiring diagram;solar panel
@@ -711,11 +711,11 @@ The motor protection [tripped] after the cooling fan failed.|散熱風扇故障�
 Find out why the breaker [tripped] before you reset it.|復歸斷路器之前，先找出它跳脫的原因。|display;dissipate
 
 @overcurrent|n.|過電流|3
-The inverter stopped with an [overcurrent] alarm during acceleration.|變頻器加速時出現過電流警報而停止。|polarity;continuity
+The inverter stopped with an [overcurrent] alarm during acceleration.|變頻器加速時出現過電流警報而停止。|setpoint;continuity
 A fuse protects the circuit and the wires against [overcurrent].|保險絲保護迴路和電線免受過電流損害。|polarity;continuity
-The [overcurrent] was caused by a jammed gearbox.|過電流是齒輪箱卡死造成的。|polarity;continuity
+The [overcurrent] was caused by a jammed gearbox.|過電流是齒輪箱卡死造成的。|continuity;copper
 Set the [overcurrent] protection to 110 percent of the rated current.|把過電流保護設定為額定電流的 110%。|polarity;continuity
-Repeated [overcurrent] events can damage the motor windings.|一再發生過電流，可能損壞馬達繞組。|polarity;continuity
+Repeated [overcurrent] events can damage the motor windings.|一再發生過電流，可能損壞馬達繞組。|polarity;insulation
 The PLC records the time of every [overcurrent] trip.|PLC 會記錄每次過電流跳脫的時間。|polarity;continuity
 
 @overheat|v.|過熱|2|hyd
@@ -730,10 +730,10 @@ If the cooler is dirty, the hydraulic system will [overheat] in summer.|冷卻�
 The tank is too small, so the oil [overheats] after two hours of work.|油箱太小，所以工作兩小時後油就過熱。|rust;retract
 
 @surge protector|n.|突波保護器|3
-Install a [surge protector] to protect the PLC from lightning.|裝一個突波保護器，保護 PLC 不受雷擊損害。|heat sink;terminal block
-The [surge protector] took the hit, and the server was safe.|突波保護器承受了衝擊，伺服器安然無恙。|heat sink;terminal block
+Install a [surge protector] to protect the PLC from lightning.|裝一個突波保護器，保護 PLC 不受雷擊損害。|cooling fan;terminal block
+The [surge protector] took the hit, and the server was safe.|突波保護器承受了衝擊，伺服器安然無恙。|terminal block;power outage
 Replace the [surge protector] after a major lightning strike.|遇到嚴重雷擊後，要更換突波保護器。|heat sink;terminal block
-Our factory is in the mountains, so every panel has a [surge protector].|我們工廠在山區，所以每個電控箱都有突波保護器。|heat sink;terminal block
+Our factory is in the mountains, so every panel has a [surge protector].|我們工廠在山區，所以每個電控箱都有突波保護器。|power outage;solar panel
 The window on the [surge protector] turns red when it needs replacing.|突波保護器上的小窗變紅時，就代表需要更換了。|heat sink;terminal block
 Plug the computers into a power strip with a built-in [surge protector].|電腦要插在內建突波保護的排插上。|heat sink;terminal block
 
@@ -749,9 +749,9 @@ The customer asked us to add an [interlock] between the press and the feeder.|�
 Press the [emergency stop] if anyone is in danger.|有人遇到危險就按下緊急停止按鈕。|indicator light;power strip
 The red [emergency stop] button must be easy to reach.|紅色緊急停止按鈕必須伸手可及。|indicator light;power strip
 After an [emergency stop], turn the button to release it, then press reset.|緊急停止後，旋轉按鈕解除，再按復歸。|indicator light;power strip
-Each side of the machine has an [emergency stop].|機器的每一側都有一個緊急停止按鈕。|indicator light;solar panel
+Each side of the machine has an [emergency stop].|機器的每一側都有一個緊急停止按鈕。|power outage;solar panel
 The [emergency stop] cuts power to all the motors at once.|緊急停止會同時切斷所有馬達的電源。|indicator light;solar panel
-We test every [emergency stop] on the line before production starts each week.|每週開始生產前，我們測試產線上每一個緊急停止按鈕。|indicator light;solar panel
+We test every [emergency stop] on the line before production starts each week.|每週開始生產前，我們測試產線上每一個緊急停止按鈕。|power outage;wiring diagram
 
 @isolate|v.|隔離（電源）；斷開|2|safety
 [Isolate] the machine from the power supply before you open the panel.|打開電控箱之前，先把機器跟電源隔離。|overheat;fluctuate
@@ -792,29 +792,29 @@ The fuse protects the board, so the chips do not [burn out].|保險絲保護電�
 We found a [burned-out] resistor next to the relay.|我們在繼電器旁找到一顆燒壞的電阻。|plug in;unplug
 
 @power outage|n.|停電|1
-The [power outage] lasted three hours and stopped all production.|停電持續了三個小時，所有生產都停了。|power strip;solar panel
+The [power outage] lasted three hours and stopped all production.|停電持續了三個小時，所有生產都停了。|light bulb;solar panel
 After a [power outage], check that every machine restarts safely.|停電之後，檢查每台機器都能安全地重新啟動。|power strip;solar panel
-The power company announced a planned [power outage] for Sunday morning.|電力公司公告週日上午計畫性停電。|power strip;solar panel
+The power company announced a planned [power outage] for Sunday morning.|電力公司公告週日上午計畫性停電。|light curtain;power strip
 The UPS keeps the server running during a short [power outage].|短暫停電時，UPS 能讓伺服器繼續運作。|power strip;solar panel
-We lost all the unsaved data because of the [power outage].|因為停電，所有沒存檔的資料都不見了。|power strip;solar panel
+We lost all the unsaved data because of the [power outage].|因為停電，所有沒存檔的資料都不見了。|cable tray;power strip
 The earthquake caused a [power outage] across the whole of central Taiwan.|地震造成整個中台灣停電。|power strip;solar panel
 
 @switch|n./v.|開關；切換|1
 The main [switch] is on the left side of the cabinet.|總開關在電控箱的左側。|resistor;buzzer
-Turn the selector [switch] to MANUAL before you jog the axis.|寸動軸之前，先把選擇開關轉到手動。|fuse;resistor
+Turn the selector [switch] to MANUAL before you jog the axis.|寸動軸之前，先把選擇開關轉到手動。|resistor;magnet
 The light [switch] for the warehouse is next to the door.|倉庫的電燈開關在門旁邊。|fuse;resistor
 The machine [switches] to standby mode after ten minutes without work.|機器十分鐘沒有作業就會切換到待機模式。|dissipate;isolate
-A float [switch] turns the pump off when the tank is full.|浮球開關在水槽滿了時會把泵浦關掉。|fuse;resistor
+A float [switch] turns the pump off when the tank is full.|浮球開關在水槽滿了時會把泵浦關掉。|resistor;magnet
 [Switch] off the power before you change the fuse.|換保險絲之前先關掉電源。|dissipate;fluctuate
 The pressure [switch] gives a signal when the oil pressure reaches 50 bar.|油壓到達 50 bar 時，壓力開關會送出訊號。|fuse;resistor
-The key [switch] stops unauthorized people from changing the settings.|鑰匙開關能防止未經授權的人更改設定。|fuse;resistor
+The key [switch] stops unauthorized people from changing the settings.|鑰匙開關能防止未經授權的人更改設定。|resistor;charger
 
 @push button|n.|按鈕|1
 Press the green [push button] to start the cycle.|按綠色按鈕啟動循環。|terminal block;heat sink
 The [push button] is stuck, so the machine keeps starting by itself.|按鈕卡住了，所以機器一直自己啟動。|terminal block;wiring diagram
-Each [push button] has a label in both Chinese and English.|每個按鈕都有中英文標籤。|terminal block;heat sink
+Each [push button] has a label in both Chinese and English.|每個按鈕都有中英文標籤。|heat sink;power outage
 Use a flush [push button] so it cannot be pressed by accident.|用平頭按鈕，才不會被誤按。|terminal block;heat sink
-The operator has to hold the [push button] with both hands to close the press.|作業員必須用雙手按住按鈕，壓床才會合模。|terminal block;heat sink
+The operator has to hold the [push button] with both hands to close the press.|作業員必須用雙手按住按鈕，壓床才會合模。|terminal block;solar panel
 The light inside the [push button] shows that the pump is running.|按鈕內的燈亮代表泵浦正在運轉。|terminal block;heat sink
 
 @relay|n.|繼電器|2
@@ -854,18 +854,18 @@ The motion [controller] coordinates four axes at the same time.|運動控制器�
 @control panel|n.|控制盤；操作面板|1
 All the buttons are on the [control panel] in front of the operator.|所有按鈕都在作業員面前的操作面板上。|power strip;junction box
 The [control panel] door must stay closed while the machine is running.|機器運轉時，控制盤的門必須關著。|power strip;solar panel
-We build the [control panel] in-house and test it before shipment.|控制盤是我們自己做的，出貨前會先測試。|power strip;solar panel
+We build the [control panel] in-house and test it before shipment.|控制盤是我們自己做的，出貨前會先測試。|power strip;power outage
 The [control panel] has a touch screen and three push buttons.|操作面板有一個觸控螢幕和三個按鈕。|power strip;junction box
-Move the [control panel] to the other side so the operator can see the mold.|把操作面板移到另一側，作業員才看得到模具。|power strip;solar panel
+Move the [control panel] to the other side so the operator can see the mold.|把操作面板移到另一側，作業員才看得到模具。|solar panel;light bulb
 The air conditioner keeps the [control panel] cool in summer.|冷氣讓控制盤在夏天保持涼爽。|power strip;solar panel
 
 @input|n.|輸入；輸入點|1|it
 The sensor is connected to [input] X3 on the PLC.|感測器接在 PLC 的 X3 輸入點。|polarity;continuity
 The PLC has no free [inputs] left, so we need an extension module.|PLC 已經沒有空的輸入點了，所以需要擴充模組。|polarity;continuity
 The [input] voltage range of this power supply is 100 to 240 V.|這個電源供應器的輸入電壓範圍是 100 到 240 V。|polarity;continuity
-The [input] LED is on, but the program does not see the signal.|輸入燈有亮，但程式沒有讀到訊號。|polarity;continuity
-Each analog [input] accepts a 4–20 mA signal.|每個類比輸入點接受 4–20 mA 的訊號。|polarity;continuity
-Check the [input] status on the HMI to see if the switch is working.|在人機介面上看輸入狀態，確認開關有沒有作用。|polarity;continuity
+The [input] LED is on, but the program does not see the signal.|輸入燈有亮，但程式沒有讀到訊號。|continuity;copper
+Each analog [input] accepts a 4–20 mA signal.|每個類比輸入點接受 4–20 mA 的訊號。|continuity;magnet
+Check the [input] status on the HMI to see if the switch is working.|在人機介面上看輸入狀態，確認開關有沒有作用。|polarity;conduit
 The program waits for user [input] before it continues.|程式會等使用者輸入之後才繼續執行。|keyboard;fuse
 Check the user's [input] so nobody can enter letters in a number field.|要檢查使用者的輸入，才不會有人在數字欄位輸入字母。|browser;fuse
 If the [input] is wrong, the result will be wrong too.|輸入錯了，結果也會是錯的。|fuse;cursor
@@ -879,7 +879,7 @@ The [inverter] makes a high-pitched noise at low speed.|變頻器在低速時會
 Use a shielded motor cable between the [inverter] and the motor.|變頻器和馬達之間要用有屏蔽的馬達線。|rectifier;thermostat
 
 @servo motor|n.|伺服馬達|2
-A [servo motor] moves the table to an exact position.|伺服馬達把工作台移動到精確的位置。|cooling fan;solar panel
+A [servo motor] moves the table to an exact position.|伺服馬達把工作台移動到精確的位置。|solar panel;terminal block
 The [servo motor] has an encoder on the back to measure its position.|伺服馬達後面有編碼器量測位置。|cooling fan;solar panel
 We replaced the hydraulic cylinder with a [servo motor] and a ball screw.|我們用伺服馬達加滾珠螺桿取代油壓缸。|cooling fan;light bulb
 The [servo motor] vibrates, so the gain may be set too high.|伺服馬達會振動，可能是增益設得太高。|cooling fan;light bulb
@@ -904,9 +904,9 @@ Dirt inside the [encoder] caused the servo alarm.|編碼器內部的髒汙引起
 
 @limit switch|n.|極限開關；限位開關|2|hyd
 The [limit switch] stops the table at the end of its travel.|極限開關讓工作台在行程終點停下來。|power strip;solar panel
-Adjust the [limit switch] so the cylinder stops 5 mm before the end.|調整限位開關，讓油壓缸在終點前 5 mm 停住。|power strip;solar panel
+Adjust the [limit switch] so the cylinder stops 5 mm before the end.|調整限位開關，讓油壓缸在終點前 5 mm 停住。|solar panel;light bulb
 The lever of the [limit switch] was bent by the moving part.|限位開關的擺桿被移動的零件撞彎了。|power strip;solar panel
-A broken [limit switch] let the crane hit the end stop.|限位開關壞了，讓吊車撞上止擋。|power strip;solar panel
+A broken [limit switch] let the crane hit the end stop.|限位開關壞了，讓吊車撞上止擋。|power strip;wire harness
 The door is closed, but the [limit switch] still shows it as open.|門已經關了，但限位開關還是顯示開著。|power strip;solar panel
 We use a [limit switch] at each end of the slide for safety.|為了安全，我們在滑軌兩端各裝一個極限開關。|power strip;solar panel
 When the rod is fully out, it touches the [limit switch] and the valve closes.|活塞桿完全伸出時會碰到極限開關，閥就關閉。|breather;thermostat
@@ -914,11 +914,11 @@ Oil got inside the [limit switch], so the PLC never knew the cylinder had arrive
 The press ram goes back up as soon as it hits the lower [limit switch].|壓床滑塊一碰到下方的極限開關，就立刻往上回升。|strainer;relief valve
 
 @proximity sensor|n.|近接感測器；近接開關|2
-The [proximity sensor] detects metal parts without touching them.|近接感測器不用接觸就能偵測金屬零件。|power strip;cooling fan
+The [proximity sensor] detects metal parts without touching them.|近接感測器不用接觸就能偵測金屬零件。|cooling fan;light bulb
 Set the gap between the [proximity sensor] and the target to 2 mm.|把近接感測器和感應物之間的間隙設為 2 mm。|power strip;cooling fan
-The [proximity sensor] cannot see plastic parts, so use a photoelectric one.|近接感測器偵測不到塑膠件，所以要用光電感測器。|power strip;cooling fan
+The [proximity sensor] cannot see plastic parts, so use a photoelectric one.|近接感測器偵測不到塑膠件，所以要用光電感測器。|power strip;terminal block
 A [proximity sensor] counts the teeth on the gear to measure its speed.|近接感測器計算齒輪的齒數來量測轉速。|power strip;cooling fan
-Chips sticking to the [proximity sensor] caused false signals.|黏在近接感測器上的切屑造成誤訊號。|power strip;cooling fan
+Chips sticking to the [proximity sensor] caused false signals.|黏在近接感測器上的切屑造成誤訊號。|cooling fan;junction box
 We replaced the mechanical switch with a [proximity sensor] that never wears out.|我們把機械式開關換成不會磨損的近接感測器。|power strip;cooling fan
 
 @photoelectric sensor|n.|光電感測器|3
@@ -946,36 +946,36 @@ A bimetal [thermostat] protects the motor from overheating.|雙金屬溫控開�
 Turn the [thermostat] knob to raise the water temperature.|轉動溫控旋鈕來提高水溫。|encoder;contactor
 
 @setpoint|n.|設定值|3
-The temperature [setpoint] is 220°C for this material.|這種材料的溫度設定值是 220°C。|polarity;continuity
+The temperature [setpoint] is 220°C for this material.|這種材料的溫度設定值是 220°C。|continuity;insulation
 The pressure reached the [setpoint], so the pump switched off.|壓力到達設定值，所以泵浦關掉了。|polarity;continuity
-Only the supervisor can change the [setpoint] on the HMI.|只有主管能在人機介面上修改設定值。|polarity;continuity
+Only the supervisor can change the [setpoint] on the HMI.|只有主管能在人機介面上修改設定值。|polarity;insulation
 The actual speed is 5 percent lower than the [setpoint].|實際速度比設定值低 5%。|polarity;continuity
-Raise the [setpoint] slowly and watch how the system reacts.|慢慢調高設定值，觀察系統的反應。|polarity;continuity
-The alarm sounds if the temperature is 10 degrees above the [setpoint].|溫度比設定值高 10 度時，警報就會響。|polarity;continuity
+Raise the [setpoint] slowly and watch how the system reacts.|慢慢調高設定值，觀察系統的反應。|continuity;copper
+The alarm sounds if the temperature is 10 degrees above the [setpoint].|溫度比設定值高 10 度時，警報就會響。|polarity;conduit
 
 @alarm|n.|警報|1
-An [alarm] sounds when the oil level is too low.|油位過低時，警報就會響。|magnet;fuse
+An [alarm] sounds when the oil level is too low.|油位過低時，警報就會響。|magnet;conduit
 Check the [alarm] history on the HMI to see what happened last night.|查看人機介面上的警報紀錄，了解昨晚發生了什麼事。|magnet;fuse
-The machine stopped with a motor overload [alarm].|機器因為馬達過載警報而停止。|magnet;fuse
-Press reset to clear the [alarm] after you fix the problem.|問題排除後，按復歸清除警報。|magnet;fuse
+The machine stopped with a motor overload [alarm].|機器因為馬達過載警報而停止。|magnet;resistor
+Press reset to clear the [alarm] after you fix the problem.|問題排除後，按復歸清除警報。|magnet;ferrule
 The fire [alarm] went off because of smoke from the welding area.|焊接區的煙讓火災警報響了起來。|magnet;fuse
-We get too many false [alarms] from this sensor.|這顆感測器的誤報太多了。|magnet;fuse
+We get too many false [alarms] from this sensor.|這顆感測器的誤報太多了。|magnet;copper
 
 @indicator light|n.|指示燈|2
-The green [indicator light] shows that the machine is ready.|綠色指示燈表示機器已經準備好了。|terminal block;heat sink
+The green [indicator light] shows that the machine is ready.|綠色指示燈表示機器已經準備好了。|terminal block;power strip
 A red [indicator light] means there is an alarm.|紅色指示燈代表有警報。|terminal block;heat sink
-The [indicator light] on the charger turns green when the battery is full.|電池充飽時，充電器上的指示燈會變綠。|terminal block;heat sink
+The [indicator light] on the charger turns green when the battery is full.|電池充飽時，充電器上的指示燈會變綠。|heat sink;cable tray
 Replace the bulb in the [indicator light] on the door.|換掉門上指示燈的燈泡。|terminal block;heat sink
-The [indicator light] blinks while the pump is warming up.|泵浦暖機時，指示燈會閃爍。|terminal block;heat sink
+The [indicator light] blinks while the pump is warming up.|泵浦暖機時，指示燈會閃爍。|terminal block;wiring diagram
 Each heater zone has an [indicator light] that turns on when it is heating.|每個加熱區都有一盞指示燈，加熱時會亮。|terminal block;heat sink
 
 @touch screen|n.|觸控螢幕|1|it
 The operator sets the speed on the [touch screen].|作業員在觸控螢幕上設定速度。|terminal block;heat sink
-The [touch screen] does not respond when you wear thick gloves.|戴厚手套時，觸控螢幕沒有反應。|terminal block;heat sink
+The [touch screen] does not respond when you wear thick gloves.|戴厚手套時，觸控螢幕沒有反應。|terminal block;power outage
 Clean the [touch screen] with a soft cloth, not with solvent.|用軟布清潔觸控螢幕，不要用溶劑。|terminal block;heat sink
-The new machine has a 10-inch [touch screen] instead of buttons.|新機器用 10 吋觸控螢幕取代按鈕。|terminal block;heat sink
+The new machine has a 10-inch [touch screen] instead of buttons.|新機器用 10 吋觸控螢幕取代按鈕。|heat sink;solar panel
 A crack in the [touch screen] made some buttons stop working.|觸控螢幕上的裂痕讓一些按鍵失靈了。|terminal block;heat sink
-Tap the icon on the [touch screen] to open the alarm list.|點觸控螢幕上的圖示打開警報清單。|terminal block;heat sink
+Tap the icon on the [touch screen] to open the alarm list.|點觸控螢幕上的圖示打開警報清單。|terminal block;light bulb
 
 @HMI|n.|人機介面（HMI）|3
 The operator can see all the alarms on the [HMI].|作業員可以在人機介面上看到所有警報。|UPS;encoder
@@ -988,10 +988,10 @@ A password protects the setting pages on the [HMI].|人機介面上的設定頁�
 @ladder diagram|n.|階梯圖（PLC 程式）|3
 The PLC program is written as a [ladder diagram].|PLC 程式是用階梯圖寫的。|wiring diagram;power factor
 Print the [ladder diagram] so the maintenance team can follow the logic.|把階梯圖印出來，讓保養人員能追程式邏輯。|power factor;solar panel
-Each rung of the [ladder diagram] controls one output.|階梯圖的每一列控制一個輸出。|power factor;solar panel
+Each rung of the [ladder diagram] controls one output.|階梯圖的每一列控制一個輸出。|power factor;cable tray
 I found the bug by watching the [ladder diagram] online.|我在線上監看階梯圖時找到了錯誤。|power factor;solar panel
 Electricians like the [ladder diagram] because it looks like relay wiring.|電工喜歡階梯圖，因為它看起來很像繼電器配線。|power factor;solar panel
-Add comments to the [ladder diagram] so others can understand it later.|在階梯圖上加註解，以後別人才看得懂。|power factor;solar panel
+Add comments to the [ladder diagram] so others can understand it later.|在階梯圖上加註解，以後別人才看得懂。|solar panel;light bulb
 
 @timer|n.|計時器；計時繼電器|2
 The [timer] keeps the valve open for three seconds.|計時器讓閥保持開啟三秒鐘。|thermocouple;encoder
@@ -1018,11 +1018,11 @@ The factory is investing in [digital] tools to track production.|工廠正在投
 This [digital] multimeter has an automatic range function.|這台數位三用電錶有自動換檔功能。|three-phase;rechargeable
 
 @pulse|n.|脈波；脈衝|2
-The PLC sends one [pulse] to the servo for every 0.01 mm of travel.|PLC 每移動 0.01 mm 就送一個脈波給伺服。|phase;fuse
+The PLC sends one [pulse] to the servo for every 0.01 mm of travel.|PLC 每移動 0.01 mm 就送一個脈波給伺服。|phase;buzzer
 The encoder on this motor gives 2,500 [pulses] per revolution.|這顆馬達上的編碼器每轉送出 2,500 個脈波。|phase;fuse
-A short [pulse] of current opens the latching valve.|一個短暫的電流脈衝就能讓自保持閥打開。|phase;fuse
+A short [pulse] of current opens the latching valve.|一個短暫的電流脈衝就能讓自保持閥打開。|phase;ferrule
 The counter missed some [pulses] because the signal was too fast.|訊號太快，計數器漏掉了一些脈波。|phase;fuse
-Check the [pulse] signal from the PLC with an oscilloscope.|用示波器檢查 PLC 送出的脈波訊號。|phase;fuse
+Check the [pulse] signal from the PLC with an oscilloscope.|用示波器檢查 PLC 送出的脈波訊號。|fuse;resistor
 The output gives a 100-millisecond [pulse] when the part is finished.|零件完成時，輸出點會送出一個 100 毫秒的脈衝。|phase;fuse
 
 @trigger|v./n.|觸發；觸發訊號|2
@@ -1034,7 +1034,7 @@ Vibration from the press sometimes [triggers] the door sensor by mistake.|壓床
 What [triggered] the emergency stop at 3 a.m.?|凌晨三點是什麼觸發了緊急停止？|isolate;dissipate
 
 @reset|v./n.|重置；復歸|1|it
-Press the [reset] button after you clear the jam.|排除卡料後，按下復歸鈕。|phase;fuse
+Press the [reset] button after you clear the jam.|排除卡料後，按下復歸鈕。|phase;resistor
 The breaker cannot be [reset] until it cools down.|斷路器要等冷卻後才能復歸。|fluctuate;dissipate
 If the screen freezes, [reset] the HMI by turning the power off and on.|如果畫面當住，把人機介面關掉再開來重置。|fluctuate;dissipate
 The counter [resets] to zero at the start of every shift.|計數器在每班開始時歸零。|fluctuate;dissipate
@@ -1105,15 +1105,15 @@ Use a [multimeter] to check the voltage at the terminals.|用三用電錶檢查�
 Set the [multimeter] to the right range before you measure.|量測之前，先把三用電錶切到正確的檔位。|charger;buzzer
 In continuity mode, the [multimeter] beeps when the circuit is closed.|在導通檔時，電路一接通三用電錶就會嗶一聲。|charger;solar panel
 Every electrician carries a [multimeter] in their tool bag.|每個電工的工具袋裡都有一台三用電錶。|charger;buzzer
-The [multimeter] showed 0 V, so the fuse was blown.|三用電錶顯示 0 V，所以保險絲燒斷了。|charger;buzzer
+The [multimeter] showed 0 V, so the fuse was blown.|三用電錶顯示 0 V，所以保險絲燒斷了。|buzzer;ferrule
 Change the battery in the [multimeter] if the readings are unstable.|三用電錶讀值不穩的話，就換電池。|charger;buzzer
 
 @clamp meter|n.|鉤錶；勾式電流錶|3
-Use a [clamp meter] to measure the motor current without opening the circuit.|用鉤錶量馬達電流，不必把迴路打開。|solar panel;power strip
+Use a [clamp meter] to measure the motor current without opening the circuit.|用鉤錶量馬達電流，不必把迴路打開。|power strip;light bulb
 Put the jaws of the [clamp meter] around one wire only.|鉤錶的鉗口只能夾一條電線。|solar panel;power strip
-The [clamp meter] showed 18 A on phase L1 and 12 A on L2.|鉤錶顯示 L1 相 18 A、L2 相 12 A。|solar panel;power strip
+The [clamp meter] showed 18 A on phase L1 and 12 A on L2.|鉤錶顯示 L1 相 18 A、L2 相 12 A。|power strip;cable tray
 A [clamp meter] is safer than a normal meter for measuring large currents.|量大電流時，鉤錶比一般電錶安全。|solar panel;power strip
-The electrician checked the heater current with a [clamp meter].|電工用鉤錶檢查加熱器的電流。|solar panel;power strip
+The electrician checked the heater current with a [clamp meter].|電工用鉤錶檢查加熱器的電流。|solar panel;terminal block
 This [clamp meter] can also measure voltage and resistance.|這支鉤錶也可以量電壓和電阻。|solar panel;power strip
 
 @oscilloscope|n.|示波器|3
@@ -1125,17 +1125,17 @@ Connect the probe of the [oscilloscope] to the pulse output.|把示波器的探�
 The lab has a four-channel [oscilloscope] for testing circuit boards.|實驗室有一台四通道示波器，用來測試電路板。|charger;thermostat
 
 @probe|n.|探棒；測試棒|2
-Touch the red [probe] to the positive terminal.|把紅色探棒接觸正極端子。|fuse;plug
+Touch the red [probe] to the positive terminal.|把紅色探棒接觸正極端子。|fuse;buzzer
 The tip of the [probe] is sharp enough to pierce the insulation.|探棒的尖端夠尖，可以刺穿絕緣層。|fuse;plug
-Hold both [probes] by the plastic handles, not by the metal tips.|兩支探棒都要握塑膠握把，不要握金屬尖端。|fuse;plug
+Hold both [probes] by the plastic handles, not by the metal tips.|兩支探棒都要握塑膠握把，不要握金屬尖端。|plug;resistor
 One [probe] of the multimeter has a broken wire.|三用電錶的一支探棒斷線了。|fuse;plug
-Use a thin [probe] to reach the pins inside the connector.|用細的探棒伸進接頭裡碰插針。|fuse;plug
-A temperature [probe] is placed in the oil tank.|油箱裡放了一支溫度探棒。|fuse;plug
+Use a thin [probe] to reach the pins inside the connector.|用細的探棒伸進接頭裡碰插針。|fuse;magnet
+A temperature [probe] is placed in the oil tank.|油箱裡放了一支溫度探棒。|plug;magnet
 
 @continuity|n.|導通|3
 Check the [continuity] of each wire before you connect the sensors.|接感測器之前，先檢查每條電線是否導通。|frequency;setpoint
 There is no [continuity], so the cable must be broken inside.|量不到導通，所以電纜內部一定斷了。|polarity;frequency
-The meter beeps when it finds [continuity] between the two points.|兩點之間導通時，電錶會嗶一聲。|polarity;frequency
+The meter beeps when it finds [continuity] between the two points.|兩點之間導通時，電錶會嗶一聲。|frequency;insulation
 A [continuity] test is done on every wire harness before shipment.|每條線束出貨前都要做導通測試。|polarity;frequency
 We found [continuity] between the motor frame and phase U, which is a fault.|我們量到馬達外殼和 U 相之間導通，這是故障。|polarity;frequency
 Set the multimeter to [continuity] mode and touch the two ends of the fuse.|把三用電錶切到導通檔，碰觸保險絲的兩端。|polarity;frequency
@@ -1157,10 +1157,10 @@ Use a cable instead of a [wireless] connection for the safety signals.|安全訊
 Most new phones now support [wireless] charging on a small pad.|現在大部分新手機都支援放在小充電板上無線充電。|three-phase;analog
 
 @solar panel|n.|太陽能板|2
-We installed [solar panels] on the roof of the new warehouse.|我們在新倉庫的屋頂上裝了太陽能板。|heat sink;terminal block
-Dust on the [solar panels] reduces their output.|太陽能板上的灰塵會降低發電量。|heat sink;terminal block
+We installed [solar panels] on the roof of the new warehouse.|我們在新倉庫的屋頂上裝了太陽能板。|power outage;terminal block
+Dust on the [solar panels] reduces their output.|太陽能板上的灰塵會降低發電量。|heat sink;power outage
 Each [solar panel] produces about 400 watts in full sun.|每片太陽能板在全日照下大約發電 400 瓦。|heat sink;terminal block
-The typhoon blew two [solar panels] off the roof.|颱風把兩片太陽能板吹離屋頂。|heat sink;terminal block
+The typhoon blew two [solar panels] off the roof.|颱風把兩片太陽能板吹離屋頂。|terminal block;circuit board
 The [solar panels] cover about 20 percent of our daytime electricity use.|太陽能板供應我們白天大約兩成的用電。|heat sink;terminal block
 Clean the [solar panels] with water, not with a hard brush.|太陽能板要用水清洗，不要用硬刷子。|heat sink;terminal block
 
@@ -1182,10 +1182,10 @@ The smell from the burned cable took two days to [dissipate].|燒焦電纜的氣
 
 @cable gland|n.|電纜固定頭；格蘭頭|3
 Use a [cable gland] where the cable enters the cabinet.|電纜進入電控箱的地方要用電纜固定頭。|heat sink;light bulb
-Tighten the [cable gland] so water cannot get in.|把格蘭頭鎖緊，水才進不去。|heat sink;light bulb
-The [cable gland] is too small for this 20 mm cable.|這個格蘭頭對 20 mm 的電纜來說太小了。|heat sink;light bulb
+Tighten the [cable gland] so water cannot get in.|把格蘭頭鎖緊，水才進不去。|light bulb;solar panel
+The [cable gland] is too small for this 20 mm cable.|這個格蘭頭對 20 mm 的電纜來說太小了。|heat sink;power outage
 A metal [cable gland] also connects the cable shield to ground.|金屬格蘭頭也能把電纜屏蔽接地。|heat sink;light bulb
-Each motor junction box needs two [cable glands].|每個馬達接線盒需要兩個電纜固定頭。|heat sink;light bulb
+Each motor junction box needs two [cable glands].|每個馬達接線盒需要兩個電纜固定頭。|light bulb;power strip
 The cable was pulled out because the [cable gland] was loose.|格蘭頭沒鎖緊，所以電纜被拉出來了。|heat sink;light bulb
 
 @ferrule|n.|壓接端子管；歐式端子|3
@@ -1198,11 +1198,11 @@ The [ferrule] was too long and touched the next terminal.|那個歐式端子太�
 
 @main switch|n.|總開關；主電源開關|2
 Turn the [main switch] to OFF and lock it before maintenance.|保養前，把總開關轉到 OFF 並上鎖。|power strip;solar panel
-The [main switch] on the cabinet door cuts all power to the machine.|電控箱門上的總開關會切斷機器的所有電源。|power strip;solar panel
-The cabinet door cannot be opened while the [main switch] is on.|總開關開著時，電控箱門打不開。|power strip;solar panel
-Where is the [main switch] for this building?|這棟大樓的總開關在哪裡？|power strip;solar panel
+The [main switch] on the cabinet door cuts all power to the machine.|電控箱門上的總開關會切斷機器的所有電源。|solar panel;light bulb
+The cabinet door cannot be opened while the [main switch] is on.|總開關開著時，電控箱門打不開。|solar panel;circuit board
+Where is the [main switch] for this building?|這棟大樓的總開關在哪裡？|wire harness;solar panel
 The red and yellow handle is the [main switch].|紅黃色的那個把手就是總開關。|power strip;solar panel
-Before the typhoon, we turned off the [main switch] in every workshop.|颱風來之前，我們關掉了每間廠房的總開關。|power strip;solar panel
+Before the typhoon, we turned off the [main switch] in every workshop.|颱風來之前，我們關掉了每間廠房的總開關。|heat sink;wire harness
 
 @potentiometer|n.|可變電阻；電位器|3
 Turn the [potentiometer] to adjust the conveyor speed.|轉動可變電阻來調整輸送帶速度。|thermocouple;rectifier
@@ -1229,9 +1229,9 @@ The [UPS] in the server room weighs about 60 kilograms.|機房裡的那台 UPS �
 Without a [UPS], a short power cut can damage the database.|沒有 UPS 的話，短暫停電就可能讓資料庫損壞。|LED;HMI
 
 @load cell|n.|荷重元；荷重感測器|3
-The [load cell] measures the force of the press.|荷重元量測壓床的力量。|light bulb;power strip
+The [load cell] measures the force of the press.|荷重元量測壓床的力量。|light bulb;solar panel
 We calibrate the [load cell] every six months with standard weights.|我們每半年用標準砝碼校正荷重元。|light bulb;power strip
-The scale has four [load cells], one under each corner.|這台磅秤有四個荷重元，每個角落下面一個。|light bulb;power strip
+The scale has four [load cells], one under each corner.|這台磅秤有四個荷重元，每個角落下面一個。|circuit board;power strip
 An overload damaged the [load cell], so the readings are wrong.|超載損壞了荷重元，所以讀值不準。|light bulb;power strip
 The [load cell] signal is very small, so it needs an amplifier.|荷重元的訊號很小，所以需要放大器。|light bulb;power strip
 Do not stand on the [load cell] or hit it with a hammer.|不要站在荷重元上，也不要用鐵鎚敲它。|light bulb;power strip
@@ -1239,7 +1239,7 @@ Do not stand on the [load cell] or hit it with a hammer.|不要站在荷重元�
 @pressure switch|n.|壓力開關|2|hyd
 The [pressure switch] stops the compressor at 8 bar.|壓力開關在 8 bar 時讓空壓機停止。|power strip;solar panel
 If the oil pressure is too low, the [pressure switch] gives an alarm.|油壓太低時，壓力開關會發出警報。|power strip;solar panel
-Adjust the [pressure switch] with the screw on top.|用頂端的螺絲調整壓力開關。|power strip;solar panel
+Adjust the [pressure switch] with the screw on top.|用頂端的螺絲調整壓力開關。|power strip;light bulb
 The pump keeps running because the [pressure switch] is stuck.|壓力開關卡住了，所以泵浦一直運轉。|power strip;solar panel
 We use a [pressure switch] to confirm that the clamp is closed.|我們用壓力開關確認夾具已經夾緊。|power strip;solar panel
 The [pressure switch] has a normally open and a normally closed contact.|這個壓力開關有一組常開接點和一組常閉接點。|power strip;solar panel
@@ -1249,26 +1249,26 @@ The clogged filter raised the pressure, and the [pressure switch] turned on a wa
 
 @float switch|n.|浮球開關；液位開關|3
 The [float switch] turns on the pump when the water level rises.|水位上升時，浮球開關會啟動泵浦。|heat sink;cable gland
-A stuck [float switch] let the tank overflow.|浮球開關卡住，讓水槽溢出來了。|heat sink;cable gland
+A stuck [float switch] let the tank overflow.|浮球開關卡住，讓水槽溢出來了。|cable gland;power strip
 Install a [float switch] in the oil tank to warn of a low oil level.|在油箱裡裝一個浮球開關，警示油位過低。|heat sink;cable gland
-Clean the [float switch] so the sludge does not stop it from moving.|清潔浮球開關，以免污泥讓它卡住不動。|heat sink;cable gland
+Clean the [float switch] so the sludge does not stop it from moving.|清潔浮球開關，以免污泥讓它卡住不動。|cable gland;light bulb
 The coolant tank has two [float switches], one for high and one for low level.|切削液槽有兩個浮球開關，一個測高液位，一個測低液位。|heat sink;cable gland
-The cable of the [float switch] was too short to reach the bottom.|浮球開關的線太短，到不了底部。|heat sink;cable gland
+The cable of the [float switch] was too short to reach the bottom.|浮球開關的線太短，到不了底部。|cable gland;power outage
 
 @integrated circuit|n.|積體電路（IC）|3
 An [integrated circuit] contains many transistors on one small chip.|一顆積體電路在一小片晶片上包含許多電晶體。|power factor;solar panel
-The [integrated circuit] on the board got too hot and failed.|板子上的積體電路過熱壞掉了。|power factor;solar panel
+The [integrated circuit] on the board got too hot and failed.|板子上的積體電路過熱壞掉了。|power factor;cable gland
 Taiwan is one of the biggest [integrated circuit] producers in the world.|台灣是全世界最大的積體電路生產地之一。|power factor;solar panel
-Handle the [integrated circuit] carefully to avoid bending its pins.|小心拿積體電路，避免把接腳弄彎。|power factor;solar panel
+Handle the [integrated circuit] carefully to avoid bending its pins.|小心拿積體電路，避免把接腳弄彎。|power factor;light bulb
 This [integrated circuit] controls the speed of the small DC motor.|這顆積體電路控制小型直流馬達的速度。|power factor;solar panel
-The engineer replaced the [integrated circuit] and the board worked again.|工程師換掉那顆積體電路，板子又能用了。|power factor;solar panel
+The engineer replaced the [integrated circuit] and the board worked again.|工程師換掉那顆積體電路，板子又能用了。|power factor;conduit
 
 @firmware|n.|韌體|3|it
-Update the [firmware] of the inverter before connecting it to the network.|變頻器連上網路前，先更新它的韌體。|polarity;insulation
+Update the [firmware] of the inverter before connecting it to the network.|變頻器連上網路前，先更新它的韌體。|insulation;magnet
 The new [firmware] fixed the communication problem with the PLC.|新韌體修好了跟 PLC 的通訊問題。|polarity;insulation
 Do not turn off the power while the [firmware] is updating.|韌體更新時不要關掉電源。|polarity;insulation
-Which [firmware] version is installed on this servo drive?|這台伺服驅動器安裝的是哪個版本的韌體？|polarity;insulation
-The sensor stopped working after a failed [firmware] update.|韌體更新失敗之後，感測器就不動作了。|polarity;insulation
+Which [firmware] version is installed on this servo drive?|這台伺服驅動器安裝的是哪個版本的韌體？|insulation;copper
+The sensor stopped working after a failed [firmware] update.|韌體更新失敗之後，感測器就不動作了。|polarity;conduit
 The supplier sent us new [firmware] by email with installation instructions.|供應商用電子郵件寄來新韌體和安裝說明。|polarity;insulation
 
 @flicker|v./n.|閃爍；忽明忽暗|2
@@ -1288,12 +1288,12 @@ We added a [buzzer] and a warning light on top of the cabinet.|我們在電控�
 The [buzzer] keeps beeping until someone closes the door.|蜂鳴器會一直叫，直到有人把門關上。|rotor;stator
 
 @light curtain|n.|安全光柵|3|safety
-The press stops if a hand breaks the [light curtain].|手一遮斷安全光柵，壓床就會停止。|heat sink;power strip
+The press stops if a hand breaks the [light curtain].|手一遮斷安全光柵，壓床就會停止。|power strip;power factor
 Install the [light curtain] far enough from the danger point.|安全光柵要裝在離危險點夠遠的地方。|heat sink;power strip
-The [light curtain] has a sender on one side and a receiver on the other.|安全光柵一側是投光器，另一側是受光器。|heat sink;power strip
+The [light curtain] has a sender on one side and a receiver on the other.|安全光柵一側是投光器，另一側是受光器。|heat sink;cable gland
 Dust on the [light curtain] caused the robot to stop many times.|安全光柵上的灰塵讓機械手臂停了好幾次。|heat sink;power strip
-The operator walked through the [light curtain], and the conveyor stopped.|作業員走過安全光柵，輸送帶就停了。|heat sink;power strip
-The customer asked for a [light curtain] instead of a fixed guard.|客戶要求用安全光柵取代固定式護欄。|heat sink;power strip
+The operator walked through the [light curtain], and the conveyor stopped.|作業員走過安全光柵，輸送帶就停了。|power outage;heat sink
+The customer asked for a [light curtain] instead of a fixed guard.|客戶要求用安全光柵取代固定式護欄。|power strip;light bulb
 
 @discharge|v./n.|放電|2
 Wait for the capacitors to [discharge] before you touch the board.|等電容放完電後再碰電路板。|energize;trigger
@@ -1312,9 +1312,9 @@ Water got in because the [waterproof] seal was not installed.|防水墊圈沒裝
 All the outlets near the cooling tower must be [waterproof].|冷卻水塔附近的插座都必須是防水型的。|three-phase;analog
 
 @DIN rail|n.|DIN 軌道|3
-Mount the relays and terminals on the [DIN rail].|把繼電器和端子裝在 DIN 軌道上。|heat sink;solar panel
+Mount the relays and terminals on the [DIN rail].|把繼電器和端子裝在 DIN 軌道上。|heat sink;light bulb
 The power supply clips onto a standard 35 mm [DIN rail].|這個電源供應器可以卡在標準 35 mm DIN 軌道上。|heat sink;solar panel
-Leave some space on the [DIN rail] for future modules.|DIN 軌道上留一些空間給以後的模組用。|heat sink;solar panel
+Leave some space on the [DIN rail] for future modules.|DIN 軌道上留一些空間給以後的模組用。|solar panel;power factor
 Cut the [DIN rail] to length and fix it with two screws.|把 DIN 軌道裁成需要的長度，用兩顆螺絲固定。|heat sink;solar panel
-The breakers are mounted side by side on the [DIN rail].|斷路器一個接一個並排裝在 DIN 軌道上。|heat sink;solar panel
+The breakers are mounted side by side on the [DIN rail].|斷路器一個接一個並排裝在 DIN 軌道上。|solar panel;cooling fan
 Use an end stop on the [DIN rail] so the terminals do not slide.|在 DIN 軌道上加端板，端子才不會滑動。|heat sink;solar panel
