@@ -144,23 +144,29 @@ The temperature of the [CMM] room is kept at 20°C.|三次元量測室的溫度�
 The [CMM] probe touched the surface at 25 points.|三次元的探針在表面上取了 25 個點。|caliper;thread gauge
 Hole positions are best measured on a [CMM].|孔位最好用三次元量。|thread gauge;plug gauge
 
-@accuracy|n.|準確度；精度|2
+@accuracy|n.|準確度；精度|2|auto
 The [accuracy] of this gauge is ±0.01 mm.|這個量具的準確度是 ±0.01 mm。|inspection;outlier
 Regular calibration keeps our instruments at the required [accuracy].|定期校正讓我們的儀器維持在要求的準確度。|traceability;reading
 The new CMM greatly improved our measurement [accuracy] on large parts.|新的三次元大幅提升了我們量測大型零件的準確度。|reading;inspector
 We have doubts about the [accuracy] of the supplier's test report.|我們懷疑供應商測試報告的準確性。|reading;caliper
 The positioning [accuracy] of the machine is within 0.005 mm.|機台的定位精度在 0.005 mm 以內。|inspector;reading
 Please check the [accuracy] of the data before you send the report.|寄出報告前，請先確認數據正確。|caliper;inspector
+The robot has good repeatability, but its [accuracy] is only 0.5 mm without calibration.|這台機器人重複性很好，但沒有校正時準確度只有 0.5 mm。|payload;acceleration
+A laser measured every point, and the table of errors improved the stage's [accuracy].|我們用雷射量測每個點，利用誤差表提高了載台的準確度。|weight;footprint
+Temperature changes hurt the [accuracy] of the machine more than wear does.|溫度變化對機器準確度的影響比磨耗還大。|warranty;color
 
-@repeatability|n.|重複性；重複精度|3
+@repeatability|n.|重複性；重複精度|3|auto
 The gauge has good [repeatability]; it gives the same reading every time.|這個量具的重複性很好，每次量出來的讀值都一樣。|inspector;evidence
 Poor [repeatability] means the same person gets different results on the same part.|重複性差，表示同一個人量同一個零件會得到不同結果。|traceability;inspection
 We tested the [repeatability] of the robot by moving it to the same point 100 times.|我們讓機械手臂移動到同一點 100 次，來測試它的重複精度。|checklist;severity
 A [repeatability] study is needed before we use the new gauge.|新量具使用前，需要先做重複性研究。|caliper;checklist
 The [repeatability] of this sensor is ±0.002 mm.|這顆感測器的重複精度是 ±0.002 mm。|traceability;inspection
 Clamping the part the same way every time improves [repeatability].|每次都用同樣的方式夾持零件，可以提高重複性。|inspector;severity
+The robot returns to the same point within 0.02 mm; this is its [repeatability].|機器人每次回到同一點的誤差在 0.02 mm 以內，這就是它的重複精度。|payload;latency
+For pick-and-place work, [repeatability] matters more than speed.|對取放作業來說，重複精度比速度更重要。|color;humidity
+Backlash in the gearbox hurts the [repeatability] of the arm when it changes direction.|減速機的背隙在手臂換向時會影響重複精度。|payload;brightness
 
-@resolution#2|n.|解析度；最小刻度|3|semi
+@resolution#2|n.|解析度；最小刻度|3|semi,auto
 This caliper has a [resolution] of 0.01 mm.|這把卡尺的解析度是 0.01 mm。|inspector;waiver
 A gauge with a [resolution] of 0.01 mm cannot check a tolerance of ±0.005 mm.|解析度 0.01 mm 的量具，沒辦法檢驗 ±0.005 mm 的公差。|traceability;inspector
 The digital indicator has a higher [resolution] than the old dial type.|數位量錶的解析度比舊的指針式高。|traceability;inspector
@@ -170,8 +176,11 @@ The camera's [resolution] is too low to see such small scratches.|相機的解�
 The [resolution] of the scanner decides the smallest line that it can print.|掃描機的解析度決定它能印出的最細線條。|backside;chamber
 A shorter wavelength of light gives better [resolution] in lithography.|在微影中，光的波長越短，解析度就越好。|adhesion;slurry
 An electron microscope has a much higher [resolution] than an optical one.|電子顯微鏡的解析度比光學顯微鏡高得多。|purity;warranty
+The encoder has a [resolution] of 1 nm, but the stage is not that accurate.|編碼器的解析度是 1 nm，但載台沒有那麼準。|payload;weight
+A camera with higher [resolution] shows smaller scratches but takes longer to process.|解析度更高的相機能看到更小的刮痕，但處理時間較長。|voltage;payload
+To see a defect of 10 microns, the image needs a [resolution] of about 3 microns per pixel.|要看到 10 微米的缺陷，影像解析度需要大約每像素 3 微米。|exposure;contrast
 
-@calibration|n.|校正|2
+@calibration|n.|校正|2|auto
 The [calibration] of this gauge expired last month.|這個量具的校正上個月就到期了。|calibrate;inspector
 All instruments are sent to an outside lab for [calibration] once a year.|所有儀器每年送外部實驗室校正一次。|calibrate;inspector
 Check the [calibration] label before you use the micrometer.|使用分厘卡前，先看校正標籤。|calibrate;inspector
@@ -180,8 +189,11 @@ The [calibration] certificate must be traceable to national standards.|校正證
 Pressure gauges on the test bench need [calibration] every six months.|測試台上的壓力錶每六個月需要校正一次。|calibrate;inspector
 The [calibration] showed that the scale reads 0.5 kg too high.|校正結果顯示這台秤多讀了 0.5 kg。|calibrate;caliper
 We keep a [calibration] schedule for every measuring tool in the plant.|廠內每一件量具都有排定的校正時程。|calibrate;burr
+The camera needs [calibration], so that pixels can be turned into millimeters.|相機需要校正，才能把像素換算成毫米。|lubrication;ventilation
+After the [calibration], the robot hit the target within 0.1 mm.|校正之後，機器人命中目標的誤差在 0.1 mm 以內。|corrosion;delivery
+A plate with printed dots is used for the [calibration] of the vision system.|印有圓點的平板用來校正視覺系統。|insulation;lubrication
 
-@calibrate|v.|校正|2
+@calibrate|v.|校正|2|auto
 The lab will [calibrate] our gauges next week.|實驗室下週會校正我們的量具。|calibration;inspector
 Do you know when this pressure gauge was last [calibrated]?|你知道這個壓力錶上次是什麼時候校正的嗎？|calibration;inspector
 We [calibrate] the torque wrenches every three months.|我們每三個月校正一次扭力扳手。|calibration;accuracy
@@ -190,6 +202,9 @@ The sensor must be [calibrated] after it is replaced.|感測器換新後必須�
 If an instrument cannot be [calibrated], it must be scrapped.|儀器如果無法校正，就必須報廢。|calibration;accuracy
 Only trained staff are allowed to [calibrate] the CMM.|只有受過訓練的人員可以校正三次元。|calibration;inspector
 The gauge reads wrong because nobody [calibrated] it after the repair.|這個錶讀值不對，因為修好後沒有人校正。|calibration;inspector
+We [calibrate] the robot with a laser tracker after every crash.|每次碰撞之後，我們都用雷射追蹤儀校正機器人。|paint;unload
+[Calibrate] the camera again if you change the lens or the height.|如果更換鏡頭或高度，就要重新校正相機。|lubricate;recycle
+The mass flow controller was not [calibrated], so the film came out too thick.|質量流量控制器沒有校正，所以薄膜變得太厚。|polish;pack
 
 @traceability|n.|可追溯性|3|mat
 Lot numbers give us full [traceability] from raw material to finished machine.|批號讓我們從原料到整台機器都能完整追溯。|repeatability;resolution
@@ -1222,7 +1237,7 @@ The zinc-plated bolts failed the [salt spray test].|鍍鋅螺栓沒通過鹽霧�
 We sent ten samples to the lab for a [salt spray test].|我們送了十個樣品到實驗室做鹽霧測試。|histogram;Pareto chart
 Parts used on ships need a longer [salt spray test].|船上用的零件需要做更長時間的鹽霧測試。|leak test;histogram
 
-@reliability|n.|可靠度|2|pack
+@reliability|n.|可靠度|2|pack,auto
 Customers choose our presses because of their [reliability].|客戶選擇我們的壓床，是因為它們很可靠。|traceability;outlier
 The [reliability] of the control system has improved since we changed the relays.|換了繼電器之後，控制系統的可靠度提升了。|traceability;outlier
 We measure [reliability] by the average time between failures.|我們用平均故障間隔時間來衡量可靠度。|traceability;variation
@@ -1232,6 +1247,9 @@ The customer is more worried about [reliability] than about price.|客戶比較�
 Temperature cycling and humidity tests check the [reliability] of the package.|溫度循環和濕度試驗用來檢查封裝的可靠度。|disposition;traceability
 Copper wire is cheaper, but we had to prove its [reliability] to the customer first.|銅線比較便宜，但我們必須先向客戶證明它的可靠度。|occurrence;inspector
 The chip passed every electrical test, but its long-term [reliability] is still unknown.|晶片通過了所有電性測試，但長期可靠度仍然未知。|sampling;roundness
+The [reliability] of the vacuum robot matters most, because opening the chamber takes a whole day.|真空機器人的可靠度最重要，因為打開腔體要花一整天。|color;footprint
+We moved the gripper one million times to test its [reliability].|我們讓夾爪動作一百萬次，以測試它的可靠度。|resolution;weight
+Fewer cables and connectors mean better [reliability] for the whole machine.|電纜和接頭越少，整台機器的可靠度就越好。|latency;humidity
 
 @durability|n.|耐用度；耐久性|2
 The [durability] of the new hose was tested for 100,000 pressure cycles.|新軟管的耐久性經過 10 萬次壓力循環測試。|traceability;outlier

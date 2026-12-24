@@ -201,13 +201,16 @@ Light can reach a [bare die] and change its readings, so test it in the dark.|�
 We glue the [bare die] directly onto the board and then cover it with epoxy.|我們把裸晶片直接黏在電路板上，再用環氧樹脂蓋住。|carrier gas;air shower
 The [bare die] is delivered on tape or in a small tray, without any leads or molding.|裸晶片以膠帶或小托盤出貨，沒有任何引腳或膠體。|test program;clean room
 
-@pick and place|n./v.|取放（吸起再放到定位）|2
+@pick and place|n./v.|取放（吸起再放到定位）|2|auto
 The [pick and place] machine lifts each chip and puts it on the board.|取放機吸起每顆晶片，再放到電路板上。|wet etching;spin coating
 In [pick and place], a vacuum nozzle grabs the part and moves it to its position.|取放時，真空吸嘴吸住零件並移到定位。|back grinding;annealing
 The [pick and place] speed is 20,000 parts per hour.|取放速度是每小時 20,000 個零件。|melt flow index;humidity
 The arm can [pick and place] parts, but it cannot tighten screws.|這支手臂能取放零件，但不能鎖螺絲。|dissolve;evaporate
 A blocked nozzle caused many [pick and place] errors, and parts were dropped.|吸嘴堵塞造成許多取放錯誤，零件掉了下來。|wire bonding;customs clearance
 We use a robot for simple [pick and place] work, such as moving parts from a tray to a fixture.|我們用機器人做簡單的取放工作，例如把零件從托盤移到治具上。|heat treatment;data entry
+A SCARA robot does this [pick and place] job in 0.4 seconds.|SCARA 機器人用 0.4 秒完成這個取放動作。|injection molding;heat treatment
+With a camera, the robot can [pick and place] parts that lie in any direction.|有了相機，不管零件朝哪個方向，機器人都能取放。|break down;melt
+The [pick and place] head has eight nozzles, so it carries eight parts at once.|取放頭有八個吸嘴，所以一次能搬八個零件。|heat treatment;lithography
 
 @tweezers|n.|鑷子|2
 Use [tweezers] to pick up the small chip, not your fingers.|請用鑷子夾起小晶片，不要用手指。|goggles;beaker
@@ -290,13 +293,16 @@ The spec for the [bond line thickness] is 25 microns, and there must be glue und
 We add tiny glass beads to the glue to keep the [bond line thickness] even.|我們在膠裡加入微小的玻璃珠，讓膠層厚度保持均勻。|lead time;boiling point
 A thick layer of glue holds back heat, so keep the [bond line thickness] low for power chips.|厚膠層會阻礙散熱，所以功率晶片的膠層厚度要小。|pin count;yield loss
 
-@outgassing|n.|釋氣（材料受熱或在真空中放出氣體）|3
+@outgassing|n.|釋氣（材料受熱或在真空中放出氣體）|3|auto
 [Outgassing] happens when glue releases gas as it is heated.|膠在加熱時放出氣體，就是釋氣。|adhesion;alignment
 [Outgassing] from the epoxy left a thin, oily film on the bond pads.|環氧樹脂的釋氣在銲墊上留下一層薄薄的油膜。|vibration;calibration
 In a vacuum chamber, [outgassing] from plastic parts makes it hard to reach low pressure.|在真空腔體裡，塑膠件的釋氣會讓壓力很難降低。|friction;doping
 Heat the glue slowly, so that the [outgassing] does not form bubbles under the chip.|膠要慢慢加熱，這樣釋氣才不會在晶片下方形成氣泡。|metrology;grounding
 We bake the parts first to reduce [outgassing] later in the vacuum.|我們先把零件烘烤過，減少之後在真空中的釋氣。|resolution;tension
 The supplier sells a special grease with low [outgassing] for use in space.|供應商販售一種低釋氣的特殊潤滑脂，供太空使用。|accuracy;ductility
+Cable covers cause a lot of [outgassing], so use special vacuum cables in the chamber.|電纜外皮會大量釋氣，所以腔體裡要用特殊的真空電纜。|vibration;backlash
+The pressure drops slowly because of [outgassing] from the new O-rings.|因為新 O 型環的釋氣，壓力下降得很慢。|calibration;lighting
+Stainless steel has very low [outgassing], so it is a good material for vacuum chambers.|不鏽鋼的釋氣量很低，所以是真空腔體的好材料。|vibration;lighting
 
 @stencil|n.|鋼板；印刷模板（印錫膏用）|2
 The solder paste is pushed through the holes in the [stencil] onto the board.|錫膏透過鋼板上的孔印到電路板上。|capillary;reel

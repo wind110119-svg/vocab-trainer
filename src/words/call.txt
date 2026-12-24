@@ -238,13 +238,16 @@ After two days of talks, we finally [reached] an agreement.|談了兩天，我�
 The temperature [reached] 80°C during the test.|測試期間溫度達到了 80°C。|repeat;dial
 The train will [reach] Taichung in about an hour.|火車大約一小時後抵達台中。|spell;ring
 
-@reach#3|v./n.|伸手（拿）；搆得到（的範圍）|2|safety
+@reach#3|v./n.|伸手（拿）；搆得到（的範圍）|2|safety,auto
 Keep the medicine out of [reach] of children.|藥品請放在兒童拿不到的地方。|signal;connection
 I can't [reach] the top shelf. Can you get the box for me?|我搆不到最上層，可以幫我拿那個箱子嗎？|dial;interrupt
 The emergency stop button must be within easy [reach] of the operator.|緊急停止按鈕必須在操作員伸手可及的範圍內。|signal;connection
 Don't [reach] into the machine while it is running.|機器運轉時不要把手伸進去。|mute;repeat
 He [reached] for his phone when it started ringing.|電話一響，他就伸手去拿。|dial;spell
 Put the tools within [reach] so you don't have to walk around.|把工具放在伸手拿得到的地方，就不用走來走去。|signal;connection
+The box is out of the robot's [reach], so move it 20 cm closer.|箱子超出機器人伸手可及的範圍，所以要移近 20 公分。|payload;budget
+This small arm has a [reach] of only 500 mm.|這支小手臂的臂展只有 500 mm。|payload;voltage
+The robot is too short to [reach] the back of the chamber.|這台機器人太短，搆不到腔體的最裡面。|forget;hear
 
 @transfer#3|v./n.|轉接（電話）|2
 I'll [transfer] you to the person in charge.|我幫您轉接負責的人。|mute;spell
@@ -921,13 +924,16 @@ There is a [freeze] on all new projects.|所有新專案都暫停了。|lag;echo
 The government announced a [freeze] on electricity prices.|政府宣布凍結電價。|lag;echo
 Our budget has been [frozen] because sales are down.|因為業績下滑，我們的預算被凍結了。|lag;spell
 
-@blurry|adj.|模糊的|2|adj
+@blurry|adj.|模糊的|2|adj,auto
 Your video is [blurry]. Can you check your camera?|你的畫面很模糊，可以檢查一下鏡頭嗎？|toll-free;remote
 The photo of the nameplate is too [blurry] to read.|銘牌的照片太模糊，看不清楚。|toll-free;remote
 The text looks [blurry] when you zoom in.|放大後文字看起來很模糊。|toll-free;remote
 Clean the lens. The camera image is [blurry].|擦一下鏡頭，相機畫面很模糊。|toll-free;mute
 My eyes get [blurry] after looking at the screen all day.|整天看螢幕後，我的視線會變模糊。|toll-free;remote
 The scanned drawing is [blurry], so please send the original file.|掃描的圖很模糊，請寄原始檔。|toll-free;in person
+The part was still moving when the camera took the picture, so the image is [blurry].|相機拍照時零件還在移動，所以影像是模糊的。|sharp;loud
+A [blurry] image makes it hard for the software to find the edge.|影像模糊會讓軟體很難找到邊緣。|sharp;silent
+Vibration from the pump makes the microscope picture [blurry].|泵浦的振動讓顯微鏡畫面變得模糊。|clear;heavy
 
 @bandwidth#1|n.|頻寬|3|it,pack
 Video calls need a lot of [bandwidth].|視訊通話需要很大的頻寬。|static;extension
@@ -1044,13 +1050,16 @@ We can't hear you well. Please speak closer to the [microphone].|我們聽不太
 Allow the app to use your [microphone] and camera.|允許 app 使用你的麥克風和鏡頭。|volume;bandwidth
 My laptop's built-in [microphone] picks up a lot of noise.|我筆電內建的麥克風收進很多雜音。|camera;battery
 
-@camera|n.|鏡頭；攝影機|1
+@camera|n.|鏡頭；攝影機|1|auto
 Please turn on your [camera] so we can see you.|請打開你的鏡頭，讓我們看得到你。|microphone;headset
 My [camera] isn't working, so I'll join with audio only.|我的鏡頭壞了，所以我只用語音加入。|microphone;headset
 Point the [camera] at the leaking valve.|把鏡頭對準漏油的閥。|microphone;webinar
 The security [camera] in the workshop recorded the whole accident.|工廠的監視器錄下了整起事故。|microphone;headset
 I keep my [camera] off when my internet is slow.|網路慢的時候我會把鏡頭關掉。|caller;battery
 Look at the [camera], not at the screen.|看鏡頭，不要看螢幕。|microphone;headset
+The [camera] above the belt takes a picture of every part.|皮帶上方的相機會替每個零件拍照。|encoder;speaker
+A [camera] on the robot's wrist looks for the hole before the screw goes in.|鎖入螺絲之前，機器人手腕上的相機會先尋找孔的位置。|gearbox;microphone
+The [camera] sees only black, because the ring light is off.|相機只看到一片黑，因為環形光源沒開。|speaker;conveyor
 
 @headset|n.|耳麥；耳機麥克風|2
 Use a [headset] in the open office so you don't disturb others.|在開放式辦公室用耳麥，才不會吵到別人。|speakerphone;camera

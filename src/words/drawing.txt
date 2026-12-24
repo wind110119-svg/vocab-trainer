@@ -532,13 +532,16 @@ The [roughness] of the bore is Ra 0.4 after honing.|搪磨後內孔的粗糙度�
 High [roughness] on the sliding surface increases friction.|滑動面的粗糙度高，摩擦力就會增加。|taper;offset
 The drawing specifies a maximum [roughness] of Ra 1.6.|圖面規定最大粗糙度為 Ra 1.6。|taper;offset
 
-@precision|n.|精度；精密|2|qc
+@precision|n.|精度；精密|2|qc,auto
 This machine can cut parts with a [precision] of 0.005 mm.|這台機器能以 0.005 mm 的精度加工零件。|quantity;revision
 [Precision] parts are measured in a temperature-controlled room.|精密零件在恆溫室裡量測。|deburr;zoom
 High [precision] costs more, so only use it where it is needed.|高精度比較貴，所以只用在需要的地方。|revision;drafter
 The [precision] of this caliper is 0.02 mm.|這把游標卡尺的精度是 0.02 mm。|revision;quantity
 We need a [precision] ground shaft for this spindle.|這個主軸需要一根精密研磨的軸。|quantity;revision
 Hydraulic valves are [precision] components with very small clearances.|液壓閥是間隙非常小的精密元件。|revision;drafter
+A semiconductor stage needs far higher [precision] than a normal machine tool.|半導體載台需要的精度遠高於一般工具機。|humidity;discount
+The arm moves with great [precision], so it never touches the edge of the slot.|手臂移動的精度很高，所以從不碰到槽的邊緣。|vibration;noise
+Temperature control is the key to [precision], because metal grows when it gets warm.|溫度控制是精度的關鍵，因為金屬變熱會膨脹。|delivery;automation
 
 @length|n.|長度|1
 The total [length] of the shaft is 450 mm.|這根軸的總長是 450 mm。|angle;roughness
@@ -604,7 +607,7 @@ A wrong [center distance] will make the gears mesh too tightly.|中心距錯了�
 The motor base has slots to adjust the [center distance].|馬達座有長槽孔可以調整中心距。|inner diameter;roughness
 Check the [center distance] between the two mounting holes.|檢查兩個安裝孔之間的中心距。|inner diameter;roughness
 
-@offset#1|n./v.|偏移；偏移量；偏置|2|pack
+@offset#1|n./v.|偏移；偏移量；偏置|2|pack,auto
 The hole is [offset] 5 mm from the centerline.|這個孔偏離中心線 5 mm。|taper;knurl
 Use the [offset] command to draw a line parallel to the edge.|用偏移指令畫出一條跟邊平行的線。|deburr;knurl
 There is a 2 mm [offset] between the motor shaft and the pump shaft.|馬達軸和泵浦軸之間有 2 mm 的偏移。|taper;knurl
@@ -614,6 +617,9 @@ The bracket has an [offset] so the cylinder clears the frame.|支架做了偏置
 Each chip in the stack has an [offset] of 0.3 mm, so its pads can be reached.|堆疊中的每顆晶片都偏移 0.3 mm，這樣才能接到銲墊。|roughness;annotation
 The camera found an [offset] of 20 microns between the chip and its target position.|相機發現晶片和目標位置之間有 20 微米的偏移。|legend;taper
 Enter the [offset] into the bonder, and it will shift every wire to the left.|把偏移量輸入打線機，它就會把每條線往左移。|revision;hatching
+The camera finds the [offset] of each part and sends it to the robot.|相機找出每個零件的偏移量，傳給機器人。|voltage;humidity
+Set the tool [offset] again after you change the gripper, or the arm will miss the part.|更換夾爪後要重新設定工具偏移量，不然手臂會抓不到零件。|password;exposure
+The wafer has an [offset] of 0.3 mm from the center of the chuck.|晶圓和吸盤中心之間有 0.3 mm 的偏移。|payload;voltage
 
 @bolt circle|n.|螺栓孔節圓（PCD）|3
 The six holes are evenly spaced on a 100 mm [bolt circle].|六個孔平均分布在 100 mm 的螺栓孔節圓上。|centerline;title block
@@ -957,13 +963,16 @@ Space is the main [constraint] in this design.|空間是這個設計最主要的
 Too many [constraints] can make the sketch fail.|拘束太多會讓草圖出錯。|layer;grid
 Delete the mate [constraint] so the part can move freely.|刪掉配合拘束，讓零件能自由移動。|layer;grid
 
-@parameter|n.|參數|2
+@parameter|n.|參數|2|auto
 Change the length [parameter] and the whole model updates.|改了長度參數，整個模型就會更新。|layer;grid
 Use [parameters] so one table can control all the sizes.|使用參數，讓一張表就能控制所有尺寸。|layer;grid
 The pressure [parameter] on the controller is set to 150 bar.|控制器上的壓力參數設定為 150 bar。|layer;grid
 Name each [parameter] clearly, like "bore_dia" instead of "d12".|每個參數都要命名清楚，例如用「bore_dia」而不是「d12」。|layer;grid
 Write down all the machine [parameters] before updating the software.|更新軟體之前，先把所有機台參數抄下來。|layer;grid
 The cylinder size is driven by a [parameter] in the spreadsheet.|油壓缸尺寸由試算表裡的一個參數驅動。|layer;grid
+Save all the servo [parameters] before you replace the drive.|更換驅動器之前，先儲存所有伺服參數。|bearing;gripper
+One wrong [parameter] made the axis run in the opposite direction.|一個錯誤的參數讓軸往反方向運轉。|warranty;bracket
+The process engineer changed only one [parameter] at a time, such as pressure, to see its effect.|製程工程師一次只改一個參數，例如壓力，以觀察它的影響。|chamber;wafer
 
 @attribute|n.|屬性；特質|2
 The part number is stored as a file [attribute].|料號存成檔案的屬性。|grid;origin
@@ -973,13 +982,16 @@ If you forget the part number, search the vault by the "Description" [attribute]
 Copy the [attributes] from the model to the drawing.|把模型的屬性複製到圖面。|grid;origin
 Reliability is the most important [attribute] of an industrial pump.|可靠度是工業泵浦最重要的特質。|grid;origin
 
-@coordinate#1|n.|座標|2
+@coordinate#1|n.|座標|2|auto
 Enter the [coordinates] of the hole center as X50, Y30.|把孔中心的座標輸入成 X50、Y30。|grid;layer
 The CMM measures the [coordinates] of each point.|三次元量測每個點的座標。|grid;layer
 Use [coordinate] dimensioning for parts with many holes.|孔很多的零件，用座標式尺寸標註。|grid;layer
 The robot moves to the [coordinate] stored in the program.|機械手臂移動到程式中儲存的座標。|grid;layer
 Check the X [coordinate]; it should be 120, not 210.|檢查 X 座標，應該是 120，不是 210。|grid;layer
 All [coordinates] are measured from the origin at the corner.|所有座標都從角落的原點起算。|grid;layer
+The camera gives the X and Y [coordinates] of the part to the robot.|相機把零件的 X、Y 座標傳給機器人。|voltage;recipe
+The wafer map saves the [coordinates] of every bad chip.|晶圓圖會儲存每顆不良晶片的座標。|wavelength;password
+Both robots use the same zero point, so their [coordinates] match.|兩台機器人使用同一個零點，所以它們的座標一致。|payload;invoice
 
 @grid|n.|格線；網格|2
 Turn on the [grid] to help you draw straight lines.|打開格線，幫助你畫直線。|origin;parameter

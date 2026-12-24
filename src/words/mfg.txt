@@ -163,7 +163,7 @@ The [trainee] made a mistake because the work instruction was unclear.|新人出
 After six months, the [trainees] can set up the lathe by themselves.|六個月後，學員就能自己架設車床。|flange;gasket
 Give the [trainee] a simple part to practice on first.|先給新人一個簡單的零件練習。|bracket;flange
 
-@cycle time|n.|週期時間；循環時間|2|plastic,semi
+@cycle time|n.|週期時間；循環時間|2|plastic,semi,auto
 The [cycle time] for this part is 90 seconds.|這個零件的週期時間是 90 秒。|bolt circle;title block
 A new fixture cut the [cycle time] by 20%.|新治具讓週期時間縮短了 20%。|bolt circle;leader line
 We measured the [cycle time] at each workstation with a stopwatch.|我們用碼錶量測每個工站的週期時間。|title block;leader line
@@ -176,6 +176,9 @@ The [cycle time] runs from one mold closing to the next.|週期時間是指從�
 The [cycle time] of a wafer, from start to finish, is about three months.|一片晶圓從開始到完成的生產週期大約是三個月。|line width;market share
 Each extra mask layer adds one or two days to the [cycle time].|每多一層光罩，生產週期就會增加一到兩天。|wavelength;aspect ratio
 Less waiting between steps shortens the [cycle time] of the whole fab.|減少步驟之間的等待，可以縮短整座晶圓廠的生產週期。|flash point;line width
+The robot's [cycle time] is 6 seconds: pick, turn, place, and come back.|機器人的循環時間是 6 秒：取件、轉動、放置，再回來。|payload;work envelope
+We took one waypoint out of the program and cut the [cycle time] by half a second.|我們從程式拿掉一個路徑點，循環時間減少了半秒。|exposure;footprint
+Take the picture while the robot is moving, and the [cycle time] will be shorter.|在機器人移動時拍照，循環時間就會縮短。|service life;warranty period
 
 @takt time|n.|節拍時間|3
 With 480 minutes and 96 machines a day, the [takt time] is five minutes.|一天 480 分鐘要做 96 台，節拍時間就是五分鐘。|bolt circle;title block
@@ -185,7 +188,7 @@ When orders increase, the [takt time] gets shorter.|訂單增加時，節拍時�
 We balanced the line so that no station goes over the [takt time].|我們做了產線平衡，讓每個工站都不超過節拍時間。|bolt circle;title block
 The [takt time] for the small press line is 45 minutes.|小型壓床線的節拍時間是 45 分鐘。|leader line;bolt circle
 
-@throughput|n.|產出量；處理量|3|semi,pack
+@throughput|n.|產出量；處理量|3|semi,pack,auto
 The new robot increased the line's [throughput] by 30%.|新機器人讓產線的產出量提高了 30%。|backlash;clearance
 The paint booth limits the [throughput] of the whole factory.|噴漆房限制了整個工廠的產出量。|backlash;inertia
 On this line, [throughput] is measured in parts per hour.|這條線的產出量是以每小時件數計算。|backlash;clearance
@@ -198,8 +201,11 @@ Shorter exposure of each field raises the [throughput] of the scanner.|縮短每
 Bonding two wires at a time doubled the [throughput] of the machine.|一次打兩條線，讓機台的產出量加倍。|foreman;work order
 Pressing chips one by one is accurate, but the [throughput] is low.|一顆一顆壓合晶片雖然精準，但產出量很低。|coolant;labor
 Testing 16 chips in parallel gives a much higher [throughput].|同時測試 16 顆晶片，產出量會高很多。|scrap;routing
+The robot was the bottleneck, so we added a second arm to raise the [throughput].|機器人是瓶頸，所以我們加了第二支手臂來提高產出量。|humidity;footprint
+Faster pumping in the load lock raised the tool's [throughput] to 150 wafers per hour.|載入鎖定腔抽氣變快後，機台產出量提高到每小時 150 片晶圓。|resolution;payload
+Taking two pictures of each part gives better accuracy but lower [throughput].|每個零件拍兩張照片精度較好，但產出量較低。|contrast;voltage
 
-@utilization|n.|稼動率；使用率|3|semi,pack
+@utilization|n.|稼動率；使用率|3|semi,pack,auto
 The machine [utilization] is only 60% because of long setups.|因為架機時間長，機台稼動率只有 60%。|stiffness;friction
 High [utilization] of the five-axis machine makes the investment worthwhile.|五軸機稼動率高，這筆投資才划算。|friction;stiffness
 We track the [utilization] of each machine every week.|我們每週追蹤每台機器的稼動率。|stiffness;resonance
@@ -212,24 +218,33 @@ Low fab [utilization] raises the cost of each wafer.|晶圓廠稼動率低，會
 Tester [utilization] is only 60%, because we change the sockets too often.|測試機的稼動率只有 60%，因為我們太常更換測試座。|coolant;scrap
 To raise [utilization], the handler now loads new chips while others are being tested.|為了提高稼動率，分類機現在會在測試其他晶片時，同時載入新晶片。|downtime;overtime
 Orders fell last quarter, and the [utilization] of the wire bonders dropped to 50%.|上一季訂單減少，打線機的稼動率掉到 50%。|coolant;lean manufacturing
+The robot's [utilization] is low, because it waits for the oven most of the time.|機器人的稼動率很低，因為它大部分時間都在等烤箱。|payload;stiffness
+One robot now serves three machines, so its [utilization] rose to 85 percent.|現在一台機器人服務三台機器，所以稼動率提高到 85%。|latency;resolution
+The tool was ready all week but had no wafers, so its [utilization] was only 40 percent.|機台整週都可以運作，但沒有晶圓可跑，所以稼動率只有 40%。|payload;accuracy
 
-@OEE|n.|設備綜合效率|3
+@OEE|n.|設備綜合效率|3|auto
 [OEE] combines availability, performance, and quality into one number.|設備綜合效率把可用率、效能和品質合成一個數字。|BOM;PLC
 The [OEE] of our press line is about 65%.|我們壓床線的設備綜合效率大約是 65%。|BOM;ECN
 Long changeovers on the press line are pulling down our [OEE].|壓床線換線時間太長，拉低了我們的設備綜合效率。|BOM;HMI
 World-class [OEE] is often said to be around 85%.|一般認為世界級的設備綜合效率大約是 85%。|ECN;BOM
 We display the [OEE] of each machine on a screen in the factory.|我們把每台機器的設備綜合效率顯示在廠內的螢幕上。|ECN;PLC
 Small stops reduce [OEE] even when nobody notices them.|小停機即使沒人注意到，也會降低設備綜合效率。|BOM;ECN
+The software multiplies availability, performance, and quality to show the [OEE] of every robot cell.|軟體把可用率、性能和品質相乘，顯示每個機器人工作站的設備綜合效率。|MTTR;payload
+Rejected parts lower the [OEE], even if the machine never stops.|就算機器從不停機，不良品也會拉低設備綜合效率。|MTBF;footprint
+Availability 90%, performance 80%, and quality 95% give an [OEE] of about 68 percent.|可用率 90%、性能 80%、品質 95%，算出來的設備綜合效率約為 68%。|MTTR;payload
 
-@uptime|n.|運轉時間；正常運作時間|3
+@uptime|n.|運轉時間；正常運作時間|3|auto
 The customer requires 98% [uptime] for the production line.|客戶要求產線有 98% 的正常運轉時間。|backlash;clearance
 Good maintenance gives us more [uptime] and fewer surprises.|保養做得好，運轉時間就多，意外也少。|backlash;inertia
 Machine [uptime] improved after we replaced the old hydraulic pump.|換掉舊油壓泵浦之後，機台的運轉時間提高了。|clearance;inertia
 We record [uptime] and downtime for every machine.|我們記錄每台機器的運轉時間和停機時間。|backlash;clearance
 Spare parts on site help us keep [uptime] high.|現場備有備品，有助於維持高運轉時間。|inertia;backlash
 The new controller increased [uptime] by reducing false alarms.|新控制器減少了誤報警，提高了運轉時間。|clearance;backlash
+The fab pays us only if the tool's [uptime] is above 90 percent.|機台的運轉時間要高於 90%，晶圓廠才會付款給我們。|cycle time;footprint
+A second vacuum pump on standby improves the [uptime] of the tool.|多一台待命的真空泵浦，可以提高機台的運轉時間。|resolution;weight
+Changing the filters before they clog helps keep the robot's [uptime] high.|在濾網堵塞前就更換，有助於維持機器人的高運轉時間。|payload;height
 
-@downtime|n.|停機時間|2|service,semi
+@downtime|n.|停機時間|2|service,semi,auto
 Every hour of [downtime] costs the customer about 3,000 US dollars.|每停機一小時，客戶大約損失 3,000 美元。|clearance;backlash
 We plan maintenance during the holiday to avoid [downtime].|我們把保養排在假期，以免造成停機。|backlash;inertia
 Most of our [downtime] comes from waiting for material.|我們大部分的停機時間都是在等料。|clearance;inertia
@@ -242,6 +257,9 @@ Remote diagnosis reduces [downtime], because we can find the fault without trave
 One hour of scanner [downtime] can delay hundreds of wafers.|掃描機停機一小時，可能會延誤數百片晶圓。|throughput;overlay
 The pump failed, and the etch tool had 12 hours of [downtime].|泵浦故障，讓蝕刻機台停機了 12 小時。|etch rate;yield
 We keep a spare robot arm in the fab to shorten [downtime].|我們在廠內備有一支備用機械手臂，以縮短停機時間。|line width;purity
+Every hour of [downtime] on this tool costs the fab 5,000 dollars.|這台機台每停機一小時，晶圓廠就損失 5,000 美元。|footprint;resolution
+Sensors on the pump warn us early, so there is less sudden [downtime].|泵浦上的感測器會提早警告我們，所以突然停機的情況變少了。|payload;throughput
+We made the robot easy to swap, which cut the [downtime] from six hours to one.|我們讓機器人容易更換，把停機時間從六小時縮短到一小時。|resolution;stiffness
 
 @idle|adj./v.|閒置的；空轉|2|confuse,adj
 The lathe was [idle] for three days because there was no material.|因為沒料，車床閒置了三天。|rigid;axial
@@ -493,7 +511,7 @@ A [foolproof] design prevents workers from installing the valve backward.|防呆
 Different connector shapes make the wiring of the panel [foolproof].|不同形狀的接頭讓控制盤配線具有防呆功能。|semi-finished;idle
 Engineers should try to make every critical assembly step [foolproof].|工程師應該盡量讓每個關鍵組裝步驟都有防呆。|skilled;semi-finished
 
-@automation|n.|自動化|2|it
+@automation|n.|自動化|2|it,auto
 [Automation] helps us deal with the shortage of workers.|自動化幫我們解決缺工的問題。|bottleneck;downtime
 The welding line has a high level of [automation].|焊接線的自動化程度很高。|bottleneck;downtime
 Factory [automation] needs both mechanical and electrical skills.|工廠自動化需要機械和電機兩方面的技能。|bottleneck;downtime
@@ -501,8 +519,11 @@ We invested in [automation] to reduce labor costs.|我們投資自動化來降�
 Full [automation] is not worth it for small batches.|小批量生產不值得做到全自動化。|bottleneck;throughput
 The [automation] engineer programmed the robot and the PLC.|自動化工程師撰寫了機器人和 PLC 的程式。|bottleneck;downtime
 Office [automation] can save us hours of typing every week.|辦公室自動化每週可以省下好幾小時的打字時間。|keyboard;password
+With more [automation], one operator can look after ten machines.|自動化程度提高後，一名操作員可以照顧十台機器。|corrosion;noise
+In a modern fab, [automation] moves every wafer without human hands.|在現代晶圓廠裡，自動化系統搬送每片晶圓，不經人手。|injury;purchasing
+Start your [automation] project with a simple job, such as moving boxes.|自動化專案要從簡單的工作開始，例如搬箱子。|vacation;pollution
 
-@automate|v.|使自動化|2|it
+@automate|v.|使自動化|2|it,auto
 We plan to [automate] the loading of the CNC machines.|我們計畫讓 CNC 機台的上下料自動化。|idle;lubricate
 The packing line at the end of the factory is fully [automated].|工廠末端的包裝線已經全自動化了。|idle;standardize
 It is hard to [automate] tasks that need human judgment.|需要人為判斷的工作很難自動化。|idle;lubricate
@@ -511,8 +532,11 @@ Which process should we [automate] first to save the most labor?|要省最多人
 The data collection is [automated], so nobody has to write it down.|資料蒐集已經自動化，不必有人手寫記錄。|idle;lubricate
 I wrote a script to [automate] the monthly report.|我寫了一個腳本，讓月報表自動產生。|undo;scroll
 You can [automate] this boring copy-and-paste work with a small program.|這種無聊的複製貼上，用一個小程式就能自動化。|scroll;log in
+We [automated] the loading station with a cobot and a camera.|我們用協作型機器人和相機，把上料站自動化。|translate;suspend
+Threading a soft cable is hard to [automate], because it bends in different ways every time.|穿軟電纜很難自動化，因為它每次彎的方式都不同。|pollute;deliver
+After we [automated] the inspection, the machine checked parts all night without any people.|檢驗自動化之後，機器整夜檢查零件，不需要任何人。|cancel;forget
 
-@robot|n.|機器人|1|plastic
+@robot|n.|機器人|1|plastic,auto
 The [robot] loads the parts into the machine 24 hours a day.|機器人全天 24 小時把零件放進機台。|bottleneck;foreman
 We bought a welding [robot] to improve quality.|我們買了一台焊接機器人來提升品質。|bottleneck;kaizen
 Keep out of the [robot] area when the robot is running.|機器人運轉時不要進入它的工作區域。|bottleneck;kaizen
@@ -522,22 +546,31 @@ Two [robots] work together to lift the heavy frame.|兩台機器人一起把沉�
 The [robot] takes the hot parts out of the mold and puts them on a conveyor.|機器人把熱零件從模具取出，放到輸送帶上。|furnace;shift
 Our [robot] places metal nuts in the mold before each shot, so no one reaches inside.|每一模之前，由機器人把金屬螺帽放進模具，所以沒有人需要把手伸進去。|pallet;vise
 The [robot] dropped a part, so the mold did not close and the alarm rang.|機器人掉了一個零件，所以模具沒有合上，警報響了。|coolant;routing
+The [robot] takes a wafer from the FOUP every 20 seconds.|機器人每 20 秒從 FOUP 取出一片晶圓。|recipe;cleanroom
+Teach the [robot] three points: above the part, at the part, and above the box.|教機器人三個點：零件上方、零件位置和箱子上方。|conveyor;pallet
+The [robot] missed the part, because someone had moved the camera.|機器人沒抓到零件，因為有人動過相機。|thermostat;signal tower
 
-@robotic arm|n.|機械手臂|2
+@robotic arm|n.|機械手臂|2|auto
 The [robotic arm] picks up the part and places it on the conveyor.|機械手臂抓起零件，放到輸送帶上。|bolt circle;title block
 A six-axis [robotic arm] can reach almost any position.|六軸機械手臂幾乎可以到達任何位置。|bolt circle;leader line
 We mounted a camera on the [robotic arm] to find the parts.|我們在機械手臂上裝了攝影機來尋找零件。|title block;bolt circle
 The [robotic arm] can lift up to 20 kilograms.|這支機械手臂最多可以舉起 20 公斤。|leader line;bolt circle
 The gripper on the [robotic arm] uses compressed air.|機械手臂上的夾爪使用壓縮空氣。|title block;leader line
 Small [robotic arms] can work safely next to people.|小型機械手臂可以在人旁邊安全作業。|bolt circle;title block
+The [robotic arm] shakes a little when it is fully stretched out.|機械手臂完全伸直時會有點晃動。|light curtain;teach pendant
+A thin [robotic arm] reaches into the vacuum chamber and brings out the wafer.|細長的機械手臂伸進真空腔體，把晶圓取出來。|vacuum pump;viewport
+Two joints of the [robotic arm] have worn reducers, so it no longer stops at the right point.|機械手臂有兩個關節的減速機磨損，所以不再停在正確的點上。|foreline;signal tower
 
-@semi-automatic|adj.|半自動的|2
+@semi-automatic|adj.|半自動的|2|auto
 The operator loads the part, and the [semi-automatic] machine does the rest.|作業員上料，其餘由半自動機器完成。|axial;elastic
 A [semi-automatic] line is cheaper than a fully automatic one.|半自動產線比全自動的便宜。|rigid;axial
 The welding is [semi-automatic], but the inspection is still manual.|焊接是半自動的，但檢驗仍是人工。|rigid;axial
 We changed the press from manual to [semi-automatic] operation.|我們把壓床從手動改成半自動操作。|rigid;axial
 [Semi-automatic] packing machines are popular with small factories.|半自動包裝機在小工廠很受歡迎。|rigid;axial
 For small batches, a [semi-automatic] process is often the best choice.|小批量生產時，半自動製程常常是最好的選擇。|rigid;axial
+On the [semi-automatic] tool, a person loads each wafer, and the machine does the rest.|在半自動機台上，由人放入每片晶圓，其餘由機器完成。|automatic;disposable
+A [semi-automatic] machine is enough for the lab, because we test only ten wafers a day.|實驗室用半自動機器就夠了，因為我們一天只測十片晶圓。|disposable;edible
+The bonder is [semi-automatic]: the operator lines up the chip, and the machine presses it down.|這台接合機是半自動的：操作員對準晶片，機器再把它壓下。|unmanned;automatic
 
 @manual#1|n.|手冊；說明書|1|service
 Read the operating [manual] before you use the machine.|使用機器前請先閱讀操作手冊。|bottleneck;foreman
@@ -558,21 +591,27 @@ We use a [manual] valve to drain the tank.|我們用一個手動閥來排放油�
 [Manual] data entry often causes mistakes in the ERP.|人工輸入資料常造成 ERP 裡的錯誤。|rigid;skilled
 In [manual] mode, the robot moves only while you hold the button.|在手動模式下，機器人只有在你按住按鈕時才會動。|rigid;skilled
 
-@feeder|n.|送料機；供料器|3
+@feeder|n.|送料機；供料器|3|auto
 The bowl [feeder] sends screws to the robot one at a time.|振動送料機一次送一顆螺絲給機器人。|foreman;furnace
 A bar [feeder] lets the lathe run without an operator at night.|有了棒材送料機，車床晚上可以無人運轉。|foreman;bottleneck
 The coil [feeder] pushes the steel strip into the press.|捲料送料機把鋼帶推進沖床。|foreman;rivet
 Clean the [feeder] if the parts start to jam.|如果零件開始卡料，就清潔送料機。|overtime;foreman
 We adjusted the [feeder] speed to match the new cycle time.|我們調整送料機的速度，配合新的週期時間。|bottleneck;foreman
 The [feeder] stopped because it ran out of parts.|送料機因為沒料而停了下來。|kanban;bottleneck
+A camera above the [feeder] tells the robot which parts are lying the right way up.|送料機上方的相機告訴機器人哪些零件正面朝上。|enclosure;cabinet
+The robot waits, because the [feeder] has not sent the next part.|機器人在等待，因為送料機還沒送出下一個零件。|light curtain;encoder
+A flexible [feeder] can handle ten kinds of parts, but a bowl can handle only one.|彈性送料機可以處理十種零件，振動盤只能處理一種。|safety relay;signal tower
 
-@equipment|n.|設備|1
+@equipment|n.|設備|1|auto
 We bought new [equipment] for the heat treatment department.|我們為熱處理部門買了新設備。|kaizen;manpower
 All lifting [equipment] must be inspected once a year.|所有吊掛設備每年都必須檢查一次。|manpower;kanban
 The old [equipment] cannot hold the tolerance we need.|舊設備做不出我們需要的公差。|manpower;overtime
 Who is responsible for maintaining this [equipment] after it is installed?|這台設備安裝後由誰負責保養？|uptime;manpower
 Production [equipment] makes up most of the factory's assets.|生產設備占工廠資產的大部分。|manpower;kanban
 Turn off all [equipment] before you leave the workshop.|離開車間前，把所有設備關掉。|throughput;manpower
+Semiconductor [equipment] must run day and night with very few stops.|半導體設備必須日夜運轉，很少停機。|furniture;packaging
+Our company designs vacuum [equipment] for coating glass lenses.|我們公司設計用於鏡片鍍膜的真空設備。|accident;chemical
+The [equipment] engineer repairs the tool, and the process engineer adjusts the recipe.|設備工程師負責修機台，製程工程師負責調整配方。|payroll;traffic
 
 @machine#1|n.|機器；機台|1
 This [machine] can make 300 parts per hour.|這台機器每小時可以做 300 個零件。|coolant;rivet
@@ -1249,7 +1288,7 @@ The new layout cut [material handling] distance by half.|新的布置讓物料�
 Cranes, forklifts, and conveyors are all [material handling] equipment.|天車、堆高機和輸送帶都是物料搬運設備。|torque wrench;due date
 Poor [material handling] caused scratches on the polished rods.|物料搬運不當，造成拋光桿表面刮傷。|torque wrench;unit cost
 
-@preventive maintenance|n.|預防保養|2|service,semi
+@preventive maintenance|n.|預防保養|2|service,semi,auto
 [Preventive maintenance] is done on every machine on Saturday morning.|每台機器的預防保養都在週六上午進行。|material handling;work order
 The [preventive maintenance] schedule is based on running hours.|預防保養的時程是依運轉時數來排定。|material handling;work order
 Good [preventive maintenance] reduces sudden breakdowns and expensive repairs.|做好預防保養可以減少突發故障和昂貴的維修。|due date;torque wrench
@@ -1262,6 +1301,9 @@ Without [preventive maintenance], small problems grow into expensive repairs.|�
 After [preventive maintenance], we run dummy wafers before the tool goes back to production.|預防保養之後，我們先跑擋片，機台才回到生產。|mass production;customs clearance
 [Preventive maintenance] of the etch chamber is due every 3,000 wafers.|蝕刻腔體每跑 3,000 片晶圓就要做一次預防保養。|tape-out;export control
 We skipped the [preventive maintenance], and particles began to fall from the chamber walls.|我們省略了預防保養，結果微粒開始從腔壁掉下來。|yellow light;free shipping
+Greasing the robot joints once a year is part of the [preventive maintenance].|每年替機器人關節上一次潤滑脂，是預防保養的一部分。|homing;motion control
+The controller counts the operating hours and reminds you when [preventive maintenance] is due.|控制器會計算運轉時數，並在該做預防保養時提醒你。|thermal drift;machine vision
+During [preventive maintenance], we replace the battery of the encoder before it dies.|預防保養時，我們會在編碼器電池沒電之前更換它。|mass production;shipping
 
 @breakdown|n.|故障；停機|2|service
 A [breakdown] of the main pump stopped the line for a day.|主泵浦故障，讓產線停了一天。|subassembly;workbench
@@ -1282,13 +1324,16 @@ A [clean room] is expensive to build and to run.|無塵室的建造和運轉成�
 Chip factories need very large [clean rooms] with strict rules.|晶圓廠需要規定嚴格的超大型無塵室。|torque wrench;work order
 Do not bring paper boxes into the [clean room].|不要把紙箱帶進無塵室。|torque wrench;work order
 
-@sequence|n.|順序；工序順序|2
+@sequence|n.|順序；工序順序|2|auto
 Follow the bending [sequence] shown on the drawing.|依照圖面上的折彎順序作業。|furnace;bin
 Tighten the bolts in a cross [sequence] to keep the flange flat.|以對角順序鎖緊螺栓，讓法蘭保持平整。|furnace;cart
 We changed the machining [sequence] to reduce distortion.|我們改變加工順序來減少變形。|furnace;bin
 The robot repeats the same [sequence] of moves every cycle.|機器人每個循環都重複同樣的一連串動作。|furnace;cart
 The assembly [sequence] matters: the seal must go in before the bearing.|組裝順序很重要：油封必須先裝，才能裝軸承。|bin;furnace
 The PLC controls the start-up [sequence] of the pumps.|PLC 控制各台泵浦的啟動順序。|furnace;bin
+The start-up [sequence] turns on the roughing pump first and the turbo pump last.|開機順序是先啟動粗抽泵浦，最後才啟動渦輪分子泵浦。|payload;voltage
+If one step fails, the [sequence] stops and the screen shows which step it was.|如果有一步失敗，流程順序就會停止，畫面會顯示是哪一步。|warranty;trajectory
+The robot must follow the right [sequence]: open the door, wait, and then go in.|機器人必須照正確的順序：開門、等待，然後進去。|resolution;frequency
 
 @distortion|n.|變形（焊接、熱處理造成）|3|mat
 Welding heat often causes [distortion] in thin steel plates.|焊接的熱常讓薄鋼板變形。|throughput;manpower

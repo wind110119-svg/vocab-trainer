@@ -72,13 +72,16 @@ We use Viton [seals] for high-temperature oil.|高溫油我們用 Viton 材質�
 A damaged [seal] causes internal leakage.|損壞的油封會造成內洩。|sight glass;breather
 Put a little oil on the rubber [seal] before you push it into the groove.|把橡膠油封壓進溝槽前，先塗一點油。|elbow;spool
 
-@leak|n./v.|洩漏；漏（油、氣）|1
+@leak|n./v.|洩漏；漏（油、氣）|1|auto
 There is an oil [leak] under the machine.|機器底下有漏油。|stroke;thrust
 Air is [leaking] from the fitting.|空氣從接頭漏出來。|seal;retract
 Check all connections for [leaks].|檢查所有接頭是否有洩漏。|thrust;cushioning
 A small [leak] can become a big problem.|小洩漏可能變成大問題。|port;stroke
 The cylinder [leaks] when the pressure is above 150 bar.|壓力超過 150 bar 時油壓缸就會漏油。|refill;flush
 We found the air [leak] by spraying soapy water on the joints.|我們在接頭噴肥皂水，找到了漏氣的地方。|consumption;bore
+A tiny [leak] in the chamber door let in enough air to spoil the film.|腔體門上的微小洩漏讓夠多的空氣進入，毀了薄膜。|label;light
+Spray helium on each joint to find the [leak].|在每個接合處噴氦氣，以找出洩漏處。|voltage;recipe
+The pressure rises when the pump is off, so the chamber must be [leaking].|關掉泵浦後壓力會上升，所以腔體一定在漏氣。|shrink;rotate
 
 @hose|n.|軟管|1
 The [hose] burst because the pressure was too high.|壓力太高，軟管爆了。|suction;fluid
@@ -128,21 +131,27 @@ The oil is getting hot because the [relief valve] is always open.|油溫升高�
 Never block the [relief valve], because nothing else limits the maximum pressure.|絕對不要把釋壓閥堵住，因為沒有其他東西會限制最高壓力。|sight glass;solenoid valve
 When the cylinder reaches its end, the extra oil flows back to the tank through the [relief valve].|油壓缸到達終點時，多餘的油會經由釋壓閥流回油箱。|transducer;accumulator
 
-@solenoid valve|n.|電磁閥|2|elec
+@solenoid valve|n.|電磁閥|2|elec,auto
 The PLC sends a signal to the [solenoid valve].|PLC 送出訊號給電磁閥。|check valve;breather
 The [solenoid valve] switches the oil flow when the coil is energized.|線圈通電時，電磁閥切換油路。|relief valve;check valve
 The [solenoid valve] coil burned out.|電磁閥的線圈燒掉了。|ball valve;heat exchanger
 Check the 24V power to the [solenoid valve].|檢查電磁閥的 24V 電源。|relief valve;strainer
 A 4/3 [solenoid valve] controls the cylinder direction.|4/3 電磁閥控制油壓缸方向。|relief valve;heat exchanger
 If the power fails, a spring moves the [solenoid valve] back to its center position.|斷電時，彈簧會把電磁閥推回中間位置。|quick coupler;accumulator
+Each suction cup has its own [solenoid valve] to switch the vacuum on and off.|每個吸盤都有自己的電磁閥，用來開關真空。|load cell;encoder
+The [solenoid valve] clicked, but the gripper did not move, so check the air pressure.|電磁閥有喀噠聲，但夾爪沒動，所以檢查氣壓。|ball screw;barcode
+Put the [solenoid valve] close to the gripper to make it react faster.|把電磁閥裝在靠近夾爪的地方，反應會比較快。|signal tower;ceiling
 
-@actuator|n.|致動器；執行元件|2|elec
+@actuator|n.|致動器；執行元件|2|elec,auto
 A cylinder is a linear [actuator].|油壓缸是一種線性致動器。|filter;reservoir
 A hydraulic motor is a rotary [actuator].|液壓馬達是一種旋轉致動器。|orifice;silencer
 The [actuator] opens and closes the gate.|致動器負責開關閘門。|manifold;sight glass
 We chose an electric [actuator] instead of a pneumatic one.|我們選了電動致動器而不是氣動的。|cushioning;strainer
 The [actuator] did not reach the end position.|致動器沒有到達終點位置。|regulator;fitting
 The valve only directs the oil; the [actuator] does the actual work.|閥只負責引導油的流向，真正做功的是致動器。|heat exchanger;gauge
+Each [actuator] on the machine has a sensor at both ends of its stroke.|機器上的每個致動器，行程兩端都有感測器。|algorithm;pixel
+An electric [actuator] can stop at any point, but an air cylinder usually stops only at the ends.|電動致動器能停在任何位置，但氣缸通常只能停在兩端。|encoder;fuse
+The signal is fine, but the [actuator] does not move, so check its air supply.|訊號正常，但致動器不動，所以檢查它的供氣。|setpoint;recipe
 
 @stroke|n.|行程|2
 The cylinder moves 300 mm, so its [stroke] is 300 mm.|油壓缸移動 300 mm，所以行程是 300 mm。|bore;thrust
@@ -211,7 +220,7 @@ Hot plastic has a lower [viscosity], so it fills thin walls more easily.|高溫�
 The melt is as thick as honey because its [viscosity] is high.|熔膠像蜂蜜一樣濃稠，因為它的黏度高。|velocity;thrust
 Faster injection lowers the [viscosity] of the melt, so it flows more like water.|射出越快，熔膠黏度越低，流動起來就越像水。|filtration;stroke
 
-@contamination|n.|污染（油品）|3|chem,semi
+@contamination|n.|污染（油品）|3|chem,semi,auto
 Most hydraulic failures are caused by oil [contamination].|大多數液壓故障是油污染造成的。|viscosity;filtration
 Water [contamination] makes the oil look milky.|進水污染會讓油看起來像牛奶般混濁。|pressure;suction
 Use a clean funnel to avoid [contamination].|用乾淨的漏斗避免污染。|viscosity;consumption
@@ -221,6 +230,9 @@ After the pump broke, metal [contamination] spread through the whole system.|泵
 Metal [contamination] on the wafer can make the transistors leak current.|晶圓上的金屬污染可能讓電晶體漏電。|calibration;planarization
 Never touch the wafer with bare hands, because skin oil causes [contamination].|絕對不要徒手碰晶圓，因為皮膚的油脂會造成污染。|metrology;vibration
 Copper tools are kept in a separate area to avoid [contamination] of other wafers.|銅製程機台放在獨立的區域，以免污染其他晶圓。|inspection;alignment
+Grease from the ball screw is a common source of [contamination] in a clean machine.|滾珠螺桿的潤滑脂是潔淨設備中常見的污染來源。|lighting;automation
+All moving parts are placed below the wafer to avoid [contamination].|所有運動零件都放在晶圓下方，以避免污染。|calibration;automation
+A fingerprint inside the chamber is enough [contamination] to spoil the vacuum.|腔體裡的一個指紋，就足以造成污染而破壞真空。|insulation;lubrication
 
 @port#1|n.|油口；接口|2
 Connect the pressure line to [port] P.|把壓力管接到 P 口。|rod;stroke
@@ -522,13 +534,16 @@ There is oil in the [drip pan], so one of the fittings above it must be leaking.
 Wipe the [drip pan] with a cloth every Friday so that new leaks are easy to see.|每週五用布把接油盤擦乾淨，這樣有新的漏油就容易看到。|dew point;pressure drop
 
 # 油壓缸零件
-@O-ring|n.|O 型環|1
+@O-ring|n.|O 型環|1|auto
 The [O-ring] is a round rubber seal that sits in a groove.|O 型環是裝在溝槽裡的圓形橡膠密封件。|spool;tie rod
 Put some grease on the [O-ring] so it does not twist during assembly.|在 O 型環上塗點油脂，組裝時才不會扭轉。|pressure;gauge
 The [O-ring] was cut by a sharp edge, and oil leaked out.|O 型環被銳邊割破，油就漏出來了。|pressure;tie rod
 Use a new [O-ring] every time you open the joint, because old rubber stays flat.|每次拆開接合處都要換新的 O 型環，因為舊橡膠壓扁後不會回彈。|elbow;gauge
 This [O-ring] is made of NBR rubber and has a 3 mm cross-section.|這個 O 型環是 NBR 橡膠材質，截面直徑 3 mm。|piston;ball valve
 The groove is too deep, so the [O-ring] is not squeezed enough to seal.|溝槽太深，O 型環的壓縮量不夠，無法密封。|spool;sight glass
+Wipe the chamber door [O-ring] with alcohol every time you open the chamber.|每次打開腔體時，都要用酒精擦拭門上的 O 型環。|gearbox;recipe
+A hair on the [O-ring] is enough to stop the chamber from reaching high vacuum.|O 型環上只要有一根頭髮，就足以讓腔體抽不到高真空。|signal tower;encoder
+Plasma attacks rubber, so the chamber needs an [O-ring] made of a special material.|電漿會侵蝕橡膠，所以腔體需要特殊材質的 O 型環。|encoder;alarm
 
 @wiper|n.|刮塵圈；防塵圈|3
 The [wiper] cleans dust off the rod as it goes back into the cylinder.|活塞桿縮回油壓缸時，刮塵圈會把上面的灰塵刮乾淨。|cushioning;breather
@@ -594,7 +609,7 @@ The [barrel] must be thick enough to hold 300 bar.|缸筒壁厚必須足以承�
 The outside of the [barrel] is painted gray, but the inside is polished.|缸筒外面漆成灰色，內部則經過拋光。|O-ring;viscosity
 Something heavy fell on the cylinder and dented the [barrel].|有重物掉在油壓缸上，把缸筒砸凹了。|suction;flow rate
 
-@chamber|n.|腔室；油室|2|semi
+@chamber|n.|腔室；油室|2|semi,auto
 Oil fills the rear [chamber] and pushes the piston forward.|油充滿後側腔室，把活塞往前推。|wiper;stroke
 The piston separates the two [chambers] of the cylinder.|活塞把油壓缸的兩個腔室隔開。|stroke;port
 Air is trapped in the upper [chamber], so the movement is not smooth.|空氣困在上方腔室裡，所以動作不順。|rod;tie rod
@@ -604,6 +619,9 @@ We measured the pressure in both [chambers] to check for internal leakage.|我�
 The etch gas flows into the [chamber], and the plasma starts.|蝕刻氣體流進腔體，然後電漿點燃。|reticle;notch
 We open the [chamber] every month to clean the walls and change worn parts.|我們每個月打開腔體，清潔腔壁並更換磨損的零件。|wavelength;ingot
 The wafer is moved from one [chamber] to the next without leaving the vacuum.|晶圓從一個腔體移到下一個，過程中不會離開真空。|electron;nanometer
+A leak test showed that air was getting into the [chamber] through the door.|洩漏測試顯示空氣從門跑進了腔體。|encoder;recipe
+Only one [chamber] is down for cleaning; the other three are still running.|只有一個腔體停機清潔，另外三個還在運轉。|password;pixel
+The robot cannot reach into the [chamber] until the valve between them is open.|中間的閥門打開之前，機器人無法伸進腔體。|voltage;algorithm
 
 @seal kit|n.|油封包；密封件組|2
 The [seal kit] contains all the O-rings and seals for one cylinder.|油封包裡有一支油壓缸所需的全部 O 型環和油封。|power unit;drip pan
@@ -622,7 +640,7 @@ The clamp needs higher pressure than the pump can give, so we added an [intensif
 With a ratio of 10 to 1, the [intensifier] makes 60 bar from 6 bar.|增壓比 10 比 1 時，增壓器可以把 6 bar 變成 60 bar。|filter;silencer
 
 # 氣壓
-@vacuum|n.|真空；負壓|2|semi,pack
+@vacuum|n.|真空；負壓|2|semi,pack,auto
 The pump removes the air from the box to create a [vacuum].|幫浦把箱子裡的空氣抽掉，形成真空。|leak;sludge
 If there is a small leak, the [vacuum] disappears and the part falls.|只要有一點漏氣，真空就會消失，零件也會掉下來。|fluid;stroke
 The robot uses [vacuum] to pick up glass sheets.|機器人利用真空吸取玻璃板。|contamination;sludge
@@ -635,8 +653,11 @@ A small leak spoils the [vacuum] and lets oxygen into the film.|小小的洩漏�
 The tool uses [vacuum] to pick up the chip and hold it in place.|吸取工具利用真空把晶片吸起並固定住。|sludge;viscosity
 We mold the package under [vacuum], so no air bubbles are trapped.|我們在真空下壓模，這樣就不會困住氣泡。|leakage;foam
 If the [vacuum] is weak, the wafer will slide on the grinding table.|如果真空太弱，晶圓會在研磨台上滑動。|viscosity;contamination
+The chamber must stay under [vacuum] for a day before the first wafer is processed.|處理第一片晶圓之前，腔體必須保持真空一整天。|warranty;budget
+Heat cannot travel through air in a [vacuum], so the motor cools down slowly.|在真空中沒有空氣可以傳熱，所以馬達冷卻得很慢。|workshop;swimming pool
+The robot checks the [vacuum] in the suction cup before it lifts the glass.|機器人抬起玻璃之前，會先檢查吸盤裡的真空。|coolant;grease
 
-@suction cup|n.|吸盤|2|pack
+@suction cup|n.|吸盤|2|pack,auto
 The rubber [suction cup] sticks to the flat glass and lifts it.|橡膠吸盤吸住平整的玻璃，把它吊起來。|air tank;silencer
 A [suction cup] cannot hold a rough or dusty surface.|吸盤吸不住粗糙或有灰塵的表面。|regulator;reed switch
 Four [suction cups] pick up the cardboard box from above.|四個吸盤從上方吸起紙箱。|air dryer;check valve
@@ -646,14 +667,20 @@ The [suction cup] left a round mark on the painted panel.|吸盤在烤漆面板�
 A rubber [suction cup] lifts the thin chip from the tape without scratching it.|橡膠吸盤把薄晶片從膠帶上吸起，不會刮傷它。|relief valve;gear pump
 The [suction cup] is cracked, so the handler keeps dropping packages.|吸盤裂開了，所以分類機一直掉料。|dew point;oil change
 Choose a [suction cup] smaller than the package, or air will leak in at the edge.|要選比封裝體小的吸盤，否則空氣會從邊緣漏進來。|working pressure;heat exchanger
+A camera finds the box, and the robot lifts it with four [suction cups].|相機找到箱子，機器人再用四個吸盤把它吸起來。|load cell;encoder
+The bag is soft and uneven, so use a [suction cup] with folds that can bend.|袋子柔軟又不平，所以要用有摺、可以彎曲的吸盤。|barcode;light curtain
+A [suction cup] made of special rubber does not leave marks on the clean glass.|特殊橡膠製的吸盤不會在乾淨的玻璃上留下痕跡。|motor;thermocouple
 
-@gripper|n.|夾爪|2
+@gripper|n.|夾爪|2|auto
 The robot's [gripper] closes and picks up the part.|機器人的夾爪合起來，把零件夾起。|silencer;compressor
 The [gripper] dropped the bottle because the air pressure was too low.|氣壓太低，夾爪把瓶子弄掉了。|air dryer;reservoir
 Its two fingers are too short, so we need a bigger [gripper].|它的兩支爪指太短，我們需要更大的夾爪。|regulator;silencer
 Add rubber pads to the [gripper] so it does not scratch the product.|在夾爪上加橡膠墊，才不會刮傷產品。|dew point;compressor
 The sensor tells the robot whether the [gripper] is holding a part.|感測器會告訴機器人夾爪有沒有夾到零件。|breather;air tank
 When the [gripper] opens, the box falls onto the conveyor.|夾爪打開時，箱子就落到輸送帶上。|pressure drop;regulator
+This [gripper] has soft fingers, so it can hold eggs without breaking them.|這個夾爪有柔軟的手指，所以能夾蛋而不會弄破。|conveyor;encoder
+If the air fails, a spring keeps the [gripper] closed so that the part does not fall.|如果斷氣，彈簧會讓夾爪保持夾緊，零件才不會掉落。|enclosure;cabinet
+The vision system tells the [gripper] how far to open for each part size.|視覺系統會告訴夾爪每種零件尺寸要張開多大。|ceiling;frame
 
 @air dryer|n.|空氣乾燥機|2
 The [air dryer] removes water from the compressed air.|空氣乾燥機去除壓縮空氣中的水分。|air tank;silencer
@@ -687,13 +714,16 @@ We use [compressed air] to blow chips off the finished parts.|我們用壓縮空
 The compressor makes [compressed air] at 7 bar for the packing line.|空壓機為包裝線製造 7 bar 的壓縮空氣。|mineral oil;vacuum
 Dry the part with [compressed air] after you wash it.|零件洗完後，用壓縮空氣吹乾。|mineral oil;condensate
 
-@exhaust|n./v.|排氣；排出（廢氣）|2
+@exhaust|n./v.|排氣；排出（廢氣）|2|auto
 The used air leaves the valve through the [exhaust] port.|用過的空氣從排氣口離開閥。|inlet;suction
 Do not block the [exhaust], or the cylinder will not move.|不要堵住排氣口，否則氣缸不會動。|stroke;setting
 The noise comes from the [exhaust] when the air leaves the valve.|空氣離開閥時，噪音是從排氣口來的。|inlet;vacuum
 The valve [exhausts] the air from the front chamber as the piston moves out.|活塞伸出時，閥會把前側腔室的空氣排出去。|refill;pressurize
 Oil mist from the [exhaust] makes the wall dirty.|排氣中的油霧把牆壁弄髒了。|inlet;stroke
 We lead the [exhaust] outside through a pipe, so the cleanroom stays clean.|我們用管子把排氣引到室外，讓無塵室保持乾淨。|inlet;stroke
+The [exhaust] of the dry pump goes to a scrubber, because the gas is toxic.|乾式泵浦的排氣會送到廢氣洗滌塔，因為氣體有毒。|footprint;payload
+If the [exhaust] pipe is blocked, the vacuum pump gets hot and stops.|如果排氣管堵住，真空泵浦會過熱而停機。|firmware;alarm
+The tool has its own [exhaust] to carry heat and gas out of the cleanroom.|機台有自己的排氣管路，把熱和氣體排出無塵室。|barcode;lighting
 
 @condensate|n.|冷凝水|3
 Drain the [condensate] from the air tank every morning.|每天早上把儲氣桶裡的冷凝水排掉。|dew point;thrust
@@ -1099,7 +1129,7 @@ The [drain] is at the lowest point of the tank.|排放口在油箱的最低點�
 Let the oil [drain] completely, then clean the bottom of the tank.|讓油完全排光，再清理油箱底部。|refill;freeze
 The filter bowl [drains] automatically when it is full of water.|濾杯積滿水時會自動排水。|seize;extend
 
-@vent|v./n.|排氣；通氣；通氣孔|2|plastic
+@vent#1|v./n.|排氣；通氣；通氣孔|2|plastic
 [Vent] the air from the cylinder before you remove the hose.|拆軟管之前，先把氣缸裡的空氣排掉。|tighten;lubricate
 A small [vent] in the cover lets the air out of the tank.|蓋子上的小通氣孔讓桶內的空氣排出。|spool;leakage
 The valve [vents] the air line when the emergency stop is pressed.|按下緊急停止時，這個閥會把空氣管路的氣排掉。|lubricate;extend
@@ -1140,13 +1170,16 @@ The flow is [regulated] by a needle in the valve.|流量由閥裡的針閥來調
 We need a better way to [regulate] the pressure, because it changes all the time.|壓力一直在變，我們需要更好的方法來調節。|refill;degrade
 The controller [regulates] the pump so that it gives only the oil we need.|控制器調節泵浦，讓它只供應我們需要的油量。|drain;contaminate
 
-@synchronize|v.|同步；使同步|3
+@synchronize|v.|同步；使同步|3|auto
 The two cylinders must be [synchronized], or the table will tilt.|兩支油壓缸必須同步，否則工作台會傾斜。|drain;depressurize
 A flow divider [synchronizes] the left and right cylinders.|分流器讓左右兩支油壓缸同步。|clog;contaminate
 It is hard to [synchronize] four cylinders when each one carries a different load.|當每支油壓缸的負載都不同時，很難讓四支同步。|refill;lubricate
 We use position sensors to [synchronize] both sides to within 0.1 mm.|我們用位置感測器讓兩側同步，誤差在 0.1 mm 以內。|flush;degrade
 The conveyor and the robot are not [synchronized], so parts fall on the floor.|輸送帶和機器人沒有同步，所以零件掉到地上。|pressurize;clog
 A steel bar joins both arms and [synchronizes] their movement.|一根鋼棒連接兩支手臂，讓它們同步動作。|leak;vent
+The controller [synchronizes] the two motors of the gantry so that it stays straight.|控制器讓龍門架的兩顆馬達同步，使它保持平直。|lubricate;paint
+We [synchronized] the robot with the conveyor, so it can pick parts without stopping the belt.|我們讓機器人和輸送帶同步，所以不必停下皮帶就能取件。|insulate;pack
+The camera and the flash must be [synchronized], or the picture will be black.|相機和閃光燈必須同步，不然照片會是黑的。|label;recycle
 
 @single-acting|adj.|單動的|3
 A [single-acting] cylinder is pushed by oil in only one direction.|單動缸只有一個方向是靠油推動的。|double-acting;rotary

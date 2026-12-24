@@ -1423,13 +1423,16 @@ The [developer] of this app lives in Finland.|這個 app 的開發者住在芬�
 Our only software [developer] is leaving next month.|我們唯一的軟體開發人員下個月要離職。|processor;icon
 The [developers] fixed the bug and released a new version.|開發人員修好 bug，並發布了新版本。|firewall;cache
 
-@interface|n.|介面|2
+@interface|n.|介面|2|auto
 The machine's [interface] is simple, so operators learn it quickly.|這台機器的介面很簡單，作業員很快就學會。|shortcut;virus
 The new [interface] has bigger buttons and fewer menus.|新介面的按鈕更大，選單更少。|cookie;checkbox
 You can change the language of the [interface] to English.|你可以把介面的語言改成英文。|latency;loop
 We need an [interface] between the ERP and the PDM system.|我們需要 ERP 和 PDM 系統之間的介面。|timeout;icon
 The [interface] looks old, but it is easy to use.|介面看起來很舊，但很好用。|keyword;password
 Users complained that the [interface] was too complicated.|使用者抱怨介面太複雜。|virus;barcode
+The [interface] between the robot and the PLC uses only four signals.|機器人和 PLC 之間的介面只用四個訊號。|humidity;grease
+Our load port follows a standard [interface], so it fits any tool.|我們的晶圓載入埠採用標準介面，所以適用任何機台。|complaint;discount
+On the vision [interface], you draw a box around the area to check.|在視覺軟體的介面上，把要檢查的區域框起來。|payload;coolant
 
 @user interface|n.|使用者介面|2
 A good [user interface] is easy to use without a manual.|好的使用者介面不用看說明書也很容易上手。|verification code;recycle bin
@@ -1471,13 +1474,16 @@ The [syntax] of this language is similar to English.|這種語言的語法很像
 I always forget the [syntax] for reading a file.|我老是忘記讀取檔案的語法。|hotspot;webcam
 The editor shows [syntax] errors in red as you type.|你打字時，編輯器會用紅色標出語法錯誤。|router;browser
 
-@algorithm|n.|演算法|3
+@algorithm|n.|演算法|3|auto
 The [algorithm] decides which videos you see first.|演算法決定你會先看到哪些影片。|digit;monitor
 We use a simple [algorithm] to find the shortest path for the robot.|我們用一個簡單的演算法找出機器人的最短路徑。|syntax;printer
 A better [algorithm] cut the calculation time from one hour to one minute.|更好的演算法讓計算時間從一小時縮短到一分鐘。|checkbox;monitor
 The [algorithm] controls the temperature by checking it ten times a second.|這個演算法每秒檢查溫度十次來進行控制。|shortcut;icon
 Nobody outside Google knows exactly how its search [algorithm] works.|Google 以外沒人確切知道它的搜尋演算法怎麼運作。|header;tablet
 He explained the [algorithm] step by step on the whiteboard.|他在白板上一步一步解釋這個演算法。|keyword;cache
+The [algorithm] finds the edge of the part in less than 5 ms.|演算法在 5 毫秒內就找到零件的邊緣。|gripper;coolant
+The AMR uses an [algorithm] to choose the fastest way around the obstacle.|自主移動機器人用演算法選出繞過障礙物最快的路。|enclosure;battery
+A new [algorithm] in the drive reduced the vibration without any change to the hardware.|驅動器裡的新演算法不用更改任何硬體，就降低了振動。|spring;bearing
 
 @module|n.|模組|3
 The ERP has a separate [module] for purchasing.|這套 ERP 有獨立的採購模組。|latency;syntax
@@ -1522,21 +1528,27 @@ Our contract promises a [response time] of four hours for urgent repairs.|我們
 Customers complain more about slow [response time] than about the price of parts.|比起零件價格，客戶更常抱怨回應太慢。|nameplate;proof of purchase
 The hotline cut the average [response time] from one day to two hours.|有了專線後，平均回應時間從一天縮短到兩小時。|toolbox;serial number
 
-@real-time|adj.|即時的|2
+@real-time|adj.|即時的|2|auto
 The screen shows [real-time] data from the machine.|畫面顯示機器的即時資料。|blank;user-friendly
 With [real-time] tracking, you can see where the truck is now.|有了即時追蹤，你就能看到卡車現在在哪裡。|outdated;offline
 The app gives [real-time] traffic information, updated every few seconds.|這個 app 提供即時路況，每幾秒更新一次。|outdated;offline
 The stock numbers are not [real-time], so they may be a few hours old.|庫存數字不是即時的，所以可能是幾小時前的資料。|outdated;blank
 We need [real-time] alarms, not a report the next morning.|我們要的是即時警報，不是隔天早上才看到報告。|outdated;blank
 This tool offers [real-time] translation while people are speaking.|這個工具可以在人說話的同時即時翻譯。|corrupted;outdated
+The controller needs a [real-time] system, because a late command makes the axis jump.|控制器需要即時系統，因為指令延遲會讓軸跳動。|outdated;manual
+The screen shows the [real-time] pressure in each chamber.|畫面顯示每個腔體的即時壓力。|mandatory;brittle
+With [real-time] images from the camera, the robot can follow a moving part.|有了相機的即時影像，機器人可以跟著移動中的零件。|blurry;outdated
 
-@latency|n.|（網路、系統的）延遲|3
+@latency|n.|（網路、系統的）延遲|3|auto
 High [latency] makes video calls difficult because people talk over each other.|延遲太高時，大家會搶著講話，視訊通話就很難進行。|backup;timestamp
 The [latency] between Taiwan and Europe is about 250 milliseconds.|台灣和歐洲之間的延遲大約是 250 毫秒。|checkbox;keyword
 A cable connection has lower [latency] than Wi-Fi.|有線連線的延遲比 Wi-Fi 低。|bookmark;backup
 Motion control needs very low [latency], under one millisecond.|運動控制需要極低的延遲，要在一毫秒以下。|keyword;storage
 You notice the [latency] when you press a key and wait for the letter.|按下按鍵還要等字出現時，就能感覺到延遲。|loop;syntax
 A server in Taiwan would reduce the [latency] for local users.|在台灣設伺服器可以降低本地使用者的延遲。|syntax;tablet
+The [latency] of the camera is 30 ms, so the part has already moved when the robot gets the image.|相機的延遲是 30 毫秒，所以機器人收到影像時零件已經移動了。|payload;resolution
+A servo network must have low [latency], or the axes will not move together.|伺服網路的延遲必須很低，否則各軸無法同步移動。|friction;torque
+We control the robot from another city, so the [latency] makes it react late.|我們從另一個城市操控機器人，所以延遲讓它反應變慢。|preload;contrast
 
 @timeout|n.|逾時；超時|3
 The connection failed with a [timeout] after 30 seconds.|連線在 30 秒後因逾時而失敗。|password;scanner
@@ -1760,13 +1772,16 @@ The email program uses [machine learning] to recognize spam.|這個郵件程式�
 With [machine learning], the system gets better as it sees more data.|有了機器學習，系統看過越多資料就會越準。|web page;primary key
 [Machine learning] is one part of artificial intelligence.|機器學習是人工智慧的一部分。|recycle bin;IT department
 
-@image recognition|n.|影像辨識|3
+@image recognition|n.|影像辨識|3|auto
 The camera uses [image recognition] to read the part number.|相機用影像辨識讀取料號。|help desk;primary key
 [Image recognition] can tell a good part from a bad one.|影像辨識可以分辨良品和不良品。|drop-down menu;data entry
 The parking lot uses [image recognition] to read license plates.|停車場用影像辨識讀取車牌。|help desk;file size
 Poor light in the factory makes [image recognition] less accurate.|工廠光線不足會讓影像辨識比較不準。|file size;IT department
 My phone unlocks by [image recognition] when it sees my face.|我的手機看到我的臉，就會用影像辨識解鎖。|help desk;primary key
 With [image recognition], the robot knows which box to pick up.|有了影像辨識，機器人就知道該拿哪個箱子。|help desk;file size
+With [image recognition], the robot can tell bolts from nuts in the same box.|有了影像辨識，機器人就能分辨同一箱裡的螺栓和螺帽。|thermal drift;homing
+We trained the [image recognition] software with 5,000 photos of good and bad parts.|我們用 5,000 張良品和不良品的照片訓練影像辨識軟體。|motion control;payroll
+Dirt on the label makes [image recognition] fail, so the box is sent to a person.|標籤上的髒污讓影像辨識失敗，所以箱子會送去給人處理。|lubrication;grounding
 
 @prompt#2|n.|提示詞（給 AI 的指令）；提示訊息|2
 Write a clear [prompt] if you want a good answer from the AI.|想讓 AI 給出好答案，就要寫清楚的提示詞。|loop;plugin

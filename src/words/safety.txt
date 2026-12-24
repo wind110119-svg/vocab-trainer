@@ -141,13 +141,16 @@ Wipe the [dust] off the sensor before you test it.|測試前先擦掉感測器�
 Wood [dust] can cause skin and eye problems.|木屑粉塵可能引起皮膚和眼睛問題。|ventilation;barricade
 Do not use compressed air to blow [dust] off your clothes.|不要用壓縮空氣吹衣服上的灰塵。|ventilation;near miss
 
-@pinch point|n.|夾點（容易夾傷的地方）|3
+@pinch point|n.|夾點（容易夾傷的地方）|3|auto
 Keep your fingers away from the [pinch point] between the roller and the belt.|手指遠離滾輪和皮帶之間的夾點。|near miss;risk assessment
 Every [pinch point] on the machine is marked with a yellow label.|機器上每個夾點都貼有黃色標籤。|near miss;risk assessment
 The closing mold is a dangerous [pinch point].|正在合模的模具是危險的夾點。|near miss;risk assessment
 A guard was added to cover the [pinch point] at the chain.|在鏈條的夾點加裝了護罩。|near miss;risk assessment
 Most hand injuries on this line happen at a [pinch point].|這條線的手部傷害多半發生在夾點。|near miss;risk assessment
 The designer should remove any [pinch point] that an operator can reach.|設計者應該消除作業員碰得到的每個夾點。|near miss;risk assessment
+There is a [pinch point] between the robot arm and the post, so stay behind the fence.|機械手臂和柱子之間有夾點，所以請待在圍籬後面。|pixel;frame rate
+A cobot must have no [pinch point] where a finger could be trapped.|協作型機器人不能有會夾到手指的夾點。|pixel;setpoint
+The closing gripper is also a [pinch point], so keep your hand away from it.|正在閉合的夾爪也是夾點，所以手要遠離它。|viewport;soft limit
 
 @crush|v.|壓傷；壓碎|2|confuse
 His foot was [crushed] when the pallet fell off the forklift.|棧板從堆高機上掉下來，壓傷了他的腳。|inhale;evacuate
@@ -714,13 +717,16 @@ Remove combustible materials before you start [hot work].|開始動火作業前�
 The [hot work] permit lists the fire precautions for the job.|動火作業許可列出這項工作的防火措施。|first aid;hygiene
 Most fires during repairs are caused by [hot work].|維修期間的火災大多是動火作業引起的。|hygiene;posture
 
-@bypass|v.|跳過；繞過（安全裝置）|3
+@bypass|v.|跳過；繞過（安全裝置）|3|auto
 Never [bypass] the door switch to keep the machine running.|絕對不要為了讓機器繼續運轉而跳過門開關。|rinse;evacuate
 Someone had [bypassed] the interlock with a piece of wire.|有人用一條電線把互鎖跳接掉了。|rinse;evacuate
 Operators sometimes [bypass] safety devices because they slow down the work.|作業員有時會因為安全裝置拖慢工作而跳過它們。|rinse;evacuate
 The PLC records an alarm if anyone tries to [bypass] the light curtain.|如果有人試圖跳過光柵，PLC 會記錄一筆警報。|rinse;evacuate
 Design the guard so it is hard to [bypass].|把護罩設計成很難被繞過。|rinse;evacuate
 We found that the sensor was [bypassed] during the night shift.|我們發現那個感測器在夜班時被跳過了。|rinse;evacuate
+To open the door during setup, use the key switch; do not [bypass] the interlock with a wire.|架機時要開門請用鑰匙開關，不要用電線跳過互鎖裝置。|weigh;paint
+The controller stops the robot if someone tries to [bypass] the safety relay.|如果有人試圖繞過安全繼電器，控制器會讓機器人停下。|describe;weigh
+He [bypassed] the vacuum sensor to keep the line running, and the robot dropped the glass.|他為了讓產線繼續跑而跳過真空感測器，結果機器人把玻璃摔了。|paint;label
 
 @disable|v.|使失效；停用|2
 Do not [disable] the alarm just because it is noisy.|不要因為警報很吵就把它關掉。|rinse;inhale
@@ -892,7 +898,7 @@ Walk to the nearest [emergency exit] when the alarm sounds.|警報響起時，�
 Every floor has at least two [emergency exits].|每一層樓至少有兩個緊急出口。|fire drill;first aid
 The [emergency exit] door opens outward so people can get out quickly.|緊急出口的門向外開，讓人能迅速離開。|fire drill;first aid
 
-@evacuate|v.|疏散；撤離|2
+@evacuate#1|v.|疏散；撤離|2
 [Evacuate] the building when the fire alarm sounds.|火災警報響起時，要疏散離開建築物。|inhale;rinse
 All staff were [evacuated] after the gas leak.|瓦斯外洩後，所有員工都被疏散了。|inhale;rinse
 It took six minutes to [evacuate] the whole factory during the drill.|演練時，全廠疏散花了六分鐘。|inhale;rinse

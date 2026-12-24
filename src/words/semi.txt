@@ -1,6 +1,6 @@
 # 半導體製程
 # ── 產業 ──
-@wafer|n.|晶圓|1|pack
+@wafer|n.|晶圓|1|pack,auto
 The robot arm lifts each [wafer] by its edge and never touches the top surface.|機械手臂夾持每片晶圓的邊緣，絕不碰到正面。|foundry;plasma
 A 300 mm [wafer] can hold hundreds of chips, depending on the chip size.|一片 300 mm 的晶圓可以容納數百顆晶片，視晶片大小而定。|electron;nanometer
 Each [wafer] is sliced from a silicon ingot and polished like a mirror.|每片晶圓都是從矽晶錠切下來，再拋光得像鏡子一樣。|fab;transistor
@@ -10,6 +10,9 @@ The larger the [wafer], the more chips we can make on it at one time.|晶圓越�
 Before packaging, we grind the back of the [wafer] until it is only 100 microns thick.|封裝之前，我們把晶圓背面磨到只剩 100 微米厚。|reticle;recipe
 The saw cuts the [wafer] into 600 separate chips.|切割機把晶圓切成 600 顆分開的晶片。|plasma;pellicle
 A thin [wafer] bends like paper, so we fix it on tape before we move it.|薄晶圓像紙一樣會彎，所以搬運前我們會先把它固定在膠帶上。|photon;scanner
+The robot senses that a [wafer] is not flat in its slot and stops.|機器人感測到有晶圓沒有平放在槽裡，就停了下來。|recipe;chamber
+Hold the [wafer] with vacuum from below, and let the camera look at it from above.|從下方用真空吸住晶圓，讓相機從上方檢視。|foundry;cleanroom
+The stage turns the [wafer] slowly while a sensor looks for the notch.|載台慢慢轉動晶圓，感測器同時尋找缺口。|recipe;plasma
 
 @foundry|n.|晶圓代工廠|2|pack
 A [foundry] makes chips for other companies and does not sell chips under its own name.|晶圓代工廠替其他公司製造晶片，不以自己的名義販售晶片。|wafer;distributor
@@ -453,7 +456,7 @@ After [immersion] exposure, water drops left on the wafer can cause defects.|浸
 [Immersion] of the wafer in hot acid for ten minutes removes the nitride layer.|把晶圓浸在熱酸裡十分鐘，可以去除氮化物層。|lithography;alignment
 The heater is designed for [immersion], so you can put it right into the tank.|這支加熱器是浸入式設計，可以直接放進槽裡。|scanning;ventilation
 
-@alignment|n.|對準；對位|2|pack
+@alignment|n.|對準；對位|2|pack,auto
 Poor [alignment] between two layers can break the connection between them.|兩層之間對準不良，可能會讓它們的連接斷掉。|purity;humidity
 The scanner uses special marks on the wafer for [alignment].|掃描機利用晶圓上的特殊標記來對準。|oxidation;ventilation
 Check the [alignment] of the motor and the pump shafts before you tighten the bolts.|鎖緊螺栓之前，先檢查馬達軸和泵浦軸的對準。|viscosity;flavor
@@ -463,6 +466,9 @@ Bad wheel [alignment] makes the car pull to one side.|車輪定位不良會讓�
 Good [alignment] between the bumps and the pads is needed before we press the chip down.|把晶片壓下去之前，凸塊和銲墊必須對準好。|oxidation;doping
 The [alignment] of the probe card was off by 10 microns, so the needles missed the pads.|探針卡的對位偏了 10 微米，所以探針沒碰到銲墊。|dose;deposition
 Two cameras look up and down at the same time to check the [alignment] of the stacked chips.|兩台相機同時往上和往下看，檢查堆疊晶片的對位。|diffusion;doping
+The vision system does the [alignment] in 0.2 seconds, much faster than a person.|視覺系統用 0.2 秒完成對位，比人快得多。|lubrication;outgassing
+Check the [alignment] of the camera and the light after someone hits the bracket.|有人撞到支架後，要檢查相機和光源的對準狀況。|payload;recipe
+Good [alignment] of the two rails lets the stage move without sticking.|兩條滑軌對準良好，載台移動時就不會卡住。|insulation;voltage
 
 @overlay|n.|疊對（層與層之間的對準誤差）|3
 [Overlay] tells us how well one layer lines up with the layer below it.|疊對告訴我們某一層和下面那層對得有多準。|throughput;sheet resistance
@@ -595,7 +601,7 @@ The [track] has spin cups, hot plates, and cooling plates inside.|塗佈顯影�
 We ran out of developer on the [track], so the scanner had to stop too.|塗佈顯影機的顯影液用完了，所以掃描機也得停下來。|furnace;scrubber
 Before the scanner, each wafer is coated and baked on the [track].|進掃描機之前，每片晶圓都在塗佈顯影機上塗佈並烘烤。|pellicle;load port
 
-@laser|n.|雷射|1|pack
+@laser|n.|雷射|1|pack,auto
 Never look into the [laser], because it can damage your eyes in an instant.|絕對不要直視雷射，因為它能在瞬間傷害眼睛。|wafer;ruler
 A powerful [laser] heats the surface of the wafer for less than a second.|強力的雷射在不到一秒內加熱晶圓表面。|notch;ruler
 The [laser] marks a tiny ID number near the notch of each wafer.|雷射在每片晶圓的缺口附近刻上微小的識別碼。|solvent;plasma
@@ -605,6 +611,9 @@ The light of a [laser] has a single color and goes in one direction.|雷射的�
 A [laser] writes the part number on the black surface of the package.|雷射把料號刻在封裝體的黑色表面上。|photoresist;slurry
 We point the [laser] inside the silicon to make a weak line for dicing.|我們把雷射聚焦在矽的內部，做出一條脆弱的線以便切割。|wavelength;etchant
 The [laser] drills tiny holes in the substrate, faster than any mechanical drill.|雷射在基板上鑽出微小的孔，比任何機械鑽頭都快。|slurry;cassette
+A [laser] measures the height of the stage a thousand times per second.|雷射每秒量測載台高度一千次。|spring;recipe
+The AMR uses a rotating [laser] to see walls, people, and boxes around it.|自主移動機器人利用旋轉的雷射，看見周圍的牆壁、人和箱子。|flywheel;magnet
+The door interlock turns off the [laser] when someone opens the cover.|有人打開護蓋時，門的互鎖裝置會關掉雷射。|granite;frame
 
 @ultraviolet|adj./n.|紫外線的；紫外線|2
 [Ultraviolet] light has a shorter wavelength than violet light, so we cannot see it.|紫外線的波長比紫光短，所以我們看不見。|infrared;yellow
@@ -663,7 +672,7 @@ We use [wet etching] with diluted hydrofluoric acid to remove the thin oxide.|�
 After [wet etching], the wafers are rinsed in pure water to wash off the acid.|濕蝕刻之後，晶圓用純水沖洗，把酸液洗掉。|tape-out;dry etching
 The etching speed in [wet etching] depends on the temperature of the bath.|濕蝕刻的蝕刻速度取決於槽液的溫度。|dry etching;lithography
 
-@plasma|n.|電漿|2|pack
+@plasma|n.|電漿|2|pack,auto
 [Plasma] is a gas in which some atoms have lost their electrons.|電漿是一種部分原子失去電子的氣體。|slurry;solvent
 High-frequency power turns the gas in the chamber into a glowing [plasma].|高頻電源把腔體裡的氣體變成發光的電漿。|ingot;slurry
 The [plasma] went out because the gas pressure was too low.|電漿熄滅了，因為氣體壓力太低。|photoresist;wafer
@@ -673,6 +682,9 @@ A neon sign glows because there is [plasma] inside the glass tube.|霓虹燈會�
 We clean the bond pads with [plasma] so that the wires stick better.|我們用電漿清潔銲墊，讓線黏得更牢。|dopant;gate
 [Plasma] treatment makes the surface easy to wet, so the underfill flows well.|電漿處理讓表面容易潤濕，所以底部填充膠流動得很好。|cassette;reticle
 [Plasma] can also cut a wafer, by etching the silicon between very small chips.|電漿也能切割晶圓，方法是蝕刻非常小的晶片之間的矽。|yellow light;pellicle
+The RF generator is on, but the [plasma] does not light, because the pressure is wrong.|射頻電源已經開了，但電漿點不著，因為壓力不對。|showerhead;wafer
+You can see the purple light of the [plasma] through the viewport.|透過觀察窗可以看到電漿的紫色光。|recipe;coolant
+Parts near the [plasma] get hot, so water pipes run through the chamber wall.|靠近電漿的零件會變熱，所以腔壁裡設有水管。|load port;recipe
 
 @selectivity|n.|選擇比|3
 High [selectivity] means that the etch removes the target layer but hardly touches the others.|高選擇比代表蝕刻會去除目標層，但幾乎不傷到其他層。|humidity;aspect ratio
@@ -913,13 +925,16 @@ We need a [conformal] liner that covers the whole inside of the hole evenly.|我
 The circuit board has a thin [conformal] coating that follows the shape of every part.|電路板上有一層薄薄的保形塗層，貼合每個零件的形狀。|broken;planar
 Sputtered metal is usually less [conformal] than an ALD film.|濺鍍金屬的保形性通常比原子層沉積的薄膜差。|n-type;handmade
 
-@uniformity|n.|均勻度|2
+@uniformity|n.|均勻度|2|auto
 We measure the film thickness at 49 points to check its [uniformity] across the wafer.|我們在 49 個點量測膜厚，檢查整片晶圓的均勻度。|humidity;odor
 The [uniformity] is poor: the edge is 10 percent thicker than the center.|均勻度很差：邊緣比中央厚 10%。|purity;wavelength
 Rotating the wafer during deposition improves the [uniformity] of the film.|沉積時轉動晶圓，可以改善薄膜的均勻度。|purity;delivery
 A blocked gas hole made one side thinner and hurt the [uniformity].|一個氣孔堵塞，讓一側變薄，影響了均勻度。|humidity;overlay
 Good temperature [uniformity] means that every part of the plate is equally hot.|溫度均勻度好，代表加熱板每個地方都一樣熱。|sensor;alarm
 Adjust the pressure on the edge of the pad to improve polishing [uniformity].|調整研磨墊邊緣的壓力，以改善研磨均勻度。|slurry;bandgap
+Three heating zones let us adjust the temperature [uniformity] of the plate.|三個加熱區讓我們能調整加熱板的溫度均勻度。|payload;footprint
+The light is brighter in the center, so check its [uniformity] before you use the camera.|光源中央比較亮，所以使用相機前要檢查它的均勻度。|voltage;warranty
+Pumping gas out from only one side of the chamber gives poor [uniformity] on the wafer.|只從腔體的一側抽氣，會讓晶圓上的均勻度變差。|payload;backlash
 
 @nitride|n.|氮化物|3
 Silicon [nitride] is a hard film that stops water and metal ions from getting into the chip.|氮化矽是一種堅硬的薄膜，能阻止水和金屬離子進入晶片。|slurry;solvent
@@ -967,13 +982,16 @@ Argon is a good [carrier gas], because it does not react with the film.|氬是�
 The [carrier gas] bubbles through the liquid and picks up its vapor.|載氣以氣泡通過液體，並帶走液體的蒸氣。|pellicle;barrier layer
 Helium is often the [carrier gas] that moves the sample through the lab instrument.|氦氣常用作載氣，帶著樣品通過實驗室儀器。|heavy metal;seed layer
 
-@showerhead|n.|噴淋頭（讓氣體均勻噴出的多孔面板）|3
+@showerhead|n.|噴淋頭（讓氣體均勻噴出的多孔面板）|3|auto
 Gas enters the chamber through hundreds of small holes in the [showerhead].|氣體經由噴淋頭上的數百個小孔進入腔體。|pellicle;junction
 The [showerhead] spreads the gas evenly over the whole wafer.|噴淋頭把氣體均勻散布到整片晶圓上。|notch;reticle
 Some holes in the [showerhead] are blocked, so the film is thin on one side.|噴淋頭有些孔堵住了，所以薄膜有一側比較薄。|cassette;photon
 The [showerhead] sits above the wafer, facing down.|噴淋頭位於晶圓上方，面朝下。|slurry;floor
 Clean the [showerhead] with acid to remove the film inside its holes.|用酸清洗噴淋頭，去除孔內的膜。|bandgap;pellicle
 The water pressure in my bathroom is low, because the [showerhead] is full of scale.|我浴室的水壓很低，因為蓮蓬頭裡都是水垢。|mirror;towel
+The gap between the [showerhead] and the wafer must be the same on all sides.|噴淋頭和晶圓之間的間隙，四周都必須相同。|turbo pump;load port
+We machined 2,000 tiny holes in the aluminum [showerhead].|我們在鋁製噴淋頭上加工了 2,000 個小孔。|recipe;encoder
+The [showerhead] comes off with the chamber lid, so it is easy to replace.|噴淋頭會跟著腔體上蓋一起拆下，所以很容易更換。|cleanroom;recipe
 
 @monolayer|n.|單層（一個原子或分子厚的膜）|3
 A [monolayer] is a film that is only one atom or molecule thick.|單層是只有一個原子或分子厚的薄膜。|laminate;slab
@@ -1106,13 +1124,16 @@ A bigger end mill has a higher metal [removal rate].|較大的端銑刀有較高
 To get the [removal rate], divide the thickness lost by the polishing time.|把減少的厚度除以研磨時間，就得到移除率。|aspect ratio;threshold voltage
 
 # ── 清洗與無塵室 ──
-@cleanroom|n.|無塵室|2
+@cleanroom|n.|無塵室|2|auto
 You must wear a special suit, gloves, and a mask in the [cleanroom].|在無塵室裡必須穿專用的衣服、戴手套和口罩。|parking lot;wafer
 The air in the [cleanroom] is filtered all the time to remove dust.|無塵室的空氣會不停過濾，以去除灰塵。|furnace;slurry
 Do not bring paper or pencils into the [cleanroom], because they give off particles.|不要把紙張或鉛筆帶進無塵室，因為它們會產生微粒。|bookstore;office
 A [cleanroom] has far fewer particles in the air than a hospital operating room.|無塵室空氣中的微粒比醫院手術室少得多。|warehouse;canteen
 People are the biggest source of particles in a [cleanroom].|人是無塵室裡最大的微粒來源。|wafer;reticle
 The pressure inside the [cleanroom] is slightly higher, so dirty air cannot flow in.|無塵室內的壓力略高，所以髒空氣流不進來。|photoresist;junction
+A normal robot gives off particles, so the [cleanroom] needs a special sealed one.|一般機器人會產生微粒，所以無塵室需要特殊密封的機型。|warehouse;recipe
+Wipe the machine with alcohol before you move it into the [cleanroom].|把機器搬進無塵室之前，先用酒精擦拭。|canteen;wafer
+We put the machine together in our own [cleanroom], and then wrap it in two layers of plastic.|我們在自己的無塵室組裝機器，再用兩層塑膠膜包起來。|photoresist;canteen
 
 @ultrapure water|n.|超純水|3
 Fabs rinse wafers with [ultrapure water], which has almost nothing in it but water.|晶圓廠用超純水沖洗晶圓，裡面除了水幾乎沒有別的東西。|tap water;photoresist
@@ -1187,23 +1208,29 @@ Test the hydraulic oil with a [particle counter] to see how dirty it is.|用微�
 Hold the tube of the [particle counter] under the filter to find leaks.|把微粒計數器的管子放在濾網下方，找出洩漏的地方。|wet bench;load port
 
 # ── 廠內運作 ──
-@FOUP|n.|前開式晶圓傳送盒（FOUP）|2
+@FOUP|n.|前開式晶圓傳送盒（FOUP）|2|auto
 A [FOUP] is a closed plastic box that carries 25 wafers.|FOUP 是可裝 25 片晶圓的密閉塑膠盒。|stepper;reticle
 The front door of the [FOUP] opens only when it is on the load port.|FOUP 的前門只有放在晶圓載入埠上時才會打開。|bunny suit;stepper
 The overhead vehicle picks up the [FOUP] and carries it to the next machine.|天車抓起 FOUP，把它送到下一台機台。|furnace;yellow light
 Fill the [FOUP] with nitrogen to keep moisture away from the wafers.|把 FOUP 充滿氮氣，讓晶圓遠離水氣。|reticle;pellicle
 A full [FOUP] weighs about 8 kg, so do not carry two at once.|裝滿的 FOUP 重約 8 公斤，所以不要一次搬兩個。|wafer;furnace
 Wafers stay inside the [FOUP] while they move between machines, so they stay clean.|晶圓在機台之間移動時都放在 FOUP 裡，所以能保持乾淨。|slurry;scrubber
+The robot scans the [FOUP] first to see which slots have wafers.|機器人先掃描 FOUP，看哪些槽位有晶圓。|recipe;plasma
+A pin under the [FOUP] makes sure it sits in the right place on the machine.|FOUP 下方的銷確保它放在機台上正確的位置。|plasma;cleanroom
+When the last wafer comes back, the machine closes the [FOUP] and lets it go.|最後一片晶圓回來後，機台會關上 FOUP 並鬆開它。|recipe;photoresist
 
-@load port|n.|晶圓載入埠（機台放 FOUP 的位置）|3
+@load port|n.|晶圓載入埠（機台放 FOUP 的位置）|3|auto
 Put the FOUP on the [load port], and the machine will open its door.|把 FOUP 放到載入埠上，機台就會打開它的門。|polishing pad;scribe line
 The machine has three [load ports], so three FOUPs can wait there.|這台機台有三個載入埠，所以可以放三個 FOUP 等候。|light source;wafer map
 The robot takes the wafers out of the FOUP at the [load port].|機械手在載入埠把晶圓從 FOUP 取出。|air shower;scribe line
 The [load port] could not read the tag, so it did not accept the FOUP.|載入埠讀不到標籤，所以沒有接受這個 FOUP。|polishing pad;carrier gas
 The overhead vehicle lowers the FOUP onto the [load port] at the front of the machine.|天車把 FOUP 降到機台前面的載入埠上。|air shower;process flow
 The [load port] is empty, so you can place the next FOUP on it.|載入埠是空的，所以可以把下一個 FOUP 放上去。|light source;yellow light
+The [load port] pulls the FOUP forward and opens its door for the robot.|晶圓載入埠把 FOUP 往前拉，並替機器人打開門。|showerhead;turbo pump
+Most of our tools have two [load ports], so one FOUP can wait while the other is used.|我們大多數機台有兩個晶圓載入埠，一個 FOUP 在使用時，另一個可以等待。|end effector;vacuum gauge
+A sensor on the [load port] tells the tool that the FOUP is in the right position.|晶圓載入埠上的感測器告訴機台 FOUP 放在正確位置。|foreline;showerhead
 
-@cassette|n.|晶圓匣（卡匣）|2|pack
+@cassette|n.|晶圓匣（卡匣）|2|pack,auto
 Each [cassette] has 25 slots, and each slot holds one wafer.|每個晶圓匣有 25 個槽，每個槽放一片晶圓。|reticle;foundry
 Older 200 mm fabs carry wafers in an open [cassette] instead of a closed FOUP.|較舊的 200 mm 晶圓廠用開放式晶圓匣搬運晶圓，而不是密閉的 FOUP。|plasma;slurry
 Slide the wafer into the [cassette] slowly, so that you do not scratch it.|慢慢把晶圓滑進晶圓匣，以免刮傷。|foundry;etchant
@@ -1213,6 +1240,9 @@ Put the [cassette] on the machine with its open side facing the robot.|把晶圓
 Put the cut wafers with their metal rings into the [cassette], one in each slot.|把切割好的晶圓連同金屬環放進卡匣，每個槽放一片。|plasma;foundry
 The taped wafer is wider than a normal one, so it needs a larger [cassette].|貼在膠帶框架上的晶圓比一般晶圓寬，所以需要較大的卡匣。|dopant;node
 The prober takes a wafer from the [cassette], tests it, and returns it to the same slot.|針測機從卡匣取出晶圓，測試後再放回同一個槽。|photon;recipe
+The elevator moves the [cassette] up one slot at a time so the robot can take each wafer.|升降機構每次把晶圓匣升高一格，讓機器人取出每片晶圓。|recipe;teach pendant
+A laser beam checks every slot in the [cassette] for missing or crossed wafers.|雷射光束檢查晶圓匣的每個槽位，看有沒有缺片或斜插。|photoresist;foreline
+The robot put the wafer back into the wrong slot of the [cassette].|機器人把晶圓放回晶圓匣的錯誤槽位。|plasma;vacuum gauge
 
 @hot lot|n.|急件批（優先處理的批次）|3|pack
 This is a [hot lot], so it goes ahead of all the other wafers.|這是急件批，所以排在其他所有晶圓前面。|dummy wafer;scribe line
@@ -1233,13 +1263,16 @@ The more [WIP] there is on the line, the longer the cycle time becomes.|產線�
 The fab has 80,000 wafers of [WIP] at different steps of the process.|這座晶圓廠有 80,000 片在製品，分別在製程的不同步驟。|SOP;ERP
 We move [WIP] away from the broken machine to another one.|我們把在製品從故障的機台移到另一台。|KPI;ETD
 
-@recipe#2|n.|製程配方（機台的參數設定）|2
+@recipe#2|n.|製程配方（機台的參數設定）|2|auto
 The [recipe] sets the gas flow, pressure, power, and time for each step.|製程配方設定每個步驟的氣體流量、壓力、功率和時間。|cassette;warranty
 The operator chose the wrong [recipe], so the film is twice as thick as it should be.|操作員選錯了製程配方，所以膜厚是應有的兩倍。|foundry;notch
 Do not change the [recipe] without the process engineer's approval.|沒有製程工程師的核准，不要更改製程配方。|weather;birth
 The machine downloads the [recipe] for each lot from the host computer.|機台從主電腦下載每一批的製程配方。|slurry;ingot
 We tested three [recipes] with different temperatures and kept the best one.|我們測試了三種不同溫度的製程配方，保留了最好的一種。|cleanroom;warranty
 This etch [recipe] has five steps, and the last one takes ten seconds.|這個蝕刻配方有五個步驟，最後一步是十秒。|slurry;reticle
+The [recipe] tells the robot which chamber to visit first.|製程配方告訴機器人要先去哪個腔體。|footprint;viewport
+Save the [recipe] under a new name before you change the pump speed.|更改泵浦轉速之前，先把配方另存新名稱。|foreline;wafer
+The tool stopped because the [recipe] asked for a gas that is not connected.|機台停止了，因為配方要求使用沒有接上的氣體。|viewport;bellows
 
 @queue time|n.|等候時間（兩站之間的等待）|3
 The [queue time] between cleaning and deposition must be less than four hours.|清洗和沉積之間的等候時間必須少於四小時。|sheet resistance;yellow light
@@ -1260,7 +1293,7 @@ The test yield dropped from 98% to 80% in one day, so we reported an [excursion]
 The [excursion] came from one bad roll of gold wire, and 12 lots were affected.|這次異常來自一捲不良的金線，影響了 12 批。|baseline;wavelength
 During the [excursion], we stopped the molding line and held all the shipments.|異常期間，我們停下壓模線，並暫停所有出貨。|bandgap;recipe
 
-@qualify|v.|驗證合格；認證（可用於生產）|2|pack
+@qualify|v.|驗證合格；認證（可用於生產）|2|pack,auto
 We must [qualify] the machine after maintenance before we run product wafers.|保養之後必須先驗證機台合格，才能跑產品晶圓。|scrap;dissolve
 It takes six months to [qualify] a new supplier of photoresist.|認證一家新的光阻供應商要六個月。|package;evaporate
 The new chamber is not [qualified] yet, so do not put any lots on it.|新的腔體還沒驗證合格，所以不要派任何批次上去。|scrap;postpone
@@ -1270,6 +1303,9 @@ We [qualified] the pump by running it for 1,000 hours without a failure.|我們�
 We must [qualify] the new molding compound with 1,000 temperature cycles.|我們必須用 1,000 次溫度循環來驗證新的封裝膠材。|etch;deposit
 The customer has not [qualified] our copper wire yet, so we still use gold.|客戶還沒有認證我們的銅線，所以我們仍使用金線。|dissolve;expose
 It takes half a year to [qualify] a second packaging plant for car chips.|車用晶片要認證第二家封裝廠，需要半年的時間。|dissolve;dope
+After we replaced the robot, the fab ran 50 wafers to [qualify] the tool again.|我們更換機器人後，晶圓廠跑了 50 片晶圓，重新驗證機台。|dismantle;advertise
+It took three months to [qualify] a cheaper vacuum pump from another supplier.|我們花了三個月，才驗證合格另一家供應商較便宜的真空泵浦。|dissolve;pollute
+The new chamber cannot run products until it is [qualified].|新腔體要驗證合格後才能跑產品。|dent;delay
 
 @baseline|n.|基準（比較用的標準值）|2
 We compare every new recipe with the [baseline] to see if it is better.|我們把每個新配方和基準比較，看看是否更好。|backside;bias
@@ -1287,13 +1323,16 @@ Each large customer has a [dedicated] engineer who works only on its products.|�
 We built a [dedicated] line for this product, and nothing else is made on it.|我們為這項產品建了一條專用產線，上面不生產別的東西。|shared;vacant
 The heater needs a [dedicated] circuit, so do not plug anything else into it.|這台加熱器需要專用迴路，所以不要在同一迴路上再插其他東西。|broken;shared
 
-@tool|n.|機台（晶圓廠用語）|2
+@tool|n.|機台（晶圓廠用語）|2|auto
 In a fab, a [tool] means a large machine, such as an etcher or a scanner.|在晶圓廠裡，tool 是指大型機台，例如蝕刻機或掃描機。|recipe;cassette
 This etch [tool] has four chambers and can process four wafers at once.|這台蝕刻機台有四個腔體，可以同時處理四片晶圓。|rate;mask
 The [tool] is down, so the lots are waiting for the equipment engineer.|機台停機了，所以批次都在等設備工程師。|dopant;wavelength
 A new lithography [tool] arrives in many boxes and takes weeks to install.|新的微影機台分裝成很多箱運來，要花好幾週安裝。|pattern;recipe
 An etch [tool] can cost millions of dollars, so we keep it running day and night.|一台蝕刻機台可能要價數百萬美元，所以我們讓它日夜運轉。|byproduct;profile
 We test each [tool] with a dummy wafer after maintenance.|保養之後，我們用擋片測試每台機台。|dopant;ingot
+Each [tool] in the fab reports its condition to the host computer.|晶圓廠裡的每台機台都會向主機電腦回報狀況。|wafer;recipe
+The [tool] needs power, cooling water, and six kinds of gas before it can run.|機台需要電力、冷卻水和六種氣體才能運轉。|recipe;chip
+We shipped the [tool] in eight crates and put it together in the customer's cleanroom.|我們把機台裝成八個木箱出貨，再到客戶的無塵室組裝起來。|wavelength;plasma
 
 @process flow|n.|製程流程|2|pack
 The [process flow] lists every step in order, from the bare wafer to the finished chip.|製程流程依序列出每個步驟，從空白晶圓到完成的晶片。|laminar flow;wafer map

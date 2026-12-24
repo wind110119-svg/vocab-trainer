@@ -420,7 +420,7 @@ We added a second [cooling fan] because the cabinet was too hot in summer.|夏�
 The noise is coming from a worn bearing in the [cooling fan].|噪音來自散熱風扇裡磨損的軸承。|light bulb;power strip
 The motor has a [cooling fan] on the back end of the shaft.|馬達軸的後端有一個散熱風扇。|power strip;circuit board
 
-@heater|n.|加熱器；發熱管|1|plastic
+@heater|n.|加熱器；發熱管|1|plastic,auto
 The mold [heater] takes about 30 minutes to reach 80°C.|模具加熱器大約要 30 分鐘才能加熱到 80°C。|buzzer;encoder
 One of the barrel [heaters] is not working, so the temperature is low.|料管有一支加熱器不熱，所以溫度偏低。|buzzer;encoder
 The oil tank [heater] keeps the oil warm on cold mornings.|油箱加熱器讓油在寒冷的早晨保持溫熱。|buzzer;encoder
@@ -430,6 +430,9 @@ The [heater] draws 9 A, so it needs its own breaker.|這支加熱器電流 9 A�
 The front [heater] on the barrel burned out, and the plastic there did not melt.|料管前段的加熱器燒壞了，那裡的塑膠沒有熔化。|fuse;encoder
 The [heater] in the hot runner keeps the plastic from freezing before it reaches the gate.|熱澆道裡的加熱器能防止塑膠在到達澆口前凝固。|relay;cooling fan
 Check that every barrel [heater] draws current, or one zone will stay cold.|檢查料管的每個加熱器都有電流，不然會有一區是冷的。|probe;magnet
+The [heater] under the wafer reaches 400°C in five minutes.|晶圓下方的加熱器在五分鐘內達到 400°C。|chiller;viewport
+A [heater] wrapped around the chamber drives water out of the walls.|包在腔體外的加熱器把水分從腔壁中趕出來。|barcode;chiller
+If the [heater] is broken, one side of the wafer stays cold and its film is thin.|如果加熱器壞了，晶圓有一側會是冷的，薄膜也會變薄。|encoder;signal tower
 
 @light bulb|n.|燈泡|1
 The [light bulb] in the meeting room burned out again.|會議室的燈泡又燒掉了。|power strip;wire harness
@@ -564,13 +567,16 @@ Install a waterproof [outlet] in the washing area so we can plug in the pump.|�
 Is there a free [outlet] where I can charge my phone?|有沒有空的插座可以讓我幫手機充電？|relay;coil
 The [outlet] in the meeting room is not working, so try the one by the window.|會議室的插座壞了，試試窗邊那個。|relay;fuse
 
-@connector|n.|接頭；連接器|2
+@connector|n.|接頭；連接器|2|auto
 The sensor has an M12 [connector], so no wiring is needed.|這顆感測器用 M12 接頭，所以不需要配線。|resistor;capacitor
 Press the clip on the [connector] before you pull it out.|拔接頭之前，先按下上面的卡榫。|resistor;capacitor
 Water got into the [connector] and corroded the pins.|水跑進接頭裡，把插針腐蝕了。|resistor;capacitor
 We use quick [connectors] so the module can be changed in one minute.|我們用快速接頭，模組一分鐘就能換好。|resistor;capacitor
 The [connector] was not fully inserted, so the signal was unstable.|接頭沒有完全插到底，所以訊號不穩。|resistor;capacitor
 Order the mating [connector] together with the motor cable.|母端接頭要跟馬達電纜一起訂。|resistor;capacitor
+The motor cable has a rotating [connector], so the wires do not bend sharply.|馬達電纜有可旋轉的接頭，所以電線不會急彎。|spindle;fuse
+One loose [connector] stopped the whole machine for three hours.|一個鬆掉的接頭讓整台機器停了三小時。|firmware;recipe
+Label both ends of the cable so that each [connector] goes to the right motor.|在電纜兩端貼標籤，讓每個接頭都接到正確的馬達。|conveyor;hinge
 
 @terminal block|n.|端子台|2
 All field wires go to the [terminal block] at the bottom of the panel.|所有現場配線都接到電控箱底部的端子台。|light bulb;solar panel
@@ -691,13 +697,16 @@ A barrier layer keeps the [copper] wires from spreading into the oxide.|阻障�
 The [copper] in the lead frame carries heat away from the chip.|導線架裡的銅能把熱從晶片帶走。|insulation;static electricity
 Bare [copper] oxidizes in the oven, so we fill the oven with nitrogen.|裸露的銅在爐子裡會氧化，所以我們在爐中充滿氮氣。|glass;electricity
 
-@grounding|n.|接地|2|safety
+@grounding|n.|接地|2|safety,auto
 Proper [grounding] of the machine protects people from electric shock.|機器確實接地，可以保護人員不會觸電。|polarity;voltage drop
 Check the [grounding] of the machine frame before you turn on the power.|送電之前，先檢查機架有沒有接地。|frequency;copper
 Poor [grounding] can cause noise in the sensor signals.|接地不良會讓感測器訊號出現雜訊。|polarity;frequency
 The inspector measured the [grounding] resistance of the whole factory.|檢查員量測了整個工廠的接地電阻。|frequency;solder
 Every metal cabinet needs its own [grounding] wire.|每個金屬電控箱都需要自己的接地線。|polarity;encoder
 The [grounding] rod was buried two meters deep next to the building.|接地棒埋在建築物旁兩公尺深的地方。|polarity;frequency
+Bad [grounding] of the robot made the camera signal jump.|機器人接地不良，讓相機訊號跳動。|packaging;lubrication
+Good [grounding] of the shield keeps motor noise out of the encoder signal.|屏蔽層接地良好，可以防止馬達雜訊混入編碼器訊號。|packaging;cooling
+Check the [grounding] of the RF generator, or the plasma may become unstable.|檢查射頻電源的接地，不然電漿可能會不穩定。|color;footprint
 
 @electric shock|n.|觸電；電擊|2|safety
 He got an [electric shock] when he touched the wet switch.|他碰到濕的開關，觸電了。|power factor;voltage drop
@@ -791,21 +800,27 @@ Our factory is in the mountains, so every panel has a [surge protector].|我們�
 The window on the [surge protector] turns red when it needs replacing.|突波保護器上的小窗變紅時，就代表需要更換了。|heat sink;terminal block
 Plug the computers into a power strip with a built-in [surge protector].|電腦要插在內建突波保護的排插上。|heat sink;terminal block
 
-@interlock|n.|互鎖（裝置）|3|safety
+@interlock|n.|互鎖（裝置）|3|safety,auto
 The door [interlock] stops the machine when the guard is opened.|安全門互鎖裝置在防護門打開時會讓機器停止。|thermostat;buzzer
 Never bypass a safety [interlock] to save time.|絕對不要為了省時間把安全互鎖跳過。|thermostat;buzzer
 An electrical [interlock] prevents both contactors from closing at the same time.|電氣互鎖防止兩個電磁接觸器同時吸合。|thermostat;buzzer
 The [interlock] switch on the door is broken, so the robot will not start.|門上的互鎖開關壞了，所以機械手臂不會啟動。|thermostat;buzzer
 The operator taped over the [interlock] sensor, which is very dangerous.|作業員用膠帶貼住互鎖感測器，這非常危險。|thermostat;buzzer
 The customer asked us to add an [interlock] between the press and the feeder.|客戶要求我們在壓床和送料機之間加互鎖。|thermostat;buzzer
+An [interlock] keeps the chamber door locked while there is a vacuum inside.|腔體內是真空時，互鎖裝置會讓門保持鎖定。|recipe;footprint
+The gas will not flow, because the exhaust [interlock] shows that the fan is off.|氣體不會流出，因為排氣互鎖顯示風扇沒開。|discount;conveyor
+For service work, a key turns off the door [interlock] and limits the robot to slow speed.|維修時，用鑰匙可以關閉門的互鎖，並限制機器人只能慢速移動。|torque;warranty
 
-@emergency stop|n.|緊急停止（按鈕）|1|safety
+@emergency stop|n.|緊急停止（按鈕）|1|safety,auto
 Press the [emergency stop] if anyone is in danger.|有人遇到危險就按下緊急停止按鈕。|indicator light;power strip
 The red [emergency stop] button must be easy to reach.|紅色緊急停止按鈕必須伸手可及。|indicator light;power strip
 After an [emergency stop], turn the button to release it, then press reset.|緊急停止後，旋轉按鈕解除，再按復歸。|indicator light;power strip
 Each side of the machine has an [emergency stop].|機器的每一側都有一個緊急停止按鈕。|power outage;solar panel
 The [emergency stop] cuts power to all the motors at once.|緊急停止會同時切斷所有馬達的電源。|indicator light;solar panel
 We test every [emergency stop] on the line before production starts each week.|每週開始生產前，我們測試產線上每一個緊急停止按鈕。|power outage;wiring diagram
+The robot's [emergency stop] must also stop the conveyor next to it.|機器人的緊急停止也必須讓旁邊的輸送帶停下。|payload;recipe
+There is an [emergency stop] on the front, the back, and the teach pendant.|機台的正面、背面和教導器上都有緊急停止按鈕。|foreline;gearbox
+After the [emergency stop], home all the axes before you run the program again.|緊急停止之後，要先讓所有軸歸零，再重新執行程式。|discount;barcode
 
 @isolate|v.|隔離（電源）；斷開|2|safety
 [Isolate] the machine from the power supply before you open the panel.|打開電控箱之前，先把機器跟電源隔離。|overheat;fluctuate
@@ -892,21 +907,27 @@ Two [contactors] are used to run the motor forward and in reverse.|用兩個電�
 The overload relay is mounted directly under the [contactor].|過載保護電驛直接裝在電磁接觸器下方。|potentiometer;thermocouple
 Choose a [contactor] rated for at least 25 A for this pump motor.|這台泵浦馬達要選至少 25 A 的電磁接觸器。|potentiometer;thermocouple
 
-@PLC|n.|可程式控制器（PLC）|2
+@PLC|n.|可程式控制器（PLC）|2|auto
 The [PLC] reads the sensors and controls all the valves.|PLC 讀取感測器訊號並控制所有電磁閥。|LED;encoder
 We need to change the [PLC] program to add a new step.|我們需要修改 PLC 程式，加一個新的步序。|LED;encoder
 The [PLC] has 32 inputs and 32 outputs.|這台 PLC 有 32 個輸入點和 32 個輸出點。|LED;encoder
 The battery in the [PLC] keeps the program when the power is off.|PLC 裡的電池在斷電時能保存程式。|LED;encoder
 Connect your laptop to the [PLC] with an Ethernet cable.|用網路線把筆電接到 PLC。|LED;encoder
 The customer wants a Siemens [PLC] because it is easier to program.|客戶要西門子的 PLC，因為比較好寫程式。|LED;fuse
+The [PLC] tells the robot that the machine door is open.|PLC 告訴機器人機器的門已經打開。|gripper;gearbox
+Our [PLC] runs its program every 5 ms and checks all the sensors.|我們的 PLC 每 5 毫秒執行一次程式，並檢查所有感測器。|suction cup;conveyor
+The vision computer sends "good" or "bad" to the [PLC], which then sorts the parts.|視覺電腦把「良品」或「不良」傳給 PLC，再由它分選零件。|ring light;compressor
 
-@controller|n.|控制器|2
+@controller|n.|控制器|2|auto
 The temperature [controller] keeps the oil at 45°C.|溫度控制器讓油溫保持在 45°C。|transformer;rectifier
 The servo [controller] shows an error code on its display.|伺服控制器的顯示器上出現錯誤代碼。|transformer;rectifier
 We use a small [controller] instead of a PLC for this simple machine.|這台簡單的機器我們用小型控制器取代 PLC。|transformer;rectifier
 The robot [controller] is in the cabinet behind the cell.|機械手臂的控制器在工作站後面的電控箱裡。|transformer;rectifier
 Set the [controller] to automatic mode after the test.|測試結束後，把控制器設為自動模式。|transformer;rectifier
 The motion [controller] coordinates four axes at the same time.|運動控制器同時協調四個軸。|transformer;rectifier
+The vacuum [controller] opens the valve more when the pressure rises.|壓力上升時，真空控制器會把閥開大一點。|hinge;suction cup
+The robot [controller] calculates the path and moves all six joints together.|機器人控制器計算路徑，並讓六個關節一起移動。|gripper;pallet
+If the [controller] loses the encoder signal, it cuts the motor power.|控制器如果失去編碼器訊號，就會切斷馬達電源。|gearbox;coupling
 
 @control panel|n.|控制盤；操作面板|1
 All the buttons are on the [control panel] in front of the operator.|所有按鈕都在作業員面前的操作面板上。|power strip;junction box
@@ -935,31 +956,40 @@ Set the acceleration time of the [inverter] to 3 seconds.|把變頻器的加速�
 The [inverter] makes a high-pitched noise at low speed.|變頻器在低速時會發出高頻的聲音。|rectifier;thermostat
 Use a shielded motor cable between the [inverter] and the motor.|變頻器和馬達之間要用有屏蔽的馬達線。|rectifier;thermostat
 
-@servo motor|n.|伺服馬達|2
+@servo motor|n.|伺服馬達|2|auto
 A [servo motor] moves the table to an exact position.|伺服馬達把工作台移動到精確的位置。|solar panel;terminal block
 The [servo motor] has an encoder on the back to measure its position.|伺服馬達後面有編碼器量測位置。|cooling fan;solar panel
 We replaced the hydraulic cylinder with a [servo motor] and a ball screw.|我們用伺服馬達加滾珠螺桿取代油壓缸。|cooling fan;light bulb
 The [servo motor] vibrates, so the gain may be set too high.|伺服馬達會振動，可能是增益設得太高。|cooling fan;light bulb
 This press uses a [servo motor] to drive the pump and save energy.|這台壓床用伺服馬達驅動泵浦來節能。|cooling fan;light bulb
 Each axis of the robot is driven by a [servo motor].|機械手臂的每一軸都由一顆伺服馬達驅動。|cooling fan;light bulb
+Six [servo motors] move the robot arm, one for each joint.|六顆伺服馬達帶動機械手臂，每個關節一顆。|solenoid valve;vacuum gauge
+The [servo motor] sits outside the chamber, because its grease would evaporate in a vacuum.|伺服馬達裝在腔體外面，因為它的潤滑脂在真空中會蒸發。|wafer;showerhead
+Hold the brake before you remove the [servo motor], or the vertical axis will fall.|拆下伺服馬達之前要先固定煞車，不然垂直軸會掉下來。|signal tower;barcode
 
-@stepper motor|n.|步進馬達|3
+@stepper motor|n.|步進馬達|3|auto
 A [stepper motor] moves in small fixed steps.|步進馬達以固定的小步距移動。|cooling fan;light bulb
 The [stepper motor] lost steps because the load was too heavy.|負載太重，步進馬達失步了。|cooling fan;light bulb
 For this low-cost feeder, a [stepper motor] is accurate enough.|對這台低成本的送料機來說，步進馬達就夠準了。|cooling fan;light bulb
 The [stepper motor] gets hot even when it is not moving.|步進馬達即使不動也會發熱。|cooling fan;light bulb
 A [stepper motor] does not need an encoder for simple positioning.|簡單定位的話，步進馬達不需要編碼器。|cooling fan;light bulb
 The 3D printer uses four [stepper motors] to move the head and the bed.|這台 3D 印表機用四顆步進馬達移動噴頭和平台。|cooling fan;light bulb
+The filter wheel in the microscope is turned by a small [stepper motor].|顯微鏡裡的濾鏡轉盤由一顆小型步進馬達轉動。|load cell;light source
+A [stepper motor] is cheap, but it can lose its position if the load is too heavy.|步進馬達便宜，但負載太重時可能會失去位置。|barcode;thermocouple
+We replaced the [stepper motor] with a servo, because the feeder had to run faster.|我們把步進馬達換成伺服，因為送料機必須跑得更快。|signal tower;ceiling
 
-@encoder|n.|編碼器|3
+@encoder|n.|編碼器|3|auto
 The [encoder] measures how far the shaft has turned.|編碼器量測軸轉了多少。|thermostat;buzzer
 The position is wrong because the [encoder] cable is damaged.|位置不準，因為編碼器的線損壞了。|thermostat;buzzer
 An absolute [encoder] remembers its position after power-off.|絕對型編碼器斷電後仍會記住位置。|thermostat;buzzer
 This incremental [encoder] gives 1,000 pulses per revolution.|這顆增量型編碼器每轉送出 1,000 個脈波。|thermostat;buzzer
 Mount the [encoder] on the end of the roller to measure the length of the material.|把編碼器裝在滾輪末端來量測材料長度。|thermostat;buzzer
 Dirt inside the [encoder] caused the servo alarm.|編碼器內部的髒汙引起了伺服警報。|thermostat;buzzer
+The [encoder] on the stage can read steps of one nanometer.|載台上的編碼器可以讀到一奈米的刻度。|coupling;exhaust
+The camera is triggered by the [encoder], so it takes one picture every 5 mm of belt travel.|相機由編碼器觸發，皮帶每移動 5 mm 就拍一張。|gearbox;hinge
+If the [encoder] is dirty, the axis may stop at the wrong position.|如果編碼器髒了，軸可能會停在錯誤的位置。|signal tower;cabinet
 
-@limit switch|n.|極限開關；限位開關|2|hyd
+@limit switch|n.|極限開關；限位開關|2|hyd,auto
 The [limit switch] stops the table at the end of its travel.|極限開關讓工作台在行程終點停下來。|power strip;solar panel
 Adjust the [limit switch] so the cylinder stops 5 mm before the end.|調整限位開關，讓油壓缸在終點前 5 mm 停住。|solar panel;light bulb
 The lever of the [limit switch] was bent by the moving part.|限位開關的擺桿被移動的零件撞彎了。|power strip;solar panel
@@ -969,22 +999,31 @@ We use a [limit switch] at each end of the slide for safety.|為了安全，我�
 When the rod is fully out, it touches the [limit switch] and the valve closes.|活塞桿完全伸出時會碰到極限開關，閥就關閉。|breather;thermostat
 Oil got inside the [limit switch], so the PLC never knew the cylinder had arrived.|油跑進極限開關裡，所以 PLC 一直不知道油壓缸已經到位。|accumulator;reservoir
 The press ram goes back up as soon as it hits the lower [limit switch].|壓床滑塊一碰到下方的極限開關，就立刻往上回升。|strainer;relief valve
+During homing, the axis moves back until it touches the [limit switch].|歸零時，軸會往回移動，直到碰到極限開關。|servo drive;touch screen
+The stage ran into the [limit switch] because the program had a wrong number.|因為程式裡有個數字打錯，載台撞上了極限開關。|recipe;firmware
+Pull out the [limit switch] cable, and the axis should stop at once.|把極限開關的電纜拔掉，軸應該會立刻停下來。|signal tower;ring light
 
-@proximity sensor|n.|近接感測器；近接開關|2
+@proximity sensor|n.|近接感測器；近接開關|2|auto
 The [proximity sensor] detects metal parts without touching them.|近接感測器不用接觸就能偵測金屬零件。|cooling fan;light bulb
 Set the gap between the [proximity sensor] and the target to 2 mm.|把近接感測器和感應物之間的間隙設為 2 mm。|power strip;cooling fan
 The [proximity sensor] cannot see plastic parts, so use a photoelectric one.|近接感測器偵測不到塑膠件，所以要用光電感測器。|power strip;terminal block
 A [proximity sensor] counts the teeth on the gear to measure its speed.|近接感測器計算齒輪的齒數來量測轉速。|power strip;cooling fan
 Chips sticking to the [proximity sensor] caused false signals.|黏在近接感測器上的切屑造成誤訊號。|cooling fan;junction box
 We replaced the mechanical switch with a [proximity sensor] that never wears out.|我們把機械式開關換成不會磨損的近接感測器。|power strip;cooling fan
+A [proximity sensor] tells the robot that the gripper is fully closed.|近接感測器告訴機器人夾爪已經完全夾緊。|ball screw;signal tower
+The home position is found by a [proximity sensor] at the end of the rail.|原點位置由滑軌末端的近接感測器偵測。|cooling fan;suction cup
+The wafer box has no metal in it, so the [proximity sensor] could not detect it.|晶圓盒裡沒有金屬，所以近接感測器偵測不到它。|air bearing;vacuum pump
 
-@photoelectric sensor|n.|光電感測器|3
+@photoelectric sensor|n.|光電感測器|3|auto
 The [photoelectric sensor] detects boxes as they pass on the conveyor.|光電感測器偵測輸送帶上經過的箱子。|power factor;voltage drop
 Clean the lens of the [photoelectric sensor] if it gives false signals.|光電感測器誤動作時，清一下它的鏡面。|power factor;voltage drop
 A [photoelectric sensor] can detect plastic, glass, and paper.|光電感測器可以偵測塑膠、玻璃和紙。|power factor;voltage drop
 The [photoelectric sensor] and the reflector must be lined up.|光電感測器和反射板必須對準。|power factor;voltage drop
 Strong sunlight from the window confuses the [photoelectric sensor].|窗外的強烈陽光會讓光電感測器誤判。|power factor;voltage drop
 We installed a [photoelectric sensor] to check that the part is in place.|我們裝了一個光電感測器確認零件是否到位。|power factor;voltage drop
+A [photoelectric sensor] counts the wafers as the beam passes each slot.|光電感測器的光束經過每個槽位時，會計算晶圓的數量。|vacuum pump;air bearing
+The clear glass let the light through, so the [photoelectric sensor] did not see it.|透明玻璃讓光線穿過，所以光電感測器沒看到它。|load cell;thermocouple
+The robot waits until the [photoelectric sensor] sees a part at the end of the belt.|機器人會等到光電感測器在皮帶末端看到零件為止。|signal tower;cabinet
 
 @thermocouple|n.|熱電偶|3|plastic
 The [thermocouple] measures the temperature of the barrel.|熱電偶量測料管的溫度。|potentiometer;contactor
@@ -1013,13 +1052,16 @@ The actual speed is 5 percent lower than the [setpoint].|實際速度比設定�
 Raise the [setpoint] slowly and watch how the system reacts.|慢慢調高設定值，觀察系統的反應。|continuity;copper
 The alarm sounds if the temperature is 10 degrees above the [setpoint].|溫度比設定值高 10 度時，警報就會響。|polarity;conduit
 
-@alarm|n.|警報|1
+@alarm|n.|警報|1|auto
 An [alarm] sounds when the oil level is too low.|油位過低時，警報就會響。|magnet;conduit
 Check the [alarm] history on the HMI to see what happened last night.|查看人機介面上的警報紀錄，了解昨晚發生了什麼事。|magnet;fuse
 The machine stopped with a motor overload [alarm].|機器因為馬達過載警報而停止。|magnet;resistor
 Press reset to clear the [alarm] after you fix the problem.|問題排除後，按復歸清除警報。|magnet;ferrule
 The fire [alarm] went off because of smoke from the welding area.|焊接區的煙讓火災警報響了起來。|magnet;fuse
 We get too many false [alarms] from this sensor.|這顆感測器的誤報太多了。|magnet;copper
+The tool sends an [alarm] to the factory computer when the pressure is out of range.|壓力超出範圍時，機台會送出警報給工廠電腦。|recipe;payload
+A vacuum [alarm] stopped the robot, because the suction cup had lost the part.|真空警報讓機器人停下，因為吸盤掉了零件。|chamber;recipe
+The [alarm] list shows that axis 2 has failed three times this week.|警報清單顯示第 2 軸這週已經故障三次。|gripper;recipe
 
 @indicator light|n.|指示燈|2
 The green [indicator light] shows that the machine is ready.|綠色指示燈表示機器已經準備好了。|terminal block;power strip
@@ -1037,13 +1079,16 @@ The new machine has a 10-inch [touch screen] instead of buttons.|新機器用 10
 A crack in the [touch screen] made some buttons stop working.|觸控螢幕上的裂痕讓一些按鍵失靈了。|terminal block;heat sink
 Tap the icon on the [touch screen] to open the alarm list.|點觸控螢幕上的圖示打開警報清單。|terminal block;light bulb
 
-@HMI|n.|人機介面（HMI）|3
+@HMI|n.|人機介面（HMI）|3|auto
 The operator can see all the alarms on the [HMI].|作業員可以在人機介面上看到所有警報。|UPS;encoder
 We added a page to the [HMI] to show the production count.|我們在人機介面上加了一頁顯示產量。|UPS;encoder
 The [HMI] lost communication with the PLC after the update.|更新之後，人機介面跟 PLC 失去通訊。|LED;buzzer
 The customer wants the [HMI] screens in Spanish.|客戶希望人機介面的畫面是西班牙文。|UPS;encoder
 Recipes for each mold are stored in the [HMI].|每副模具的配方都存在人機介面裡。|UPS;encoder
 A password protects the setting pages on the [HMI].|人機介面上的設定頁面有密碼保護。|UPS;encoder
+On the [HMI], the operator picks a recipe and presses start.|操作員在人機介面上選擇配方，然後按下啟動。|gearbox;foreline
+The camera image is shown on the [HMI], with a red box around each defect.|相機影像會顯示在人機介面上，每個缺陷都用紅框標出。|encoder;ball screw
+The [HMI] asks for a password before you can change the servo settings.|更改伺服設定之前，人機介面會要求輸入密碼。|suction cup;compressor
 
 @ladder diagram|n.|階梯圖（PLC 程式）|3
 The PLC program is written as a [ladder diagram].|PLC 程式是用階梯圖寫的。|wiring diagram;power factor
@@ -1085,13 +1130,16 @@ The counter missed some [pulses] because the signal was too fast.|訊號太快�
 Check the [pulse] signal from the PLC with an oscilloscope.|用示波器檢查 PLC 送出的脈波訊號。|fuse;resistor
 The output gives a 100-millisecond [pulse] when the part is finished.|零件完成時，輸出點會送出一個 100 毫秒的脈衝。|phase;fuse
 
-@trigger|v./n.|觸發；觸發訊號|2
+@trigger|v./n.|觸發；觸發訊號|2|auto
 The sensor [triggers] the camera when a part arrives.|零件一到，感測器就觸發相機拍照。|isolate;dissipate
 A temperature above 80°C will [trigger] the alarm.|溫度超過 80°C 就會觸發警報。|isolate;dissipate
 The spark from the motor [triggered] the smoke detector.|馬達產生的火花觸發了煙霧偵測器。|isolate;dissipate
 The camera needs a 24 V [trigger] signal from the PLC.|相機需要 PLC 送出 24 V 觸發訊號。|fuse;magnet
 Vibration from the press sometimes [triggers] the door sensor by mistake.|壓床的振動有時會誤觸門的感測器。|isolate;dissipate
 What [triggered] the emergency stop at 3 a.m.?|凌晨三點是什麼觸發了緊急停止？|isolate;dissipate
+An encoder pulse [triggers] the camera every time the stage moves 1 mm.|載台每移動 1 mm，編碼器脈衝就會觸發相機一次。|tighten;clean
+The light flashes at the same moment as the camera [trigger].|光源和相機的觸發訊號在同一瞬間閃光。|lens;cable
+Opening the cabinet door [triggers] an alarm on the main computer.|打開櫃門會觸發主電腦上的警報。|install;calibrate
 
 @reset|v./n.|重置；復歸|1|it
 Press the [reset] button after you clear the jam.|排除卡料後，按下復歸鈕。|phase;resistor
@@ -1104,13 +1152,16 @@ Click "Forgot password" to [reset] your password.|點「忘記密碼」來重設
 IT can [reset] your account if it is locked.|帳號被鎖住的話，IT 可以幫你重設。|paste;scroll
 After a factory [reset], everything on the phone is deleted.|恢復原廠設定之後，手機裡的東西會全部刪除。|fuse;password
 
-@jog|v./n.|寸動|3
+@jog|v./n.|寸動|3|auto
 [Jog] the axis slowly until the tool touches the part.|慢慢寸動這一軸，直到刀具碰到工件。|dissipate;fluctuate
 Use the [jog] buttons to move the robot in manual mode.|在手動模式下用寸動鍵移動機械手臂。|pulse;phase
 The motor only [jogs] while you hold the button down.|只有按住按鈕時，馬達才會寸動。|dissipate;fluctuate
 Set the [jog] speed to 10 percent for safety.|為了安全，把寸動速度設為 10%。|phase;fuse
 I [jogged] the conveyor forward to remove the stuck box.|我把輸送帶往前寸動，把卡住的箱子拿出來。|dissipate;fluctuate
 [Jog] mode is disabled when the safety door is open.|安全門開著時，寸動模式會被停用。|phase;fuse
+[Jog] the robot down slowly until the gripper is 5 mm above the part.|讓機器人慢慢往下寸動，直到夾爪在零件上方 5 mm。|weld;paint
+In teach mode, you can [jog] each joint alone or move the hand in a straight line.|在教導模式下，可以單獨寸動每個關節，或讓手部直線移動。|label;lubricate
+He [jogged] the stage the wrong way and hit the camera.|他把載台往錯的方向寸動，撞到了相機。|label;download
 
 @stator|n.|定子|3
 The [stator] is the part of the motor that does not move.|定子是馬達中不會動的部分。|charger;buzzer
@@ -1294,13 +1345,16 @@ Test the [UPS] every month by switching off the main power.|每個月關掉主�
 The [UPS] in the server room weighs about 60 kilograms.|機房裡的那台 UPS 大約重 60 公斤。|LED;HMI
 Without a [UPS], a short power cut can damage the database.|沒有 UPS 的話，短暫停電就可能讓資料庫損壞。|LED;HMI
 
-@load cell|n.|荷重元；荷重感測器|3
+@load cell|n.|荷重元；荷重感測器|3|auto
 The [load cell] measures the force of the press.|荷重元量測壓床的力量。|light bulb;solar panel
 We calibrate the [load cell] every six months with standard weights.|我們每半年用標準砝碼校正荷重元。|light bulb;power strip
 The scale has four [load cells], one under each corner.|這台磅秤有四個荷重元，每個角落下面一個。|circuit board;power strip
 An overload damaged the [load cell], so the readings are wrong.|超載損壞了荷重元，所以讀值不準。|light bulb;power strip
 The [load cell] signal is very small, so it needs an amplifier.|荷重元的訊號很小，所以需要放大器。|light bulb;power strip
 Do not stand on the [load cell] or hit it with a hammer.|不要站在荷重元上，也不要用鐵鎚敲它。|light bulb;power strip
+A [load cell] under the press head measures how hard the robot pushes the part in.|壓頭下方的荷重元會量測機器人把零件壓入的力量。|light curtain;barcode
+The [load cell] is overloaded, because the arm crashed into the table.|因為手臂撞上工作台，荷重元過載了。|recipe;ring light
+The filling machine stops when the [load cell] shows that the bag weighs 25 kg.|當荷重元顯示袋子重達 25 kg 時，充填機就會停止。|thermocouple;encoder
 
 @pressure switch|n.|壓力開關|2|hyd
 The [pressure switch] stops the compressor at 8 bar.|壓力開關在 8 bar 時讓空壓機停止。|power strip;solar panel
@@ -1335,7 +1389,7 @@ The [integrated circuit] is only 2 mm wide, but its package is 7 mm wide.|這顆
 Static from your hand can destroy an [integrated circuit], so wear a wrist strap.|手上的靜電可能毀掉積體電路，所以要戴靜電手環。|electric shock;cable tray
 Each [integrated circuit] is tested after packaging to make sure that all its pins work.|每顆積體電路封裝後都會測試，確認所有接腳都正常。|emergency stop;extension cord
 
-@firmware|n.|韌體|3|it,service
+@firmware|n.|韌體|3|it,service,auto
 Update the [firmware] of the inverter before connecting it to the network.|變頻器連上網路前，先更新它的韌體。|insulation;magnet
 The new [firmware] fixed the communication problem with the PLC.|新韌體修好了跟 PLC 的通訊問題。|polarity;insulation
 Do not turn off the power while the [firmware] is updating.|韌體更新時不要關掉電源。|polarity;insulation
@@ -1345,6 +1399,9 @@ The supplier sent us new [firmware] by email with installation instructions.|供
 The service engineer updated the [firmware], and the fault never came back.|維修工程師更新了韌體，故障就沒再出現。|copper;foundation
 We can update the [firmware] remotely, so no one has to visit your plant.|我們可以遠端更新韌體，不用派人到貴廠。|toolbox;conduit
 Before we replace the board, let's check whether its [firmware] is out of date.|換板子之前，先看看韌體是不是過舊。|conduit;humidity
+The camera's [firmware] is too old to work with the new vision software.|這台相機的韌體太舊，無法搭配新的視覺軟體。|lens;keyboard
+All the servo drives must have the same [firmware] version.|所有伺服驅動器的韌體版本都必須相同。|serial;voltage
+After we updated the robot's [firmware], its path changed slightly, so we checked every point.|更新機器人韌體後，路徑有些微改變，所以我們檢查了每個點。|gripper;battery
 
 @flicker|v./n.|閃爍；忽明忽暗|2
 The lights [flicker] every time the big press starts.|每次大壓床啟動，燈就會閃一下。|dissipate;isolate
@@ -1362,13 +1419,16 @@ A short beep from the [buzzer] means the part was accepted.|蜂鳴器短嗶一�
 We added a [buzzer] and a warning light on top of the cabinet.|我們在電控箱上方加了一個蜂鳴器和一盞警示燈。|rotor;stator
 The [buzzer] keeps beeping until someone closes the door.|蜂鳴器會一直叫，直到有人把門關上。|rotor;stator
 
-@light curtain|n.|安全光柵|3|safety
+@light curtain|n.|安全光柵|3|safety,auto
 The press stops if a hand breaks the [light curtain].|手一遮斷安全光柵，壓床就會停止。|power strip;power factor
 Install the [light curtain] far enough from the danger point.|安全光柵要裝在離危險點夠遠的地方。|heat sink;power strip
 The [light curtain] has a sender on one side and a receiver on the other.|安全光柵一側是投光器，另一側是受光器。|heat sink;cable gland
 Dust on the [light curtain] caused the robot to stop many times.|安全光柵上的灰塵讓機械手臂停了好幾次。|heat sink;power strip
 The operator walked through the [light curtain], and the conveyor stopped.|作業員走過安全光柵，輸送帶就停了。|power outage;heat sink
 The customer asked for a [light curtain] instead of a fixed guard.|客戶要求用安全光柵取代固定式護欄。|power strip;light bulb
+A cobot needs no [light curtain], because it stops when it touches a person.|協作型機器人不需要安全光柵，因為碰到人就會停下。|servo motor;gripper
+The [light curtain] turns off for two seconds to let the pallet pass, but not a person.|安全光柵會關閉兩秒讓棧板通過，但不會讓人通過。|encoder;torque
+When someone crosses the [light curtain], the robot slows down and then stops.|有人穿越安全光柵時，機器人會先減速再停止。|ball screw;signal tower
 
 @discharge|v./n.|放電|2
 Wait for the capacitors to [discharge] before you touch the board.|等電容放完電後再碰電路板。|energize;trigger

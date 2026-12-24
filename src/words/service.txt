@@ -197,13 +197,16 @@ Please send the [faulty] unit back to us for inspection.|請把故障的機器�
 The new pump was [faulty] from the start and never reached full pressure.|這台新泵浦一開始就有問題，從來沒達到全壓。|genuine;routine
 If a part is [faulty], we will exchange it for a good one.|如果零件有缺陷，我們會換一個好的給您。|accessible;satisfied
 
-@fault code|n.|故障代碼|2|elec
+@fault code|n.|故障代碼|2|elec,auto
 The inverter shows [fault code] E05, which means the motor is overloaded.|變頻器顯示故障代碼 E05，表示馬達過載。|warranty period;repair kit
 Look up the [fault code] in the manual to find the possible cause.|在手冊裡查故障代碼，找出可能的原因。|toolbox;site survey
 What [fault code] do you see on the screen when the machine stops?|機器停下來時，你在螢幕上看到什麼故障代碼？|oil change;service contract
 Write down the [fault code] before you reset the machine.|重置機器之前，先把故障代碼記下來。|anchor bolt;wear part
 Each [fault code] tells the technician which part of the system has a problem.|每個故障代碼都會告訴技術員系統哪個部分有問題。|warranty period;oil change
 The machine stopped without any [fault code] on the display.|機器停了，但顯示器上沒有任何故障代碼。|trial run;handover
+The servo drive shows [fault code] 21, which means the encoder cable is broken.|伺服驅動器顯示故障代碼 21，表示編碼器電纜斷了。|waypoint;bar
+The robot sends its [fault code] to the PLC, so the HMI can show a clear message.|機器人把故障代碼傳給 PLC，讓人機介面能顯示清楚的訊息。|payload;gripper
+Take a photo of the [fault code] before you turn off the vacuum pump.|關掉真空泵浦之前，先把故障代碼拍下來。|backlash;vibration
 
 @symptom|n.|症狀；（故障的）徵兆|2
 Noise and heat are common [symptoms] of a worn bearing.|噪音和發熱是軸承磨損的常見症狀。|warranty;toolbox
@@ -455,13 +458,16 @@ The old lathe was cleaned, painted, and fully [refurbished] before the sale.|舊
 It will take a month to [refurbish] the 20-year-old injection machine.|整修翻新這台 20 年的射出機要花一個月。|reassure;reproduce
 They [refurbished] the office with new lights, carpets, and desks.|他們翻修了辦公室，換上新的燈、地毯和辦公桌。|reproduce;trace
 
-@retrofit|v./n.|（在舊設備上）加裝；改造升級|3|mech
+@retrofit|v./n.|（在舊設備上）加裝；改造升級|3|mech,auto
 We [retrofitted] the old press with a modern safety light curtain.|我們在舊壓床上加裝了新型的安全光柵。|diagnose;compensate
 Instead of buying a new machine, the customer chose to [retrofit] a new controller.|客戶沒有買新機器，而是選擇加裝新的控制器。|reproduce;reassure
 The [retrofit] gave the 15-year-old machine a touch screen and lower energy use.|改造之後，這台 15 年的機器有了觸控螢幕，也更省電。|fault;malfunction
 Old trucks can be [retrofitted] with filters to reduce smoke.|舊卡車可以加裝濾清器來減少黑煙。|reproduce;complain
 We offer a servo [retrofit] that cuts the power use of old hydraulic machines by 40%.|我們提供伺服改造方案，可以讓舊油壓機省電 40%。|symptom;exclusion
 The building was [retrofitted] with steel braces after the earthquake.|地震之後，這棟大樓加裝了鋼骨斜撐補強。|recall;trace
+We [retrofitted] the old conveyor with a camera and a robot.|我們在舊輸送機上加裝了相機和機器人。|scrap;grease
+The control [retrofit] replaced a 20-year-old PLC but kept the mechanical parts.|這次控制系統改造換掉了用了 20 年的 PLC，但保留機械部分。|warranty;leak
+It is cheaper to [retrofit] the tool with a new vacuum pump than to buy a new one.|替機台換裝新的真空泵浦，比買新機台便宜。|contaminate;overload
 
 @swap|v./n.|對調；更換|2
 [Swap] the two sensors; if the fault moves, the sensor is bad, not the cable.|把兩個感測器對調，如果故障跟著跑，就是感測器壞了，不是線。|prolong;reassure
@@ -530,13 +536,16 @@ He used software to [touch up] the photo and remove a small stain.|他用軟體�
 Ask the painter to [touch up] the marks left by the crane hooks.|請油漆師傅把吊鉤留下的痕跡補一補。|wear out;follow up
 The report is almost done; I just need to [touch up] a few sentences.|報告快完成了，我只需要再潤飾幾個句子。|break down;act up
 
-@fine-tune|v.|微調|2|mech
+@fine-tune|v.|微調|2|mech,auto
 The machine works, but we need to [fine-tune] the speed to reduce vibration.|機器可以運作了，但還需要微調速度來減少振動。|reassure;reinstall
 We spent the afternoon [fine-tuning] the pressure until every part was perfect.|我們花了一下午微調壓力，直到每個零件都完美。|dismantle;recall
 Small screws on the side let you [fine-tune] the position by 0.01 mm.|側邊的小螺絲可以讓你以 0.01 mm 為單位微調位置。|diagnose;top up
 After the first test, the engineer [fine-tuned] the program to save two seconds per cycle.|第一次測試後，工程師微調程式，每個循環省下兩秒。|reassure;wear out
 The plan is good, but we should [fine-tune] a few details before Monday.|計畫很好，但星期一前我們還要微調一些細節。|lubricate;reassure
 He [fine-tuned] his guitar just before going on stage.|他上台前又微調了一下吉他的音。|compensate;diagnose
+We [fine-tuned] the servo gain until the stage stopped without shaking.|我們微調伺服增益，直到載台停止時不再晃動。|insulate;replace
+[Fine-tune] each robot point at low speed, because the real parts differ a little from the model.|以低速微調機器人的每個點，因為實際零件和模型有些差異。|delete;paint
+Use the software to [fine-tune] the light until the scratch is easy to see.|用軟體微調光源，直到刮痕容易看見。|dismantle;download
 
 @up and running|phr.|恢復正常運作；開始運轉|2|idiom
 The repair is finished, and the machine is [up and running] again.|維修完成，機器又恢復正常運轉了。|out of order;beyond repair
@@ -579,13 +588,16 @@ During the [service], we changed the oil, the filters, and two belts.|這次保�
 Our engineer will [service] all six presses during the holiday.|我們工程師會在假期間保養全部六台壓床。|reassure;complain
 The elevator is closed for one hour while it is being [serviced].|電梯保養期間暫停使用一小時。|expire;misuse
 
-@predictive maintenance|n.|預知保養；預測性維護|3|mfg
+@predictive maintenance|n.|預知保養；預測性維護|3|mfg,auto
 [Predictive maintenance] uses sensor data to find problems before a machine breaks down.|預知保養利用感測器數據，在機器故障前就發現問題。|user error;proof of purchase
 With [predictive maintenance], we replace a bearing when its vibration rises, not on a fixed date.|採用預知保養後，我們是在軸承振動升高時才更換，而不是固定日期就換。|user error;customer service
 We installed vibration sensors on the motors as part of our [predictive maintenance] program.|我們在馬達上裝了振動感測器，作為預知保養計畫的一部分。|proof of purchase;acceptance test
 Thanks to [predictive maintenance], sudden breakdowns fell by 60%.|多虧預知保養，突發故障減少了六成。|user error;wear and tear
 [Predictive maintenance] needs a lot of data, such as temperature, current, and vibration.|預知保養需要大量數據，例如溫度、電流和振動。|proof of purchase;wear and tear
 The software for [predictive maintenance] warned us that the pump would fail within a week.|預知保養軟體警告我們，泵浦一週內會故障。|proof of purchase;wear and tear
+For [predictive maintenance], the pump's current and temperature are recorded every minute.|為了做預知保養，泵浦的電流和溫度每分鐘都會記錄。|homing;mass production
+[Predictive maintenance] warned us that the robot's reducer would wear out within a month.|預知保養提醒我們，機器人的減速機會在一個月內磨壞。|homing;outgassing
+Thanks to [predictive maintenance], we changed the turbo pump before it failed.|多虧預知保養，我們在渦輪分子泵浦故障前就把它換掉了。|thermal drift;power outage
 
 @routine|adj./n.|例行的；例行工作|2|adj
 Changing the filter is part of our [routine] maintenance every month.|更換濾網是我們每月例行保養的一部分。|faulty;torn
@@ -763,13 +775,16 @@ As a [service engineer], she travels to a different customer every week.|身為�
 A good [service engineer] must be able to fix machines and talk to customers.|好的服務工程師必須會修機器，也要會和客戶溝通。|repair kit;service report
 Two [service engineers] stayed at the plant for a week to start up the new line.|兩位服務工程師在工廠待了一週，啟動新產線。|warranty period;fault code
 
-@commissioning|n.|試車調機；（設備）啟用調試|3|mfg
+@commissioning|n.|試車調機；（設備）啟用調試|3|mfg,auto
 After installation, [commissioning] takes about a week, including all the safety tests.|安裝後，試車調機大約需要一週，包括所有安全測試。|expiration;liability
 During [commissioning], we found that two motors turned in the wrong direction.|試車調機時，我們發現有兩顆馬達轉向錯誤。|liability;satisfaction
 Our engineer will stay until the [commissioning] is finished and the line runs well.|我們工程師會待到試車完成、產線運轉順暢為止。|lifespan;malfunction
 The [commissioning] of the new power plant was delayed by six months.|新電廠的試運轉啟用延後了六個月。|symptom;proof of purchase
 All the settings made during [commissioning] are saved and given to the customer.|試車調機時的所有設定都會存檔並交給客戶。|expiration;misuse
 Installation and [commissioning] are included in the price of the machine.|機器價格包含安裝和試車調機。|malfunction;symptom
+During the [commissioning] of the robot cell, we taught every point again at the customer's plant.|機器人工作站試車調機時，我們在客戶廠內重新教導每個點。|disposal;purchase
+A digital twin shortens the [commissioning], because the program has already been tested.|數位分身能縮短試車調機的時間，因為程式已經測試過了。|warranty;footprint
+The PLC engineer stays on site during [commissioning] to fix problems in the program.|試車調機期間，PLC 工程師會留在現場修正程式問題。|breakfast;billing
 
 @trial run|n.|試運轉；試跑|2|mfg
 We did a [trial run] with 50 parts before starting full production.|正式量產前，我們先用 50 個零件試跑。|warranty period;serial number
@@ -843,13 +858,16 @@ She found a job in Tokyo and will [relocate] there next month.|她在東京找�
 We [relocated] the control panel because it was too close to the hot oil tank.|我們把控制盤移了位置，因為它離熱油箱太近。|complain;reproduce
 After the machine is [relocated], it must be leveled and tested again.|機器搬遷之後，必須重新調水平並測試。|trace;pinpoint
 
-@utilities|n.|水電氣等公用設施（費用）|3|mfg
+@utilities|n.|水電氣等公用設施（費用）|3|mfg,auto
 Before installation, make sure that all [utilities], such as power, water, and air, are ready.|安裝之前，請確認電、水、壓縮空氣等公用設施都已備妥。|spare parts;toolbox
 The rent is NT$12,000 a month, and [utilities] are not included.|房租一個月 12,000 元，不含水電瓦斯。|instructions;malfunction
 The customer must provide the [utilities], and we will connect them to the machine.|客戶必須提供水電氣，我們會接到機器上。|instructions;proof of purchase
 The layout drawing shows where the [utilities], such as air and cooling water, come in.|配置圖標出空氣、冷卻水等公用設施從哪裡接進來。|symptom;warranty
 Our [utilities] cost more in summer because the air conditioning runs all day.|夏天我們的水電費比較高，因為冷氣整天開著。|symptom;instructions
 The roadwork will cut off [utilities] such as water and gas for one day.|道路施工會讓水、瓦斯等公用設施中斷一天。|spare parts;service engineer
+Give the fab a list of the [utilities] the tool needs: power, water, nitrogen, and exhaust.|把機台所需的公用設施清單交給晶圓廠：電、水、氮氣和排氣。|warranty;recipe
+All the [utilities] come up through the floor and connect to the back of the tool.|所有水電氣管線都從地板下上來，接到機台後方。|wafer;invoice
+The tool arrived in May, but the [utilities] were not ready until June, so it could not run.|機台五月就到了，但水電氣到六月才備妥，所以無法運轉。|invoice;photoresist
 
 @training|n.|教育訓練；培訓|1|meeting,safety
 We give two days of [training] to the operators after the installation.|安裝後我們會為作業員做兩天教育訓練。|warranty;foundation
@@ -1002,13 +1020,16 @@ Fast service leads to higher [satisfaction] and more repeat orders.|快速的服
 He gets a lot of [satisfaction] from fixing old radios.|他從修理舊收音機中得到很大的滿足感。|malfunction;warranty
 Our goal is 100% customer [satisfaction], not just a quick sale.|我們的目標是百分之百的客戶滿意度，而不只是快速成交。|downtime;foundation
 
-@compensate|v.|補償；賠償；彌補|3|mail
+@compensate|v.|補償；賠償；彌補|3|mail,auto
 We will [compensate] you for the two days of lost production.|我們會賠償您兩天的停產損失。|diagnose;repair
 The airline [compensated] the passengers with a free night in a hotel.|航空公司補償旅客免費住一晚飯店。|repair;lubricate
 Do you plan to [compensate] us for the damage to our building?|你們打算賠償我們廠房的損壞嗎？|dismantle;reproduce
 To [compensate] for the late repair, we gave the customer a 10% discount.|為了補償維修延誤，我們給客戶九折優惠。|expire;complain
 The company had to [compensate] the worker for his injury.|公司必須賠償那名工人受的傷。|reproduce;stall
 Nothing can [compensate] for the trust we lost.|什麼都彌補不了我們失去的信任。|deteriorate;lubricate
+The controller [compensates] for the error of the ball screw at every point.|控制器會在每個點補償滾珠螺桿的誤差。|apologize;wait
+Software can [compensate] for thermal drift if you measure the temperature of the machine.|只要量測機器溫度，軟體就能補償熱漂移。|pay;wait
+The lens bends the image at the corners, but the vision software [compensates] for this.|鏡頭會讓影像角落變形，但視覺軟體會加以補償。|apply;ask
 
 @case#1|n.|案件；個案；情況|1
 Please give me your [case] number so I can check the status of your repair.|請給我您的案件編號，我幫您查維修進度。|toolbox;malfunction
