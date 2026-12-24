@@ -185,13 +185,16 @@ If an instrument cannot be [calibrated], it must be scrapped.|儀器如果無法
 Only trained staff are allowed to [calibrate] the CMM.|只有受過訓練的人員可以校正三次元。|calibration;inspector
 The gauge reads wrong because nobody [calibrated] it after the repair.|這個錶讀值不對，因為修好後沒有人校正。|calibration;inspector
 
-@traceability|n.|可追溯性|3
+@traceability|n.|可追溯性|3|mat
 Lot numbers give us full [traceability] from raw material to finished machine.|批號讓我們從原料到整台機器都能完整追溯。|repeatability;resolution
 Without [traceability], we cannot find which machines used the bad bolts.|沒有可追溯性，我們就找不到哪些機台用了那批不良螺栓。|repeatability;resolution
 The customer requires [traceability] for every pressure part.|客戶要求每個受壓件都要能追溯。|repeatability;resolution
 Material certificates are part of our [traceability] system.|材質證明是我們追溯系統的一部分。|repeatability;resolution
 Calibration results must have [traceability] to national standards.|校正結果必須能追溯到國家標準。|repeatability;resolution
 Marking a serial number on each part improves [traceability].|在每個零件上打序號，可以提高可追溯性。|repeatability;resolution
+Stamping the heat number on each cut piece keeps the [traceability] of the steel.|在每塊切下的料上打印爐號，能保持鋼材的可追溯性。|toughness;purity
+The bar has no heat number, so its [traceability] is lost, and we cannot use it.|這支棒材沒有爐號，失去了可追溯性，所以不能使用。|ductility;hardness
+For [traceability], record which billet each forging was made from.|為了可追溯性，要記錄每個鍛件是用哪塊胚料做的。|corrosion;elasticity
 
 @traceable|adj.|可追溯的|3
 Every part must be [traceable] to its material lot.|每個零件都必須能追溯到它的材料批次。|defective;acceptable
@@ -383,7 +386,7 @@ The [nonconforming] parts were scrapped because they could not be reworked.|這�
 Our procedure explains how to control [nonconforming] products.|我們的程序說明了如何管制不合格品。|acceptable;traceable
 The lot was [nonconforming] because the hardness was too low.|這批因為硬度太低，判定為不合格。|acceptable;traceable
 
-@defect|n.|缺陷；不良|1
+@defect|n.|缺陷；不良|1|mat
 We found a [defect] in the weld during the X-ray test.|X 光檢測時，我們在焊道上發現一個缺陷。|defective;inspect
 The most common [defect] on this part is a burr on the edge.|這個零件最常見的不良，是邊緣有毛邊。|defective;quality
 Please send photos of the [defects] to the supplier.|請把不良的照片寄給供應商。|defective;inspect
@@ -392,6 +395,9 @@ This lot has too many [defects] to accept.|這批不良太多，無法允收。|
 Our goal is zero [defects] at the customer.|我們的目標是客戶端零不良。|defective;inspection
 The [defect] was caused by a worn cutting tool.|這個不良是刀具磨損造成的。|defective;inspector
 Every [defect] found at final inspection is recorded.|最終檢驗發現的每個不良都要記錄下來。|defective;inspector
+An empty place in the crystal lattice is a [defect] called a vacancy.|晶格中空著的位置是一種稱為空位的缺陷。|specimen;alloy
+A single [defect] in the ceramic can start a crack under load.|陶瓷中的一個缺陷，在負荷下就可能引發裂縫。|certificate;coating
+Ultrasonic waves bounce back from a [defect] inside the forging.|超音波遇到鍛件內部的缺陷會反射回來。|solvent;specification
 
 @defective|adj.|有缺陷的；不良的|2|adj,service,shop
 Please return the [defective] parts and we will replace them.|請把不良品退回，我們會換新的給你們。|defect;inspect
@@ -427,7 +433,7 @@ The [yield] dropped sharply when the humidity was high.|濕度高的時候，良
 We improved the [yield] by adjusting the welding parameters.|我們調整焊接參數，提高了良率。|torque;backlash
 Our target is a [yield] of 98% on the new line.|新產線的目標良率是 98%。|backlash;torque
 
-@scrap|v./n.|報廢；廢料|2|mfg,plastic
+@scrap|v./n.|報廢；廢料|2|mfg,plastic,mat
 These parts cannot be repaired, so we have to [scrap] them.|這些零件沒辦法修，只能報廢。|rework;inspect
 We put the [scrap] in the metal bin behind the factory.|我們把廢料放到工廠後面的金屬回收桶。|rework;sampling
 The whole lot was [scrapped] because of the wrong material.|整批因為用錯材料而報廢。|inspect;calibrate
@@ -439,6 +445,9 @@ We sell our steel [scrap] to a recycling company every month.|我們每個月把
 Runners and bad parts are plastic [scrap], but we can grind and use them again.|流道料和不良品是塑膠廢料，但我們可以粉碎後再使用。|checklist;procedure
 We [scrap] the first twenty shots until the color and weight are stable.|在顏色和重量穩定之前，我們會把前二十模報廢。|certify;borrow
 Thermoset [scrap] cannot be melted again, so we pay someone to take it away.|熱固性塑膠的廢料不能再熔化，所以我們付錢請人載走。|audit;specification
+The electric furnace melts steel [scrap] instead of iron ore.|電爐熔煉的是廢鋼，而不是鐵礦石。|slag;cement
+Keep the stainless [scrap] apart from the carbon steel, because it sells for more.|不鏽鋼廢料要和碳鋼分開放，因為它的賣價較高。|vapor;coolant
+Copper in the [scrap] cannot be removed and makes the new steel crack.|廢鋼裡的銅無法去除，會使新鋼材開裂。|solder;nitrogen
 
 @rework|v./n.|重工；返工|2|mfg
 The holes are too small, so we will [rework] them with a reamer.|孔太小，所以我們會用鉸刀重工。|scrap;inspect
@@ -530,21 +539,27 @@ The [dent] is only 0.2 mm deep, but it is on a sealing face.|凹痕只有 0.2 mm
 The side panel was [dented] during shipping to the customer.|側板在運送給客戶的途中被撞凹了。|calibrate;sort
 Small [dents] can be repaired, but large ones must be replaced.|小凹痕可以修，大的就必須更換。|porosity;discoloration
 
-@porosity|n.|氣孔|3
+@porosity|n.|氣孔|3|mat
 The X-ray inspection showed [porosity] inside the root of the weld.|X 光檢測顯示焊道根部內有氣孔。|burr;dent
 [Porosity] in the casting caused oil to leak through the wall.|鑄件裡的氣孔讓油從管壁滲漏出來。|burr;dent
 Moisture on the welding wire can cause [porosity].|焊線上的濕氣會造成氣孔。|burr;dent
 Gas trapped in the molten metal causes [porosity].|熔融金屬中殘留的氣體會造成氣孔。|burr;dent
 The welder adjusted the gas flow to reduce [porosity].|焊工調整了保護氣體的流量來減少氣孔。|burr;dent
 A pressure test can find [porosity] that is too small to see.|耐壓測試可以找出小到看不見的氣孔。|burr;dent
+The [porosity] of the sintered part is 5 percent, so it is not fully dense.|這個燒結零件的孔隙率是 5%，所以不是完全緻密。|hardness;purity
+Hot pressing the powder closes the pores and lowers the [porosity].|粉末熱壓能使孔洞閉合，降低孔隙率。|purity;strength
+More [porosity] means fewer solid paths, so the material is weaker.|孔隙越多，實心的承力路徑就越少，所以材料越弱。|purity;toughness
 
-@rust|n./v.|鏽；生鏽|1|ship,chem
+@rust|n./v.|鏽；生鏽|1|ship,chem,mat
 Store the shafts in a dry place so that they do not [rust].|軸要放在乾燥的地方，才不會生鏽。|dent;scratch
 There is [rust] on the surface of the steel plates.|鋼板表面有鏽。|burr;dent
 Apply anti-[rust] oil before you pack the parts.|包裝零件前，先塗防鏽油。|dent;burr
 The parts [rusted] because they were left outside in the rain.|零件放在外面淋雨，所以生鏽了。|dent;scratch
 Light [rust] can be removed with fine sandpaper.|輕微的鏽可以用細砂紙去除。|porosity;dent
 Sea shipping can cause [rust] if the parts are not packed well.|零件沒包好的話，海運可能讓它們生鏽。|porosity;dent
+[Rust] is loose and porous, so it does not protect the steel below it.|鐵鏽鬆散多孔，所以無法保護底下的鋼。|chromium;zinc
+Weathering steel forms a tight layer of [rust] that slows further attack.|耐候鋼會形成緻密的鏽層，減緩進一步的侵蝕。|glue;coolant
+Pure copper turns green or brown but never forms red [rust].|純銅會變綠或變棕，但永遠不會生紅鏽。|gold;slag
 
 @discoloration|n.|變色|3|plastic
 [Discoloration] near the weld shows that the area was overheated.|焊道附近的變色，表示那裡過熱了。|porosity;burr
@@ -557,13 +572,16 @@ Yellow [discoloration] on the white parts means the melt was too hot.|白色零�
 We saw brown [discoloration] near the gate after the machine had stopped for an hour.|機台停了一小時後，我們看到澆口附近有咖啡色的變色。|audit;undersize
 UV light causes [discoloration] in plastic, so the old white cover now looks yellow.|紫外線會使塑膠變色，所以那個舊的白色蓋子現在看起來是黃的。|traceability;sampling
 
-@flaw|n.|瑕疵；缺陷|2
+@flaw|n.|瑕疵；缺陷|2|mat
 The inspector found a small [flaw] in the paint.|檢驗員在烤漆上發現一個小瑕疵。|lot;AQL
 A [flaw] in the design caused the bracket to crack.|設計上的缺陷造成支架裂開。|waiver;lot
 No product is completely free of [flaws], but we keep improving.|沒有產品是完全沒有瑕疵的，但我們會持續改善。|lot;AQL
 Ultrasonic testing can find [flaws] inside the material.|超音波檢測可以找出材料內部的瑕疵。|lot;checklist
 This [flaw] is too small to affect the function.|這個瑕疵太小，不會影響功能。|checklist;inspector
 The customer returned the machine because of a [flaw] in the frame.|客戶因為機架有瑕疵，把機器退了回來。|lot;AQL
+Glass usually breaks from a tiny [flaw] on its surface.|玻璃通常是從表面的微小瑕疵開始破裂。|property;atom
+The bigger the [flaw] in a ceramic, the lower the stress that breaks it.|陶瓷裡的缺陷越大，使它斷裂的應力就越低。|price;invoice
+The X-ray film showed a hidden [flaw] deep in the forging.|X 光片顯示鍛件深處有一個隱藏的缺陷。|invoice;lubricant
 
 @blemish|n.|小瑕疵；斑點|3
 A small [blemish] on the back of the cover is acceptable.|蓋板背面的小斑點可以接受。|lot;waiver
@@ -993,13 +1011,16 @@ The [management review] decided to buy a new CMM.|管理審查決定購買一台
 Keep the minutes of the [management review] as a record.|把管理審查的會議記錄留存下來。|outlier;dent
 Quality objectives are set and reviewed at the [management review].|品質目標是在管理審查中訂定和檢討的。|containment;outlier
 
-@certificate|n.|證書；證明書|2
+@certificate|n.|證書；證明書|2|mat
 Please send the material [certificate] with each shipment.|每批出貨請附上材質證明。|certified;finding
 The calibration [certificate] shows the date and the results.|校正證書上有日期和校正結果。|certified;finding
 Our ISO [certificate] is valid until next June.|我們的 ISO 證書有效期到明年六月。|certified;finding
 The supplier could not provide a test [certificate] for the bolts.|供應商提供不出這批螺栓的測試證明。|certified;outlier
 A [certificate] of conformity confirms that the product meets the requirements.|符合性證明書確認產品符合要求。|certified;outlier
 Each welder's [certificate] must be renewed every two years.|每位焊工的證照每兩年必須換發。|certified;outlier
+The material [certificate] lists the carbon content and the yield strength.|材質證明書列出含碳量和降伏強度。|specimen;furnace
+Compare the heat number on the bar with the one on the [certificate].|把棒材上的爐號和證明書上的比對。|crucible;microscope
+A type 3.1 [certificate] is signed by the inspection department of the mill.|3.1 型證明書由鋼廠的檢驗部門簽署。|alloy;billet
 
 @certification|n.|認證|2
 We got ISO 9001 [certification] in 2015 after a long audit.|我們在 2015 年經過一場漫長的稽核，取得 ISO 9001 認證。|certified;certificate
@@ -1025,15 +1046,18 @@ The audit checks our [compliance] with ISO 9001.|稽核會檢查我們是否符�
 Each part comes with a certificate of [compliance].|每個零件都附有符合性證明。|comply;conform
 The new law makes [compliance] more expensive for small companies.|新法規讓小公司要合規的成本變得更高。|comply;conform
 
-@conform|v.|符合（規定）|3
+@conform|v.|符合（規定）|3|mat
 All parts must [conform] to the latest revision of the drawing.|所有零件都必須符合最新版的圖面。|compliance;certified
 The shipment did not [conform] to the order.|這批貨跟訂單不符。|compliance;certified
 Products that [conform] to the standard get a green label.|符合標準的產品會貼綠色標籤。|compliance;certified
 The material does not [conform] to the specification, so we rejected it.|材料不符合規格，所以我們拒收了。|compliance;certified
 We confirm that the goods [conform] to the contract.|我們確認貨品符合合約規定。|compliance;certified
 The weld size must [conform] to the welding symbol on the drawing.|焊道尺寸必須符合圖面上的焊接符號。|compliance;certified
+The chemical composition does not [conform] to the standard, because it has too much sulfur.|化學成分不符合標準，因為含硫量太高。|corrode;harden
+The mill certifies that this plate [conforms] to ASTM A36.|鋼廠證明這塊鋼板符合 ASTM A36。|melt;react
+Bars that do not [conform] to the hardness limit will be annealed again.|不符合硬度限制的棒材會重新退火。|corrode;react
 
-@specification|n.|規格；規範|1|buy
+@specification|n.|規格；規範|1|buy,mat
 The steel must meet the [specification] on the drawing.|鋼材必須符合圖面上的規格。|evidence;finding
 You can find the [specifications] of the sensor on its label.|這顆感測器的規格寫在它的標籤上。|evidence;finding
 The hardness is outside the [specification], so the lot is rejected.|硬度超出規格，所以這批判退。|evidence;finding
@@ -1046,6 +1070,9 @@ The [specifications] say the maximum pressure is 250 bar.|規格上寫最高壓�
 The customer changed the [specifications], so we need to redesign.|客戶改了規格，所以我們需要重新設計。|invoice;deposit
 Please check that the size and material match the [specifications].|請確認尺寸和材質符合規格。|invoice;deposit
 Please quote according to the attached [specifications] and drawing.|請依照附件的規格和圖面報價。|invoice;deposit
+The [specification] limits the carbon content to between 0.42 and 0.48 percent.|規格把含碳量限制在 0.42% 到 0.48% 之間。|crucible;microstructure
+Grain size is not in the [specification], so the mill did not test it.|規格中沒有列晶粒度，所以鋼廠沒有測試。|furnace;alloy
+The yield strength is 10 MPa below the [specification], so we cannot accept this heat.|降伏強度比規格低 10 MPa，所以我們不能接受這一爐鋼。|atmosphere;coating
 
 @requirement|n.|要求；規定|2|it
 The customer's [requirement] is a Cpk of 1.33 or higher.|客戶的要求是 Cpk 1.33 以上。|evidence;finding

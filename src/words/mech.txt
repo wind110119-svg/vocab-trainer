@@ -234,13 +234,16 @@ The [bracket] bent because the load was too heavy.|負載太重，支架被壓�
 Add a rib to the [bracket] to make it stiffer.|在支架上加一條肋，讓它更剛。|washer;bearing
 The cable tray is supported by [brackets] every 1.5 meters.|線槽每 1.5 公尺用支架支撐一次。|bearing;washer
 
-@plate#1|n.|板；板材|1
+@plate#1|n.|板；板材|1|mat
 Cut a 10 mm steel [plate] to 200 × 300 mm.|把 10 mm 鋼板裁成 200 × 300 mm。|shaft;chain
 The motor is bolted to a thick mounting [plate].|馬達鎖在一塊厚安裝板上。|belt;shaft
 Drill four holes in the [plate] for the M8 bolts.|在板上鑽四個孔來鎖 M8 螺栓。|spring;bearing
 The cover [plate] protects the gears from dust.|蓋板保護齒輪不受灰塵影響。|bolt;shaft
 A thin [plate] will bend under this load, so use a thicker one.|薄板在這個負載下會彎，所以要用厚一點的。|gear;bearing
 The name [plate] shows the model and the serial number.|銘牌上有型號和序號。|knob;shaft
+Test the steel [plate] both along and across the rolling direction.|鋼板的縱向和橫向（相對於軋延方向）都要測試。|crucible;powder
+The thick [plate] is weaker in the center because of segregation.|這塊厚板因為偏析，中心比較弱。|film;atmosphere
+Stamp the heat number on every [plate] before you cut it.|切割之前，在每塊鋼板上打印爐號。|slurry;furnace
 
 @housing|n.|殼體；外殼；座|2|plastic
 The bearing [housing] is bolted to the frame.|軸承座鎖在機架上。|key;washer
@@ -673,13 +676,16 @@ We need a servo motor with higher [torque] at low speed.|我們需要低速時�
 [Torque] is force multiplied by the distance from the center.|扭力等於力乘以到中心的距離。|friction;stiffness
 The shaft broke because the [torque] was too high for its diameter.|就這個軸徑來說扭力太大，所以軸斷了。|pitch;inertia
 
-@stress#1|n.|應力|2
+@stress#1|n.|應力|2|mat
 [Stress] is the force divided by the area.|應力等於力除以面積。|strain;torque
 The sharp corner causes high [stress] in the part.|尖角會讓零件產生高應力。|ratio;efficiency
 The [stress] in the bolt must stay below its yield strength.|螺栓內的應力必須低於降伏強度。|inertia;efficiency
 We used FEA to check the [stress] in the bracket.|我們用有限元素分析檢查支架的應力。|backlash;efficiency
 Add a fillet to reduce the [stress] at the corner.|加一個圓角來降低轉角處的應力。|ratio;inertia
 Welding can leave residual [stress] in the frame.|焊接可能在機架中留下殘留應力。|ratio;inertia
+The highest [stress] on the curve is the tensile strength of the steel.|曲線上的最高應力就是這種鋼的抗拉強度。|density;temperature
+At high temperature, even a low [stress] can cause creep.|在高溫下，即使應力很低也可能造成潛變。|purity;certificate
+Shot peening leaves a compressive [stress] in the surface layer.|珠擊會在表層留下壓應力。|coating;bearing
 
 @stress#2|n.|（心理）壓力|1
 The tight deadline is causing a lot of [stress] for the team.|緊迫的期限讓團隊壓力很大。|torque;stiffness
@@ -689,13 +695,16 @@ Good planning can reduce [stress] before a trade show.|好好規劃可以減輕�
 Long working hours and [stress] can affect your health.|長時間工作和壓力會影響健康。|torque;ratio
 Talk to your manager if the [stress] becomes too much.|如果壓力大到受不了，就跟主管談談。|torque;ratio
 
-@strain#1|n.|應變|3
+@strain#1|n.|應變|3|mat
 [Strain] is the change in length divided by the original length.|應變是長度變化量除以原來的長度。|stress;fatigue
 A [strain] gauge measures how much the part stretches.|應變計量測零件被拉伸了多少。|stress;torque
 [Strain] has no unit because it is a ratio of two lengths.|應變沒有單位，因為它是兩個長度的比值。|stress;torque
 In the elastic range, stress is proportional to [strain].|在彈性範圍內，應力與應變成正比。|torque;pitch
 The test showed a [strain] of 0.2% before the steel started to yield.|測試顯示鋼材在應變達 0.2% 時開始降伏。|torque;stress
 We glued [strain] gauges on the beam to measure the load.|我們在樑上貼了應變計來量測負載。|torque;stress
+On the tensile curve, [strain] is on the horizontal axis and stress is on the vertical axis.|在拉伸曲線上，橫軸是應變，縱軸是應力。|hardness;density
+Divide the stress by the elastic modulus to get the [strain].|把應力除以彈性模數，就得到應變。|hardness;yield strength
+An extension of 1 mm over a length of 1,000 mm is a [strain] of 0.1 percent.|在 1,000 mm 的長度上伸長 1 mm，應變就是 0.1%。|density;purity
 
 @deflection|n.|撓度；變形量|3
 The [deflection] of the beam is 0.5 mm under full load.|滿載時樑的撓度是 0.5 mm。|torque;hardness
@@ -713,13 +722,16 @@ Check the frame for [deformation] after the crash.|撞擊之後，檢查機架�
 The [deformation] is too small to see, but a dial gauge can measure it.|變形量小到看不出來，但量錶量得到。|ratio;efficiency
 Welding heat caused [deformation] of the long frame.|焊接的熱讓長機架變形了。|pitch;efficiency
 
-@stiffness|n.|剛性；勁度|3
+@stiffness|n.|剛性；勁度|3|mat
 Adding ribs increases the [stiffness] of the plate.|加肋可以提高板子的剛性。|efficiency;pitch
 The [stiffness] of this spring is 10 N per millimeter.|這支彈簧的剛性是每毫米 10 N。|efficiency;pitch
 Low [stiffness] in the machine causes chatter during cutting.|機台剛性不足會在切削時造成震刀。|ratio;pitch
 Steel has about three times the [stiffness] of aluminum.|鋼的剛性大約是鋁的三倍。|pitch;backlash
 A hollow tube gives good [stiffness] at low weight.|空心管在重量很輕的情況下也能有很好的剛性。|friction;pitch
 We checked the [stiffness] of the frame with FEA.|我們用有限元素分析檢查機架的剛性。|ratio;pitch
+Quenching raises the hardness of steel but does not change its [stiffness].|淬火會提高鋼的硬度，但不會改變剛性。|strength;brittleness
+Carbon fiber gives the arm more [stiffness], so it bends less at full speed.|碳纖維讓手臂的剛性更高，所以全速時彎曲較少。|conductivity;corrosion
+A material with a high elastic modulus has high [stiffness].|彈性模數高的材料，剛性就高。|porosity;elongation
 
 @rigid|adj.|剛性的；堅固不易變形的；死板的|2|adj
 The base must be [rigid] to keep the machine accurate.|底座必須夠剛，機器才能維持精度。|elastic;loose
@@ -729,15 +741,18 @@ Use a [rigid] frame to reduce vibration and keep accuracy.|用剛性好的機架
 The rules are too [rigid] for a small company like ours.|這些規定對我們這種小公司來說太死板了。|compact;durable
 A short, thick shaft is more [rigid] than a long, thin one.|短而粗的軸比長而細的軸更剛。|elastic;loose
 
-@strength|n.|強度|1
+@strength|n.|強度|1|mat
 Steel has much higher [strength] than plastic of the same size.|同樣大小，鋼的強度比塑膠高很多。|backlash;inertia
 The tensile [strength] of this bolt is 1,000 MPa.|這支螺栓的抗拉強度是 1,000 MPa。|efficiency;pitch
 Heat treatment increases the [strength] of the shaft.|熱處理能提高軸的強度。|pitch;inertia
 The weld has the same [strength] as the base metal.|焊道的強度和母材一樣。|efficiency;pitch
 Large holes in the plate reduce its [strength] a lot.|板上的大孔會大幅降低它的強度。|efficiency;pitch
 Check the [strength] of the bracket before you hang the motor on it.|把馬達掛上去之前，先確認支架的強度。|ratio;pitch
+Finer grains give the steel more [strength] without making it brittle.|較細的晶粒能提高鋼的強度，又不會使它變脆。|corrosion;porosity
+Aging raises the [strength] of this aluminum alloy from 240 to 310 MPa.|時效使這種鋁合金的強度從 240 提高到 310 MPa。|elongation;density
+Most metals lose [strength] when they get hot, so check the operating temperature.|大部分金屬受熱後強度會下降，所以要確認使用溫度。|corrosion;oxide
 
-@fatigue|n.|疲勞（材料或人）|3|safety
+@fatigue|n.|疲勞（材料或人）|3|safety,mat
 The shaft failed from [fatigue] after millions of cycles.|軸經過數百萬次循環後因疲勞而斷裂。|stiffness;ratio
 [Fatigue] cracks often start at sharp corners or scratches.|疲勞裂紋常從尖角或刮痕處開始。|friction;inertia
 The spring broke after two years because of metal [fatigue].|彈簧用了兩年後因為金屬疲勞而斷掉。|backlash;stiffness
@@ -746,6 +761,9 @@ Driver [fatigue] is a major cause of road accidents.|駕駛疲勞是造成交通
 A [fatigue] test runs the part through 10 million load cycles.|疲勞測試讓零件承受 1,000 萬次負載循環。|inertia;ratio
 Long shifts cause [fatigue], and tired workers make more mistakes.|長班會造成疲勞，而疲累的作業員更容易出錯。|posture;ventilation
 Take a short break when you feel [fatigue] during night work.|夜班工作感到疲勞時，要稍微休息一下。|posture;ventilation
+Beach marks on the broken surface are a clear sign of [fatigue].|斷面上的海灘紋是疲勞的明顯徵兆。|corrosion;hardening
+The stress was far below the yield strength, but [fatigue] still broke the rod.|應力遠低於降伏強度，但疲勞仍使桿子斷裂。|purity;ductility
+Shot peening protects the spring against [fatigue] from repeated bending.|珠擊能保護彈簧，抵抗反覆彎曲造成的疲勞。|oxidation;adhesion
 
 @friction|n.|摩擦；摩擦力|2|hyd
 Grease reduces [friction] between the moving parts of the slide.|潤滑脂減少滑台運動件之間的摩擦。|torque;stiffness
@@ -760,7 +778,7 @@ Seal [friction] makes the cylinder jump when it starts to move slowly.|油封的
 Oil gets hot because of the [friction] between the oil and the wall of a long pipe.|油和長管管壁之間的摩擦會讓油溫升高。|diameter;clearance
 Low-[friction] seals let the air cylinder start at only 0.2 bar.|低摩擦的油封讓氣缸只要 0.2 bar 就能起動。|thread;diameter
 
-@wear#1|n./v.|磨耗；磨損|2|hyd,service
+@wear#1|n./v.|磨耗；磨損|2|hyd,service,mat
 Check the guide rails for [wear] every six months.|每半年檢查一次導軌的磨耗。|inertia;efficiency
 Dirt in the oil speeds up [wear] of the gears.|油中的髒污會加速齒輪磨耗。|hardness;efficiency
 The brake pads [wear] faster when the load is heavy.|負載重時，煞車來令片磨損得較快。|rotate;lubricate
@@ -775,6 +793,7 @@ A side load on the rod makes the seal [wear] on one side.|活塞桿承受側向�
 During the service visit, we measured the [wear] on the guide rails.|到場保養時，我們測量了滑軌的磨耗。|foundation;downtime
 The technician showed the customer photos of the [wear] on the old gear.|技術員把舊齒輪磨損的照片給客戶看。|warranty;downtime
 These seals [wear] quickly at high speed, so keep some spares in stock.|這些油封在高速下磨損很快，所以要備一些庫存。|reassure;recalibrate
+Hard carbides in the tool steel reduce [wear] on the cutting edge.|工具鋼中的硬碳化物能減少刃口的磨損。|toughness;purity
 
 @wear#2|v.|穿戴；穿著|1|safety,shop
 [Wear] safety glasses when you use the grinder.|使用砂輪機時要戴安全眼鏡。|mount;tighten
@@ -851,13 +870,16 @@ Rubber mounts work in [compression], not in tension.|橡膠避震腳是在受壓
 The air temperature rises during [compression] in the compressor.|空氣在空壓機裡壓縮時溫度會上升。|tension;inertia
 Check the O-ring [compression] after assembly to make sure it seals.|組裝後檢查 O 型環的壓縮量，確保能密封。|tension;ratio
 
-@elastic|adj.|有彈性的；彈性的|3
+@elastic|adj.|有彈性的；彈性的|3|mat
 Steel is [elastic] up to its yield point.|鋼在降伏點以前都具有彈性。|loose;radial
 This rubber is very [elastic], so it returns to its shape after you press it.|這種橡膠很有彈性，壓下去之後會回復原狀。|rigid;loose
 The coupling uses [elastic] rubber to absorb shock.|聯軸器用彈性橡膠來吸收衝擊。|rigid;compact
 Within the [elastic] range, the part does not deform permanently.|在彈性範圍內，零件不會產生永久變形。|rigid;loose
 The [elastic] band holds the cables together in a bundle.|鬆緊帶把電線束成一捆。|compact;loose
 Plastic is more [elastic] than glass, so it does not break as easily.|塑膠比玻璃更有彈性，所以不容易破。|rigid;compact
+In the [elastic] range, stress and strain rise together in a straight line.|在彈性範圍內，應力和應變呈直線一起上升。|molten;plastic
+The deformation is [elastic], so the bar goes back to its original length.|這個變形是彈性的，所以試棒會恢復原來的長度。|permanent;plastic
+Springs must stay in the [elastic] region, or they will not return fully.|彈簧必須保持在彈性範圍內，否則無法完全恢復。|molten;brittle
 
 @inertia|n.|慣性；慣量|3
 A heavy flywheel has high [inertia] and is hard to stop.|重的飛輪慣性大，很難停下來。|efficiency;backlash
@@ -1022,13 +1044,16 @@ Too much [grease] can make the bearing run hot.|潤滑脂太多會讓軸承發�
 Use food-grade [grease] on machines that touch food.|會接觸食物的機器要用食品級潤滑脂。|fatigue;ratio
 There is some black [grease] on the sleeve of your shirt.|你的襯衫袖子上沾到一些黑色黃油。|fatigue;ratio
 
-@mount|v./n.|安裝；固定；固定座|2
+@mount|v./n.|安裝；固定；固定座|2|mat
 [Mount] the sensor on the side of the frame.|把感測器裝在機架側面。|lubricate;rotate
 The motor is [mounted] on a sliding base.|馬達裝在一個可滑動的底座上。|lubricate;rotate
 The rubber [mounts] under the compressor reduce vibration.|空壓機下面的橡膠避震座能減少振動。|hinge;knob
 Where should we [mount] the control panel on this machine?|這台機器的操作面板要裝在哪裡？|lubricate;loosen
 The inspection camera is [mounted] 500 mm above the conveyor.|檢測攝影機裝在輸送帶上方 500 mm 處。|lubricate;loosen
 Use four M6 bolts to [mount] the bracket.|用四支 M6 螺栓安裝支架。|lubricate;rotate
+[Mount] the small sample in resin so that you can hold it while polishing.|把小試片鑲埋固定在樹脂中，拋光時才拿得住。|dissolve;evaporate
+Before we [mount] the strain gauge on the bar, we clean the steel with alcohol.|把應變規固定到棒材上之前，先用酒精清潔鋼的表面。|melt;quench
+The test bar is [mounted] between the two grips of the tensile machine.|試棒安裝在拉力試驗機的兩個夾頭之間。|sinter;etch
 
 @disassemble|v.|拆解；拆卸|2|service
 [Disassemble] the gearbox and check the gears inside.|拆開齒輪箱，檢查裡面的齒輪。|align;rotate
@@ -1060,7 +1085,7 @@ The pump ran without oil and [seized] within five minutes.|泵浦在無油狀態
 Dirt in the narrow gap can make the spool [seize] in the valve body.|狹窄間隙裡的髒東西可能讓閥芯在閥體內卡死。|drain;rotate
 The motor cannot turn because the hydraulic pump has [seized].|液壓泵浦咬死了，所以馬達轉不動。|tighten;evaporate
 
-@crack|n./v.|裂痕；裂縫；破裂|2|qc,plastic
+@crack|n./v.|裂痕；裂縫；破裂|2|qc,plastic,mat
 There is a small [crack] in the weld.|焊道上有一條小裂痕。|ratio;inertia
 The plastic housing [cracked] when it was dropped.|塑膠外殼摔到地上就裂了。|rotate;align
 Check the casting carefully for [cracks] before you start machining.|開始加工前，仔細檢查鑄件有沒有裂痕。|ratio;torque
@@ -1070,14 +1095,20 @@ A [crack] in the frame must be repaired before use.|機架上的裂縫必須修�
 The boss [cracked] when we tightened the screw into the cold plastic.|我們把螺絲鎖進冰冷的塑膠時，螺絲柱裂開了。|lubricate;rotate
 Small [cracks] appeared on the clear cover after it was cleaned with alcohol.|透明蓋用酒精清潔後，出現了細小的裂紋。|torque;spring
 A [crack] in the mold lets cooling water leak into the cavity.|模具上的裂縫讓冷卻水漏進模穴。|gear;ratio
+The [crack] ran along the grain boundaries, not through the grains.|裂縫沿著晶界走，而不是穿過晶粒。|coating;foil
+Hydrogen can [crack] hard steel several days after welding.|氫可能在焊接後幾天使硬鋼開裂。|lubricate;galvanize
+A quench [crack] is usually long, deep, and starts at a sharp corner.|淬火裂紋通常又長又深，從尖角處開始。|bubble;magnet
 
-@fracture#1|n./v.|斷裂；斷口|3
+@fracture#1|n./v.|斷裂；斷口|3|mat
 The [fracture] surface shows that the shaft failed from fatigue.|從斷面可以看出軸是疲勞破壞。|efficiency;pitch
 Cast iron can [fracture] suddenly without bending first.|鑄鐵可能沒有先彎曲就突然斷裂。|align;rotate
 The bolt [fractured] at the first thread under the head.|螺栓在頭部下方第一牙處斷裂。|align;rotate
 A brittle [fracture] happens with little or no deformation.|脆性斷裂幾乎沒有變形就會發生。|efficiency;inertia
 The lab will examine the [fracture] to find the root cause.|實驗室會檢查斷口來找出根本原因。|inertia;ratio
 Low temperature increases the risk of [fracture] in this steel.|低溫會提高這種鋼斷裂的風險。|efficiency;inertia
+Look at the [fracture] under an electron microscope to find where it started.|用電子顯微鏡觀察斷口，找出起點在哪裡。|solution;atmosphere
+A ductile [fracture] looks gray and rough, and the metal around it is stretched.|延性斷口看起來灰暗粗糙，周圍的金屬有被拉長。|coating;magnet
+Glass can [fracture] suddenly when a tiny scratch grows into a crack.|細小刮痕發展成裂縫時，玻璃可能會突然斷裂。|solidify;dissolve
 
 @slip|v./n.|打滑；滑倒；滑差|2|safety
 The belt [slips] when the load is too high.|負載過大時皮帶會打滑。|align;mount
@@ -1112,13 +1143,16 @@ These feet are [adjustable] to level the machine on an uneven floor.|這些腳�
 The pressure is [adjustable] with the knob on the front.|壓力可以用前面的旋鈕調整。|rigid;durable
 We need an [adjustable] bracket because the sensor position is not fixed yet.|感測器位置還沒定，所以我們需要一個可調式支架。|elastic;axial
 
-@durable|adj.|耐用的|2|adj
+@durable|adj.|耐用的|2|adj,mat
 This plastic is light, cheap, and very [durable].|這種塑膠又輕又便宜，而且非常耐用。|loose;axial
 Customers want a [durable] machine that runs for 20 years.|客戶要的是能用 20 年的耐用機器。|loose;linear
 Stainless steel is more [durable] than painted steel in wet areas.|在潮濕環境中，不鏽鋼比烤漆鋼板耐用。|loose;radial
 The new seals are more [durable] and last twice as long.|新的油封更耐用，壽命是原來的兩倍。|loose;radial
 Polyurethane wheels are quiet, [durable], and kind to the floor.|PU 輪安靜、耐用，而且不傷地板。|loose;radial
 We chose a more [durable] coating for outdoor use.|戶外使用我們選了比較耐用的塗層。|loose;radial
+Ceramic tiles are more [durable] than rubber ones where sand slides over them.|在有砂子滑過的地方，陶瓷片比橡膠片更耐用。|flammable;fragile
+Hard anodizing gives the aluminum a more [durable] surface.|硬質陽極處理使鋁的表面更耐用。|porous;liquid
+Carbide molds are expensive but [durable], and they last for millions of parts.|碳化鎢模具很貴但耐用，可以做出數百萬個零件。|disposable;flammable
 
 @compact|adj.|小巧的；結構緊湊的|2|adj
 The new gearbox is more [compact] and fits in a smaller space.|新齒輪箱體積更小，能裝進更小的空間。|loose;radial
@@ -1185,7 +1219,7 @@ A small [radius] at the corner causes high stress.|轉角的圓角太小會造�
 The bend [radius] of this sheet must be at least 3 mm.|這片鈑金的折彎半徑至少要 3 mm。|pitch;torque
 The robot can reach any point within a [radius] of 1.5 meters.|機器人可以到達 1.5 公尺半徑範圍內的任何一點。|hardness;pitch
 
-@thickness|n.|厚度|1|drawing,plastic
+@thickness|n.|厚度|1|drawing,plastic,mat
 The plate [thickness] is 12 mm, so use longer bolts.|板厚是 12 mm，所以要用長一點的螺栓。|torque;ratio
 Measure the [thickness] of the paint with a gauge.|用儀器量測漆膜厚度。|diameter;torque
 Increase the wall [thickness] to make the tube stronger.|加大管壁厚度，讓管子更堅固。|diameter;ratio
@@ -1195,6 +1229,9 @@ The [thickness] of the shim is marked on its surface.|墊片厚度標在它的�
 If the wall [thickness] is not even, the part will bend as it cools.|如果壁厚不均勻，零件冷卻時就會彎曲。|torque;friction
 A [thickness] of 2 to 3 mm is normal for ABS covers.|ABS 蓋子的厚度通常是 2 到 3 mm。|speed;pressure
 The cooling time depends mostly on the [thickness] of the part.|冷卻時間主要取決於零件的厚度。|backlash;torque
+Measure the [thickness] of the thin film with X-rays, because it is only 50 nm.|這層薄膜只有 50 奈米，所以要用 X 射線量測厚度。|hardness;color
+The sheet is rolled again and again until its [thickness] is 0.5 mm.|板材反覆軋製，直到厚度變成 0.5 mm。|density;hardness
+The center of a plate with a [thickness] of 100 mm cools slowly and stays soft.|厚度 100 mm 的鋼板中心冷卻慢，所以仍是軟的。|elongation;viscosity
 
 @groove|n.|溝槽；凹槽|2|drawing,hyd
 The O-ring sits in a [groove] on the piston.|O 型環裝在活塞上的溝槽裡。|flange;hub
@@ -1215,13 +1252,16 @@ The T-[slot] table lets you clamp parts anywhere.|T 型槽工作台讓你在任�
 Make the [slot] 1 mm wider than the bolt.|長孔要比螺栓寬 1 mm。|flange;hub
 A screwdriver [slot] is cut in the head of the screw.|螺絲頭上開了一字起子槽。|flange;hub
 
-@notch|n.|缺口；凹口|3|drawing
+@notch|n.|缺口；凹口|3|drawing,mat
 A small [notch] on the edge shows the correct direction.|邊緣的小缺口標示正確的方向。|flange;hub
 The [notch] in the plate causes high stress at that point.|板上的缺口會讓那一點的應力很高。|flange;hub
 Cut a [notch] so the bracket can fit around the pipe.|切一個缺口，讓支架能避開管子裝上去。|spring;hub
 The disc has one [notch] that the sensor detects every turn.|圓盤上有一個缺口，感測器每轉都會偵測到它。|flange;hub
 A Charpy test uses a sample with a V-[notch].|夏比衝擊試驗用的是有 V 形缺口的試片。|flange;gear
 Turn the knob until the [notch] lines up with the mark.|轉動旋鈕，直到缺口對準記號。|flange;hub
+Machine a 2 mm deep V-shaped [notch] in the Charpy specimen.|在夏比試片上加工一個 2 mm 深的 V 形缺口。|coating;grain
+A deep [notch] makes even ductile steel break in a brittle way.|深的缺口會使延性的鋼也以脆性方式斷裂。|lubricant;oxide
+The hammer hits the side opposite the [notch] and breaks the bar.|擺錘打在缺口的對側，把試棒打斷。|melt;furnace
 
 @shoulder|n.|軸肩|3|drawing
 The bearing is pushed against the [shoulder] of the shaft.|軸承被推到貼住軸肩。|keyway;spline
@@ -1231,7 +1271,7 @@ The gear sits against a [shoulder] on one side and a retaining ring on the other
 Turn a [shoulder] on the shaft to locate the pulley.|在軸上車一個軸肩來定位皮帶輪。|keyway;spline
 The shaft broke at the [shoulder] where the diameter changes.|軸在直徑變化的軸肩處斷了。|keyway;spline
 
-@material|n.|材料；材質|1|shop
+@material|n.|材料；材質|1|shop,mat
 What [material] is this bracket made of, steel or aluminum?|這個支架是什麼材質，鋼還是鋁？|efficiency;inertia
 Aluminum is a good [material] for light parts.|鋁是製作輕量零件的好材料。|friction;inertia
 The [material] cost is 40% of the total cost.|材料成本佔總成本的 40%。|fatigue;resonance
@@ -1241,8 +1281,11 @@ The raw [material] for this part is a 50 mm round bar.|這個零件的原料是�
 The dress is beautiful, but the [material] is too thin for winter.|這件洋裝很漂亮，但材質太薄，冬天不適合。|torque;clearance
 What [material] is this scarf made of, silk or cotton?|這條圍巾是什麼材質？絲還是棉？|speed;gear
 The bag is made from recycled [material], mostly old plastic bottles.|這個包包是用回收材料做的，主要是舊塑膠瓶。|friction;pressure
+A good spring [material] must be strong, elastic, and resistant to fatigue.|好的彈簧材料必須強度高、有彈性，又耐疲勞。|furnace;specimen
+Silicon carbide is a hard [material] that can work at very high temperatures.|碳化矽是一種能在極高溫下工作的堅硬材料。|solvent;crucible
+Compare the density and the price before you choose the [material] for the arm.|選擇手臂材料之前，先比較密度和價格。|defect;certificate
 
-@steel|n.|鋼；鋼材|1|confuse
+@steel|n.|鋼；鋼材|1|confuse,mat
 Carbon [steel] rusts quickly if it is not painted.|碳鋼如果不上漆，很快就會生鏽。|aluminum;brass
 Tool [steel] is hardened to make cutting tools.|工具鋼經過淬硬，用來製作刀具。|aluminum;brass
 [Steel] is about three times heavier than aluminum.|鋼大約比鋁重三倍。|hardness;friction
@@ -1252,48 +1295,67 @@ S45C is a medium carbon [steel] used for shafts.|S45C 是常用來做軸的中�
 The frame is made of [steel], so it is very strong.|機架是鋼製的，所以非常堅固。|steal;still
 The price of [steel] has gone up again.|鋼材價格又漲了。|steal;still
 We cut the [steel] plates with a laser.|我們用雷射切割鋼板。|steal;still
+If you heat [steel] to 850°C and quench it, it becomes much harder.|把鋼加熱到 850°C 再淬火，它會變得硬很多。|copper;glass
+[Steel] with more carbon is harder but more difficult to weld.|含碳量較高的鋼比較硬，但也比較難焊接。|rubber;zinc
+The microstructure of this [steel] is a mix of ferrite and pearlite.|這種鋼的顯微組織是肥粒鐵和波來鐵的混合。|brass;ceramic
+A thick [steel] billet is heated until it is red and then forged.|厚鋼胚加熱到發紅，然後鍛造。|plastic;concrete
 
-@stainless steel|n.|不鏽鋼|2|chem
+@stainless steel|n.|不鏽鋼|2|chem,mat
 [Stainless steel] does not rust easily, so it is used in food machines.|不鏽鋼不容易生鏽，所以用在食品機械上。|cast iron;steel
 SUS304 is the most common grade of [stainless steel].|SUS304 是最常見的不鏽鋼鋼種。|cast iron;brass
 [Stainless steel] bolts can seize, so use anti-seize paste.|不鏽鋼螺栓可能會咬死，所以要塗防咬劑。|cast iron;brass
 The tank is made of [stainless steel] because the liquid is corrosive.|因為液體具腐蝕性，桶槽用不鏽鋼製作。|cast iron;steel
 [Stainless steel] is harder to machine than mild steel.|不鏽鋼比低碳鋼難加工。|cast iron;brass
 Polish the [stainless steel] cover to remove the fingerprints.|把不鏽鋼護蓋拋光，去掉指紋。|cast iron;hardness
+A thin layer of chromium oxide protects [stainless steel] from rust.|一層薄薄的氧化鉻保護不鏽鋼不生鏽。|cast iron;carbon steel
+[Stainless steel] conducts heat poorly, so the cutting edge gets very hot.|不鏽鋼導熱性差，所以刀刃會變得很熱。|copper;aluminum
+Salt can cause pitting even in [stainless steel], so rinse the parts after use.|鹽分甚至會讓不鏽鋼產生點蝕，所以零件用完要沖洗。|glass;rubber
 
-@aluminum|n.|鋁|1
+@aluminum|n.|鋁|1|mat
 [Aluminum] is light and easy to machine, but it is soft.|鋁很輕又好加工，但是比較軟。|steel;cast iron
 The frame is made of [aluminum] profiles to save weight.|機架用鋁擠型製作，以減輕重量。|steel;cast iron
 [Aluminum] parts are often anodized to protect the surface.|鋁件常做陽極處理來保護表面。|steel;brass
 [Aluminum] weighs about one-third as much as steel.|鋁的重量約為鋼的三分之一。|brass;cast iron
 The light [aluminum] housing helps the motor stay cool.|輕巧的鋁製外殼有助於馬達散熱。|cast iron;stainless steel
 [Aluminum] is much softer than steel, so it scratches easily.|鋁比鋼軟很多，所以容易刮傷。|stainless steel;cast iron
+[Aluminum] does not turn red before it melts, so it is easy to overheat.|鋁在熔化前不會發紅，所以很容易加熱過頭。|steel;cast iron
+Aging at 175°C makes 6061 [aluminum] much stronger.|在 175°C 做時效，會讓 6061 鋁合金強度大增。|copper;graphite
+[Aluminum] has a natural oxide film, so it does not form red rust.|鋁有天然的氧化膜，所以不會產生紅鏽。|cast iron;carbon steel
 
-@alloy|n.|合金|2|chem
+@alloy|n.|合金|2|chem,mat
 Brass is an [alloy] of copper and zinc.|黃銅是銅和鋅的合金。|axis;inertia
 Aluminum [alloy] wheels are lighter than steel wheels.|鋁合金輪圈比鋼輪圈輕。|hardness;fatigue
 Adding nickel to the [alloy] improves its corrosion resistance.|在合金中加入鎳能提高耐蝕性。|fatigue;hardness
 This bushing is made from a special copper [alloy].|這個襯套是用特殊銅合金做的。|fatigue;hardness
 Titanium [alloys] are strong and light, but very expensive.|鈦合金強度高又輕，但非常貴。|fatigue;hardness
 Each [alloy] has its own melting point and strength.|每種合金都有自己的熔點和強度。|fatigue;hardness
+Pure iron is soft, but an [alloy] of iron and carbon can be very hard.|純鐵很軟，但鐵和碳的合金可以非常硬。|specimen;ore
+The melting point of this [alloy] is lower than that of either metal alone.|這種合金的熔點比其中任一種純金屬都低。|crucible;furnace
+Engineers mixed five metals in equal amounts to make a new kind of [alloy].|工程師把五種金屬等量混合，做出一種新型合金。|polymer;coating
 
-@cast iron|n.|鑄鐵|3
+@cast iron|n.|鑄鐵|3|mat
 The machine base is made of [cast iron] to absorb vibration.|機台底座用鑄鐵製作，以吸收振動。|aluminum;brass
 [Cast iron] is brittle and can crack if you drop it.|鑄鐵很脆，摔到可能會裂。|aluminum;stainless steel
 Gray [cast iron] is easy to machine and absorbs vibration well.|灰口鑄鐵容易加工，吸振效果也好。|aluminum;stainless steel
 The pump housing is [cast iron], so it is very heavy.|泵浦殼體是鑄鐵的，所以很重。|aluminum;grease
 Ductile [cast iron] can bend a little before it breaks.|球墨鑄鐵斷裂前可以稍微彎曲。|aluminum;brass
 Old lathes often have very heavy [cast iron] beds.|舊車床通常有非常沉重的鑄鐵床身。|aluminum;brass
+[Cast iron] contains more than 2 percent carbon, much more than steel.|鑄鐵的含碳量超過 2%，比鋼高很多。|bronze;stainless steel
+The graphite flakes in gray [cast iron] make it break without bending.|灰口鑄鐵中的石墨片使它不彎曲就斷裂。|aluminum;brass
+[Cast iron] melts at a lower temperature than steel and fills the mold well.|鑄鐵的熔點比鋼低，又能充分填滿模具。|tungsten;graphite
 
-@brass|n.|黃銅|3
+@brass|n.|黃銅|3|mat
 [Brass] is a yellow metal made of copper and zinc.|黃銅是由銅和鋅製成的黃色金屬。|steel;aluminum
 The bright yellow color shows that this fitting is made of [brass].|這個接頭是亮黃色的，可見它是黃銅做的。|cast iron;aluminum
 [Brass] water fittings do not rust, even after many years.|黃銅水管接頭即使用了很多年也不會生鏽。|steel;cast iron
 [Brass] is easy to machine and looks nice when polished.|黃銅好加工，拋光後也很漂亮。|cast iron;steel
 Use [brass] screws near the magnet because they are not magnetic.|在磁鐵附近要用黃銅螺絲，因為它不導磁。|steel;cast iron
 [Brass] slowly turns brown when it is exposed to air.|黃銅接觸空氣後會慢慢變成褐色。|aluminum;stainless steel
+[Brass] with more zinc is stronger but less ductile.|含鋅較多的黃銅比較強，但延展性較差。|glass;graphite
+Ammonia can crack [brass] parts that still have residual stress in them.|氨會使仍有殘留應力的黃銅零件開裂。|glass;rubber
+[Brass] chips are short and break easily, so it is ideal for automatic lathes.|黃銅的切屑短又容易斷，所以非常適合自動車床。|copper;rubber
 
-@hardness|n.|硬度|2|qc,plastic
+@hardness|n.|硬度|2|qc,plastic,mat
 The [hardness] of the shaft surface is HRC 58.|軸表面硬度是 HRC 58。|strength;stiffness
 Heat treatment increases the [hardness] of the gear teeth.|熱處理會提高齒面的硬度。|inertia;efficiency
 Use a [hardness] tester to check the part after heat treatment.|熱處理後用硬度計檢查零件。|ratio;efficiency
@@ -1303,14 +1365,20 @@ The [hardness] is too high, so the part cracked during machining.|硬度太高�
 Mold steel for glass-filled nylon needs a [hardness] of at least HRC 50.|用於加玻纖尼龍的模具鋼，硬度至少要 HRC 50。|length;torque
 Soft plastic grips have a [hardness] of about 60 Shore A.|軟塑膠握把的硬度大約是 60 Shore A。|speed;diameter
 The mold wore out early, because the steel [hardness] was too low.|模具太早磨損，因為鋼材的硬度太低。|noise;friction
+The Vickers [hardness] is calculated from the size of the dent.|維氏硬度是由壓痕的大小計算出來的。|density;elongation
+Tempering at 600°C lowers the [hardness] but makes the steel tougher.|在 600°C 回火會降低硬度，但使鋼更韌。|elongation;toughness
+Diamond is at the top of the Mohs [hardness] scale, with a value of 10.|鑽石在莫氏硬度表上排第一，數值是 10。|density;temperature
 
-@sheet metal|n.|鈑金|2
+@sheet metal|n.|鈑金|2|mat
 The cover is made of 1.2 mm [sheet metal].|護蓋是用 1.2 mm 鈑金做的。|cast iron;grease
 [Sheet metal] parts are cut by laser and then bent.|鈑金件先雷射切割，再折彎。|cast iron;hardness
 The [sheet metal] shop can make the bracket in two days.|鈑金廠兩天就能做出這個支架。|cast iron;hardness
 Add a bend to the [sheet metal] to make it stiffer.|在鈑金上加一道折邊，讓它更剛。|cast iron;hardness
 The edges of the [sheet metal] are sharp, so wear gloves.|鈑金邊緣很利，要戴手套。|cast iron;hardness
 For large covers, [sheet metal] is cheaper than machined parts.|大型護蓋用鈑金做，比機械加工件便宜。|friction;hardness
+Check the grain direction of the [sheet metal] before you bend it, or it may crack.|折彎鈑金前先確認晶粒方向，否則可能會裂開。|ingot;concrete
+[Sheet metal] for deep drawing needs high elongation, such as SPCE.|深抽用的鈑金需要高伸長率，例如 SPCE。|cast iron;alumina
+The [sheet metal] springs back a few degrees after bending because it is partly elastic.|鈑金折彎後會回彈幾度，因為它有部分是彈性變形。|slurry;clay
 
 @service life|n.|使用壽命|2|service
 The [service life] of this bearing is about 20,000 hours.|這顆軸承的使用壽命約 20,000 小時。|capacity;efficiency
@@ -1387,21 +1455,27 @@ Leave 2 mm of extra material for [machining].|預留 2 mm 的加工裕量。|fri
 The part warped after [machining] because of residual stress.|因為殘留應力，零件加工後變形了。|maintenance;inertia
 Milling, turning, and drilling are common [machining] processes.|銑削、車削和鑽孔是常見的加工方式。|assembly;maintenance
 
-@weld|v./n.|焊接；焊道|2|mfg
+@weld|v./n.|焊接；焊道|2|mfg,mat
 [Weld] the bracket to the frame, then grind it smooth.|把支架焊到機架上，再磨平。|lubricate;loosen
 The [weld] on the bracket cracked under repeated loads.|支架上的焊道在反覆負載下裂開了。|grease;fatigue
 Stainless steel is harder to [weld] than mild steel.|不鏽鋼比低碳鋼難焊。|lubricate;loosen
 Grind the [weld] flat and smooth before painting the frame.|機架上漆前，把焊道磨平磨順。|grease;fatigue
 The frame was [welded] instead of bolted to make it stiffer.|機架用焊接而不是用螺栓鎖，讓它更剛。|lubricate;loosen
 Check every [weld] on the frame for cracks and holes.|檢查機架上每一道焊道有沒有裂痕和氣孔。|grease;fatigue
+Preheat high-carbon steel before you [weld] it, or cracks will form.|高碳鋼焊接前要預熱，否則會產生裂縫。|polish;weigh
+The grains next to the [weld] are coarse because of the heat.|焊道旁的晶粒因受熱而變得粗大。|catalyst;invoice
+The [weld] is harder than the plate, because it cooled very quickly.|焊道比鋼板硬，因為它冷卻得非常快。|liquid;atmosphere
 
-@heat treatment|n.|熱處理|3|mfg
+@heat treatment|n.|熱處理|3|mfg,mat
 [Heat treatment] makes the gear teeth harder and more wear resistant.|熱處理讓齒面更硬、更耐磨。|machining;assembly
 The shaft will be sent out for [heat treatment] after rough machining.|軸粗加工後會送出去做熱處理。|assembly;maintenance
 [Heat treatment] can make long, thin parts bend slightly.|熱處理可能讓細長零件稍微彎曲。|backlash;assembly
 Write the [heat treatment] requirement on the drawing, for example HRC 50–55.|在圖面上寫明熱處理要求，例如 HRC 50–55。|assembly;maintenance
 After [heat treatment], the part must be ground to the final size.|熱處理之後，零件必須研磨到最終尺寸。|assembly;maintenance
 The wrong [heat treatment] made the springs too brittle.|熱處理錯誤，讓彈簧變得太脆。|assembly;maintenance
+[Heat treatment] changes the microstructure of steel without changing its shape much.|熱處理會改變鋼的顯微組織，但形狀變化不大。|extrusion;die casting
+The [heat treatment] shop heated the shafts to 850°C and quenched them in oil.|熱處理廠把軸加熱到 850°C，然後在油中淬火。|sheet metal;powder coating
+Print the [heat treatment] curve, which shows the furnace temperature over time.|把熱處理曲線印出來，上面顯示爐溫隨時間的變化。|sheet metal;tensile strength
 
 @fixture|n.|治具；夾治具|2|mfg
 The [fixture] holds the part in the right position for drilling.|治具把工件固定在正確位置以便鑽孔。|flywheel;caster
@@ -1427,13 +1501,16 @@ Clean the [sensor] lens every week, or it may miss parts.|每週清潔感測器�
 Adjust the [sensor] so it switches 2 mm before the end of the stroke.|調整感測器，讓它在行程終點前 2 mm 觸發。|spring;damper
 A pressure [sensor] sends a 4–20 mA signal to the PLC.|壓力感測器送出 4–20 mA 訊號給 PLC。|damper;bushing
 
-@corrosion|n.|腐蝕；鏽蝕|3|chem
+@corrosion|n.|腐蝕；鏽蝕|3|chem,mat
 Salt water causes fast [corrosion] of bare steel parts.|鹽水會讓沒有保護的鋼件快速腐蝕。|fatigue;friction
 Two coats of paint protect the frame from [corrosion].|兩道油漆保護機架不被腐蝕。|fatigue;friction
 Stainless steel has good [corrosion] resistance in wet areas.|不鏽鋼在潮濕環境下耐蝕性很好。|inertia;resonance
 We found heavy [corrosion] on the bolts near the sea.|我們發現靠海的螺栓嚴重鏽蝕。|backlash;resonance
 Two different metals in contact with water can cause [corrosion].|兩種不同金屬接觸又碰到水，可能造成腐蝕。|inertia;resonance
 Check the inside of the tank for [corrosion] every year.|每年檢查桶槽內部有沒有腐蝕。|inertia;resonance
+Chlorine causes [corrosion] of stainless steel in the form of tiny deep holes.|氯會使不鏽鋼產生微小深孔狀的腐蝕。|hardening;creep
+When steel touches aluminum in salt water, the aluminum suffers the [corrosion].|鋼和鋁在鹽水中接觸時，被腐蝕的是鋁。|quench;abrasion
+We weigh the specimen before and after the acid test to measure the [corrosion].|我們在酸試驗前後各秤一次試片，以量測腐蝕量。|hardness;stiffness
 
 @maintenance|n.|保養；維護|2|service,mfg
 Regular [maintenance] keeps the machine running well for many years.|定期保養讓機器多年保持良好運轉。|assembly;machining

@@ -8,13 +8,16 @@ The paint supplier sent a [chemistry] expert to solve the problem.|油漆供應�
 Understanding the [chemistry] of rust helps us choose a better coating.|了解生鏽背後的化學原理，有助於我們選擇更好的塗層。|beaker;thermometer
 Water [chemistry] in the cooling tower must be checked every week.|冷卻水塔的水質每週都要檢查。|powder;atom
 
-@element#1|n.|元素|2
+@element#1|n.|元素|2|mat
 Iron is the main [element] in steel, with a little carbon added.|鐵是鋼的主要元素，另外加了少量的碳。|solvent;catalyst
 Carbon is the [element] that makes steel hard.|碳是讓鋼變硬的元素。|solvent;residue
 Chromium is the [element] that helps stainless steel resist rust.|鉻是讓不鏽鋼能抗鏽的元素。|reagent;mixture
 There are more than 100 known chemical [elements].|已知的化學元素超過一百種。|beaker;thermometer
 Gold is a pure [element], not a mixture of metals.|金是純元素，不是幾種金屬的混合物。|alloy;solvent
 The lab checked which [elements] are in the welding wire.|實驗室檢驗了焊線裡含有哪些元素。|beaker;catalyst
+Each alloying [element], such as nickel or chromium, changes the steel in its own way.|每種合金元素（例如鎳或鉻）都以各自的方式改變鋼。|specimen;certificate
+Molybdenum is an [element] that raises the strength of steel at high temperature.|鉬是一種能提高鋼高溫強度的元素。|specimen;polymer
+The spectrometer finds every [element] in the alloy and shows its percentage.|光譜儀能找出合金中的每種元素，並顯示百分比。|crack;crucible
 
 @compound|n.|化合物|2
 Water is a [compound] of hydrogen and oxygen.|水是由氫和氧組成的化合物。|element;residue
@@ -99,29 +102,38 @@ The main [ingredient] of this dish is eggplant, cooked with garlic and basil.|�
 We buy all our [ingredients] at the morning market, so the food is always fresh.|我們所有食材都在早市買，所以菜色總是新鮮。|formula;tray
 Please tell me the [ingredients] in this sauce, because I'm allergic to shellfish.|請告訴我這醬汁裡有什麼成分，因為我對貝類過敏。|reaction;tray
 
-@composition|n.|成分；組成|2
+@composition|n.|成分；組成|2|mat
 The lab report shows the chemical [composition] of the steel.|實驗室報告列出了這批鋼的化學成分。|reaction;density
 The [composition] of the alloy affects its strength and hardness.|合金的組成會影響它的強度和硬度。|reaction;humidity
 Please send us a certificate with the material [composition].|請寄給我們一份附材料成分的證明書。|reaction;humidity
 We tested the [composition] of the white powder on the part.|我們化驗了工件上那層白色粉末的成分。|reaction;thermometer
 A small change in [composition] can make the steel brittle.|成分稍有變化，就可能讓鋼變脆。|thermometer;beaker
 The [composition] of air is about 78 percent nitrogen.|空氣的組成大約有 78% 是氮。|reaction;humidity
+A spectrometer tells us the [composition] of the alloy in a few seconds.|光譜儀幾秒鐘就能告訴我們合金的成分。|hardness;elongation
+The two bars have the same [composition], but their heat treatment was different.|這兩支棒材成分相同，但熱處理不同。|hardness;microstructure
+Copper and tin in a [composition] of 90 to 10 make a common bronze.|銅和錫以 90 比 10 的成分組成常見的青銅。|viscosity;ductility
 
-@purity|n.|純度|2
+@purity|n.|純度|2|mat
 The [purity] of this copper is 99.9 percent.|這批銅的純度是 99.9%。|impurity;humidity
 High-[purity] nitrogen is used to fill the accumulator.|蓄壓器是用高純度的氮氣來充填。|impurity;humidity
 The certificate shows the [purity] of each batch of solvent.|證明書列出每一批溶劑的純度。|impurity;humidity
 Low [purity] gas can cause defects in the weld.|純度不夠的氣體會讓焊道產生缺陷。|density;residue
 We pay more for higher [purity], but the results are more stable.|純度越高價錢越貴，但結果比較穩定。|impurity;humidity
 Water [purity] is critical for the final rinse.|最後一道沖洗對水的純度要求非常高。|impurity;humidity
+Silicon for chips needs a [purity] of 99.9999999 percent.|晶片用的矽需要 99.9999999% 的純度。|density;ductility
+The [purity] of the gold is stamped inside the ring: 999.|黃金的純度刻在戒指內側：999。|hardness;melting point
+Copper with a higher [purity] conducts electricity better.|純度較高的銅導電性更好。|corrosion;roughness
 
-@impurity|n.|雜質|2
+@impurity|n.|雜質|2|mat
 [Impurities] in the steel can cause cracks during welding.|鋼裡的雜質可能在焊接時造成裂紋。|purity;ingredient
 The filter removes [impurities] from the water before it goes into the tank.|水進入水槽前，過濾器會先濾掉其中的雜質。|purity;ingredient
 Even small amounts of [impurities] can change the color of the plastic.|即使只有少量雜質，也可能改變塑膠的顏色。|purity;humidity
 The lab found iron [impurities] in the aluminum.|實驗室在鋁裡發現了鐵雜質。|purity;formula
 Distillation is one way to remove [impurities] from a liquid.|蒸餾是去除液體雜質的方法之一。|purity;ingredient
 The black spots on the part were caused by [impurities] in the raw material.|工件上的黑點是原料裡的雜質造成的。|purity;formula
+Phosphorus is an [impurity] that makes steel brittle at low temperature.|磷是一種會使鋼在低溫變脆的雜質。|specimen;crystal
+Refining removes the [impurities] from copper, so it conducts better.|精煉能去除銅中的雜質，所以導電性更好。|property;atom
+The ceramic turned yellow because of an iron [impurity] in the powder.|陶瓷變黃，因為粉末裡有鐵雜質。|lattice;gauge
 
 @liquid|n./adj.|液體；液態的|1
 At room temperature, water is a [liquid], not a gas.|在室溫下，水是液體，不是氣體。|gas;powder
@@ -139,13 +151,16 @@ Welding [gas] is stored in high-pressure cylinders that must be chained to the w
 The [gas] escaped through a small crack in the pipe.|氣體從管子上的一道小裂縫漏了出去。|crystal;ceramic
 There is a strong smell of [gas] in the kitchen.|廚房裡有很濃的瓦斯味。|crystal;ceramic
 
-@powder|n.|粉末|1
+@powder|n.|粉末|1|mat
 The white [powder] on the part is dried coolant.|工件上的白色粉末是乾掉的切削液。|vapor;liquid
 Mix the [powder] with water to make a paste.|把粉末加水調成糊狀。|vapor;steam
 Aluminum [powder] can explode if a spark ignites it.|鋁粉如果被火花點燃，可能會爆炸。|vapor;steam
 The [powder] is sprayed on the part and then baked in an oven.|粉末噴在工件上，再送進烤爐烘烤。|steam;vapor
 Keep the [powder] dry, or it will form hard lumps.|粉末要保持乾燥，否則會結成硬塊。|steam;vapor
 The fire extinguisher sprays a dry [powder] on the fire.|滅火器會對著火噴灑乾粉。|liquid;crystal
+The metal [powder] is pressed at 600 MPa and then sintered.|金屬粉末在 600 MPa 下壓製，然後燒結。|ingot;billet
+Fine [powder] sinters faster than coarse powder at the same temperature.|在相同溫度下，細粉末燒結得比粗粉末快。|slab;slag
+Round grains of titanium [powder] flow easily in the 3D printer.|球形的鈦粉在 3D 列印機裡流動順暢。|foil;ore
 
 @particle|n.|微粒；顆粒|2|hyd
 Tiny metal [particles] in the oil can damage the pump.|油裡的細小金屬微粒會損壞泵浦。|vapor;humidity
@@ -174,7 +189,7 @@ We clean the parts with [steam] to remove the grease.|我們用蒸汽清洗工�
 When water boils, it turns into [steam] and rises into the air.|水沸騰後會變成蒸汽，往上飄到空中。|crystal;residue
 The [steam] pipe must be insulated to save energy.|蒸汽管要包保溫才能節省能源。|crystal;purity
 
-@melt|v.|熔化；融化|1|plastic,food
+@melt|v.|熔化；融化|1|plastic,food,mat
 The plastic cover [melted] because it was too close to the heater.|塑膠蓋離加熱器太近，熔掉了。|evaporate;condense
 Lead [melts] at about 327°C, which is much lower than steel.|鉛大約在 327°C 熔化，比鋼低得多。|condense;dilute
 The ice [melted] and water got into the box.|冰融化了，水跑進了箱子裡。|condense;dilute
@@ -187,6 +202,9 @@ Some pellets did not [melt] completely, so there are hard lumps in the part.|有
 Eat your ice cream quickly before it [melts] in the sun.|冰淇淋快吃，不然會在太陽下融化。|condense;freeze
 The cheese on the pizza [melted] and became soft and stretchy.|披薩上的起司融化了，變得又軟又會牽絲。|evaporate;freeze
 [Melt] the chocolate in a bowl over hot water, and then add the cream.|把巧克力隔水加熱融化，再加入鮮奶油。|freeze;slice
+Tungsten does not [melt] until it reaches about 3,400°C.|鎢要到約 3,400°C 才會熔化。|rust;solidify
+We [melt] the scrap in a furnace and add nickel to make the alloy.|我們在爐中熔化廢料，再加入鎳來製成合金。|bend;measure
+In sintering, the main powder does not [melt]; the grains only join together.|燒結時主要粉末並不熔化，只是顆粒互相結合。|shrink;stick
 
 @boil|v.|沸騰；煮沸|1|food
 Water [boils] at 100°C at sea level, but at a lower temperature on high mountains.|在海平面，水在 100°C 沸騰，但在高山上沸騰的溫度比較低。|melt;condense
@@ -215,7 +233,7 @@ The cooler [condenses] the solvent vapor so we can reuse it.|冷卻器把溶劑�
 Water [condenses] in the air line, so we installed a drain valve.|空氣管路裡會凝結出水，所以我們裝了洩水閥。|evaporate;boil
 Drops formed on the window as the moisture [condensed].|濕氣凝結，窗戶上出現了水珠。|evaporate;boil
 
-@solidify|v.|凝固；固化|3|plastic
+@solidify|v.|凝固；固化|3|plastic,mat
 The molten metal [solidifies] as it cools in the mold.|熔融金屬在模具中冷卻時凝固。|evaporate;dilute
 Water [solidifies] into ice at zero degrees Celsius.|水在攝氏零度凝結成冰。|evaporate;dilute
 Wait until the wax has [solidified] before you remove the part.|等蠟凝固之後，再把工件取出來。|evaporate;dilute
@@ -225,6 +243,9 @@ The resin will [solidify] if the bottle is left open.|瓶子開著不蓋，樹�
 The gate [solidifies] first, and then no more plastic can enter the cavity.|澆口最先凝固，之後塑膠就無法再進入模穴。|boil;evaporate
 If the melt [solidifies] in the nozzle, the next shot cannot be injected.|如果熔膠在噴嘴裡凝固，下一模就射不出來。|dissolve;evaporate
 Thin walls [solidify] faster than thick ones, so they need less cooling.|薄壁比厚壁更快凝固，所以需要的冷卻較少。|corrode;absorb
+The alloy starts to [solidify] at 610°C and is completely solid at 550°C.|這種合金在 610°C 開始凝固，到 550°C 完全變成固體。|evaporate;corrode
+Grains grow inward from the mold wall as the metal [solidifies].|金屬凝固時，晶粒從模壁往內生長。|evaporate;corrode
+Cool the melt fast, so it [solidifies] before the elements can separate.|熔湯要快速冷卻，讓它在元素分離之前就凝固。|dissolve;expand
 
 @cure|v.|（膠、漆）固化；硬化|3
 The epoxy needs 24 hours to [cure] at room temperature.|環氧樹脂在室溫下需要 24 小時才會固化。|dilute;dissolve
@@ -234,13 +255,16 @@ UV light is used to [cure] this type of coating in seconds.|這種塗層用紫�
 If the sealant does not [cure] properly, the joint will leak.|密封膠如果沒有完全固化，接合處就會漏。|dilute;evaporate
 The [curing] time is shown on the data sheet.|技術資料表上有寫固化時間。|dilute;dissolve
 
-@melting point|n.|熔點|2
+@melting point|n.|熔點|2|mat
 Tin has a low [melting point], so it is used in solder.|錫的熔點低，所以被拿來做焊錫。|flash point;purity
 The [melting point] of this plastic is about 160°C.|這種塑膠的熔點大約是 160°C。|boiling point;density
 Steel has a much higher [melting point] than aluminum.|鋼的熔點比鋁高得多。|humidity;flash point
 Ice has a [melting point] of 0°C, so it turns into water above that.|冰的熔點是 0°C，高於這個溫度就會變成水。|boiling point;flash point
 At its [melting point], a solid starts to turn into a liquid.|到了熔點，固體就開始變成液體。|boiling point;flash point
 The insulation will soften long before it reaches its [melting point].|絕緣層在達到熔點之前很久就會先變軟。|humidity;purity
+Tungsten's high [melting point] makes it hard to cast, so it is sintered.|鎢的熔點很高，難以鑄造，所以改用燒結。|purity;yield strength
+Add carbon to iron, and its [melting point] drops from 1,538°C to about 1,150°C.|在鐵中加入碳，熔點會從 1,538°C 降到大約 1,150°C。|hardness;tensile strength
+Steel gets soft and weak long before it reaches its [melting point] in a fire.|發生火災時，鋼在達到熔點之前很久就會變軟變弱。|fatigue limit;density
 
 @boiling point|n.|沸點|2
 Water has a [boiling point] of 100°C at sea level.|在海平面，水的沸點是 100°C。|melting point;flash point
@@ -250,7 +274,7 @@ Brake fluid needs a high [boiling point] so it does not boil when the brakes get
 Under higher pressure, the [boiling point] of water goes up.|壓力越高，水的沸點越高。|purity;humidity
 The [boiling point] of this coolant is 120°C under pressure.|這種冷卻液加壓後的沸點是 120°C。|purity;humidity
 
-@density|n.|密度|2|plastic
+@density|n.|密度|2|plastic,mat
 Aluminum has a much lower [density] than steel.|鋁的密度比鋼低很多。|humidity;viscosity
 Oil floats on water because its [density] is lower.|油會浮在水面上，因為它的密度比較低。|viscosity;purity
 The [density] of water is about 1 gram per cubic centimeter.|水的密度大約是每立方公分 1 公克。|viscosity;humidity
@@ -260,14 +284,20 @@ Lead is used for counterweights because of its high [density].|鉛因為密度�
 PP floats because its [density] is only 0.9 grams per cubic centimeter.|PP 會浮起來，因為它的密度每立方公分只有 0.9 克。|purity;concentration
 Foamed plastic has gas bubbles inside, so its [density] is much lower.|發泡塑膠裡面有氣泡，所以密度低很多。|boiling point;frequency
 We use the [density] to turn the part volume into the part weight.|我們用密度把零件體積換算成零件重量。|humidity;odor
+Measure the [density] of the sintered part by weighing it in air and in water.|分別在空氣中和水中秤重，就能量測燒結零件的密度。|hardness;conductivity
+Tungsten has a [density] of 19.3, so a small piece is surprisingly heavy.|鎢的密度是 19.3，所以小小一塊就重得驚人。|melting point;hardness
+The part reached 98 percent of its full [density] after sintering.|這個零件燒結後達到理論密度的 98%。|corrosion;price
 
-@crystal|n.|晶體；結晶|2
+@crystal|n.|晶體；結晶|2|mat
 White salt [crystals] formed on the tank as the water dried.|水乾掉之後，槽子上形成了白色鹽結晶。|vapor;fumes
 Sugar dissolves faster as a powder than as large [crystals].|糖磨成粉會比大顆結晶溶得快。|vapor;fumes
 Quartz is a hard, clear [crystal] that is used in watches.|石英是一種堅硬透明的晶體，可以用在手錶裡。|vapor;solvent
 If the solution gets too cold, [crystals] may form at the bottom.|溶液溫度太低的話，底部可能會析出結晶。|vapor;fumes
 Under a microscope, you can see that snow is made of tiny ice [crystals].|在顯微鏡下可以看到，雪是由微小的冰晶組成的。|vapor;fumes
 The [crystal] structure of steel changes during heat treatment.|鋼的晶體結構在熱處理時會改變。|vapor;fumes
+Each grain in a metal is a small [crystal] with its own direction.|金屬中的每個晶粒都是一個有自己方向的小晶體。|bubble;solvent
+Pull the silicon [crystal] slowly, or defects will form in it.|矽晶體要慢慢拉，否則裡面會形成缺陷。|slag;solvent
+In a perfect [crystal], every atom sits in its right place.|在完美的晶體中，每個原子都在正確的位置上。|liquid;slurry
 
 @transparent|adj.|透明的|2|plastic
 The cover is made of [transparent] plastic so you can see the oil level.|蓋子是用透明塑膠做的，這樣才看得到油位。|brittle;porous
@@ -296,7 +326,7 @@ My hands were [sticky] after I cleaned the glue nozzle.|清完膠嘴之後，我
 Use alcohol to remove the [sticky] residue left by the label.|用酒精把標籤留下的殘膠清掉。|brittle;porous
 The floor near the glue machine is always [sticky].|上膠機附近的地板總是黏黏的。|brittle;transparent
 
-@brittle|adj.|脆的；易碎的|2|plastic
+@brittle|adj.|脆的；易碎的|2|plastic,mat
 Cast iron is hard but [brittle], so it can crack if you drop it.|鑄鐵硬但是脆，摔到可能會裂。|sticky;viscous
 Rubber becomes [brittle] after years in the sun.|橡膠在太陽下曬了幾年會變脆。|viscous;transparent
 This plastic is [brittle] at low temperatures and breaks easily.|這種塑膠在低溫下很脆，很容易斷。|sticky;viscous
@@ -306,14 +336,20 @@ The old hose was so [brittle] that it cracked when we bent it.|那條舊軟管�
 The nylon clips were too dry and [brittle], so they snapped during assembly.|尼龍卡扣太乾、太脆，所以組裝時就斷了。|elastic;sticky
 PS is stiff but [brittle], so a cup made of it cracks when you squeeze it.|PS 又硬又脆，所以用它做的杯子一捏就裂。|flexible;soluble
 Resin that stays too long in the hot barrel gives [brittle] parts that break easily.|在熱料管裡停留太久的塑膠，做出來的零件很脆、容易斷。|tough;transparent
+Quenched steel is [brittle] like glass until it is tempered.|淬火後的鋼在回火之前像玻璃一樣脆。|ductile;malleable
+A [brittle] fracture surface looks shiny and flat, and there is no necking.|脆性斷口看起來光亮平坦，而且沒有頸縮。|ductile;elastic
+The bolts became [brittle] because hydrogen got into them during plating.|螺栓變脆，因為電鍍時氫跑進去了。|malleable;transparent
 
-@porous|adj.|多孔的|3
+@porous|adj.|多孔的|3|mat
 Cast iron is slightly [porous], so oil can soak into it.|鑄鐵有一點多孔，油會滲進去。|transparent;sticky
 The bad weld was [porous] and full of small holes.|那道焊道品質不好，到處都是小氣孔。|transparent;sticky
 A [porous] surface must be sealed before painting.|多孔的表面要先封孔才能上漆。|transparent;viscous
 Wood is [porous] and absorbs water easily, so seal it before painting.|木頭是多孔的，很容易吸水，所以上漆前要先封孔。|transparent;brittle
 The sintered bearing is [porous] and holds oil inside.|燒結軸承是多孔的，可以把油含在裡面。|transparent;viscous
 [Porous] castings can leak when they are used for hydraulic parts.|有砂孔的鑄件用在液壓零件上可能會漏油。|transparent;viscous
+A filter made of [porous] ceramic lets water through but stops the dirt.|多孔陶瓷製成的濾芯能讓水通過，但會擋住髒污。|dense;waterproof
+If the sintering temperature is too low, the part stays [porous] and weak.|如果燒結溫度太低，零件會保持多孔而且強度低。|dense;polished
+Oil soaks into the [porous] bronze bushing and feeds the shaft for years.|油滲入多孔的青銅襯套，可以持續潤滑軸好幾年。|solid;waterproof
 
 @humidity|n.|濕度|2
 High [humidity] makes the paint dry more slowly.|濕度高會讓油漆乾得比較慢。|density;purity
@@ -524,13 +560,16 @@ The battery terminals were [corroded] and covered with green powder.|電池端�
 Acid vapor from the plating tank can [corrode] the electrical contacts.|電鍍槽冒出的酸氣會腐蝕電氣接點。|dilute;condense
 The pipe [corroded] from the inside and started to leak.|管子從內部腐蝕，開始漏水了。|evaporate;dilute
 
-@oxidation|n.|氧化|2
+@oxidation|n.|氧化|2|mat
 [Oxidation] makes copper turn dark when it is left in the air.|銅放在空氣中，會因為氧化而變暗。|purity;density
 High temperatures speed up the [oxidation] of oil.|高溫會加速油的氧化。|purity;density
 Rust is a type of [oxidation] that happens to iron and steel.|生鏽是發生在鐵和鋼上的一種氧化。|purity;humidity
 This oil contains additives that slow down [oxidation].|這種油含有減緩氧化的添加劑。|purity;viscosity
 The dark color around the weld is caused by [oxidation].|焊道周圍的深色是氧化造成的。|purity;density
 Nitrogen gas is used to prevent [oxidation] during soldering.|焊接時用氮氣來防止氧化。|purity;humidity
+Vacuum heat treatment prevents [oxidation], so the parts come out bright.|真空熱處理能防止氧化，所以零件出爐時表面光亮。|hardening;diffusion
+Above 500°C in air, [oxidation] forms a thick scale on the steel.|在空氣中超過 500°C 時，氧化會在鋼表面形成厚厚的氧化皮。|passivation;reinforcement
+Chromium slows the [oxidation] of steel at high temperature.|鉻能減緩鋼在高溫下的氧化。|toughness;ductility
 
 @oxidize|v.|氧化|3
 Iron [oxidizes] when it is exposed to moist air.|鐵暴露在潮濕的空氣中會氧化。|evaporate;dilute
@@ -540,13 +579,16 @@ The surface had [oxidized], so the solder would not stick.|表面已經氧化，
 Freshly cut aluminum [oxidizes] almost at once when it touches the air.|剛切開的鋁一接觸空氣，幾乎馬上就會氧化。|dilute;condense
 Keep the contacts clean and dry so they do not [oxidize].|接點要保持清潔乾燥，才不會氧化。|dilute;condense
 
-@oxide|n.|氧化物；氧化層|3
+@oxide|n.|氧化物；氧化層|3|mat
 Aluminum forms a thin [oxide] layer that protects it from corrosion.|鋁會形成一層薄薄的氧化層，保護它不被腐蝕。|additive;solvent
 Remove the [oxide] film with a brush before you weld the aluminum.|焊接鋁之前，先用刷子去除氧化膜。|solvent;additive
 Rust is iron [oxide], which forms when iron reacts with oxygen.|鏽就是氧化鐵，是鐵和氧起反應形成的。|solvent;additive
 Zinc [oxide] is a white powder used in rubber.|氧化鋅是一種用在橡膠裡的白色粉末。|solvent;electrolyte
 The [oxide] on the contacts causes a poor connection.|接點上的氧化物會造成接觸不良。|solvent;catalyst
 Heat leaves a colored [oxide] layer on stainless steel.|加熱會在不鏽鋼表面留下一層有顏色的氧化層。|solvent;catalyst
+Alumina is an [oxide] of aluminum, and it is very hard.|氧化鋁是鋁的氧化物，非常硬。|alloy;polymer
+The black [oxide] on hot-rolled steel is called mill scale.|熱軋鋼上的黑色氧化物稱為軋鋼鏽皮。|resin;solvent
+A thin [oxide] film on silicon works as an insulator in the chip.|矽上面薄薄的氧化膜，在晶片中當作絕緣體。|copper;slag
 
 @rust inhibitor|n.|防鏽劑|3
 Spray [rust inhibitor] on the machined surfaces before shipping.|出貨前在加工面噴上防鏽劑。|sediment;electrolyte
@@ -556,13 +598,16 @@ This [rust inhibitor] protects steel for up to six months indoors.|這種防鏽�
 Wipe off the [rust inhibitor] before you paint the part.|上漆之前先把防鏽劑擦掉。|catalyst;ion
 Without a [rust inhibitor], the steel parts rusted during the sea shipment.|沒有用防鏽劑，鋼件在海運途中生鏽了。|catalyst;ion
 
-@coating|n.|塗層；鍍層；被覆|1
+@coating|n.|塗層；鍍層；被覆|1|mat
 The [coating] protects the steel from rust and scratches.|塗層保護鋼材不生鏽，也不容易刮傷。|solvent;sediment
 A thin [coating] of oil keeps the parts from rusting.|薄薄一層油就能讓工件不生鏽。|solvent;crystal
 Measure the [coating] thickness at five points with a gauge.|用膜厚計在五個點量測塗層厚度。|solvent;catalyst
 The [coating] is peeling off near the edges.|靠近邊緣的塗層正在剝落。|catalyst;vapor
 This non-stick [coating] is made of PTFE, so the glue cannot stick.|這種不沾塗層是 PTFE 做的，所以膠黏不上去。|solvent;catalyst
 The rod has a hard chrome [coating] to resist wear.|活塞桿有一層硬鉻鍍層來抗磨耗。|solvent;catalyst
+The [coating] on the insert is titanium nitride, only 3 microns thick.|刀片上的鍍膜是氮化鈦，只有 3 微米厚。|alloy;grain
+Heat the sample and cool it quickly to see if the [coating] cracks.|把試片加熱再快速冷卻，看鍍膜會不會裂開。|solvent;furnace
+A ceramic [coating] keeps the metal below it 150 degrees cooler.|陶瓷塗層能讓底下的金屬溫度低 150 度。|crucible;ore
 
 @primer|n.|底漆|2|mfg
 Apply a [primer] to the bare steel before the top coat.|上面漆之前，先在裸鋼上塗底漆。|catalyst;sediment
@@ -580,29 +625,38 @@ Parts must be very clean before [electroplating], or the plating will peel.|電�
 The [electroplating] plant needs a permit to discharge wastewater.|電鍍廠排放廢水需要許可證。|sediment;catalyst
 Hydrogen from [electroplating] can make high-strength bolts brittle.|電鍍時產生的氫會讓高強度螺栓變脆（氫脆）。|combustion;catalyst
 
-@galvanized|adj.|鍍鋅的|2|mfg
+@galvanized|adj.|鍍鋅的|2|mfg,mat
 [Galvanized] steel is coated with zinc to prevent rust.|鍍鋅鋼表面有一層鋅可以防鏽。|porous;brittle
 The outdoor frame is made of [galvanized] pipe.|戶外框架是用鍍鋅管做的。|porous;brittle
 Welding [galvanized] parts gives off toxic zinc fumes.|焊接鍍鋅件會產生有毒的鋅煙。|porous;transparent
 Use [galvanized] bolts for parts that are exposed to the rain.|淋得到雨的零件要用鍍鋅螺栓。|porous;brittle
 The [galvanized] surface turns dull gray after a few years.|鍍鋅表面幾年後會變成暗灰色。|transparent;porous
 Hot-dip [galvanized] parts have a thick, rough zinc layer.|熱浸鍍鋅件的鋅層又厚又粗糙。|porous;transparent
+On [galvanized] steel, the zinc is attacked first, so the steel stays safe.|鍍鋅鋼上的鋅會先被侵蝕，所以鋼能保持完好。|sinter;polished
+Do not use [galvanized] bolts above 200°C, because the zinc layer may peel.|鍍鋅螺栓不要在 200°C 以上使用，因為鋅層可能會剝落。|seamless;ceramic
+A scratch on a [galvanized] sheet does not rust quickly, thanks to the zinc around it.|鍍鋅鋼板上的刮痕不會很快生鏽，多虧周圍的鋅。|polished;cold-rolled
 
-@anodizing|n.|陽極處理|3|mfg
+@anodizing|n.|陽極處理|3|mfg,mat
 [Anodizing] makes the aluminum surface harder and more resistant to corrosion.|陽極處理讓鋁的表面更硬，也更耐腐蝕。|pickling;combustion
 Black [anodizing] is common on aluminum parts for machines and cameras.|黑色陽極處理在機器和相機的鋁件上很常見。|pickling;combustion
 [Anodizing] works on aluminum and a few other metals, but not on steel.|陽極處理適用於鋁和少數幾種金屬，但不能用在鋼上。|electroplating;pickling
 The [anodizing] layer adds about 10 microns to each surface.|陽極處理層會讓每個表面增加大約 10 微米。|combustion;purity
 Remove the [anodizing] where the ground wire is connected.|接地線連接的地方要把陽極處理層去掉。|combustion;sediment
 The aluminum piston has hard [anodizing] for better wear resistance.|鋁活塞做了硬陽處理來提升耐磨性。|combustion;humidity
+[Anodizing] grows a hard layer of alumina out of the aluminum itself.|陽極處理是從鋁本身長出一層堅硬的氧化鋁。|galvanize;nitriding
+Aluminum with a lot of silicon looks gray after [anodizing].|含矽量高的鋁在陽極處理後看起來是灰色的。|carburize;tempering
+The pores left by [anodizing] can be filled with dye to color the aluminum.|陽極處理留下的孔洞可以填入染料，為鋁上色。|quench;nitriding
 
-@passivation|n.|鈍化處理|3|mfg
+@passivation|n.|鈍化處理|3|mfg,mat
 [Passivation] improves the corrosion resistance of stainless steel.|鈍化處理能提升不鏽鋼的耐蝕性。|combustion;residue
 After machining, the stainless parts are sent out for [passivation].|不鏽鋼件加工完後會送出去做鈍化處理。|combustion;sediment
 [Passivation] removes free iron from the surface of stainless steel parts.|鈍化處理會去除不鏽鋼件表面的游離鐵。|combustion;oxidation
 The drawing calls for [passivation] according to ASTM A967.|圖面要求依照 ASTM A967 做鈍化處理。|combustion;sediment
 [Passivation] does not change the size or color of the part.|鈍化處理不會改變工件的尺寸或顏色。|combustion;oxidation
 Without [passivation], small rust spots appeared on the stainless cover.|沒有做鈍化處理，不鏽鋼外蓋上出現了小鏽點。|combustion;catalyst
+[Passivation] in nitric acid thickens the chromium oxide film on stainless steel.|在硝酸中做鈍化處理，能增厚不鏽鋼上的氧化鉻膜。|carburize;sinter
+Iron dust from grinding must be removed by [passivation], or it will rust.|研磨留下的鐵粉必須用鈍化處理去除，否則會生鏽。|work hardening;tempering
+Do the [passivation] after welding, because the heat has damaged the oxide film.|鈍化處理要在焊接後做，因為熱已經破壞了氧化膜。|smelt;extrusion
 
 @pickling|n.|酸洗|3|mfg
 [Pickling] uses acid to remove scale and rust from steel.|酸洗是用酸去除鋼材上的氧化皮和鏽。|combustion;sediment
@@ -612,13 +666,16 @@ The [pickling] tank contains hydrochloric acid, so wear a face shield.|酸洗槽
 [Pickling] gives the steel a clean surface before galvanizing.|酸洗讓鋼材在鍍鋅前有乾淨的表面。|combustion;density
 Too much [pickling] can make the steel brittle.|酸洗過度可能會讓鋼變脆。|sediment;humidity
 
-@adhesion|n.|附著力|3
+@adhesion|n.|附著力|3|mat
 Poor [adhesion] caused the paint to peel off after a month.|附著力不佳，油漆一個月後就剝落了。|density;purity
 Sand the surface lightly to improve [adhesion] before you paint.|上漆前把表面輕輕打磨，提高附著力。|density;purity
 Oil on the surface reduces the [adhesion] of the glue.|表面有油會降低膠的附著力。|ppm;density
 We do a tape test to check the [adhesion] of the coating.|我們用膠帶測試檢查塗層的附著力。|density;humidity
 This primer gives good [adhesion] on galvanized steel.|這種底漆在鍍鋅鋼上的附著力很好。|density;humidity
 Plastic parts often need a special primer for good [adhesion].|塑膠件常常需要專用底漆才能有良好的附著力。|density;humidity
+A thin chromium layer improves the [adhesion] of the gold film to the glass.|薄薄一層鉻能改善金薄膜對玻璃的附著力。|melting point;purity
+The hard coating flaked off because its [adhesion] to the steel was weak.|硬質鍍膜剝落了，因為它對鋼的附著力差。|hardness;density
+Press a diamond into the coating to test its [adhesion] to the tool.|用鑽石壓入鍍膜，測試它對刀具的附著力。|conductivity;purity
 
 @peel#1|v.|剝落；撕下|2
 The paint started to [peel] after one winter.|才過了一個冬天，油漆就開始剝落了。|stir;rinse
@@ -730,7 +787,7 @@ The vapor can cause [irritation] of the nose and throat.|這種蒸氣會刺激�
 Wash your eyes with water, and if the [irritation] continues, see a doctor.|先用清水沖洗眼睛，如果不適持續，就去看醫生。|oxidation;adhesion
 Section 2 of the SDS warns of possible [irritation] to the eyes and skin.|安全資料表第 2 節提醒，可能對眼睛和皮膚造成刺激。|oxidation;adhesion
 
-@polymer|n.|聚合物；高分子材料|3|plastic
+@polymer|n.|聚合物；高分子材料|3|plastic,mat
 Every kind of plastic is a type of [polymer].|每一種塑膠都是聚合物。|ceramic;oxide
 [Polymers] such as nylon and PE are made of very long molecules.|尼龍和 PE 等聚合物都是由很長的分子構成的。|ceramic;oxide
 Rubber from trees is a natural [polymer], while nylon is man-made.|樹上採的橡膠是天然聚合物，而尼龍是人造的。|ceramic;oxide
@@ -740,8 +797,11 @@ The new [polymer] bearing does not need grease.|新的高分子軸承不需要�
 Each [polymer] is a long chain made of thousands of small molecules joined together.|每種聚合物都是由好幾千個小分子連成的長鏈。|pigment;solvent
 Heat and moisture can break the long chains of a [polymer] and make the part weak.|熱和水分會打斷聚合物的長鏈，使零件變弱。|metal;oxide
 Glass fiber is mixed into the [polymer] before it is made into pellets.|玻璃纖維先混進聚合物裡，再做成塑膠粒。|gasket;furnace
+A [polymer] is lighter and cheaper than metal, but it softens at low temperature.|聚合物比金屬輕又便宜，但在不高的溫度就會變軟。|ceramic;stainless steel
+Epoxy is a [polymer] that is often used as the matrix in composites.|環氧樹脂是一種常用作複合材料基材的聚合物。|metal;crystal
+The long chains in a [polymer] slide past each other when you pull it.|拉伸聚合物時，裡面的長鏈會互相滑動。|ceramic;metal
 
-@rubber|n.|橡膠|1|plastic
+@rubber|n.|橡膠|1|plastic,mat
 After ten years, the [rubber] seal became hard and cracked.|過了十年，橡膠油封變硬裂開了。|wax;fiber
 Always wear [rubber] gloves when you handle acid or alkaline cleaners.|處理酸或鹼性清潔劑時，一定要戴橡膠手套。|wax;ceramic
 [Rubber] mounts reduce the vibration from the pump.|橡膠避震墊可以減少泵浦的振動。|ceramic;wax
@@ -751,6 +811,9 @@ Sunlight makes [rubber] dry and cracked over time.|陽光會讓橡膠久了變�
 The phone case has a soft [rubber] edge molded over a hard plastic frame.|這個手機殼在硬塑膠框外，包覆了一圈柔軟的橡膠邊。|steel;glass
 Unlike plastic, [rubber] springs back to its shape after you stretch it to twice its length.|橡膠和塑膠不同，拉到兩倍長之後還會彈回原狀。|cement;copper
 Small pieces of [rubber] are mixed into brittle plastic so that it can take a hit.|把小顆粒的橡膠混進脆的塑膠裡，讓它能承受撞擊。|glass;ceramic
+[Rubber] can stretch to several times its length and still return.|橡膠可以拉長到原來的好幾倍，仍能恢復。|glass;concrete
+Below its glass transition temperature, [rubber] becomes as hard and brittle as glass.|低於玻璃轉移溫度時，橡膠會變得像玻璃一樣又硬又脆。|copper;water
+Carbon black is added to [rubber] to make tires stronger and more wear resistant.|橡膠中加入碳黑，使輪胎更強、更耐磨。|steel;concrete
 
 @silicone|n.|矽膠；矽利康；矽油|2|plastic
 [Silicone] stays flexible from minus 50 to plus 200 degrees.|矽膠在零下 50 度到 200 度之間都能保持柔軟。|ceramic;carbon
@@ -782,13 +845,16 @@ Do not use liquid [sealant] on O-ring fittings, because the O-ring already stops
 A bit of dry [sealant] broke off and blocked the small hole in the valve.|一小塊乾掉的密封膠剝落，堵住閥裡的小孔。|vapor;oxygen
 Wait for the [sealant] on the pipe threads to dry before you turn on the air.|等管螺紋上的密封膠乾了，再打開空氣。|hydrogen;beaker
 
-@epoxy|n.|環氧樹脂|3
+@epoxy|n.|環氧樹脂|3|mat
 Mix the two parts of the [epoxy] well before use.|使用前要把環氧樹脂的兩劑充分混合。|wax;fiber
 [Epoxy] glue is very strong after it cures.|環氧樹脂膠固化後非常牢固。|wax;fiber
 The workshop floor is covered with an [epoxy] coating.|工廠地板塗了一層環氧樹脂地坪。|fiber;sulfur
 We fixed the crack in the plastic tank with [epoxy].|我們用環氧樹脂修補了塑膠桶的裂縫。|fiber;sulfur
 [Epoxy] paint resists chemicals better than normal paint.|環氧樹脂漆比一般油漆更耐化學品。|fiber;sulfur
 The circuit board is made of glass fiber and [epoxy].|電路板是用玻璃纖維和環氧樹脂做的。|wax;sulfur
+The carbon cloth is soaked in [epoxy] and cured at 120°C.|碳纖布浸泡環氧樹脂後，在 120°C 固化。|coolant;zinc
+[Epoxy] shrinks very little when it cures, so it is good for precise molds.|環氧樹脂固化時收縮很小，所以適合做精密模具。|graphite;steam
+Above 150°C, this [epoxy] softens, and the bonded joint gets weak.|超過 150°C，這種環氧樹脂會變軟，膠合處強度就會下降。|ceramic;tungsten
 
 @lubricant|n.|潤滑劑|2|mech
 Apply [lubricant] to the slide every week to keep it moving smoothly.|每週在滑軌上塗潤滑劑，讓它保持滑動順暢。|detergent;sealant
@@ -814,21 +880,27 @@ Some rust inhibitors leave a thin [wax] film on the part.|有些防鏽劑會在�
 Remove the [wax] before painting, or the paint will not stick.|上漆前要把蠟去掉，否則油漆會附著不上。|fiber;sulfur
 Candle [wax] dripped onto the table and became hard.|蠟燭的蠟滴到桌上，變硬了。|fiber;sulfur
 
-@fiber|n.|纖維|2
+@fiber|n.|纖維|2|mat
 Carbon [fiber] is light but very strong, so it is used in bicycles.|碳纖維很輕但非常堅固，所以被用在自行車上。|wax;sulfur
 Glass [fibers] in the plastic make it stronger.|塑膠裡的玻璃纖維讓它更堅固。|wax;sulfur
 Wear a mask when you cut insulation, because the [fibers] are harmful.|切割保溫棉時要戴口罩，因為那些纖維對人體有害。|wax;sulfur
 Cotton is a natural [fiber], but polyester is made from oil.|棉是天然纖維，而聚酯纖維是用石油做的。|wax;sulfur
 The filter is made of fine [fibers] that trap dust.|濾材是用能攔住灰塵的細纖維做的。|wax;sulfur
 This rope is made of synthetic [fiber], not steel.|這條繩子是合成纖維做的，不是鋼索。|wax;sulfur
+The strength of the composite depends on the direction of each [fiber].|複合材料的強度取決於每根纖維的方向。|bubble;solvent
+Glass [fiber] is stiff and cheap, so it is often used to reinforce polymers.|玻璃纖維剛硬又便宜，所以常用來補強聚合物。|coolant;slag
+When the matrix cracks, the [fibers] still hold the two sides together.|基材裂開時，纖維仍會把兩側拉在一起。|slurry;grease
 
-@ceramic|n./adj.|陶瓷；陶瓷的|2
+@ceramic|n./adj.|陶瓷；陶瓷的|2|mat
 [Ceramic] parts can take very high temperatures without melting.|陶瓷零件能承受非常高的溫度而不熔化。|wax;rubber
 The insulator is made of [ceramic] because it does not conduct electricity.|絕緣子是陶瓷做的，因為陶瓷不導電。|carbon;nickel
 [Ceramic] is hard but brittle, so it breaks if you drop it.|陶瓷又硬又脆，摔到就會破。|rubber;wax
 [Ceramic] bearings work well at high speed and need little grease.|陶瓷軸承適合高速運轉，需要的潤滑脂也少。|wax;sulfur
 The cutting tool has a [ceramic] insert for hard steel.|這把刀具裝了陶瓷刀片，用來切削硬鋼。|wax;rubber
 Do not drop the [ceramic] sensor, because it may crack.|陶瓷感測器不要摔到，可能會裂。|rubber;wax
+A [ceramic] such as alumina is made by pressing and sintering a fine powder.|氧化鋁這類陶瓷，是把細粉壓製後燒結而成的。|metal;polymer
+[Ceramic] is very strong in compression but weak in tension.|陶瓷抗壓很強，但抗拉很弱。|rubber;foam
+Coat the turbine blade with a thin [ceramic] layer to protect it from heat.|在渦輪葉片上塗一層薄陶瓷，保護它不受高溫影響。|plastic;wax
 
 @carbon|n.|碳|2
 Steel is iron with a small amount of [carbon].|鋼是含少量碳的鐵。|chlorine;wax
@@ -846,7 +918,7 @@ The air we breathe contains about 21 percent [oxygen].|我們呼吸的空氣含�
 Welders use [oxygen] and acetylene to cut steel.|焊工用氧氣和乙炔來切割鋼材。|nitrogen;chlorine
 Fish die when there is not enough [oxygen] in the water.|水中的氧氣不夠，魚就會死。|nitrogen;sulfur
 
-@nitrogen|n.|氮；氮氣|2|hyd
+@nitrogen|n.|氮；氮氣|2|hyd,mat
 The accumulator is charged with [nitrogen], never with oxygen.|蓄壓器充填的是氮氣，絕對不能充氧氣。|chlorine;sulfur
 About 78 percent of the air is [nitrogen].|空氣中大約 78% 是氮氣。|oxygen;hydrogen
 [Nitrogen] is used in food packaging to keep the food fresh.|食品包裝裡會充氮氣來保持新鮮。|chlorine;hydrogen
@@ -856,14 +928,20 @@ The laser cutter uses [nitrogen] to get a clean edge on stainless steel.|雷射�
 Check the [nitrogen] pressure in the accumulator every three months.|每三個月檢查一次蓄壓器裡的氮氣壓力。|sludge;rubber
 The accumulator lost its [nitrogen], so it can no longer absorb pressure shocks.|蓄壓器的氮氣漏光了，所以無法再吸收壓力衝擊。|sulfur;rubber
 Use only dry [nitrogen] to fill the bladder, because oxygen and oil can explode.|氣囊只能充填乾燥氮氣，因為氧氣遇到油可能會爆炸。|solvent;hydrogen
+In nitriding, [nitrogen] from ammonia gas goes into the steel surface.|氮化時，氨氣中的氮會進入鋼的表面。|helium;chromium
+[Nitrogen] in the furnace keeps air away from the hot parts, so they stay bright.|爐內的氮氣把空氣和高溫零件隔開，所以零件保持光亮。|oxygen;sulfur
+Cool the steel bar in liquid [nitrogen] and hit it to see if it is brittle.|把鋼棒放進液態氮冷卻，再敲打它，看是否變脆。|zinc;solder
 
-@hydrogen|n.|氫；氫氣|2
+@hydrogen|n.|氫；氫氣|2|mat
 [Hydrogen] is the lightest gas, even lighter than helium.|氫是最輕的氣體，比氦還輕。|nitrogen;chlorine
 Charging batteries can release [hydrogen], which is explosive.|電池充電時可能會釋放出氫氣，有爆炸危險。|nitrogen;sulfur
 Every water molecule is made of [hydrogen] and oxygen.|每個水分子都是由氫和氧組成的。|nitrogen;carbon
 [Hydrogen] from plating can make high-strength steel brittle.|電鍍產生的氫會讓高強度鋼變脆。|wax;fiber
 Some new buses in the city run on [hydrogen] fuel.|市區有些新型公車使用氫燃料。|nitrogen;sulfur
 A [hydrogen] leak is hard to notice because the gas has no smell.|氫氣外洩很難察覺，因為它沒有味道。|chlorine;sulfur
+[Hydrogen] atoms are so small that they move easily through steel.|氫原子非常小，很容易在鋼中移動。|lead;tungsten
+Damp welding rods bring [hydrogen] into the weld and cause cracks later.|受潮的焊條會把氫帶進焊道，之後造成裂縫。|gold;manganese
+Aluminum castings often have small holes made by [hydrogen] gas.|鋁鑄件常有氫氣造成的小孔。|helium;gold
 
 @carbon dioxide|n.|二氧化碳|2
 Plants take in [carbon dioxide] and give off oxygen.|植物吸收二氧化碳、釋放氧氣。|nitrogen;hydrogen
@@ -881,37 +959,49 @@ The water in the swimming pool smells of [chlorine].|游泳池的水有一股氯
 Bleach contains [chlorine], so do not mix it with acid.|漂白水含氯，所以不要跟酸混在一起。|nitrogen;carbon
 Do not use cleaners that contain [chlorine] on stainless steel parts.|不鏽鋼零件不要用含氯的清潔劑。|nitrogen;carbon
 
-@sulfur|n.|硫；硫磺|3
+@sulfur|n.|硫；硫磺|3|mat
 [Sulfur] in diesel fuel causes air pollution when it burns.|柴油中的硫燃燒時會造成空氣污染。|chromium;nickel
 Some people say that rotten eggs smell like [sulfur].|有人說臭雞蛋聞起來像硫磺。|chromium;nickel
 Natural rubber is heated with [sulfur] to make it stronger.|天然橡膠加硫加熱，會變得更強韌。|chromium;nickel
 Free-machining steel contains extra [sulfur] to make cutting easier.|易切削鋼含有較多的硫，讓切削更容易。|chlorine;wax
 [Sulfur] dioxide is produced when coal is burned.|燒煤時會產生二氧化硫。|chromium;nickel
 The yellow powder on the rocks near the hot spring is [sulfur].|溫泉附近岩石上的黃色粉末是硫磺。|chromium;nickel
+Too much [sulfur] makes steel crack when it is forged at high temperature.|含硫太多會使鋼在高溫鍛造時開裂。|nickel;manganese
+Manganese joins with [sulfur] to form soft inclusions in the steel.|錳和硫結合，在鋼中形成軟的夾雜物。|copper;gold
+Clean steel contains less than 0.005 percent [sulfur], which improves its toughness.|潔淨鋼的含硫量低於 0.005%，能提高韌性。|iron;nickel
 
-@zinc|n.|鋅|2
+@zinc|n.|鋅|2|mat
 Galvanized steel is coated with [zinc] to protect it from rust.|鍍鋅鋼表面有一層鋅，保護它不生鏽。|nickel;chromium
 Brass is an alloy that is made of copper and [zinc].|黃銅是一種由銅和鋅製成的合金。|nickel;chromium
 [Zinc] plating protects small screws from rust at low cost.|鍍鋅能以低成本保護小螺絲不生鏽。|sulfur;chlorine
 [Zinc] fumes from welding can make you feel sick.|焊接產生的鋅煙會讓人身體不適。|sulfur;wax
 The [zinc] layer corrodes first and protects the steel underneath.|鋅層會先被腐蝕，保護底下的鋼材。|wax;sulfur
 White rust is a sign that the [zinc] coating is corroding.|白鏽表示鋅層正在腐蝕。|nickel;chromium
+[Zinc] melts at about 420°C, so it is easy to cast into small parts.|鋅在約 420°C 熔化，所以很容易鑄成小零件。|iron;tungsten
+The more [zinc] there is in brass, the lighter its yellow color becomes.|黃銅裡的鋅越多，黃色就越淺。|sulfur;oxygen
+Dip the clean steel in molten [zinc] at 450°C to galvanize it.|把乾淨的鋼浸入 450°C 的熔融鋅中，進行鍍鋅。|nickel;rubber
 
-@chromium|n.|鉻|2
+@chromium|n.|鉻|2|mat
 Stainless steel contains at least 10.5 percent [chromium].|不鏽鋼至少含有 10.5% 的鉻。|zinc;sulfur
 Hard [chromium] plating helps the piston rod resist wear.|鍍硬鉻讓活塞桿更耐磨耗。|zinc;sulfur
 Hexavalent [chromium] is toxic and restricted under RoHS.|六價鉻有毒，受到 RoHS 限制。|zinc;sulfur
 The shiny finish on the faucet is [chromium] plating.|水龍頭上亮晶晶的表面是鍍鉻。|sulfur;carbon
 Adding [chromium] to steel gives it much better corrosion resistance.|在鋼中加入鉻，可以大幅提升耐蝕性。|sulfur;carbon
 Breathing in [chromium] dust during grinding can be harmful.|研磨時吸入含鉻的粉塵可能有害。|wax;fiber
+[Chromium] forms hard carbides that help tool steel resist wear.|鉻會形成堅硬的碳化物，幫助工具鋼耐磨。|oxygen;lead
+If the [chromium] near the weld is used up, the stainless steel can rust there.|如果焊道附近的鉻被消耗掉，那裡的不鏽鋼就可能生鏽。|sulfur;hydrogen
+SCM440 contains about 1 percent [chromium], which improves its hardenability.|SCM440 含有約 1% 的鉻，能提高硬化能。|gold;oxygen
 
-@nickel|n.|鎳|2
+@nickel|n.|鎳|2|mat
 [Nickel] plating gives a bright finish and good corrosion resistance.|鍍鎳表面光亮，耐蝕性也好。|sulfur;carbon
 304 stainless steel contains about 8 percent [nickel].|304 不鏽鋼含有大約 8% 的鎳。|sulfur;carbon
 Some people's skin reacts to the [nickel] in watches and buckles.|有些人的皮膚會對手錶和扣環裡的鎳過敏。|sulfur;carbon
 The price of [nickel] affects the cost of stainless steel.|鎳的價格會影響不鏽鋼的成本。|sulfur;carbon
 [Nickel] is a hard, silver-colored metal that resists corrosion.|鎳是一種堅硬、耐腐蝕的銀色金屬。|sulfur;carbon
 Batteries for electric cars use a lot of [nickel].|電動車的電池用了大量的鎳。|sulfur;wax
+[Nickel] keeps steel tough at low temperatures, so it is used for LNG tanks.|鎳能讓鋼在低溫下保持韌性，所以用於液化天然氣儲槽。|sulfur;lead
+The superalloy is more than 50 percent [nickel], so it stays strong at 900°C.|這種超合金含鎳超過 50%，所以在 900°C 仍有強度。|tin;zinc
+Without [nickel], this stainless steel is magnetic and less ductile.|如果不含鎳，這種不鏽鋼會帶磁性，延展性也較差。|oxygen;sulfur
 
 @degrease|v.|脫脂；去油|2|mfg
 [Degrease] the parts carefully before painting, or the paint will peel.|上漆前要仔細把工件脫脂，否則油漆會剝落。|dilute;stir

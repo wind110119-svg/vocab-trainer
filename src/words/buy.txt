@@ -170,7 +170,7 @@ Is this ISO certificate still [valid], or has it expired?|這張 ISO 證書還�
 The warranty is not [valid] if you open the pump.|如果打開泵浦，保固就失效。|urgent;competitive
 Prices in this catalog are [valid] only for orders placed this year.|這本型錄的價格只適用於今年下的訂單。|urgent;competitive
 
-@sample|n.|樣品|1|expo
+@sample|n.|樣品|1|expo,mat
 Can you send us a free [sample] before we order?|下單前可以寄免費樣品給我們嗎？|invoice;deposit
 The [sample] passed our test, so we will place an order.|樣品通過我們的測試，所以我們會下單。|catalog;budget
 We need ten [samples] to test before we approve the new supplier.|核准新供應商之前，我們需要十個樣品來測試。|invoice;clause
@@ -180,6 +180,9 @@ We will approve the [sample] after we measure all the dimensions.|我們量完�
 We put some finished [samples] on the table so visitors could pick them up.|我們在桌上放了一些成品樣品，讓參觀者可以拿起來看。|gesture;audience
 A visitor asked if he could take a [sample] back to his company.|一位參觀者問能不能帶一個樣品回公司。|pavilion;turnout
 The press made a new [sample] every minute during the live show.|現場展示時，壓床每分鐘就做出一個新樣品。|slogan;founder
+Cut a small [sample] from the broken shaft and check its hardness.|從斷軸上切一小塊試樣，檢查它的硬度。|certificate;furnace
+The foundry takes a [sample] of the molten steel before pouring.|鑄造廠在澆注前會取一個鋼液試樣。|crucible;ladder
+Polish the [sample] and look at its grains under the microscope.|把試樣拋光，在顯微鏡下觀察晶粒。|coolant;atmosphere
 
 @catalog|n.|型錄；目錄|2|expo
 Can you send me your latest product [catalog]?|可以寄給我你們最新的產品型錄嗎？|invoice;deposit
@@ -758,7 +761,7 @@ There is no [alternative]; we have to pay the higher price.|沒有別的選擇�
 Is there a cheaper [alternative] with the same performance?|有沒有性能相同但比較便宜的替代品？|concession;deadline
 The [alternative] motor has a longer shaft, so we must change the coupling.|替代的馬達軸比較長，所以我們得換聯軸器。|itemized;exclusive
 
-@substitute|n./v.|替代品；替換|2|food
+@substitute|n./v.|替代品；替換|2|food,mat
 Can we [substitute] this bearing with a cheaper one?|這個軸承可以換成比較便宜的嗎？|acknowledge;expedite
 Do not [substitute] any material without written approval.|沒有書面核准，不得替換任何材料。|acknowledge;bargain
 This seal is a good [substitute] for the original one.|這個油封是原廠件很好的替代品。|concession;signature
@@ -768,14 +771,20 @@ We had to find a [substitute] because the old part was discontinued.|舊零件�
 Can I [substitute] a salad for the fries in this set meal?|這份套餐的薯條可以換成沙拉嗎？|swallow;acknowledge
 Honey is a good [substitute] for sugar in this cake.|做這個蛋糕時，蜂蜜可以很好地代替糖。|appetite;concession
 If you have no butter, you can [substitute] oil, but the taste will be different.|如果沒有奶油，可以用油代替，但味道會不同。|digest;expedite
+We [substituted] SUS316 for SUS304, because the machine will work near the sea.|因為機器會在海邊使用，我們用 SUS316 替換 SUS304。|sinter;quench
+Magnesium can be a [substitute] for aluminum when weight is critical.|重量很關鍵時，鎂可以作為鋁的替代品。|impurity;solvent
+Test the [substitute] steel first, because its hardenability may be different.|先測試替代的鋼材，因為它的硬化能可能不同。|liquid;rusty
 
-@equivalent|adj./n.|同等的；同等品|2|adj
+@equivalent|adj./n.|同等的；同等品|2|adj,mat
 The drawing says to use an SKF 6205 bearing or [equivalent].|圖面上寫使用 SKF 6205 軸承或同等品。|exclusive;itemized
 Is this Chinese bearing [equivalent] to the Japanese one?|這款大陸軸承跟日本那款同等級嗎？|exclusive;itemized
 We can supply an [equivalent] part at a lower price.|我們可以用較低的價格提供同等品。|itemized;overpriced
 The two materials are [equivalent] in strength, but one is much cheaper.|這兩種材料強度相當，但其中一種便宜很多。|overpriced;itemized
 Please confirm that the new valve is fully [equivalent] before we change the drawing.|改圖之前，請確認新閥和原規格完全等同。|overpriced;itemized
 In Taiwan dollars, the price is [equivalent] to about NT$30,000.|換算成台幣，價格約合新台幣 3 萬元。|overpriced;itemized
+S45C in Japan is roughly [equivalent] to AISI 1045 in the United States.|日本的 S45C 大致等同於美國的 AISI 1045。|allergic;resistant
+Is there a local [equivalent] of this German tool steel?|這種德國工具鋼有沒有本地的同等品？|fracture;crucible
+The two grades are [equivalent], so either one meets the drawing.|這兩種牌號是同等的，所以任何一種都符合圖面要求。|brittle;molten
 
 @on-time delivery|n.|準時交貨（率）|2|ship
 Their [on-time delivery] rate was only 70% last year.|他們去年的準時交貨率只有 70%。|volume discount;cost breakdown
@@ -1238,13 +1247,16 @@ Our distributor sells the machines on [consignment] and pays us after each sale.
 Every month, we report how many [consignment] parts we used.|我們每個月回報用了多少寄售零件。|remittance;transaction
 The [consignment] agreement says the parts belong to the supplier until we use them.|寄售協議規定零件在使用前都屬於供應商。|remittance;transaction
 
-@raw material|n.|原料；原物料|2|mfg
+@raw material|n.|原料；原物料|2|mfg,mat
 [Raw material] prices went up by 15% this year.|今年原料價格上漲了 15%。|safety stock;lump sum
 We buy [raw materials] such as steel bars and plates.|我們採購鋼棒、鋼板等原料。|lump sum;credit note
 Delays in [raw material] supply have stopped our production.|原料供應延遲讓我們停產了。|lump sum;credit note
 The supplier asked for a deposit to buy the [raw materials].|供應商要求付訂金來購買原料。|lump sum;credit note
 [Raw material] makes up 60% of the cost of this part.|原料佔這個零件成本的 60%。|lump sum;credit note
 We test every batch of [raw material] before production.|生產前我們會測試每一批原料。|lump sum;credit note
+Test the hardness of the [raw material] before you start rough machining.|粗加工開始前，先測試原料的硬度。|tensile test;case depth
+Iron ore, coke, and limestone are the [raw materials] for making steel.|鐵礦石、焦炭和石灰石是煉鋼的原料。|mechanical properties;trace element
+Keep the [raw material] sorted by heat number, so the steels do not get mixed up.|原料要按爐號分類存放，鋼材才不會混在一起。|surface finish;boiling point
 
 @consumables|n.|耗材|3|service
 Filters, oil and grinding wheels are [consumables] that we buy every month.|濾芯、機油和砂輪是我們每個月都要買的耗材。|remittance;requisition

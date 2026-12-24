@@ -252,13 +252,16 @@ We moved simple assembly work to a country with lower [labor costs].|我們把�
 Overtime pushed our [labor cost] far above the budget.|加班讓人工成本遠遠超出預算。|bolt circle;title block
 To estimate [labor cost], multiply the hours by the hourly rate.|估算人工成本時，用工時乘以時薪。|bolt circle;leader line
 
-@batch|n.|批；批次|1
+@batch|n.|批；批次|1|mat
 We machine these shafts in a [batch] of 50 pieces.|這些軸我們一批做 50 支。|hinge;flange
 Every [batch] of steel comes with a material certificate.|每一批鋼材都附有材質證明。|hinge;flywheel
 The first [batch] of parts will be ready on Friday.|第一批零件週五會好。|flange;hinge
 Smaller [batches] mean more setups but less inventory.|批量越小，換線越多，但庫存越少。|hinge;flange
 The whole [batch] was rejected because of a heat treatment problem.|因為熱處理有問題，整批都被退了。|flange;flywheel
 Mark the [batch] number clearly on the side of every box.|每一箱的側面都要清楚標上批號。|hinge;flywheel
+Each [batch] of powder is tested for particle size before sintering.|每批粉末在燒結前都要測試粒徑。|grain;crucible
+This [batch] of steel has more carbon than the last one, so lower the quench temperature.|這批鋼的含碳量比上一批高，所以要降低淬火溫度。|specimen;gauge
+The furnace can treat a [batch] of 500 kg at a time.|這座爐子一次可以處理 500 公斤的一批料。|slurry;atom
 
 @mass production|n.|量產|2
 The new model will go into [mass production] in June.|新機型六月要進入量產。|bolt circle;title block
@@ -773,7 +776,7 @@ Wear a mask during [grinding] because of the fine dust.|研磨時會有細粉塵
 We send the long rods out for [grinding] because our machine is too short.|長桿要送外面研磨，因為我們的機器長度不夠。|kanban;kaizen
 Too much heat during [grinding] can cause small cracks.|研磨時溫度太高，可能會產生細微裂紋。|kaizen;throughput
 
-@polish|v./n.|拋光|2|plastic
+@polish|v./n.|拋光|2|plastic,mat
 [Polish] the piston rod until it shines like a mirror.|把活塞桿拋光到像鏡面一樣亮。|idle;automate
 The mold surface was [polished] by hand for two days.|模具表面花了兩天手工拋光。|idle;automate
 We [polish] the sealing surface to stop small leaks.|我們拋光密封面，防止微小的洩漏。|idle;automate
@@ -783,6 +786,9 @@ The customer wants a [polished] finish on all stainless parts.|客戶要求所�
 [Polish] the cavity in the direction of ejection, so the part slides out easily.|模穴要順著脫模方向拋光，零件才容易滑出。|weld;drill
 A lens mold must be [polished] until you can see your face in it.|鏡片模具必須拋光到能照出你的臉。|rivet;quench
 Deep tool marks in the mold must be removed before the final [polish].|模具上較深的刀痕，必須在最後拋光前去除。|forging;overtime
+[Polish] the specimen with diamond paste before you etch it.|腐蝕試片之前，先用鑽石膏拋光。|melt;forge
+Any scratches left after you [polish] the sample can look like cracks.|試片拋光後如果留有刮痕，看起來可能像裂縫。|quench;weigh
+We [polished] the test bar along its length, because cross scratches start fatigue cracks.|我們沿著長度方向拋光試棒，因為橫向刮痕會引發疲勞裂縫。|smelt;galvanize
 
 @EDM|n.|放電加工|3|plastic
 Sharp inside corners can only be made by [EDM].|尖銳的內角只能用放電加工做出來。|OEE;ERP
@@ -846,13 +852,16 @@ The holes were [punched] in the wrong place because the die moved.|模具位移�
 Sharpen the [punch] when the burr gets too large.|毛邊變得太大時，就要研磨沖頭。|coolant;pallet
 The turret machine can [punch] 30 different hole shapes.|這台轉塔沖床可以沖出 30 種不同形狀的孔。|idle;automate
 
-@bend|v./n.|折彎；彎曲|1
+@bend|v./n.|折彎；彎曲|1|mat
 [Bend] the sheet 90 degrees along the dotted line.|沿著虛線把板子折 90 度。|idle;standardize
 The bracket [bent] when the heavy motor was mounted on it.|裝上沉重的馬達後，支架就彎了。|idle;standardize
 There are four [bends] in this sheet metal part.|這個鈑金件有四道折彎。|pallet;foreman
 A small radius at the [bend] can cause cracks.|折彎處的半徑太小可能會造成裂紋。|kanban;pallet
 Thick plates are hard to [bend] by hand.|厚板很難用手折彎。|idle;standardize
 Check the angle of each [bend] with a protractor.|用量角器檢查每道折彎的角度。|feeder;overtime
+A ductile bar will [bend] a long way before it cracks.|有延展性的棒材會彎曲很多才裂開。|evaporate;corrode
+[Bend] the welded specimen 180 degrees to see if the weld opens up.|把焊接試片彎曲 180 度，看焊道會不會裂開。|melt;weigh
+Do not [bend] hardened steel to straighten it, because it will snap.|不要把淬硬的鋼用折彎的方式矯直，因為它會折斷。|weigh;lubricate
 
 @press brake|n.|折床|3
 The [press brake] can bend plates up to 3 meters long.|這台折床可以折彎長達 3 公尺的板子。|work order;due date
@@ -878,21 +887,27 @@ A sharp [shear] blade gives a straight edge.|鋒利的剪床刀片能剪出平�
 The pin is designed to [shear] off if the load is too high.|這根銷的設計是在負載過大時會被剪斷。|idle;automate
 The plate was [sheared] to size and then sent to bending.|板子先剪成所需尺寸，再送去折彎。|idle;automate
 
-@forging|n.|鍛造；鍛件|3
+@forging|n.|鍛造；鍛件|3|mat
 [Forging] makes the metal stronger than casting does.|鍛造讓金屬比鑄造更強韌。|kaizen;overtime
 The crankshaft is made from a steel [forging].|曲軸是用鋼鍛件做的。|kanban;feeder
 Hot [forging] is done at about 1,200 degrees Celsius.|熱鍛大約在攝氏 1,200 度進行。|kaizen;manpower
 [Forgings] need a larger machining allowance than bar stock.|鍛件需要比棒料更大的加工裕量。|kanban;feeder
 The [forging] supplier needs a new die for the bigger flange.|鍛造廠需要一套新模具來做較大的法蘭。|kanban;kaizen
 We changed the lever from a welded part to a [forging].|我們把拉桿從焊接件改成鍛件。|pallet;foreman
+[Forging] lines up the grain flow with the shape of the hook.|鍛造使晶粒流向順著吊鉤的形狀排列。|galvanize;quench
+Voids inside the ingot are closed by the high pressure of [forging].|鑄錠內部的空孔，會因鍛造的高壓而閉合。|anodizing;plating
+The [forging] was heated too long, and its coarse grains made it brittle.|這個鍛件加熱太久，粗大的晶粒使它變脆。|solvent;resin
 
-@casting|n.|鑄造；鑄件|2
+@casting|n.|鑄造；鑄件|2|mat
 The machine base is a large iron [casting].|機座是一個大型鑄鐵件。|feeder;foreman
 Sand [casting] is good for large parts in small quantities.|砂模鑄造適合少量的大型零件。|kaizen;overtime
 We found holes inside the [casting] after machining.|加工後我們發現鑄件內部有砂孔。|feeder;throughput
 [Castings] are cheaper than welded frames when the quantity is high.|數量多的時候，鑄件比焊接機架便宜。|kanban;feeder
 The [casting] supplier needs the pattern drawing first.|鑄造廠要先拿到木模圖。|kanban;kaizen
 Let the [castings] age outdoors to release stress before machining.|讓鑄件在戶外放置時效，在加工前釋放應力。|kanban;feeder
+Coarse grains in the center of the [casting] show that it cooled slowly.|鑄件中心的粗晶粒顯示它冷卻得很慢。|coating;foil
+The [casting] is less ductile than a forging, because it has small holes inside.|這個鑄件的延展性不如鍛件，因為內部有小孔。|bearing;thread
+Break a test bar from the same melt before you ship the [casting].|鑄件出貨之前，先用同一爐的試棒做破斷試驗。|mold;crucible
 
 @fabricate|v.|製作；加工組立|3
 We [fabricate] steel frames for our presses in-house.|我們自己製作壓床用的鋼構機架。|idle;automate
@@ -926,31 +941,40 @@ The cover was [riveted] instead of bolted to save cost.|為了省成本，蓋板
 Drill out the [rivet] if you need to remove the panel.|如果要拆下面板，就把鉚釘鑽掉。|feeder;foreman
 Aluminum [rivets] are light but not very strong.|鋁鉚釘很輕，但強度不太高。|kanban;feeder
 
-@adhesive|n.|黏著劑；膠|2|chem
+@adhesive|n.|黏著劑；膠|2|chem,mat
 Apply the [adhesive] to both surfaces and wait five minutes.|在兩個表面都塗上膠，等五分鐘。|kanban;rivet
 The rubber pad is attached with a strong [adhesive].|橡膠墊是用強力黏著劑黏上去的。|coolant;foreman
 This [adhesive] needs 24 hours to reach full strength.|這種膠需要 24 小時才能達到完全強度。|coolant;pallet
 Clean off the oil first, or the [adhesive] will not stick.|先把油清掉，否則膠會黏不住。|feeder;foreman
 We use a thread-locking [adhesive] on the screws that vibrate.|會振動的螺絲我們會塗螺絲固定膠。|coolant;overtime
 Too much [adhesive] squeezes out and looks messy.|膠塗太多會擠出來，看起來很髒亂。|kanban;foreman
+An epoxy [adhesive] joins the carbon tube to the aluminum end.|環氧樹脂黏著劑把碳纖管和鋁製端頭接合在一起。|crystal;coolant
+The [adhesive] failed at 90°C, because the polymer became soft.|這種黏著劑在 90°C 時失效，因為聚合物變軟了。|bearing;alloy
+Roughen the metal with sandpaper, so the [adhesive] can hold on to it.|用砂紙把金屬磨粗，黏著劑才能抓得住。|solvent;coolant
 
-@quench|v.|淬火|3
+@quench|v.|淬火|3|mat
 The gears are heated to 850°C and then [quenched] in oil.|齒輪加熱到 850°C 後，再放進油裡淬火。|rivet;fabricate
 If you [quench] the steel too fast, it may crack.|鋼材淬火太快可能會裂開。|rivet;fabricate
 Water is used to [quench] some carbon steels.|有些碳鋼用水來淬火。|rivet;fabricate
 The parts must be tempered soon after they are [quenched].|零件淬火後必須盡快回火。|rivet;fabricate
 Thin parts can distort when they are [quenched].|薄的零件在淬火時可能會變形。|rivet;fabricate
 We [quench] the shafts in a polymer liquid to reduce cracking.|我們用高分子淬火液淬火軸件，以減少裂紋。|rivet;fabricate
+[Quench] the steel from 850°C in oil to turn the austenite into martensite.|把鋼從 850°C 放入油中淬火，使沃斯田鐵變成麻田散鐵。|sinter;galvanize
+Agitate the oil when you [quench] the parts, or steam bubbles will slow the cooling.|淬火時要攪動油，否則蒸氣泡會使冷卻變慢。|preheat;polish
+If a thick part is [quenched] in water, the skin and core cool at very different speeds.|厚零件在水中淬火時，表層和心部的冷卻速度差很多。|solder;anneal
 
-@tempering|n.|回火|3
+@tempering|n.|回火|3|mat
 [Tempering] makes hardened steel less brittle and less likely to crack.|回火能降低淬硬鋼的脆性，讓它比較不會裂。|brazing;roughing
 The hardness of the gear dropped slightly after [tempering].|齒輪回火後硬度略為下降。|brazing;roughing
 [Tempering] should be done as soon as possible after quenching.|回火應該在淬火後盡快進行。|brazing;roughing
 The drawing calls for quenching and [tempering] to HRC 30–35.|圖面要求調質（淬火加回火）到 HRC 30–35。|brazing;roughing
 A higher [tempering] temperature gives a softer but tougher part.|回火溫度越高，零件越軟但越韌。|brazing;roughing
 Skipping the [tempering] step can cause the part to crack later.|省略回火步驟，零件之後可能會裂開。|brazing;roughing
+[Tempering] turns brittle martensite into a tougher structure.|回火把脆的麻田散鐵變成更有韌性的組織。|quench;electroplating
+After quenching, one hour of [tempering] at 180°C keeps the bearing steel hard but less brittle.|淬火後在 180°C 回火一小時，能讓軸承鋼保持硬度，但沒那麼脆。|machining;carburize
+The higher the [tempering] temperature, the lower the final hardness of the steel.|回火溫度越高，鋼的最終硬度就越低。|galvanize;solder
 
-@anneal|v.|退火|3|plastic
+@anneal|v.|退火|3|plastic,mat
 We [anneal] the welded frame to remove stress before machining.|加工前，我們把焊接機架退火來消除應力。|rivet;fabricate
 [Annealed] steel is soft and easy to machine.|退火後的鋼材很軟，容易加工。|rivet;fabricate
 Copper tubes are [annealed] so they can be bent easily.|銅管經過退火，所以很容易彎曲。|rivet;fabricate
@@ -960,6 +984,9 @@ The castings are [annealed] in a furnace for eight hours.|鑄件在爐裡退火�
 We [anneal] the clear parts at 80°C for two hours so they do not crack later.|我們把透明件以 80°C 退火兩小時，之後才不會裂。|paint;drill
 [Anneal] the thick nylon part slowly in hot oil to remove the stress inside.|把厚尼龍件放在熱油中慢慢退火，以消除內部應力。|stamp;rivet
 After the parts are [annealed] in the oven, their size changes slightly but stays stable.|零件在烤箱裡退火後，尺寸會稍微改變，但之後就保持穩定。|punch;shear
+[Anneal] the cold-rolled sheet to let new, soft grains form.|把冷軋板退火，讓新的軟晶粒形成。|quench;scratch
+We [annealed] the tool steel before machining, because it was too hard to cut.|工具鋼太硬不好切削，所以我們在加工前先退火。|quench;carburize
+The wire is [annealed] between draws, or it will become brittle and break.|線材在每次抽拉之間都要退火，否則會變脆斷掉。|quench;scratch
 
 @harden|v.|硬化；淬硬|2
 The guide rails are [hardened] to resist wear.|導軌經過硬化處理以耐磨耗。|rivet;fabricate
@@ -969,29 +996,38 @@ This steel cannot be [hardened] because its carbon content is too low.|這種鋼
 We must drill the holes before we [harden] the part.|我們必須在零件淬硬之前先鑽孔。|idle;automate
 [Hardened] parts can only be finished by grinding.|淬硬過的零件只能用研磨來精加工。|rivet;fabricate
 
-@carburize|v.|滲碳|3
+@carburize|v.|滲碳|3|mat
 The gears are [carburized] to make the surface hard and the core tough.|齒輪經過滲碳，讓表面硬、心部韌。|rivet;polish
 We [carburize] low-carbon steel parts to a depth of 1 mm.|我們把低碳鋼零件滲碳到 1 mm 深。|rivet;polish
 Cover the threads with paste so they are not [carburized].|用防滲碳膏把螺紋蓋住，避免被滲碳。|rivet;automate
 [Carburized] parts must be quenched after the process.|滲碳件在處理後必須淬火。|rivet;polish
 It takes many hours to [carburize] a deep hardened layer.|要滲碳出深的硬化層需要很多小時。|rivet;polish
 The supplier [carburizes] our shafts in a gas furnace.|供應商用氣體爐幫我們的軸滲碳。|rivet;polish
+We [carburize] SCM415 because its carbon content is too low to harden directly.|SCM415 的含碳量太低，無法直接淬硬，所以我們做滲碳。|anodize;polish
+When steel is [carburized], carbon from the gas diffuses into its surface.|鋼在滲碳時，氣體中的碳會擴散進入表面。|galvanize;machine
+Do not [carburize] the shaft too long, or a brittle network of carbides will form.|軸不要滲碳太久，否則會形成脆的網狀碳化物。|polish;galvanize
 
-@induction hardening|n.|高週波硬化|3
+@induction hardening|n.|高週波硬化|3|mat
 [Induction hardening] heats only the surface of the shaft.|高週波硬化只加熱軸的表面。|die casting;laser cutting
 The bearing seats are treated by [induction hardening].|軸承座經過高週波硬化處理。|die casting;laser cutting
 [Induction hardening] is fast and causes little distortion.|高週波硬化速度快，變形又小。|die casting;laser cutting
 The hardness depth after [induction hardening] is about 2 mm.|高週波硬化後的硬化深度大約 2 mm。|die casting;laser cutting
 We changed from carburizing to [induction hardening] to save cost.|我們從滲碳改成高週波硬化來節省成本。|die casting;laser cutting
 The coil for [induction hardening] must match the shape of the part.|高週波硬化用的線圈必須配合零件的形狀。|die casting;laser cutting
+A coil carries high-frequency current to heat the steel surface in [induction hardening].|高週波硬化時，線圈通過高頻電流來加熱鋼的表面。|solution treatment;electroplating
+[Induction hardening] needs steel with at least 0.35 percent carbon, such as S45C.|高週波硬化需要含碳量至少 0.35% 的鋼，例如 S45C。|passivation;anodizing
+The core stays soft in [induction hardening], because only the skin gets hot.|高週波硬化時心部保持柔軟，因為只有表層變熱。|sinter;smelt
 
-@nitriding|n.|氮化|3
+@nitriding|n.|氮化|3|mat
 [Nitriding] gives the part a hard surface without any quenching.|氮化不需淬火就能讓零件表面變硬。|brazing;roughing
 The mold was treated by [nitriding] to improve wear resistance.|模具經過氮化處理來提高耐磨性。|brazing;roughing
 [Nitriding] causes very little distortion because the temperature is low.|氮化因為溫度低，造成的變形很小。|brazing;roughing
 The [nitriding] layer is thin, so do not grind too much after it.|氮化層很薄，所以處理後不要研磨太多。|brazing;roughing
 Gas [nitriding] of these screws takes about 40 hours.|這些螺桿的氣體氮化大約需要 40 小時。|brazing;roughing
 The piston rods are hard chrome plated, but the screws are treated by [nitriding].|活塞桿是鍍硬鉻，螺桿則做氮化處理。|brazing;roughing
+In [nitriding], nitrogen enters the steel at about 520°C and forms a very hard skin.|氮化是讓氮在約 520°C 進入鋼中，形成非常硬的表層。|carburize;anodizing
+Steel with aluminum and chromium gets harder in [nitriding] than plain carbon steel.|含鋁和鉻的鋼，氮化後比一般碳鋼更硬。|tempering;anneal
+The white layer left by ammonia gas during [nitriding] is brittle, so polish it off.|用氨氣氮化時留下的白層很脆，所以要拋光去除。|anodizing;quench
 
 @surface treatment|n.|表面處理|2|chem
 Please specify the [surface treatment] on the drawing.|請在圖面上註明表面處理。|work order;due date
@@ -1001,13 +1037,16 @@ The parts rusted because the [surface treatment] was skipped.|因為漏做表面
 Which [surface treatment] is best for parts used near the sea?|哪種表面處理最適合在海邊使用的零件？|due date;work order
 We send the parts to an outside supplier for [surface treatment].|我們把零件送到外面的供應商做表面處理。|labor cost;overtime
 
-@plating|n.|電鍍|2|chem
+@plating|n.|電鍍|2|chem,mat
 Hard chrome [plating] protects the piston rod from wear and rust.|鍍硬鉻能保護活塞桿不磨耗、不生鏽。|kaizen;roughing
 The [plating] is peeling off near the threads.|螺紋附近的鍍層正在剝落。|kaizen;roughing
 Leave room for the [plating] thickness when you set the tolerance.|訂公差時要預留電鍍層的厚度。|kaizen;roughing
 Zinc [plating] is a cheap way to prevent rust on small parts.|鍍鋅是小零件防鏽的便宜方法。|kaizen;roughing
 Nickel [plating] gives the cover a bright, clean look.|鍍鎳讓蓋板看起來明亮乾淨。|kaizen;roughing
 The [plating] shop needs the parts to be free of oil.|電鍍廠要求零件不能有油。|kaizen;roughing
+Bake the hard bolts right after [plating] to drive out the hydrogen.|電鍍後要立刻烘烤高硬度螺栓，把氫趕出來。|forging;casting
+Silver [plating] on the copper bar keeps the contact resistance low.|銅排上的鍍銀能維持低接觸電阻。|quench;scrap
+A thin nickel layer under the gold [plating] stops the copper from diffusing.|金鍍層底下的薄鎳層，能阻止銅擴散。|forging;melt
 
 @galvanize|v.|鍍鋅（熱浸鍍鋅）|3
 The steel platform is [galvanized] to protect it from rain.|鋼平台經過鍍鋅，防止淋雨生鏽。|rivet;polish
@@ -1057,13 +1096,16 @@ Oil the parts after [black oxide] to improve rust resistance.|發黑處理後上
 [Black oxide] adds almost no thickness to the surface.|發黑處理幾乎不會增加表面厚度。|die casting;laser cutting
 The customer asked for [black oxide] instead of zinc plating.|客戶要求用發黑處理，而不要鍍鋅。|die casting;laser cutting
 
-@furnace|n.|爐（熱處理爐）|2
+@furnace|n.|爐（熱處理爐）|2|mat
 The parts stay in the [furnace] for four hours at 600°C.|零件在 600°C 的爐裡待四個小時。|pallet;workbench
 Our heat treatment [furnace] can hold parts up to two meters long.|我們的熱處理爐能放長達兩公尺的零件。|feeder;foreman
 Wear heat-resistant gloves when you open the [furnace].|打開爐子時要戴耐熱手套。|feeder;kanban
 The [furnace] temperature is recorded automatically every minute.|爐溫每分鐘自動記錄一次。|workbench;foreman
 A vacuum [furnace] prevents the surface from oxidizing.|真空爐可以防止表面氧化。|feeder;kanban
 The [furnace] takes three hours to heat up from room temperature.|爐子從室溫加熱上來要三個小時。|kanban;feeder
+Put the pressed powder in the [furnace] and sinter it at 1,600°C.|把壓好的粉末放進爐子，在 1,600°C 燒結。|microscope;crane
+Fill the [furnace] with argon so that the titanium does not react with air.|在爐內充入氬氣，讓鈦不會和空氣反應。|specimen;billet
+An electric arc [furnace] melts 100 tons of steel scrap in an hour.|一座電弧爐一小時能熔煉 100 噸廢鋼。|caliper;crane
 
 @assemble|v.|組裝|1
 It takes two days to [assemble] one press.|組裝一台壓床要兩天。|anodize;quench
@@ -1197,10 +1239,13 @@ The robot repeats the same [sequence] of moves every cycle.|機器人每個循�
 The assembly [sequence] matters: the seal must go in before the bearing.|組裝順序很重要：油封必須先裝，才能裝軸承。|bin;furnace
 The PLC controls the start-up [sequence] of the pumps.|PLC 控制各台泵浦的啟動順序。|furnace;bin
 
-@distortion|n.|變形（焊接、熱處理造成）|3
+@distortion|n.|變形（焊接、熱處理造成）|3|mat
 Welding heat often causes [distortion] in thin steel plates.|焊接的熱常讓薄鋼板變形。|throughput;manpower
 We machine the frame after welding to remove the [distortion].|我們在焊接後加工機架，消除變形。|throughput;manpower
 [Distortion] after heat treatment made the shaft bend by 0.3 mm.|熱處理後的變形讓軸彎了 0.3 mm。|throughput;manpower
 Clamp the parts firmly to reduce [distortion] during welding.|把零件確實夾緊，以減少焊接時的變形。|throughput;manpower
 Long, thin parts are likely to show [distortion] after quenching.|細長的零件淬火後很容易變形。|throughput;manpower
 A balanced welding sequence helps to control [distortion] in the frame.|平衡的焊接順序有助於控制機架的變形。|throughput;manpower
+Uneven cooling in the quench tank causes [distortion] of the ring.|在淬火槽中冷卻不均，會使圓環變形。|adhesion;purity
+Nitriding is done at low temperature, so there is little [distortion] of the shaft.|氮化在低溫下進行，所以軸的變形很小。|ductility;elasticity
+Martensite takes up more space than austenite, which adds to the [distortion].|麻田散鐵的體積比沃斯田鐵大，會使變形更嚴重。|conductivity;machinability

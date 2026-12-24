@@ -501,13 +501,16 @@ The CMM report shows the [true position] error of each hole.|三次元報告列�
 The bolt holes are out of [true position], so the cover will not fit.|螺栓孔的位置度超差，所以蓋子裝不上去。|hatching;quantity
 Use [true position] instead of plus-minus tolerances for hole patterns.|孔群要用位置度，而不是正負公差。|title block;hatching
 
-@surface finish|n.|表面粗糙度；表面加工品質|2
+@surface finish|n.|表面粗糙度；表面加工品質|2|mat
 The sealing face needs a fine [surface finish] of Ra 0.8.|密封面需要 Ra 0.8 的細緻表面粗糙度。|bolt circle;centerline
 A rough [surface finish] on the rod will wear out the seal.|活塞桿表面太粗糙，會把油封磨壞。|centerline;angle
 The [surface finish] symbol looks like a check mark.|表面粗糙度符號看起來像打勾。|bolt circle;centerline
 Grinding gives a better [surface finish] than milling.|研磨的表面品質比銑削好。|centerline;BOM
 Specify the [surface finish] only where it really matters.|只在真正重要的地方標註表面粗糙度。|bolt circle;centerline
 The customer rejected the parts because the [surface finish] was too rough.|客戶退貨，因為表面太粗糙。|title block;BOM
+A rough [surface finish] gives fatigue cracks an easy place to start.|粗糙的表面加工品質，讓疲勞裂縫容易產生。|chemical composition;melting point
+The hardness tester needs a good [surface finish], so grind the spot first.|硬度計需要良好的表面加工品質，所以要先研磨測試點。|raw material;melting point
+Cold-rolled sheet has a better [surface finish] than hot-rolled sheet.|冷軋板的表面品質比熱軋板好。|heat number;boiling point
 
 @roughness|n.|粗糙度|2|qc
 Surface [roughness] is usually given as an Ra value.|表面粗糙度通常以 Ra 值表示。|flatness;straightness
@@ -1194,13 +1197,16 @@ The doctor has to [sign off] before you can go home from the hospital.|醫生簽
 Both parents must [sign off] on the school trip.|爸媽兩人都必須簽字同意學校旅行。|break down;fall apart
 The bank [signed off] on our house loan yesterday.|銀行昨天核准了我們的房貸。|sell out;grow up
 
-@standard|n./adj.|標準；標準的|1|adj
+@standard|n./adj.|標準；標準的|1|adj,mat
 Use [standard] bolts whenever possible to reduce cost.|盡量使用標準螺栓，以降低成本。|custom;obsolete
 Our drawings follow the ISO [standard] for symbols and line types.|我們的圖面在符號和線型上遵循 ISO 標準。|custom;obsolete
 The [standard] lead time for this cylinder is four weeks.|這支油壓缸的標準交期是四週。|tangent;concentric
 This welding [standard] defines the symbols we use.|這份焊接標準定義了我們使用的符號。|custom;tangent
 A [standard] part can be bought from any supplier.|標準件可以向任何供應商購買。|custom;mating
 The new pump does not meet our quality [standard].|新泵浦沒有達到我們的品質標準。|custom;markup
+The tensile specimen must follow the size given in the [standard], JIS Z 2241.|拉伸試片的尺寸必須依照標準 JIS Z 2241 的規定。|furnace;fracture
+JIS, ASTM, and EN each have their own [standard] for carbon steel.|JIS、ASTM 和 EN 對碳鋼各有自己的標準。|specimen;crucible
+The [standard] allows no more than 0.03 percent sulfur in this steel.|標準規定這種鋼的含硫量不得超過 0.03%。|microscope;lattice
 
 @custom|adj.|客製的；訂製的|2|buy,confuse,adj
 The customer wants a [custom] cylinder with a 1,200 mm stroke.|客戶要一支行程 1,200 mm 的客製油壓缸。|obsolete;tangent
