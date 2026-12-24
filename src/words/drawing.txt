@@ -58,7 +58,7 @@ Hidden lines are not needed because the [section view] shows the internal holes.
 A half [section view] shows the inside and the outside at the same time.|半剖視圖可以同時呈現內部和外部。|centerline;undercut
 Without a [section view], the depth of the groove is hard to read.|沒有剖視圖的話，溝槽深度很難看懂。|title block;leader line
 
-@cross section|n.|截面；斷面|2|semi
+@cross section|n.|截面；斷面|2|semi,pack
 The beam has a rectangular [cross section] of 100 × 50 mm.|這根樑的截面是 100 × 50 mm 的矩形。|centerline;title block
 A larger [cross section] makes the bracket stiffer.|截面越大，支架就越硬。|centerline;arrow
 The [cross section] of the O-ring groove must match the seal size.|O 型環溝槽的截面必須配合油封尺寸。|arrow;drafter
@@ -68,6 +68,9 @@ Reducing the [cross section] at the notch increases the stress there.|缺口處�
 The [cross section] of the wafer shows all the layers, like a slice of cake.|晶圓的截面顯示出所有的層，就像一片切開的蛋糕。|queue time;light source
 We broke the wafer to look at the [cross section] of the trench.|我們把晶圓折斷，觀察溝槽的截面。|cycle time;yellow light
 A [cross section] under the electron microscope showed that the via was not full.|在電子顯微鏡下，截面顯示導通孔沒有填滿。|work order;carrier gas
+We polish a [cross section] of the package to see the inside of the solder ball.|我們研磨出封裝體的截面，以觀察錫球內部。|title block;leader line
+The [cross section] shows a crack between the copper pad and the solder.|截面顯示銅墊和銲錫之間有一條裂痕。|part number;file format
+To make a [cross section], cut the package, set it in resin, and grind it slowly.|要製作截面，先切開封裝體，用樹脂固定，再慢慢研磨。|bolt circle;general tolerance
 
 @front view|n.|前視圖；正視圖|1
 The [front view] should show the most important shape of the part.|前視圖應該呈現零件最主要的形狀。|hidden line;quantity
@@ -278,13 +281,16 @@ The [hatching] is too dense and looks almost black when printed.|剖面線太密
 Thin ribs are not given [hatching] even when they are cut.|薄肋即使被剖到也不畫剖面線。|arrow;deburr
 Change the [hatching] pattern to show that the part is rubber.|改變剖面線的圖樣，表示這個零件是橡膠。|centerline;arrow
 
-@outline|n.|外形；輪廓；大綱|2
+@outline|n.|外形；輪廓；大綱|2|pack
 The thick lines show the [outline] of the part.|粗實線表示零件的外形。|arrow;label
 Cut the plate along the [outline] marked on the drawing.|沿著圖面上標示的外形切割板材。|arrow;label
 The [outline] of the motor is shown with a thin phantom line.|馬達的外形用細的假想線畫出。|arrow;label
 I only need the [outline] dimensions to check if it fits in the cabinet.|我只需要外形尺寸，確認放不放得進機櫃。|arrow;label
 Please send me a short [outline] of the project before the meeting.|開會前請寄給我一份專案的簡要大綱。|arrow;hatching
 The laser cutter follows the [outline] in the DXF file.|雷射切割機照著 DXF 檔裡的外形切割。|arrow;hatching
+The package [outline] is 7 by 7 mm, including the leads.|封裝體的外形是 7 乘 7 mm，含引腳。|roughness;version
+Check the [outline] drawing before you order the test socket.|訂購測試座之前，先確認外形圖。|flatness;angle
+Both chips fit the same socket, because their packages have the same [outline].|兩顆晶片都能裝進同一個測試座，因為它們的封裝外形相同。|quantity;roughness
 
 @legend|n.|圖例|2
 The [legend] explains what each color on the diagram means.|圖例說明圖上每個顏色代表什麼。|outline;arrow
@@ -432,13 +438,16 @@ Using [maximum material condition] gives bonus tolerance as the hole gets bigger
 At [maximum material condition], the part has the most material and the least clearance.|在最大實體狀態下，零件的材料最多、間隙最小。|centerline;title block
 Functional gauges are designed for parts at [maximum material condition].|功能量規是針對處於最大實體狀態的零件設計的。|bolt circle;title block
 
-@flatness|n.|平面度|2|qc
+@flatness|n.|平面度|2|qc,pack
 The [flatness] of the sealing face must be within 0.02 mm.|密封面的平面度必須在 0.02 mm 以內。|roundness;cylindricity
 We lapped the valve plate to improve its [flatness].|我們研磨閥板來改善它的平面度。|roundness;concentricity
 Poor [flatness] of the mounting base caused the motor to vibrate.|安裝座的平面度不良，造成馬達振動。|roundness;concentricity
 [Flatness] does not need a datum, because it only controls one surface.|平面度不需要基準，因為它只管控單一表面。|perpendicularity;parallelism
 Check the [flatness] of the plate on a granite surface plate.|在花崗岩平台上檢查這塊板的平面度。|roundness;cylindricity
 Welding heat ruined the [flatness] of the cover.|焊接的熱讓蓋板的平面度變差了。|roundness;concentricity
+The [flatness] of the substrate affects how well all the bumps touch it.|基板的平面度，會影響所有凸塊能不能良好接觸。|concentricity;quantity
+Check the [flatness] of the vacuum table, or the thin wafer will crack on it.|請檢查真空載台的平面度，否則薄晶圓會在上面破裂。|hatching;quantity
+The package lost its [flatness] after molding and curved upward at the edges.|封裝體壓模後失去平面度，邊緣往上翹。|cylindricity;revision
 
 @straightness|n.|真直度|3
 The [straightness] of the long shaft is checked between centers.|長軸的真直度是架在兩頂心之間檢查的。|flatness;perpendicularity
@@ -595,13 +604,16 @@ A wrong [center distance] will make the gears mesh too tightly.|中心距錯了�
 The motor base has slots to adjust the [center distance].|馬達座有長槽孔可以調整中心距。|inner diameter;roughness
 Check the [center distance] between the two mounting holes.|檢查兩個安裝孔之間的中心距。|inner diameter;roughness
 
-@offset#1|n./v.|偏移；偏移量；偏置|2
+@offset#1|n./v.|偏移；偏移量；偏置|2|pack
 The hole is [offset] 5 mm from the centerline.|這個孔偏離中心線 5 mm。|taper;knurl
 Use the [offset] command to draw a line parallel to the edge.|用偏移指令畫出一條跟邊平行的線。|deburr;knurl
 There is a 2 mm [offset] between the motor shaft and the pump shaft.|馬達軸和泵浦軸之間有 2 mm 的偏移。|taper;knurl
 [Offset] the work plane 20 mm from the top face.|把工作平面從頂面偏移 20 mm。|knurl;deburr
 The tool [offset] must be set before machining.|加工前必須先設定刀具補正（偏移量）。|taper;knurl
 The bracket has an [offset] so the cylinder clears the frame.|支架做了偏置，讓油壓缸避開機架。|knurl;taper
+Each chip in the stack has an [offset] of 0.3 mm, so its pads can be reached.|堆疊中的每顆晶片都偏移 0.3 mm，這樣才能接到銲墊。|roughness;annotation
+The camera found an [offset] of 20 microns between the chip and its target position.|相機發現晶片和目標位置之間有 20 微米的偏移。|legend;taper
+Enter the [offset] into the bonder, and it will shift every wire to the left.|把偏移量輸入打線機，它就會把每條線往左移。|revision;hatching
 
 @bolt circle|n.|螺栓孔節圓（PCD）|3
 The six holes are evenly spaced on a 100 mm [bolt circle].|六個孔平均分布在 100 mm 的螺栓孔節圓上。|centerline;title block
@@ -985,7 +997,7 @@ I [zoomed] in on the PDF to read the tolerance.|我把 PDF 放大來看公差。
 The camera can [zoom] in on the part during the video call.|視訊會議時，鏡頭可以拉近拍零件。|mirror;extrude
 [Zoom] to fit the screen first, then rotate the view.|先縮放到符合螢幕，再旋轉視角。|mirror;revolve
 
-@layer|n.|圖層；層|2|semi
+@layer|n.|圖層；層|2|semi,pack
 Put all centerlines on a separate [layer] so you can hide them.|所有中心線都放在單獨的圖層，才能把它們隱藏起來。|grid;origin
 Turn off the dimension [layer] before printing the layout.|列印配置圖前，先關掉尺寸圖層。|grid;origin
 Each [layer] has its own color and line type.|每個圖層都有自己的顏色和線型。|grid;origin
@@ -995,6 +1007,9 @@ A thin [layer] of oil protects the surface from rust.|一層薄油保護表面�
 Each [layer] of the chip must line up with the one below it.|晶片的每一層都必須和下面那一層對準。|dose;wavelength
 We deposit a [layer] of oxide, print the pattern, and then etch it.|我們沉積一層氧化物，印上圖形，然後蝕刻。|drop;notch
 This chip has twelve metal [layers] above the transistors.|這顆晶片在電晶體上方有十二層金屬。|recipe;cassette
+This substrate has ten copper [layers], with thin insulation between them.|這片基板有十層銅，層與層之間有薄薄的絕緣。|radius;angle
+A [layer] of plastic only 0.1 mm thick covers the top of the wires.|銲線上方只覆蓋一層 0.1 mm 厚的塑膠。|slot;hole
+A soft [layer] on the chip protects it from the hard filler in the plastic.|晶片上的一層軟膜，能保護它不被塑膠裡的硬填料損傷。|groove;corner
 
 @interference#1|n.|干涉|2
 Run an [interference] check before releasing the assembly.|發行組立圖前，先做干涉檢查。|legend;attribute

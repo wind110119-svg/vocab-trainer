@@ -185,7 +185,7 @@ When orders increase, the [takt time] gets shorter.|訂單增加時，節拍時�
 We balanced the line so that no station goes over the [takt time].|我們做了產線平衡，讓每個工站都不超過節拍時間。|bolt circle;title block
 The [takt time] for the small press line is 45 minutes.|小型壓床線的節拍時間是 45 分鐘。|leader line;bolt circle
 
-@throughput|n.|產出量；處理量|3|semi
+@throughput|n.|產出量；處理量|3|semi,pack
 The new robot increased the line's [throughput] by 30%.|新機器人讓產線的產出量提高了 30%。|backlash;clearance
 The paint booth limits the [throughput] of the whole factory.|噴漆房限制了整個工廠的產出量。|backlash;inertia
 On this line, [throughput] is measured in parts per hour.|這條線的產出量是以每小時件數計算。|backlash;clearance
@@ -195,8 +195,11 @@ The heat treatment furnace has a [throughput] of two tons per day.|熱處理爐�
 The [throughput] of this scanner is 200 wafers per hour.|這台掃描機的產出量是每小時 200 片晶圓。|wavelength;overlay
 A single-wafer tool with four chambers has a higher [throughput] than one with two.|有四個腔體的單片式機台，產出量比兩個腔體的高。|warranty;purity
 Shorter exposure of each field raises the [throughput] of the scanner.|縮短每個區域的曝光時間，可以提高掃描機的產出量。|humidity;concentration
+Bonding two wires at a time doubled the [throughput] of the machine.|一次打兩條線，讓機台的產出量加倍。|foreman;work order
+Pressing chips one by one is accurate, but the [throughput] is low.|一顆一顆壓合晶片雖然精準，但產出量很低。|coolant;labor
+Testing 16 chips in parallel gives a much higher [throughput].|同時測試 16 顆晶片，產出量會高很多。|scrap;routing
 
-@utilization|n.|稼動率；使用率|3|semi
+@utilization|n.|稼動率；使用率|3|semi,pack
 The machine [utilization] is only 60% because of long setups.|因為架機時間長，機台稼動率只有 60%。|stiffness;friction
 High [utilization] of the five-axis machine makes the investment worthwhile.|五軸機稼動率高，這筆投資才划算。|friction;stiffness
 We track the [utilization] of each machine every week.|我們每週追蹤每台機器的稼動率。|stiffness;resonance
@@ -206,6 +209,9 @@ The low [utilization] of the old lathe shows we can sell it.|舊車床的使用�
 The foundry's [utilization] fell to 70 percent, because phone makers ordered fewer chips.|這家代工廠的稼動率降到 70%，因為手機廠訂的晶片變少了。|threshold voltage;thickness
 A scanner is so expensive that its [utilization] must stay above 90 percent.|掃描式曝光機非常昂貴，所以稼動率必須維持在 90% 以上。|wavelength;warranty
 Low fab [utilization] raises the cost of each wafer.|晶圓廠稼動率低，會提高每片晶圓的成本。|alignment;purity
+Tester [utilization] is only 60%, because we change the sockets too often.|測試機的稼動率只有 60%，因為我們太常更換測試座。|coolant;scrap
+To raise [utilization], the handler now loads new chips while others are being tested.|為了提高稼動率，分類機現在會在測試其他晶片時，同時載入新晶片。|downtime;overtime
+Orders fell last quarter, and the [utilization] of the wire bonders dropped to 50%.|上一季訂單減少，打線機的稼動率掉到 50%。|coolant;lean manufacturing
 
 @OEE|n.|設備綜合效率|3
 [OEE] combines availability, performance, and quality into one number.|設備綜合效率把可用率、效能和品質合成一個數字。|BOM;PLC
@@ -278,7 +284,7 @@ A wet bench cleans a [batch] of 50 wafers at a time.|濕式清洗機台一次清
 The furnace waits until it has a full [batch] of 100 wafers.|爐管會等到湊滿一批 100 片晶圓才開始。|node;bubble
 In a [batch] tool, one mistake can ruin 100 wafers at once.|在批次式機台裡，一個錯誤就可能一次毀掉 100 片晶圓。|yellow;monolayer
 
-@mass production|n.|量產|2|semi
+@mass production|n.|量產|2|semi,pack
 The new model will go into [mass production] in June.|新機型六月要進入量產。|bolt circle;title block
 Before [mass production], we build three pilot units.|量產前，我們會先做三台試產機。|title block;leader line
 This design is good for a prototype but too expensive for [mass production].|這個設計適合做樣機，但量產太貴。|bolt circle;leader line
@@ -288,6 +294,9 @@ We are not ready for [mass production] until the yield is stable.|良率穩定�
 The new process will enter [mass production] after the yield is high enough.|新製程在良率夠高之後就會進入量產。|market share;customs clearance
 Two years passed between the first test chip and [mass production].|從第一顆測試晶片到量產，經過了兩年。|ultrapure water;air shower
 The recipe was frozen before [mass production], so no one can change it now.|配方在量產前就已經凍結，所以現在誰也不能更改。|yellow light;gate oxide
+We finished the reliability tests in May and started [mass production] in June.|我們五月完成可靠度試驗，六月開始量產。|tool life;work in progress
+The new package works in the lab, but it is not ready for [mass production].|新封裝在實驗室可行，但還沒準備好量產。|tool life;labor cost
+During [mass production], we package two million chips a day.|量產期間，我們每天封裝兩百萬顆晶片。|surface treatment;first article
 
 @pilot run|n.|試產|3
 The [pilot run] showed that the fixture was hard to load.|試產時發現治具很難上料。|bolt circle;title block
@@ -789,13 +798,16 @@ Run the [reamer] at a low speed with plenty of coolant.|鉸刀要用低轉速、
 The [reamer] gives a smooth surface and an accurate diameter.|鉸刀能做出光滑的表面和精準的孔徑。|pallet;foreman
 Do not turn the [reamer] backward when you pull it out.|退出鉸刀時不要反轉。|kanban;feeder
 
-@grinding|n.|研磨|2
+@grinding|n.|研磨|2|pack
 After heat treatment, the shaft needs [grinding] to reach the final size.|熱處理後，軸需要研磨才能達到最終尺寸。|kaizen;overtime
 Surface [grinding] can make a plate flat within a few microns.|平面研磨可以讓板件的平面度達到幾微米以內。|kanban;changeover
 [Grinding] is slow, but it is very accurate and smooth.|研磨很慢，但非常精準、表面也很光滑。|kaizen;manpower
 Wear a mask during [grinding] because of the fine dust.|研磨時會有細粉塵，要戴口罩。|kanban;kaizen
 We send the long rods out for [grinding] because our machine is too short.|長桿要送外面研磨，因為我們的機器長度不夠。|kanban;kaizen
 Too much heat during [grinding] can cause small cracks.|研磨時溫度太高，可能會產生細微裂紋。|kaizen;throughput
+Fine [grinding] removes the deep scratches left by the first, rough pass.|細磨能去除第一道粗磨留下的深刮痕。|forging;assembly
+The wafer broke during [grinding], because it was already too thin.|晶圓在研磨時破了，因為它已經太薄了。|forging;casting
+Clean water carries away the heat and silicon dust from the [grinding].|乾淨的水會帶走研磨產生的熱和矽粉。|casting;anodize
 
 @polish|v./n.|拋光|2|plastic,mat,semi
 [Polish] the piston rod until it shines like a mirror.|把活塞桿拋光到像鏡面一樣亮。|idle;automate
@@ -965,7 +977,7 @@ The cover was [riveted] instead of bolted to save cost.|為了省成本，蓋板
 Drill out the [rivet] if you need to remove the panel.|如果要拆下面板，就把鉚釘鑽掉。|feeder;foreman
 Aluminum [rivets] are light but not very strong.|鋁鉚釘很輕，但強度不太高。|kanban;feeder
 
-@adhesive|n.|黏著劑；膠|2|chem,mat
+@adhesive|n.|黏著劑；膠|2|chem,mat,pack
 Apply the [adhesive] to both surfaces and wait five minutes.|在兩個表面都塗上膠，等五分鐘。|kanban;rivet
 The rubber pad is attached with a strong [adhesive].|橡膠墊是用強力黏著劑黏上去的。|coolant;foreman
 This [adhesive] needs 24 hours to reach full strength.|這種膠需要 24 小時才能達到完全強度。|coolant;pallet
@@ -975,6 +987,9 @@ Too much [adhesive] squeezes out and looks messy.|膠塗太多會擠出來，看
 An epoxy [adhesive] joins the carbon tube to the aluminum end.|環氧樹脂黏著劑把碳纖管和鋁製端頭接合在一起。|crystal;coolant
 The [adhesive] failed at 90°C, because the polymer became soft.|這種黏著劑在 90°C 時失效，因為聚合物變軟了。|bearing;alloy
 Roughen the metal with sandpaper, so the [adhesive] can hold on to it.|用砂紙把金屬磨粗，黏著劑才能抓得住。|solvent;coolant
+A thin film of [adhesive] holds each chip on top of the one below it.|一層薄薄的黏著劑，把每顆晶片固定在下面那顆上。|coolant;workpiece
+The [adhesive] on the tape loses its grip after it is exposed to UV light.|膠帶上的黏著劑照到紫外光後，就會失去黏性。|rivet;spindle
+Too little [adhesive] under the chip leaves one corner hanging in the air.|晶片下方的膠太少，會讓一個角落懸空。|plating;coolant
 
 @quench|v.|淬火|3|mat
 The gears are heated to 850°C and then [quenched] in oil.|齒輪加熱到 850°C 後，再放進油裡淬火。|rivet;fabricate
@@ -1064,7 +1079,7 @@ The parts rusted because the [surface treatment] was skipped.|因為漏做表面
 Which [surface treatment] is best for parts used near the sea?|哪種表面處理最適合在海邊使用的零件？|due date;work order
 We send the parts to an outside supplier for [surface treatment].|我們把零件送到外面的供應商做表面處理。|labor cost;overtime
 
-@plating|n.|電鍍|2|chem,mat
+@plating|n.|電鍍|2|chem,mat,pack
 Hard chrome [plating] protects the piston rod from wear and rust.|鍍硬鉻能保護活塞桿不磨耗、不生鏽。|kaizen;roughing
 The [plating] is peeling off near the threads.|螺紋附近的鍍層正在剝落。|kaizen;roughing
 Leave room for the [plating] thickness when you set the tolerance.|訂公差時要預留電鍍層的厚度。|kaizen;roughing
@@ -1074,6 +1089,9 @@ The [plating] shop needs the parts to be free of oil.|電鍍廠要求零件不�
 Bake the hard bolts right after [plating] to drive out the hydrogen.|電鍍後要立刻烘烤高硬度螺栓，把氫趕出來。|forging;casting
 Silver [plating] on the copper bar keeps the contact resistance low.|銅排上的鍍銀能維持低接觸電阻。|quench;scrap
 A thin nickel layer under the gold [plating] stops the copper from diffusing.|金鍍層底下的薄鎳層，能阻止銅擴散。|forging;melt
+Tin [plating] protects the leads and makes them easy to solder.|鍍錫能保護引腳，也讓它們容易銲接。|grinding;drill
+If the [plating] is too thin, the copper leads will oxidize.|如果鍍層太薄，銅引腳就會氧化。|routing;fixture
+We make the copper pillars by copper [plating] through holes in the resist.|我們透過光阻的孔電鍍銅，做出銅柱。|grinding;forging
 
 @galvanize|v.|鍍鋅（熱浸鍍鋅）|3
 The steel platform is [galvanized] to protect it from rain.|鋼平台經過鍍鋅，防止淋雨生鏽。|rivet;polish
@@ -1207,7 +1225,7 @@ Do not stack more than three [pallets] on top of each other.|棧板不要疊超�
 The forklift moved the [pallet] to the loading dock.|堆高機把棧板移到裝卸平台。|furnace;workbench
 A pallet changer swaps the [pallets] so the machine keeps cutting.|交換工作台裝置會交換托盤，讓機器持續切削。|furnace;foreman
 
-@bin|n.|料盒；物料箱|2
+@bin#1|n.|料盒；物料箱|2
 Put the screws back in the correct [bin].|把螺絲放回正確的料盒。|furnace;workbench
 Each [bin] has a label with the part number.|每個料盒都貼有料號標籤。|furnace;forklift
 When a [bin] is empty, take the card to the warehouse.|料盒空了，就把卡片拿到倉庫。|furnace;workbench

@@ -518,7 +518,7 @@ Use a large [washer] on soft materials like plastic.|在塑膠等軟材料上要
 Each bolt comes with a [washer] and a nut.|每支螺栓都附一個墊圈和一個螺帽。|hinge;gear
 The [washer] must be harder than the surface under it.|墊圈必須比下方的表面還硬。|spline;gear
 
-@pin|n.|銷；插銷|2
+@pin#1|n.|銷；插銷|2
 Two dowel [pins] locate the two parts accurately.|兩支定位銷讓兩個零件精準定位。|washer;belt
 The door hinge turns on a hardened steel [pin].|門的鉸鏈繞著一支淬硬鋼銷轉動。|washer;spring
 A shear [pin] breaks first to protect the gearbox.|剪力銷會先斷，以保護齒輪箱。|washer;spring
@@ -619,7 +619,7 @@ Put a new [gasket] under the tank cover so that oil does not leak out.|油箱蓋
 The [gasket] between the valve and the manifold was torn, and oil ran down the side.|閥和油路板之間的墊片破了，油沿著側面流下來。|viscosity;knob
 Scrape off the old paper [gasket] before you close the pump housing.|裝回泵浦外殼之前，先把舊的紙墊片刮乾淨。|coil;lever
 
-@pitch#1|n.|螺距；節距；間距|3|drawing,semi
+@pitch#1|n.|螺距；節距；間距|3|drawing,semi,pack
 An M10 coarse thread has a [pitch] of 1.5 mm.|M10 粗牙的螺距是 1.5 mm。|diameter;thickness
 The [pitch] of this roller chain is 12.7 mm.|這條滾子鏈的節距是 12.7 mm。|torque;friction
 The holes are drilled at a [pitch] of 50 mm along the plate.|孔沿著板子以 50 mm 的間距鑽出。|torque;friction
@@ -629,6 +629,9 @@ Measure the [pitch] by counting the threads in 10 mm.|數 10 mm 內有幾牙，�
 The [pitch] is the width of one line plus the space next to it.|間距是一條線的寬度加上旁邊空隙的寬度。|dose;orientation
 The metal lines have a [pitch] of 40 nm, so each line is about 20 nm wide.|金屬線的間距是 40 奈米，所以每條線大約 20 奈米寬。|resistance;etch rate
 When the [pitch] gets too small, one exposure cannot separate the lines.|間距太小時，一次曝光無法把線條分開。|warranty;concentration
+The balls have a [pitch] of 0.5 mm, measured from center to center.|錫球的間距是 0.5 mm，從中心量到中心。|torque;inertia
+As the bump [pitch] gets smaller, it is harder to keep the solder from touching.|凸塊間距越小，就越難避免銲錫互相碰到。|friction;hardness
+The needles of the probe card must match the pad [pitch] exactly.|探針卡的針距必須和銲墊間距完全相符。|torque;lubrication
 
 @pitch#2|n.|推銷說詞；提案簡報|3|expo
 He gave a short sales [pitch] about the new machine.|他針對新機器做了一段簡短的推銷說明。|deposit;invoice
@@ -679,7 +682,7 @@ We need a servo motor with higher [torque] at low speed.|我們需要低速時�
 [Torque] is force multiplied by the distance from the center.|扭力等於力乘以到中心的距離。|friction;stiffness
 The shaft broke because the [torque] was too high for its diameter.|就這個軸徑來說扭力太大，所以軸斷了。|pitch;inertia
 
-@stress#1|n.|應力|2|mat
+@stress#1|n.|應力|2|mat,pack
 [Stress] is the force divided by the area.|應力等於力除以面積。|strain;torque
 The sharp corner causes high [stress] in the part.|尖角會讓零件產生高應力。|ratio;efficiency
 The [stress] in the bolt must stay below its yield strength.|螺栓內的應力必須低於降伏強度。|inertia;efficiency
@@ -689,6 +692,9 @@ Welding can leave residual [stress] in the frame.|焊接可能在機架中留下
 The highest [stress] on the curve is the tensile strength of the steel.|曲線上的最高應力就是這種鋼的抗拉強度。|density;temperature
 At high temperature, even a low [stress] can cause creep.|在高溫下，即使應力很低也可能造成潛變。|purity;certificate
 Shot peening leaves a compressive [stress] in the surface layer.|珠擊會在表層留下壓應力。|coating;bearing
+The largest [stress] is at the corner bumps, far from the center of the chip.|最大的應力在角落的凸塊，也就是離晶片中心最遠的地方。|torque;lubrication
+A softer die attach glue reduces the [stress] on a large chip.|較軟的黏晶膠能降低大晶片上的應力。|efficiency;backlash
+When the package cools, the plastic shrinks and puts [stress] on the chip.|封裝體冷卻時，塑膠會收縮，對晶片產生應力。|grease;diameter
 
 @stress#2|n.|（心理）壓力|1
 The tight deadline is causing a lot of [stress] for the team.|緊迫的期限讓團隊壓力很大。|torque;stiffness
@@ -755,7 +761,7 @@ Finer grains give the steel more [strength] without making it brittle.|較細的
 Aging raises the [strength] of this aluminum alloy from 240 to 310 MPa.|時效使這種鋁合金的強度從 240 提高到 310 MPa。|elongation;density
 Most metals lose [strength] when they get hot, so check the operating temperature.|大部分金屬受熱後強度會下降，所以要確認使用溫度。|corrosion;oxide
 
-@fatigue|n.|疲勞（材料或人）|3|safety,mat
+@fatigue|n.|疲勞（材料或人）|3|safety,mat,pack
 The shaft failed from [fatigue] after millions of cycles.|軸經過數百萬次循環後因疲勞而斷裂。|stiffness;ratio
 [Fatigue] cracks often start at sharp corners or scratches.|疲勞裂紋常從尖角或刮痕處開始。|friction;inertia
 The spring broke after two years because of metal [fatigue].|彈簧用了兩年後因為金屬疲勞而斷掉。|backlash;stiffness
@@ -767,6 +773,9 @@ Take a short break when you feel [fatigue] during night work.|夜班工作感到
 Beach marks on the broken surface are a clear sign of [fatigue].|斷面上的海灘紋是疲勞的明顯徵兆。|corrosion;hardening
 The stress was far below the yield strength, but [fatigue] still broke the rod.|應力遠低於降伏強度，但疲勞仍使桿子斷裂。|purity;ductility
 Shot peening protects the spring against [fatigue] from repeated bending.|珠擊能保護彈簧，抵抗反覆彎曲造成的疲勞。|oxidation;adhesion
+The solder joints failed from [fatigue] after 2,000 hot and cold cycles.|銲點在 2,000 次冷熱循環後，因疲勞而失效。|lubrication;clearance
+Each time the board heats up, the joint bends a little, and [fatigue] slowly builds up.|電路板每次升溫，銲點就會稍微彎曲，疲勞也慢慢累積。|backlash;radius
+Underfill protects the bumps and greatly increases their [fatigue] life.|底部填充膠能保護凸塊，大幅延長它們的疲勞壽命。|torque;thread
 
 @friction|n.|摩擦；摩擦力|2|hyd
 Grease reduces [friction] between the moving parts of the slide.|潤滑脂減少滑台運動件之間的摩擦。|torque;stiffness
@@ -1029,13 +1038,16 @@ Our goals need to be [aligned] with the customer's needs.|我們的目標需要�
 Use dowel pins to [align] the cover with the housing.|用定位銷讓蓋子和殼體對位。|lubricate;loosen
 The sensor is not [aligned] with the reflector, so it gives no signal.|感測器沒有對準反射板，所以沒有訊號。|lubricate;tighten
 
-@misalignment|n.|不對心；偏差；未對齊|3
+@misalignment|n.|不對心；偏差；未對齊|3|pack
 Shaft [misalignment] is a common cause of bearing failure.|軸不對心是軸承損壞的常見原因。|backlash;efficiency
 A flexible coupling can handle a small [misalignment].|撓性聯軸器可以容許小小的偏差。|backlash;efficiency
 Check the two shafts for [misalignment] with a dial gauge.|用量錶檢查兩根軸有沒有不對心。|hardness;efficiency
 The belt wears on one side because of pulley [misalignment].|皮帶單邊磨損，是因為皮帶輪沒對齊。|hardness;inertia
 Even 0.1 mm of [misalignment] can cause vibration at high speed.|在高速下，即使 0.1 mm 的偏差也會造成振動。|efficiency;inertia
 The [misalignment] between the two holes is 0.3 mm.|兩個孔之間的偏差是 0.3 mm。|efficiency;inertia
+A [misalignment] of 5 microns between the two chips broke half of the connections.|兩顆晶片之間 5 微米的偏差，讓一半的連接斷開。|lubrication;hardness
+The molten solder pulls the chip into place and corrects a small [misalignment].|熔化的銲錫會把晶片拉到定位，修正小小的偏差。|preload;torque
+[Misalignment] of the saw sent the blade into the edge of the chips.|切割機沒對準，刀片切進了晶片邊緣。|stiffness;grease
 
 @lubricate|v.|潤滑；上油|2
 [Lubricate] the drive chain once a week with chain oil.|每週用鏈條油潤滑傳動鏈條一次。|align;rotate
@@ -1094,7 +1106,7 @@ The pump ran without oil and [seized] within five minutes.|泵浦在無油狀態
 Dirt in the narrow gap can make the spool [seize] in the valve body.|狹窄間隙裡的髒東西可能讓閥芯在閥體內卡死。|drain;rotate
 The motor cannot turn because the hydraulic pump has [seized].|液壓泵浦咬死了，所以馬達轉不動。|tighten;evaporate
 
-@crack|n./v.|裂痕；裂縫；破裂|2|qc,plastic,mat
+@crack|n./v.|裂痕；裂縫；破裂|2|qc,plastic,mat,pack
 There is a small [crack] in the weld.|焊道上有一條小裂痕。|ratio;inertia
 The plastic housing [cracked] when it was dropped.|塑膠外殼摔到地上就裂了。|rotate;align
 Check the casting carefully for [cracks] before you start machining.|開始加工前，仔細檢查鑄件有沒有裂痕。|ratio;torque
@@ -1107,6 +1119,9 @@ A [crack] in the mold lets cooling water leak into the cavity.|模具上的裂�
 The [crack] ran along the grain boundaries, not through the grains.|裂縫沿著晶界走，而不是穿過晶粒。|coating;foil
 Hydrogen can [crack] hard steel several days after welding.|氫可能在焊接後幾天使硬鋼開裂。|lubricate;galvanize
 A quench [crack] is usually long, deep, and starts at a sharp corner.|淬火裂紋通常又長又深，從尖角處開始。|bubble;magnet
+A tiny [crack] at the edge of the chip grew during temperature cycling.|晶片邊緣的微小裂痕，在溫度循環中變大了。|spline;lever
+The solder joints at the corners [crack] first, because they carry the most stress.|角落的銲點最先裂開，因為承受的應力最大。|lubricate;rotate
+Pressing too hard with the pick-up tool can [crack] a thin chip.|吸取工具壓得太用力，會讓薄晶片裂開。|align;tighten
 
 @fracture#1|n./v.|斷裂；斷口|3|mat
 The [fracture] surface shows that the shaft failed from fatigue.|從斷面可以看出軸是疲勞破壞。|efficiency;pitch
@@ -1228,7 +1243,7 @@ A small [radius] at the corner causes high stress.|轉角的圓角太小會造�
 The bend [radius] of this sheet must be at least 3 mm.|這片鈑金的折彎半徑至少要 3 mm。|pitch;torque
 The robot can reach any point within a [radius] of 1.5 meters.|機器人可以到達 1.5 公尺半徑範圍內的任何一點。|hardness;pitch
 
-@thickness|n.|厚度|1|drawing,plastic,mat
+@thickness|n.|厚度|1|drawing,plastic,mat,pack
 The plate [thickness] is 12 mm, so use longer bolts.|板厚是 12 mm，所以要用長一點的螺栓。|torque;ratio
 Measure the [thickness] of the paint with a gauge.|用儀器量測漆膜厚度。|diameter;torque
 Increase the wall [thickness] to make the tube stronger.|加大管壁厚度，讓管子更堅固。|diameter;ratio
@@ -1241,6 +1256,9 @@ The cooling time depends mostly on the [thickness] of the part.|冷卻時間主�
 Measure the [thickness] of the thin film with X-rays, because it is only 50 nm.|這層薄膜只有 50 奈米，所以要用 X 射線量測厚度。|hardness;color
 The sheet is rolled again and again until its [thickness] is 0.5 mm.|板材反覆軋製，直到厚度變成 0.5 mm。|density;hardness
 The center of a plate with a [thickness] of 100 mm cools slowly and stays soft.|厚度 100 mm 的鋼板中心冷卻慢，所以仍是軟的。|elongation;viscosity
+Measure the [thickness] of the wafer at nine points after grinding.|研磨後，在九個點量測晶圓的厚度。|torque;friction
+A phone chip must have a total package [thickness] of less than 1 mm.|手機晶片的封裝總厚度必須小於 1 mm。|torque;vibration
+The [thickness] of the glue under the chip varies from 15 to 40 microns.|晶片下方膠層的厚度在 15 到 40 微米之間變動。|stiffness;hardness
 
 @groove|n.|溝槽；凹槽|2|drawing,hyd
 The O-ring sits in a [groove] on the piston.|O 型環裝在活塞上的溝槽裡。|flange;hub

@@ -1,20 +1,26 @@
 # 半導體製程
 # ── 產業 ──
-@wafer|n.|晶圓|1
+@wafer|n.|晶圓|1|pack
 The robot arm lifts each [wafer] by its edge and never touches the top surface.|機械手臂夾持每片晶圓的邊緣，絕不碰到正面。|foundry;plasma
 A 300 mm [wafer] can hold hundreds of chips, depending on the chip size.|一片 300 mm 的晶圓可以容納數百顆晶片，視晶片大小而定。|electron;nanometer
 Each [wafer] is sliced from a silicon ingot and polished like a mirror.|每片晶圓都是從矽晶錠切下來，再拋光得像鏡子一樣。|fab;transistor
 If you drop a [wafer], it will break like glass, so handle it gently.|晶圓掉下去會像玻璃一樣碎掉，所以要輕拿輕放。|slurry;bunny suit
 This box holds 25 [wafers], and they all go through the same process steps.|這個盒子裝 25 片晶圓，它們都會經過相同的製程步驟。|cleanroom;node
 The larger the [wafer], the more chips we can make on it at one time.|晶圓越大，一次能在上面做出的晶片就越多。|wavelength;dopant
+Before packaging, we grind the back of the [wafer] until it is only 100 microns thick.|封裝之前，我們把晶圓背面磨到只剩 100 微米厚。|reticle;recipe
+The saw cuts the [wafer] into 600 separate chips.|切割機把晶圓切成 600 顆分開的晶片。|plasma;pellicle
+A thin [wafer] bends like paper, so we fix it on tape before we move it.|薄晶圓像紙一樣會彎，所以搬運前我們會先把它固定在膠帶上。|photon;scanner
 
-@foundry|n.|晶圓代工廠|2
+@foundry|n.|晶圓代工廠|2|pack
 A [foundry] makes chips for other companies and does not sell chips under its own name.|晶圓代工廠替其他公司製造晶片，不以自己的名義販售晶片。|wafer;distributor
 The design company sent its new chip to the [foundry] for production.|這家設計公司把新晶片送到晶圓代工廠生產。|showroom;transistor
 TSMC is the largest [foundry] in the world and makes chips for hundreds of customers.|台積電是全球最大的晶圓代工廠，為數百家客戶製造晶片。|retailer;wholesaler
 We design the chip here in Hsinchu, and a [foundry] manufactures it for us.|我們在新竹設計晶片，再由晶圓代工廠幫我們製造。|cassette;recruiter
 Many customers want the [foundry] to build new plants closer to them.|許多客戶希望晶圓代工廠把新廠蓋在離他們較近的地方。|reticle;node
 Moving a chip from one [foundry] to another takes time, because the processes are different.|把晶片從一家晶圓代工廠轉到另一家很花時間，因為製程不同。|showroom;ingot
+The [foundry] now offers advanced packaging as well as wafer production.|這家晶圓代工廠現在除了生產晶圓，也提供先進封裝。|wafer;reticle
+The [foundry] tests the wafers and sends them to us for packaging.|晶圓代工廠測試晶圓後，送來給我們封裝。|photoresist;node
+Ask the [foundry] for the pad material, because it affects our wire bonding.|請向晶圓代工廠詢問銲墊的材料，因為這會影響我們的打線。|electron;customs broker
 
 @fab|n.|晶圓廠|2
 The company will spend 20 billion dollars to build a new [fab] in Arizona.|公司將花 200 億美元在亞利桑那州蓋一座新的晶圓廠。|wafer;chamber
@@ -32,13 +38,16 @@ NVIDIA is [fabless], so TSMC makes most of its AI chips.|輝達沒有自己的�
 The company closed its last factory and became completely [fabless].|這家公司關掉最後一座工廠，成為完全無晶圓廠的公司。|corrosive;handmade
 Taiwan has many [fabless] design houses that rely on local foundries.|台灣有許多無晶圓廠的設計公司，仰賴本地的代工廠。|edible;isotropic
 
-@IDM|n.|整合元件製造廠（自己設計、製造、銷售）|3
+@IDM|n.|整合元件製造廠（自己設計、製造、銷售）|3|pack
 An [IDM] designs, makes, and sells its own chips, all in one company.|整合元件製造廠在同一家公司裡設計、製造並銷售自己的晶片。|retailer;distributor
 Unlike a fabless company, an [IDM] owns its own factories.|和無晶圓廠公司不同，整合元件製造廠擁有自己的工廠。|freelancer;consignee
 IDM stands for integrated device manufacturer, and Texas Instruments is an example of an [IDM].|IDM 是 integrated device manufacturer 的縮寫，德州儀器就是一個例子。|importer;wholesaler
 When its own lines are full, the [IDM] outsources some wafers to a foundry.|自家產線滿載時，這家整合元件製造廠會把部分晶圓外包給代工廠。|wafer;consumer
 As an [IDM], we can change the design and the process together.|身為整合元件製造廠，我們可以同時修改設計和製程。|distributor;passenger
 Building fabs became so costly that this [IDM] sold its factories and now only designs chips.|蓋晶圓廠變得太花錢，所以這家整合元件製造廠把工廠賣掉，現在只設計晶片。|forwarder;passenger
+This [IDM] packages its own chips in Malaysia instead of using an outside plant.|這家整合元件製造廠在馬來西亞自行封裝晶片，不委託外部工廠。|passenger;wafer
+When demand is high, the [IDM] sends some of its packaging work to us.|需求高的時候，這家整合元件製造廠會把部分封裝工作交給我們。|passenger;reticle
+The [IDM] does everything itself: design, wafers, packaging, and testing.|這家整合元件製造廠什麼都自己做：設計、晶圓、封裝和測試。|retailer;freelancer
 
 @node|n.|製程節點（製程世代）|2
 The company will start making chips at the 2-nanometer [node] next year.|這家公司明年會開始生產 2 奈米節點的晶片。|wafer;chamber
@@ -48,13 +57,16 @@ Moving a design from one [node] to the next may cost millions of dollars.|把設
 Today a [node] name like 5 nm is mostly a label, not a real size on the chip.|現在像 5 奈米這樣的節點名稱大多只是標示，並不是晶片上的實際尺寸。|wavelength;foundry
 Only a few foundries can offer the most advanced [node].|只有少數代工廠能提供最先進的製程節點。|canteen;humidity
 
-@die#2|n.|裸晶；晶粒（晶圓上的一顆晶片）|2
+@die#2|n.|裸晶；晶粒（晶圓上的一顆晶片）|2|pack
 A small particle can kill one [die], but the chips around it still work.|一顆小微粒可能毀掉一顆晶粒，但周圍的晶片仍然正常。|reticle;foundry
 The smaller the [die], the more chips you can get from one wafer.|晶粒越小，一片晶圓能產出的晶片就越多。|fab;furnace
 Each [die] on the wafer is tested, and the bad ones are marked.|晶圓上的每顆晶粒都會測試，不良的會做記號。|cleanroom;ingot
 The wafer map shows every good [die] in green and every bad one in red.|晶圓圖用綠色顯示好的晶粒，用紅色顯示壞的。|chamber;electron
 A large [die] is more likely to be hit by a particle than a small one, so its yield is lower.|大的晶粒比小的更容易被微粒打中，所以良率較低。|warranty;node
 After the wafer is cut, each [die] is placed in its own package.|晶圓切割後，每顆晶粒都會放進各自的封裝裡。|foundry;plasma
+The machine picks up each good [die] and glues it to the lead frame.|機台吸起每顆良品晶粒，黏到導線架上。|cleanroom;plasma
+The [die] is glued face up, and gold wires connect it to the leads.|晶粒正面朝上黏好，再用金線連接到引腳。|reticle;pellicle
+A crack in the [die] can grow every time the package heats up and cools down.|晶粒上的裂痕，在封裝體每次升溫降溫時都可能擴大。|carrier gas;recipe
 
 @Moore's law|n.|摩爾定律|3
 [Moore's law] says that the number of transistors on a chip doubles about every two years.|摩爾定律說，晶片上的電晶體數量大約每兩年增加一倍。|export control;supply chain
@@ -72,21 +84,27 @@ The chip design team worked all weekend to finish the [tape-out] on time.|晶片
 First silicon usually comes back from the foundry a few months after [tape-out].|設計定案後幾個月，第一批晶片通常會從代工廠回來。|warranty;erosion
 Before [tape-out], software checks that the layout follows all the design rules.|設計定案前，軟體會檢查佈局是否符合所有的設計規則。|customs clearance;humidity
 
-@DRAM|n.|動態隨機存取記憶體（DRAM）|2
+@DRAM|n.|動態隨機存取記憶體（DRAM）|2|pack
 [DRAM] loses its data when the power is turned off.|DRAM 斷電後資料就會消失。|flash memory;hard drive
 Each cell of a [DRAM] chip stores one bit as electric charge in a tiny capacitor.|DRAM 晶片的每個單元，用微小電容裡的電荷儲存一個位元。|sensor;LED
 Adding more [DRAM] lets your computer run more programs at the same time.|增加 DRAM 能讓電腦同時執行更多程式。|firmware;silicon
 The charge in [DRAM] leaks away, so it must be refreshed many times a second.|DRAM 裡的電荷會流失，所以每秒必須更新很多次。|flash memory;photoresist
 Samsung, SK hynix, and Micron make most of the world's [DRAM].|三星、SK 海力士和美光生產全球大部分的 DRAM。|petroleum;photoresist
 AI servers need fast [DRAM] placed close to the processor.|AI 伺服器需要把高速 DRAM 放在靠近處理器的位置。|foundry;helium
+Eight [DRAM] chips are stacked and connected by tiny vertical holes filled with copper.|八顆 DRAM 晶片堆疊起來，用填滿銅的微小垂直孔連接。|photoresist;silane
+We test each [DRAM] by writing data to every cell and reading it back.|我們測試每顆 DRAM 時，會把資料寫入每個單元再讀回來。|reticle;etchant
+The [DRAM] package on this board has 78 solder balls under it.|這塊板子上的 DRAM 封裝底部有 78 顆錫球。|wavelength;plasma
 
-@flash memory|n.|快閃記憶體|2
+@flash memory|n.|快閃記憶體|2|pack
 [Flash memory] keeps your photos even when the phone is turned off.|即使手機關機，快閃記憶體仍會保存你的照片。|DRAM;power supply
 A USB drive stores files in [flash memory], with no moving parts inside.|隨身碟把檔案存在快閃記憶體裡，內部沒有會動的零件。|compressed air;DRAM
 Modern [flash memory] stacks more than 200 layers of memory cells on top of each other.|現代的快閃記憶體把 200 多層的記憶單元一層層疊起來。|deionized water;solar panel
 Hard drives have spinning disks, but solid-state drives use [flash memory] instead.|硬碟有旋轉的碟片，而固態硬碟則改用快閃記憶體。|ball screw;magnet
 [Flash memory] wears out after being erased and written many times.|快閃記憶體在多次抹除和寫入之後會耗損。|ultrapure water;nitrogen
 The controller saves its settings in [flash memory], so they are still there after a power failure.|控制器把設定存在快閃記憶體裡，所以停電後設定還在。|DRAM;heat sink
+Sixteen chips of [flash memory] are stacked like stairs, so their pads are not covered.|十六顆快閃記憶體晶片像樓梯一樣堆疊，這樣銲墊才不會被蓋住。|carrier gas;photoresist
+We test the [flash memory] by erasing and rewriting it thousands of times.|我們測試快閃記憶體時，會反覆抹除和寫入數千次。|scribe line;ultrapure water
+We load the data into the [flash memory] after soldering, so the oven heat does not affect it.|我們在銲接之後才把資料寫入快閃記憶體，這樣就不受爐溫影響。|gate oxide;carrier gas
 
 @compound semiconductor|n.|化合物半導體|3
 Gallium nitride is a [compound semiconductor], because it is made of more than one element.|氮化鎵由一種以上的元素組成，所以是化合物半導體。|noble gas;pure metal
@@ -96,13 +114,16 @@ Silicon carbide is a [compound semiconductor] that works well at high voltage.|�
 Wafers of [compound semiconductor] are usually smaller and more expensive than silicon wafers.|化合物半導體的晶圓通常比矽晶圓更小、更貴。|carbon steel;mild steel
 Phones use a gallium arsenide chip, a [compound semiconductor], to send radio signals.|手機使用砷化鎵晶片（一種化合物半導體）來發送無線電訊號。|natural rubber;noble gas
 
-@power device|n.|功率元件|3
+@power device|n.|功率元件|3|pack
 A [power device] switches large currents on and off, for example in a motor drive.|功率元件負責切換大電流的通斷，例如用在馬達驅動器裡。|memory chip;photoresist
 Each [power device] gets hot in use, so it is mounted on a heat sink.|每個功率元件使用時都會發熱，所以裝在散熱片上。|scribe line;air shower
 Electric cars use silicon carbide [power devices] in the inverter to save energy.|電動車在逆變器裡使用碳化矽功率元件來節省能源。|scribe line;wet bench
 A logic chip handles data, but a [power device] handles high voltage and current.|邏輯晶片處理資料，功率元件則處理高電壓和大電流。|flash memory;wafer map
 This [power device] can block 1,200 volts when it is off.|這個功率元件關閉時可以承受 1,200 伏特。|carrier gas;air shower
 The charger is small because its gallium nitride [power devices] waste little energy as heat.|這個充電器很小，因為它的氮化鎵功率元件很少把能量浪費成熱。|scribe line;hard mask
+A [power device] gets very hot, so we bond it with thick aluminum wires and a copper base.|功率元件會很燙，所以我們用粗鋁線和銅底座來封裝。|dummy wafer;reticle
+The package of a [power device] must handle hundreds of amps.|功率元件的封裝必須能承受數百安培。|wafer map;scribe line
+We use solder instead of epoxy under the [power device] to remove more heat.|我們在功率元件下方用銲錫而不用環氧樹脂，以散掉更多熱。|carrier gas;hot lot
 
 @export control|n.|出口管制|2
 Because of [export controls], this machine cannot be shipped to China without a license.|由於出口管制，這台機器沒有許可證就不能出貨到中國。|cost of living;free shipping
@@ -201,13 +222,16 @@ If the robot test breaks a [dummy wafer], we do not lose any chips.|如果測試
 Old [dummy wafers] are cleaned and polished so that we can use them again.|舊的擋片會清洗並拋光，這樣就能再次使用。|carrier gas;hot lot
 Put [dummy wafers] at the top and bottom of the furnace, where the temperature is less stable.|在爐管的頂部和底部放擋片，因為那裡的溫度比較不穩定。|air shower;carrier gas
 
-@backside|n.|晶背；背面|2
+@backside|n.|晶背；背面|2|pack
 Particles on the [backside] of the wafer make it sit unevenly on the chuck.|晶圓背面的微粒會讓它在吸盤上放不平。|wavelength;foundry
 The circuits are on the front, so the vacuum chuck holds the wafer by its [backside].|電路在正面，所以真空吸盤吸住晶圓的背面。|pattern;photoresist
 Copper on the [backside] can spread to other machines, so we clean it off.|晶背上的銅可能擴散到其他機台，所以我們會把它清掉。|queue time;wavelength
 Helium flows behind the wafer to cool its [backside] during etching.|蝕刻時，氦氣流過晶圓後方，冷卻晶背。|recipe;endpoint
 The [backside] is ground until the wafer is thin enough to package.|晶背會被研磨到晶圓夠薄、可以封裝為止。|cleanroom;aspect ratio
 Turn the wafer over and check its [backside] for scratches.|把晶圓翻過來，檢查背面有沒有刮痕。|dose;bandgap
+We grind the [backside] of the wafer, because there are no circuits there.|我們研磨晶圓的背面，因為那裡沒有電路。|channel;recipe
+The die attach film sticks to the [backside] of each chip.|黏晶膜貼在每顆晶片的背面。|wavelength;exposure
+Chipping on the [backside] is hard to see, because that side faces the tape.|背面的崩邊很難看到，因為那一面朝著膠帶。|dose;plasma
 
 @gate#3|n.|閘極|2
 The voltage on the [gate] turns the transistor on or off.|閘極上的電壓控制電晶體的開或關。|wafer;foundry
@@ -337,13 +361,16 @@ Older nodes such as 28 nm still use [planar] transistors without fins.|28 奈米
 If the wafer surface is not [planar], part of the pattern will be out of focus.|晶圓表面如果不是平面，部分圖形就會失焦。|toxic;uneven
 [Planar] flash memory lies in one layer, while 3D flash memory is stacked in many.|平面式快閃記憶體只有一層，3D 快閃記憶體則疊了很多層。|vertical;curved
 
-@scribe line|n.|切割道|3
+@scribe line|n.|切割道|3|pack
 The [scribe line] is the narrow space between the chips where the wafer is cut.|切割道是晶片之間的窄空間，晶圓就從那裡切開。|gate oxide;seed layer
 We put test patterns in the [scribe line], so they do not use up chip area.|我們把測試圖形放在切割道上，所以不會占用晶片面積。|pellicle;load port
 The saw cuts along the [scribe line] and separates the chips.|切割刀沿著切割道切，把晶片分開。|air shower;carrier gas
 A narrower [scribe line] leaves room for a few more chips on each wafer.|切割道越窄，每片晶圓就能多放幾顆晶片。|bunny suit;queue time
 The alignment marks are in the [scribe line], outside the real circuits.|對準標記位於切割道上，在實際電路之外。|cleanroom;gate oxide
 A crack can start at the [scribe line] and grow into the chip.|裂痕可能從切割道開始，再延伸到晶片裡。|carrier gas;process window
+The blade is 30 microns wide, so the [scribe line] must be wider than that.|刀片寬 30 微米，所以切割道必須比它寬。|gate oxide;hot lot
+Metal test patterns in the [scribe line] clog the blade during dicing.|切割時，切割道裡的金屬測試圖形會讓刀片堵塞。|carrier gas;air shower
+We burn away the top layers in the [scribe line] with a laser before we saw the wafer.|切割晶圓之前，我們先用雷射把切割道的上面幾層燒掉。|load port;dummy wafer
 
 # ── 微影 ──
 @lithography|n.|微影（黃光製程）|2
@@ -426,13 +453,16 @@ After [immersion] exposure, water drops left on the wafer can cause defects.|浸
 [Immersion] of the wafer in hot acid for ten minutes removes the nitride layer.|把晶圓浸在熱酸裡十分鐘，可以去除氮化物層。|lithography;alignment
 The heater is designed for [immersion], so you can put it right into the tank.|這支加熱器是浸入式設計，可以直接放進槽裡。|scanning;ventilation
 
-@alignment|n.|對準；對位|2
+@alignment|n.|對準；對位|2|pack
 Poor [alignment] between two layers can break the connection between them.|兩層之間對準不良，可能會讓它們的連接斷掉。|purity;humidity
 The scanner uses special marks on the wafer for [alignment].|掃描機利用晶圓上的特殊標記來對準。|oxidation;ventilation
 Check the [alignment] of the motor and the pump shafts before you tighten the bolts.|鎖緊螺栓之前，先檢查馬達軸和泵浦軸的對準。|viscosity;flavor
 A camera measures the wafer position and corrects the [alignment] automatically.|攝影機量測晶圓位置，並自動修正對位。|humidity;purity
 The [alignment] failed, because the marks were covered by a metal layer.|對準失敗，因為標記被金屬層蓋住了。|refund;customs clearance
 Bad wheel [alignment] makes the car pull to one side.|車輪定位不良會讓車子偏向一邊。|insurance;polish
+Good [alignment] between the bumps and the pads is needed before we press the chip down.|把晶片壓下去之前，凸塊和銲墊必須對準好。|oxidation;doping
+The [alignment] of the probe card was off by 10 microns, so the needles missed the pads.|探針卡的對位偏了 10 微米，所以探針沒碰到銲墊。|dose;deposition
+Two cameras look up and down at the same time to check the [alignment] of the stacked chips.|兩台相機同時往上和往下看，檢查堆疊晶片的對位。|diffusion;doping
 
 @overlay|n.|疊對（層與層之間的對準誤差）|3
 [Overlay] tells us how well one layer lines up with the layer below it.|疊對告訴我們某一層和下面那層對得有多準。|throughput;sheet resistance
@@ -498,13 +528,16 @@ We apply the liquid resist by [spin coating] at about 2,000 rpm.|我們以大約
 [Spin coating] works well on flat, round wafers but not on large, square panels.|旋轉塗佈適合平坦的圓形晶圓，但不適合大型的方形面板。|metrology;overlay
 A dust particle leaves a tail like a comet in the resist after [spin coating].|旋轉塗佈後，灰塵微粒會在光阻上留下像彗星一樣的尾巴。|dry etching;tape-out
 
-@bake#2|v./n.|烘烤（加熱光阻、去除水氣）|2
+@bake#2|v./n.|烘烤（加熱光阻、去除水氣）|2|pack
 [Bake] the wafer at 100°C for 60 seconds to dry the photoresist.|把晶圓以 100°C 烘烤 60 秒，讓光阻乾燥。|rinse;freeze
 A soft [bake] removes most of the solvent from the resist before exposure.|軟烤在曝光前去除光阻裡大部分的溶劑。|etch;freeze
 We [bake] the plastic pellets for four hours to remove the moisture.|我們把塑膠粒烘烤四小時以去除水分。|immerse;spray
 After the chamber is opened, [bake] it overnight to drive out the water vapor.|腔體打開之後，要烘烤一整夜，把水氣趕出去。|scratch;flood
 If you skip the soft [bake], too much solvent stays in the resist and the pattern comes out badly.|如果省略軟烤，光阻裡會殘留太多溶劑，圖形就會做不好。|invoice;reticle
 The hot plate [bakes] one wafer at a time and heats it very evenly.|加熱板一次烘烤一片晶圓，而且加熱非常均勻。|polish;grind
+[Bake] the packages at 125°C for a day to dry them before soldering.|銲接前，把封裝體以 125°C 烘烤一天來乾燥。|etch;polish
+We [bake] the substrate first, so that no steam forms under the chip.|我們先烘烤基板，這樣晶片下方才不會產生蒸汽。|inspect;rinse
+The bag was open too long, so the parts need a [bake] before reflow.|袋子打開太久了，所以零件在迴焊前需要烘烤。|dose;pellicle
 
 @pellicle|n.|光罩保護膜|3
 A [pellicle] is a thin clear film that keeps dust off the reticle.|光罩保護膜是一層透明薄膜，讓灰塵不會落在倍縮光罩上。|cassette;slurry
@@ -562,13 +595,16 @@ The [track] has spin cups, hot plates, and cooling plates inside.|塗佈顯影�
 We ran out of developer on the [track], so the scanner had to stop too.|塗佈顯影機的顯影液用完了，所以掃描機也得停下來。|furnace;scrubber
 Before the scanner, each wafer is coated and baked on the [track].|進掃描機之前，每片晶圓都在塗佈顯影機上塗佈並烘烤。|pellicle;load port
 
-@laser|n.|雷射|1
+@laser|n.|雷射|1|pack
 Never look into the [laser], because it can damage your eyes in an instant.|絕對不要直視雷射，因為它能在瞬間傷害眼睛。|wafer;ruler
 A powerful [laser] heats the surface of the wafer for less than a second.|強力的雷射在不到一秒內加熱晶圓表面。|notch;ruler
 The [laser] marks a tiny ID number near the notch of each wafer.|雷射在每片晶圓的缺口附近刻上微小的識別碼。|solvent;plasma
 We cut the steel plate with a [laser] instead of a saw.|我們用雷射切割鋼板，而不用鋸子。|sponge;lens
 This [laser] sends out a narrow beam of red light to measure the distance.|這支雷射發出一道窄窄的紅光來量測距離。|ruler;magnet
 The light of a [laser] has a single color and goes in one direction.|雷射的光只有單一顏色，而且朝同一個方向前進。|light bulb;candle
+A [laser] writes the part number on the black surface of the package.|雷射把料號刻在封裝體的黑色表面上。|photoresist;slurry
+We point the [laser] inside the silicon to make a weak line for dicing.|我們把雷射聚焦在矽的內部，做出一條脆弱的線以便切割。|wavelength;etchant
+The [laser] drills tiny holes in the substrate, faster than any mechanical drill.|雷射在基板上鑽出微小的孔，比任何機械鑽頭都快。|slurry;cassette
 
 @ultraviolet|adj./n.|紫外線的；紫外線|2
 [Ultraviolet] light has a shorter wavelength than violet light, so we cannot see it.|紫外線的波長比紫光短，所以我們看不見。|infrared;yellow
@@ -627,13 +663,16 @@ We use [wet etching] with diluted hydrofluoric acid to remove the thin oxide.|�
 After [wet etching], the wafers are rinsed in pure water to wash off the acid.|濕蝕刻之後，晶圓用純水沖洗，把酸液洗掉。|tape-out;dry etching
 The etching speed in [wet etching] depends on the temperature of the bath.|濕蝕刻的蝕刻速度取決於槽液的溫度。|dry etching;lithography
 
-@plasma|n.|電漿|2
+@plasma|n.|電漿|2|pack
 [Plasma] is a gas in which some atoms have lost their electrons.|電漿是一種部分原子失去電子的氣體。|slurry;solvent
 High-frequency power turns the gas in the chamber into a glowing [plasma].|高頻電源把腔體裡的氣體變成發光的電漿。|ingot;slurry
 The [plasma] went out because the gas pressure was too low.|電漿熄滅了，因為氣體壓力太低。|photoresist;wafer
 Ions in the [plasma] hit the wafer and remove the uncovered material.|電漿中的離子撞擊晶圓，去除沒有被蓋住的材料。|deionized water;furnace
 Oxygen [plasma] burns the photoresist away without using any liquid.|氧電漿不用任何液體就能把光阻燒掉。|solvent;acid
 A neon sign glows because there is [plasma] inside the glass tube.|霓虹燈會發光，是因為玻璃管裡有電漿。|liquid;vacuum
+We clean the bond pads with [plasma] so that the wires stick better.|我們用電漿清潔銲墊，讓線黏得更牢。|dopant;gate
+[Plasma] treatment makes the surface easy to wet, so the underfill flows well.|電漿處理讓表面容易潤濕，所以底部填充膠流動得很好。|cassette;reticle
+[Plasma] can also cut a wafer, by etching the silicon between very small chips.|電漿也能切割晶圓，方法是蝕刻非常小的晶片之間的矽。|yellow light;pellicle
 
 @selectivity|n.|選擇比|3
 High [selectivity] means that the etch removes the target layer but hardly touches the others.|高選擇比代表蝕刻會去除目標層，但幾乎不傷到其他層。|humidity;aspect ratio
@@ -651,13 +690,16 @@ Divide the depth removed by the time to get the [etch rate].|把去除的深度�
 The [etch rate] is faster at the edge of the wafer than at the center.|晶圓邊緣的蝕刻速率比中央快。|queue time;depth of focus
 We check the [etch rate] on a test wafer every morning before production.|每天早上生產前，我們會在測試晶圓上確認蝕刻速率。|exchange rate;lead time
 
-@aspect ratio|n.|深寬比；長寬比|3
+@aspect ratio|n.|深寬比；長寬比|3|pack
 The hole is 50 times deeper than it is wide, so its [aspect ratio] is 50.|這個孔的深度是寬度的 50 倍，所以深寬比是 50。|etch rate;line width
 The [aspect ratio] of a hole is its depth divided by its width.|孔的深寬比是深度除以寬度。|threshold voltage;removal rate
 Gas cannot easily reach the bottom of a trench with a high [aspect ratio].|氣體很難到達高深寬比溝槽的底部。|defect density;focus
 Resist lines with a high [aspect ratio] are tall and thin, so they fall over easily.|高深寬比的光阻線又高又細，所以容易倒塌。|sheet resistance;queue time
 Most TV screens today have an [aspect ratio] of 16 to 9.|現在大部分的電視螢幕長寬比是 16 比 9。|etch rate;flow rate
 As the trench gets narrower but not shallower, its [aspect ratio] goes up.|溝槽變窄但深度沒有變淺時，深寬比就會升高。|line width;queue time
+The through-silicon via is 5 microns wide and 50 deep, so its [aspect ratio] is ten to one.|這個矽穿孔寬 5 微米、深 50 微米，所以深寬比是 10 比 1。|etch rate;line width
+A hole with a high [aspect ratio] is hard to fill with copper without leaving a void.|深寬比高的孔，很難填滿銅而不留下空洞。|dose;sheet resistance
+Tall, thin copper pillars have a high [aspect ratio] and may fall over.|又高又細的銅柱深寬比高，可能會倒下。|threshold voltage;removal rate
 
 @sidewall|n.|側壁|3
 The [sidewall] of the trench should be straight, not curved.|溝槽的側壁應該是直的，而不是彎的。|recipe;wavelength
@@ -723,13 +765,16 @@ One blocked [contact hole] is enough to make the whole chip fail.|只要一個�
 The [contact hole] is only 30 nm wide, so it is difficult to fill.|接觸孔只有 30 奈米寬，所以很難填滿。|barrier layer;cleanroom
 Clean the bottom of the [contact hole] before you deposit the metal.|沉積金屬之前，先清潔接觸孔的底部。|carrier gas;edge bead
 
-@via#2|n.|導通孔；介層窗|3
+@via#2|n.|導通孔；介層窗|3|pack
 A [via] connects a metal line to another one on the layer below.|導通孔把一條金屬線連接到下面那層的另一條線。|trench;scratch
 The [via] missed the metal line, so the circuit is open.|導通孔沒有對到金屬線，所以電路斷開了。|dose;particle counter
 A void inside the copper [via] made its resistance too high.|銅導通孔裡的空洞讓它的電阻過高。|insulator;notch
 Signals travel up and down between the metal layers through [vias].|訊號經由導通孔在各金屬層之間上下傳送。|scratch;pellicle
 This circuit board has 200 [vias] that carry signals from the top side to the bottom.|這塊電路板有 200 個導通孔，把訊號從正面傳到背面。|capacitor;insulator
 Two [vias] in parallel are safer than one, in case one of them fails.|並排兩個導通孔比一個安全，以防其中一個失效。|wavelength;bandgap
+A copper-filled [via] carries the signal from the top of the substrate to the bottom.|填滿銅的導通孔，把訊號從基板上層傳到下層。|reticle;photon
+The laser drills each [via] through the insulating film down to the copper below.|雷射鑽穿絕緣膜，一直鑽到下方的銅，做出每個導通孔。|plasma;wavelength
+A crack in the [via] opened the circuit only when the board was hot.|導通孔裡的裂痕，只有在電路板發熱時才會造成斷路。|slurry;recipe
 
 @bias|n.|偏壓|3
 A higher [bias] pulls the ions toward the wafer with more force.|偏壓越高，就會用更大的力量把離子拉向晶圓。|humidity;wavelength
@@ -884,13 +929,16 @@ Titanium [nitride] looks like gold and makes cutting tools last longer.|氮化�
 Hot phosphoric acid removes the [nitride] but leaves the oxide almost untouched.|熱磷酸會去除氮化物，但幾乎不會傷到氧化物。|plasma;oxide
 The word [nitride] tells you that the film contains nitrogen.|nitride 這個字告訴你，薄膜裡含有氮。|oxide;fluoride
 
-@interconnect|n.|（晶片內的）連接導線；金屬互連|3
+@interconnect|n.|（晶片內或晶片間的）連接導線；互連|3|pack
 The [interconnect] is the network of tiny metal wires that joins the transistors together.|金屬互連是把電晶體連接起來的微小金屬線網路。|reticle;isolation
 Copper replaced aluminum in the [interconnect], because its resistance is lower.|銅在金屬互連中取代了鋁，因為銅的電阻較低。|photoresist;slurry
 A modern chip has more than ten layers of [interconnect] above the transistors.|現代晶片在電晶體上方有十幾層的金屬互連。|ultrapure water;epitaxy
 A break in the [interconnect] stops the signal from reaching the next transistor.|金屬互連一斷，訊號就到不了下一顆電晶體。|pellicle;wavelength
 As the [interconnect] wires get thinner, signals travel through them more slowly.|互連導線越來越細，訊號在其中傳送得就越慢。|etchant;furnace
 We finish the transistors first and then build the metal [interconnect] on top of them.|我們先完成電晶體，再在上面做金屬互連。|endpoint;foundry
+Copper pillars give a shorter [interconnect] between the chip and the substrate than wires do.|和打線相比，銅柱讓晶片和基板之間的連接更短。|photoresist;dopant
+As chips are stacked, the [interconnect] between them runs up and down, not only sideways.|晶片堆疊之後，它們之間的連接是上下走向，而不只是橫向。|reticle;cassette
+A broken [interconnect] inside the package cuts the signal between the two chips.|封裝體內的連接斷掉，會切斷兩顆晶片之間的訊號。|etchant;cleanroom
 
 @barrier layer|n.|阻障層|3
 A thin [barrier layer] stops copper from spreading into the oxide.|薄薄的阻障層阻止銅擴散到氧化層裡。|scribe line;edge bead
@@ -900,13 +948,16 @@ The [barrier layer] must be thin, so that there is enough room left for copper.|
 There is a hole in the [barrier layer], so copper leaked through it.|阻障層上有個洞，所以銅從那裡漏了過去。|yellow light;queue time
 This food bag has a [barrier layer] that keeps oxygen out.|這個食品袋有一層阻隔層，能把氧氣擋在外面。|hard mask;shopping bag
 
-@seed layer|n.|晶種層|3
+@seed layer|n.|晶種層|3|pack
 A thin copper [seed layer] is needed before we can start electroplating.|開始電鍍之前，需要一層薄的銅晶種層。|scribe line;gate oxide
 The [seed layer] carries the plating current across the wafer.|晶種層把電鍍電流傳導到整片晶圓。|gate oxide;pellicle
 If the [seed layer] has a gap, no copper will grow there during plating.|晶種層如果有缺口，電鍍時那裡就長不出銅。|yellow light;edge bead
 We sputter the [seed layer] and then plate thick copper on it.|我們先濺鍍晶種層，再在上面電鍍厚銅。|scribe line;air shower
 The [seed layer] is only a starting point for the plated copper, so it is very thin.|晶種層只是電鍍銅的起點，所以非常薄。|air shower;process window
 Plating the hole failed, because the [seed layer] did not reach the bottom.|這個孔電鍍失敗，因為晶種層沒有覆蓋到底部。|yellow light;gate oxide
+We sputter a [seed layer] on the wafer before we plate the bumps.|電鍍凸塊之前，我們先在晶圓上濺鍍一層晶種層。|scribe line;hot lot
+After the copper pillars are plated, the [seed layer] between them is etched away.|銅柱電鍍完成後，柱子之間的晶種層會蝕刻掉。|yellow light;gate oxide
+If the [seed layer] is left between the bumps, they will all be shorted together.|如果凸塊之間的晶種層沒有去除，所有凸塊就會短路在一起。|air shower;queue time
 
 @carrier gas|n.|載氣（輸送反應氣體的惰性氣體）|3
 Nitrogen is used as a [carrier gas] to bring the chemical vapor into the chamber.|氮氣用作載氣，把化學蒸氣帶進腔體。|seed layer;hard mask
@@ -1152,21 +1203,27 @@ The [load port] could not read the tag, so it did not accept the FOUP.|載入埠
 The overhead vehicle lowers the FOUP onto the [load port] at the front of the machine.|天車把 FOUP 降到機台前面的載入埠上。|air shower;process flow
 The [load port] is empty, so you can place the next FOUP on it.|載入埠是空的，所以可以把下一個 FOUP 放上去。|light source;yellow light
 
-@cassette|n.|晶圓匣（卡匣）|2
+@cassette|n.|晶圓匣（卡匣）|2|pack
 Each [cassette] has 25 slots, and each slot holds one wafer.|每個晶圓匣有 25 個槽，每個槽放一片晶圓。|reticle;foundry
 Older 200 mm fabs carry wafers in an open [cassette] instead of a closed FOUP.|較舊的 200 mm 晶圓廠用開放式晶圓匣搬運晶圓，而不是密閉的 FOUP。|plasma;slurry
 Slide the wafer into the [cassette] slowly, so that you do not scratch it.|慢慢把晶圓滑進晶圓匣，以免刮傷。|foundry;etchant
 Two wafers were in the same slot of the [cassette], so the robot stopped.|晶圓匣的同一個槽裡有兩片晶圓，所以機械手停了。|bunny suit;photoresist
 The robot counts the wafers in the [cassette] before it starts.|機械手開始前，會先數晶圓匣裡有幾片晶圓。|showerhead;pellicle
 Put the [cassette] on the machine with its open side facing the robot.|把晶圓匣放在機台上，開口朝向機械手。|scribe line;wavelength
+Put the cut wafers with their metal rings into the [cassette], one in each slot.|把切割好的晶圓連同金屬環放進卡匣，每個槽放一片。|plasma;foundry
+The taped wafer is wider than a normal one, so it needs a larger [cassette].|貼在膠帶框架上的晶圓比一般晶圓寬，所以需要較大的卡匣。|dopant;node
+The prober takes a wafer from the [cassette], tests it, and returns it to the same slot.|針測機從卡匣取出晶圓，測試後再放回同一個槽。|photon;recipe
 
-@hot lot|n.|急件批（優先處理的批次）|3
+@hot lot|n.|急件批（優先處理的批次）|3|pack
 This is a [hot lot], so it goes ahead of all the other wafers.|這是急件批，所以排在其他所有晶圓前面。|dummy wafer;scribe line
 The customer needs samples fast, so we run them as a [hot lot].|客戶急著要樣品，所以我們用急件批來跑。|carrier gas;dummy wafer
 Too many [hot lots] slow down all the normal lots.|急件批太多會拖慢所有一般批次。|load port;air shower
 Keep this machine free, because a [hot lot] will arrive in ten minutes.|把這台機台空出來，因為十分鐘後有一批急件會到。|yellow light;scribe line
 Customers pay extra for a [hot lot], because it never waits in line.|客戶會為急件批多付錢，因為它從不用排隊。|dummy wafer;backorder
 A normal lot takes 60 days, but a [hot lot] takes only 30.|一般批次要 60 天，急件批只要 30 天。|hard mask;wet bench
+The customer needs samples by Friday, so please run this as a [hot lot] through packaging.|客戶星期五之前要樣品，所以封裝時請把這批當急件處理。|seed layer;scribe line
+The [hot lot] goes straight to the next bonder, ahead of all the others.|急件批會直接送到下一台打線機，排在其他批之前。|gate oxide;wafer map
+Too many [hot lots] upset the test schedule, because we keep changing the sockets.|急件批太多會打亂測試排程，因為我們得一直更換測試座。|yellow light;carrier gas
 
 @WIP|n.|在製品（WIP）|2
 [WIP] means products that have been started but are not finished yet.|WIP 指已經開始生產但還沒完成的產品。|SOP;FOB
@@ -1192,21 +1249,27 @@ We cut the [queue time] at the furnace by starting lots earlier.|我們提早投
 Most of a wafer's time in the fab is [queue time], not processing time.|晶圓在廠內的時間大多是等候時間，而不是加工時間。|uptime;tool life
 If the machine goes down, move the lots quickly, or their [queue time] will run out.|如果機台停機，要趕快把批次移走，否則會超過等候時間限制。|melting point;warranty
 
-@excursion|n.|製程異常（製程突然偏離正常）|3
+@excursion|n.|製程異常（製程突然偏離正常）|3|pack
 The yield dropped suddenly because of a particle [excursion] in the etcher.|因為蝕刻機發生微粒異常，良率突然下降。|cassette;reticle
 We stopped the machine and held 40 lots after the [excursion] was found.|發現製程異常後，我們停下機台，並扣留了 40 批。|sunrise;tape-out
 Daily monitoring helps us catch an [excursion] before many wafers are damaged.|每天監控能幫助我們在許多晶圓受損之前就發現製程異常。|orientation;ingot
 The cause of the [excursion] was a leaking gas valve.|這次製程異常的原因是氣體閥漏氣。|baseline;junction
 Because of the [excursion], hundreds of wafers had to be scrapped.|因為這次製程異常，數百片晶圓必須報廢。|souvenir;sunrise
 The report explains how the [excursion] started and what we did to stop it.|報告說明製程異常如何開始，以及我們如何阻止它。|cleanroom;wavelength
+The test yield dropped from 98% to 80% in one day, so we reported an [excursion].|測試良率在一天內從 98% 掉到 80%，所以我們通報了製程異常。|exposure;etchant
+The [excursion] came from one bad roll of gold wire, and 12 lots were affected.|這次異常來自一捲不良的金線，影響了 12 批。|baseline;wavelength
+During the [excursion], we stopped the molding line and held all the shipments.|異常期間，我們停下壓模線，並暫停所有出貨。|bandgap;recipe
 
-@qualify|v.|驗證合格；認證（可用於生產）|2
+@qualify|v.|驗證合格；認證（可用於生產）|2|pack
 We must [qualify] the machine after maintenance before we run product wafers.|保養之後必須先驗證機台合格，才能跑產品晶圓。|scrap;dissolve
 It takes six months to [qualify] a new supplier of photoresist.|認證一家新的光阻供應商要六個月。|package;evaporate
 The new chamber is not [qualified] yet, so do not put any lots on it.|新的腔體還沒驗證合格，所以不要派任何批次上去。|scrap;postpone
 Run three test wafers to [qualify] the recipe, and check the results.|跑三片測試晶圓來驗證配方，並檢查結果。|erase;dissolve
 The customer visited our plant to [qualify] the new production line.|客戶來我們工廠認證新的生產線。|inhale;forget
 We [qualified] the pump by running it for 1,000 hours without a failure.|我們讓泵浦無故障運轉 1,000 小時，藉此驗證合格。|damage;resign
+We must [qualify] the new molding compound with 1,000 temperature cycles.|我們必須用 1,000 次溫度循環來驗證新的封裝膠材。|etch;deposit
+The customer has not [qualified] our copper wire yet, so we still use gold.|客戶還沒有認證我們的銅線，所以我們仍使用金線。|dissolve;expose
+It takes half a year to [qualify] a second packaging plant for car chips.|車用晶片要認證第二家封裝廠，需要半年的時間。|dissolve;dope
 
 @baseline|n.|基準（比較用的標準值）|2
 We compare every new recipe with the [baseline] to see if it is better.|我們把每個新配方和基準比較，看看是否更好。|backside;bias
@@ -1232,13 +1295,16 @@ A new lithography [tool] arrives in many boxes and takes weeks to install.|新�
 An etch [tool] can cost millions of dollars, so we keep it running day and night.|一台蝕刻機台可能要價數百萬美元，所以我們讓它日夜運轉。|byproduct;profile
 We test each [tool] with a dummy wafer after maintenance.|保養之後，我們用擋片測試每台機台。|dopant;ingot
 
-@process flow|n.|製程流程|2
+@process flow|n.|製程流程|2|pack
 The [process flow] lists every step in order, from the bare wafer to the finished chip.|製程流程依序列出每個步驟，從空白晶圓到完成的晶片。|laminar flow;wafer map
 We added a cleaning step to the [process flow] before the gate oxide.|我們在製程流程裡，閘極氧化之前加了一個清洗步驟。|cash flow;light source
 A 3 nm chip has more than a thousand steps in its [process flow].|3 奈米晶片的製程流程超過一千個步驟。|carrier gas;laminar flow
 Follow the [process flow], and do not skip any inspection.|依照製程流程進行，不要省略任何檢查。|yellow light;exchange rate
 This chart shows the [process flow] for the housing: casting, machining, painting, and packing.|這張圖顯示外殼的製程流程：鑄造、加工、塗裝和包裝。|airflow;cash flow
 If you change the order in the [process flow], the later layers may be damaged.|如果改變製程流程的順序，後面的層可能會受損。|dummy wafer;load port
+The [process flow] for this package has 40 steps, from grinding to packing.|這種封裝的製程流程有 40 個步驟，從研磨到包裝。|line width;wafer map
+In the new [process flow], we test the wafer before we add the bumps.|在新的製程流程中，我們先測試晶圓，再製作凸塊。|etch rate;air shower
+Draw the [process flow] and mark where each inspection takes place.|請畫出製程流程，並標出每個檢驗在哪裡進行。|etch rate;carrier gas
 
 @process engineer|n.|製程工程師|2
 The [process engineer] adjusts the recipe to keep the film thickness stable.|製程工程師調整配方，讓膜厚保持穩定。|security guard;polishing pad
@@ -1297,21 +1363,27 @@ Large chips need a low [defect density], or almost every chip will have a proble
 We count the particles and scratches on the wafer to work out the [defect density].|我們計算晶圓上的微粒和刮痕數量，算出缺陷密度。|threshold voltage;bandgap
 Cleaning the chamber more often cut the [defect density] by half.|更常清潔腔體，讓缺陷密度減少了一半。|wavelength;depth of focus
 
-@wafer map|n.|晶圓圖（標示每顆晶片良否的圖）|3
+@wafer map|n.|晶圓圖（標示每顆晶片良否的圖）|3|pack
 The [wafer map] shows which chips passed the test and which ones failed.|晶圓圖顯示哪些晶片通過測試、哪些沒通過。|carrier gas;polishing pad
 On the [wafer map], all the bad chips are in a ring near the edge.|在晶圓圖上，所有不良晶片都在靠近邊緣的一圈。|air shower;process flow
 A straight line of failures on the [wafer map] often means a scratch.|晶圓圖上的不良排成一直線，通常代表有刮痕。|price tag;road map
 We compared the [wafer maps] of ten wafers and saw the same pattern.|我們比較了十片晶圓的晶圓圖，看到相同的分布圖形。|carrier gas;yellow light
 Good chips are green and bad ones are red on the [wafer map].|在晶圓圖上，好的晶片是綠色，壞的是紅色。|light source;hard mask
 The assembly plant uses the [wafer map] to pick only the good chips.|封裝廠用晶圓圖只挑出好的晶片。|scribe line;air shower
+The die bonder reads the [wafer map] and skips the bad chips.|黏晶機讀取晶圓圖，跳過不良晶片。|carrier gas;etch rate
+We loaded the wrong [wafer map], so the machine picked bad chips and left the good ones.|我們載入了錯的晶圓圖，所以機台吸了不良晶片，卻留下良品。|bunny suit;gate oxide
+The tester sends a [wafer map] file to the packaging plant with each wafer.|測試機會把每片晶圓的晶圓圖檔案傳給封裝廠。|yellow light;scribe line
 
-@yield loss|n.|良率損失|2
+@yield loss|n.|良率損失|2|pack
 Particles are a major cause of [yield loss] in the fab.|微粒是晶圓廠良率損失的主要原因。|cost saving;yellow light
 The scratch caused a [yield loss] of 5 percent on this lot.|這道刮痕讓這批損失了 5% 的良率。|load port;step coverage
 Most of the [yield loss] comes from bad chips at the edge of the wafer.|大部分的良率損失來自晶圓邊緣的不良晶片。|cost saving;light source
 We found the source of the [yield loss] and brought the yield back to 95 percent.|我們找到良率損失的來源，讓良率回到 95%。|purchase order;yellow light
 Every percent of [yield loss] costs the company millions of dollars a year.|每 1% 的良率損失，每年會讓公司損失數百萬美元。|profit margin;step coverage
 The chart breaks down the [yield loss] by defect type, so we know what to fix first.|這張圖把良率損失依缺陷種類分開，所以我們知道要先改善什麼。|load port;queue time
+Broken wires caused most of the [yield loss] at final test.|最終測試的良率損失大多是斷線造成的。|carrier gas;etch rate
+Stacking 12 chips is risky, because one bad chip turns the whole stack into [yield loss].|堆疊 12 顆晶片風險很高，因為只要一顆不良，整疊就都成了良率損失。|line width;yellow light
+Cracks from dicing added another 1% to the [yield loss] this month.|切割造成的裂痕，讓這個月的良率損失又多了 1%。|cleanroom;wavelength
 
 # ── 氣體與化學品 ──
 @argon|n.|氬；氬氣|2

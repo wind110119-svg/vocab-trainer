@@ -72,29 +72,38 @@ Oil in this [circuit] flows from the pump through the valve to the cylinder and 
 Add a check valve to the hydraulic [circuit] so that the load cannot fall.|在油壓迴路裡加一個單向閥，負載才不會掉下來。|viscosity;voltage
 The clamp has its own [circuit], so its pressure stays constant when the main cylinder moves.|夾具有自己的迴路，所以主油壓缸動作時，夾具的壓力仍保持不變。|leakage;stroke
 
-@resistance|n.|電阻|2
+@resistance|n.|電阻|2|pack
 The [resistance] of this heater should be about 32 ohms.|這個加熱器的電阻應該大約是 32 歐姆。|voltage;current
 A long, thin wire has a higher [resistance] than a short, thick one.|又細又長的電線，電阻比又粗又短的高。|polarity;frequency
 Always measure the [resistance] of a part with the power off.|量零件的電阻時，一定要先斷電。|voltage;current
 If the [resistance] is zero, the coil is shorted.|如果電阻是零，線圈就是短路了。|frequency;polarity
 A loose connection increases the [resistance] and makes the terminal hot.|接觸不良會讓電阻變大，端子因此發熱。|frequency;copper
 The motor winding showed an unusually high [resistance] between two phases.|馬達繞組有兩相之間的電阻異常偏高。|frequency;polarity
+A crack in the solder joint makes its [resistance] go up.|銲點裡的裂痕會讓電阻上升。|frequency;polarity
+We measure the [resistance] of a chain of bumps to see if any one is broken.|我們量測一整串凸塊的電阻，看有沒有哪一顆斷了。|humidity;polarity
+A thicker copper wire has less [resistance], so it wastes less power.|較粗的銅線電阻較小，所以浪費的電力較少。|polarity;insulation
 
-@short circuit|n.|短路|2
+@short circuit|n.|短路|2|pack
 A [short circuit] in the cable made the breaker trip.|電纜短路，讓斷路器跳脫了。|power outage;voltage drop
 Water in the junction box caused a [short circuit].|接線盒進水造成短路。|voltage drop;power factor
 The fuse protects the board from a [short circuit].|保險絲保護電路板不受短路損害。|power factor;power consumption
 After the [short circuit], the wires were black and melted.|短路之後，電線都焦黑熔化了。|power factor;voltage drop
 Check for a [short circuit] between the output and ground.|檢查輸出端與地之間有沒有短路。|power factor;power consumption
 A worn cable rubbing on the frame can cause a [short circuit].|磨損的電纜和機架摩擦，可能造成短路。|power factor;power consumption
+Two bent wires touched inside the package and caused a [short circuit].|封裝體內兩條彎掉的線碰在一起，造成短路。|power supply;open circuit
+Extra solder between the balls can make a [short circuit].|錫球之間多餘的銲錫可能造成短路。|circuit breaker;open circuit
+The tester checks for a [short circuit] between neighboring pins first.|測試機會先檢查相鄰接腳之間有沒有短路。|power cord;light bulb
 
-@open circuit|n.|斷路；開路|3
+@open circuit|n.|斷路；開路|3|pack
 The tester shows an [open circuit], so the wire must be broken somewhere.|測試器顯示斷路，所以電線一定在某處斷了。|power factor;voltage drop
 An [open circuit] means no current can flow.|斷路代表沒有電流可以流過。|power factor;power consumption
 The heater stopped working because of an [open circuit] in the element.|加熱器不熱了，因為發熱管內部斷路。|power factor;power consumption
 When a fuse burns out, it creates an [open circuit] in the line.|保險絲燒斷時，會讓線路形成斷路。|power factor;power consumption
 If the sensor reads an [open circuit], the PLC shows an alarm.|如果感測器讀到斷路，PLC 會顯示警報。|power factor;voltage drop
 We found the [open circuit] at a loose terminal in the panel.|我們在配電盤裡一個鬆脫的端子找到斷路點。|power factor;power consumption
+A lifted wire gives an [open circuit], so no current flows through that pin.|線脫落會造成斷路，所以那支接腳沒有電流通過。|short circuit;power supply
+The missing solder ball left an [open circuit] between the chip and the board.|少了一顆錫球，讓晶片和電路板之間成為斷路。|short circuit;electric shock
+The joint broke only when it was hot, so the [open circuit] did not appear at 25°C.|銲點只有在高溫時才斷開，所以在 25°C 時看不到斷路。|power cord;short circuit
 
 @conductor|n.|導體；導線|2
 Copper is a good [conductor] of electricity, so most wires use it.|銅是電的良導體，所以大部分電線都用銅。|resistor;capacitor
@@ -200,7 +209,7 @@ We measured a [voltage drop] of 12 V across the old terminal.|我們在舊端子
 A sudden [voltage drop] can reset the PLC.|突然的電壓下降可能讓 PLC 重新啟動。|power factor;leakage current
 The [voltage drop] in the cable should be less than 3 percent.|電纜的電壓降應該小於 3%。|power factor;leakage current
 
-@leakage current|n.|漏電流|3|semi
+@leakage current|n.|漏電流|3|semi,pack
 High [leakage current] means the insulation may be damaged.|漏電流偏高，表示絕緣可能受損了。|power factor;voltage drop
 The earth leakage breaker trips when the [leakage current] exceeds 30 mA.|漏電流超過 30 mA，漏電斷路器就會跳脫。|power factor;power consumption
 Moisture in the motor increased the [leakage current].|馬達受潮使漏電流增加。|power factor;power consumption
@@ -210,6 +219,9 @@ Long inverter cables can create [leakage current] that trips the breaker.|過長
 As the gate oxide gets thinner, the [leakage current] through it goes up.|閘極氧化層越薄，穿過它的漏電流就越大。|aspect ratio;queue time
 A high [leakage current] drains the phone battery even when the chip is idle.|漏電流太高，即使晶片閒置也會耗掉手機電池的電。|light source;etch rate
 FinFETs reduce the [leakage current], because the gate controls the channel better.|FinFET 能降低漏電流，因為閘極更能控制通道。|numerical aperture;market share
+Water inside the package raised the [leakage current] between the pins.|封裝體內的水氣，讓接腳之間的漏電流升高。|circuit board;power cord
+Chips with too much [leakage current] are placed in the reject bin.|漏電流太大的晶片，會放到不良品的類別。|wire harness;light bulb
+A static shock damaged the input, and its [leakage current] became 100 times higher.|靜電放電損壞了輸入端，使漏電流變成原來的 100 倍。|circuit breaker;push button
 
 @fluctuate|v.|波動；上下變動|3|buy,hyd
 The voltage [fluctuates] when the welding machines are running.|電焊機在運轉時，電壓會波動。|dissipate;discharge
@@ -281,15 +293,18 @@ Each new node makes the [transistor] smaller, faster, and less power-hungry.|每
 The [transistors] are built in the silicon first, and the metal wires come later.|電晶體先做在矽裡，之後才做金屬導線。|reticle;polishing pad
 A [transistor] works like a tiny switch with a gate that opens and closes it.|電晶體就像一個微小的開關，由閘極控制開和關。|wafer;dopant
 
-@circuit board|n.|電路板|1
+@circuit board|n.|電路板|1|pack
 The [circuit board] inside the controller is covered with dust.|控制器裡面的電路板布滿灰塵。|electric shock;voltage drop
 Hold the [circuit board] by its edges and wear a wrist strap.|拿電路板要拿邊緣，而且要戴靜電手環。|power cord;power strip
 Water damaged the [circuit board], so we have to replace it.|電路板泡水壞了，所以我們必須換掉。|voltage drop;power outage
 The supplier solders all the chips onto the [circuit board] by machine.|供應商用機器把所有晶片焊到電路板上。|power cord;voltage drop
 A burn mark on the [circuit board] showed where the short circuit was.|電路板上的燒痕顯示短路發生的位置。|power strip;extension cord
 Every [circuit board] is tested before it is installed in the machine.|每片電路板在裝進機器之前都要測試。|power outage;magnetic field
+The solder balls connect the package to the [circuit board].|錫球把封裝體連接到電路板。|power outage;light bulb
+The [circuit board] bent when it fell, and two chips came off.|電路板摔落時彎了，兩顆晶片脫落下來。|magnetic field;short circuit
+Put the test socket on a [circuit board] that links it to the tester.|把測試座裝在電路板上，讓它與測試機連接。|voltage drop;electric shock
 
-@chip#1|n.|晶片|1|semi
+@chip#1|n.|晶片|1|semi,pack
 The factory that makes these [chips] needs extremely clean rooms.|製造這些晶片的工廠需要極度潔淨的無塵室。|magnet;fuse
 The main [chip] on the board controls all the inputs and outputs.|板子上的主晶片控制所有輸入輸出。|magnet;fuse
 Taiwan makes most of the world's advanced [chips].|全世界大部分的先進晶片是台灣製造的。|magnet;electrician
@@ -299,6 +314,9 @@ This sensor has a small [chip] that processes the signal.|這顆感測器內有�
 Hundreds of [chips] are made on one wafer at the same time.|一片晶圓上會同時做出數百顆晶片。|foundry;furnace
 A modern [chip] is built layer by layer in more than a thousand steps.|現代的晶片要經過一千多個步驟，一層一層做出來。|cleanroom;solvent
 This [chip] failed the test because of a short between two metal lines.|這顆晶片沒有通過測試，因為兩條金屬線之間短路。|etchant;foundry
+The [chip] is glued to the lead frame and then covered with black plastic.|晶片黏在導線架上，然後用黑色塑膠包覆。|voltage;fuse
+Five [chips] are stacked in this package, and each is thinner than a hair.|這個封裝體裡疊了五顆晶片，每顆都比頭髮還薄。|battery;plug
+We test every [chip] twice, once on the wafer and once after packaging.|每顆晶片我們都測兩次，一次在晶圓上，一次在封裝後。|outlet;frequency
 
 @LED|n.|發光二極體；LED|1
 A green [LED] shows that the sensor detects the target.|綠色 LED 亮代表感測器偵測到目標物。|plug;magnet
@@ -383,13 +401,16 @@ When the [solenoid] is energized, the plunger moves forward.|電磁線圈通電�
 You can hear a click when the [solenoid] switches.|電磁線圈切換時你會聽到喀的一聲。|thermocouple;potentiometer
 Replace the [solenoid] but keep the valve body on the manifold.|只要換電磁線圈，閥體留在集合塊上。|thermocouple;potentiometer
 
-@heat sink|n.|散熱片|3
+@heat sink|n.|散熱片|3|pack
 The power transistor is mounted on an aluminum [heat sink].|功率電晶體裝在一片鋁製散熱片上。|light bulb;power strip
 Dust on the [heat sink] made the inverter overheat.|散熱片上的灰塵讓變頻器過熱了。|light bulb;setpoint
 Put a thin layer of thermal paste between the chip and the [heat sink].|在晶片和散熱片之間塗一層薄薄的散熱膏。|power strip;light bulb
 The [heat sink] fins should be vertical so that hot air can rise.|散熱片的鰭片要垂直，熱空氣才能往上排。|power strip;extension cord
 A larger [heat sink] keeps the drive below 60°C.|大一點的散熱片能讓驅動器保持在 60°C 以下。|light bulb;ferrule
 The [heat sink] is too hot to touch after an hour of operation.|運轉一小時後，散熱片燙到不能碰。|power strip;extension cord
+The [heat sink] is pressed onto the back of the flip chip.|散熱片壓在覆晶的背面上。|power cord;leakage current
+A heavy [heat sink] can crack the solder joints when the board is shaken.|電路板受到振動時，沉重的散熱片可能會讓銲點裂開。|wiring diagram;voltage drop
+Without a [heat sink], this 50-watt chip would burn out in seconds.|沒有散熱片的話，這顆 50 瓦的晶片幾秒就會燒毀。|light bulb;electricity bill
 
 @cooling fan|n.|散熱風扇|1
 The [cooling fan] on the cabinet door has stopped turning.|電控箱門上的散熱風扇不轉了。|light bulb;wiring diagram
@@ -567,13 +588,16 @@ We [crimp] about 500 terminals a day for the wire harnesses.|我們每天為線�
 A well-[crimped] terminal cannot be pulled off by hand.|壓接良好的端子用手是拉不掉的。|dissipate;fluctuate
 Check the [crimp] height with a micrometer after you change the die.|換模之後，用分厘卡檢查壓接高度。|dissipate;fluctuate
 
-@solder|v./n.|焊接（電子焊錫）；焊錫|2
+@solder|v./n.|焊接（電子焊錫）；焊錫|2|pack
 [Solder] the wires to the board and cover them with heat shrink tubing.|把電線焊到板子上，再用熱縮套管包起來。|dissipate;isolate
 This [solder] joint looks cold and may crack later.|這個焊點看起來是冷焊，之後可能會裂開。|fuse;magnet
 Lead-free [solder] needs a higher temperature than the old kind.|無鉛焊錫需要比舊式焊錫更高的溫度。|crimp;fuse
 The technician [soldered] a new capacitor onto the power board.|技術員在電源板上焊了一顆新的電容。|isolate;dissipate
 Do not breathe in the smoke when you [solder].|焊錫時不要吸入煙霧。|crimp;isolate
 The sensor stopped working because a [solder] joint broke from vibration.|振動造成一個焊點斷掉，感測器就不動作了。|fuse;magnet
+Lead-free [solder] needs a hotter oven than the old kind with lead.|無鉛銲錫比舊的含鉛銲錫需要更熱的爐子。|insulation;fuse
+The [solder] under the chip melted, and the chip moved out of position.|晶片下方的銲錫熔化了，晶片因此移位。|polarity;voltage
+A small cap of [solder] on each copper pillar joins it to the substrate.|每根銅柱頂端的一小塊銲錫，把它和基板接合。|insulation;current
 
 @wire harness|n.|線束|3
 The supplier makes the [wire harness] that connects all the sensors to our control panel.|供應商幫我們做線束，把所有感測器連到控制盤。|cooling fan;light bulb
@@ -650,7 +674,7 @@ The [electrical tape] on the old joint was dry and falling off.|舊接頭上的�
 Bring a roll of [electrical tape] and some cable ties to the site.|帶一捲電火布和一些束線帶到現場。|heat sink;cooling fan
 Heat shrink tubing looks neater than [electrical tape].|熱縮套管看起來比電火布整齊。|solar panel;light bulb
 
-@copper|n.|銅|2|mat,semi
+@copper|n.|銅|2|mat,semi,pack
 Most power cables are made of [copper] because it conducts well.|大部分電源電纜用銅做，因為導電性好。|rubber;steel
 The price of [copper] went up 20 percent this year.|今年銅價漲了兩成。|insulation;frequency
 Thieves stole the [copper] cables from the construction site.|小偷偷走了工地的銅電纜。|polarity;insulation
@@ -663,6 +687,9 @@ Add tin to [copper], and you get bronze.|在銅裡加入錫，就得到青銅。
 Most chips use [copper] for the wires because its resistance is lower than aluminum's.|大多數晶片用銅做導線，因為它的電阻比鋁低。|photoresist;quartz
 [Copper] is hard to etch with plasma, so we polish it instead.|銅很難用電漿蝕刻，所以我們改用研磨。|photoresist;polysilicon
 A barrier layer keeps the [copper] wires from spreading into the oxide.|阻障層防止銅導線擴散到氧化層裡。|argon;quartz
+[Copper] wire is cheaper than gold but harder to bond.|銅線比金線便宜，但比較難打線。|rubber;electricity
+The [copper] in the lead frame carries heat away from the chip.|導線架裡的銅能把熱從晶片帶走。|insulation;static electricity
+Bare [copper] oxidizes in the oven, so we fill the oven with nitrogen.|裸露的銅在爐子裡會氧化，所以我們在爐中充滿氮氣。|glass;electricity
 
 @grounding|n.|接地|2|safety
 Proper [grounding] of the machine protects people from electric shock.|機器確實接地，可以保護人員不會觸電。|polarity;voltage drop
@@ -742,7 +769,7 @@ Set the [overcurrent] protection to 110 percent of the rated current.|把過電�
 Repeated [overcurrent] events can damage the motor windings.|一再發生過電流，可能損壞馬達繞組。|polarity;insulation
 The PLC records the time of every [overcurrent] trip.|PLC 會記錄每次過電流跳脫的時間。|polarity;continuity
 
-@overheat|v.|過熱|2|hyd
+@overheat|v.|過熱|2|hyd,pack
 The motor [overheated] because the cooling fan was blocked.|散熱風扇被擋住，所以馬達過熱了。|fluctuate;connect
 If the cabinet [overheats], the inverter will stop automatically.|電控箱一過熱，變頻器就會自動停機。|fluctuate;connect
 Do not run the pump dry, or it will [overheat].|泵浦不要空轉，否則會過熱。|fluctuate;connect
@@ -752,6 +779,9 @@ A temperature sensor stops the heater before it [overheats].|溫度感測器會�
 The oil [overheats] when the relief valve stays open for a long time.|釋壓閥長時間開著時，油就會過熱。|retract;freeze
 If the cooler is dirty, the hydraulic system will [overheat] in summer.|冷卻器如果髒了，液壓系統夏天就會過熱。|freeze;extend
 The tank is too small, so the oil [overheats] after two hours of work.|油箱太小，所以工作兩小時後油就過熱。|rust;retract
+A void under the chip made one corner [overheat].|晶片下方的空洞，讓一個角落過熱。|solder;reset
+The chip [overheated] in the socket, because the cooling plate did not touch it.|晶片在測試座裡過熱，因為冷卻板沒有接觸到它。|dissipate;solder
+If the stacked chips [overheat], the memory begins to lose data.|如果堆疊的晶片過熱，記憶體就會開始遺失資料。|solder;connect
 
 @surge protector|n.|突波保護器|3
 Install a [surge protector] to protect the PLC from lightning.|裝一個突波保護器，保護 PLC 不受雷擊損害。|cooling fan;terminal block
@@ -1154,7 +1184,7 @@ The [oscilloscope] showed short spikes every time the welder started.|示波器�
 Connect the probe of the [oscilloscope] to the pulse output.|把示波器的探棒接到脈波輸出端。|charger;thermostat
 The lab has a four-channel [oscilloscope] for testing circuit boards.|實驗室有一台四通道示波器，用來測試電路板。|charger;thermostat
 
-@probe|n.|探棒；測試棒|2
+@probe#1|n.|探棒；測試棒|2
 Touch the red [probe] to the positive terminal.|把紅色探棒接觸正極端子。|fuse;buzzer
 The tip of the [probe] is sharp enough to pierce the insulation.|探棒的尖端夠尖，可以刺穿絕緣層。|fuse;plug
 Hold both [probes] by the plastic handles, not by the metal tips.|兩支探棒都要握塑膠握把，不要握金屬尖端。|plug;resistor
@@ -1162,13 +1192,16 @@ One [probe] of the multimeter has a broken wire.|三用電錶的一支探棒斷�
 Use a thin [probe] to reach the pins inside the connector.|用細的探棒伸進接頭裡碰插針。|fuse;magnet
 A temperature [probe] is placed in the oil tank.|油箱裡放了一支溫度探棒。|plug;magnet
 
-@continuity|n.|導通|3
+@continuity|n.|導通|3|pack
 Check the [continuity] of each wire before you connect the sensors.|接感測器之前，先檢查每條電線是否導通。|frequency;setpoint
 There is no [continuity], so the cable must be broken inside.|量不到導通，所以電纜內部一定斷了。|polarity;frequency
 The meter beeps when it finds [continuity] between the two points.|兩點之間導通時，電錶會嗶一聲。|frequency;insulation
 A [continuity] test is done on every wire harness before shipment.|每條線束出貨前都要做導通測試。|polarity;frequency
 We found [continuity] between the motor frame and phase U, which is a fault.|我們量到馬達外殼和 U 相之間導通，這是故障。|polarity;frequency
 Set the multimeter to [continuity] mode and touch the two ends of the fuse.|把三用電錶切到導通檔，碰觸保險絲的兩端。|polarity;frequency
+The first test checks the [continuity] of each pin, to be sure that every wire is connected.|第一項測試是檢查每支接腳的導通，確認每條線都有接上。|frequency;polarity
+No [continuity] on pin 5 means that its wire is broken.|第 5 腳沒有導通，表示它的線斷了。|overcurrent;insulation
+Bad [continuity] on many pins usually comes from a dirty socket.|很多接腳導通不良，通常是因為測試座髒了。|electricity bill;polarity
 
 @electrician|n.|電工；電氣技術員|1
 Only a licensed [electrician] may work on the main panel.|只有持證電工可以在總配電盤上作業。|investor;broker
@@ -1202,13 +1235,16 @@ Please send a copy of the [electricity bill] to accounting.|請把電費單影�
 Running the heaters at night lowers the [electricity bill].|晚上開加熱器可以降低電費。|power factor;power outage
 The [electricity bill] shows both the energy used and the peak demand.|電費單上同時列出用電量和最高需量。|power factor;power outage
 
-@dissipate|v.|散（熱）；消散|3
+@dissipate|v.|散（熱）；消散|3|pack
 The heat sink helps [dissipate] heat from the transistor.|散熱片幫助電晶體散熱。|energize;trigger
 The cabinet is too small to [dissipate] the heat from the inverters.|電控箱太小，散不掉變頻器的熱。|energize;trigger
 The brake resistor [dissipates] the energy when the motor slows down.|馬達減速時，煞車電阻會把能量消耗掉。|energize;trigger
 How much power can this enclosure [dissipate] without a fan?|這個箱體不加風扇的話能散掉多少熱功率？|energize;trigger
 Most of the energy is [dissipated] as heat in the resistor.|大部分能量在電阻上以熱的形式散掉了。|energize;trigger
 The smell from the burned cable took two days to [dissipate].|燒焦電纜的氣味花了兩天才散掉。|energize;trigger
+A copper pad under the package helps [dissipate] heat into the board.|封裝體底部的銅墊，有助於把熱散到電路板。|store;detect
+Stacked chips cannot [dissipate] heat easily, because the middle ones are covered.|堆疊的晶片不容易散熱，因為中間的晶片被蓋住了。|insulate;detect
+This package can [dissipate] 5 watts without a fan.|這種封裝不用風扇就能散掉 5 瓦的熱。|crimp;reset
 
 @cable gland|n.|電纜固定頭；格蘭頭|3
 Use a [cable gland] where the cable enters the cabinet.|電纜進入電控箱的地方要用電纜固定頭。|heat sink;light bulb
@@ -1285,7 +1321,7 @@ Clean the [float switch] so the sludge does not stop it from moving.|清潔浮�
 The coolant tank has two [float switches], one for high and one for low level.|切削液槽有兩個浮球開關，一個測高液位，一個測低液位。|heat sink;cable gland
 The cable of the [float switch] was too short to reach the bottom.|浮球開關的線太短，到不了底部。|cable gland;power outage
 
-@integrated circuit|n.|積體電路（IC）|3|semi
+@integrated circuit|n.|積體電路（IC）|3|semi,pack
 An [integrated circuit] contains many transistors on one small chip.|一顆積體電路在一小片晶片上包含許多電晶體。|power factor;solar panel
 The [integrated circuit] on the board got too hot and failed.|板子上的積體電路過熱壞掉了。|power factor;cable gland
 Taiwan is one of the biggest [integrated circuit] producers in the world.|台灣是全世界最大的積體電路生產地之一。|power factor;solar panel
@@ -1295,6 +1331,9 @@ The engineer replaced the [integrated circuit] and the board worked again.|工�
 The first [integrated circuit] in 1958 had only a few parts on one piece of germanium.|1958 年的第一顆積體電路，在一片鍺上只有幾個元件。|wet bench;light source
 An [integrated circuit] is made by adding, printing, and etching many thin layers.|積體電路是經過沉積、印製圖形和蝕刻許多薄層做成的。|carrier gas;polishing pad
 Before this [integrated circuit], we needed fifty separate transistors to do the same job.|在這顆積體電路出現之前，我們需要五十顆獨立的電晶體才能做同樣的事。|air shower;scribe line
+The [integrated circuit] is only 2 mm wide, but its package is 7 mm wide.|這顆積體電路只有 2 mm 寬，但它的封裝寬 7 mm。|power outage;voltage drop
+Static from your hand can destroy an [integrated circuit], so wear a wrist strap.|手上的靜電可能毀掉積體電路，所以要戴靜電手環。|electric shock;cable tray
+Each [integrated circuit] is tested after packaging to make sure that all its pins work.|每顆積體電路封裝後都會測試，確認所有接腳都正常。|emergency stop;extension cord
 
 @firmware|n.|韌體|3|it,service
 Update the [firmware] of the inverter before connecting it to the network.|變頻器連上網路前，先更新它的韌體。|insulation;magnet

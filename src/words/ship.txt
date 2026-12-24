@@ -97,7 +97,7 @@ Our company is the [shipper], so our name goes in the "From" box.|我們公司�
 The carrier asked the [shipper] to confirm the weight of each crate.|貨運公司請託運人確認每個木箱的重量。|address;label
 The [shipper] paid the freight, so the consignee pays nothing on delivery.|託運人已經付了運費，所以收貨人收貨時不用付錢。|label;vessel
 
-@carrier|n.|運輸公司；承運人|2
+@carrier#1|n.|運輸公司；承運人|2
 Our [carrier] moves the goods by truck and by ship.|我們配合的運輸公司用卡車和船來運貨。|consignee;label
 We changed to another [carrier] because the old one lost two of our boxes.|我們換了一家貨運公司，因為原本那家弄丟了我們兩箱貨。|label;permit
 The [carrier] charges extra for anything longer than three meters.|超過三公尺的東西，貨運公司會加收費用。|carton;consignee
@@ -352,7 +352,7 @@ We need a special [container] with an open top for this tall machine.|這台機�
 Keep the cleaning oil in a closed metal [container].|清洗油要放在密閉的金屬容器裡。|route;border
 The empty [container] must go back to the port by Friday.|空櫃必須在星期五前還到港口。|signature;label
 
-@package|n.|包裹|1
+@package#1|n.|包裹|1
 A [package] came for you this morning; it's on your desk.|今天早上有你的包裹，放在你桌上。|warehouse;truck
 The [package] was too big for the mailbox, so I went to the post office.|包裹太大，放不進信箱，所以我去了郵局一趟。|address;route
 Open the [package] carefully, because there is glass inside.|小心打開包裹，裡面有玻璃。|deadline;route
@@ -406,7 +406,7 @@ Fold the empty [cartons] flat and put them in the recycling bin.|把空紙箱折
 Use a stronger [carton], because this one can't hold 25 kg.|換堅固一點的紙箱，這個撐不住 25 公斤。|label;address
 The [carton] is marked "Fragile," so please put it on top.|這個紙箱上標示「易碎」，請放在最上面。|weight;border
 
-@packaging|n.|包裝（材料、方式）|2
+@packaging#1|n.|包裝（材料、方式）|2
 Better [packaging] would protect the surface from scratches.|包裝做好一點，就能避免表面刮傷。|address;weight
 Please keep the original [packaging] in case you need to return the product.|請保留原包裝，以免之後需要退貨。|destination;ETA
 The [packaging] is made from recycled paper, so it can be recycled again.|這個包裝是用再生紙做的，所以還能再回收。|tariff;weight
@@ -522,7 +522,7 @@ The [oversized] crate did not fit through the warehouse door.|這個超大的木
 The police must guide the truck when it carries an [oversized] load.|卡車載運超大貨物時，必須由警察引導。|overdue;estimated
 We cut the frame into two parts to avoid [oversized] freight charges.|我們把機架分成兩段，免得被收超大件運費。|upright;fragile
 
-@moisture|n.|濕氣；水分|2|chem,hyd,plastic
+@moisture|n.|濕氣；水分|2|chem,hyd,plastic,pack
 The plastic bag keeps [moisture] away from the metal parts.|塑膠袋可以讓金屬零件不受潮。|signature;weight
 [Moisture] inside the container can cause rust during a long sea trip.|長途海運時，貨櫃裡的濕氣會造成生鏽。|signature;freight
 Keep the resin in a dry room, because it absorbs [moisture] from the air.|塑膠粒要放在乾燥的房間，因為會吸收空氣中的水分。|freight;surcharge
@@ -535,6 +535,9 @@ The dryer takes the [moisture] out of the air before it reaches the cylinders.|�
 Just 0.2% [moisture] in the pellets is enough to cause silver lines on the parts.|塑膠粒只要含有 0.2% 的水分，零件上就會出現銀線。|freight;voltage
 Test the [moisture] in the nylon before molding; it must be below 0.1%.|成型前要測尼龍的含水量，必須低於 0.1%。|duty;noise
 [Moisture] breaks down PET when it is melted, so dry the resin at 160°C first.|PET 熔化時水分會使它分解，所以要先以 160°C 烘乾原料。|freight;packaging
+Trapped [moisture] turns to steam in the oven and cracks the package.|封裝體裡的濕氣在爐中變成蒸汽，把封裝體撐裂。|cargo;tape
+Seal the bag at once, so that the chips do not pick up [moisture].|請立刻封好袋子，晶片才不會吸到濕氣。|freight;duty
+[Moisture] can enter a plastic package along the metal leads.|濕氣可能沿著金屬引腳進入塑膠封裝體。|cargo;foam
 
 @shipping mark|n.|嘜頭（外箱標記）|3
 The [shipping mark] on each carton shows the buyer's name and the box number.|每個紙箱上的嘜頭會標示買方名稱和箱號。|lead time;air freight
@@ -568,13 +571,16 @@ Because only half of the order is ready, we suggest a [partial shipment].|因為
 Two [partial shipments] will cost more than sending all the goods at once.|分兩批出貨會比一次全部出貨還貴。|net weight;packing list
 This is only a [partial shipment]; the other ten valves will be sent on Friday.|這只是第一批，另外十顆閥星期五會寄出。|lead time;tracking number
 
-@desiccant|n.|乾燥劑|3
+@desiccant|n.|乾燥劑|3|pack
 Put two bags of [desiccant] in the box to keep the parts dry.|在箱子裡放兩包乾燥劑，讓零件保持乾燥。|rust;moisture
 The [desiccant] absorbs moisture from the air inside the crate.|乾燥劑會吸收木箱內空氣中的濕氣。|label;strap
 Don't eat the [desiccant]; it is only there to keep the food dry.|乾燥劑不能吃，那只是用來讓食物保持乾燥的。|label;surcharge
 For sea freight, we hang bags of [desiccant] inside the container.|走海運時，我們會在貨櫃裡掛幾包乾燥劑。|rust;moisture
 The [desiccant] changes color when it is full of water.|乾燥劑吸飽水分時會變色。|surcharge;strap
 Without [desiccant], water may form on the metal during the trip.|如果沒放乾燥劑，運送途中金屬表面可能會結水珠。|freight;congestion
+Each dry bag for the chips has two packs of [desiccant] inside.|每個裝晶片的乾燥袋裡，都放了兩包乾燥劑。|bubble wrap;freight
+The [desiccant] was old and could not absorb any more water, so the chips got damp.|乾燥劑太舊，無法再吸水，所以晶片受潮了。|carton;pallet
+Leave the [desiccant] in the sealed bag until you are ready to solder the parts.|準備銲接零件之前，乾燥劑要留在密封袋裡。|freight;courier
 
 @fumigation|n.|燻蒸（除蟲）處理|3
 Wooden crates need [fumigation] to kill insects before export.|木箱在出口前需要燻蒸處理來殺蟲。|congestion;insurance

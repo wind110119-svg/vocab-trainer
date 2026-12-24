@@ -210,13 +210,16 @@ The serial number makes each machine [traceable] after it is sold.|有了序號�
 All welds should be [traceable] to the welder who made them.|每道焊道都應該能追溯到施焊的焊工。|cosmetic;oversize
 Use only [traceable] reference standards when you calibrate our gauges.|校正我們的量具時，只能用可追溯的參考標準件。|cosmetic;defective
 
-@visual inspection|n.|目視檢驗|2
+@visual inspection|n.|目視檢驗|2|pack
 A [visual inspection] showed rust on the surface.|目視檢驗發現表面有鏽。|calibration;repeatability
 Scratches and dents are found by [visual inspection].|刮傷和凹痕是靠目視檢驗找出來的。|calibration;traceability
 Good lighting is very important for accurate [visual inspection].|良好的照明對準確的目視檢驗非常重要。|calibration;outlier
 The welds passed [visual inspection] but failed the X-ray test.|焊道通過了目視檢驗，但 X 光檢測沒過。|calibration;traceability
 [Visual inspection] alone cannot find cracks inside the material.|光靠目視檢驗，找不到材料內部的裂縫。|calibration;traceability
 Do a quick [visual inspection] of the hoses before you start the pump.|啟動泵浦前，先快速目視檢查一下軟管。|traceability;evidence
+During [visual inspection], a camera checks the leads and the marking of each package.|目視檢驗時，相機會檢查每顆封裝體的引腳和刻印。|corrective action;control chart
+[Visual inspection] cannot find voids under the chip, so we also use X-ray.|目視檢驗找不到晶片下方的空洞，所以我們也用 X 光。|management review;root cause
+We do a [visual inspection] of the wires before the plastic covers them.|在塑膠覆蓋銲線之前，我們會對線做目視檢驗。|failure mode;quality manual
 
 @first article inspection|n.|首件檢驗|3
 Mass production cannot start until the [first article inspection] is approved.|首件檢驗核准之前，不能開始量產。|repeatability;lot number
@@ -274,13 +277,16 @@ Without a [checklist], it is easy to forget a step.|沒有檢查表，很容易�
 The inspector signs the [checklist] when everything is OK.|全部沒問題時，檢驗員會在檢查表上簽名。|lot;sampling
 Please update the [checklist] after the design change.|設計變更後，請更新檢查表。|lot;sampling
 
-@sampling|n.|抽樣|2
+@sampling|n.|抽樣|2|pack
 We use [sampling] instead of checking every part.|我們用抽樣，而不是每個零件都檢查。|checklist;rework
 [Sampling] saves time, but some defects may not be found.|抽樣可以省時間，但有些不良可能抓不到。|rework;checklist
 The [sampling] size depends on the lot size.|抽樣數量取決於批量大小。|rework;checklist
 Random [sampling] gives a better picture of the whole lot.|隨機抽樣比較能反映整批的狀況。|rework;scrap
 Our [sampling] found no defects, so the lot was accepted.|我們抽樣沒發現不良，所以這批允收。|rework;scrap
 After three good lots, we can reduce [sampling] to five pieces.|連續三批良好之後，抽樣就可以減到五件。|rework;scrap
+Pulling a wire destroys it, so this check is done only by [sampling].|拉線會把線弄斷，所以這項檢查只能用抽樣進行。|100% inspection;calibration
+Our [sampling] is five units per lot for the shear test.|推力測試我們每批抽樣五顆。|yield;recurrence
+With [sampling], we may miss a problem that affects only a few chips.|用抽樣的話，我們可能會漏掉只影響少數晶片的問題。|100% inspection;traceability
 
 @sampling plan|n.|抽樣計畫|3
 Our [sampling plan] for incoming parts follows ISO 2859-1.|我們進料的抽樣計畫依照 ISO 2859-1。|lot number;disposition
@@ -298,7 +304,7 @@ Find the [AQL] in the sampling table to get the accept number.|在抽樣表裡�
 With an [AQL] of 2.5, we can accept up to three defects in this lot.|AQL 是 2.5 時，這批最多可以接受三件不良。|CMM;lot number
 Cosmetic defects usually have a higher [AQL] than safety defects.|外觀缺點的 AQL 通常比安全缺點高。|CMM;lot number
 
-@lot|n.|批；批次|2|mfg,semi
+@lot|n.|批；批次|2|mfg,semi,pack
 This [lot] contains 500 pieces, so we will check 50 samples.|這批有 500 件，所以我們會抽 50 件。|CMM;auditor
 The whole [lot] was rejected because of rust.|整批因為生鏽被判退。|AQL;CMM
 Do not mix parts from different [lots] in the same box.|不同批的零件不要混在同一箱。|CMM;waiver
@@ -310,16 +316,22 @@ We can trace every part back to its material [lot].|我們可以把每個零件�
 A [lot] usually has 25 wafers that travel through the fab together.|一批通常有 25 片晶圓，一起在晶圓廠裡流動。|reticle;scrubber
 Hold this [lot], because the film is too thick on three wafers.|把這批扣住，因為有三片晶圓的膜太厚。|wavelength;notch
 We split the [lot] and ran half of it with the new recipe.|我們把這一批分開，一半用新配方跑。|chamber;stepper
+Every [lot] gets a label with the wafer number and the packaging date.|每一批都有標籤，標示晶圓編號和封裝日期。|audit;roundness
+If two units in the sample fail, we hold the whole [lot].|如果樣品中有兩顆不合格，我們就扣住整批。|caliper;tolerance
+Chips from one wafer are kept in the same [lot] through packaging and testing.|同一片晶圓的晶片，在封裝和測試過程中都留在同一批。|calibration;severity
 
-@lot number|n.|批號|2
+@lot number|n.|批號|2|pack
 Write the [lot number] on every box before it goes to the warehouse.|每一箱入庫前都要寫上批號。|CMM;burr
 With the [lot number], we can find which steel bar the part came from.|有了批號，就能查出這個零件是用哪根鋼棒做的。|AQL;checklist
 The [lot number] on the label does not match the certificate.|標籤上的批號跟證明書對不起來。|AQL;checklist
 Please tell us the [lot number] of the defective bearings.|請告訴我們不良軸承的批號。|CMM;outlier
 Each [lot number] is recorded in the system when the parts arrive.|零件到貨時，每個批號都會登錄在系統裡。|AQL;checklist
 The [lot number] is printed on the side of the package.|批號印在包裝側面。|CMM;defect rate
+The [lot number] on the package tells us which wafer the chip came from.|封裝體上的批號，能告訴我們晶片來自哪片晶圓。|control chart;severity
+The laser printed the wrong [lot number] on 3,000 packages.|雷射在 3,000 顆封裝體上刻了錯的批號。|root cause;first article inspection
+Give me the [lot number], and I can find the test data for those chips.|給我批號，我就能查到那些晶片的測試資料。|dial indicator;acceptance criteria
 
-@pass|v.|通過（檢驗、測試）|1
+@pass|v.|通過（檢驗、測試）|1|pack
 All 20 samples [passed] the pressure test without any leaks.|20 個樣品全部通過耐壓測試，沒有任何洩漏。|reject;scrap
 The machine [passed] the final inspection, so we can ship it tomorrow.|機器通過了最終檢驗，所以明天可以出貨。|fail;scrap
 If the part does not [pass], put it in the red box.|零件如果沒通過，就放進紅色箱子。|fail;inspect
@@ -328,8 +340,11 @@ The new supplier's samples [passed] all our tests, so we placed the first order.
 Did the parts from the new supplier [pass] the leak test?|新供應商的零件有通過洩漏測試嗎？|scrap;reject
 The lot [passed] with zero defects in 80 samples.|這批抽 80 件、零不良，判定合格。|fail;scrap
 Three out of ten parts did not [pass] the hardness check.|十件裡有三件硬度檢查沒過。|scrap;reject
+Only the chips that [pass] at both hot and cold are shipped to car makers.|只有高溫和低溫都通過測試的晶片，才會出貨給汽車廠。|fail;reject
+The unit [passed] on the second try, so the first failure was only bad contact.|這顆第二次就通過了，所以第一次不合格只是接觸不良。|fail;recur
+All 77 samples must [pass] the test, and even one bad unit is not allowed.|77 顆樣品都必須通過測試，連一顆不良都不允許。|fail;scrap
 
-@fail|v.|不合格；沒通過；故障|1
+@fail|v.|不合格；沒通過；故障|1|pack
 The pump [failed] after only 200 hours of running.|泵浦只運轉了 200 小時就故障了。|pass;inspect
 Two samples [failed] the salt spray test, so the coating must be improved.|有兩個樣品鹽霧測試沒過，所以塗層必須改善。|pass;inspect
 If the lot [fails] inspection, the supplier must sort it at its own cost.|如果這批檢驗不合格，供應商必須自費挑選。|pass;scrap
@@ -338,6 +353,9 @@ Seals often [fail] when the oil is dirty.|油不乾淨時，油封常常會失�
 We need to find out why the bearing [failed] so early.|我們需要查出軸承為什麼這麼早就壞了。|pass;inspect
 Any part that [fails] the leak test is marked with red paint.|洩漏測試沒過的零件，都用紅漆做記號。|pass;inspect
 The weld [failed] the X-ray test because of porosity.|焊道因為有氣孔，X 光檢測沒過。|pass;inspect
+Chips that [fail] the first test are cleaned and tested one more time.|第一次測試不合格的晶片，會清潔後再測一次。|audit;calibrate
+The memory chip [failed] at 125°C, although it worked at room temperature.|這顆記憶體晶片在 125°C 時不合格，雖然它在室溫下能運作。|pass;conform
+Three units [failed] after 500 temperature cycles, because their wires had broken.|有三顆在 500 次溫度循環後失效，因為線斷了。|pass;audit
 
 @failure|n.|故障；失效|2
 Most hydraulic [failures] are caused by dirty oil.|大多數液壓故障都是油不乾淨造成的。|inspection;quality
@@ -435,7 +453,7 @@ Please report the weekly [defect rate] at Monday's meeting.|請在週一的會�
 A high [defect rate] usually means the process is not under control.|不良率高，通常表示製程沒有受控。|lot number;checklist
 We calculate the [defect rate] by dividing the number of bad parts by the total.|不良率是用不良數除以總數算出來的。|lot number;checklist
 
-@yield#2|n.|良率|2|mfg,semi
+@yield#2|n.|良率|2|mfg,semi,pack
 The [yield] of this process is only 85%.|這個製程的良率只有 85%。|lot number;checklist
 Better fixtures raised the [yield] from 90% to 98%.|更好的治具把良率從 90% 提高到 98%。|lot number;defect rate
 Low [yield] means we waste material and time.|良率低代表浪費材料和時間。|defect rate;lot number
@@ -447,6 +465,9 @@ Our target is a [yield] of 98% on the new line.|新產線的目標良率是 98%�
 The [yield] of this wafer is 90 percent, so 540 of the 600 chips work.|這片晶圓的良率是 90%，所以 600 顆晶片中有 540 顆正常。|wavelength;dose
 Fewer particles in the chamber mean a higher [yield].|腔體裡的微粒越少，良率就越高。|humidity;bandgap
 The [yield] of the new node was only 50 percent at first.|新製程節點的良率一開始只有 50%。|line width;melting point
+The assembly [yield] is 99.5%, but the wafer test is much lower.|封裝良率是 99.5%，但晶圓測試的良率低得多。|calibration;severity
+If each of ten steps has a [yield] of 99%, only about 90% of the units survive.|如果十個步驟的良率各是 99%，最後只有大約 90% 的產品良好。|audit;tolerance
+After we cleaned the test sockets, the final test [yield] rose by 2%.|清潔測試座之後，最終測試的良率上升了 2%。|nonconformance;severity
 
 @scrap|v./n.|報廢；廢料|2|mfg,plastic,mat,semi
 These parts cannot be repaired, so we have to [scrap] them.|這些零件沒辦法修，只能報廢。|rework;inspect
@@ -465,7 +486,7 @@ Keep the stainless [scrap] apart from the carbon steel, because it sells for mor
 Copper in the [scrap] cannot be removed and makes the new steel crack.|廢鋼裡的銅無法去除，會使新鋼材開裂。|solder;nitrogen
 We had to [scrap] ten wafers, because they were etched with the wrong recipe.|我們不得不報廢十片晶圓，因為它們用錯配方蝕刻了。|align;celebrate
 
-@rework|v./n.|重工；返工|2|mfg,semi
+@rework|v./n.|重工；返工|2|mfg,semi,pack
 The holes are too small, so we will [rework] them with a reamer.|孔太小，所以我們會用鉸刀重工。|scrap;inspect
 [Rework] takes time and must be checked again by QC.|重工很花時間，而且必須再由品管檢查一次。|scrap;sampling
 All [reworked] parts must be inspected again before they are used.|所有重工過的零件，使用前都必須重新檢驗。|scrap;calibrate
@@ -477,6 +498,9 @@ The welds were [reworked] after the customer found cracks.|客戶發現裂痕之
 If the overlay is bad, we can strip the resist and [rework] the wafer.|如果疊對不好，我們可以去除光阻，把晶圓重工。|ship;forget
 Lithography can be [reworked], but a wafer that has been etched cannot.|微影可以重工，但蝕刻過的晶圓就不行了。|inhale;eat
 The [rework] rate rose to 5 percent, because the scanner was out of focus.|重工率上升到 5%，因為掃描機失焦了。|exchange;birth
+A chip covered in plastic cannot be opened for [rework], so we check the wires first.|被塑膠包住的晶片無法打開重工，所以我們會先檢查銲線。|calibration;traceability
+We can [rework] a missing solder ball by adding flux and a new ball.|少一顆錫球可以重工，做法是加上助焊劑和一顆新錫球。|calibrate;audit
+Each extra trip through the oven adds stress, so limit the [rework] to one time.|每多進一次爐子都會增加應力，所以重工限一次。|variation;evidence
 
 @quarantine|v./n.|隔離（待判定）|3
 [Quarantine] all parts from this lot until we know the cause.|在查出原因之前，這批的零件全部隔離。|rework;scrap
@@ -502,13 +526,16 @@ Please record the final [disposition] on the nonconformance report.|請把最後
 The engineer's [disposition] was to rework the holes.|工程師的處置是把孔重工。|AQL;checklist
 What is the [disposition] of the 50 rusty shafts?|那 50 根生鏽的軸要怎麼處置？|AQL;Cpk
 
-@sort#1|v.|挑選；分類|2
+@sort#1|v.|挑選；分類|2|pack
 We need two people to [sort] 3,000 parts by tomorrow.|我們需要兩個人在明天之前挑完 3,000 件零件。|calibrate;fail
 The supplier sent a team to [sort] the parts at our warehouse.|供應商派了一組人到我們倉庫挑料。|calibrate;fail
 [Sort] out the parts with burrs and put them in this box.|把有毛邊的零件挑出來，放進這個箱子。|calibrate;fail
 After [sorting], only 12 defective pieces were found.|挑選之後，只找到 12 件不良。|calibrate;fail
 The cost of [sorting] will be charged to the supplier.|挑選的費用會向供應商求償。|calibrate;fail
 We [sorted] the bolts by length using a simple gauge.|我們用一個簡單的量規，按長度把螺栓分類。|calibrate;fail
+The handler [sorts] the tested chips into five trays by speed.|分類機把測試後的晶片依速度分到五個托盤。|calibrate;audit
+[Sort] the good chips from the bad ones before you pack them.|包裝之前，先把良品晶片和不良品分開。|measure;conform
+We [sorted] 5,000 units by hand, because the marking machine had mixed two lots.|我們用人工挑選了 5,000 顆，因為刻印機把兩批混在一起了。|calibrate;conform
 
 @use-as-is|adj.|照原樣使用（特採）|3
 The customer approved a [use-as-is] decision for the 20 parts with small scratches.|客戶核准這 20 個有小刮傷的零件照原樣使用。|traceable;nonconforming
@@ -613,13 +640,16 @@ The customer rejected the parts because of tiny [blemishes] in the paint.|客戶
 Water spots left [blemishes] on the stainless steel surface.|水漬在不鏽鋼表面留下了斑點。|waiver;lot
 Minor [blemishes] are allowed on surfaces that cannot be seen after assembly.|組裝後看不到的表面，允許有輕微斑點。|waiver;lot
 
-@foreign matter|n.|異物|3
+@foreign matter|n.|異物|3|pack
 [Foreign matter] in the oil can block the small orifices.|油裡的異物可能堵住小孔。|porosity;discoloration
 The inspector found [foreign matter] inside the valve body.|檢驗員在閥體內部發現了異物。|waiver;AQL
 Flush the pipes to remove any [foreign matter].|沖洗管路，把所有異物沖掉。|porosity;discoloration
 Chips and dust are the most common [foreign matter] in our parts.|切屑和灰塵是我們零件裡最常見的異物。|porosity;discoloration
 Cover the open ports to keep out [foreign matter].|把開著的油口蓋起來，防止異物進入。|porosity;discoloration
 The customer found [foreign matter] in the grease and asked for a report.|客戶在潤滑脂裡發現異物，要求我們提出報告。|porosity;discoloration
+[Foreign matter] on the bond pad kept the wire from sticking.|銲墊上的異物讓線黏不住。|sampling plan;control chart
+We found [foreign matter] between the chip and the substrate, probably a hair.|我們在晶片和基板之間發現異物，可能是一根頭髮。|traceability;root cause
+Blow clean air over the test socket to remove any [foreign matter].|用乾淨的空氣吹測試座，去除所有異物。|lower limit;evidence
 
 @oversize|adj.|尺寸偏大的；加大尺寸的|2
 The shaft is 0.05 mm [oversize], so it will not fit into the bearing.|軸大了 0.05 mm，所以裝不進軸承。|undersize;traceable
@@ -669,7 +699,7 @@ The new paint gives the machine a much better [appearance].|新的烤漆讓機�
 [Appearance] defects such as scratches are found by visual inspection.|像刮傷這類外觀缺陷，是靠目視檢驗找出來的。|traceability;repeatability
 We made a sample board to show the acceptable [appearance] of the paint.|我們做了一塊樣板，展示烤漆可以接受的外觀。|traceability;disposition
 
-@root cause|n.|根本原因；真因|2|service
+@root cause|n.|根本原因；真因|2|service,pack
 We must find the [root cause], not just fix the symptom.|我們必須找出根本原因，而不只是處理表面症狀。|containment;disposition
 The [root cause] was a loose clamp on the fixture.|根本原因是治具上有一個夾鉗鬆了。|containment;disposition
 Use the 5 Whys to get to the [root cause].|用五個為什麼找出真因。|disposition;lot number
@@ -679,6 +709,9 @@ Changing the operator did not help, because the [root cause] was the machine.|�
 The service engineer replaced the fuse, but he did not find the [root cause].|維修工程師換了保險絲，但沒有找到根本原因。|proof of purchase;histogram
 If we don't remove the [root cause], the same breakdown will happen again.|如果不消除根本原因，同樣的故障還會再發生。|spare parts;nameplate
 The customer wants a report on the [root cause] of the failure by Friday.|客戶要我們星期五前提出故障根本原因的報告。|serial number;warranty period
+The [root cause] of the broken wires was a worn capillary, not the wire itself.|斷線的真因是銲針磨損，而不是線本身。|control plan;AQL
+We opened ten failed chips to find the [root cause] of the short circuit.|我們打開十顆不良晶片，想找出短路的根本原因。|plug gauge;lot number
+Testing again hides the problem; look for the [root cause] instead.|一再重測只會掩蓋問題，應該去找出根本原因。|sampling plan;final inspection
 
 @corrective action|n.|矯正措施|2
 The supplier must send a [corrective action] report within two weeks.|供應商必須在兩週內提出矯正措施報告。|disposition;waiver
@@ -744,13 +777,16 @@ The auditor asked how we review the [effectiveness] of our quality system.|稽�
 The [effectiveness] of a countermeasure is shown by a lower defect rate.|對策的有效性，要看不良率有沒有下降。|containment;recurrence
 We doubt the [effectiveness] of more inspection as a long-term solution.|我們懷疑以加強檢驗作為長期解法的成效。|containment;disposition
 
-@failure mode|n.|失效模式|3
+@failure mode|n.|失效模式|3|pack
 The FMEA lists every possible [failure mode] of the valve.|FMEA 列出這個閥所有可能的失效模式。|containment;disposition
 The most common [failure mode] of this seal is wear.|這種油封最常見的失效模式是磨耗。|disposition;caliper
 A crack and a leak are two different [failure modes].|裂開和洩漏是兩種不同的失效模式。|containment;waiver
 For each [failure mode], we rate severity, occurrence, and detection.|針對每一種失效模式，我們評定嚴重度、發生度和偵測度。|containment;waiver
 Fatigue is the main [failure mode] of this spring.|疲勞是這支彈簧主要的失效模式。|disposition;lot number
 The test was designed to find new [failure modes] before mass production.|這項測試是為了在量產前找出新的失效模式。|containment;waiver
+A lifted wire is the most common [failure mode] in our pull test.|線脫落是我們拉線測試中最常見的失效模式。|sampling plan;work instruction
+For each [failure mode], such as a broken wire or a cracked chip, we list the possible causes.|針對每種失效模式，例如斷線或晶片破裂，我們都列出可能的原因。|quality manual;lot number
+Popcorn cracking is a [failure mode] that happens when a wet package is heated.|爆米花式開裂是受潮的封裝體受熱時發生的失效模式。|control plan;visual inspection
 
 @FMEA|n.|失效模式與效應分析|3
 We do an [FMEA] for every new product design.|每個新產品設計，我們都會做 FMEA。|CMM;lot number
@@ -1186,13 +1222,16 @@ The zinc-plated bolts failed the [salt spray test].|鍍鋅螺栓沒通過鹽霧�
 We sent ten samples to the lab for a [salt spray test].|我們送了十個樣品到實驗室做鹽霧測試。|histogram;Pareto chart
 Parts used on ships need a longer [salt spray test].|船上用的零件需要做更長時間的鹽霧測試。|leak test;histogram
 
-@reliability|n.|可靠度|2
+@reliability|n.|可靠度|2|pack
 Customers choose our presses because of their [reliability].|客戶選擇我們的壓床，是因為它們很可靠。|traceability;outlier
 The [reliability] of the control system has improved since we changed the relays.|換了繼電器之後，控制系統的可靠度提升了。|traceability;outlier
 We measure [reliability] by the average time between failures.|我們用平均故障間隔時間來衡量可靠度。|traceability;variation
 A cheap sensor can hurt the [reliability] of the whole machine.|一顆便宜的感測器，可能拖累整台機器的可靠度。|traceability;outlier
 [Reliability] testing is done at high temperature and high humidity.|可靠度測試是在高溫高濕的環境下進行的。|traceability;outlier
 The customer is more worried about [reliability] than about price.|客戶比較擔心可靠度，而不是價格。|outlier;histogram
+Temperature cycling and humidity tests check the [reliability] of the package.|溫度循環和濕度試驗用來檢查封裝的可靠度。|disposition;traceability
+Copper wire is cheaper, but we had to prove its [reliability] to the customer first.|銅線比較便宜，但我們必須先向客戶證明它的可靠度。|occurrence;inspector
+The chip passed every electrical test, but its long-term [reliability] is still unknown.|晶片通過了所有電性測試，但長期可靠度仍然未知。|sampling;roundness
 
 @durability|n.|耐用度；耐久性|2
 The [durability] of the new hose was tested for 100,000 pressure cycles.|新軟管的耐久性經過 10 萬次壓力循環測試。|traceability;outlier

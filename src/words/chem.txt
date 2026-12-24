@@ -256,15 +256,18 @@ The alloy starts to [solidify] at 610°C and is completely solid at 550°C.|這�
 Grains grow inward from the mold wall as the metal [solidifies].|金屬凝固時，晶粒從模壁往內生長。|evaporate;corrode
 Cool the melt fast, so it [solidifies] before the elements can separate.|熔湯要快速冷卻，讓它在元素分離之前就凝固。|dissolve;expand
 
-@cure|v.|（膠、漆）固化；硬化|3
+@cure|v.|（膠、漆）固化；硬化|3|pack
 The epoxy needs 24 hours to [cure] at room temperature.|環氧樹脂在室溫下需要 24 小時才會固化。|dilute;dissolve
 Do not move the part until the glue has fully [cured].|膠完全固化之前，不要移動工件。|dissolve;dilute
 The paint [cures] faster in a warm, dry room.|油漆在溫暖乾燥的房間裡固化得比較快。|dilute;dissolve
 UV light is used to [cure] this type of coating in seconds.|這種塗層用紫外線照射幾秒鐘就能固化。|dissolve;dilute
 If the sealant does not [cure] properly, the joint will leak.|密封膠如果沒有完全固化，接合處就會漏。|dilute;evaporate
 The [curing] time is shown on the data sheet.|技術資料表上有寫固化時間。|dilute;dissolve
+[Cure] the die attach paste at 175°C for one hour before wire bonding.|打線前，黏晶膠要在 175°C 固化一小時。|dilute;wipe
+The underfill has not [cured] yet, so do not move the board.|底部填充膠還沒固化，所以不要移動電路板。|boil;corrode
+If the glue does not fully [cure], the chip will shift during molding.|如果膠沒有完全固化，壓模時晶片會移位。|evaporate;corrode
 
-@melting point|n.|熔點|2|mat
+@melting point|n.|熔點|2|mat,pack
 Tin has a low [melting point], so it is used in solder.|錫的熔點低，所以被拿來做焊錫。|flash point;purity
 The [melting point] of this plastic is about 160°C.|這種塑膠的熔點大約是 160°C。|boiling point;density
 Steel has a much higher [melting point] than aluminum.|鋼的熔點比鋁高得多。|humidity;flash point
@@ -274,6 +277,9 @@ The insulation will soften long before it reaches its [melting point].|絕緣層
 Tungsten's high [melting point] makes it hard to cast, so it is sintered.|鎢的熔點很高，難以鑄造，所以改用燒結。|purity;yield strength
 Add carbon to iron, and its [melting point] drops from 1,538°C to about 1,150°C.|在鐵中加入碳，熔點會從 1,538°C 降到大約 1,150°C。|hardness;tensile strength
 Steel gets soft and weak long before it reaches its [melting point] in a fire.|發生火災時，鋼在達到熔點之前很久就會變軟變弱。|fatigue limit;density
+The first solder must have a higher [melting point], or it will melt again in the next step.|第一道銲錫的熔點必須較高，否則下一步時又會熔化。|flash point;humidity
+Low-temperature solder has a [melting point] of about 138°C, so it bends the board less.|低溫銲錫的熔點約為 138°C，所以電路板彎曲較小。|density;purity
+Set the peak of the oven 20 to 30 degrees above the [melting point] of the solder.|把爐子的峰值溫度設在比銲錫熔點高 20 到 30 度。|humidity;concentration
 
 @boiling point|n.|沸點|2
 Water has a [boiling point] of 100°C at sea level.|在海平面，水的沸點是 100°C。|melting point;flash point
@@ -319,13 +325,16 @@ PMMA is as [transparent] as glass, so it is used for lenses and light covers.|PM
 Any dust in the resin is easy to see in a [transparent] part.|塑膠原料裡只要有灰塵，在透明零件上就很容易看到。|viscous;opaque
 Do not mix regrind into [transparent] parts, or they will look yellow and cloudy.|透明零件不要混入二次料，不然會看起來又黃又霧。|black;explosive
 
-@viscous|adj.|黏稠的|3
+@viscous|adj.|黏稠的|3|pack
 Honey is more [viscous] than water, so it pours very slowly.|蜂蜜比水黏稠，所以倒的時候流得很慢。|transparent;brittle
 The oil becomes more [viscous] at low temperatures.|油在低溫下會變得更黏稠。|transparent;porous
 [Viscous] liquids such as heavy oil need a stronger pump.|重油之類的黏稠液體需要更強的泵浦。|transparent;brittle
 Heat the resin to make it less [viscous] and easier to pour.|把樹脂加熱，讓它不那麼黏稠、比較好倒。|brittle;porous
 This glue is very [viscous], so it does not run down vertical surfaces.|這種膠非常黏稠，塗在垂直面上也不會往下流。|transparent;brittle
 A [viscous] oil makes the cylinder move slowly when the machine is cold.|機器冷的時候，黏稠的油會讓油壓缸動作變慢。|transparent;brittle
+The underfill is too [viscous] at room temperature, so we warm it to make it flow.|底部填充膠在室溫下太黏稠，所以我們加溫讓它流動。|acidic;volatile
+A [viscous] molding compound pushes hard on the wires as it flows.|黏稠的封裝膠材流動時，會對銲線產生很大的推力。|soluble;explosive
+The glue became more [viscous] after a day and no longer came out of the needle.|膠放了一天後變得更黏稠，再也無法從針頭流出。|transparent;soluble
 
 @sticky|adj.|黏的；黏黏的|2
 The surface is still [sticky], so the paint is not dry yet.|表面還黏黏的，所以油漆還沒乾。|brittle;transparent
@@ -360,21 +369,27 @@ A filter made of [porous] ceramic lets water through but stops the dirt.|多孔�
 If the sintering temperature is too low, the part stays [porous] and weak.|如果燒結溫度太低，零件會保持多孔而且強度低。|dense;polished
 Oil soaks into the [porous] bronze bushing and feeds the shaft for years.|油滲入多孔的青銅襯套，可以持續潤滑軸好幾年。|solid;waterproof
 
-@humidity|n.|濕度|2
+@humidity|n.|濕度|2|pack
 High [humidity] makes the paint dry more slowly.|濕度高會讓油漆乾得比較慢。|density;purity
 Keep the [humidity] in the storage room below 60 percent.|倉庫的濕度要保持在 60% 以下。|density;purity
 The summer [humidity] in Taiwan can cause rust on bare steel.|台灣夏天的濕氣會讓裸露的鋼材生鏽。|density;purity
 This sensor in the warehouse measures both temperature and [humidity].|倉庫裡的這個感測器同時量測溫度和濕度。|purity;composition
 This type of glue will not cure well if the [humidity] is too low.|濕度太低的話，這種膠會固化不良。|density;purity
 We use a dehumidifier to control the [humidity] in the paint room.|我們用除濕機控制塗裝室的濕度。|density;purity
+Keep the [humidity] in the assembly area above 40% to reduce static electricity.|組裝區的濕度要保持在 40% 以上，以減少靜電。|purity;residue
+The parts sat for a week at 60% [humidity], so they must be baked.|零件在 60% 的濕度下放了一週，所以必須烘烤。|corrosion;polymer
+The reliability chamber runs at 85°C and 85% relative [humidity].|可靠度試驗箱在 85°C、相對濕度 85% 下運轉。|density;adhesion
 
-@absorb|v.|吸收；吸附|2
+@absorb|v.|吸收；吸附|2|pack
 Put a cloth on the floor to [absorb] the spilled oil.|在地上放一塊布，把溢出來的油吸掉。|dissolve;condense
 Nylon [absorbs] water, so its size changes slightly.|尼龍會吸水，所以尺寸會稍微改變。|dissolve;evaporate
 Silica gel [absorbs] moisture inside the package and keeps the parts dry.|矽膠乾燥劑會吸收包裝裡的濕氣，讓零件保持乾燥。|evaporate;dilute
 Black surfaces [absorb] more heat than white ones.|黑色的表面比白色的吸收更多熱。|dissolve;dilute
 We keep a bucket of sand to [absorb] chemical spills.|我們備有一桶沙，用來吸附溢漏的化學品。|dilute;evaporate
 The rubber mount [absorbs] vibration from the motor.|橡膠墊會吸收馬達的振動。|dissolve;dilute
+Plastic packages [absorb] moisture from the air if the bag is left open.|袋子如果沒封好，塑膠封裝體會從空氣中吸收濕氣。|corrode;oxidize
+A soft layer of glue can [absorb] the stress between the chip and the copper.|柔軟的膠層能吸收晶片和銅之間的應力。|evaporate;boil
+The parts [absorbed] water for a week and then cracked in the oven.|零件吸了一週的水氣，然後在爐子裡裂開。|neutralize;boil
 
 @solution#2|n.|溶液|1
 Dip the part in a weak acid [solution] for five minutes.|把工件浸在稀酸溶液裡五分鐘。|sediment;residue
@@ -573,13 +588,16 @@ The [electrolyte] in the plating tank must be kept warm.|電鍍槽裡的電解�
 Wear goggles because the [electrolyte] can burn your eyes.|要戴護目鏡，因為電解液會灼傷眼睛。|oxide;density
 The [electrolyte] leaked out when the battery case cracked.|電池外殼破裂後，電解液漏了出來。|sediment;oxide
 
-@corrode|v.|腐蝕；鏽蝕|2
+@corrode|v.|腐蝕；鏽蝕|2|pack
 Salt water [corrodes] steel very quickly, especially when it is warm.|鹽水會讓鋼很快鏽蝕，溫度高時更快。|evaporate;dilute
 The bolts had [corroded] so badly that we had to cut them off.|螺栓鏽蝕得太嚴重，只好切掉。|evaporate;dilute
 Aluminum does not [corrode] easily in dry air.|鋁在乾燥的空氣中不容易腐蝕。|dilute;condense
 The battery terminals were [corroded] and covered with green powder.|電池端子已經鏽蝕，覆蓋了一層綠色粉末。|dilute;condense
 Acid vapor from the plating tank can [corrode] the electrical contacts.|電鍍槽冒出的酸氣會腐蝕電氣接點。|dilute;condense
 The pipe [corroded] from the inside and started to leak.|管子從內部腐蝕，開始漏水了。|evaporate;dilute
+Leftover flux can [corrode] the leads when the air is damp.|空氣潮濕時，殘留的助焊劑會腐蝕引腳。|evaporate;condense
+Chlorine and water [corroded] the aluminum pads inside the package.|氯和水腐蝕了封裝體內的鋁銲墊。|dilute;solidify
+Gold wires do not [corrode], but copper ones need more protection.|金線不會腐蝕，但銅線需要更多保護。|conduct;melt
 
 @oxidation|n.|氧化|2|mat,semi
 [Oxidation] makes copper turn dark when it is left in the air.|銅放在空氣中，會因為氧化而變暗。|purity;density
@@ -696,7 +714,7 @@ The [pickling] tank contains hydrochloric acid, so wear a face shield.|酸洗槽
 [Pickling] gives the steel a clean surface before galvanizing.|酸洗讓鋼材在鍍鋅前有乾淨的表面。|combustion;density
 Too much [pickling] can make the steel brittle.|酸洗過度可能會讓鋼變脆。|sediment;humidity
 
-@adhesion|n.|附著力|3|mat,semi
+@adhesion|n.|附著力|3|mat,semi,pack
 Poor [adhesion] caused the paint to peel off after a month.|附著力不佳，油漆一個月後就剝落了。|density;purity
 Sand the surface lightly to improve [adhesion] before you paint.|上漆前把表面輕輕打磨，提高附著力。|density;purity
 Oil on the surface reduces the [adhesion] of the glue.|表面有油會降低膠的附著力。|ppm;density
@@ -709,14 +727,20 @@ Press a diamond into the coating to test its [adhesion] to the tool.|用鑽石�
 HMDS vapor improves the [adhesion] of the photoresist to the wafer.|HMDS 蒸氣能改善光阻對晶圓的附著力。|wavelength;humidity
 A thin titanium layer gives the metal better [adhesion] to the oxide.|薄薄的鈦層讓金屬對氧化層有更好的附著力。|resolution;humidity
 The film peeled off during CMP, because its [adhesion] was too weak.|薄膜在 CMP 時剝落，因為附著力太弱。|orientation;wavelength
+Poor [adhesion] between the plastic and the copper lets water creep in.|塑膠和銅之間的附著力不好，會讓水慢慢滲入。|humidity;combustion
+We roughen the lead frame to improve its [adhesion] to the molding compound.|我們把導線架表面粗化，以提高它與封裝膠材的附著力。|melting point;odor
+Oil from fingers ruins the [adhesion] of the die attach film.|手指上的油脂會破壞黏晶膜的附著力。|density;wastewater
 
-@peel#1|v.|剝落；撕下|2
+@peel#1|v.|剝落；撕下|2|pack
 The paint started to [peel] after one winter.|才過了一個冬天，油漆就開始剝落了。|stir;rinse
 [Peel] off the protective film only after the machine is installed.|機器安裝好之後，才把保護膜撕掉。|stir;soak
 The plating is [peeling] near the threads on several bolts.|好幾支螺栓的螺紋附近，鍍層都在剝落。|stir;soak
 If the surface is oily, the coating will [peel] later.|表面有油的話，塗層之後會剝落。|stir;soak
 The label [peeled] off because of the solvent.|標籤因為溶劑而脫落了。|stir;soak
 We found the coating [peeling] off in large pieces.|我們發現塗層大片大片地剝落。|stir;soak
+UV light weakens the tape, so the chips [peel] off without force.|紫外光會減弱膠帶黏性，所以晶片不用出力就能剝下。|dissolve;condense
+The bond pad [peeled] off together with the wire in the pull test.|拉線測試時，銲墊和線一起剝落了。|evaporate;stir
+[Peel] the protective tape from the wafer after the grinding is done.|研磨完成後，把保護膠帶從晶圓上撕下。|melt;dilute
 
 @blister|n./v.|起泡；氣泡|3
 Moisture under the paint can cause [blisters] when the sun heats the surface.|漆底下有濕氣的話，陽光曬熱表面時就會起泡。|oxide;catalyst
@@ -878,7 +902,7 @@ Do not use liquid [sealant] on O-ring fittings, because the O-ring already stops
 A bit of dry [sealant] broke off and blocked the small hole in the valve.|一小塊乾掉的密封膠剝落，堵住閥裡的小孔。|vapor;oxygen
 Wait for the [sealant] on the pipe threads to dry before you turn on the air.|等管螺紋上的密封膠乾了，再打開空氣。|hydrogen;beaker
 
-@epoxy|n.|環氧樹脂|3|mat
+@epoxy|n.|環氧樹脂|3|mat,pack
 Mix the two parts of the [epoxy] well before use.|使用前要把環氧樹脂的兩劑充分混合。|wax;fiber
 [Epoxy] glue is very strong after it cures.|環氧樹脂膠固化後非常牢固。|wax;fiber
 The workshop floor is covered with an [epoxy] coating.|工廠地板塗了一層環氧樹脂地坪。|fiber;sulfur
@@ -888,6 +912,9 @@ The circuit board is made of glass fiber and [epoxy].|電路板是用玻璃纖�
 The carbon cloth is soaked in [epoxy] and cured at 120°C.|碳纖布浸泡環氧樹脂後，在 120°C 固化。|coolant;zinc
 [Epoxy] shrinks very little when it cures, so it is good for precise molds.|環氧樹脂固化時收縮很小，所以適合做精密模具。|graphite;steam
 Above 150°C, this [epoxy] softens, and the bonded joint gets weak.|超過 150°C，這種環氧樹脂會變軟，膠合處強度就會下降。|ceramic;tungsten
+A drop of [epoxy] glues the chip to the lead frame.|一滴環氧樹脂把晶片黏到導線架上。|distilled water;oxygen
+The [epoxy] flowed onto the bond pad, so the wire could not be attached.|環氧樹脂流到銲墊上，所以線接不上去。|carbon dioxide;beaker
+Black [epoxy] covers the chip and keeps out light and water.|黑色環氧樹脂蓋住晶片，隔絕光線和水。|detergent;hydrogen
 
 @lubricant|n.|潤滑劑|2|mech
 Apply [lubricant] to the slide every week to keep it moving smoothly.|每週在滑軌上塗潤滑劑，讓它保持滑動順暢。|detergent;sealant
@@ -1028,7 +1055,7 @@ Breathing in [chromium] dust during grinding can be harmful.|研磨時吸入含�
 If the [chromium] near the weld is used up, the stainless steel can rust there.|如果焊道附近的鉻被消耗掉，那裡的不鏽鋼就可能生鏽。|sulfur;hydrogen
 SCM440 contains about 1 percent [chromium], which improves its hardenability.|SCM440 含有約 1% 的鉻，能提高硬化能。|gold;oxygen
 
-@nickel|n.|鎳|2|mat
+@nickel|n.|鎳|2|mat,pack
 [Nickel] plating gives a bright finish and good corrosion resistance.|鍍鎳表面光亮，耐蝕性也好。|sulfur;carbon
 304 stainless steel contains about 8 percent [nickel].|304 不鏽鋼含有大約 8% 的鎳。|sulfur;carbon
 Some people's skin reacts to the [nickel] in watches and buckles.|有些人的皮膚會對手錶和扣環裡的鎳過敏。|sulfur;carbon
@@ -1038,6 +1065,9 @@ Batteries for electric cars use a lot of [nickel].|電動車的電池用了大�
 [Nickel] keeps steel tough at low temperatures, so it is used for LNG tanks.|鎳能讓鋼在低溫下保持韌性，所以用於液化天然氣儲槽。|sulfur;lead
 The superalloy is more than 50 percent [nickel], so it stays strong at 900°C.|這種超合金含鎳超過 50%，所以在 900°C 仍有強度。|tin;zinc
 Without [nickel], this stainless steel is magnetic and less ductile.|如果不含鎳，這種不鏽鋼會帶磁性，延展性也較差。|oxygen;sulfur
+A layer of [nickel] keeps the copper pad from mixing with the solder.|一層鎳能防止銅墊和銲錫混在一起。|sulfur;chlorine
+The pads are plated with [nickel] first and then with a thin layer of gold.|銲墊先鍍鎳，再鍍一層薄金。|oxygen;wax
+The [nickel] was oxidized, so the solder did not stick to the pad.|鎳氧化了，所以銲錫黏不上銲墊。|carbon dioxide;detergent
 
 @degrease|v.|脫脂；去油|2|mfg
 [Degrease] the parts carefully before painting, or the paint will peel.|上漆前要仔細把工件脫脂，否則油漆會剝落。|dilute;stir

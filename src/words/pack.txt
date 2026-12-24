@@ -1,0 +1,1434 @@
+# 封裝測試（半導體後段）
+# ── 封裝概念 ──
+@packaging#2|n.|（晶片的）封裝|1
+[Packaging] protects the bare chip and connects it to the circuit board.|封裝保護裸晶片，並把它連接到電路板。|lithography;epitaxy
+After the wafer is tested, the good chips are sent to another plant for [packaging].|晶圓測試後，良品晶片會送到另一座工廠做封裝。|epitaxy;ion implantation
+Without [packaging], the thin wires and the soft pads on the chip would soon be damaged.|如果沒有封裝，晶片上的細線和柔軟的銲墊很快就會損壞。|doping;overlay
+Ceramic [packaging] costs more than plastic, but it keeps moisture away from the chip.|陶瓷封裝比塑膠封裝貴，但能防止濕氣接觸晶片。|metrology;doping
+Our plant does not make wafers; it only handles the [packaging] and testing of finished chips.|我們廠不生產晶圓，只負責晶片完成後的封裝與測試。|exposure;lithography
+Good [packaging] also helps carry the heat away from a high-power chip.|好的封裝也有助於把高功率晶片的熱帶走。|photoresist;overlay
+
+@package#2|n.|封裝體（封裝好的晶片外殼）|1
+Each [package] has 64 metal pins that connect the chip to the board.|每個封裝體有 64 支金屬接腳，把晶片連接到電路板。|wafer;reticle
+The black plastic [package] is much bigger than the tiny chip inside it.|黑色的塑膠封裝體比裡面的小晶片大得多。|photon;channel
+Two memory chips are stacked in one [package] to save space on the board.|兩顆記憶體晶片疊在同一個封裝體裡，以節省電路板空間。|scribe line;pellicle
+The laser prints the part number on the top of the [package].|雷射把料號印在封裝體的上表面。|plasma;carrier gas
+We cut open a failed [package] and found a broken wire next to the chip.|我們切開一顆失效的封裝體，發現晶片旁邊有一條線斷了。|electron;recipe
+This chip comes in a small [package] that is only 3 mm wide.|這顆晶片採用只有 3 mm 寬的小型封裝。|node;cleanroom
+
+@OSAT|n.|委外封測廠（專做封裝與測試的代工廠）|2
+An [OSAT] packages and tests chips for other companies.|委外封測廠替其他公司封裝和測試晶片。|importer;tenant
+ASE in Kaohsiung is the largest [OSAT] in the world.|高雄的日月光是全球最大的委外封測廠。|retailer;airline
+OSAT stands for outsourced semiconductor assembly and test, so an [OSAT] does not make wafers.|OSAT 是 outsourced semiconductor assembly and test 的縮寫，所以委外封測廠不做晶圓。|foundry;wafer
+The foundry ships the finished wafers to an [OSAT] for dicing and wire bonding.|晶圓代工廠把完成的晶圓送到委外封測廠做切割和打線。|consumer;customs broker
+Our fabless company has no packaging line, so we rely on an [OSAT].|我們是無晶圓廠公司，沒有封裝線，所以要靠委外封測廠。|economist;cashier
+The [OSAT] bought 200 more testers to handle the new orders.|這家委外封測廠又買了 200 台測試機來應付新訂單。|package;passenger
+
+@back end|n.|後段（製程）；封裝測試階段|2
+Dicing, packaging, and final testing all belong to the [back end] of chip making.|切割、封裝和最終測試都屬於晶片製造的後段。|front end;cleanroom
+The wafers have left the fab and are now in the [back end], waiting to be packaged.|晶圓已經離開晶圓廠，現在在後段等待封裝。|front end;load port
+Cleanroom rules in the [back end] are less strict than in the wafer fab.|後段的無塵室規定沒有晶圓廠那麼嚴格。|front end;reticle
+He works in the [back end] and takes care of the wire bonders.|他在後段工作，負責打線機。|front end;canteen
+A delay in the [back end] means that finished wafers sit and wait to be cut and packaged.|後段一延誤，做好的晶圓就只能放著等待切割和封裝。|front end;stock market
+Lithography is not part of the [back end]; it is done much earlier, in the fab.|微影不屬於後段，它早在晶圓廠裡就完成了。|front end;tape-out
+
+@front end|n.|前段（製程）；晶圓製造階段|2
+Lithography, etching, and doping are done in the [front end], before the wafer is cut.|微影、蝕刻和摻雜都在前段進行，也就是晶圓切割之前。|back end;canteen
+Transistors are built on the wafer in the [front end], long before packaging starts.|電晶體是在前段做到晶圓上的，遠早於封裝開始。|back end;warehouse
+A [front end] engineer works inside the fab, not on the packaging line.|前段工程師在晶圓廠裡工作，而不是在封裝線。|back end;travel agent
+Packaging engineers cannot fix a bad transistor, because that defect comes from the [front end].|封裝工程師無法修復不良的電晶體，因為那種缺陷來自前段。|back end;final test
+The [front end] turns bare silicon wafers into finished circuits.|前段把空白的矽晶圓變成完成的電路。|back end;courier
+Dust is a bigger problem in the [front end], where the lines are only nanometers wide.|灰塵在前段是更大的問題，因為那裡的線寬只有幾奈米。|back end;showroom
+
+@turnkey|adj.|一站式的；統包的（交出去就能直接用）|3
+We offer a [turnkey] service, from wafer testing all the way to shipping the finished chips.|我們提供一站式服務，從晶圓測試一路做到成品晶片出貨。|flammable;planar
+With a [turnkey] contract, the customer deals with only one company for the whole project.|採用統包合約，客戶整個專案只需要面對一家公司。|partial;porous
+The customer wanted a [turnkey] line that could start production on the first day.|客戶想要一條交貨第一天就能投產的統包產線。|obsolete;brittle
+Small design houses like [turnkey] packaging, because they have no engineers to manage each step.|小型設計公司喜歡一站式的封裝服務，因為他們沒有工程師去管理每一個步驟。|labor-intensive;toxic
+It is a [turnkey] system: we install it, test it, and hand it over ready to run.|這是統包系統：我們負責安裝、測試，然後以可直接運轉的狀態交給你。|broken;faulty
+Do you want only the dicing step, or a [turnkey] solution that includes everything?|你們只需要切割這一步，還是要全部包含在內的一站式方案？|partial;corrosive
+
+@advanced packaging|n.|先進封裝|2
+[Advanced packaging] puts several chips close together so that they work like one.|先進封裝把幾顆晶片緊密放在一起，讓它們像一顆晶片一樣運作。|oxidation;ion implantation
+Demand for AI chips has made [advanced packaging] capacity very hard to get.|AI 晶片的需求讓先進封裝的產能非常難搶到。|gate oxide;powder coating
+As transistors get harder to shrink, chipmakers use [advanced packaging] to improve performance.|隨著電晶體越來越難微縮，晶片廠用先進封裝來提升效能。|native oxide;yellow light
+Stacking memory on top of logic is one example of [advanced packaging].|把記憶體疊在邏輯晶片上，就是先進封裝的一個例子。|wet etching;crystal growth
+Simple chips still use lead frames, but high-end processors need [advanced packaging].|簡單的晶片仍使用導線架，但高階處理器需要先進封裝。|bubble wrap;powder metallurgy
+The company is building a new plant for [advanced packaging], where chips will be stacked in 3D.|公司正在蓋一座先進封裝新廠，會在那裡做晶片的 3D 堆疊。|die casting;crystal growth
+
+@chiplet|n.|小晶片（拆開製造、再封裝在一起的晶片）|2
+Instead of one big chip, the designers used several small [chiplets] in one package.|設計人員沒有用一顆大晶片，而是在一個封裝體裡用了幾顆小晶片。|foundry;ingot
+Each [chiplet] can be made at a different node to lower the cost.|每顆小晶片可以用不同的製程節點製造，以降低成本。|photon;cleanroom
+If one [chiplet] is bad, we lose only a small piece of silicon, not the whole processor.|如果一顆小晶片不良，損失的只是一小塊矽，而不是整顆處理器。|recipe;fab
+The processor is made of nine [chiplets]: eight for computing and one for input and output.|這顆處理器由九顆小晶片組成：八顆負責運算，一顆負責輸入輸出。|cassette;wavelength
+The hard part of a [chiplet] design is connecting the pieces at high speed.|小晶片設計的難處，在於用高速把各顆晶片連接起來。|bunny suit;ingot
+One maker supplies the memory [chiplet], and another makes the logic one.|一家廠商供應記憶體小晶片，另一家製造邏輯小晶片。|dopant;scrubber
+
+@heterogeneous integration|n.|異質整合（把不同種類的晶片封裝在一起）|3
+[Heterogeneous integration] joins different kinds of chips, such as logic and memory, in one package.|異質整合把邏輯和記憶體等不同種類的晶片，結合在同一個封裝體裡。|native oxide;pitting
+With [heterogeneous integration], a sensor and a processor from different factories can share one package.|有了異質整合，來自不同工廠的感測器和處理器可以共用一個封裝體。|ultrapure water;thermal budget
+The word "different" is the key to [heterogeneous integration]: the chips do not use the same process.|「不同」是異質整合的關鍵：這些晶片用的不是同一種製程。|grain growth;boiling point
+[Heterogeneous integration] lets us build each part with the process that suits it best.|異質整合讓我們能用最適合的製程製造每個部分。|yield loss;leakage current
+Putting everything on one chip was too costly, so the team turned to [heterogeneous integration].|把所有功能做在一顆晶片上太貴了，所以團隊轉向異質整合。|power outage;native oxide
+The speaker explained how [heterogeneous integration] combines light-based chips and ordinary silicon chips in one module.|講者說明異質整合如何把光學晶片和一般矽晶片結合在一個模組裡。|customs clearance;case hardening
+
+@system-in-package|n.|系統級封裝（SiP）|3
+A [system-in-package] holds several chips and small parts that work together as a complete system.|系統級封裝裡有幾顆晶片和小零件，合起來就像一個完整的系統運作。|dummy wafer;scribe line
+SiP is short for [system-in-package], not for a single chip.|SiP 是系統級封裝的縮寫，不是指單一晶片。|gate-all-around;process flow
+Smartwatches use a [system-in-package], because there is no room for a normal circuit board.|智慧手錶使用系統級封裝，因為沒有空間放一般的電路板。|vacuum cleaner;wet bench
+The [system-in-package] contains a processor, memory, and a radio chip under one cover.|這個系統級封裝在同一個外殼下，包含處理器、記憶體和無線晶片。|photoresist;contact hole
+If one chip inside the [system-in-package] fails, the whole module must be thrown away.|系統級封裝裡只要有一顆晶片故障，整個模組就得丟掉。|particle counter;air shower
+We moved 40 separate parts from the board into a [system-in-package] the size of a coin.|我們把電路板上 40 個分散的零件，移進一個硬幣大小的系統級封裝。|cleanroom;hard mask
+
+@known good die|n.|已知良品晶粒（封裝前已測試確認的晶粒，KGD）|3
+A [known good die] has been fully tested before it goes into a package.|已知良品晶粒在放進封裝體之前，已經完整測試過。|dummy wafer;native oxide
+When eight chips are stacked, each one must be a [known good die], or the whole stack is lost.|堆疊八顆晶片時，每一顆都必須是已知良品晶粒，否則整疊都會報廢。|dummy wafer;hot lot
+KGD stands for [known good die], a chip that we trust before packaging.|KGD 代表已知良品晶粒，也就是封裝前我們就能信任的晶片。|wafer map;yield loss
+We pay more for a [known good die], because it was tested at both high and low temperature.|已知良品晶粒的價格比較高，因為它在高溫和低溫下都測試過。|foreign matter;dummy wafer
+Never put an untested chip next to an expensive processor; use only a [known good die].|絕對不要把沒測過的晶片放在昂貴的處理器旁邊，只能用已知良品晶粒。|black speck;scrap
+The map shows which chips passed, so the machine picks up only a [known good die] each time.|晶圓圖顯示哪些晶片通過測試，所以機台每次只吸取已知良品晶粒。|foreign matter;yellow light
+
+@form factor|n.|外形尺寸規格（產品的大小與形狀）|3
+The new module has the same [form factor] as the old one, so it fits the same slot.|新模組的外形尺寸和舊的一樣，所以能裝進同一個插槽。|threshold voltage;process flow
+Phone makers want a smaller [form factor], because space inside the phone is limited.|手機廠想要更小的外形尺寸，因為手機內部空間有限。|failure rate;lead time
+The chip works well, but its [form factor] is too large for a watch.|這顆晶片性能很好，但外形尺寸對手錶來說太大了。|melting point;warranty period
+The standard fixes the [form factor], so memory cards from every brand have the same size and shape.|標準規定了外形規格，所以每個品牌的記憶卡大小和形狀都相同。|unit price;yield loss
+Stacking the chips gave us a thin [form factor] of only 1 mm.|把晶片堆疊起來，讓我們做到只有 1 mm 的薄型外形。|dose;lead time
+We changed the shape but kept the same functions, so only the [form factor] is different.|我們改了形狀但保留相同功能，所以只有外形規格不同。|source code;chemical composition
+
+@pin count|n.|接腳數|3
+This package has a [pin count] of 48, with 12 leads on each side.|這個封裝體的接腳數是 48，每邊各有 12 支腳。|wavelength;lead time
+A chip with more functions usually needs a higher [pin count].|功能較多的晶片通常需要較多的接腳數。|boiling point;yield loss
+We cut the [pin count] from 100 to 64 by removing the unused connections.|我們拿掉沒用到的連接點，把接腳數從 100 減到 64。|thickness;melting point
+When the [pin count] is very high, balls under the package work better than leads around the edge.|接腳數很高時，封裝體底部的錫球會比邊緣的引腳更適合。|humidity;shelf life
+Check the [pin count] of the socket: it has 32 holes, but the chip has 40 legs.|請確認插座的接腳數：它有 32 個孔，晶片卻有 40 支腳。|dose;color
+The simplest chips have a [pin count] of only three.|最簡單的晶片，接腳數只有三。|wall thickness;lead time
+
+# ── 減薄與切割 ──
+@back grinding|n.|晶背研磨（把晶圓磨薄）|2
+[Back grinding] makes the wafer thinner by removing silicon from the side without circuits.|晶背研磨從沒有電路的那一面磨掉矽，讓晶圓變薄。|wire bonding;electroplating
+Before [back grinding], a tape is placed on the front of the wafer to protect the circuits.|晶背研磨前，會在晶圓正面貼一層膠帶來保護電路。|logistics;customs clearance
+After [back grinding], the wafer went from 775 to 100 microns thick.|晶背研磨後，晶圓厚度從 775 微米變成 100 微米。|deposition;exposure
+[Back grinding] leaves fine scratches on the silicon, so we polish it afterward.|晶背研磨會在矽上留下細刮痕，所以之後要再拋光。|visual inspection;metrology
+Water flows over the wafer during [back grinding] to cool it and wash away the silicon dust.|晶背研磨時會有水流過晶圓，用來冷卻並沖走矽粉。|dry etching;burn-in
+A very thin wafer bends easily after [back grinding], so we handle it with a frame.|很薄的晶圓在晶背研磨後容易彎曲，所以我們用框架來搬運。|epitaxy;data entry
+
+@grinding wheel|n.|砂輪；研磨輪|2
+The [grinding wheel] has small diamonds in it that cut away the silicon.|研磨輪裡有細小的鑽石，用來削掉矽。|bond pad;suction cup
+A coarse [grinding wheel] removes material fast, and a fine one makes the surface smooth.|粗的砂輪去除材料快，細的則能讓表面平滑。|gasket;load port
+When the [grinding wheel] gets dull, it burns the surface instead of cutting it.|砂輪鈍了以後，會燒傷表面，而不是切削。|cooling fan;stencil
+Check the new [grinding wheel] for cracks before you start the grinder.|啟動研磨機之前，先檢查新砂輪有沒有裂痕。|mold release;work order
+The [grinding wheel] spins at 3,000 rpm and presses on the back of the wafer.|研磨輪以 3,000 rpm 旋轉，壓在晶圓背面上。|lead frame;cassette
+We dress the [grinding wheel] to expose fresh, sharp grains.|我們修整砂輪，讓新的銳利磨粒露出來。|solder ball;filter
+
+@dicing|n.|（晶圓）切割|2
+[Dicing] cuts the wafer into hundreds of separate chips.|切割把晶圓切成數百顆分開的晶片。|lithography;wire bonding
+During [dicing], the blade cuts along the scribe lines between the chips.|切割時，刀片沿著晶片之間的切割道切。|spin coating;ion implantation
+The wafer is fixed on tape before [dicing], so the chips do not fly away.|切割前會先把晶圓固定在膠帶上，這樣晶片才不會飛走。|exposure;procurement
+Rough [dicing] can leave cracks along the edges of the chips.|粗糙的切割可能會在晶片邊緣留下裂痕。|training;metrology
+After [dicing], each chip is picked from the tape and placed on a lead frame.|切割後，每顆晶片會從膠帶上被吸起，放到導線架上。|doping;burn-in
+Clean water washes away the silicon dust that [dicing] produces.|乾淨的水會沖走切割產生的矽粉。|overlay;lithography
+
+@dicing saw|n.|晶圓切割機|2
+The [dicing saw] cuts the wafer with a thin blade that spins at 30,000 rpm.|晶圓切割機用轉速 30,000 rpm 的薄刀片切割晶圓。|optical microscope;load port
+Our new [dicing saw] has two spindles, so it can make two cuts at the same time.|我們的新切割機有兩根主軸，所以可以同時切兩刀。|particle counter;oscilloscope
+Replace the blade in the [dicing saw] when it becomes too worn.|切割機的刀片磨損過度時，就要更換。|probe card;multimeter
+The camera on the [dicing saw] finds the scribe lines before the first cut.|切割機上的相機會在第一刀之前先找到切割道。|chiller;thermometer
+The [dicing saw] stopped, because its cooling water was shut off.|切割機停了，因為冷卻水被關掉了。|solder ball;stencil
+One wrong setting on the [dicing saw] can cut right through the circuits.|切割機的一個錯誤設定，就可能直接把電路切斷。|thermometer;air shower
+
+@dicing tape|n.|切割膠帶（固定晶圓用）|2
+The [dicing tape] holds the chips in place while the saw cuts the wafer.|切割機切晶圓時，切割膠帶把晶片固定在原位。|carrier gas;coolant
+UV light makes the [dicing tape] less sticky, so the chips come off easily.|紫外光會讓切割膠帶的黏性降低，晶片就能輕鬆取下。|gold wire;dicing saw
+The wafer is stuck to [dicing tape] that is stretched over a metal ring.|晶圓貼在繃緊於金屬環上的切割膠帶上。|slurry;ultrapure water
+If the [dicing tape] is too weak, small chips will fly off during cutting.|如果切割膠帶黏性太弱，小晶片會在切割時飛走。|native oxide;yellow light
+After cutting, we stretch the [dicing tape] to pull the chips apart.|切割後，我們把切割膠帶拉開，讓晶片彼此分離。|seed layer;epoxy
+The blade cuts through the silicon and a little way into the [dicing tape].|刀片切穿矽，再切進切割膠帶一點點。|photon;overlay
+
+@laser grooving|n.|雷射開槽|3
+[Laser grooving] uses light to burn a shallow channel along the scribe line.|雷射開槽用光沿著切割道燒出一條淺槽。|wet etching;spin coating
+The low-k layers crack under a blade, so we do [laser grooving] before sawing.|低介電層用刀片切會裂，所以我們在刀切之前先做雷射開槽。|burn-in;final inspection
+[Laser grooving] removes only the top layers; the blade then cuts the rest of the silicon.|雷射開槽只去除上面幾層，其餘的矽再由刀片切開。|back grinding;electroplating
+We coat the wafer before [laser grooving], so the melted bits can be washed off later.|雷射開槽前我們會先塗佈晶圓，這樣熔渣之後就能洗掉。|customs clearance;incoming inspection
+Too much power during [laser grooving] can heat and damage the circuits nearby.|雷射開槽時功率過高，可能會加熱並損壞附近的電路。|visual inspection;cold working
+Without [laser grooving], the blade peeled the metal layers off the edge of the chip.|沒有做雷射開槽時，刀片把晶片邊緣的金屬層撕了下來。|metrology;final inspection
+
+@stealth dicing|n.|隱形切割（雷射在矽內部做出裂層）|3
+[Stealth dicing] focuses a laser inside the silicon, so the surface is not cut.|隱形切割把雷射聚焦在矽的內部，所以不會切到表面。|back grinding;wet etching
+[Stealth dicing] makes no dust and needs no water, unlike cutting with a blade.|和刀片切割不同，隱形切割不會產生粉塵，也不需要水。|back grinding;sandblast
+After [stealth dicing], the tape is stretched, and the wafer breaks along the weak lines.|隱形切割後把膠帶拉開，晶圓就會沿著脆弱的線斷開。|wire bonding;burn-in
+Because [stealth dicing] removes almost no silicon, the scribe lines can be very narrow.|隱形切割幾乎不會去除矽，所以切割道可以做得很窄。|dry etching;grinding
+Thin memory wafers are often cut by [stealth dicing] to avoid chipping.|薄的記憶體晶圓常用隱形切割來切，以避免崩邊。|forging;ion implantation
+The laser in [stealth dicing] must pass through silicon, so it uses infrared light.|隱形切割的雷射必須能穿過矽，所以使用紅外光。|lithography;electroplating
+
+@kerf|n.|切口寬度；刀痕（被刀切掉的寬度）|3
+The [kerf] is the width of the cut that the blade leaves in the wafer.|切口寬度就是刀片在晶圓上留下的切痕寬度。|bump;yield
+A thinner blade makes a narrower [kerf] and wastes less silicon.|較薄的刀片切口較窄，浪費的矽也較少。|fillet;cassette
+The [kerf] must stay inside the scribe line, or the blade will hit the chips.|切口必須在切割道以內，否則刀片會切到晶片。|coolant;spindle
+We measured the [kerf] at 40 microns, which is wider than the blade itself.|我們量到的切口寬度是 40 微米，比刀片本身還寬。|voltage;humidity
+When you cut wood, allow 3 mm for the [kerf] of the saw.|切木頭時，要為鋸子的切口預留 3 mm。|glue;handle
+A wide [kerf] means that the blade is shaking or badly worn.|切口太寬表示刀片在晃動，或磨損得很嚴重。|dopant;recipe
+
+@chipping|n.|崩邊；（邊緣）碎裂缺角|2
+[Chipping] is the small pieces of silicon that break off along the edge of the cut.|崩邊是指矽沿著切口邊緣碎裂掉落的小塊。|wetting;doping
+A worn blade causes more [chipping] on the back of the chip.|磨損的刀片會讓晶片背面出現更多崩邊。|adhesion;alignment
+Under the microscope, the [chipping] looked like tiny bites along the edge.|在顯微鏡下，崩邊看起來像邊緣被咬了一個個小口。|humidity;oxidation
+We lowered the cutting speed to reduce [chipping] at the edges.|我們降低切割速度，以減少邊緣崩邊。|ductility;throughput
+If the [chipping] reaches the circuit area, the chip must be rejected.|如果崩邊延伸到電路區，這顆晶片就必須判退。|spin coating;adhesion
+Glass plates also suffer from [chipping] when the edges are hit.|玻璃板的邊緣受到撞擊時，也會出現崩邊。|rust;evaporation
+
+@singulation|n.|切單（把整條或整片分成單顆）|3
+[Singulation] separates a strip of molded packages into single units.|切單把一整條壓模好的封裝體分成單顆。|oxidation;sampling
+After molding, the panel goes to [singulation], where a saw cuts it into pieces.|壓模之後，面板送去切單，由切割機切成一顆一顆。|exposure;die attach
+Before [singulation], all the packages are still joined together in one strip.|切單之前，所有封裝體仍然連在同一條上。|epitaxy;lithography
+During [singulation], the blade cuts copper and plastic at the same time, so it wears quickly.|切單時刀片同時切銅和塑膠，所以磨損很快。|doping;burn-in
+The burrs on the leads came from [singulation], not from plating.|引腳上的毛邊是切單造成的，不是電鍍造成的。|lithography;epitaxy
+We test the units in the strip first and do the [singulation] later.|我們先在整條狀態下測試，之後再做切單。|front end;doping
+
+@film frame|n.|晶圓框架（撐住切割膠帶的金屬環）|3
+The [film frame] is a metal ring that keeps the tape flat and tight.|晶圓框架是一個金屬環，能讓膠帶保持平整、繃緊。|probe card;seed layer
+The thin wafer sits on tape in the middle of a [film frame].|薄晶圓貼在晶圓框架中間的膠帶上。|gate oxide;solder ball
+Operators carry the cut wafer by its [film frame], so they never touch the chips.|操作員拿著晶圓框架來搬運切好的晶圓，所以不會碰到晶片。|bond pad;gold wire
+A bent [film frame] will not fit into the slot of the cassette.|彎掉的晶圓框架放不進卡匣的插槽。|carrier gas;yellow light
+Used [film frames] are cleaned and sent back to the dicing area.|用過的晶圓框架會清洗乾淨，再送回切割區。|native oxide;process window
+Each [film frame] has a barcode on its edge to identify the wafer it holds.|每個晶圓框架的邊緣都有條碼，用來識別上面的晶圓。|gold wire;carrier gas
+
+@bare die|n.|裸晶片（還沒封裝的晶片）|2
+A [bare die] has no package around it, so it breaks easily.|裸晶片外面沒有封裝，所以很容易破裂。|heat sink;front end
+Some customers buy the [bare die] and do the packaging themselves.|有些客戶購買裸晶片，自己做封裝。|process window;yellow light
+Do not touch the [bare die] with your fingers, because sweat can corrode its pads.|不要用手指碰裸晶片，因為汗水可能腐蝕銲墊。|safety shoes;load port
+Light can reach a [bare die] and change its readings, so test it in the dark.|光線會照到裸晶片並改變讀值，所以要在暗處測試。|purchase order;heat sink
+We glue the [bare die] directly onto the board and then cover it with epoxy.|我們把裸晶片直接黏在電路板上，再用環氧樹脂蓋住。|carrier gas;air shower
+The [bare die] is delivered on tape or in a small tray, without any leads or molding.|裸晶片以膠帶或小托盤出貨，沒有任何引腳或膠體。|test program;clean room
+
+@pick and place|n./v.|取放（吸起再放到定位）|2
+The [pick and place] machine lifts each chip and puts it on the board.|取放機吸起每顆晶片，再放到電路板上。|wet etching;spin coating
+In [pick and place], a vacuum nozzle grabs the part and moves it to its position.|取放時，真空吸嘴吸住零件並移到定位。|back grinding;annealing
+The [pick and place] speed is 20,000 parts per hour.|取放速度是每小時 20,000 個零件。|melt flow index;humidity
+The arm can [pick and place] parts, but it cannot tighten screws.|這支手臂能取放零件，但不能鎖螺絲。|dissolve;evaporate
+A blocked nozzle caused many [pick and place] errors, and parts were dropped.|吸嘴堵塞造成許多取放錯誤，零件掉了下來。|wire bonding;customs clearance
+We use a robot for simple [pick and place] work, such as moving parts from a tray to a fixture.|我們用機器人做簡單的取放工作，例如把零件從托盤移到治具上。|heat treatment;data entry
+
+@tweezers|n.|鑷子|2
+Use [tweezers] to pick up the small chip, not your fingers.|請用鑷子夾起小晶片，不要用手指。|goggles;beaker
+The metal [tweezers] scratched the chip, so we changed to plastic ones.|金屬鑷子刮傷了晶片，所以我們改用塑膠的。|earplugs;solvent
+Hold the wire gently with the [tweezers] and bend it back into place.|用鑷子輕輕夾住線，把它彎回原位。|goggles;microscope
+She removed the splinter from my hand with [tweezers].|她用鑷子把我手上的木刺夾出來。|wrench;soap
+These [tweezers] have curved tips for reaching into small spaces.|這把鑷子的尖端是彎的，可以伸進小空間。|goggles;ladder
+Vacuum [tweezers] hold the wafer by suction instead of squeezing it.|真空吸筆靠吸力拿起晶圓，而不是用夾的。|furnace;solvent
+
+# ── 黏晶 ──
+@die attach|n.|黏晶；固晶（把晶片黏到基板或導線架上）|2
+[Die attach] is the step that glues the chip onto the lead frame.|黏晶是把晶片黏到導線架上的步驟。|dicing;lithography
+After [die attach], the epoxy must be cured in an oven before wire bonding.|黏晶之後，環氧樹脂必須先在烤箱固化，才能打線。|final test;sampling
+Bubbles in the [die attach] layer make it hard for heat to leave the chip.|黏晶層裡的氣泡會讓熱很難從晶片散出。|scribe line;photoresist
+The chip was placed at an angle during [die attach], so the wires could not reach the pads.|黏晶時晶片放歪了，所以線接不到銲墊。|final test;back grinding
+A soft rubber tool picks up the chip for [die attach], so its surface is not scratched.|黏晶時用柔軟的橡膠吸嘴吸取晶片，表面才不會刮傷。|wet etching;exposure
+Good [die attach] keeps the chip from coming loose when the package heats up and cools down.|良好的黏晶能讓晶片在封裝體反覆升溫降溫時不會鬆脫。|metrology;lithography
+
+@die attach film|n.|黏晶膜（DAF，貼在晶片背面的膠膜）|3
+[Die attach film] is a thin sheet of glue already on the back of the chip.|黏晶膜是一層事先貼在晶片背面的薄膠膜。|gold wire;ultrapure water
+With [die attach film], no liquid glue flows out around the edge of the chip.|使用黏晶膜時，不會有液態膠從晶片邊緣溢出來。|carrier gas;gold wire
+The [die attach film] is cut together with the wafer, so each chip carries its own glue.|黏晶膜和晶圓一起切割，所以每顆晶片都自帶膠層。|cutting fluid;laminar flow
+Stacked memory chips use [die attach film], because its thickness is very even.|堆疊的記憶體晶片使用黏晶膜，因為它的厚度非常均勻。|forklift;hydrofluoric acid
+Store the rolls of [die attach film] in a freezer, or the glue will slowly harden.|整捲的黏晶膜要放在冷凍櫃，否則膠會慢慢變硬。|heat sink;stainless steel
+Heat and pressure make the [die attach film] melt a little and stick to the substrate.|加熱加壓會讓黏晶膜稍微熔化，黏在基板上。|test socket;ultrapure water
+
+@die bonder|n.|黏晶機；固晶機|2
+The [die bonder] picks a chip from the tape and places it on the substrate.|黏晶機從膠帶上吸取晶片，放到基板上。|dicing saw;burn-in board
+This [die bonder] places chips with an accuracy of 10 microns.|這台黏晶機放置晶片的精度是 10 微米。|wet bench;air shower
+The [die bonder] ran out of epoxy, so the chips fell off the frame.|黏晶機的環氧樹脂用完了，所以晶片從導線架上掉下來。|test socket;reticle
+The camera on the [die bonder] checks the position of every chip that it glues down.|黏晶機上的相機會檢查它黏上的每一顆晶片的位置。|grinding wheel;chiller
+We set the pick-up force on the [die bonder] lower, because the thin chips were cracking.|我們把黏晶機的吸取力道調低，因為薄晶片會裂開。|dicing saw;humidity
+A [die bonder] works after dicing and before wire bonding.|黏晶機用在切割之後、打線之前。|ellipsometer;stepper
+
+@silver paste|n.|銀膠（黏晶用的導電膠）|2
+[Silver paste] glues the chip down and also carries heat and current.|銀膠能把晶片黏住，同時也能導熱、導電。|dicing tape;deionized water
+Take the [silver paste] out of the freezer an hour before you use it.|使用前一小時，先把銀膠從冷凍櫃拿出來。|solder ball;tweezers
+Too much [silver paste] can climb up the side of the chip and cause a short circuit.|銀膠太多可能會沿著晶片側面往上爬，造成短路。|nitrogen;deionized water
+The needle puts five small dots of [silver paste] on the lead frame.|針頭在導線架上點五小點銀膠。|gold wire;solder ball
+The metal in [silver paste] lets current flow from the back of the chip to the frame.|銀膠裡的金屬讓電流能從晶片背面流到導線架。|glass fiber;photoresist
+If the [silver paste] is too old, it gets thick and does not spread well.|銀膠放太久會變稠，不容易塗開。|dicing tape;lead frame
+
+@lead frame|n.|導線架|2
+A [lead frame] is a thin metal sheet that holds the chip and forms its legs.|導線架是一片薄金屬板，用來承載晶片並形成接腳。|photoresist;reticle
+Most [lead frames] are made of copper, because it carries heat and current well.|大多數導線架用銅製造，因為銅的導熱和導電性都很好。|solder mask;pellicle
+Gold wires connect the chip to the inner tips of the [lead frame].|金線把晶片連接到導線架的內側尖端。|dicing tape;cassette
+Simple, low-cost chips use a [lead frame] instead of a multilayer substrate.|簡單、低成本的晶片使用導線架，而不是多層基板。|probe card;cleanroom
+The [lead frame] is stamped or etched from a long strip of metal.|導線架是從長條金屬帶沖壓或蝕刻出來的。|molding compound;underfill
+A bent [lead frame] jammed the track of the wire bonder.|一片彎掉的導線架卡住了打線機的軌道。|carrier gas;air shower
+
+@die pad|n.|晶片座（導線架中央放晶片的地方）|3
+The chip is glued to the [die pad] in the center of the lead frame.|晶片黏在導線架中央的晶片座上。|test socket;scribe line
+The [die pad] is slightly larger than the chip that sits on it.|晶片座比放在上面的晶片稍微大一點。|loop height;grinding wheel
+In this package, the bottom of the [die pad] is exposed, so heat flows straight to the board.|這種封裝的晶片座底部外露，所以熱能直接傳到電路板。|probe card;work order
+Thin metal bars connect the [die pad] to the rest of the lead frame.|細金屬條把晶片座連接到導線架的其他部分。|scribe line;native oxide
+If the [die pad] tilts during molding, one side of the package becomes too thin.|如果晶片座在壓模時傾斜，封裝體有一側會變得太薄。|test program;load port
+There was oil on the [die pad], so the epoxy did not stick, and the chip came off.|晶片座上有油，所以環氧樹脂黏不住，晶片就脫落了。|lead time;loop height
+
+@eutectic|adj.|共晶的（以最低熔點的比例混合）|3
+[Eutectic] solder with 63% tin and 37% lead melts at 183°C.|含 63% 錫和 37% 鉛的共晶銲錫在 183°C 熔化。|brittle;wireless
+A [eutectic] alloy has the lowest melting point of all mixtures of the same metals.|在相同金屬的各種混合比例中，共晶合金的熔點最低。|porous;refractory
+Gold and silicon form a [eutectic] bond at about 363°C, far below the melting point of gold.|金和矽在約 363°C 就能形成共晶接合，遠低於金的熔點。|hydraulic;volatile
+A [eutectic] mixture changes from solid to liquid at one exact temperature.|共晶混合物會在一個固定的溫度，直接從固體變成液體。|flammable;fragile
+We use [eutectic] die attach, not epoxy, for high-power lasers, because metal carries heat better.|高功率雷射我們用共晶黏晶而不用環氧樹脂，因為金屬導熱較好。|insulated;pneumatic
+At the [eutectic] point, the alloy melts all at once, without a soft, half-melted stage.|在共晶點，合金會一次全部熔化，不會經過半熔的軟化階段。|safe;digital
+
+@dispense|v.|點膠；分配；發放|2
+The needle [dispenses] a small dot of epoxy in the center of the pad.|針頭在晶片座中央點一小點環氧樹脂。|grind;polish
+The machine [dispenses] the same amount of glue every time.|這台機器每次點出的膠量都一樣。|calibrate;drill
+Too much glue was [dispensed], and it flowed onto the bond pads.|點出的膠太多，流到了銲墊上。|absorb;polish
+This machine [dispenses] hot coffee and tea for the visitors.|這台機器供應熱咖啡和茶給訪客。|weld;inspect
+We [dispense] the underfill along one side of the chip, and it flows under by itself.|我們沿著晶片的一側點底膠，它會自己流到下面。|dissolve;drill
+There is a cabinet by the clean room door that [dispenses] gloves and masks.|無塵室門口有一個櫃子發放手套和口罩。|evaporate;assemble
+
+@bond line thickness|n.|膠層厚度（晶片下方黏著層的厚度）|3
+The [bond line thickness] is how thick the glue is between the chip and the frame.|膠層厚度是指晶片和導線架之間的膠有多厚。|loop height;pin count
+If the [bond line thickness] is too small, the glue cannot absorb the stress.|膠層厚度太薄，膠就無法吸收應力。|dew point;test coverage
+Pressing the chip down harder reduces the [bond line thickness].|把晶片壓得更用力，會讓膠層厚度變薄。|probe mark;pin count
+The spec for the [bond line thickness] is 25 microns, and there must be glue under the whole chip.|膠層厚度的規格是 25 微米，而且整顆晶片下方都必須有膠。|failure rate;dew point
+We add tiny glass beads to the glue to keep the [bond line thickness] even.|我們在膠裡加入微小的玻璃珠，讓膠層厚度保持均勻。|lead time;boiling point
+A thick layer of glue holds back heat, so keep the [bond line thickness] low for power chips.|厚膠層會阻礙散熱，所以功率晶片的膠層厚度要小。|pin count;yield loss
+
+@outgassing|n.|釋氣（材料受熱或在真空中放出氣體）|3
+[Outgassing] happens when glue releases gas as it is heated.|膠在加熱時放出氣體，就是釋氣。|adhesion;alignment
+[Outgassing] from the epoxy left a thin, oily film on the bond pads.|環氧樹脂的釋氣在銲墊上留下一層薄薄的油膜。|vibration;calibration
+In a vacuum chamber, [outgassing] from plastic parts makes it hard to reach low pressure.|在真空腔體裡，塑膠件的釋氣會讓壓力很難降低。|friction;doping
+Heat the glue slowly, so that the [outgassing] does not form bubbles under the chip.|膠要慢慢加熱，這樣釋氣才不會在晶片下方形成氣泡。|metrology;grounding
+We bake the parts first to reduce [outgassing] later in the vacuum.|我們先把零件烘烤過，減少之後在真空中的釋氣。|resolution;tension
+The supplier sells a special grease with low [outgassing] for use in space.|供應商販售一種低釋氣的特殊潤滑脂，供太空使用。|accuracy;ductility
+
+@stencil|n.|鋼板；印刷模板（印錫膏用）|2
+The solder paste is pushed through the holes in the [stencil] onto the board.|錫膏透過鋼板上的孔印到電路板上。|capillary;reel
+Wipe the bottom of the [stencil] after every ten prints.|每印十次，就要擦拭鋼板底面。|plasma;solder ball
+The thickness of the [stencil] decides how much solder paste goes on each pad.|鋼板的厚度決定每個銲墊上印多少錫膏。|reel;heat sink
+A hole in the [stencil] was blocked, so one pad got no paste.|鋼板上有一個孔堵住了，所以有一個銲墊沒有印到錫膏。|tweezers;flux
+The [stencil] is a thin steel sheet with openings cut by laser.|鋼板是一片薄鋼板，上面有雷射切割的開孔。|epoxy;underfill
+He held the [stencil] against the wall and sprayed paint through the letters.|他把鏤空模板貼在牆上，透過字母的開孔噴漆。|ladder;bucket
+
+@die shear test|n.|晶片推力測試（測試黏得牢不牢）|3
+In a [die shear test], a tool pushes the side of the chip until it breaks loose.|晶片推力測試用工具從側面推晶片，直到它脫落。|visual inspection;leak test
+The [die shear test] showed that the epoxy was not fully cured.|晶片推力測試顯示環氧樹脂沒有完全固化。|salt spray test;work order
+We do a [die shear test] on five units from each lot to check the glue strength.|我們每批取五顆做晶片推力測試，檢查膠的強度。|test program;hardness test
+The chip came off at only 1 kg in the [die shear test], so the glue is too weak.|晶片推力測試只推到 1 kg 晶片就脫落，所以膠太弱了。|leak test;health check
+Do the [die shear test] before molding, while the tool can still reach the chip.|晶片推力測試要在壓模前做，那時工具還碰得到晶片。|drop test;final test
+After the [die shear test], look at how much glue is left on the pad.|晶片推力測試後，看看晶片座上還殘留多少膠。|audit;leak test
+
+@plasma cleaning|n.|電漿清洗|2
+[Plasma cleaning] removes thin organic dirt from the pads before wire bonding.|電漿清洗在打線前去除銲墊上薄薄的有機髒污。|back grinding;injection molding
+After [plasma cleaning], water spreads flat on the surface instead of forming drops.|電漿清洗後，水會在表面攤平，而不是形成水珠。|final test;stealth dicing
+Argon or oxygen gas is used for [plasma cleaning] in a small vacuum chamber.|電漿清洗在小型真空腔體裡使用氬氣或氧氣。|wire bonding;visual inspection
+The wires would not stick, so we added [plasma cleaning] before the bonding step.|線一直黏不住，所以我們在打線步驟前加了電漿清洗。|laser marking;burn-in
+[Plasma cleaning] is dry, so there is no liquid to rinse off afterward.|電漿清洗是乾式的，所以之後沒有液體需要沖掉。|electroplating;wet etching
+Do the wire bonding soon after [plasma cleaning], because the surface gets dirty again.|電漿清洗後要盡快打線，因為表面會再度變髒。|procurement;final test
+
+@magazine|n.|料匣（裝導線架或基板的料盒）|3
+The lead frames are stored in a [magazine], one strip in each slot.|導線架放在料匣裡，每個槽放一條。|beaker;reel
+When the [magazine] is full, the machine moves it out and brings in an empty one.|料匣裝滿時，機台會把它移出，再送進一個空的。|nozzle;stencil
+The machine takes one strip from the [magazine], bonds it, and puts it back in the slot.|機台從料匣取出一條料，打完線後再放回槽裡。|spindle;furnace
+Load the [magazine] with the arrow facing the machine.|裝入料匣時，箭頭要朝向機台。|thermometer;monitor
+The slots of the [magazine] were bent, so the strips got stuck.|料匣的槽彎掉了，所以料條卡住。|capillary;filter
+One [magazine] holds 40 strips, which is enough for about two hours.|一個料匣可以裝 40 條，大約夠用兩小時。|bond pad;stencil
+
+# ── 打線 ──
+@wire bonding|n.|打線接合；銲線|2
+[Wire bonding] connects the chip to the lead frame with very thin metal wires.|打線接合用極細的金屬線，把晶片連接到導線架。|back grinding;lithography
+In [wire bonding], heat, force, and ultrasonic energy join the wire to the pad.|打線時，熱、壓力和超音波能量把線接合到銲墊上。|dicing;spin coating
+[Wire bonding] is cheaper than flip chip, but the long wires slow down fast signals.|打線接合比覆晶便宜，但長長的線會拖慢高速訊號。|burn-in;customs clearance
+Dirty pads are a common cause of poor [wire bonding].|銲墊髒污是打線不良的常見原因。|lithography;ion implantation
+A fast machine can finish the [wire bonding] of a small chip in a few seconds.|快速的機台幾秒內就能完成一顆小晶片的打線。|epitaxy;back grinding
+After [wire bonding], we check that every wire is attached and that none of them touch.|打線之後，我們會檢查每條線都有接上，而且彼此沒有碰到。|exposure;back grinding
+
+@wire bonder|n.|打線機；銲線機|2
+The [wire bonder] can make more than ten bonds per second.|這台打線機每秒能打十個以上的銲點。|dicing saw;microscope
+Thread the gold wire through the [wire bonder] before you start the lot.|開始生產這批之前，先把金線穿進打線機。|wet bench;grinding wheel
+The [wire bonder] stopped and showed the alarm "wire broken."|打線機停了，並顯示「斷線」警報。|particle counter;chiller
+We have 300 [wire bonders] on this floor, and together they use many spools of gold wire every day.|這層樓有 300 台打線機，每天合計要用掉很多捲金線。|stepper;air shower
+The [wire bonder] uses a camera to find the pads before it attaches the wires.|打線機在接線之前，會用相機找到銲墊的位置。|dicing saw;air dryer
+Set the bonding force and the ultrasonic power on the [wire bonder].|在打線機上設定銲線壓力和超音波功率。|optical microscope;scrubber
+
+@gold wire|n.|金線|2
+[Gold wire] does not rust, so it makes reliable connections between the chip and the leads.|金線不會生鏽，所以能在晶片和引腳之間形成可靠的連接。|photoresist;solder mask
+The [gold wire] is about 25 microns thick, thinner than a human hair.|金線的粗細約 25 微米，比人的頭髮還細。|capillary;grinding wheel
+As the price of the metal rose, many plants changed from [gold wire] to copper.|隨著這種金屬的價格上漲，許多工廠從金線改用銅線。|test program;epoxy
+A spool of [gold wire] is expensive, so we lock it in a cabinet.|一捲金線很貴，所以我們把它鎖在櫃子裡。|distilled water;solvent
+Copper is harder than [gold wire], so it can damage a soft pad.|銅比金線硬，所以可能損壞柔軟的銲墊。|diamond;silicon carbide
+Pull the end of the [gold wire] through the hole in the capillary.|把金線的末端拉過銲針的孔。|molding compound;bond pad
+
+@capillary|n.|銲針；瓷嘴（打線機上導引線的針頭）|3
+The wire runs through a tiny hole in the center of the [capillary].|線從銲針中央的小孔穿過。|magazine;heat sink
+The [capillary] presses the gold ball onto the pad to make the bond.|銲針把金球壓在銲墊上，形成銲點。|stencil;magazine
+Change the [capillary] after one million bonds, because its tip wears down.|打完一百萬點後要更換銲針，因為尖端會磨損。|dicing tape;lead frame
+Most [capillaries] are made of ceramic, which stays hard at high temperatures.|大多數銲針用陶瓷製成，在高溫下仍能保持堅硬。|dicing tape;cassette
+Dirt inside the [capillary] blocked the wire and made it break.|銲針裡的髒污卡住了線，導致線斷掉。|test program;scribe line
+We need a [capillary] with a narrower tip, because the pads are very close together.|我們需要尖端更細的銲針，因為銲墊彼此靠得很近。|reservoir;solder ball
+
+@bond pad|n.|銲墊（晶片上接線的金屬墊）|2
+Each [bond pad] is a small square of metal where a wire is attached.|每個銲墊都是一小塊方形金屬，用來接線。|film frame;grinding wheel
+Most [bond pads] are made of aluminum and are arranged along the edge of the chip.|大多數銲墊用鋁製成，排列在晶片邊緣。|stencil;ingot
+A scratch on the [bond pad] made the wire come off.|銲墊上的刮痕導致線脫落。|cassette;film frame
+The probe needle touches the [bond pad] and leaves a small mark on it.|探針接觸銲墊，在上面留下一個小痕跡。|carrier gas;pellicle
+If the [bond pad] is too small, the ball will hang over its edge.|如果銲墊太小，金球就會超出它的邊緣。|magazine;lead time
+Chlorine in the plastic can corrode the aluminum [bond pad].|膠體裡的氯可能腐蝕鋁銲墊。|reticle;grinding wheel
+
+@ball bond|n.|球形銲點（第一銲點）|3
+The first bond on the chip is called a [ball bond], because the wire tip is melted into a ball.|晶片上的第一個銲點叫球形銲點，因為線的尖端會先熔成一顆球。|wedge bond;stitch bond
+To make a [ball bond], a spark melts the end of the wire into a tiny ball.|要做出球形銲點，會先用火花把線尾熔成一顆小球。|wedge bond;scribe line
+From above, a good [ball bond] looks round and sits in the center of the pad.|從上方看，良好的球形銲點是圓的，位於銲墊中央。|stitch bond;scribe line
+After a [ball bond], the wire can go in any direction, because the bond is round.|打完球形銲點後，線可以往任何方向走，因為銲點是圓的。|wedge bond;film frame
+The [ball bond] is flat on top, where the capillary pressed the round tip down.|球形銲點的上方是平的，因為銲針把圓球壓扁了。|solder mask;wedge bond
+Aluminum wire does not form a good round tip in air, so it is not used for a [ball bond].|鋁線在空氣中無法形成良好的圓球，所以不用來做球形銲點。|wedge bond;heat sink
+
+@wedge bond|n.|楔形銲點（直接壓平線材，不燒球）|3
+A [wedge bond] is made by pressing the wire flat, without forming a ball first.|楔形銲點是直接把線壓平形成的，不必先燒球。|ball bond;solder ball
+Thick aluminum wires in power modules are joined by [wedge bonds].|功率模組裡的粗鋁線，用楔形銲點接合。|ball bond;solder ball
+A [wedge bond] can be made at room temperature with aluminum wire.|用鋁線時，楔形銲點可以在室溫下完成。|ball bond;pin count
+With a [wedge bond], the wire must run in line with the tool, so the table turns first.|打楔形銲點時，線必須和銲具同方向，所以工作台要先轉向。|ball bond;test program
+The [wedge bond] is low and flat, because there is no ball under the wire.|楔形銲點又低又平，因為線的下方沒有球。|copper pillar;ball bond
+Unlike the round ball type, a [wedge bond] is long and narrow.|和圓球形的不同，楔形銲點又長又窄。|solder ball;ball bond
+
+@stitch bond|n.|第二銲點；魚尾銲點（線尾壓扁的銲點）|3
+The wire starts with a ball on the chip and ends with a [stitch bond] on the lead.|線從晶片上的球開始，最後以第二銲點結束在引腳上。|solder ball;scribe line
+The capillary flattens the wire to make the [stitch bond] and then cuts it off.|銲針把線壓扁做出第二銲點，然後把線切斷。|ball bond;copper pillar
+From above, the [stitch bond] looks like the tail of a fish.|從上方看，第二銲點看起來像魚尾巴。|ball bond;solder ball
+The ball side is fine, but the [stitch bond] on the other end is weak.|球的那一端沒問題，但另一端的第二銲點很弱。|probe mark;reticle
+A dirty lead surface makes the [stitch bond] peel off.|引腳表面髒污會讓第二銲點剝落。|scribe line;loop height
+The [stitch bond] is the second and last connection of each wire.|第二銲點是每條線的第二個、也是最後一個連接點。|ball bond;test program
+
+@loop height|n.|線弧高度|3
+The [loop height] is how high the wire rises above the chip.|線弧高度是指線高出晶片表面多少。|pin count;wavelength
+For a thin package, the [loop height] must be less than 100 microns.|對薄型封裝來說，線弧高度必須小於 100 微米。|test time;boiling point
+If the [loop height] is too great, the wire may show through the top of the plastic.|線弧高度太高的話，線可能會從塑膠上表面露出來。|pin count;failure rate
+If the [loop height] is too low, the wire may touch the edge of the chip.|線弧高度太低的話，線可能會碰到晶片邊緣。|test coverage;exchange rate
+We measure the [loop height] with a microscope that focuses on the top of the wire.|我們用顯微鏡對焦在線的最高點，量測線弧高度。|chemical composition;pin count
+Upper wires need a different [loop height], so that they do not touch the lower ones.|上層的線需要不同的線弧高度，才不會碰到下層的線。|melting point;test program
+
+@wire sweep|n.|沖線（膠體流動把線沖歪）|3
+[Wire sweep] happens when flowing plastic pushes the thin wires to one side.|流動的膠體把細線推向一側時，就會發生沖線。|laser grooving;back grinding
+Because of [wire sweep], two wires touched and caused a short circuit.|因為沖線，兩條線碰在一起，造成短路。|test coverage;dicing
+We slowed down the molding speed to reduce [wire sweep].|我們放慢壓模速度，以減少沖線。|pin count;cratering
+Long, thin wires suffer more [wire sweep] than short, thick ones.|又長又細的線比又短又粗的線更容易沖線。|chipping;laser marking
+The X-ray image shows [wire sweep]: the wires bend like grass in the wind.|X 光影像顯示有沖線：線像風中的草一樣彎向一邊。|pitting;solder bridge
+A thicker molding compound flows with more force, so it causes more [wire sweep].|較稠的膠材流動時推力較大，所以會造成更多沖線。|probe mark;chipping
+
+@wire pull test|n.|拉線測試（測試銲線強度）|3
+In a [wire pull test], a small hook lifts the wire until it breaks.|拉線測試時，用小鉤子把線往上拉，直到斷掉。|ball shear test;leak test
+The [wire pull test] shows how strong the wire is and where it breaks.|拉線測試能看出線的強度，以及斷在哪裡。|leak test;visual inspection
+We hook ten wires per lot in the [wire pull test], and all of them must hold at least 5 grams.|拉線測試中我們每批鉤十條線，每條都必須承受至少 5 公克。|salt spray test;drop test
+In the [wire pull test], the wire broke in the middle, so both bonds are good.|拉線測試中，線斷在中間，所以兩端的銲點都是好的。|leak test;hardness test
+Put the hook under the center of the wire for the [wire pull test].|做拉線測試時，把鉤子放在線的中央下方。|ball shear test;salt spray test
+Do the [wire pull test] before molding, because the plastic will cover the wires.|拉線測試要在壓模前做，因為膠體會把線蓋住。|final test;salt spray test
+
+@ball shear test|n.|推球測試（從側面推銲球或金球的強度測試）|3
+In a [ball shear test], a flat tool pushes the ball sideways until it breaks off.|推球測試用平頭工具從側面推球，直到球脫落。|wire pull test;leak test
+The [ball shear test] measures how firmly the ball sticks to the pad.|推球測試量測球黏在銲墊上有多牢。|leak test;visual inspection
+Set the tool a few microns above the pad for the [ball shear test], so it hits only the ball.|做推球測試時，把工具設在銲墊上方幾微米，讓它只推到球。|wire pull test;salt spray test
+In the [ball shear test], gold stayed on the pad, which means that the bond was strong.|推球測試後銲墊上還留有金，表示接合得很牢。|leak test;salt spray test
+The [ball shear test] pushes from the side, while the pull test lifts the wire up.|推球測試是從側面推，拉線測試則是把線往上拉。|hardness test;final test
+We also run a [ball shear test] on the solder balls under the package.|我們也對封裝體底部的錫球做推球測試。|wire pull test;health check
+
+@ultrasonic|adj.|超音波的|2
+[Ultrasonic] energy rubs the wire against the pad and joins the two metals.|超音波能量讓線在銲墊上摩擦，把兩種金屬接合起來。|hydraulic;eutectic
+The frequency of [ultrasonic] sound is too high for people to hear.|超音波的頻率太高，人聽不到。|audible;loud
+Put the small parts in an [ultrasonic] cleaner, and the vibration will shake the dirt off.|把小零件放進超音波清洗機，振動會把髒污震下來。|insulated;eutectic
+An [ultrasonic] sensor measures distance by sending out sound and timing the echo.|超音波感測器發出聲波並計算回音時間，藉此測量距離。|magnetic;infrared
+With more [ultrasonic] power, the wire sticks better, but the pad may crack.|超音波功率越大，線黏得越牢，但銲墊可能會裂開。|chemical;hydraulic
+We checked the weld with an [ultrasonic] test, which uses sound to find hidden cracks.|我們用超音波檢測檢查焊道，它利用聲音找出隱藏的裂痕。|magnetic;chemical
+
+@intermetallic compound|n.|介金屬化合物（兩種金屬反應形成的化合物，IMC）|3
+When gold touches aluminum, an [intermetallic compound] forms between the two metals.|金和鋁接觸時，兩種金屬之間會形成介金屬化合物。|molding compound;yellow light
+A thin [intermetallic compound] layer shows that the solder and the copper have really joined.|薄薄的介金屬化合物層，表示銲錫和銅真的接合了。|clean air;adhesive
+The [intermetallic compound] grows thicker with heat and time, and it is brittle.|介金屬化合物會隨著溫度和時間變厚，而且它很脆。|solder mask;lead time
+A thick [intermetallic compound] layer cracks easily when the board is dropped.|電路板摔落時，厚的介金屬化合物層很容易裂開。|dicing tape;process flow
+In the cross section, the [intermetallic compound] appears as a gray band between the copper and the solder.|在剖面圖上，介金屬化合物是銅和銲錫之間的一條灰色帶。|test program;compressed air
+Copper and tin react to form an [intermetallic compound] during reflow.|迴焊時，銅和錫會反應形成介金屬化合物。|carrier gas;solvent
+
+@cratering|n.|彈坑（銲墊下方的矽被打裂）|3
+[Cratering] is damage to the silicon under the pad, caused by bonding with too much force.|彈坑是銲墊下方矽的損傷，由打線力道過大造成。|outgassing;wetting
+Copper wire is hard, so it causes [cratering] more often than gold wire does.|銅線較硬，所以比金線更容易造成彈坑。|discoloration;outgassing
+We etched away the pad and saw [cratering], a small hole broken into the silicon.|我們把銲墊腐蝕掉後看到彈坑，也就是矽被打破的小洞。|coplanarity;solder bridge
+Lower the ultrasonic power to prevent [cratering] under the pads.|降低超音波功率，以避免銲墊下方出現彈坑。|warpage;alignment
+[Cratering] is hard to see from above, because the metal pad covers the cracked silicon.|彈坑很難從上方看到，因為金屬銲墊蓋住了裂開的矽。|laser marking;binning
+A thicker pad protects the silicon below it from [cratering].|較厚的銲墊能保護下方的矽，避免產生彈坑。|wire sweep;binning
+
+@lead#3|n.|（封裝體的）引腳；接腳|2
+Each [lead] carries a signal from the chip to the circuit board.|每支引腳都把訊號從晶片傳到電路板。|wafer;magazine
+One [lead] is bent, so the chip does not sit flat on the board.|有一支引腳彎了，所以晶片無法平貼在電路板上。|scribe line;recipe
+The [leads] stick out from two sides of the black package like the legs of an insect.|引腳從黑色封裝體的兩側伸出，像昆蟲的腳一樣。|wafer map;capillary
+Solder every [lead] to its pad, and check that no two are joined.|把每支引腳焊到各自的銲墊上，並確認沒有兩支連在一起。|resin;wavelength
+The wire goes from the pad on the chip to the inner end of the [lead].|線從晶片上的銲墊接到引腳的內側端。|cassette;stencil
+Handle the package gently, because thin [leads] bend easily and will not fit the board.|拿取封裝體要輕，因為細細的引腳很容易彎掉，就裝不上電路板。|photoresist;test program
+
+# ── 覆晶與銲接 ──
+@flip chip|n.|覆晶（晶片正面朝下、用凸塊連接）|2
+In a [flip chip] package, the chip is turned upside down and connected by small bumps.|在覆晶封裝裡，晶片會翻面朝下，並用小凸塊連接。|dummy wafer;wafer map
+A [flip chip] needs no wires, because the bumps connect it directly to the substrate.|覆晶不需要接線，因為凸塊直接把它連接到基板。|wire bonder;dummy wafer
+Fast processors use [flip chip] connections, because the path is much shorter than a wire.|高速處理器使用覆晶連接，因為路徑比打線短得多。|scribe line;gold wire
+With a [flip chip], connections can cover the whole face of the chip, not only its edge.|採用覆晶時，連接點可以布滿整個晶片表面，而不只在邊緣。|film frame;lead frame
+Heat leaves a [flip chip] through its back, which faces up toward the heat sink.|覆晶的熱從朝上、面對散熱片的背面散出。|solder ball;reticle
+The circuit side faces down in a [flip chip], but it faces up in a wire-bonded chip.|覆晶的電路面朝下，打線晶片的電路面則朝上。|test socket;dicing tape
+
+@bump|n.|凸塊（晶片上的小金屬接點）；凸起|2
+Each tiny [bump] on the chip connects to one pad on the substrate.|晶片上的每個小凸塊，都連接到基板上的一個銲墊。|kerf;crack
+The chip has 5,000 solder [bumps] on its face, and every one must connect.|這顆晶片表面有 5,000 個銲錫凸塊，每一個都必須接上。|scratch;capillary
+One missing [bump] means one open connection, so the chip fails the test.|少一個凸塊就代表有一處沒接通，所以晶片測試會不合格。|burr;invoice
+All the [bumps] must be the same height, or some will not reach the substrate.|所有凸塊的高度必須相同，否則有些會碰不到基板。|scribe line;reel
+The car shook when it drove over a [bump] in the road.|車子開過路上的一個凸起時晃了一下。|poster;spotlight
+There is a small [bump] under the tape, so the wafer does not lie flat.|膠帶下面有一個小凸起，所以晶圓無法放平。|hole;scratch
+
+@solder ball|n.|錫球|2
+The [solder balls] on the bottom of the package connect it to the circuit board.|封裝體底部的錫球把它連接到電路板。|scribe line;photoresist
+Each [solder ball] is about 0.3 mm wide and melts in the reflow oven.|每顆錫球寬約 0.3 mm，會在迴焊爐裡熔化。|lead frame;wafer notch
+One [solder ball] is missing from the corner, so this unit is rejected.|角落少了一顆錫球，所以這顆判退。|carrier gas;test program
+Flux holds each [solder ball] in place before it is melted.|錫球熔化之前，助焊劑會把每顆錫球固定在原位。|dicing tape;scribe line
+The robot scooped up the tiny [solder balls] and dropped one onto each pad.|機器人撈起微小的錫球，在每個銲墊上放一顆。|dicing saw;lead frame
+After reflow, the [solder ball] is a little flatter than before.|迴焊之後，錫球會比原本稍微扁一點。|pin count;test program
+
+@copper pillar|n.|銅柱（凸塊）|3
+A [copper pillar] is a tall, straight metal post with a small cap of solder on top.|銅柱是一根高而直的金屬柱，頂端有一小塊銲錫。|bond pad;solder ball
+A [copper pillar] keeps its shape in reflow, but a ball of solder melts and spreads.|銅柱在迴焊時會保持形狀，但錫球會熔化攤開。|solder ball;test program
+Because a [copper pillar] is narrow, the connections can be placed closer together.|因為銅柱很細，連接點可以排得更密。|solder ball;film frame
+The height of the [copper pillar] leaves room for underfill under the chip.|銅柱的高度讓晶片下方有空間填入底部填充膠。|gold wire;photon
+Only the solder tip on the [copper pillar] melts; the post under it stays solid.|只有銅柱頂端的銲錫會熔化，下面的柱子仍是固體。|dicing saw;wafer notch
+We plate the [copper pillars] through openings in a thick layer of resist.|我們透過厚光阻層的開孔電鍍出銅柱。|probe card;stitch bond
+
+@under-bump metallization|n.|凸塊下金屬層（UBM）|3
+The [under-bump metallization] is a stack of thin metal layers between the pad and the bump.|凸塊下金屬層是銲墊和凸塊之間的一疊薄金屬層。|dicing tape;scribe line
+Solder does not stick to aluminum, so we need an [under-bump metallization] layer first.|銲錫黏不住鋁，所以要先做一層凸塊下金屬層。|epoxy;photoresist
+UBM is short for [under-bump metallization], the metal below each solder bump.|UBM 是凸塊下金屬層的縮寫，也就是每個銲錫凸塊下方的金屬。|solder mask;gate oxide
+A nickel layer in the [under-bump metallization] stops the solder from reaching the pad.|凸塊下金屬層裡的鎳層，能阻止銲錫接觸到銲墊。|carrier gas;dicing tape
+The bump fell off, because the [under-bump metallization] below it was too thin.|凸塊掉了，因為下方的凸塊下金屬層太薄。|wafer notch;test program
+We sputter the [under-bump metallization] before we plate the solder on top of it.|我們先濺鍍凸塊下金屬層，再在上面電鍍銲錫。|glass fiber;molding compound
+
+@reflow|n./v.|迴焊；回流（加熱讓銲錫熔化再凝固）|2
+During [reflow], the solder melts and joins the chip to the board.|迴焊時，銲錫會熔化，把晶片接合到電路板上。|dicing;back grinding
+The boards pass through a [reflow] oven that has ten heating zones.|電路板會通過一台有十個加熱區的迴焊爐。|probe;storage
+The peak temperature in [reflow] is about 245°C for lead-free solder.|無鉛銲錫迴焊的峰值溫度約為 245°C。|sampling;storage
+Heat the board again to [reflow] the solder and fix the bad joint.|把電路板再加熱一次，讓銲錫重新熔化，修好不良的銲點。|polish;grind
+Moisture in the package turns to steam during [reflow] and can crack the plastic.|封裝體裡的濕氣在迴焊時會變成蒸汽，可能使塑膠裂開。|storage;dicing
+If the [reflow] is too short, some of the solder paste will not melt.|迴焊時間太短的話，部分錫膏會沒有熔化。|warranty;dicing
+
+@flux|n.|助焊劑|2
+[Flux] removes the oxide from the metal, so the solder can stick to it.|助焊劑去除金屬上的氧化物，讓銲錫能黏上去。|dust;sealant
+Clean off the leftover [flux] after soldering, or it may corrode the leads.|銲接後要把殘留的助焊劑清乾淨，否則可能腐蝕引腳。|gold wire;silicon
+Without [flux], the solder rolled off the dirty copper like water off wax.|沒有助焊劑時，銲錫就像水滴在蠟上一樣，從髒的銅面滾開。|grease;paint
+Dip the bumps in [flux] before you place the chip on the substrate.|把晶片放到基板之前，先將凸塊沾上助焊劑。|cement;photoresist
+Old [flux] works poorly, so the metal stays oxidized and the joints look dull.|放太久的助焊劑效果差，金屬表面仍有氧化物，銲點看起來也暗淡。|nitrogen;wax
+This solder wire has [flux] inside it, so you do not need to add any.|這種銲錫絲裡面含有助焊劑，所以不需要另外添加。|water;epoxy
+
+@underfill|n.|底部填充膠；底膠|2
+[Underfill] is a liquid epoxy that fills the gap between the chip and the substrate.|底部填充膠是一種液態環氧樹脂，用來填滿晶片和基板之間的間隙。|dicing tape;photoresist
+The [underfill] flows under the chip and around the bumps, and then it is cured.|底部填充膠流到晶片下方、包圍凸塊，然後固化。|solder mask;gold wire
+Without [underfill], the solder joints crack after many heating and cooling cycles.|沒有底部填充膠的話，銲點在多次冷熱循環後會裂開。|dicing tape;slurry
+The [underfill] spreads the stress, so the small bumps do not carry it alone.|底部填充膠把應力分散開來，所以小凸塊不必單獨承受。|native oxide;scribe line
+A void in the [underfill] left one row of bumps without any support.|底部填充膠裡的一個空洞，讓一整排凸塊沒有任何支撐。|test program;coolant
+Leave enough space beside the chip, so the needle can apply the [underfill].|晶片旁邊要留足夠的空間，讓針頭能點底部填充膠。|heat sink;ultrapure water
+
+@solder joint|n.|銲點；焊點|2
+A good [solder joint] is smooth and has no cracks or holes.|良好的銲點表面平滑，沒有裂痕或孔洞。|test program;lead time
+The [solder joint] at the corner of the package usually cracks first.|封裝體角落的銲點通常最先裂開。|scribe line;wafer notch
+Shaking and heat slowly break the [solder joint] between the lead and the board.|振動和熱會慢慢破壞引腳和電路板之間的銲點。|process flow;dicing tape
+We cut through the [solder joint] and looked at it under the microscope.|我們把銲點切開，放在顯微鏡下觀察。|lead time;test time
+Touch the bad [solder joint] with a hot iron, and add a little flux.|用熱烙鐵碰一下不良的銲點，並加一點助焊劑。|photoresist;cooling fan
+X-ray shows the [solder joints] that are hidden under the package.|X 光能顯示藏在封裝體底下的銲點。|test program;exposure
+
+@solder bridge|n.|錫橋；銲錫橋接（相鄰銲點連在一起）|3
+A [solder bridge] joins two pads that should be separate and causes a short circuit.|錫橋把兩個應該分開的銲墊連在一起，造成短路。|cold joint;solder mask
+Too much solder paste may leave a [solder bridge] between two leads.|錫膏太多可能會在兩支引腳之間留下錫橋。|cold joint;dew point
+Remove the [solder bridge] with a hot iron, and check that the two pins are no longer connected.|用熱烙鐵把錫橋去除，並確認這兩支腳已經不再相連。|cold joint;heat sink
+The gap between the bumps is so small that a [solder bridge] forms easily.|凸塊之間的間隙非常小，所以很容易形成錫橋。|wafer notch;dicing saw
+The tester found a short between pins 7 and 8, and we saw a [solder bridge] there.|測試機發現第 7 腳和第 8 腳短路，我們在那裡看到了錫橋。|cold joint;gate oxide
+Solder mask between the pads helps prevent a [solder bridge].|銲墊之間的防焊層有助於避免錫橋。|power outage;wafer notch
+
+@cold joint|n.|冷焊；虛焊（銲錫沒完全熔合的不良銲點）|3
+A [cold joint] forms when the solder does not get hot enough to melt fully.|銲錫溫度不夠高、沒有完全熔化時，就會形成冷焊。|solder bridge;burn mark
+The [cold joint] looks dull and rough, and it breaks with a light pull.|冷焊點看起來暗淡粗糙，輕輕一拉就斷。|heat sink;test program
+The signal comes and goes, because there is a [cold joint] on pin 3.|訊號時有時無，因為第 3 腳有冷焊。|copper pillar;heat sink
+Raise the peak temperature by ten degrees to avoid another [cold joint].|把峰值溫度提高十度，避免再出現冷焊。|burn mark;scribe line
+Heat the [cold joint] again until the solder flows and becomes shiny.|把冷焊點再次加熱，直到銲錫流動並變得光亮。|solder mask;test socket
+The big metal plate took the heat away, and the result was a [cold joint].|大片金屬板把熱帶走，結果造成冷焊。|burn mark;solder bridge
+
+@wetting|n.|潤濕（銲錫、液體在表面鋪開並附著）|3
+Good [wetting] means that the molten solder spreads out and sticks to the metal.|潤濕良好表示熔化的銲錫會鋪開並附著在金屬上。|dicing;chipping
+Oxide on the pad causes poor [wetting], and the solder pulls back into a ball.|銲墊上的氧化物會造成潤濕不良，銲錫會縮成一顆球。|grinding;dicing
+Flux improves the [wetting] of the pad by removing the oxide.|助焊劑去除氧化物，改善銲墊的潤濕。|thickness;polarity
+The solder covered only half of the pad, which is a sign of poor [wetting].|銲錫只覆蓋了銲墊的一半，這是潤濕不良的跡象。|dicing;insulation
+A low contact angle between the liquid and the surface shows good [wetting].|液體和表面之間的接觸角越小，表示潤濕越好。|hardness;insulation
+We tested the [wetting] of the old leads by dipping them in molten solder.|我們把舊引腳浸入熔化的銲錫，測試它們的潤濕性。|dicing;latency
+
+@standoff|n.|離板高度（封裝體底部到電路板的距離）|3
+The [standoff] is the gap between the bottom of the package and the board.|離板高度是封裝體底部和電路板之間的間隙。|bandwidth;reel
+With a [standoff] of only 50 microns, it is hard to wash out the flux.|離板高度只有 50 微米時，很難把助焊劑沖洗乾淨。|tonnage;dose
+Taller solder balls give the package a higher [standoff].|較高的錫球會讓封裝體的離板高度更高。|voltage;humidity
+A higher [standoff] gives the joints more room to bend, so they last longer.|離板高度較高，銲點有更多彎曲的空間，所以壽命更長。|humidity;serial number
+The [standoff] was too small for the underfill to flow under the chip.|離板高度太小，底部填充膠流不進晶片下方。|bandwidth;invoice
+The heavy heat sink pressed the package down and reduced its [standoff].|沉重的散熱片把封裝體往下壓，使離板高度變小。|resolution;purity
+
+@coplanarity|n.|共面度（所有接腳或錫球是否在同一平面）|3
+[Coplanarity] tells us whether all the leads touch the same flat surface.|共面度告訴我們所有引腳是否都碰到同一個平面。|conductivity;viscosity
+Poor [coplanarity] means that some of the balls do not touch the board.|共面度不良表示有些錫球碰不到電路板。|purity;bandwidth
+A bent lead ruined the [coplanarity] of the package, so one side was lifted.|一支彎掉的引腳破壞了封裝體的共面度，使得一側翹起。|purity;wavelength
+The [coplanarity] limit is 0.1 mm between the highest and the lowest ball.|共面度的上限是最高和最低錫球之間相差 0.1 mm。|density;concentration
+A 3D camera measures the height of every ball to check the [coplanarity].|3D 相機量測每顆錫球的高度，以檢查共面度。|humidity;resistance
+Warpage of the substrate is the main reason for bad [coplanarity].|基板翹曲是共面度不良的主要原因。|corrosion;conductivity
+
+@ball mount|n.|植球（把錫球裝到封裝體底部）|3
+[Ball mount] is the step that puts solder balls on the bottom of the package.|植球是把錫球裝到封裝體底部的步驟。|back grinding;wire bonding
+In [ball mount], flux is printed first, and then a ball is dropped on each pad.|植球時先印助焊劑，再在每個銲墊上放一顆錫球。|dicing;wire bonding
+After [ball mount], the strip goes through reflow to melt the balls onto the pads.|植球之後，料條會經過迴焊，讓錫球熔接在銲墊上。|dicing;final test
+A camera checks for missing or extra balls right after [ball mount].|植球後，相機會立刻檢查有沒有少球或多球。|dicing;back grinding
+Packages with leads do not need [ball mount], because they have no solder balls.|有引腳的封裝不需要植球，因為它們沒有錫球。|molding compound;die attach
+We turn the strip upside down for [ball mount], so the pads face up.|植球時我們會把料條翻面，讓銲墊朝上。|stealth dicing;wire bonding
+
+@head-in-pillow|n.|枕頭效應（錫球和錫膏沒有熔合在一起）|3
+[Head-in-pillow] is a defect in which the ball rests on the paste but does not join it.|枕頭效應是錫球靠在錫膏上卻沒有熔合的缺陷。|solder bridge;wire sweep
+In a [head-in-pillow] joint, the ball looks like a head lying on a soft cushion.|在枕頭效應的銲點裡，錫球看起來像一顆頭躺在柔軟的墊子上。|solder bridge;through hole
+Warpage lifts the ball during heating, and the result is [head-in-pillow].|加熱時的翹曲會把錫球抬離，結果就造成枕頭效應。|corrosion;laser marking
+[Head-in-pillow] may pass the test at first, because the ball and the paste still touch.|枕頭效應一開始可能通過測試，因為錫球和錫膏仍然互相接觸。|open circuit;scribe line
+Better flux and less warpage reduced our [head-in-pillow] defects.|更好的助焊劑和更小的翹曲，減少了我們的枕頭效應不良。|wire sweep;cratering
+We cut the joint open and saw a clear line between the ball and the paste, a sign of [head-in-pillow].|我們把銲點切開，看到錫球和錫膏之間有一條清楚的界線，這是枕頭效應的跡象。|solder bridge;gate oxide
+
+@thermocompression bonding|n.|熱壓接合|3
+[Thermocompression bonding] uses heat and pressure at the same time to join the chip.|熱壓接合同時利用熱和壓力來接合晶片。|stealth dicing;back grinding
+In [thermocompression bonding], a hot tool presses each chip down for a few seconds.|熱壓接合時，加熱的壓頭會把每顆晶片往下壓幾秒鐘。|spin coating;wet etching
+Thin chips warp in a normal oven, so we use [thermocompression bonding] to hold them flat.|薄晶片在一般爐子裡會翹曲，所以我們用熱壓接合把它們壓平。|plasma cleaning;dry etching
+[Thermocompression bonding] is slow, because the machine heats and presses one chip at a time.|熱壓接合很慢，因為機台一次只加熱並壓合一顆晶片。|electroplating;wet etching
+Memory stacks with very small bumps are often joined by [thermocompression bonding].|凸塊非常小的記憶體堆疊，常用熱壓接合來連接。|dicing;injection molding
+For [thermocompression bonding], we set the temperature, the force, and the time.|做熱壓接合時，我們要設定溫度、壓力和時間。|visual inspection;customs clearance
+
+@hybrid bonding|n.|混合鍵合（銅對銅、不用凸塊的直接接合）|3
+[Hybrid bonding] joins copper directly to copper, without any solder bumps.|混合鍵合讓銅和銅直接接合，不用任何銲錫凸塊。|reflow;dicing
+With [hybrid bonding], the copper pads can be less than 10 microns apart.|採用混合鍵合時，銅墊的間距可以小於 10 微米。|wire bonding;injection molding
+In [hybrid bonding], the oxide surfaces stick first, and then heat joins the copper pads.|混合鍵合時，氧化層表面先黏合，再加熱讓銅墊接合。|wire bonding;back grinding
+A single particle can ruin [hybrid bonding], because the two surfaces must touch completely.|一顆微粒就可能毀掉混合鍵合，因為兩個表面必須完全貼合。|bubble wrap;wire sweep
+The surfaces must be polished extremely flat before [hybrid bonding].|混合鍵合之前，表面必須拋光到極為平坦。|sandblast;final test
+The "hybrid" in [hybrid bonding] means that both the oxide and the metal are joined.|混合鍵合的「混合」，是指氧化層和金屬兩者都會接合。|stealth dicing;wire bonding
+
+@temporary bonding|n.|暫時接合（把薄晶圓暫時黏在載片上）|3
+In [temporary bonding], a thin wafer is glued to a glass plate and removed later.|暫時接合是把薄晶圓黏在玻璃片上，之後再取下。|wire bonding;ion implantation
+[Temporary bonding] gives a very thin wafer the support it needs until the work is finished.|暫時接合為極薄的晶圓提供所需的支撐，直到加工完成。|laser marking;ion implantation
+The glue for [temporary bonding] must be strong now but easy to remove later.|暫時接合用的膠，現在要夠牢，之後又要容易去除。|electroplating;forging
+After [temporary bonding], the wafer can be ground down to 50 microns without breaking.|經過暫時接合，晶圓可以磨薄到 50 微米而不會破裂。|final test;burn-in
+We use [temporary bonding] only during the process; the glass is not in the final product.|我們只在製程中使用暫時接合，最終產品裡並沒有玻璃。|wire bonding;die attach
+Bubbles in the glue from [temporary bonding] left thin spots on the wafer after grinding.|暫時接合的膠裡有氣泡，研磨後在晶圓上留下較薄的地方。|dry etching;tape and reel
+
+@debonding|n.|解接合（把晶圓從載片上取下）|3
+[Debonding] separates the thin wafer from the glass carrier after the work is done.|解接合在加工完成後，把薄晶圓從玻璃載片上分開。|reflow;epitaxy
+In laser [debonding], light shines through the glass and destroys the glue.|雷射解接合時，光穿過玻璃並破壞膠層。|doping;encapsulant
+After [debonding], we wash the leftover glue off the wafer.|解接合之後，我們把殘留的膠從晶圓上洗掉。|lithography;epitaxy
+The wafer is very thin, so it may crack if the [debonding] force is too high.|晶圓非常薄，如果解接合的力道太大，可能會裂開。|exposure;discount
+Put the wafer on a tape frame before [debonding], or it will have no support.|解接合之前先把晶圓放到膠帶框架上，否則它會沒有支撐。|doping;outsourcing
+The glass can be cleaned and used again after [debonding].|玻璃在解接合後可以清洗，再重複使用。|doping;epitaxy
+
+@solder mask|n.|防焊層；綠漆|3
+The green layer on a circuit board is the [solder mask].|電路板上那層綠色的就是防焊層。|seed layer;dicing tape
+The [solder mask] covers the copper lines and leaves only the pads open.|防焊層蓋住銅線路，只露出銲墊。|test program;gold wire
+Without a [solder mask], solder could flow between the pads and short them.|沒有防焊層的話，銲錫可能會流到銲墊之間造成短路。|grinding wheel;heat sink
+The opening in the [solder mask] was too small, so the ball could not reach the pad.|防焊層的開口太小，所以錫球碰不到銲墊。|carrier gas;test program
+A scratch in the [solder mask] exposed the copper, and it started to oxidize.|防焊層上的刮痕讓銅露出來，並開始氧化。|ultrapure water;gold wire
+Most [solder masks] are green, but black and blue ones are also common.|大多數防焊層是綠色的，但黑色和藍色也很常見。|yellow light;native oxide
+
+@solder paste|n.|錫膏|2
+[Solder paste] is a mix of tiny solder balls and flux.|錫膏是微小錫粒和助焊劑的混合物。|molding compound;slurry
+Print the [solder paste] on the pads, and then place the parts on top.|先把錫膏印在銲墊上，再把零件放上去。|dicing tape;coolant
+Keep the [solder paste] in the refrigerator, and let it warm up before use.|錫膏要放在冰箱裡，使用前先讓它回溫。|stencil;tweezers
+Too little [solder paste] leaves a weak joint, and too much causes a short circuit.|錫膏太少會讓銲點太弱，太多則會造成短路。|cleaning agent;photoresist
+The [solder paste] holds the parts until it melts in the oven.|錫膏在爐中熔化之前，會先把零件黏住。|deionized water;solder mask
+A camera measures how much [solder paste] was printed on each pad.|相機會量測每個銲墊上印了多少錫膏。|lead time;underfill
+
+@lead-free|adj.|無鉛的|2
+[Lead-free] solder contains no lead, so it is safer for people and the environment.|無鉛銲錫不含鉛，所以對人和環境比較安全。|flammable;corrosive
+European rules made most electronics makers switch to [lead-free] solder.|歐洲的法規讓大多數電子廠改用無鉛銲錫。|counterfeit;toxic
+Common [lead-free] solder melts at about 217°C, higher than old tin-lead solder.|常見的無鉛銲錫約在 217°C 熔化，比舊的錫鉛銲錫高。|pneumatic;waterproof
+The product is not [lead-free]; the lab found 2% lead in the plating.|這個產品不是無鉛的，實驗室在鍍層裡驗出 2% 的鉛。|toxic;metallic
+This paint is [lead-free], so it is safe to use on children's toys.|這種油漆是無鉛的，所以用在兒童玩具上很安全。|toxic;explosive
+Do not mix [lead-free] boards with boards that contain lead.|不要把無鉛的電路板和含鉛的電路板混在一起。|ready;busy
+
+@fine-pitch|adj.|細間距的（接點排列很密的）|3
+In a [fine-pitch] package, the balls are only 0.4 mm apart.|在細間距封裝裡，錫球的間隔只有 0.4 mm。|oversized;pneumatic
+[Fine-pitch] leads are so close together that solder bridges form easily.|細間距引腳靠得非常近，所以很容易形成錫橋。|striped;waterproof
+We need thinner probe needles to test a [fine-pitch] chip without touching two pads at once.|要測試細間距晶片又不同時碰到兩個銲墊，我們需要更細的探針。|broken;hydraulic
+The pads used to be far apart, but this [fine-pitch] design packs them closely.|以前銲墊離得很遠，但這種細間距設計把它們排得很密。|empty;hydraulic
+A stencil with smaller holes is needed to print paste for [fine-pitch] parts.|印刷細間距零件的錫膏時，需要孔更小的鋼板。|heavy-duty;hydraulic
+Hand soldering is difficult with [fine-pitch] parts, because the leads almost touch.|細間距零件很難手工銲接，因為引腳幾乎碰在一起。|oversized;disposable
+
+# ── 基板與先進封裝 ──
+@interposer|n.|中介層（晶片和基板之間的連接層）|3
+An [interposer] sits between the chips and the substrate and connects them.|中介層位於晶片和基板之間，把它們連接起來。|ingot;heat sink
+The processor and the memory lie side by side on one silicon [interposer].|處理器和記憶體並排放在同一片矽中介層上。|cassette;photoresist
+Signals travel from chip to chip through the fine wires in the [interposer].|訊號透過中介層裡的細線路，在晶片之間傳送。|underfill;stencil
+A silicon [interposer] can have much finer lines than an ordinary substrate.|矽中介層的線路可以比一般基板細得多。|solder ball;foundry
+The [interposer] holds no transistors in this design; it only passes signals and power.|在這個設計裡，中介層沒有電晶體，只負責傳遞訊號和電力。|foundry;processor
+A larger [interposer] makes room for more memory chips around the processor.|中介層越大，處理器周圍就能放越多記憶體晶片。|stencil;solder ball
+
+@through-silicon via|n.|矽穿孔（TSV）|3
+A [through-silicon via] is a copper-filled hole that goes all the way through the chip.|矽穿孔是一個填滿銅、完全貫穿晶片的孔。|scribe line;wedge bond
+Stacked memory chips are connected by [through-silicon vias], not by wires around the edge.|堆疊的記憶體晶片靠矽穿孔連接，而不是靠邊緣的打線。|dicing tape;gold wire
+TSV is short for [through-silicon via], a vertical connection inside the chip.|TSV 是矽穿孔的縮寫，也就是晶片內部的垂直連接。|solder mask;bond pad
+We grind the wafer until the bottom of each [through-silicon via] appears.|我們把晶圓研磨到每個矽穿孔的底部露出來為止。|dicing tape;carrier gas
+A void in the copper of the [through-silicon via] blocks the current.|矽穿孔的銅裡有空洞，會阻礙電流通過。|dicing tape;scribe line
+To make a [through-silicon via], we etch a deep hole and fill it with copper.|要做矽穿孔，我們會蝕刻出一個深孔，再填入銅。|solder ball;wire bonder
+
+@redistribution layer|n.|重佈線層（RDL，把接點改到新位置的線路層）|3
+The [redistribution layer] moves the connections from the small pads to wider positions.|重佈線層把接點從小銲墊移到間距較大的位置。|carrier gas;dicing tape
+RDL stands for [redistribution layer], a thin set of metal lines on the chip.|RDL 代表重佈線層，也就是晶片上的一組薄金屬線路。|molding compound;scribe line
+The pads are on the edge, but the [redistribution layer] brings them to the center.|銲墊在邊緣，但重佈線層把它們拉到中央。|solder mask;dicing tape
+This package has three [redistribution layers] instead of a separate substrate.|這種封裝有三層重佈線層，而不使用獨立的基板。|scribe line;probe card
+A crack in the copper of the [redistribution layer] cut the signal to the ball.|重佈線層的銅裂開，切斷了通往錫球的訊號。|molding compound;carrier gas
+We build the [redistribution layer] by coating, exposing, and plating the lines.|我們用塗佈、曝光和電鍍線路的方式做出重佈線層。|grinding wheel;purchase order
+
+@trace#3|n.|（電路板、基板上的）走線；線路|2
+A copper [trace] on the board carries the signal from one chip to another.|電路板上的銅走線，把訊號從一顆晶片傳到另一顆。|stencil;flux
+The [trace] is broken near the connector, so no current reaches the LED.|走線在連接器附近斷了，所以電流到不了 LED。|flux;wafer
+Make the power [trace] wider, because it must carry 5 amps.|把電源走線加寬，因為它必須承載 5 安培。|solder mask;flux
+Two [traces] run side by side, and one picks up noise from the other.|兩條走線並排，其中一條會受到另一條的雜訊干擾。|fuse;wafer
+Keep the clock [trace] as short as possible to protect the signal.|時脈走線要盡量短，以保護訊號。|battery;flux
+The substrate has [traces] only 10 microns wide, printed on both sides.|這片基板兩面都有寬度只有 10 微米的走線。|stencil;screw
+
+@build-up film|n.|增層膜（IC 載板的絕緣膜，如 ABF）|3
+[Build-up film] is the insulating sheet between the copper layers of a substrate.|增層膜是基板各銅層之間的絕緣膜。|gold wire;solder paste
+ABF is a well-known [build-up film] made by the food company Ajinomoto.|ABF 是一種知名的增層膜，由食品公司味之素生產。|lead frame;solder ball
+We press the [build-up film] onto the core and then drill tiny holes with a laser.|我們把增層膜壓合在核心板上，再用雷射鑽出微小的孔。|carrier gas;solder ball
+A shortage of [build-up film] delayed the delivery of large processor substrates.|增層膜缺貨，延誤了大型處理器基板的交期。|yellow light;leakage current
+Each new layer of the substrate needs a sheet of [build-up film] and a layer of copper.|基板每增加一層，就需要一張增層膜和一層銅。|gold wire;dicing saw
+Copper lines are plated on the surface of the [build-up film], which does not conduct.|銅線路電鍍在增層膜的表面，而增層膜本身不導電。|stainless steel;silver paste
+
+@fan-out|adj./n.|扇出型（封裝，接點延伸到晶片外）|3
+In a [fan-out] package, the connections spread beyond the edge of the chip.|在扇出型封裝裡，接點會延伸到晶片邊緣之外。|fan-in;fabless
+A [fan-out] design is used when the chip is too small to hold all the balls.|晶片太小、放不下所有錫球時，會使用扇出型設計。|fan-in;fabless
+Molding compound around the chip gives the [fan-out] package a larger area for its balls.|晶片周圍的膠材，讓扇出型封裝有更大的面積可以放錫球。|fan-in;fabless
+[Fan-out] packages can be very thin, because they need no separate substrate.|扇出型封裝可以做得很薄，因為不需要獨立的基板。|oversized;edible
+The chip is 5 mm wide, but its [fan-out] package is 8 mm wide.|晶片寬 5 mm，但它的扇出型封裝寬 8 mm。|fan-in;hydraulic
+Unlike the type that keeps every ball under the chip, [fan-out] uses the space outside it.|和把每顆錫球都放在晶片下方的類型不同，扇出型會利用晶片外側的空間。|fan-in;front end
+
+@fan-in|adj./n.|扇入型（封裝，接點都在晶片範圍內）|3
+In a [fan-in] package, all the balls stay inside the area of the chip.|在扇入型封裝裡，所有錫球都在晶片的範圍內。|fan-out;labor-intensive
+A [fan-in] package is exactly the same size as the chip itself.|扇入型封裝的大小和晶片本身完全相同。|fan-out;oversized
+The chip has only 20 balls, and they all fit under it, so we chose [fan-in].|這顆晶片只有 20 顆錫球，全都放得進晶片下方，所以我們選擇扇入型。|fan-out;back end
+If the chip gets smaller, a [fan-in] design may not have enough room for its balls.|如果晶片變小，扇入型設計可能就沒有足夠空間放錫球。|fan-out;labor-intensive
+With [fan-in], nothing extends past the edge of the silicon.|採用扇入型時，沒有任何東西超出矽晶片的邊緣。|fan-out;overtime
+The [fan-in] type is made directly on the wafer, with no extra area around each chip.|扇入型直接在晶圓上製作，每顆晶片周圍沒有額外的面積。|fan-out;edible
+
+@wafer-level packaging|n.|晶圓級封裝|3
+In [wafer-level packaging], the chips are packaged before the wafer is cut.|晶圓級封裝是在晶圓切割之前，就把晶片封裝好。|wire bonding;system-in-package
+[Wafer-level packaging] handles hundreds of chips at once, while they are still joined together.|晶圓級封裝趁晶片還連在一起時，一次處理數百顆。|pick and place;customs clearance
+With [wafer-level packaging], dicing is one of the last steps, not one of the first.|採用晶圓級封裝時，切割是最後幾個步驟之一，而不是最前面的步驟。|wire bonding;fumigation
+[Wafer-level packaging] can make the finished part as small as the chip itself.|晶圓級封裝可以讓成品和晶片本身一樣小。|bubble wrap;mass production
+Solder balls are placed on the whole wafer in [wafer-level packaging].|在晶圓級封裝中，錫球是直接植在整片晶圓上。|wire bonding;back grinding
+Many small phone chips use [wafer-level packaging], because they need no lead frame.|許多小型手機晶片使用晶圓級封裝，因為它們不需要導線架。|wire bonding;trim and form
+
+@panel-level packaging|n.|面板級封裝（在大片方形面板上做封裝）|3
+[Panel-level packaging] places the chips on a large square panel instead of a round wafer.|面板級封裝把晶片放在大型方形面板上，而不是圓形晶圓上。|wafer-level packaging;wire bonding
+A square panel wastes less space at the edges, which is the advantage of [panel-level packaging].|方形面板的邊緣浪費較少，這是面板級封裝的優點。|wafer-level packaging;stealth dicing
+Because it handles more chips at once, [panel-level packaging] could lower the cost per chip.|由於一次能處理更多晶片，面板級封裝有機會降低每顆晶片的成本。|wafer sort;power outage
+Large panels bend easily, so warpage is a big problem in [panel-level packaging].|大型面板容易彎曲，所以翹曲是面板級封裝的一大問題。|wafer-level packaging;wafer sort
+Some display makers use their old glass lines for [panel-level packaging].|有些面板廠用舊的玻璃產線來做面板級封裝。|ion implantation;epitaxy
+In [panel-level packaging], one rectangular sheet may be more than 500 mm long.|在面板級封裝中，一片長方形板材的長度可能超過 500 mm。|wire bonding;wafer-level packaging
+
+@carrier#2|n.|載片；載具（加工時支撐工件的板子）|3
+The thin wafer is glued to a glass [carrier], which keeps it flat during the process.|薄晶圓黏在玻璃載片上，讓它在製程中保持平整。|solder ball;capillary
+After the work is finished, we remove the wafer from the [carrier].|加工完成後，我們把晶圓從載片上取下。|flux;recipe
+The flexible substrate is too soft to handle alone, so it rides on a metal [carrier].|這種軟性基板太軟，無法單獨搬運，所以放在金屬載具上運送。|capillary;stencil
+A [carrier] must not bend when it is heated, or the wafer on it will bend too.|載片受熱時不能彎曲，否則上面的晶圓也會跟著彎。|dopant;gas
+We clean the glass [carrier] and use it again for the next wafer.|我們把玻璃載片清洗乾淨，再用於下一片晶圓。|underfill;resin
+The [carrier] is only a support for the process and never becomes part of the product.|載具只是製程中的支撐，不會成為產品的一部分。|interposer;bump
+
+@die stacking|n.|晶片堆疊|3
+[Die stacking] puts one chip on top of another in the same package.|晶片堆疊是在同一個封裝體裡，把一顆晶片放在另一顆上面。|dicing;fan-in
+Because of [die stacking], a memory card can hold 16 chips and still be thin.|因為有晶片堆疊，一張記憶卡能裝 16 顆晶片，而且仍然很薄。|cratering;chipping
+In [die stacking], heat from the lower chip has to pass through the ones above it.|在晶片堆疊中，下層晶片的熱必須穿過上面的晶片。|laser marking;fan-in
+Thin wafers are needed for [die stacking], or the package would be too tall.|晶片堆疊需要薄晶圓，否則封裝體會太高。|binning;final test
+[Die stacking] saves area on the board, because the chips share one position.|晶片堆疊能節省電路板面積，因為這些晶片共用一個位置。|probe card;outgassing
+Each chip in the [die stacking] process is shifted a little, so its pads are not covered.|在晶片堆疊製程中，每顆晶片都會稍微錯開，這樣銲墊才不會被蓋住。|lithography;back grinding
+
+@high bandwidth memory|n.|高頻寬記憶體（HBM）|3
+[High bandwidth memory] is made of several DRAM chips stacked on top of one another.|高頻寬記憶體由幾顆 DRAM 晶片上下堆疊而成。|dummy wafer;lead frame
+AI processors need [high bandwidth memory] to move huge amounts of data quickly.|AI 處理器需要高頻寬記憶體，才能快速搬移大量資料。|molding compound;hard drive
+HBM stands for [high bandwidth memory], and it sits very close to the processor.|HBM 代表高頻寬記憶體，它的位置非常靠近處理器。|dummy wafer;hybrid bonding
+SK hynix, Samsung, and Micron are the main makers of [high bandwidth memory].|SK 海力士、三星和美光是高頻寬記憶體的主要製造商。|cement;solder mask
+The wide data path of [high bandwidth memory] lets it send many bits at the same time.|高頻寬記憶體的資料通道很寬，能同時傳送許多位元。|solder paste;heat sink
+Through-silicon vias connect the layers inside [high bandwidth memory].|矽穿孔連接高頻寬記憶體內部的各層。|silver paste;gold wire
+
+@dummy die|n.|虛設晶片；假晶片（沒有電路、用來填空位的矽片）|3
+A [dummy die] has no circuits; it only fills an empty space in the package.|虛設晶片沒有電路，只用來填補封裝體裡的空位。|known good die;processor
+We put a [dummy die] beside the real chips to keep the package flat.|我們在真正的晶片旁邊放一顆虛設晶片，讓封裝體保持平整。|scribe line;work order
+Use a [dummy die] to set up the machine, so that you do not waste good chips.|調機時用虛設晶片，才不會浪費良品晶片。|known good die;yellow light
+The [dummy die] is plain silicon, so nobody needs to test it.|虛設晶片只是一塊素矽片，所以不需要測試。|known good die;processor
+A [dummy die] on top of the stack helps spread the heat, although it does no computing.|堆疊頂端的虛設晶片有助於散熱，雖然它不做任何運算。|processor;dicing tape
+Without the [dummy die], the empty corner would make the package bend.|如果沒有虛設晶片，空著的角落會讓封裝體彎曲。|burn mark;solder bridge
+
+@stiffener|n.|補強環；加強板（防止基板彎曲）|3
+A metal [stiffener] around the edge keeps the thin substrate from bending.|邊緣的一圈金屬補強環，能防止薄基板彎曲。|solder ball;gold wire
+We glued a [stiffener] to the substrate, and the warpage dropped by half.|我們在基板上黏了補強環，翹曲就減少了一半。|contaminant;label
+The [stiffener] is a square metal ring that surrounds the chip.|補強環是圍繞在晶片外側的方形金屬環。|capillary;kerf
+Without a [stiffener], the large package curls up in the reflow oven.|沒有補強環的話，大型封裝體在迴焊爐裡會翹起來。|barcode;test program
+The flexible cable has a [stiffener] behind the contacts, so it is firm enough to plug in.|軟排線的接點後面有一片補強板，所以夠硬、可以插入。|coolant;fuse
+Make the [stiffener] thicker if the board is still not rigid enough.|如果板子剛性還是不夠，就把加強板加厚。|solvent;trace
+
+@EMI shielding|n.|電磁屏蔽|3
+[EMI shielding] stops electrical noise from getting into or out of the package.|電磁屏蔽能阻止電氣雜訊進出封裝體。|back grinding;ball mount
+A thin metal coating on the package works as [EMI shielding].|封裝體上的一層薄金屬鍍膜，可以作為電磁屏蔽。|wire sweep;preventive maintenance
+Without [EMI shielding], the radio chip disturbs the sensor next to it.|沒有電磁屏蔽的話，無線晶片會干擾旁邊的感測器。|laser marking;chipping
+The coating cracked at the corner, so the [EMI shielding] no longer blocked the noise.|鍍膜在角落裂開了，所以電磁屏蔽擋不住雜訊。|ball mount;coplanarity
+The [EMI shielding] must be connected to ground, or it cannot carry the noise away.|電磁屏蔽必須接地，否則無法把雜訊導走。|wire sweep;test coverage
+Phones need [EMI shielding], because many radio circuits work close together inside them.|手機需要電磁屏蔽，因為裡面有許多無線電路緊靠在一起運作。|yellow light;stealth dicing
+
+# ── 封裝型式與後段加工 ──
+@BGA|n.|球柵陣列封裝（底部有錫球陣列，BGA）|2
+A [BGA] has rows of solder balls on the bottom instead of leads on the sides.|BGA 的底部有一排排錫球，而不是兩側有引腳。|QFN;lead frame
+BGA stands for ball grid array, so every [BGA] has solder balls in a grid.|BGA 是 ball grid array 的縮寫，所以每個 BGA 都有排成格狀的錫球。|QFN;foundry
+You cannot see the joints under a [BGA], so we inspect them with X-ray.|BGA 底下的銲點看不到，所以我們用 X 光檢查。|label;wafer map
+To replace a bad [BGA], heat the whole part until all its balls melt.|要更換不良的 BGA，得把整顆零件加熱到所有錫球都熔化。|stencil;test socket
+This [BGA] has 1,000 balls, far more than we could place around the edge.|這個 BGA 有 1,000 顆錫球，遠比邊緣能排的接點多。|QFN;capillary
+If a corner ball of the [BGA] cracks, the board may stop working.|如果 BGA 角落的錫球裂開，電路板可能就會停止運作。|QFN;barcode
+
+@QFN|n.|四方平面無引腳封裝（QFN）|3
+A [QFN] is a flat, square package with metal pads along its four sides and no leads.|QFN 是扁平的方形封裝，四邊有金屬接點，但沒有引腳。|BGA;magazine
+QFN is short for quad flat no-lead, so do not look for legs on a [QFN].|QFN 是 quad flat no-lead 的縮寫，所以別想在 QFN 上找到接腳。|BGA;motherboard
+A [QFN] is built on a copper lead frame and has no solder balls.|QFN 以銅導線架製作，沒有錫球。|BGA;wafer
+The metal pad under a [QFN] is soldered to the board to remove heat.|QFN 底部的金屬墊會焊在電路板上散熱。|reticle;reel
+A saw cuts the molded strip into single [QFNs] at the end of the line.|在產線最後，切割機把壓模好的料條切成單顆的 QFN。|motherboard;ingot
+A [QFN] is small and cheap, so it suits simple chips with fewer than 100 connections.|QFN 又小又便宜，適合接點少於 100 個的簡單晶片。|motherboard;scanner
+
+@surface-mount|adj.|表面黏著的（零件貼在板面，不穿孔）|2
+[Surface-mount] parts are soldered on top of the board, so no holes are needed.|表面黏著零件焊在電路板表面，所以不需要鑽孔。|hydraulic;ultrasonic
+Most phone parts are [surface-mount], because they are small and need no long legs.|大多數手機零件是表面黏著型，因為它們體積小，又不需要長接腳。|edible;handmade
+This connector has pins that go through the board; it is not a [surface-mount] type.|這個連接器的接腳會穿過電路板，它不是表面黏著型。|hydraulic;metallic
+The line places [surface-mount] parts on solder paste and then sends the board to the oven.|產線把表面黏著零件放在錫膏上，再把電路板送進爐子。|hydraulic;disposable
+Changing to [surface-mount] parts let us use both sides of the board.|改用表面黏著零件後，我們就能利用電路板的兩面。|broken;oversized
+A [surface-mount] resistor can be smaller than a grain of rice.|表面黏著電阻可以比一粒米還小。|hydraulic;heavy-duty
+
+@motherboard|n.|主機板|2
+The processor, the memory, and the power cable all plug into the [motherboard].|處理器、記憶體和電源線都插在主機板上。|heat sink;keyboard
+The computer will not start, because the [motherboard] is damaged.|電腦無法開機，因為主機板壞了。|solder paste;mouse
+A large BGA was pulled off the [motherboard] when the server fell.|伺服器摔落時，一顆大型 BGA 從主機板上被扯了下來。|wafer;invoice
+Check that the [motherboard] has a free slot for the new card.|確認主機板上有空的插槽可以裝新的卡。|wafer map;solder ball
+The [motherboard] is the main circuit board that connects every part of a computer.|主機板是連接電腦每個零件的主要電路板。|lead frame;password
+He removed the screws and lifted the [motherboard] out of the case.|他拆下螺絲，把主機板從機殼裡拿出來。|firmware;software
+
+@laser marking|n.|雷射刻印；雷射打標|2
+[Laser marking] writes the logo and the lot number on top of the package.|雷射刻印把商標和批號刻在封裝體上表面。|back grinding;die attach
+[Laser marking] does not wear off, but printed ink can be wiped away.|雷射刻印不會磨掉，印刷的油墨則可能被擦掉。|wire bonding;singulation
+The [laser marking] was too shallow, so nobody could read the part number.|雷射刻印太淺，所以沒有人看得清楚料號。|pin count;final test
+If the [laser marking] goes too deep, it may reach the wires in a thin package.|如果雷射刻印太深，在薄型封裝裡可能會碰到銲線。|yield loss;test coverage
+Check the date code after [laser marking], because a wrong code means the wrong lot.|雷射刻印後要檢查日期碼，因為代碼錯了就代表批號弄錯。|back grinding;epitaxy
+[Laser marking] uses light instead of ink, so it needs no drying time.|雷射刻印用光而不用油墨，所以不需要乾燥時間。|wet etching;powder coating
+
+@trim and form|n./v.|切腳成形（切斷並彎折引腳）|3
+In [trim and form], the leads are cut from the frame and bent into shape.|切腳成形時，會把引腳從導線架上切斷，再彎成需要的形狀。|wire bonding;back grinding
+After [trim and form], the legs of the package have the shape of a gull's wing.|切腳成形後，封裝體的接腳會呈海鷗翅膀的形狀。|wafer sort;die attach
+A worn punch in the [trim and form] machine leaves burrs on the leads.|切腳成形機的沖頭磨損後，會在引腳上留下毛邊。|burn-in;plasma cleaning
+Packages without leads, such as the BGA, do not need [trim and form].|BGA 這類沒有引腳的封裝，不需要切腳成形。|final test;ball mount
+Wrong settings in [trim and form] bent the legs too far, and the units failed coplanarity.|切腳成形的設定錯誤，把接腳彎得太多，所以共面度不合格。|wafer sort;laser marking
+We plate the leads first, and then we [trim and form] them.|我們先電鍍引腳，再把它們切斷成形。|log in;shut down
+
+@pin#3|n.|（晶片、連接器的）接腳；針腳|1
+[Pin] 1 is marked with a small dot on the corner of the package.|第 1 腳用封裝體角落的小圓點標示。|wafer;flux
+Connect the 5-volt supply to [pin] 8 of the chip.|把 5 伏特電源接到晶片的第 8 腳。|flux;recipe
+One [pin] of the plug is bent, so it does not go into the socket.|插頭有一支針腳彎了，所以插不進插座。|solder paste;wafer
+The voltage on this [pin] stays at zero, so the chip sends no signal.|這支接腳的電壓一直是零，所以晶片沒有送出訊號。|label;coolant
+The datasheet lists the name and the function of every [pin].|規格書列出每支接腳的名稱和功能。|tray;warehouse
+The chip has 16 [pins], eight on each side.|這顆晶片有 16 支接腳，每側八支。|foundry;scribe line
+
+@heat spreader|n.|散熱蓋；均熱片|2
+The [heat spreader] is a metal lid that carries heat from the chip to a wider area.|散熱蓋是一片金屬蓋，把晶片的熱帶到更大的面積。|test socket;solder mask
+A copper [heat spreader] covers the processor and protects it from pressure.|銅製散熱蓋蓋住處理器，保護它不受壓力損壞。|gold wire;solder ball
+There was a gap under the [heat spreader], so the chip became too hot.|散熱蓋下方有空隙，所以晶片變得太熱。|date code;test program
+Put thermal paste between the chip and the [heat spreader].|在晶片和散熱蓋之間塗上導熱膏。|carrier gas;pin count
+Heat collects in one small spot, but the [heat spreader] spreads it out evenly.|熱會集中在一小點，但均熱片能把它均勻散開。|solder mask;scribe line
+The [heat spreader] is attached after the chip and the underfill are in place.|散熱蓋要等晶片和底部填充膠都就位之後才裝上。|scribe line;wafer map
+
+@thermal interface material|n.|導熱介面材料（TIM，填在晶片和散熱片之間）|3
+A [thermal interface material] fills the tiny air gaps between the chip and the heat sink.|導熱介面材料填滿晶片和散熱片之間的微小空氣間隙。|solder mask;photoresist
+Air carries heat poorly, so we put a [thermal interface material] between the two surfaces.|空氣導熱很差，所以我們在兩個表面之間加上導熱介面材料。|dicing tape;test program
+TIM is short for [thermal interface material], such as thermal paste or a soft metal sheet.|TIM 是導熱介面材料的縮寫，例如導熱膏或柔軟的金屬片。|intermetallic compound;under-bump metallization
+The [thermal interface material] dried out after five years, and the chip began to overheat.|導熱介面材料用了五年後乾掉，晶片開始過熱。|leakage current;scribe line
+A thinner layer of [thermal interface material] lets heat cross more easily.|導熱介面材料越薄，熱就越容易通過。|leakage current;test program
+Indium is a soft metal used as a [thermal interface material] in high-power packages.|銦是一種軟金屬，在高功率封裝中用作導熱介面材料。|carrier gas;molding compound
+
+@thermal resistance|n.|熱阻（阻礙熱傳遞的程度）|3
+A package with low [thermal resistance] lets heat escape easily.|熱阻低的封裝體，熱容易散出去。|pin count;unit price
+[Thermal resistance] is given in degrees Celsius per watt.|熱阻的單位是每瓦攝氏幾度。|tensile strength;loop height
+A void in the die attach raises the [thermal resistance] and makes the chip hotter.|黏晶層裡的空洞會提高熱阻，讓晶片更熱。|bandwidth;yield
+With a [thermal resistance] of 2°C per watt, a 10-watt chip gets 20 degrees hotter.|熱阻為每瓦 2°C 時，10 瓦的晶片溫度會上升 20 度。|line width;test coverage
+We added a heat sink to lower the [thermal resistance] from the chip to the air.|我們加裝散熱片，以降低晶片到空氣之間的熱阻。|bandwidth;pin count
+Thick plastic has a high [thermal resistance], so little heat gets through it.|厚塑膠的熱阻很高，所以熱很難通過。|bandwidth;melt flow index
+
+@junction temperature|n.|接面溫度（晶片內部的溫度）|3
+The [junction temperature] is the temperature of the chip inside the package.|接面溫度是封裝體內部晶片的溫度。|room temperature;threshold voltage
+The [junction temperature] must not go above 125°C, or the chip may fail.|接面溫度不能超過 125°C，否則晶片可能故障。|threshold voltage;pin count
+The outside of the package was 80°C, but the [junction temperature] was 110°C.|封裝體外側是 80°C，但接面溫度是 110°C。|room temperature;melting point
+A bigger heat sink brings down the [junction temperature] at full power.|較大的散熱片可以降低滿載時的接面溫度。|threshold voltage;test coverage
+The chip slows itself down when its [junction temperature] gets too high.|接面溫度過高時，晶片會自動降速。|failure rate;pin count
+We cannot touch the chip inside, so we calculate the [junction temperature] from the power and the case temperature.|我們碰不到裡面的晶片，所以用功率和外殼溫度算出接面溫度。|room temperature;loop height
+
+@hermetic|adj.|氣密封的；完全密封的|3
+A [hermetic] package lets no air or moisture reach the chip.|氣密封裝不會讓任何空氣或濕氣接觸到晶片。|porous;hydraulic
+Ceramic and metal packages can be [hermetic], but plastic always lets a little water in.|陶瓷和金屬封裝可以做到氣密，但塑膠總會透進一點水。|flammable;porous
+Chips for satellites often need a [hermetic] seal that lasts for many years.|衛星用的晶片，常需要能維持多年的氣密封。|loose;temporary
+We test [hermetic] packages with helium to find very small leaks.|我們用氦氣測試氣密封裝，找出非常小的洩漏。|open;edible
+A crack in the glass broke the [hermetic] seal, and water got inside.|玻璃上的裂痕破壞了氣密封，水就跑了進去。|porous;flammable
+The lid is welded on to make the package completely [hermetic].|蓋子焊上去後，封裝體就完全氣密。|porous;disposable
+
+@reel|n.|捲盤；線盤|2
+The parts are shipped on a [reel], which looks like a large film roll.|零件捲在捲盤上出貨，捲盤看起來像一大捲底片。|beaker;stencil
+One [reel] holds 3,000 chips on a long plastic tape.|一個捲盤的長塑膠帶上裝有 3,000 顆晶片。|wafer;magnifying glass
+Put the [reel] on the feeder, and pull the tape into the machine.|把捲盤裝到供料器上，再把帶子拉進機台。|heat sink;reticle
+The label on the [reel] shows the part number and the quantity.|捲盤上的標籤標示料號和數量。|kerf;plasma
+When the [reel] is empty, the machine stops and asks for a new one.|捲盤用完時，機台會停下來要求更換新的。|oven;capillary
+He wound the garden hose back onto its [reel].|他把花園的水管捲回捲盤上。|ladder;stencil
+
+@tape and reel|n.|捲帶包裝（零件放入載帶再捲起）|3
+In [tape and reel], each chip sits in a small pocket of a long plastic tape.|捲帶包裝是把每顆晶片放在長塑膠帶的小凹槽裡。|wafer sort;burn-in
+Our customer wants [tape and reel], because it feeds parts straight into the placement machine.|客戶想要捲帶包裝，因為能直接把零件送進貼片機。|die attach;bubble wrap
+[Tape and reel] is the last step, after final test and visual inspection.|捲帶包裝是最後一步，在最終測試和目視檢驗之後。|dicing;wafer sort
+Choose [tape and reel] for large orders and a tray for a few samples.|大量訂單選用捲帶包裝，少量樣品則用托盤。|air freight;burn-in
+During [tape and reel], a cover film is sealed over the pockets so the chips cannot fall out.|捲帶包裝時，會在凹槽上封一層蓋膜，讓晶片不會掉出來。|back grinding;ball mount
+Every chip must face the same way in [tape and reel], or the customer's line will place it wrong.|捲帶包裝裡每顆晶片的方向必須一致，否則客戶的產線會放錯。|probe card;epitaxy
+
+# ── 壓模 ──
+@molding compound|n.|封裝膠材；封模膠（包住晶片的環氧樹脂材料）|2
+[Molding compound] is the black plastic that covers the chip and the wires.|封裝膠材就是包住晶片和銲線的黑色塑膠。|solder paste;silver paste
+The [molding compound] melts, flows around the wires, and then hardens.|封裝膠材會熔化、流到銲線周圍，然後硬化。|gold wire;carrier gas
+Silica filler makes up most of the [molding compound] and lowers its thermal expansion.|封裝膠材大部分是二氧化矽填料，可降低熱膨脹。|yellow light;deionized water
+Keep the [molding compound] in cold storage, because it slowly cures at room temperature.|封裝膠材要冷藏，因為它在室溫下會慢慢固化。|probe card;lead frame
+The [molding compound] did not stick to the copper, and a gap opened between them.|封裝膠材沒有黏住銅，兩者之間裂開一道縫隙。|test program;pin count
+If the [molding compound] absorbs water, the package may crack during reflow.|如果封裝膠材吸了水，封裝體在迴焊時可能會裂開。|gold wire;process window
+
+@transfer molding|n.|轉注成型（把熔化的膠料壓進模穴）|3
+In [transfer molding], a plunger pushes the melted plastic through runners into the cavities.|轉注成型時，柱塞把熔化的膠料經由流道推進模穴。|wire bonding;compression molding
+[Transfer molding] is the usual way to cover wire-bonded chips with plastic.|轉注成型是用塑膠包覆打線晶片的常見方法。|back grinding;vacuum forming
+The plastic flows sideways in [transfer molding], so it can bend the thin wires.|轉注成型時膠料橫向流動，所以可能把細線沖彎。|laser marking;stealth dicing
+In [transfer molding], some plastic stays in the runners and is thrown away.|轉注成型時，有些膠料會留在流道裡，最後丟棄。|wafer sort;compression molding
+A tablet of solid compound is heated and pressed into the mold in [transfer molding].|轉注成型會把固體膠餅加熱，再壓進模具裡。|blow molding;wire bonding
+One [transfer molding] press can cover several strips of lead frames at one time.|一台轉注成型壓機，一次可以封好幾條導線架。|dicing;blow molding
+
+@encapsulate|v.|封住；包覆（用膠材把晶片包起來）|2
+We [encapsulate] the chip in epoxy to protect it from water and shock.|我們用環氧樹脂把晶片包覆起來，保護它不受水氣和撞擊損壞。|calibrate;grind
+The wires are [encapsulated] in black plastic, so you cannot see them.|銲線被包覆在黑色塑膠裡，所以看不到。|evaporate;inspect
+Once a chip has been [encapsulated], it is hard to repair.|晶片一旦封膠，就很難修復。|quote;measure
+The sensor is [encapsulated] in clear silicone, so light can still reach it.|感測器用透明矽膠包覆，所以光線仍然照得到它。|dissolve;grind
+We forgot to leave a window when we [encapsulated] the light sensor in black resin.|我們用黑色樹脂封住光感測器時，忘了留一個窗口。|dissolve;detect
+The machine [encapsulates] a whole strip of chips in one shot of plastic.|這台機器用一次注膠，就把一整條晶片包覆起來。|polish;audit
+
+@encapsulant|n.|封膠；密封材料|3
+The [encapsulant] keeps water and dirt away from the chip.|封膠能把水和髒污隔絕在晶片之外。|etchant;contaminant
+A clear [encapsulant] covers the LED, so the light can pass through.|LED 上覆蓋透明的封膠，讓光能透過。|lead frame;solder ball
+Pour the liquid [encapsulant] over the chip, and cure it at 150°C.|把液態封膠倒在晶片上，並以 150°C 固化。|acid;magazine
+The [encapsulant] turned yellow in the sun, and the LED became dim.|封膠在陽光下變黃，LED 也變暗了。|capillary;carrier gas
+Air bubbles in the [encapsulant] left part of the wire without protection.|封膠裡的氣泡讓一部分銲線沒有受到保護。|etchant;lead frame
+Choose an [encapsulant] that expands about as much as the chip does.|選擇膨脹程度和晶片差不多的封膠。|auditor;etchant
+
+@post-mold cure|n.|壓模後烘烤固化|3
+[Post-mold cure] is a long bake that fully hardens the plastic after molding.|壓模後固化是在壓模之後長時間烘烤，讓塑膠完全硬化。|back grinding;wafer sort
+After the mold opens, the strips go into an oven at 175°C for [post-mold cure].|模具打開後，料條會放進 175°C 的烤箱做壓模後固化。|final test;pick and place
+If we skip the [post-mold cure], the plastic stays too soft.|如果跳過壓模後固化，塑膠會太軟。|die shear test;customs clearance
+The strips are stacked under a weight during [post-mold cure] to keep them flat.|壓模後固化時，料條會疊起來壓上重物，以保持平整。|wire bonding;laser marking
+[Post-mold cure] takes several hours, so we load hundreds of strips into the oven at once.|壓模後固化要好幾個小時，所以我們一次把數百條料放進烤箱。|visual inspection;pick and place
+The heat of the [post-mold cure] finishes the reaction that began in the mold.|壓模後固化的熱量，讓在模具裡開始的反應完全結束。|die shear test;dicing
+
+@deflash|v.|去溢膠；去膠渣|3
+We [deflash] the leads to remove the thin plastic that leaked out of the mold.|我們把引腳去溢膠，清除從模具漏出來的薄膠。|encapsulate;energize
+The strips are [deflashed] before plating, because tin does not stick to plastic.|料條在電鍍前要先去溢膠，因為錫不會附著在塑膠上。|energize;quote
+High-pressure water can [deflash] the frame without scratching the metal.|高壓水能去除導線架上的溢膠，又不會刮傷金屬。|lubricate;solder
+If you do not [deflash] the pads, the leftover plastic will block the solder.|如果不把接點的溢膠去除，殘留的塑膠會讓銲錫黏不上去。|contaminate;ship
+A laser [deflashes] the small corners that water cannot reach.|雷射能去除水沖不到的小角落裡的溢膠。|absorb;borrow
+Water jets [deflash] the strips right after molding, so no thin plastic is left on the copper.|壓模後立刻用水柱替料條去溢膠，銅面上就不會留下薄膠。|encapsulate;energize
+
+@glob top|n.|圓頂封膠（在晶片上點一滴膠蓋住）|3
+A [glob top] is a drop of epoxy that covers a chip on the board.|圓頂封膠是點在電路板上、蓋住晶片的一滴環氧樹脂。|gold wire;test socket
+Cheap toys have a black [glob top] on the board instead of a molded package.|便宜玩具的電路板上是一坨黑色圓頂封膠，而不是壓模封裝。|scribe line;pin count
+Put enough epoxy in the [glob top] to cover the wires completely.|圓頂封膠要點足夠的環氧樹脂，才能把銲線完全蓋住。|grinding wheel;scribe line
+The [glob top] looks like a small round hill over the chip.|圓頂封膠看起來像晶片上的一座小圓丘。|lead frame;through hole
+We do not need a mold for a [glob top]; a needle simply drops the liquid on.|做圓頂封膠不需要模具，只要用針頭把液體滴上去。|heat spreader;lead frame
+The [glob top] was too small, and one wire stuck out of the epoxy.|圓頂封膠太小，有一條線露在環氧樹脂外面。|carrier gas;test socket
+
+@release film|n.|離型膜|3
+A [release film] between the mold and the plastic keeps them from sticking together.|模具和塑膠之間放一層離型膜，可避免兩者黏在一起。|carrier gas;adhesive
+The [release film] is pulled off easily after the part has cured.|零件固化後，離型膜很容易撕下來。|solder ball;lead frame
+With a [release film], we do not have to clean the mold so often.|使用離型膜之後，我們就不必那麼常清模。|lead frame;gold wire
+A wrinkle in the [release film] left a line on the surface of the package.|離型膜上的皺褶在封裝體表面留下一條線。|carrier gas;pin count
+Peel off the [release film] before you stick the tape on the wafer.|把膠帶貼到晶圓之前，先撕掉離型膜。|test program;wafer notch
+Fresh [release film] is fed from a roll before each molding shot.|每次壓模前，都會從捲料送出新的離型膜。|solder ball;deionized water
+
+# ── 測試 ──
+@wafer sort|n.|晶圓針測（切割前先測出良品，CP）|2
+[Wafer sort] finds the bad chips before the wafer is cut.|晶圓針測在晶圓切割之前就找出不良晶片。|final test;laser marking
+In [wafer sort], thin needles touch the pads of each chip on the wafer.|晶圓針測時，細針會接觸晶圓上每顆晶片的銲墊。|final test;tape and reel
+Chips that fail [wafer sort] are never packaged, so we save the cost of packaging them.|沒通過晶圓針測的晶片不會拿去封裝，所以省下它們的封裝成本。|final test;burn-in
+We run [wafer sort] first and send only the good chips to die attach.|我們先做晶圓針測，只把良品晶片送去黏晶。|tape and reel;trim and form
+The result of [wafer sort] is a map that shows which chips passed.|晶圓針測的結果是一張圖，標示哪些晶片通過測試。|ball mount;final test
+The prober and the probe card are used in [wafer sort].|針測機和探針卡是用在晶圓針測。|final test;wire bonding
+
+@final test|n.|最終測試；成品測試（封裝後的測試，FT）|2
+[Final test] checks every chip again after it has been packaged.|最終測試會在封裝完成後，再次檢查每顆晶片。|wafer sort;plasma cleaning
+A handler puts the packaged chips into the socket for [final test].|分類機把封裝好的晶片放進測試座做最終測試。|wafer sort;back grinding
+Some chips pass at wafer level but fail in [final test], because a wire broke during molding.|有些晶片在晶圓階段通過，卻在最終測試不合格，因為壓模時有線斷了。|wafer sort;die attach
+Units that pass [final test] are packed on tape and shipped to the customer.|通過最終測試的產品會裝進捲帶，出貨給客戶。|back grinding;ball mount
+The yield at [final test] fell to 92%, and most of the bad units had open leads.|最終測試的良率掉到 92%，大多數不良品是引腳斷路。|wafer sort;lithography
+[Final test] is the last chance to stop a bad package before it leaves the factory.|最終測試是在不良封裝品離開工廠前，攔下它的最後機會。|wafer sort;die attach
+
+@tester|n.|測試機|2
+The [tester] sends signals to the chip and checks the answers.|測試機把訊號送給晶片，並檢查它的回應。|stencil;furnace
+One [tester] can check 16 chips at the same time.|一台測試機可以同時測 16 顆晶片。|dicing saw;oven
+The [tester] costs a million dollars, so every second of test time matters.|這台測試機要價一百萬美元，所以每一秒測試時間都很重要。|reel;tray
+The same chip passed on one [tester] and failed on another, so we compared the two machines.|同一顆晶片在一台測試機通過，在另一台卻不合格，所以我們比較了這兩台機器。|chiller;furnace
+Load the right program into the [tester] before you start the new product.|開始測新產品之前，先把正確的程式載入測試機。|cassette;grinding wheel
+The [tester] measured the current of each pin and found a short on pin 12.|測試機量測每支接腳的電流，發現第 12 腳短路。|air dryer;stencil
+
+@prober|n.|針測機（移動晶圓、讓探針對準銲墊的機台）|3
+The [prober] moves the wafer under the needles, one chip at a time.|針測機移動晶圓，讓晶片一顆一顆來到探針下方。|reel;magazine
+The [prober] loads a wafer from the cassette and lines it up with the probe card.|針測機從卡匣載入晶圓，並讓它對準探針卡。|dicing saw;dryer
+The chuck of the [prober] can heat the wafer to 150°C for hot testing.|針測機的載台能把晶圓加熱到 150°C，做高溫測試。|stencil;chiller
+The tester does the measuring, and the [prober] only positions the wafer.|量測由測試機負責，針測機只負責定位晶圓。|die bonder;furnace
+The [prober] raised the wafer too high, and the needles left deep marks on the pads.|針測機把晶圓升得太高，探針在銲墊上留下很深的痕跡。|wire bonder;overhead crane
+One operator can run six [probers], because the wafers are loaded automatically.|一位操作員能顧六台針測機，因為晶圓會自動載入。|die casting;solder ball
+
+@probe card|n.|探針卡|2
+A [probe card] has hundreds of fine needles that touch the pads on the wafer.|探針卡上有數百根細針，用來接觸晶圓上的銲墊。|solder mask;lead frame
+Each chip design needs its own [probe card], because the pad positions are different.|每種晶片設計都需要專用的探針卡，因為銲墊位置不同。|dicing tape;clean room
+Clean the tips of the [probe card] after every 500 touchdowns.|每接觸 500 次後，就要清潔探針卡的針尖。|scribe line;molding compound
+One needle on the [probe card] is bent, so the same position fails on every wafer.|探針卡上有一根針彎了，所以每片晶圓都在同一個位置測試不合格。|wafer map;solder ball
+The [probe card] connects the tester to the wafer.|探針卡把測試機和晶圓連接起來。|burn-in board;heat sink
+Do not touch the needles when you put the [probe card] back in its box.|把探針卡放回盒子時，不要碰到針。|dicing saw;yellow light
+
+@probe mark|n.|針痕（探針在銲墊上留下的痕跡）|3
+The needle leaves a small [probe mark] on the soft aluminum pad.|探針會在柔軟的鋁銲墊上留下小小的針痕。|laser marking;pin count
+A [probe mark] in the center of the pad shows that the needles are well aligned.|針痕在銲墊中央，表示探針對得很準。|weld line;part number
+If the [probe mark] is too large, the wire may not stick to the pad.|如果針痕太大，線可能會黏不住銲墊。|barcode;loop height
+The [probe mark] was near the edge of the pad, so we moved the wafer 5 microns.|針痕靠近銲墊邊緣，所以我們把晶圓移動了 5 微米。|test time;loop height
+Testing the wafer three times leaves a deeper [probe mark] on each pad.|晶圓測試三次，會在每個銲墊上留下更深的針痕。|pin count;flow mark
+There is no [probe mark] on this pad, so the needle never touched it.|這個銲墊上沒有針痕，所以探針根本沒有碰到它。|test program;price tag
+
+@handler|n.|（IC）測試分類機|2
+The [handler] picks up packaged chips and pushes them into the test socket.|測試分類機吸起封裝好的晶片，壓入測試座。|prober;stencil
+After the test, the [handler] sorts the chips into good and bad trays.|測試後，分類機把晶片分到良品和不良品的托盤。|die bonder;oscilloscope
+The [handler] can cool the chips to -40°C before they are tested.|測試分類機可以在測試前把晶片冷卻到 -40°C。|laser;wire bonder
+A chip got stuck in the [handler], and the whole test line stopped.|有一顆晶片卡在分類機裡，整條測試線都停了。|probe card;multimeter
+The [handler] moves 10,000 units per hour from tray to socket and back.|測試分類機每小時把 10,000 顆晶片從托盤移到測試座再移回來。|oscilloscope;grinding wheel
+The tester was fine, but the [handler] kept dropping parts.|測試機沒問題，但分類機一直掉料。|solder paste;test program
+
+@test socket|n.|測試座|2
+The chip is pressed into the [test socket] and removed after the test.|晶片會壓進測試座，測試後再取出。|heat sink;scribe line
+Dirt in the [test socket] causes poor contact and false failures.|測試座裡的髒污會造成接觸不良和假性不良。|purchase order;molding compound
+A [test socket] wears out after a few hundred thousand insertions.|測試座插拔幾十萬次之後就會磨損。|part number;process window
+The package did not fit into the [test socket], because its outline was too large.|封裝體放不進測試座，因為外形太大。|gold wire;silver paste
+Spring pins inside the [test socket] press against the balls of the package.|測試座裡的彈簧針會頂住封裝體的錫球。|solder paste;wafer map
+Unlike soldering, a [test socket] lets us change the chip in a second.|和銲接不同，測試座讓我們一秒就能更換晶片。|wire bonding;solder joint
+
+@pogo pin|n.|彈簧針；彈簧探針（pogo pin）|3
+A [pogo pin] has a small spring inside, so its tip can move up and down.|彈簧針裡面有小彈簧，所以針尖可以上下移動。|bond pad;solder joint
+Each [pogo pin] in the socket touches one ball on the package.|測試座裡的每根彈簧針，都接觸封裝體上的一顆錫球。|dicing tape;scribe line
+The spring in the [pogo pin] got weak, so the contact was not stable.|彈簧針裡的彈簧變弱，所以接觸不穩定。|solder ball;test program
+Replace the worn [pogo pin] instead of buying a whole new socket.|把磨損的彈簧針換掉就好，不必買整個新的測試座。|gold wire;wafer map
+Solder dust on the tip of the [pogo pin] raises the contact resistance.|彈簧針尖端的錫粉會使接觸電阻升高。|scribe line;molding compound
+The watch charger connects through two gold [pogo pins] that push against the back.|這款手錶充電器透過兩根頂住錶背的鍍金彈簧針連接。|solder ball;screwdriver
+
+@load board|n.|測試載板（測試機與測試座之間的電路板）|3
+The [load board] connects the tester to the socket that holds the chip.|測試載板把測試機和裝晶片的測試座連接起來。|magazine;dicing tape
+Each product needs its own [load board], because the pins are arranged differently.|每種產品都需要專用的測試載板，因為接腳排列不同。|clean room;wet bench
+A bad capacitor on the [load board] made every chip fail the same test.|測試載板上一顆不良的電容，讓每顆晶片都在同一項測試不合格。|cassette;scribe line
+Mount the sockets on the [load board], and then dock it to the tester.|把測試座裝在測試載板上，再與測試機對接。|grinding wheel;solder ball
+The [load board] is a thick circuit board with room for eight sockets.|測試載板是一塊厚電路板，可以裝八個測試座。|lead frame;reticle
+Store the [load board] in an antistatic bag when it is not in use.|測試載板不用時，要存放在防靜電袋裡。|test program;ultrapure water
+
+@device under test|n.|待測物；受測元件（DUT）|3
+The [device under test] is the chip that the tester is measuring now.|待測物就是測試機現在正在量測的晶片。|load board;test socket
+DUT stands for [device under test], the part we are checking.|DUT 代表待測物，也就是我們正在檢查的零件。|die attach;load board
+Put the [device under test] in the socket, and close the lid.|把待測物放進測試座，然後蓋上蓋子。|test program;probe card
+Keep the cable to the [device under test] short to reduce noise in the reading.|連到待測物的線要短，以減少讀值中的雜訊。|test coverage;purchase order
+Remove the good chip, and insert the next [device under test].|取出良品晶片，再放入下一顆待測物。|failure rate;load board
+A cold air stream keeps the [device under test] at -40°C while we measure it.|量測期間，冷氣流讓待測物保持在 -40°C。|test time;solder paste
+
+@test program|n.|測試程式|2
+The [test program] tells the tester what to measure and in which order.|測試程式告訴測試機要量什麼，以及照什麼順序量。|probe card;solder paste
+A mistake in the [test program] let 200 bad chips pass.|測試程式裡的一個錯誤，讓 200 顆不良晶片通過了。|heat sink;cassette
+We shortened the [test program] by removing two steps that never fail.|我們刪掉兩個從來不會不合格的步驟，縮短了測試程式。|dicing tape;lead frame
+Save each version of the [test program], so we can go back if there is a bug.|測試程式的每個版本都要存檔，這樣有錯誤時才能退回。|probe mark;silver paste
+An engineer wrote a new [test program] for the memory chip.|一位工程師為這顆記憶體晶片寫了新的測試程式。|test socket;gold wire
+The [test program] checks the current first and stops at once if there is a short circuit.|測試程式會先檢查電流，一有短路就立刻停止。|scribe line;solder mask
+
+@test time|n.|測試時間|2
+The [test time] for this chip is three seconds.|這顆晶片的測試時間是三秒。|pin count;yield loss
+Shorter [test time] means that each machine can check more chips per day.|測試時間越短，每台機器每天就能測越多晶片。|loop height;floor life
+We cut the [test time] in half by testing two chips at once.|我們一次測兩顆晶片，把測試時間減半。|probe mark;pin count
+Testers are expensive, so the customer pays for [test time] by the second.|測試機很貴，所以客戶按秒支付測試時間的費用。|yield loss;loop height
+The new memory chip is so large that its [test time] is more than ten minutes.|新的記憶體晶片容量很大，測試時間超過十分鐘。|pin count;thickness
+Adding extra checks made the [test time] two seconds longer.|增加額外的檢查項目，讓測試時間多了兩秒。|wall thickness;loop height
+
+@test coverage|n.|測試涵蓋率|3
+[Test coverage] shows how much of the chip the test really checks.|測試涵蓋率表示測試真正檢查到晶片的多少部分。|loop height;ink dot
+With 90% [test coverage], one tenth of the possible faults are not checked.|測試涵蓋率為 90% 時，有十分之一的可能故障沒有檢查到。|yield strength;humidity
+Low [test coverage] lets some bad chips reach the customer.|測試涵蓋率低，會讓一些不良晶片流到客戶手上。|probe mark;pin count
+We added more test patterns to raise the [test coverage] from 90% to 98%.|我們增加更多測試圖樣，把測試涵蓋率從 90% 提高到 98%。|humidity;loop height
+High [test coverage] is important for car chips, because every fault must be found.|高測試涵蓋率對車用晶片很重要，因為每個故障都必須找出來。|leakage current;yield loss
+Skipping these steps saves time but lowers the [test coverage].|略過這些步驟能省時間，但會降低測試涵蓋率。|melting point;pin count
+
+@bin#2|n.|（測試後的）分級；分類代號|2
+Chips in [bin] 1 passed every test and can be shipped.|Bin 1 的晶片通過所有測試，可以出貨。|kerf;flux
+A chip with a short circuit goes into [bin] 7, which we throw away.|有短路的晶片會歸到 Bin 7，也就是要丟棄的。|probe;shift
+The yield report shows how many units fell into each [bin].|良率報告顯示每個分級各有多少顆。|capillary;recipe
+The fastest chips are put in the top [bin] and sold at a higher price.|速度最快的晶片歸到最高等級，賣得比較貴。|flux;stencil
+Too many units landed in [bin] 5, which means high leakage current.|太多顆落在 Bin 5，也就是漏電流過高。|reel;pin
+Each failure type has its own [bin] number, so we can see what went wrong.|每種不良類型都有自己的 Bin 編號，所以我們能看出是哪裡出錯。|reel;kerf
+
+@binning|n.|分級；分 bin（依測試結果把晶片分等級）|3
+[Binning] sorts the chips by speed, so the faster ones can be sold for more.|分級把晶片依速度分類，這樣較快的可以賣得更貴。|dicing;encapsulate
+After [binning], chips from the same wafer may be sold as three different models.|分級之後，同一片晶圓的晶片可能會以三種不同型號出售。|chipping;outgassing
+LED makers use [binning] to group lights of the same color and brightness.|LED 廠用分級把顏色和亮度相同的燈分在一組。|wetting;cratering
+A processor with one bad core may be sold as a cheaper model through [binning].|有一個核心不良的處理器，可能經由分級當作較便宜的型號賣出。|deposition;reflow
+The limits for [binning] were wrong, so slow chips were marked as fast ones.|分級的界限設錯了，所以慢的晶片被標成快的。|grinding;wetting
+[Binning] does not make the chips better; it only puts them into the right groups.|分級並不會讓晶片變好，只是把它們放進正確的類別。|annealing;polishing
+
+@parametric test|n.|參數測試（量電壓、電流等數值的測試）|3
+A [parametric test] measures values such as voltage, current, and resistance.|參數測試量測電壓、電流和電阻等數值。|functional test;drop test
+In the [parametric test], the leakage current was 5 microamps, above the limit of 1.|參數測試中，漏電流是 5 微安培，超過上限 1 微安培。|visual inspection;drop test
+The [parametric test] gives a number, not only pass or fail for a function.|參數測試給的是數值，而不只是某項功能通過或不通過。|functional test;visual inspection
+A [parametric test] showed that the threshold voltage had shifted by 50 millivolts.|參數測試顯示臨界電壓偏移了 50 毫伏特。|drop test;visual inspection
+We use small test structures in the scribe line for the [parametric test].|我們利用切割道裡的小型測試結構來做參數測試。|drop test;ball shear test
+The chip works, but the [parametric test] found that it draws too much current.|晶片能運作，但參數測試發現它耗用太多電流。|visual inspection;wire pull test
+
+@functional test|n.|功能測試|2
+A [functional test] checks whether the chip does its job correctly.|功能測試檢查晶片是否正確執行它的工作。|parametric test;salt spray test
+In the [functional test], we write data to the memory and read it back.|功能測試時，我們把資料寫入記憶體，再讀回來。|drop test;leak test
+The voltage and the current were normal, but the chip failed the [functional test].|電壓和電流都正常，但晶片沒通過功能測試。|parametric test;hardness test
+During the [functional test], the controller must respond to every button on the panel.|功能測試時，控制器必須對面板上的每個按鈕都有反應。|tensile test;salt spray test
+The [functional test] runs at full speed to see if the logic gives the right answers.|功能測試以全速執行，看邏輯電路是否給出正確答案。|die shear test;leak test
+After the repair, do a quick [functional test] to make sure that all the features work.|維修後做一次快速的功能測試，確認所有功能都正常。|hardness test;tensile test
+
+@contact resistance|n.|接觸電阻|3
+Dirt on the needle raises the [contact resistance] between the needle and the pad.|針上的髒污會使探針和銲墊之間的接觸電阻升高。|test coverage;loop height
+Low [contact resistance] means that current passes easily from one metal to the other.|接觸電阻低，表示電流容易從一塊金屬流到另一塊。|thermal expansion;pin count
+We clean the probe tips when the [contact resistance] goes above 2 ohms.|接觸電阻超過 2 歐姆時，我們就會清潔針尖。|threshold voltage;test time
+Pressing harder on the socket lowers the [contact resistance].|用力壓緊測試座，可以降低接觸電阻。|dielectric constant;pin count
+The plug gets hot, because the [contact resistance] of the loose pin is too high.|插頭會發燙，因為鬆動接腳的接觸電阻太高。|yield strength;test coverage
+Gold plating keeps the [contact resistance] low, because gold does not oxidize.|鍍金能維持低接觸電阻，因為金不會氧化。|melting point;loop height
+
+@touchdown|n.|（探針）接觸晶圓一次；下針；（飛機）著陸|3
+Each [touchdown] of the probe card tests 32 chips at once.|探針卡每下針一次，就能同時測 32 顆晶片。|leakage;kerf
+The needles last for about one million [touchdowns].|這些探針的壽命大約是接觸一百萬次。|bandwidth;reel
+A second [touchdown] on the same pad makes the probe mark bigger.|在同一個銲墊上再下針一次，會讓針痕變大。|invoice;discount
+With more chips tested per [touchdown], the whole wafer is finished sooner.|每次下針測越多晶片，整片晶圓就越快測完。|package;scratch
+The plane made a smooth [touchdown], and the passengers clapped.|飛機平穩著陸，乘客都鼓掌了。|booking;delay
+Clean the needles after every 200 [touchdowns] to remove the aluminum dust.|每下針 200 次就要清潔探針，去除鋁屑。|kerf;dopant
+
+@overdrive|n.|（探針）過壓量；下壓量（接觸後再往下壓的距離）|3
+[Overdrive] is how far the wafer keeps moving up after the needles first touch it.|過壓量是探針剛接觸後，晶圓再往上移動的距離。|bandwidth;cratering
+With too little [overdrive], some needles do not make good contact.|過壓量太小時，有些探針會接觸不良。|dopant;moisture
+We set the [overdrive] to 60 microns, so every needle presses firmly on its pad.|我們把過壓量設為 60 微米，讓每根針都確實壓在銲墊上。|voltage;humidity
+Too much [overdrive] pushes the needles deep into the pad and damages it.|過壓量太大會讓探針深深壓入銲墊，造成損壞。|adhesion;flux
+Increase the [overdrive] by 5 microns, and see if the contact becomes stable.|把過壓量增加 5 微米，看看接觸是否變穩定。|invoice;purity
+The probe marks were too long, so we reduced the [overdrive].|針痕太長了，所以我們降低了過壓量。|polarity;bandwidth
+
+@multi-site|adj.|多顆同測的（一次測試多顆晶片）|3
+[Multi-site] testing checks several chips at the same time on one tester.|多顆同測是在一台測試機上同時測試好幾顆晶片。|single-acting;obsolete
+We changed from single to [multi-site] testing, and each machine now tests four times as many chips.|我們從單顆測試改為多顆同測，現在每台機器能測的晶片是原來的四倍。|blank;faulty
+The [multi-site] load board has 16 sockets instead of one.|這塊多顆同測的測試載板有 16 個測試座，而不是一個。|single-acting;blank
+With [multi-site] testing, one slow chip can make the other seven wait.|採用多顆同測時，一顆慢的晶片可能讓其他七顆一起等。|single-acting;blank
+A [multi-site] setup lowers the cost of testing each chip, because the chips share the tester.|多顆同測的配置能降低每顆晶片的測試成本，因為它們共用一台測試機。|obsolete;faulty
+In our eight-chip [multi-site] test, position 3 fails more often than the others.|在我們一次八顆的同測中，第 3 個位置比其他位置更常不合格。|single-acting;edible
+
+@test pattern|n.|測試圖樣（測試用的一組輸入訊號或圖形）|3
+A [test pattern] is a set of ones and zeros that is sent to the chip.|測試圖樣是送進晶片的一組 1 和 0。|test socket;probe mark
+The tester sends the [test pattern] and compares the output with the correct answer.|測試機送出測試圖樣，再把輸出和正確答案比較。|load board;solder ball
+This [test pattern] writes 1 and 0 in turn to every memory cell.|這個測試圖樣會在每個記憶體單元輪流寫入 1 和 0。|probe card;loop height
+Software creates thousands of [test patterns] to find faults in the logic.|軟體會產生數千個測試圖樣，用來找出邏輯電路的故障。|lead frame;burn-in board
+The chip failed at step 512 of the [test pattern], so we know which circuit is bad.|晶片在測試圖樣的第 512 步出錯，所以我們知道是哪個電路不良。|molding compound;dicing tape
+Show the color [test pattern] on the screen to check for dead pixels.|在螢幕上顯示彩色測試圖，檢查有沒有壞點。|test socket;probe card
+
+@guard band|n.|保護帶；安全裕度（把測試界限設得比規格更嚴）|3
+A [guard band] makes the test limit a little tighter than the customer's spec.|保護帶讓測試界限比客戶的規格稍微嚴一點。|dicing tape;pin count
+The spec is 100 mA, but with a [guard band] we reject anything above 95.|規格是 100 mA，但加上保護帶後，超過 95 的我們就判退。|test socket;loop height
+We need a [guard band], because the tester itself has a small error.|我們需要保護帶，因為測試機本身就有小誤差。|ink dot;heat sink
+A wide [guard band] protects the customer but rejects more good chips.|較寬的保護帶能保護客戶，但會多判退一些良品。|solder ball;scribe line
+Without a [guard band], a chip right at the limit might fail at the customer's site.|沒有保護帶的話，剛好在界限上的晶片可能會在客戶端不合格。|reel;wafer map
+A more accurate tester lets us use a smaller [guard band].|測試機越準確，我們就能用越小的保護帶。|failure rate;solder mask
+
+@overkill|n.|誤宰（把良品誤判為不良）；過度、小題大作|3
+[Overkill] means that good chips are rejected by mistake.|誤宰是指良品晶片被錯誤地判退。|test escape;throughput
+Dirty sockets caused 3% [overkill], and those chips passed when we tested them again.|髒的測試座造成 3% 的誤宰，那些晶片重測後都通過了。|bandwidth;test escape
+Tighter limits catch more bad units but also increase [overkill].|界限收得越緊，能抓到越多不良品，但也會增加誤宰。|throughput;bandwidth
+We throw away money when [overkill] is high, because those units were fine.|誤宰率高就等於把錢丟掉，因為那些產品其實是好的。|yield;durability
+Using a robot to move one small box is [overkill]; just carry it.|用機器人搬一個小箱子太小題大作了，用手拿就好。|shortage;evidence
+The camera calls every tiny spot a defect, so its [overkill] rate is too high.|相機把每個小點都當成缺陷，所以誤宰率太高。|test escape;utilization
+
+@test escape|n.|漏測品；漏網不良（不良品通過測試流出）|3
+A [test escape] is a bad chip that passes the test and reaches the customer.|漏測品是通過測試、流到客戶手上的不良晶片。|known good die;golden sample
+The customer found a [test escape], so we added a new check to the program.|客戶發現了漏測品，所以我們在程式裡增加新的檢查。|discount;golden sample
+Poor test coverage leads to more [test escapes].|測試涵蓋率不足，會導致更多漏測品。|overkill;golden sample
+One [test escape] in a car's brake system could be very dangerous.|汽車煞車系統裡只要有一顆漏測品，就可能非常危險。|safety factor;known good die
+We tested the returned part again to learn why the [test escape] was not caught here.|我們重測退回的零件，想了解這顆漏測品為何沒在我們這裡被攔下。|purchase order;known good die
+Our goal is zero [test escapes]: no bad chip should leave the factory.|我們的目標是零漏測，不能有任何不良晶片流出工廠。|golden sample;known good die
+
+@retest|v./n.|重測；再測一次|2
+We [retest] the failed units once, because some of them only had poor contact.|不合格品我們會重測一次，因為有些只是接觸不良。|ship;quote
+After cleaning the socket, [retest] the ten chips that failed.|清潔測試座之後，把那十顆不合格的晶片重測一次。|encapsulate;quote
+Half of the failed chips passed the [retest], so the first result was wrong.|一半的不合格晶片重測後通過，所以第一次的結果是錯的。|discount;auction
+Do not [retest] a unit more than twice, or a bad one may pass by luck.|一顆不要重測超過兩次，否則不良品可能會碰巧通過。|ship;recycle
+The repaired board must be [retested] before it goes back to the customer.|修好的電路板必須重新測試，才能送回客戶。|ship;damage
+A high [retest] rate wastes tester time, so check the needles first.|重測率高會浪費測試機的時間，所以要先檢查探針。|discount;interest
+
+@golden sample|n.|標準樣品；黃金樣品（用來核對機台的樣品）|2
+We measure the [golden sample] every morning to check that the tester is correct.|我們每天早上量測標準樣品，確認測試機是準的。|test escape;molding compound
+The [golden sample] is a good unit whose values are already known.|標準樣品是一顆數值已知的良品。|test escape;test program
+If the [golden sample] fails, the problem is the machine, not the product.|如果標準樣品測不過，問題就在機台，而不是產品。|raw material;device under test
+Keep the [golden sample] in a locked box, and never ship it.|標準樣品要鎖在盒子裡，絕對不能出貨。|scribe line;finished goods
+Compare the new parts with the [golden sample] that the customer approved.|把新零件和客戶認可的標準樣品做比較。|test escape;scribe line
+Both factories use the same [golden sample] to make sure that their results agree.|兩座工廠使用同一顆標準樣品，以確保結果一致。|labor cost;scrap
+
+@correlation|n.|相關性；（機台間的）比對|2
+We ran a [correlation] between the two testers, and their results were almost the same.|我們做了兩台測試機的比對，結果幾乎相同。|refund;countermeasure
+There is a strong [correlation] between humidity and the number of bad bonds.|濕度和不良銲點的數量之間有很強的相關性。|discount;countermeasure
+Good [correlation] means that the wafer test can predict the final result.|相關性良好，表示晶圓測試能預測最終的結果。|adhesion;ventilation
+The chart shows no [correlation]: the points are scattered everywhere.|這張圖顯示沒有相關性，點散得到處都是。|warranty;deadline
+Before we move the product to a new tester, we check its [correlation] with the old one.|把產品移到新測試機之前，我們會先檢查它和舊機台的相關性。|inventory;dispute
+The study found a [correlation] between sleep and work mistakes, but not a cause.|這項研究發現睡眠和工作失誤有相關性，但不是因果關係。|contract;invoice
+
+@system-level test|n.|系統級測試（在接近實際使用的環境下測試，SLT）|3
+A [system-level test] runs the chip the way that a real product would use it.|系統級測試以真實產品的使用方式來運行晶片。|wafer sort;ball shear test
+In a [system-level test], the processor starts an operating system and runs real software.|系統級測試時，處理器會啟動作業系統並執行真正的軟體。|parametric test;wire pull test
+SLT is short for [system-level test], and it often comes after final test.|SLT 是系統級測試的縮寫，通常在最終測試之後進行。|burn-in;wafer sort
+Some faults appear only under real use, so we added a [system-level test].|有些故障只在實際使用時才會出現，所以我們增加了系統級測試。|visual inspection;die shear test
+The [system-level test] takes minutes, because the chip must run many programs.|系統級測試要花好幾分鐘，因為晶片必須執行許多程式。|visual inspection;drop test
+For the [system-level test], each chip is placed on a board like the customer's.|做系統級測試時，每顆晶片會放在和客戶產品類似的電路板上。|wafer sort;tensile test
+
+@built-in self-test|n.|內建自我測試（BIST）|3
+With [built-in self-test], a circuit inside the chip checks the chip itself.|有了內建自我測試，晶片裡的電路會檢查晶片自己。|visual inspection;wafer sort
+[Built-in self-test] lets us use a cheaper tester, because the chip does most of the checking.|內建自我測試讓我們能用較便宜的測試機，因為大部分檢查由晶片自己完成。|visual inspection;incoming inspection
+The car computer runs a [built-in self-test] every time you start the engine.|每次發動引擎時，車用電腦都會執行內建自我測試。|die shear test;final inspection
+The designers added a small [built-in self-test] block to check the memory.|設計人員加了一小塊內建自我測試電路，用來檢查記憶體。|test socket;leak test
+[Built-in self-test] needs extra circuits, so it makes the chip slightly larger.|內建自我測試需要額外的電路，所以會讓晶片稍微變大。|first article inspection;yield loss
+No outside signals are needed, because the [built-in self-test] creates its own.|不需要外部訊號，因為內建自我測試會自己產生。|probe card;wire pull test
+
+@speed grade|n.|速度等級|3
+This chip is sold in three [speed grades], and the fastest one costs the most.|這顆晶片有三種速度等級，最快的最貴。|failure rate;loop height
+The test decides the [speed grade] by finding the highest clock rate at which the chip works.|測試會找出晶片能正常運作的最高時脈，藉此決定速度等級。|pin count;lot number
+Check the [speed grade] on the label; the slower memory will not work here.|請確認標籤上的速度等級，較慢的記憶體在這裡不能用。|loop height;melting point
+Chips from the center of the wafer often get a higher [speed grade] than those at the edge.|晶圓中央的晶片，速度等級通常比邊緣的高。|serial number;pin count
+We ordered the wrong [speed grade], so the board runs only at 2,400 MHz.|我們訂錯了速度等級，所以這塊板子只能跑 2,400 MHz。|date code;yield loss
+A faster [speed grade] has the same functions and pins; it only runs quicker.|較快的速度等級，功能和接腳都一樣，只是跑得比較快。|test pattern;pin count
+
+@ink dot|n.|墨點（標示不良晶片的記號）|3
+A black [ink dot] on a chip shows that it failed the test.|晶片上的黑色墨點表示它沒通過測試。|gold wire;wafer map
+The bonding machine skips any chip that has an [ink dot] on it.|黏晶機會跳過任何有墨點的晶片。|part number;bond pad
+We no longer use an [ink dot]; an electronic wafer map now marks the bad chips.|我們不再使用墨點，現在用電子晶圓圖標示不良晶片。|probe card;scribe line
+The [ink dot] was too big and spread onto the good chip next to it.|墨點太大，擴散到旁邊的良品晶片上。|probe mark;test time
+Bake the wafer after marking, so that the [ink dot] does not rub off.|做完記號後要烘烤晶圓，這樣墨點才不會被擦掉。|scribe line;solder ball
+No [ink dot] means that the chip is good and can be picked up.|沒有墨點表示晶片是好的，可以吸取。|test program;wafer map
+
+@automated test equipment|n.|自動測試設備（ATE）|3
+[Automated test equipment] can check thousands of chips an hour without a human.|自動測試設備每小時能檢查數千顆晶片，不需要人工。|molding compound;manual handling
+ATE stands for [automated test equipment], the machines that test chips in the factory.|ATE 代表自動測試設備，也就是工廠裡測試晶片的機器。|personal protective equipment;power supply
+Advantest and Teradyne are the two best-known makers of [automated test equipment].|愛德萬和泰瑞達是兩家最知名的自動測試設備製造商。|solder paste;molding compound
+We used to test by hand, but [automated test equipment] is faster and makes fewer mistakes.|我們以前用手工測試，但自動測試設備更快，錯誤也更少。|personal protective equipment;visual inspection
+A program runs on the [automated test equipment] and sorts the parts into pass and fail.|自動測試設備上執行的程式，會把零件分成合格和不合格。|solder paste;packing list
+The [automated test equipment] must be calibrated every six months to keep its readings correct.|自動測試設備必須每六個月校正一次，以保持讀值正確。|solder mask;dicing tape
+
+# ── 可靠度 ──
+@burn-in|n.|預燒；老化測試|2
+[Burn-in] runs the chips at high temperature and voltage to make the weak ones fail early.|預燒讓晶片在高溫和高電壓下運作，使體質弱的提早故障。|dicing;visual inspection
+The chips spend 48 hours in the [burn-in] oven at 125°C with the power on.|晶片會在 125°C 的預燒爐裡通電運作 48 小時。|die attach;laser marking
+[Burn-in] finds chips that would fail in the first few months of use.|預燒能找出使用頭幾個月就會故障的晶片。|deflash;tape and reel
+Car makers often ask for [burn-in], because early failures on the road are dangerous.|汽車廠常要求做預燒，因為車子上路後早期故障很危險。|laser marking;dicing
+We stopped [burn-in] for this product, since no weak chips had been found for a year.|這項產品我們停止預燒了，因為一年來都沒有發現體質弱的晶片。|wire bonding;lithography
+After [burn-in], we test every chip again to see which ones the heat and high voltage have killed.|預燒之後，我們會再測一次每顆晶片，看哪些被高溫和高電壓淘汰。|wafer sort;laser marking
+
+@burn-in board|n.|預燒板（裝晶片進預燒爐的電路板）|3
+A [burn-in board] holds 100 chips in the hot oven and gives them power.|一塊預燒板能裝 100 顆晶片，在高溫爐裡為它們供電。|probe card;film frame
+Slide the [burn-in board] into the oven, and make sure that its connector is fully in.|把預燒板推進爐子裡，並確認連接器完全插到底。|probe card;dicing saw
+The sockets on the [burn-in board] must survive 150°C for thousands of hours.|預燒板上的插座必須能承受 150°C 數千小時。|wafer map;lead frame
+Operators load the chips into the [burn-in board] before the 48-hour bake.|操作員在 48 小時的烘烤之前，把晶片裝到預燒板上。|grinding wheel;test program
+One bad socket on the [burn-in board] left a chip without power for two days.|預燒板上一個不良的插座，讓一顆晶片兩天都沒有通電。|dicing tape;probe card
+Ordinary circuit boards turn brown and warp in the oven, so a [burn-in board] uses special material.|一般電路板在爐子裡會變褐、翹曲，所以預燒板使用特殊材料。|heat sink;mold base
+
+@temperature cycling|n.|溫度循環（測試）|2
+In [temperature cycling], the parts go from -55°C to 125°C and back hundreds of times.|溫度循環測試時，零件會在 -55°C 和 125°C 之間來回數百次。|drop test;salt spray test
+[Temperature cycling] makes the materials expand and shrink until weak joints crack.|溫度循環讓材料反覆膨脹收縮，直到脆弱的銲點裂開。|laser marking;visual inspection
+The solder joints survived 1,000 rounds of [temperature cycling] between hot and cold.|銲點撐過了 1,000 次冷熱之間的溫度循環。|salt spray test;final inspection
+Underfill helps the bumps last longer in [temperature cycling].|底部填充膠能讓凸塊在溫度循環中撐得更久。|wafer sort;visual inspection
+A car engine that heats up every day and cools down every night goes through natural [temperature cycling].|每天升溫、每晚降溫的汽車引擎，等於經歷天然的溫度循環。|temporary bonding;electrostatic discharge
+We stop the [temperature cycling] every 200 rounds and check the parts for cracks.|溫度循環每做 200 次就暫停，檢查零件有沒有裂痕。|laser marking;plasma cleaning
+
+@HAST|n.|高加速溫濕度應力試驗（HAST）|3
+[HAST] uses high temperature, high humidity, and pressure to age the package quickly.|HAST 用高溫、高濕和壓力，讓封裝體快速老化。|EUV;CMP
+In [HAST], the chips sit in 130°C air with 85% humidity for 96 hours.|在 HAST 中，晶片會在 130°C、濕度 85% 的環境裡放 96 小時。|reflow;drop test
+HAST stands for highly accelerated stress test, and [HAST] shows how well a package resists moisture.|HAST 是 highly accelerated stress test 的縮寫，用來看封裝體的抗濕能力。|binning;CMP
+Corrosion on the pads after [HAST] means that water got into the package.|HAST 之後銲墊出現腐蝕，表示有水進入封裝體。|drop test;PVD
+[HAST] gives in four days the kind of result that a milder humidity test gives in weeks.|HAST 四天就能得到較溫和的濕度試驗要好幾週才有的結果。|dicing;ALD
+The [HAST] chamber is sealed like a pressure cooker to hold the hot, wet air.|HAST 試驗箱像壓力鍋一樣密封，以保持裡面又熱又濕的空氣。|EUV;dicing
+
+@preconditioning|n.|（可靠度試驗前的）前處理|3
+[Preconditioning] treats the parts like real shipping and soldering before the reliability tests begin.|前處理是在可靠度試驗開始前，讓零件先經歷類似實際運送和銲接的過程。|binning;dicing
+In [preconditioning], the packages absorb moisture and then go through reflow three times.|前處理時，封裝體會先吸濕，再過三次迴焊。|back grinding;laser marking
+Packages that crack in [preconditioning] never reach the longer reliability tests.|在前處理就裂開的封裝體，不會進到後面較長的可靠度試驗。|procurement;lithography
+Do the [preconditioning] first: let the parts absorb moisture, reflow them, and then start the temperature cycling.|先做前處理：讓零件吸濕、過迴焊，然後再開始溫度循環。|dicing;customs clearance
+We found delamination right after [preconditioning], so the plastic does not stick well.|我們在前處理後立刻發現分層，表示塑膠黏得不好。|wafer sort;data entry
+[Preconditioning] copies what happens to a chip before the customer turns it on for the first time.|前處理模擬晶片在客戶第一次通電之前所經歷的狀況。|binning;tape-out
+
+@moisture sensitivity level|n.|濕度敏感等級（MSL）|3
+The [moisture sensitivity level] tells how long the part can stay in open air before soldering.|濕度敏感等級說明零件在銲接前，可以在開放空氣中放多久。|junction temperature;pin count
+At [moisture sensitivity level] 3, the chips must be soldered within 168 hours after the bag is opened.|濕度敏感等級 3 的晶片，開袋後必須在 168 小時內完成銲接。|speed grade;loop height
+[Moisture sensitivity level] 1 is the best, because those parts need no dry bag.|濕度敏感等級 1 最好，因為這種零件不需要乾燥包裝。|junction temperature;test coverage
+The [moisture sensitivity level] is printed on the label of the dry bag.|濕度敏感等級印在乾燥袋的標籤上。|thermal budget;yield loss
+A thin package absorbed water easily, so its [moisture sensitivity level] became worse.|薄型封裝容易吸水，所以它的濕度敏感等級變差了。|pin count;source code
+MSL is short for [moisture sensitivity level], and a higher number means more care is needed.|MSL 是濕度敏感等級的縮寫，數字越大表示要越小心。|melt flow index;minimum order quantity
+
+@popcorning|n.|爆米花效應（濕氣受熱膨脹使封裝體裂開）|3
+[Popcorning] happens when water inside the package turns to steam and cracks it.|封裝體內的水變成蒸汽、把封裝體撐裂，就是爆米花效應。|electromigration;latch-up
+The package made a small popping sound in the oven, which was a sign of [popcorning].|封裝體在爐子裡發出輕微的爆裂聲，這是爆米花效應的跡象。|latch-up;wetting
+Bake the parts to dry them, and you will avoid [popcorning] in reflow.|先把零件烘乾，就能避免迴焊時發生爆米花效應。|electromigration;wire sweep
+The bag was left open for two weeks, so [popcorning] damaged many of the damp chips.|袋子開著放了兩週，所以很多受潮的晶片因爆米花效應而損壞。|latch-up;wear and tear
+[Popcorning] got its name because the package swells and bursts like corn in a hot pan.|爆米花效應的名稱，來自封裝體像熱鍋裡的玉米一樣膨脹爆開。|coplanarity;cratering
+Dry storage prevents [popcorning], because there is no water to turn into steam.|乾燥保存能避免爆米花效應，因為沒有水可以變成蒸汽。|electromigration;chipping
+
+@moisture barrier bag|n.|防潮袋|3
+Ship the chips in a [moisture barrier bag] to keep them dry.|晶片要裝在防潮袋裡出貨，以保持乾燥。|test socket;lead frame
+Once the [moisture barrier bag] is opened, the parts start to absorb water from the air.|防潮袋一打開，零件就開始從空氣中吸收水分。|purchase order;burn-in board
+The [moisture barrier bag] is sealed under vacuum with a pack of desiccant inside.|防潮袋裡放一包乾燥劑，並以真空方式封口。|probe card;solder ball
+A small hole in the [moisture barrier bag] let damp air reach the parts.|防潮袋上的一個小洞，讓潮濕的空氣接觸到零件。|solder mask;test program
+Write the opening time on the [moisture barrier bag] when you cut it open.|剪開防潮袋時，要把開封時間寫在袋子上。|lead frame;bond pad
+The silver [moisture barrier bag] also protects the chips from static electricity.|銀色的防潮袋也能保護晶片不受靜電損壞。|gold wire;wire bonder
+
+@humidity indicator card|n.|濕度指示卡|3
+The dots on the [humidity indicator card] change color when the air inside the bag is damp.|袋內空氣潮濕時，濕度指示卡上的圓點會變色。|probe card;purchase order
+Check the [humidity indicator card] as soon as you open the bag.|一打開袋子，就要立刻查看濕度指示卡。|solder mask;test coverage
+The [humidity indicator card] shows more than 10%, so bake the parts before use.|濕度指示卡顯示超過 10%，所以零件使用前要先烘烤。|business card;probe card
+Every dry bag contains desiccant and a [humidity indicator card].|每個乾燥包裝袋裡都有乾燥劑和一張濕度指示卡。|burn-in board;test program
+The [humidity indicator card] is still blue, so the parts have stayed dry.|濕度指示卡仍是藍色，表示零件一直保持乾燥。|bond pad;heat sink
+It is only a piece of paper, but the [humidity indicator card] tells us if the bag has leaked.|雖然只是一張紙，但濕度指示卡能告訴我們袋子有沒有漏氣。|credit card;test socket
+
+@floor life|n.|現場壽命（開袋後可暴露在空氣中的時間）|3
+The [floor life] is the time that parts may stay on the shop floor after the dry bag is opened.|現場壽命是乾燥袋打開後，零件可以放在現場的時間。|pin count;tool life
+This package has a [floor life] of one week, so solder it before Friday.|這種封裝的現場壽命是一週，所以要在星期五之前銲接完。|loop height;fatigue life
+If the [floor life] has passed, bake the parts to remove the moisture.|如果現場壽命已過，就要烘烤零件去除濕氣。|failure rate;cutting speed
+Putting the open parts in a dry cabinet stops the [floor life] clock.|把已開封的零件放進乾燥櫃，現場壽命就會停止計時。|lead time;pin count
+Parts at level 1 have an unlimited [floor life], so no dry bag is needed.|第 1 級零件的現場壽命沒有限制，所以不需要乾燥袋。|loop height;exchange rate
+Record when you open the bag, so that you know how much [floor life] is left.|記下開袋的時間，這樣才知道現場壽命還剩多少。|pin count;test coverage
+
+@electrostatic discharge|n.|靜電放電（ESD）|2
+[Electrostatic discharge] from your finger can kill a chip, even if you feel nothing.|手指的靜電放電可能毀掉晶片，即使你毫無感覺。|thermal expansion;outgassing
+Wear a wrist strap to protect the chips from [electrostatic discharge].|戴上靜電手環，保護晶片不受靜電放電損壞。|wire sweep;residual stress
+[Electrostatic discharge] is more common in dry winter air.|靜電放電在乾燥的冬天空氣中更常發生。|popcorning;corrosion
+The chip has special diodes at its pins to survive [electrostatic discharge].|晶片在接腳處有特殊的二極體，用來承受靜電放電。|dicing;chipping
+Plastic bags can build up a charge and cause [electrostatic discharge], so use antistatic ones.|塑膠袋可能累積電荷而造成靜電放電，所以要用防靜電袋。|wire sweep;popcorning
+We test each design with a 2,000-volt pulse to check its [electrostatic discharge] protection.|我們用 2,000 伏特的脈衝測試每種設計，檢查它的靜電放電防護。|gravity;fall protection
+
+@electromigration|n.|電遷移（大電流把金屬原子推走）|3
+[Electromigration] happens when a strong current slowly pushes metal atoms along the wire.|強電流慢慢把導線裡的金屬原子推走，就是電遷移。|popcorning;outgassing
+After years of high current, [electromigration] made a gap in the copper line.|多年承受大電流之後，電遷移在銅線路上造成一個斷口。|wetting;electrostatic discharge
+Make the line wider to reduce the current density and slow down [electromigration].|把線路加寬以降低電流密度，減緩電遷移。|warpage;popcorning
+[Electromigration] gets worse as the temperature and the current go up.|溫度和電流越高，電遷移就越嚴重。|wire sweep;chipping
+The solder bump failed because of [electromigration]: the atoms had moved and left a void on one side.|銲錫凸塊因電遷移而失效：原子被移走，在一側留下空洞。|humidity;coplanarity
+Copper resists [electromigration] better than aluminum does, so it carries more current safely.|銅比鋁更能抵抗電遷移，所以能安全承載更大的電流。|popcorning;coplanarity
+
+@tin whisker|n.|錫鬚（錫鍍層長出的細絲）|3
+A [tin whisker] is a very thin metal hair that grows from tin plating.|錫鬚是從鍍錫層長出來的極細金屬絲。|solder paste;burr
+A [tin whisker] grew from one lead to the next and caused a short circuit.|一根錫鬚從一支引腳長到隔壁引腳，造成短路。|void;cold joint
+Baking the leads after plating helps prevent [tin whiskers].|電鍍後烘烤引腳，有助於避免長出錫鬚。|ink dot;test escape
+Pure tin plating can grow [tin whiskers], but adding a little lead stops them.|純錫鍍層可能長出錫鬚，但加入少量的鉛就能抑制。|gold wire;solder mask
+The [tin whisker] is thinner than a hair, so you need a microscope to see it.|錫鬚比頭髮還細，所以需要顯微鏡才看得到。|lead frame;test socket
+Stress in the plating pushes the metal out slowly, and a [tin whisker] forms.|鍍層裡的應力慢慢把金屬擠出來，就形成錫鬚。|ink dot;solder paste
+
+@infant mortality|n.|早期失效；早夭（產品剛開始使用就故障）|3
+Chips that fail in the first weeks of use are called [infant mortality] failures.|使用頭幾週就故障的晶片，稱為早期失效。|wear and tear;fatigue
+Burn-in removes the weak parts and lowers [infant mortality] in the field.|預燒能剔除體質弱的零件，降低在客戶端的早期失效。|test coverage;throughput
+A high rate of [infant mortality] usually points to defects from manufacturing.|早期失效率高，通常表示製造過程有缺陷。|wear and tear;market share
+The product failed after ten years, so it is wear, not [infant mortality].|這個產品用了十年才壞，所以是磨耗，不是早期失效。|throughput;market share
+After the first month, [infant mortality] ends and the failure rate becomes low and steady.|過了第一個月，早期失效期結束，失效率變得又低又穩定。|wear out;test time
+The term [infant mortality] was borrowed from medicine, where it means the death of babies.|「infant mortality」這個詞借自醫學，原意是嬰兒死亡率。|cold joint;thermal shock
+
+@bathtub curve|n.|浴缸曲線（失效率隨時間變化的曲線）|3
+The [bathtub curve] starts high, drops to a low, flat middle, and rises again at the end.|浴缸曲線一開始很高，中間降到低而平坦，最後又上升。|control chart;wafer map
+It is called the [bathtub curve], because its sides are high and its bottom is flat.|它叫浴缸曲線，因為兩側高、底部平。|fishbone diagram;Pareto chart
+Burn-in moves the product past the first, steep part of the [bathtub curve].|預燒讓產品越過浴缸曲線一開始陡峭的那一段。|wafer map;Pareto chart
+In the flat part of the [bathtub curve], failures are few and random.|在浴缸曲線平坦的那一段，故障很少，而且是隨機發生。|phase diagram;bond pad
+The right end of the [bathtub curve] rises as the parts wear out.|隨著零件磨耗，浴缸曲線的右端會上升。|purchase order;fishbone diagram
+Our teacher drew a [bathtub curve] to explain how the failure rate changes with time.|老師畫了一條浴缸曲線，說明失效率如何隨時間變化。|wiring diagram;phase diagram
+
+@accelerated test|n.|加速試驗（用嚴苛條件縮短測試時間）|3
+An [accelerated test] uses high stress to show in weeks what would take years.|加速試驗用嚴苛的條件，在幾週內看出原本要好幾年才會出現的結果。|visual inspection;incoming inspection
+We cannot wait ten years, so we run an [accelerated test] at 150°C.|我們沒辦法等十年，所以在 150°C 下做加速試驗。|audit;incoming inspection
+From the [accelerated test], we estimate that the chip will last 15 years at normal temperature.|從加速試驗，我們估計晶片在正常溫度下能用 15 年。|leak test;visual inspection
+Heat speeds up aging, and that is the idea behind the [accelerated test].|高溫會加速老化，這就是加速試驗的原理。|drop test;first article inspection
+If the [accelerated test] is too harsh, parts may break in ways that never happen in real use.|如果加速試驗太嚴苛，零件可能會以實際使用時不會發生的方式損壞。|visual inspection;questionnaire
+The [accelerated test] ran for 1,000 hours, equal to many years of normal use.|加速試驗進行了 1,000 小時，相當於正常使用許多年。|packing list;final inspection
+
+@failure rate|n.|失效率；故障率|2
+The [failure rate] is five parts per million, or five bad chips in a million.|失效率是百萬分之五，也就是一百萬顆裡有五顆不良。|pin count;melting point
+A higher temperature raises the [failure rate] of electronic parts.|溫度越高，電子零件的故障率就越高。|pin count;test coverage
+We reduced the [failure rate] from 1% to 0.1% by changing the glue.|我們換了膠，把失效率從 1% 降到 0.1%。|exchange rate;loop height
+If the [failure rate] of one fan is high, install a spare one.|如果某個風扇的故障率很高，就多裝一個備用的。|floor life;removal rate
+Car makers demand a [failure rate] close to zero.|汽車廠要求失效率接近零。|yield strength;throughput
+The [failure rate] rose sharply after the parts had been used for eight years.|零件用了八年之後，故障率急遽上升。|loop height;pin count
+
+@field failure|n.|市場失效；客戶端故障（產品使用中發生的故障）|3
+A [field failure] happens while the customer is using the product, not in our factory.|市場失效發生在客戶使用產品的時候，而不是在我們工廠裡。|yield loss;test escape
+Each [field failure] costs far more than a bad chip found in the factory.|每一件市場失效的代價，遠高於在工廠裡就發現的不良晶片。|ink dot;overtime
+We received a [field failure] from a taxi that had been driven for two years.|我們收到一件市場失效品，來自一輛開了兩年的計程車。|yield loss;tape-out
+After three [field failures] in one month, the company recalled the product.|一個月內發生三件市場失效後，公司召回了這項產品。|wafer map;pin count
+Good reliability testing helps us prevent [field failures] after shipment.|良好的可靠度測試，有助於防止出貨後的市場失效。|mass production;tape and reel
+The [field failure] report says that the controller stopped working at the customer's site.|市場失效報告指出，控制器在客戶現場停止運作。|first article;packing list
+
+@drop test|n.|落下測試；摔落試驗|2
+In a [drop test], the phone falls onto a hard floor from one meter.|落下測試時，手機從一公尺高掉到堅硬的地板上。|salt spray test;leak test
+The corner solder balls cracked after 30 falls in the [drop test].|落下測試摔了 30 次後，角落的錫球裂開了。|salt spray test;burn-in
+Phone chips must pass a [drop test], because people often let their phones fall.|手機晶片必須通過落下測試，因為人們常摔手機。|salt spray test;tensile test
+We packed the machine in its crate and did a [drop test] from 30 cm.|我們把機器裝進木箱，從 30 公分高做落下測試。|leak test;health check
+The [drop test] checks if the joints can survive a sudden shock.|落下測試檢查銲點能不能承受突然的衝擊。|leak test;visual inspection
+The glass broke in the [drop test], so we added a rubber edge.|玻璃在落下測試中破了，所以我們加了橡膠邊框。|audit;salt spray test
+
+@latch-up|n.|閂鎖效應（晶片內異常導通、電流失控）|3
+In a [latch-up], a path opens inside the chip, and a large current flows until the power is cut.|發生閂鎖效應時，晶片內部會打開一條通路，大電流會持續流動，直到切斷電源。|popcorning;open circuit
+[Latch-up] can burn out the chip if you do not turn off the power quickly.|如果不快點關掉電源，閂鎖效應可能會把晶片燒毀。|coplanarity;corrosion
+A voltage spike on the input pin started a [latch-up].|輸入接腳上的電壓突波引發了閂鎖效應。|tin whisker;cold joint
+The only way to stop the [latch-up] was to switch the power off and on again.|停止閂鎖效應的唯一方法，是把電源關掉再打開。|warpage;chipping
+We force current into each pin to see if the chip has a [latch-up] problem.|我們把電流灌入每支接腳，看晶片是否有閂鎖問題。|wetting;delamination
+Guard rings around the transistors help prevent [latch-up] and its huge current.|電晶體周圍的保護環，有助於避免閂鎖效應和它帶來的大電流。|outgassing;popcorning
+
+@decapsulation|n.|開蓋；去封膠（除去封裝以露出晶片）|3
+[Decapsulation] removes the plastic so that we can see the chip inside.|開蓋是去除塑膠，讓我們能看到裡面的晶片。|laser marking;binning
+Hot nitric acid is often used for [decapsulation] of plastic packages.|塑膠封裝的開蓋常使用熱硝酸。|binning;ball mount
+After [decapsulation] with acid, we could finally see a burned spot on the surface of the chip.|用酸開蓋之後，我們終於看到晶片表面有一個燒毀的點。|tape and reel;preconditioning
+Take an X-ray before [decapsulation], because the package will be destroyed.|開蓋之前先拍 X 光，因為封裝體會被破壞。|visual inspection;final test
+Copper wires can be damaged by the acid during [decapsulation].|開蓋時，銅線可能會被酸損壞。|wafer sort;laser marking
+A laser opens most of the plastic first, and acid finishes the [decapsulation].|先用雷射去除大部分塑膠，再用酸完成開蓋。|wire bonding;binning
+
+@scanning acoustic microscope|n.|超音波掃描顯微鏡（SAM／SAT）|3
+A [scanning acoustic microscope] uses sound waves to find gaps inside the package.|超音波掃描顯微鏡用聲波找出封裝體內部的空隙。|scanning electron microscope;particle counter
+The package sits in water while the [scanning acoustic microscope] scans it.|超音波掃描顯微鏡掃描時，封裝體會泡在水中。|scanning electron microscope;ellipsometer
+Air gaps reflect sound strongly, so delamination is easy to see with a [scanning acoustic microscope].|空氣間隙對聲波的反射很強，所以用超音波掃描顯微鏡很容易看出分層。|magnifying glass;scanning electron microscope
+We checked the parts with a [scanning acoustic microscope] and did not have to open them.|我們用超音波掃描顯微鏡檢查零件，不必把它們打開。|grinding wheel;dicing saw
+On the image from the [scanning acoustic microscope], the red area shows where the sound found delamination.|在超音波掃描顯微鏡的影像上，紅色區域是聲波偵測到分層的位置。|particle counter;optical microscope
+X-ray misses thin gaps, but sound from the [scanning acoustic microscope] finds them.|X 光會漏掉薄的空隙，但超音波掃描顯微鏡的聲波找得到。|magnifying glass;optical microscope
+
+@qualification|n.|驗證；資格認證；（人的）資格|2
+The new package must pass [qualification] before we can start mass production.|新封裝必須通過驗證，才能開始量產。|overtime;procurement
+[Qualification] takes three months, because the reliability tests run for 1,000 hours.|驗證要花三個月，因為可靠度試驗要跑 1,000 小時。|laser marking;overtime
+If we change the glue supplier, the customer will ask for a new [qualification].|如果我們更換膠的供應商，客戶會要求重新驗證。|overkill;souvenir
+We used three lots of 77 units each for the [qualification] of this product.|我們用三批、每批 77 顆來做這項產品的驗證。|cancellation;overkill
+The part failed [qualification], so the design team has to improve it and try again.|這個零件沒通過驗證，所以設計團隊必須改善後再試。|inventory;souvenir
+Her best [qualification] for the job is ten years of experience in chip testing.|她最符合這份工作的資格，是十年的晶片測試經驗。|complaint;refund
+
+@automotive-grade|adj.|車規的；車用等級的|2
+Many [automotive-grade] chips must work from -40°C to 125°C.|許多車規晶片必須在 -40°C 到 125°C 之間都能運作。|disposable;edible
+Do not use a consumer chip in the brake system; it must be [automotive-grade].|煞車系統不要用消費級晶片，必須是車規的。|counterfeit;edible
+[Automotive-grade] parts go through longer reliability tests than parts for toys.|車規零件要經過比玩具零件更長的可靠度測試。|disposable;cheap
+The engine controller needs [automotive-grade] parts, because it gets hot and shakes all day.|引擎控制器需要車規零件，因為它整天又熱又振動。|fragile;disposable
+Is this sensor [automotive-grade], or is it only for home use?|這顆感測器是車規的嗎？還是只能家用？|obsolete;cheap
+We pay more for [automotive-grade] memory, because a failure on the road could hurt someone.|我們多花錢買車規記憶體，因為行駛中故障可能會傷到人。|second-hand;counterfeit
+
+@high-temperature storage|n.|高溫儲存（試驗）|3
+In [high-temperature storage], the chips stay at 150°C for 1,000 hours without power.|高溫儲存試驗時，晶片會在不通電的狀態下，於 150°C 放 1,000 小時。|temperature cycling;drop test
+[High-temperature storage] shows how the bonds age when they are only heated.|高溫儲存試驗能看出銲點在只有受熱時如何老化。|drop test;leak test
+The gold bonds became weak in [high-temperature storage], because the intermetallic layer under them grew too thick.|金銲點在高溫儲存試驗中變弱，因為下方的介金屬化合物層長得太厚。|visual inspection;laser marking
+No current flows during [high-temperature storage]; the parts simply sit in the oven.|高溫儲存期間沒有電流通過，零件只是放在烤箱裡。|burn-in;drop test
+Unlike a test with hot and cold steps, [high-temperature storage] keeps the oven at one hot setting.|和有冷熱變化的測試不同，高溫儲存試驗讓烤箱維持在固定的高溫。|temperature cycling;salt spray test
+We take samples from [high-temperature storage] after 500 hours and pull the wires.|高溫儲存 500 小時後，我們取出樣品做拉線測試。|packing list;customs clearance
+
+@probe#2|n./v.|探針；針測（用針接觸晶片測試）|2
+Each [probe] is a thin needle that touches one pad on the wafer.|每根探針都是一根細針，接觸晶圓上的一個銲墊。|underfill;magazine
+We [probe] every chip on the wafer before we cut it.|切割之前，我們會針測晶圓上的每顆晶片。|quote;deflash
+The tip of the [probe] is dirty, so the contact is poor.|探針的尖端髒了，所以接觸不良。|wafer map;test program
+If the [probe] presses too hard, it breaks through the thin pad.|探針壓得太用力，會刺穿薄薄的銲墊。|solder paste;purchase order
+This wafer has been [probed] three times, and the pads are badly scratched.|這片晶圓已經針測三次，銲墊刮傷得很嚴重。|encapsulate;dispense
+A test card may have thousands of [probes], all at exactly the same height.|一張探針卡可能有數千根探針，高度全都一致。|reel;wire bonder

@@ -622,7 +622,7 @@ The clamp needs higher pressure than the pump can give, so we added an [intensif
 With a ratio of 10 to 1, the [intensifier] makes 60 bar from 6 bar.|增壓比 10 比 1 時，增壓器可以把 6 bar 變成 60 bar。|filter;silencer
 
 # 氣壓
-@vacuum|n.|真空；負壓|2|semi
+@vacuum|n.|真空；負壓|2|semi,pack
 The pump removes the air from the box to create a [vacuum].|幫浦把箱子裡的空氣抽掉，形成真空。|leak;sludge
 If there is a small leak, the [vacuum] disappears and the part falls.|只要有一點漏氣，真空就會消失，零件也會掉下來。|fluid;stroke
 The robot uses [vacuum] to pick up glass sheets.|機器人利用真空吸取玻璃板。|contamination;sludge
@@ -632,14 +632,20 @@ Air rushed in and broke the [vacuum] when we opened the valve.|我們一打開�
 Metal evaporation needs a high [vacuum], so that metal atoms can fly to the wafer without hitting air.|金屬蒸鍍需要高真空，這樣金屬原子飛向晶圓時才不會撞到空氣。|humidity;dose
 The wafer moves between chambers under [vacuum] and never touches the air.|晶圓在真空下於腔體之間移動，不會接觸到空氣。|sunlight;yellow light
 A small leak spoils the [vacuum] and lets oxygen into the film.|小小的洩漏就會破壞真空，讓氧氣進入薄膜。|wavelength;precursor
+The tool uses [vacuum] to pick up the chip and hold it in place.|吸取工具利用真空把晶片吸起並固定住。|sludge;viscosity
+We mold the package under [vacuum], so no air bubbles are trapped.|我們在真空下壓模，這樣就不會困住氣泡。|leakage;foam
+If the [vacuum] is weak, the wafer will slide on the grinding table.|如果真空太弱，晶圓會在研磨台上滑動。|viscosity;contamination
 
-@suction cup|n.|吸盤|2
+@suction cup|n.|吸盤|2|pack
 The rubber [suction cup] sticks to the flat glass and lifts it.|橡膠吸盤吸住平整的玻璃，把它吊起來。|air tank;silencer
 A [suction cup] cannot hold a rough or dusty surface.|吸盤吸不住粗糙或有灰塵的表面。|regulator;reed switch
 Four [suction cups] pick up the cardboard box from above.|四個吸盤從上方吸起紙箱。|air dryer;check valve
 The edge of the [suction cup] is cracked, so it loses its grip.|吸盤邊緣裂了，所以吸不住東西。|flow rate;regulator
 Use a larger [suction cup] for heavy metal sheets.|較重的金屬板要用大一點的吸盤。|sight glass;silencer
 The [suction cup] left a round mark on the painted panel.|吸盤在烤漆面板上留下一圈圓形痕跡。|dew point;air tank
+A rubber [suction cup] lifts the thin chip from the tape without scratching it.|橡膠吸盤把薄晶片從膠帶上吸起，不會刮傷它。|relief valve;gear pump
+The [suction cup] is cracked, so the handler keeps dropping packages.|吸盤裂開了，所以分類機一直掉料。|dew point;oil change
+Choose a [suction cup] smaller than the package, or air will leak in at the edge.|要選比封裝體小的吸盤，否則空氣會從邊緣漏進來。|working pressure;heat exchanger
 
 @gripper|n.|夾爪|2
 The robot's [gripper] closes and picks up the part.|機器人的夾爪合起來，把零件夾起。|silencer;compressor
@@ -904,13 +910,16 @@ UV light [degrades] the epoxy matrix, so paint the composite for outdoor use.|�
 The magnet [degrades] if it stays above 150°C for a long time.|磁鐵如果長時間超過 150°C，性能就會劣化。|solidify;improve
 Moisture slowly [degrades] the bond between the glass fiber and the resin.|濕氣會慢慢使玻璃纖維和樹脂之間的結合劣化。|reinforce;measure
 
-@micron|n.|微米|2
+@micron|n.|微米|2|pack
 This filter stops particles larger than 10 [microns].|這個濾網能攔住大於 10 微米的顆粒。|liter;volt
 One [micron] is one thousandth of a millimeter.|一微米是千分之一公釐。|liter;bubble
 The gap between the spool and the body is only 5 [microns] wide.|閥芯和閥體之間的間隙只有 5 微米寬。|liter;horsepower
 A human hair is about 70 [microns] thick.|人的頭髮大約 70 微米粗。|horsepower;liter
 Servo valves need a 3-[micron] filter because their gaps are very small.|伺服閥需要 3 微米的濾網，因為它的間隙非常小。|volt;stroke
 The chrome layer on the rod is 25 [microns] thick.|活塞桿上的鍍鉻層厚 25 微米。|horsepower;volt
+The gold wire is 20 [microns] thick, so you can hardly see it.|金線粗 20 微米，所以你幾乎看不到它。|bore;viscosity
+After grinding, the wafer is only 50 [microns] thick, thinner than paper.|研磨後，晶圓只有 50 微米厚，比紙還薄。|stroke;valve
+The bonder places each wire within one or two [microns] of its target.|打線機打每條線的位置，和目標相差在一兩微米以內。|pump;hose
 
 @filtration|n.|過濾|3
 Better [filtration] keeps the oil clean and doubles the life of the pump.|更好的過濾能保持油的清潔，讓泵浦壽命加倍。|cavitation;leakage
