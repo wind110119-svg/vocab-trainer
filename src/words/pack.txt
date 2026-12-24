@@ -305,7 +305,7 @@ The spec for the [bond line thickness] is 25 microns, and there must be glue und
 We add tiny glass beads to the glue to keep the [bond line thickness] even.|我們在膠裡加入微小的玻璃珠，讓膠層厚度保持均勻。|lead time;boiling point
 A thick layer of glue holds back heat, so keep the [bond line thickness] low for power chips.|厚膠層會阻礙散熱，所以功率晶片的膠層厚度要小。|pin count;yield loss
 
-@outgassing|n.|釋氣（材料受熱或在真空中放出氣體）|3|auto
+@outgassing|n.|釋氣（材料受熱或在真空中放出氣體）|3|auto,mat
 [Outgassing] happens when glue releases gas as it is heated.|膠在加熱時放出氣體，就是釋氣。|adhesion;alignment
 [Outgassing] from the epoxy left a thin, oily film on the bond pads.|環氧樹脂的釋氣在銲墊上留下一層薄薄的油膜。|vibration;calibration
 In a vacuum chamber, [outgassing] from plastic parts makes it hard to reach low pressure.|在真空腔體裡，塑膠件的釋氣會讓壓力很難降低。|friction;doping
@@ -315,6 +315,9 @@ The supplier sells a special grease with low [outgassing] for use in space.|供�
 Cable covers cause a lot of [outgassing], so use special vacuum cables in the chamber.|電纜外皮會大量釋氣，所以腔體裡要用特殊的真空電纜。|vibration;backlash
 The pressure drops slowly because of [outgassing] from the new O-rings.|因為新 O 型環的釋氣，壓力下降得很慢。|calibration;lighting
 Stainless steel has very low [outgassing], so it is a good material for vacuum chambers.|不鏽鋼的釋氣量很低，所以是真空腔體的好材料。|vibration;lighting
+Choose a plastic with low [outgassing], or a film will form on the lens in vacuum.|要選低釋氣的塑膠，不然在真空中鏡片上會結一層膜。|density;hardness
+We weighed the sample before and after 24 hours in vacuum to measure its [outgassing].|我們在真空中放 24 小時，量測樣品前後的重量，算出它的釋氣量。|hardness;conductivity
+Ceramics have almost no [outgassing], so they are often used inside vacuum chambers.|陶瓷幾乎不釋氣，所以常用在真空腔體裡。|hardness;stiffness
 
 @stencil|n.|鋼板；印刷模板（印錫膏用）|2|elec
 The solder paste is pushed through the holes in the [stencil] onto the board.|錫膏透過鋼板上的孔印到電路板上。|capillary;reel

@@ -109,13 +109,16 @@ Sixteen chips of [flash memory] are stacked like stairs, so their pads are not c
 We test the [flash memory] by erasing and rewriting it thousands of times.|我們測試快閃記憶體時，會反覆抹除和寫入數千次。|scribe line;ultrapure water
 We load the data into the [flash memory] after soldering, so the oven heat does not affect it.|我們在銲接之後才把資料寫入快閃記憶體，這樣就不受爐溫影響。|gate oxide;carrier gas
 
-@compound semiconductor|n.|化合物半導體|3
+@compound semiconductor|n.|化合物半導體|3|mat
 Gallium nitride is a [compound semiconductor], because it is made of more than one element.|氮化鎵由一種以上的元素組成，所以是化合物半導體。|noble gas;pure metal
 Silicon is a single element, while a [compound semiconductor] combines two or more.|矽是單一元素，化合物半導體則結合兩種以上的元素。|noble gas;pure metal
 LEDs are made from a [compound semiconductor], because silicon gives off light very poorly.|LED 用化合物半導體製造，因為矽的發光能力很差。|magnetic material;stainless steel
 Silicon carbide is a [compound semiconductor] that works well at high voltage.|碳化矽是一種在高電壓下表現良好的化合物半導體。|lubricant;integrated circuit
 Wafers of [compound semiconductor] are usually smaller and more expensive than silicon wafers.|化合物半導體的晶圓通常比矽晶圓更小、更貴。|carbon steel;mild steel
 Phones use a gallium arsenide chip, a [compound semiconductor], to send radio signals.|手機使用砷化鎵晶片（一種化合物半導體）來發送無線電訊號。|natural rubber;noble gas
+Unlike pure silicon, a [compound semiconductor] such as gallium arsenide contains two elements.|和純矽不同，砷化鎵這類化合物半導體含有兩種元素。|superalloy;polymer
+The company grows [compound semiconductor] crystals for lasers and high-speed radio chips.|這家公司生長化合物半導體晶體，用於雷射和高速無線電晶片。|tool steel;precious metal
+A [compound semiconductor] costs more than silicon, but it turns electricity into light much better.|化合物半導體比矽貴，但把電變成光的能力好得多。|shape memory alloy;carbon steel
 
 @power device|n.|功率元件|3|pack
 A [power device] switches large currents on and off, for example in a motor drive.|功率元件負責切換大電流的通斷，例如用在馬達驅動器裡。|memory chip;photoresist
@@ -317,13 +320,16 @@ An insulator has a much larger [bandgap] than a semiconductor.|絕緣體的能�
 The [bandgap] of an LED material decides the color of its light.|LED 材料的能隙決定它發光的顏色。|roughness;sheet resistance
 The [bandgap] of gallium nitride is about three times as large as that of silicon.|氮化鎵的能隙大約是矽的三倍。|foundry;cleanroom
 
-@gallium nitride|n.|氮化鎵|3
+@gallium nitride|n.|氮化鎵|3|mat
 [Gallium nitride], or GaN, is used in small and fast phone chargers.|氮化鎵（GaN）用於又小又快的手機充電器。|silicon carbide;polysilicon
 Blue and white LEDs are based on [gallium nitride].|藍光和白光 LED 以氮化鎵為基礎。|cast iron;silicon
 [Gallium nitride] can be grown on silicon wafers to lower the cost.|氮化鎵可以長在矽晶圓上，以降低成本。|ultrapure water;cast iron
 GaN is the short name of [gallium nitride].|GaN 是氮化鎵的簡稱。|silicon carbide;gallium arsenide
 A [gallium nitride] transistor switches faster than a silicon one, so the power supply can be smaller.|氮化鎵電晶體切換得比矽電晶體快，所以電源供應器可以更小。|natural rubber;stainless steel
 The compound contains gallium and nitrogen, so it is called [gallium nitride].|這種化合物含有鎵和氮，所以叫做氮化鎵。|polysilicon;silicon carbide
+[Gallium nitride] can work at higher voltage and temperature than silicon can.|氮化鎵能在比矽更高的電壓和溫度下工作。|germanium;tin
+It is difficult to grow a large crystal of [gallium nitride], so thin films are used instead.|氮化鎵很難長出大塊晶體，所以改用薄膜。|silicon;cement
+Radar systems now use [gallium nitride], a semiconductor that handles both high power and high frequency.|雷達系統現在採用氮化鎵，這種半導體能同時承受高功率和高頻率。|alumina;polyimide
 
 @isolation|n.|隔離|3
 Oxide-filled trenches give electrical [isolation] between neighboring transistors.|填滿氧化物的溝槽，在相鄰電晶體之間提供電性隔離。|connection;vibration
@@ -942,13 +948,16 @@ In [ALD], two gases enter the chamber in turn, never at the same time.|在原子
 To make the film 5 nm thicker, just add more [ALD] cycles.|要讓薄膜厚 5 奈米，只要增加原子層沉積的循環次數。|CMP;EUV
 Each [ALD] cycle adds only about 0.1 nm, so thick films take a long time.|每個原子層沉積循環只增加約 0.1 奈米，所以厚膜要花很長時間。|CMP;SEM
 
-@sputtering|n.|濺鍍|3
+@sputtering|n.|濺鍍|3|mat
 In [sputtering], ions hit a metal target and knock atoms off it.|濺鍍時，離子撞擊金屬靶材，把原子打出來。|spin coating;wet etching
 [Sputtering] uses argon gas, because argon does not react with the metal.|濺鍍使用氬氣，因為氬不會和金屬反應。|oxidation;spin coating
 We coat the wafer with aluminum by [sputtering] from a solid target.|我們用固態靶材濺鍍，在晶圓上鍍鋁。|electroplating;oxidation
 The metal target gets thinner as [sputtering] goes on.|隨著濺鍍進行，金屬靶材會越來越薄。|metrology;planarization
 [Sputtering] takes place in a vacuum, so that the metal atoms can reach the wafer.|濺鍍在真空中進行，這樣金屬原子才能到達晶圓。|electroplating;spin coating
 The gold film on this plastic part was made by [sputtering], a dry vacuum process.|這個塑膠件上的金膜是濺鍍上去的，這是一種乾式真空製程。|electroplating;wet etching
+The optical coating is made by [sputtering] thin layers of oxide in a vacuum.|這種光學鍍膜是在真空中濺鍍一層層薄薄的氧化物做成的。|casting;grinding
+[Sputtering] gives a denser film than evaporation, but it is slower.|濺鍍出來的膜比蒸鍍緻密，但速度較慢。|machining;casting
+We use [sputtering] to cover the plastic with 50 nanometers of titanium.|我們用濺鍍在塑膠上鍍 50 奈米的鈦。|casting;grinding
 
 @target#2|n.|靶材|3
 Argon ions hit the metal [target] and knock atoms onto the wafer.|氬離子撞擊金屬靶材，把原子打到晶圓上。|cassette;solvent
@@ -1061,13 +1070,16 @@ Once the [monolayer] is complete, no more gas sticks to the surface.|單層長�
 HMDS leaves a [monolayer] on the wafer that helps the resist stick.|HMDS 在晶圓上留下一個單層，幫助光阻附著。|trench;puddle
 Even a [monolayer] of oil on the surface, too thin to see, can spoil the bond.|即使表面只有薄到看不見的一個單層油，也會破壞接合。|bucket;thick film
 
-@dielectric constant|n.|介電常數|3
+@dielectric constant|n.|介電常數|3|mat
 A material with a low [dielectric constant] reduces the capacitance between the wires.|低介電常數的材料能減少導線之間的電容。|melting point;etch rate
 The [dielectric constant] of a vacuum is exactly 1.|真空的介電常數正好是 1。|boiling point;sheet resistance
 Silicon dioxide has a [dielectric constant] of about 3.9.|二氧化矽的介電常數約為 3.9。|boiling point;queue time
 Low-k means that the insulator has a low [dielectric constant].|low-k 表示絕緣體的介電常數很低。|melting point;removal rate
 The gate uses a film with a high [dielectric constant], so it can be thicker and leak less.|閘極使用高介電常數的薄膜，所以可以做得較厚、漏電較少。|defect density;sheet resistance
 Tiny air holes in the insulator lower its [dielectric constant], because air is close to 1.|絕緣體裡的微小氣孔會降低介電常數，因為空氣接近 1。|numerical aperture;threshold voltage
+Water has a [dielectric constant] of about 80, so a little moisture changes the result a lot.|水的介電常數大約是 80，所以一點點水氣就會大幅改變結果。|hardness;magnification
+Choose a ceramic with a high [dielectric constant] to make a small capacitor.|要做小型電容，就選介電常數高的陶瓷。|thermal conductivity;melting point
+The signal travels faster on this board, because the resin has a lower [dielectric constant].|訊號在這塊板子上跑得比較快，因為樹脂的介電常數比較低。|flexural strength;melting point
 
 # ── 摻雜 ──
 @doping|n.|摻雜|3
