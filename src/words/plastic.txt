@@ -599,13 +599,16 @@ Screwdrivers are made by [insert molding]: the steel blade goes in first, then t
 The operator forgot one metal part during [insert molding], and the pin damaged the cavity.|作業員做嵌件成型時漏放一個金屬件，結果銷撞傷了模穴。|vacuum forming;packaging
 With [insert molding], we no longer need to press the metal bushings in afterwards.|採用嵌件成型後，我們就不用事後再壓入金屬襯套。|blow molding;polish
 
-@3D printing|n.|3D 列印|1
+@3D printing|n.|3D 列印|1|rd
 [3D printing] builds the part layer by layer, without any mold.|3D 列印一層一層地堆出零件，完全不需要模具。|injection molding;stamping
 We used [3D printing] to make a prototype in one night, before ordering the mold.|開模之前，我們用 3D 列印一個晚上就做出原型。|die casting;blow molding
 [3D printing] is fine for five samples, but it is too slow for 50,000 parts.|3D 列印做五個樣品沒問題，但要做五萬個就太慢了。|injection molding;stamping
 The stacked layers on the surface show that this part was made by [3D printing].|表面一層層堆疊的紋路，表示這個零件是 3D 列印做的。|polish;injection molding
 For [3D printing], just send the CAD file to the printer and wait.|做 3D 列印時，只要把 CAD 檔傳給印表機，等著就好。|forging;compression molding
 My son makes small toys with a [3D printing] machine and a roll of PLA.|我兒子用 3D 列印機和一捲 PLA 做小玩具。|stamping;die casting
+With [3D printing], we can test a new shape the day after we draw it.|有了 3D 列印，我們畫好新形狀的隔天就能測試。|patent search;mass production
+[3D printing] made the first prototype cheap, because no mold was needed.|3D 列印讓第一台樣機很便宜，因為不需要模具。|injection molding;patent search
+The lab uses metal [3D printing] to try shapes that no machine tool can cut.|實驗室用金屬 3D 列印，嘗試工具機切削不出來的形狀。|patent search;peer review
 
 @mold|n./v.|模具；成型|1|pack
 The [mold] opens, and the finished part falls onto the conveyor.|模具打開，成品掉到輸送帶上。|resin;pellet
@@ -853,7 +856,7 @@ The etch has a narrow [process window], so a tiny change in pressure ruins the w
 We tested many doses and focus settings to find the [process window] for this layer.|我們測試了許多劑量和焦點設定，找出這一層的製程窗口。|load port;carrier gas
 A smaller line usually has a smaller [process window], so it is harder to print well.|線越細，製程窗口通常越小，所以越難印好。|clean air;wet bench
 
-@startup|n.|開機；啟動|2
+@startup#1|n.|開機；啟動|2
 The first parts after [startup] are always scrapped, because the machine is still warming up.|開機後的頭幾個零件一律報廢，因為機台還在升溫。|shutdown;delivery
 Follow the [startup] checklist every morning: heat, water, material, and safety door.|每天早上照開機檢查表做：加熱、水、材料和安全門。|farewell;storage
 [Startup] takes about an hour, because the barrel must be heated first.|開機大約要一小時，因為要先把料管加熱。|ejection;shutdown

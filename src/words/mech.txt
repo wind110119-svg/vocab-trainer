@@ -721,7 +721,7 @@ Good planning can reduce [stress] before a trade show.|好好規劃可以減輕�
 Long working hours and [stress] can affect your health.|長時間工作和壓力會影響健康。|torque;ratio
 Talk to your manager if the [stress] becomes too much.|如果壓力大到受不了，就跟主管談談。|torque;ratio
 
-@strain#1|n.|應變|3|mat
+@strain#1|n.|應變|3|mat,rd
 [Strain] is the change in length divided by the original length.|應變是長度變化量除以原來的長度。|stress;fatigue
 A [strain] gauge measures how much the part stretches.|應變計量測零件被拉伸了多少。|stress;torque
 [Strain] has no unit because it is a ratio of two lengths.|應變沒有單位，因為它是兩個長度的比值。|stress;torque
@@ -731,14 +731,20 @@ We glued [strain] gauges on the beam to measure the load.|我們在樑上貼了�
 On the tensile curve, [strain] is on the horizontal axis and stress is on the vertical axis.|在拉伸曲線上，橫軸是應變，縱軸是應力。|hardness;density
 Divide the stress by the elastic modulus to get the [strain].|把應力除以彈性模數，就得到應變。|hardness;yield strength
 An extension of 1 mm over a length of 1,000 mm is a [strain] of 0.1 percent.|在 1,000 mm 的長度上伸長 1 mm，應變就是 0.1%。|density;purity
+The simulation gives a [strain] of 0.1 percent at the edge of the hole.|模擬算出孔邊的應變為 0.1%。|royalty;iteration
+We compared the [strain] from the gauge with the value from the computer model.|我們拿應變計量到的應變，和電腦模型的數值做比較。|patent;inventor
+Rubber can reach a [strain] of 300 percent before it breaks, so a linear model does not work.|橡膠斷裂前的應變可達 300%，所以線性模型不適用。|royalty;novelty
 
-@deflection|n.|撓度；變形量|3
+@deflection|n.|撓度；變形量|3|rd
 The [deflection] of the beam is 0.5 mm under full load.|滿載時樑的撓度是 0.5 mm。|torque;hardness
 Too much [deflection] in the arm reduces positioning accuracy.|擺臂撓度太大會降低定位精度。|torque;efficiency
 Use a thicker plate to limit the [deflection].|用厚一點的板子來限制撓度。|torque;efficiency
 Calculate the [deflection] at the end of the cantilever.|計算懸臂末端的撓度。|efficiency;friction
 Under load, the dial gauge shows a [deflection] of 0.02 mm.|受力時，量錶顯示 0.02 mm 的撓度。|fatigue;inertia
 A stiffer shaft has less [deflection] under the same load.|在同樣負載下，越剛的軸撓度越小。|efficiency;ratio
+The simulated [deflection] was 0.40 mm, and the real beam bent by 0.42 mm.|模擬的變形量是 0.40 mm，實際的樑彎曲了 0.42 mm。|royalty;friction
+A quick formula tells us the [deflection] of the new arm before we run a simulation.|跑模擬之前，用簡單的公式就能知道新手臂的變形量。|inventor;novelty
+We redesigned the frame with ribs, and the [deflection] fell by half.|我們重新設計機架並加上肋條，變形量減少了一半。|copyright;stiffness
 
 @deformation|n.|變形|2|qc
 Heat can cause [deformation] of thin plastic parts.|熱可能讓薄的塑膠件變形。|efficiency;inertia
@@ -855,7 +861,7 @@ The cooling fan caused a small [vibration] that blurred the camera image.|冷卻
 We slowed the robot's start and stop to reduce [vibration] at the end of the arm.|我們放慢機器人的起步和停止，以減少手臂末端的振動。|resolution;insulation
 The dry pump is connected by a bellows, so its [vibration] does not reach the chamber.|乾式泵浦用波紋管連接，所以振動不會傳到腔體。|recipe;voltage
 
-@resonance|n.|共振|3|auto
+@resonance|n.|共振|3|auto,rd
 At 1,200 rpm the frame shakes badly because of [resonance].|在 1,200 rpm 時，機架因共振而劇烈搖晃。|friction;efficiency
 Avoid running the motor near the [resonance] frequency.|避免讓馬達在共振頻率附近運轉。|friction;efficiency
 Making the frame stiffer moves the [resonance] to a higher speed.|把機架做得更剛，可以把共振點移到更高的轉速。|friction;efficiency
@@ -865,6 +871,9 @@ We added a damper to reduce the [resonance] of the arm.|我們加了阻尼器來
 A filter in the servo drive stops the [resonance] at 300 Hz, so the motor no longer screams.|伺服驅動器裡的濾波器抑制了 300 Hz 的共振，馬達不再發出尖叫聲。|footprint;coolant
 At one exact speed, [resonance] made the whole gantry shake.|在某個特定速度下，共振讓整個龍門架晃動。|insulation;lubrication
 The gain cannot go higher, because the machine starts to shake from [resonance].|增益不能再調高，因為機器會開始因共振而晃動。|corrosion;humidity
+The simulation warned us that the arm would reach [resonance] at 900 rpm.|模擬警告我們，手臂在 900 rpm 時會達到共振。|consensus;novelty
+In the experiment, we raised the speed slowly until [resonance] made the glass break.|在實驗中，我們慢慢提高速度，直到共振使玻璃破裂。|novelty;ownership
+The paper explains how [resonance] in the blade creates the loud noise at one speed.|這篇論文解釋葉片的共振如何在某個轉速產生巨大噪音。|litigation;ownership
 
 @backlash|n.|背隙；齒隙|3|auto
 Too much [backlash] makes the table position inaccurate.|背隙太大會讓工作台定位不準。|torque;efficiency
@@ -999,13 +1008,16 @@ The relief valve opens to protect the system from [overload].|釋壓閥會打開
 If you [overload] the lifting table, the cylinder cannot raise it.|如果升降台超載，油壓缸就舉不起來。|lubricate;drain
 An [overload] of 30% bent the cylinder rod.|超載 30% 讓油壓缸的活塞桿彎掉了。|viscosity;clearance
 
-@safety factor|n.|安全係數|3
+@safety factor|n.|安全係數|3|rd
 We use a [safety factor] of 3 for the lifting hook.|吊鉤我們用 3 倍的安全係數。|pitch;efficiency
 A higher [safety factor] makes the part heavier and more expensive.|安全係數越高，零件就越重越貴。|pitch;efficiency
 The [safety factor] is the failure load divided by the working load.|安全係數是破壞負載除以工作負載。|fatigue;pitch
 With a [safety factor] of only 1.2, the bracket may fail.|安全係數只有 1.2，支架可能會失效。|pitch;efficiency
 The designer chose a [safety factor] of 2 because the loads are well known.|因為負載很明確，設計者選擇 2 倍的安全係數。|backlash;pitch
 Shock loads need a larger [safety factor] than steady loads.|衝擊負載需要比穩定負載更大的安全係數。|pitch;efficiency
+Our simulation shows a [safety factor] of 1.8, but the rules require at least 2.|我們的模擬顯示安全係數為 1.8，但規定至少要 2。|sample size;filing date
+Because our load data is only an estimate, the concept uses a higher [safety factor].|因為負載數據只是估計值，這個構想採用較高的安全係數。|filing date;natural frequency
+After fifty tests, we knew the material better and lowered the [safety factor] from 4 to 3.|做了五十次測試後，我們更了解材料，就把安全係數從 4 降到 3。|melting point;serial number
 
 @axial|adj.|軸向的|3
 Thrust bearings carry [axial] loads along the shaft.|止推軸承承受沿著軸方向的軸向負載。|radial;rigid
@@ -1236,7 +1248,7 @@ The new vacuum pump is so [compact] that it fits inside the machine frame.|新�
 A [compact] robot is needed, because there is only 50 cm between the two machines.|需要一台小巧的機器人，因為兩台機器之間只有 50 公分。|huge;hydraulic
 Fabs like [compact] tools, because every square meter of cleanroom costs a lot.|晶圓廠喜歡小巧的機台，因為無塵室每平方公尺都很貴。|huge;outdated
 
-@mechanism|n.|機構；機制|2|auto
+@mechanism|n.|機構；機制|2|auto,rd
 This clamping [mechanism] uses a toggle to hold the part.|這個夾緊機構利用肘節來夾住工件。|efficiency;grease
 The lifting [mechanism] is driven by a screw.|升降機構由螺桿驅動。|fatigue;inertia
 A simple [mechanism] is easier to build and repair.|簡單的機構比較容易製作和維修。|resonance;inertia
@@ -1246,6 +1258,9 @@ We need a [mechanism] to turn the part over automatically.|我們需要一個能
 The lift [mechanism] raises the wafer 10 mm so the robot can take it.|升降機構把晶圓抬高 10 mm，讓機器人能取走。|voltage;recipe
 A cam [mechanism] opens the gripper without any air or electricity.|凸輪機構不用空氣也不用電，就能打開夾爪。|payload;alarm
 Keep the moving [mechanism] below the wafer, so particles cannot fall onto it.|把運動機構放在晶圓下方，微粒才不會掉到晶圓上。|password;setpoint
+The patent protects the folding [mechanism], not the shape of the chair.|這項專利保護的是折疊機構，而不是椅子的外形。|inventor;trademark
+We still don't understand the [mechanism] behind this kind of wear.|我們還不了解這種磨耗背後的機制。|inventor;royalty
+Three concepts use the same locking [mechanism], but the materials are different.|三個構想採用相同的鎖定機構，但材料不同。|competitor;applicant
 
 @component|n.|元件；零組件|1|mfg,auto
 Each [component] in the machine has its own part number.|機器裡的每個元件都有自己的料號。|friction;ratio
@@ -1258,7 +1273,7 @@ Every [component] inside the vacuum chamber must be cleaned and baked first.|真
 The laser is the [component] with the longest lead time in this machine.|雷射是這台機器裡交期最長的零組件。|recipe;procedure
 We buy key [components], such as encoders and air bearings, from Germany.|我們從德國購買關鍵零組件，例如編碼器和空氣軸承。|chemical;recipe
 
-@prototype|n.|原型；樣機|2|mfg,expo,plastic
+@prototype|n.|原型；樣機|2|mfg,expo,plastic,rd
 We will build a [prototype] before mass production.|量產之前，我們會先做一台樣機。|inertia;efficiency
 The first [prototype] showed several design problems we had not expected.|第一台原型機暴露出好幾個我們沒預料到的設計問題。|hardness;efficiency
 The [prototype] parts were made with a 3D printer.|原型件是用 3D 列印做的。|resonance;efficiency
@@ -1271,6 +1286,9 @@ Please don't take photos of the [prototype], because the design is not final.|�
 We milled a [prototype] from solid plastic, because the mold was not ready.|因為模具還沒好，我們用實心塑膠銑出一個原型。|lever;grease
 The 3D printed [prototype] looks right, but it is weaker than a molded part.|3D 列印的原型外觀沒問題，但強度比成型件差。|tension;fatigue
 Check the snap-fit on the [prototype] before we spend money on the mold.|花錢開模之前，先在原型上確認卡扣。|friction;grease
+The first [prototype] looked ugly, but it proved that the idea works.|第一台樣機很醜，但證明了構想可行。|abstract;hypothesis
+We filed the patent before anyone outside the company saw the [prototype].|在公司以外的人看到樣機之前，我們就提出專利申請了。|competitor;royalty
+Each [prototype] answers one question, such as "Is the arm strong enough?"|每台樣機回答一個問題，例如「手臂夠強嗎？」|royalty;competitor
 
 @layout|n.|配置；布置；版面|2|mfg,expo,auto
 The machine [layout] must leave space for maintenance.|機台配置必須保留維修空間。|inertia;fatigue

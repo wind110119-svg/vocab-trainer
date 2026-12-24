@@ -877,7 +877,7 @@ Deleting the first sketch will break every [feature] after it.|刪掉第一張�
 Inspect each [feature] on the drawing, including holes and slots.|檢驗圖面上的每個特徵，包括孔和長槽孔。|layer;grid
 Use a pattern to copy the [feature] around the flange.|用陣列把這個特徵沿著法蘭複製一圈。|layer;grid
 
-@feature#2|n.|特色；功能|1|expo
+@feature#2|n.|特色；功能|1|expo,rd
 The main [feature] of this press is its low noise.|這台壓床的主要特色是低噪音。|layer;grid
 The new software version has a useful [feature] for checking interference.|新版軟體有一個檢查干涉的實用功能。|layer;grid
 Safety [features] include a light curtain and two-hand control.|安全功能包括光柵和雙手操作。|layer;grid
@@ -887,6 +887,9 @@ Customers really like the automatic low-oil warning [feature] on our presses.|�
 Tell visitors about the three main [features], not every small detail.|跟參觀者介紹三個主要特色就好，不用講每個小細節。|accent;handshake
 The new [feature] that visitors liked most was the automatic mold change.|參觀者最喜歡的新功能是自動換模。|leaflet;accent
 A sign next to the machine lists its [features] in three languages.|機器旁邊的牌子用三種語言列出它的特色。|audience;gesture
+List every new [feature] of the design, and ask which ones can be patented.|列出設計的每項新特色，再問哪些可以申請專利。|defendant;setback
+Users asked for one more [feature]: a light that shows when the oil is low.|使用者要求再加一項功能：油量低時會亮的燈。|royalty;competitor
+The key [feature] of the invention is a spring that locks the door by itself.|這項發明的關鍵特色，是一根能自動鎖門的彈簧。|lawsuit;applicant
 
 @extrude|v.|擠出（CAD）；擠製|2|plastic
 [Extrude] the sketch 20 mm to create the plate.|把草圖擠出 20 mm，做出板子。|revolve;deburr
@@ -955,15 +958,18 @@ Check the [origin] of the steel before accepting the batch.|驗收這批鋼材�
 These bearings are of Japanese [origin], so the price is higher.|這些軸承是日本產的，所以價格比較高。|revision;quantity
 Nobody knows the [origin] of this old drawing.|沒人知道這張舊圖面是從哪裡來的。|quantity;markup
 
-@constraint|n.|拘束（CAD）；限制條件|2
+@constraint|n.|拘束（CAD）；限制條件|2|rd
 Add a [constraint] to keep the two lines parallel.|加一個拘束讓兩條線保持平行。|layer;grid
 The sketch is fully defined, so no more [constraints] are needed.|草圖已經完全定義，不需要再加拘束了。|layer;grid
 An assembly [constraint] holds the pin inside the hole.|組立拘束把銷固定在孔裡。|layer;grid
 Space is the main [constraint] in this design.|空間是這個設計最主要的限制條件。|layer;grid
 Too many [constraints] can make the sketch fail.|拘束太多會讓草圖出錯。|layer;grid
 Delete the mate [constraint] so the part can move freely.|刪掉配合拘束，讓零件能自由移動。|layer;grid
+Cost was our biggest [constraint], so we could not use titanium.|成本是我們最大的限制條件，所以不能用鈦。|advantage;patent
+Every design problem has [constraints], such as size, weight, and budget.|每個設計問題都有限制條件，例如尺寸、重量和預算。|inventor;royalty
+The existing patent is another [constraint]: we may not use a round pin.|現有的專利是另一個限制條件：我們不能使用圓銷。|breakthrough;benefit
 
-@parameter|n.|參數|2|auto
+@parameter|n.|參數|2|auto,rd
 Change the length [parameter] and the whole model updates.|改了長度參數，整個模型就會更新。|layer;grid
 Use [parameters] so one table can control all the sizes.|使用參數，讓一張表就能控制所有尺寸。|layer;grid
 The pressure [parameter] on the controller is set to 150 bar.|控制器上的壓力參數設定為 150 bar。|layer;grid
@@ -973,6 +979,9 @@ The cylinder size is driven by a [parameter] in the spreadsheet.|油壓缸尺寸
 Save all the servo [parameters] before you replace the drive.|更換驅動器之前，先儲存所有伺服參數。|bearing;gripper
 One wrong [parameter] made the axis run in the opposite direction.|一個錯誤的參數讓軸往反方向運轉。|warranty;bracket
 The process engineer changed only one [parameter] at a time, such as pressure, to see its effect.|製程工程師一次只改一個參數，例如壓力，以觀察它的影響。|chamber;wafer
+Change one [parameter] of the model at a time and run the simulation again.|一次只改模型的一個參數，然後重新跑模擬。|patent;inventor
+Wall thickness is the [parameter] that affects the noise most in our tests.|在我們的測試中，壁厚是影響噪音最大的參數。|setback;competitor
+The report lists every test [parameter], including speed, load, and oil temperature.|報告列出每個測試參數，包括轉速、負載和油溫。|royalty;lawsuit
 
 @attribute|n.|屬性；特質|2
 The part number is stored as a file [attribute].|料號存成檔案的屬性。|grid;origin
@@ -1310,7 +1319,7 @@ Check the BOM for [missing] items before ordering.|下單前先檢查 BOM 有沒
 Sheet 3 is [missing] from the drawing package.|這套圖面少了第 3 張。|horizontal;tangent
 The [missing] cover allowed dust to get into the gearbox.|少了蓋子，灰塵就跑進了齒輪箱。|horizontal;tangent
 
-@confidential|adj.|機密的|2|confuse,adj,expo
+@confidential|adj.|機密的|2|confuse,adj,expo,rd
 This drawing is [confidential] and may not be shared with third parties.|這張圖面屬於機密，不得提供給第三方。|interchangeable;metric
 The title block has a [confidential] notice from our company.|標題欄有一段本公司的機密聲明。|interchangeable;metric
 Mark the file "[confidential]" before you send it to the supplier.|寄給供應商之前，在檔案上標註「機密」。|interchangeable;tangent
@@ -1323,6 +1332,9 @@ We shared [confidential] drawings only after they signed an agreement.|他們簽
 Please don't take photos here; the parts on this line are [confidential].|這裡請勿拍照，這條產線上的零件是機密。|fluent;enthusiastic
 We cover [confidential] projects with a cloth before visitors enter the workshop.|訪客進廠前，我們會用布蓋住機密的專案。|fluent;vegetarian
 Don't discuss [confidential] matters at the booth, because competitors may be listening.|不要在攤位上討論機密事項，競爭對手可能在聽。|spacious;punctual
+The invention must stay [confidential] until the application is filed.|在提出申請之前，這項發明必須保密。|public;obsolete
+Mark the lab report "[confidential]", because it describes a product we have not launched.|在實驗報告上標示「機密」，因為它描述的是我們還沒推出的產品。|published;expired
+Our patent search results are [confidential], so share them only with the project team.|我們的專利檢索結果是機密，所以只能和專案團隊分享。|public;expired
 
 @specify|v.|註明；規定；指定|2|verb
 The drawing does not [specify] the surface treatment.|圖面沒有註明表面處理。|deburr;knurl
@@ -1332,13 +1344,16 @@ Unless the drawing [specifies] otherwise, use the general tolerance.|除非圖�
 [Specify] the material in the title block, not in a note.|材質要標在標題欄，不要寫在註記裡。|deburr;mirror
 The contract [specifies] a delivery time of eight weeks.|合約規定交期為八週。|deburr;mirror
 
-@modify|v.|修改；改造|1|verb
+@modify|v.|修改；改造|1|verb,rd
 We need to [modify] the bracket so it fits the new motor.|我們需要修改支架，才能配新的馬達。|zoom;export
 Do not [modify] a released drawing without an ECN.|沒有 ECN 不能修改已發行的圖面。|zoom;knurl
 The machine was [modified] to run at a higher pressure.|這台機器經過改造，可以在更高的壓力下運轉。|zoom;knurl
 Do you know who [modified] this file last?|你知道最後是誰修改了這個檔案嗎？|zoom;knurl
 The customer asked us to [modify] the guard for easier cleaning.|客戶要求我們修改護罩，方便清潔。|zoom;knurl
 If you [modify] the model, the drawing changes too.|如果你修改模型，圖面也會跟著改。|zoom;knurl
+We [modified] the prototype twice before it passed the noise test.|樣機修改了兩次，才通過噪音測試。|patent;publish
+If we [modify] the hook a little, it will no longer infringe their claim.|如果把掛鉤稍微修改一下，就不會再侵害他們的請求項。|imitate;publish
+The examiner asked us to [modify] claim 3, because one word was not clear.|審查委員要求我們修改請求項 3，因為有一個詞不清楚。|infringe;imitate
 
 @update|v./n.|更新；最新消息|1|verb,it
 Please [update] the BOM after the ECN is approved.|ECN 核准後，請更新 BOM。|zoom;knurl

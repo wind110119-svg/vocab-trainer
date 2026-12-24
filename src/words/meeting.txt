@@ -229,13 +229,16 @@ In a [one-on-one], people are usually more honest.|一對一的時候，人通�
 The manager had a [one-on-one] with each new engineer.|經理跟每位新進工程師都做了一對一面談。|KPI;venue
 Can we have a quick [one-on-one] after lunch?|午餐後我們可以快速單獨談一下嗎？|workload;consensus
 
-@brainstorm|v./n.|腦力激盪|2
+@brainstorm|v./n.|腦力激盪|2|rd
 Let's [brainstorm] some ideas for reducing the noise of the pump.|我們來腦力激盪一下，想想降低泵浦噪音的辦法。|adjourn;postpone
 We spent an hour [brainstorming] names for the new product.|我們花了一個小時腦力激盪新產品的名字。|adjourn;postpone
 In a [brainstorm], no idea is a bad idea.|腦力激盪的時候，沒有不好的點子。|milestone;deadline
 The team [brainstormed] ways to shorten the cycle time.|團隊腦力激盪想辦法縮短週期時間。|adjourn;postpone
 Write down everything during the [brainstorm]; we'll choose later.|腦力激盪時把所有東西都寫下來，之後再挑。|quorum;attendance
 Before designing the fixture, we should [brainstorm] a few different concepts.|設計治具之前，我們應該先腦力激盪出幾種不同的概念。|adjourn;postpone
+In the first week of the project, we [brainstorm] ideas and do not judge any of them.|專案的第一週，我們會腦力激盪想點子，而且不評論任何一個。|infringe;reject
+The [brainstorm] produced sixty ideas, and three of them became prototypes.|這次腦力激盪產生了六十個點子，其中三個做成了樣機。|lawsuit;injunction
+Invite people from sales to the [brainstorm]; they know what customers complain about.|邀請業務人員參加腦力激盪，他們知道客戶在抱怨什麼。|patent;abstract
 
 @workshop#1|n.|工作坊；研習會|2
 I attended a two-day [workshop] on GD&T last month.|我上個月參加了兩天的幾何公差工作坊。|attendee;KPI
@@ -261,13 +264,16 @@ Our morning [briefing] usually takes only ten minutes.|我們的早上簡報通�
 After the [briefing], the team went to the customer's site.|說明會之後，團隊前往客戶現場。|KPI;attendance
 Please read the [briefing] notes before the visit.|參訪前請先閱讀簡報說明資料。|quorum;consensus
 
-@design review|n.|設計審查|2
+@design review|n.|設計審查|2|rd
 The [design review] for the new press is scheduled for Thursday.|新壓床的設計審查排在星期四。|consensus;majority
 At the [design review], manufacturing pointed out an assembly problem.|在設計審查時，製造部指出了一個組裝上的問題。|agenda;majority
 We cannot release the drawings until the [design review] is complete.|設計審查完成之前，我們不能發行圖面。|majority;objection
 Please bring the 3D model and the calculation sheet to the [design review].|設計審查時請帶 3D 模型和計算表。|quorum;consensus
 Three changes were requested during the [design review].|設計審查中被要求做三項修改。|outcome;quorum
 A good [design review] finds problems before parts are made.|好的設計審查能在零件製作前發現問題。|agenda;consensus
+At the [design review], the team shows the concept and answers hard questions from other engineers.|在設計審查會上，團隊會展示構想，並回答其他工程師提出的尖銳問題。|patent search;trade secret
+The simulation results must be ready before the [design review] on Friday.|模擬結果必須在週五的設計審查之前準備好。|sample size;prior art
+A patent expert joins every [design review] to warn us about infringement.|每次設計審查都有一位專利專家參加，提醒我們侵權的風險。|serial number;use case
 
 @progress report|n.|進度報告|2
 Please send me a weekly [progress report] on the project.|請每週寄一份專案的進度報告給我。|attendee;attendance
@@ -760,7 +766,7 @@ One word [sums up] our holiday: perfect!|一個詞就能總結我們的假期：
 Can you [sum up] the story of the movie for me in two minutes?|你可以用兩分鐘跟我概括電影的劇情嗎？|look after;turn off
 He [summed up] his feelings in a short letter to her.|他用一封短信向她概括了自己的心情。|sign for;eat out
 
-@come up with|v.|想出；提出|2|phv
+@come up with|v.|想出；提出|2|phv,rd
 We need to [come up with] a better solution by Friday.|我們星期五前要想出更好的解決方案。|call off;run over
 This is brilliant. Who [came up with] this idea?|這太厲害了，這個點子是誰想出來的？|run over;log in
 The team [came up with] three different designs.|團隊想出了三種不同的設計。|run over;move on
@@ -770,6 +776,9 @@ The supplier [came up with] a new packing method that saves space.|供應商想�
 The kids [came up with] a funny name for the new puppy.|孩子們幫新來的小狗想了一個有趣的名字。|look up to;run out of
 I can't [come up with] a gift for my dad. He has everything.|我想不出要送爸爸什麼，他什麼都有了。|put up with;come down with
 She [came up with] a great excuse for being late to dinner.|她為晚餐遲到想出一個很棒的藉口。|run into;look after
+Our team [came up with] a way to lock the cover without any screws.|我們團隊想出一種不用螺絲就能鎖住外蓋的方法。|run out of;look after
+How did you [come up with] such a clever mechanism?|你是怎麼想出這麼巧妙的機構的？|belong to;run out of
+We must [come up with] a new design that does not infringe their patent.|我們必須想出一個不侵害他們專利的新設計。|look after;give up
 
 @suggestion|n.|建議|1
 Do you have any [suggestions] for improving the design?|你對改善設計有什麼建議嗎？|calendar;bottleneck
@@ -790,15 +799,18 @@ Do you have any [recommendations] for a cheap place to eat near here?|這附近�
 On my friend's [recommendation], I tried the oyster noodles, and I loved them.|在朋友的推薦下，我吃了蚵仔麵線，超愛的。|appetite;calendar
 The chef's [recommendations] are marked with a star on the menu.|主廚推薦的菜在菜單上有星號標示。|calendar;complaint
 
-@idea|n.|想法；點子|1
+@idea|n.|想法；點子|1|rd
 That's a great [idea]; let's try it on one machine first.|這是個好點子，我們先在一台機器上試試看。|projector;calendar
 Does anyone have an [idea] how to stop the vibration?|有人知道怎麼消除振動嗎？|calendar;whiteboard
 I have no [idea] why the machine stopped.|我完全不知道機器為什麼停了。|whiteboard;majority
 Write down every [idea], even the crazy ones.|把每個點子都寫下來，就算很瘋狂也一樣。|workload;calendar
 The [idea] for this fixture came from an operator.|這個治具的點子來自一位操作員。|projector;attendance
 It's not a good [idea] to change the design so close to delivery.|離交貨這麼近才改設計不是好主意。|calendar;projector
+An [idea] by itself cannot be patented; you must show how it works.|構想本身不能取得專利，你必須說明它如何運作。|equipment;examiner
+She drew her [idea] on a napkin, and two years later it was a real product.|她把點子畫在餐巾紙上，兩年後它就成了真正的產品。|salary;lawsuit
+Many good [ideas] come from customers who use the machine every day.|很多好點子來自每天使用機器的客戶。|infringement;examiner
 
-@propose|v.|提議；提出|2|confuse
+@propose|v.|提議；提出|2|confuse,rd
 I [propose] that we meet every Monday instead of every day.|我提議我們改成每週一開會，而不是每天開。|attend;adjourn
 The engineers [proposed] a new layout for the assembly line.|工程師們提出了組裝線的新配置。|adjourn;digress
 What do you [propose] we do about the delay?|你提議我們怎麼處理延遲的問題？|digress;convene
@@ -810,6 +822,9 @@ We [proposed] three options, but the customer liked none of them.|我們提出�
 I [propose] that we test one sample first.|我提議先測試一個樣品。|purpose;suppose
 The engineer [proposed] a cheaper design to the customer.|工程師向客戶提出一個較便宜的設計。|purpose;suppose
 He [proposed] to his girlfriend on a beach in Bali.|他在峇里島的海灘向女友求婚。|purpose;suppose
+In her paper, she [proposes] a new theory to explain why the metal cracks.|她在論文中提出一個新理論，解釋這種金屬為什麼會裂。|infringe;invalidate
+The R&D team [proposed] three concepts, and management chose the second one.|研發團隊提出三個構想，管理階層選了第二個。|sue;expire
+The paper [proposes] a simple equation that links speed and wear.|這篇論文提出一個簡單的方程式，把速度和磨耗連結起來。|infringe;litigate
 
 @option|n.|選項；方案|1
 We have three [options]: repair, replace, or wait.|我們有三個選擇：修、換，或是等。|milestone;facilitator
@@ -819,21 +834,27 @@ Let's look at the [options] before we decide.|我們決定之前先看看有哪�
 Repairing the old machine is the safest [option], but it takes the longest.|修理舊機器是最保險的方案，但花的時間最長。|attendee;facilitator
 We had no [option] but to stop the line.|我們別無選擇，只能停線。|opinion;majority
 
-@solution#1|n.|解決方法；解決方案|1
+@solution#1|n.|解決方法；解決方案|1|rd
 We need a quick [solution] before the customer visits.|客戶來訪前我們需要快速的解決方法。|attendance;facilitator
 Adding a support bracket is a simple [solution].|加一個支撐架是簡單的解決方法。|facilitator;presenter
 There is no easy [solution] to this noise problem.|這個噪音問題沒有簡單的解決辦法。|presenter;purpose
 We offer our customers complete [solutions], not just machines.|我們提供客戶完整的解決方案，而不只是機器。|quorum;opinion
 The [solution] was to change the seal material.|解決方法是更換油封材質。|objection;facilitator
 Have you found a [solution] for the delivery problem yet?|交貨問題你找到解決方法了嗎？|facilitator;presenter
+The patent describes a problem with older locks and then offers a new [solution].|這項專利先描述舊鎖的問題，再提出新的解決方法。|infringement;setback
+Our first [solution] worked in the simulation but was too expensive to build.|我們的第一個解決方案在模擬中可行，但做起來太貴。|competitor;lawsuit
+Keep looking: the first [solution] you find is rarely the best one.|繼續找：你最先找到的解決方法很少是最好的。|obstacle;examiner
 
-@approach|n.|方法；做法|2
+@approach|n.|方法；做法|2|rd
 We need a different [approach] to this problem.|這個問題我們需要不同的做法。|majority;presenter
 Her [approach] is to test small samples first.|她的做法是先測小樣品。|workload;attendance
 This [approach] saved us two weeks of work.|這個方法幫我們省了兩週的工作。|quorum;workload
 This problem is complicated, so let's try a step-by-step [approach].|這個問題很複雜，我們用循序漸進的方式來做吧。|facilitator;deadline
 The two teams used very different [approaches] to solve the same problem.|兩個團隊用了非常不同的方法來解決同一個問題。|attendee;milestone
 I like his [approach], but it's too expensive for now.|我喜歡他的做法，但目前太貴了。|attendance;whiteboard
+The usual [approach] is to make the wall thicker, but we made the shape smarter instead.|一般的做法是把壁加厚，但我們改用更聰明的形狀。|patent;inventor
+We tried a new [approach] to cooling: blowing air through the shaft itself.|我們嘗試一種新的冷卻做法：讓空氣從軸本身吹過。|setback;royalty
+If this [approach] fails, we will go back and test the other two concepts.|如果這個做法失敗，我們會回頭測試另外兩個構想。|abstract;examiner
 
 @strategy|n.|策略|2
 Our [strategy] is to focus on the Southeast Asian market.|我們的策略是專注在東南亞市場。|workload;presenter
@@ -931,13 +952,16 @@ Once the drawings are [finalized], we'll send them to the supplier.|圖面一定
 The customer wants to [finalize] the order before the price goes up.|客戶想在漲價前把訂單確定。|reply;digress
 I'll send you the [finalized] schedule this afternoon.|我今天下午會寄最終版時程給你。|digress;adjourn
 
-@conclusion|n.|結論|2
+@conclusion|n.|結論|2|rd
 After looking at the numbers, what's your [conclusion] from the test data?|看過這些數字後，你從測試數據得到什麼結論？|attendee;projector
 We came to the [conclusion] that the bearing was too small.|我們得出的結論是軸承太小了。|projector;whiteboard
 In [conclusion], the new design is stronger and cheaper.|總之，新設計更堅固也更便宜。|whiteboard;presenter
 Don't jump to [conclusions]; we need more tests.|別急著下結論，我們需要更多測試。|presenter;milestone
 We talked for two hours, but the meeting ended without a clear [conclusion].|我們談了兩個小時，但會議結束時沒有明確的結論。|attendance;workload
 The [conclusion] of the report is on the last page.|報告的結論在最後一頁。|projector;whiteboard
+One test is not enough to draw a [conclusion]; repeat it at least three times.|只做一次測試不足以下結論，至少要重複三次。|patent;prototype
+Our data leads to only one [conclusion]: the coating is too thin.|我們的數據只導向一個結論：塗層太薄。|experiment;sample
+The two labs used the same samples but reached opposite [conclusions].|兩個實驗室用相同的樣品，卻得出相反的結論。|equipment;royalty
 
 @outcome|n.|結果；成果|2
 We are waiting for the [outcome] of the customer's test.|我們在等客戶測試的結果。|attendance;workload
@@ -947,13 +971,16 @@ The [outcome] of the negotiation was better than we expected.|談判的結果比
 I'm happy with the [outcome], even though it took a long time.|雖然花了很久，但我對結果很滿意。|majority;calendar
 The [outcome] depends on how fast the parts arrive.|結果取決於零件多快到貨。|whiteboard;attendance
 
-@result|n.|結果|1
+@result|n.|結果|1|rd
 The test [results] will be ready on Monday.|測試結果星期一會出來。|consensus;objection
 As a [result] of the delay, we lost the order.|因為延遲，我們失去了這張訂單。|consensus;presenter
 The [results] show that the new seal lasts twice as long.|結果顯示新油封的壽命是兩倍。|calendar;presenter
 We got good [results] after changing the welding method.|改了焊接方法之後，我們得到很好的結果。|venue;workload
 Please send me the [results] as soon as possible.|請盡快把結果寄給我。|manpower;attendee
 The sales [results] for this quarter were disappointing.|這一季的業績結果令人失望。|attendee;whiteboard
+The [results] of the second test were the same, so we trust the numbers.|第二次測試的結果相同，所以我們相信這些數字。|patent;inventor
+Never change your data to get the [result] you want.|絕對不要為了得到你想要的結果而更改數據。|equipment;competitor
+We published the [results] of the study, including the tests that failed.|我們發表了研究結果，包括失敗的測試。|budget;applicant
 
 @solve|v.|解決|1|verb
 We need to [solve] this problem before the customer arrives.|我們得在客戶到之前解決這個問題。|apologize;adjourn
@@ -1018,13 +1045,16 @@ Changing the seal is not a difficult [task].|換油封不是困難的工作。|p
 Good idea; I'll add it to my [task] list for next week.|好主意，我會把它加進我下週的待辦清單。|attendance;majority
 Each [task] in the project plan has a start and end date.|專案計畫中的每個任務都有開始和結束日期。|attendee;whiteboard
 
-@milestone|n.|里程碑；重要階段|3
+@milestone|n.|里程碑；重要階段|3|rd
 The first [milestone] is the design review in March.|第一個里程碑是三月的設計審查。|attendance;opinion
 We reached an important [milestone]: the first machine was shipped.|我們達到了一個重要的里程碑：第一台機器出貨了。|projector;whiteboard
 According to the contract, payment is made at each project [milestone].|依照合約，每到一個專案里程碑就付一次款。|whiteboard;presenter
 We missed the second [milestone] by two weeks.|我們第二個里程碑晚了兩週。|attendance;consensus
 The project plan has five main [milestones] over eighteen months.|專案計畫在十八個月內有五個主要里程碑。|attendee;majority
 At every monthly meeting, let's check our progress against the [milestones].|每次月會，我們都對照里程碑檢查進度。|projector;whiteboard
+The next [milestone] in the project is a working prototype by the end of June.|專案的下一個里程碑，是在六月底前做出可運作的樣機。|setback;hypothesis
+Getting our first patent was an important [milestone] for the young company.|取得第一項專利，對這家年輕的公司是重要的里程碑。|mistake;criterion
+If we miss this [milestone], the investors will not pay the next part of the money.|如果錯過這個里程碑，投資人就不會支付下一筆資金。|theory;abstract
 
 @timeline|n.|時程；時間表|2
 What's the [timeline] for launching the new product in Europe?|新產品在歐洲上市的時程是怎樣？|attendee;attendance
@@ -1071,13 +1101,16 @@ The baby arrived right [on schedule], on the day the doctor had said.|寶寶準�
 Even in heavy snow, the trains there run [on schedule].|即使下大雪，那裡的火車還是照時刻表行駛。|on foot;out of stock
 The new subway opened [on schedule], and the mayor took the first ride.|新捷運如期通車，市長搭了第一班車。|on sale;by heart
 
-@deliverable|n.|交付項目；應交成果|3
+@deliverable|n.|交付項目；應交成果|3|rd
 The main [deliverables] are the drawings and the test report.|主要的交付項目是圖面和測試報告。|attendee;time limit
 Each phase has clear [deliverables] and due dates.|每個階段都有明確的交付項目和期限。|projector;presenter
 The customer wants the manual as a [deliverable], too.|客戶要求操作手冊也列為交付項目。|majority;attendee
 In the first phase, we delivered all the [deliverables] on time.|在第一階段，我們準時交出了所有交付項目。|attendee;whiteboard
 Please list the [deliverables] in the project plan.|請在專案計畫中列出交付項目。|attendance;majority
 The final [deliverable] of this project is a working prototype.|這個專案最終的交付項目是一台可以運作的原型機。|consensus;attendee
+The first [deliverable] is a report that compares three possible concepts.|第一個交付項目是一份比較三種可行構想的報告。|setback;competitor
+Besides the drawings, the contract lists a tested prototype as a [deliverable].|除了圖面之外，合約還把一台通過測試的樣機列為交付項目。|hypothesis;lawsuit
+All [deliverables] of the research project belong to the company that paid for it.|這個研究專案的所有交付成果，都屬於出資的公司。|defendant;competitor
 
 @implement|v.|實施；執行|2|verb,it
 We will [implement] the new process next month.|我們下個月會實施新流程。|respond;adjourn
@@ -1099,13 +1132,16 @@ The doctors [carried out] the operation in less than an hour.|醫生不到一個
 Students [carried out] a study of birds in the park.|學生們在公園裡做了一項鳥類研究。|put on;run out of
 He [carried out] his promise to run a marathon at sixty.|他實現了六十歲要跑馬拉松的承諾。|sign for;turn off
 
-@submit|v.|提交；繳交|2|verb
+@submit|v.|提交；繳交|2|verb,rd
 Please [submit] your monthly report to me by Friday.|請在星期五前把月報交給我。|apologize;adjourn
 We [submitted] the drawings to the customer for approval.|我們把圖面提交給客戶核准。|adjourn;digress
 All expense claims must be [submitted] within one month.|所有費用申請必須在一個月內提出。|digress;invite
 The supplier [submitted] a quote for the new mold.|供應商提交了新模具的報價。|respond;apologize
 I forgot to [submit] the form, so my leave was not approved.|我忘了交表單，所以我的假沒有被核准。|hesitate;adjourn
 Have you [submitted] the application for the training course yet?|訓練課程的申請書你交了嗎？|adjourn;digress
+She [submitted] her paper to a journal and waited four months for an answer.|她把論文投到期刊，等了四個月才有回音。|patent;infringe
+Please [submit] your invention form to the legal team before you talk about it outside.|在對外談論之前，請先把發明提案表交給法務團隊。|hide;reject
+We [submitted] our answer to the patent office one day before the deadline.|我們在期限前一天向專利局提交了答覆。|invent;borrow
 
 @prioritize|v.|排定優先順序；優先處理|3|verb
 We have too many projects, so we need to [prioritize].|我們專案太多，所以需要排優先順序。|invite;punctual
@@ -1123,13 +1159,16 @@ It's hard to [focus] with so much noise in the office.|辦公室這麼吵很難�
 This year our [focus] is on reducing costs.|今年我們的重點是降低成本。|attendance;venue
 We only have an hour, so please stay [focused] on the agenda.|我們只有一個小時，所以請專注在議程上。|attend;adjourn
 
-@objective|n.|目標；目的|2
+@objective|n.|目標；目的|2|rd
 The [objective] of this project is to reduce noise by 10 dB.|這個專案的目標是把噪音降低 10 分貝。|attendance;presenter
 Our main [objective] this year is to enter the European market.|我們今年的主要目標是進入歐洲市場。|handout;presenter
 Please state the [objectives] at the start of the presentation.|請在簡報一開始說明目標。|attendance;bottleneck
 We achieved all our [objectives] for the first quarter.|我們達成了第一季所有的目標。|bottleneck;whiteboard
 The [objective] of the meeting is to agree on a schedule.|這次會議的目的是談定時程。|attendee;presenter
 Each team should set clear [objectives] for next year.|每個團隊都應該訂出明年明確的目標。|minutes;presenter
+The [objective] of this experiment is to find the speed at which the noise starts.|這個實驗的目的，是找出噪音開始出現的轉速。|patent;prototype
+Without a clear [objective], a research project can run for years and prove nothing.|沒有明確的目標，研究專案可能進行多年卻什麼也證明不了。|infringement;competitor
+The main [objective] of the new design is to cut the weight by 20 percent.|新設計的主要目標，是把重量減少 20%。|inventor;obstacle
 
 @goal|n.|目標|1
 Our [goal] is to ship the first machine in June.|我們的目標是六月出第一台機器。|attendee;whiteboard
@@ -1147,21 +1186,27 @@ We missed our cost [target] because steel prices went up.|因為鋼價上漲，�
 The [target] price for the new model is under one million.|新機型的目標售價是一百萬以下。|opinion;presenter
 Each line has a daily output [target] that is shown on the board.|每條產線都有每日產量目標，顯示在看板上。|presenter;objection
 
-@scope|n.|範圍|3
+@scope|n.|範圍|3|rd
 Installation is not within the [scope] of this contract.|安裝不在這份合約的範圍內。|attendance;opinion
 The customer keeps adding work, so the [scope] keeps growing.|客戶一直加工作，範圍就一直擴大。|projector;presenter
 Let's define the [scope] of the project clearly.|我們把專案的範圍定義清楚。|presenter;whiteboard
 That question is outside the [scope] of today's meeting.|那個問題不在今天會議的範圍內。|whiteboard;attendee
 We reduced the [scope] to meet the deadline.|為了趕上期限，我們縮小了範圍。|attendee;consensus
 The [scope] of the audit includes all suppliers in Taiwan.|這次稽核的範圍包括台灣所有的供應商。|projector;presenter
+Before the kickoff, agree on the [scope] of the project: what we will do and what we won't.|啟動之前，先議定專案的範圍：哪些要做、哪些不做。|weight;inventor
+A cooling system is outside the [scope] of this study, so we did not test it.|冷卻系統不在這項研究的範圍內，所以我們沒有測試。|abstract;speed
+The word "metal" makes the [scope] of the claim wider than the word "steel".|「金屬」這個詞讓請求項的範圍比「鋼」更廣。|price;royalty
 
-@feasibility|n.|可行性|3
+@feasibility|n.|可行性|3|rd
 We need a [feasibility] study before we build the new line.|蓋新產線之前，我們需要做可行性研究。|consensus;projector
 The engineers are checking the [feasibility] of using aluminum.|工程師正在評估用鋁的可行性。|projector;presenter
 Technical [feasibility] is not the problem; cost is.|技術可行性不是問題，成本才是。|presenter;whiteboard
 The report confirmed the [feasibility] of the project.|報告確認了這個專案的可行性。|whiteboard;attendee
 We doubt the [feasibility] of finishing in two months.|我們懷疑兩個月內完成的可行性。|attendance;consensus
 Please include a [feasibility] check in your proposal.|請在你的提案中加入可行性評估。|projector;presenter
+A quick prototype proved the [feasibility] of the idea before we asked for more money.|一個快速樣機就證明了構想的可行性，之後我們才申請更多經費。|infringement;ownership
+The team spent two months studying the [feasibility] of an all-electric press.|團隊花了兩個月研究全電動壓床的可行性。|copyright;royalty
+We are not sure about the [feasibility] of this concept, because nobody has made such a thin wall.|我們不確定這個構想是否可行，因為從來沒有人做過這麼薄的壁。|ownership;publicity
 
 @resources|n.|資源（人力、資金等）|2
 We don't have enough [resources] to start another project.|我們沒有足夠的資源再開一個專案。|opinion;handout
@@ -1297,13 +1342,16 @@ He finds it hard to [delegate] because he wants everything perfect.|他很難把
 Can you [delegate] some of your tasks to the new staff?|你可以把一些工作交給新同事嗎？|object;apologize
 The manager [delegated] the decision to the team leaders.|經理把決定權交給各組長。|respond;object
 
-@cross-functional|adj.|跨部門的；跨職能的|3
+@cross-functional|adj.|跨部門的；跨職能的|3|rd
 We formed a [cross-functional] team to solve the quality problem.|我們成立了跨部門小組來解決品質問題。|punctual;off topic
 A [cross-functional] meeting includes design, production, and sales.|跨部門會議包含設計、生產和業務。|unanimous;off topic
 This project needs [cross-functional] cooperation between design and production.|這個專案需要設計與生產之間的跨部門合作。|punctual;absent
 The [cross-functional] review found problems that engineering missed.|跨部門審查發現了工程部漏掉的問題。|unanimous;absent
 She leads a [cross-functional] group of eight people.|她帶領一個八人的跨部門小組。|punctual;off topic
 [Cross-functional] teams often make better decisions than a single department.|跨部門團隊往往比單一部門做出更好的決定。|absent;off topic
+Our [cross-functional] development team includes engineers, buyers, and a service technician.|我們的跨部門開發團隊包括工程師、採購和一位服務技術員。|proportional;automatic
+A [cross-functional] review of the concept brings in opinions from every department.|對構想做跨部門審查，可以帶進每個部門的意見。|chemical;magnetic
+R&D alone cannot launch a product; it takes a [cross-functional] effort from the whole company.|光靠研發無法推出產品，需要全公司跨部門的努力。|theoretical;illegal
 
 @report|n./v.|報告|1|verb
 Please send me the test [report] by Friday.|請在星期五前把測試報告寄給我。|venue;milestone
@@ -1324,7 +1372,7 @@ Enter the [data] carefully, because one wrong number changes the result.|請仔�
 The phone lost all its [data] when it fell into the water.|手機掉進水裡，所有資料都沒了。|attendee;shortcut
 Personal [data] must be stored safely and deleted after two years.|個人資料必須安全保存，並在兩年後刪除。|keyboard;consensus
 
-@figure|n.|數字；數據|2
+@figure#1|n.|數字；數據|2
 The sales [figures] for March were better than expected.|三月的銷售數字比預期好。|calendar;agenda
 Can you check these [figures] again? They look too high.|你可以再核對一下這些數字嗎？看起來太高了。|milestone;venue
 The final [figure] was about two million dollars.|最後的數字大約是兩百萬美元。|handout;agenda
@@ -1342,23 +1390,29 @@ Please add a title and units to each [chart] in the report.|請在報告中的�
 Select the two columns in Excel and insert a line [chart].|在 Excel 選取這兩欄，插入折線圖。|keyboard;password
 The [chart] updates by itself when you change the numbers in the table.|你更改表格裡的數字時，圖表會自動更新。|password;keyboard
 
-@analysis|n.|分析|2|qc
+@analysis|n.|分析|2|qc,rd
 Our [analysis] shows that most failures happen in winter.|我們的分析顯示，大部分故障發生在冬天。|agenda;venue
 We sent the broken part to the lab for [analysis].|我們把斷掉的零件送到實驗室分析。|attendance;agenda
 The cost [analysis] will be ready next week.|成本分析下週會好。|venue;consensus
 Your [analysis] is good, but you need more samples.|你的分析不錯，但需要更多樣品。|venue;whiteboard
 After careful [analysis], we decided to change the material.|仔細分析之後，我們決定更換材料。|attendance;venue
 Please include a short [analysis] of the test results in the report.|請在報告中加入對測試結果的簡短分析。|bottleneck;calendar
+A stress [analysis] shows that the corner will crack first.|應力分析顯示，角落會最先裂開。|patent;copyright
+The patent lawyer's [analysis] says that our product does not infringe claim 1.|專利律師的分析指出，我們的產品沒有侵害請求項 1。|prototype;competitor
+Our [analysis] of the test data took longer than the test itself.|我們分析測試數據花的時間，比測試本身還久。|royalty;invention
 
-@analyze|v.|分析|2|qc
+@analyze|v.|分析|2|qc,rd
 We need to [analyze] the data before we make a decision.|做決定之前，我們需要分析數據。|hesitate;object
 The lab [analyzed] the oil and found water in it.|實驗室分析了油品，發現裡面有水。|reply;participate
 Please [analyze] why the cost went up this quarter.|請分析這一季成本為什麼上升。|participate;attend
 We [analyzed] the failed parts and found small cracks.|我們分析了失效的零件，發現有細小裂紋。|participate;object
 The software can [analyze] vibration in real time.|這套軟體可以即時分析振動。|attend;apologize
 It took two days to [analyze] all the test results.|分析所有測試結果花了兩天。|participate;apologize
+Before we file, a lawyer will [analyze] all the older patents in this field.|提出申請之前，律師會分析這個領域所有較早的專利。|infringe;invent
+We [analyzed] the vibration data and found a peak at 85 Hz.|我們分析振動數據，在 85 Hz 發現一個峰值。|patent;abandon
+The software [analyzes] thousands of test results and finds patterns that people miss.|這套軟體分析數千筆測試結果，找出人們忽略的規律。|manufacture;infringe
 
-@compare|v.|比較|1|verb,shop
+@compare|v.|比較|1|verb,shop,rd
 Let's [compare] the two designs before we decide.|我們決定前先比較這兩個設計。|apologize;respond
 Before ordering, we [compared] prices from three suppliers.|下單前，我們比較了三家供應商的價格。|attend;participate
 [Compared] to last year, sales are up 15%.|跟去年相比，業績成長了 15%。|object;attend
@@ -1368,6 +1422,9 @@ It's hard to [compare] them because the test conditions were different.|很難�
 [Compare] the price per 100 grams, not just the price on the front of the box.|要比較每 100 克的價格，不要只看盒子正面的價格。|postpone;attend
 I [compared] the two bags side by side and chose the lighter one.|我把兩個包包放在一起比較，選了比較輕的那個。|summarize;invite
 This app [compares] prices at five supermarkets and shows the lowest one.|這個 app 會比較五家超市的價格，並顯示最低價。|adjourn;propose
+[Compare] the simulation with the real test before you trust the model.|信任模型之前，先拿模擬和實際測試做比較。|infringe;invent
+The lawyer [compared] our product with every word of the patent claim.|律師拿我們的產品和專利請求項逐字比對。|manufacture;confuse
+To see the effect of the coating, [compare] coated samples with uncoated ones.|要看塗層的效果，就拿有塗層的樣品和沒塗層的做比較。|publish;abandon
 
 @increase|v./n.|增加；增長|1|verb
 We need to [increase] output by 20% next year.|我們明年需要把產量提高 20%。|achieve;assess

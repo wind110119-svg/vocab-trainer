@@ -133,7 +133,7 @@ The [deadline] for submitting quotes is June 15.|報價截止日是 6 月 15 日
 If the supplier misses the [deadline] again, we will find another one.|如果供應商又錯過期限，我們就換一家。|budget;discount
 We set a [deadline] of two weeks for the redesign.|我們給重新設計訂了兩週的期限。|budget;discount
 
-@budget|n.|預算|1
+@budget|n.|預算|1|rd
 This machine is over our [budget], so we need a cheaper model.|這台機器超出我們的預算，所以我們需要便宜一點的機型。|deadline;deposit
 We have a [budget] of $50,000 for new equipment.|我們有 5 萬美元的新設備預算。|deadline;catalog
 The project went $5,000 over [budget] because of extra machining.|因為多了加工，專案超支 5,000 美元。|deadline;discount
@@ -142,6 +142,9 @@ Please prepare a [budget] for the new production line.|請為新產線準備一�
 Our [budget] is tight this year, so we can't buy the new machine.|今年預算很緊，所以我們不能買新機器。|deadline;discount
 Who approved this [budget]? It is much too high.|這筆預算是誰核准的？太高了。|deadline;catalog
 We are still within [budget], with $2,000 left.|我們還在預算內，還剩 2,000 美元。|deadline;stock
+The R&D [budget] pays for prototypes, tests, and patent fees.|研發預算用來支付樣機、測試和專利費用。|hypothesis;infringement
+Half of the project [budget] was spent before the first experiment was finished.|第一個實驗還沒做完，專案預算就花掉一半了。|theory;patent
+Testing took longer than planned, so we asked for a bigger [budget].|測試花的時間比計畫久，所以我們要求增加預算。|abstract;hypothesis
 
 @estimate|n./v.|估計；估價|2|service
 Can you give me a rough [estimate] of the cost?|可以給我一個大概的成本估計嗎？|deposit;receipt
@@ -162,13 +165,16 @@ Has the sample been [approved], or is the customer still testing it?|樣品核�
 Please [approve] this purchase order so we can send it.|請核准這張採購單，我們才能送出。|estimate;deliver
 Engineering must [approve] any change to the material.|材料有任何變更都必須經工程部核准。|estimate;deliver
 
-@valid|adj.|有效的|2|adj
+@valid|adj.|有效的|2|adj,rd
 This price is [valid] until the end of the month.|這個價格在月底前有效。|urgent;competitive
 Your password is no longer [valid], so please set a new one.|你的密碼已經失效了，請設定新的密碼。|urgent;competitive
 The quote is [valid] for 30 days from the date on the first page.|報價自首頁日期起 30 天內有效。|urgent;bulk
 Is this ISO certificate still [valid], or has it expired?|這張 ISO 證書還有效嗎？還是已經過期了？|urgent;competitive
 The warranty is not [valid] if you open the pump.|如果打開泵浦，保固就失效。|urgent;competitive
 Prices in this catalog are [valid] only for orders placed this year.|這本型錄的價格只適用於今年下的訂單。|urgent;competitive
+The patent is still [valid] for six more years, so we must wait or pay.|這項專利還有六年有效期，所以我們得等待或付費。|expired;obsolete
+A test is [valid] only if the sensors were checked before it started.|只有在開始前檢查過感測器，測試才有效。|harmful;proprietary
+The court decided that claim 1 is [valid], so the defendant has to pay.|法院判定請求項 1 有效，所以被告必須賠償。|invalid;fictional
 
 @sample|n.|樣品|1|expo,mat
 Can you send us a free [sample] before we order?|下單前可以寄免費樣品給我們嗎？|invoice;deposit
@@ -566,13 +572,16 @@ The customer's [cancellation] left us with 30 unfinished machines.|客戶取消�
 Please send written [cancellation] at least 30 days before the contract ends.|請在合約到期前至少 30 天以書面通知取消。|subtotal;catalog
 Due to [cancellations], we now have extra stock of this motor.|因為有訂單被取消，這款馬達現在多出一些庫存。|concession;signature
 
-@amend|v.|修改（文件、合約、訂單）|3
+@amend|v.|修改（文件、合約、訂單）|3|rd
 Please [amend] the purchase order to show the new delivery date.|請修改採購單，改成新的交期。|acknowledge;authorize
 The contract was [amended] to include a price adjustment clause.|合約修改後納入了價格調整條款。|acknowledge;expedite
 We need to [amend] the quantity from 100 to 120.|我們需要把數量從 100 改成 120。|acknowledge;expedite
 Can the order still be [amended], or is it already in production?|訂單還可以改嗎？還是已經在生產了？|acknowledge;bargain
 Please send an [amended] invoice with the correct tax ID number.|請寄一張統一編號更正後的請款單。|expedite;bargain
 Any request to [amend] the specifications must be made in writing.|任何修改規格的要求都必須以書面提出。|expedite;bargain
+We [amended] claim 1 by adding the word "flexible" to avoid the prior art.|我們在請求項 1 加上「可撓的」一詞來修正，以避開先前技術。|infringe;publish
+You may [amend] the application, but you may not add new technical content.|你可以修改申請案，但不能加入新的技術內容。|imitate;invent
+After the examiner's letter, the drawings were [amended] to show the missing part.|收到審查委員的信後，我們修改了圖式，補上漏掉的零件。|infringe;abandon
 
 @blanket order|n.|長期總括訂單（分批交貨）|3
 We placed a [blanket order] for 10,000 screws, delivered 1,000 a month.|我們下了一萬支螺絲的總括訂單，每月交 1,000 支。|trial order;rush order
@@ -737,13 +746,16 @@ She is responsible for the [sourcing] of electronic parts.|她負責電子零件
 Local [sourcing] shortens lead times and reduces shipping costs.|在地採購可以縮短交期並降低運費。|surcharge;concession
 We need better [sourcing] for castings; our only supplier is too slow.|鑄件需要找更好的貨源，我們唯一的供應商太慢了。|rebate;concession
 
-@evaluate|v.|評估；評鑑|2|verb
+@evaluate|v.|評估；評鑑|2|verb,rd
 We [evaluate] each supplier on quality, price and delivery.|我們從品質、價格和交期來評鑑每家供應商。|acknowledge;expedite
 The engineers are [evaluating] two different pumps for the new press.|工程師正在為新壓床評估兩款不同的泵浦。|acknowledge;expedite
 Please send a sample so we can [evaluate] it.|請寄樣品來，我們才能評估。|acknowledge;expedite
 All our suppliers are [evaluated] once a year by the quality team.|品保團隊每年評鑑我們所有的供應商一次。|expedite;outsource
 We need more time to [evaluate] your offer.|我們需要更多時間評估您的報價。|expedite;outsource
 It is hard to [evaluate] a new supplier without visiting its factory.|沒去過工廠，很難評估一家新供應商。|expedite;outsource
+The team [evaluated] four concepts by cost, weight, and risk.|團隊依成本、重量和風險評估四個構想。|infringe;sue
+We need two weeks to [evaluate] the test results before the design review.|設計審查之前，我們需要兩週來評估測試結果。|infringe;invent
+An expert will [evaluate] how much our patents are worth.|專家會評估我們的專利值多少錢。|invent;extrapolate
 
 @approved vendor list|n.|合格供應商名單（AVL）|3
 This supplier is not on our [approved vendor list].|這家供應商不在我們的合格供應商名單上。|price list;order confirmation
@@ -753,13 +765,16 @@ The [approved vendor list] is updated after every annual audit.|合格供應商�
 Two suppliers were removed from the [approved vendor list] because of late deliveries.|有兩家供應商因交貨延誤被移出合格名單。|price list;order confirmation
 Please check the [approved vendor list] before you send an RFQ.|發詢價單前請先查合格供應商名單。|order confirmation;subtotal
 
-@alternative|n./adj.|替代方案；替代的|2|adj
+@alternative|n./adj.|替代方案；替代的|2|adj,rd
 If this valve is not available, please suggest an [alternative].|如果這個閥沒貨，請建議替代品。|concession;rebate
 We need an [alternative] supplier in case the main one fails.|我們需要一家替代供應商，以防主要那家出問題。|itemized;exclusive
 For this cover, aluminum is a lighter [alternative] to steel.|對這個蓋板來說，鋁是比鋼更輕的替代材料。|concession;clause
 There is no [alternative]; we have to pay the higher price.|沒有別的選擇，我們只好付較高的價格。|SKU;subtotal
 Is there a cheaper [alternative] with the same performance?|有沒有性能相同但比較便宜的替代品？|concession;deadline
 The [alternative] motor has a longer shaft, so we must change the coupling.|替代的馬達軸比較長，所以我們得換聯軸器。|itemized;exclusive
+The adhesive is patented, so our engineers are testing an [alternative].|這種黏著劑有專利，所以我們的工程師正在測試替代品。|injunction;abstract
+We compared the main concept with two [alternatives] before the design freeze.|設計凍結之前，我們拿主要構想和兩個替代方案做比較。|inventor;lawsuit
+Licensing is an [alternative] to making and selling the product yourself.|授權是自己製造銷售產品之外的另一個選擇。|obstacle;equation
 
 @substitute|n./v.|替代品；替換|2|food,mat
 Can we [substitute] this bearing with a cheaper one?|這個軸承可以換成比較便宜的嗎？|acknowledge;expedite
@@ -775,7 +790,7 @@ We [substituted] SUS316 for SUS304, because the machine will work near the sea.|
 Magnesium can be a [substitute] for aluminum when weight is critical.|重量很關鍵時，鎂可以作為鋁的替代品。|impurity;solvent
 Test the [substitute] steel first, because its hardenability may be different.|先測試替代的鋼材，因為它的硬化能可能不同。|liquid;rusty
 
-@equivalent|adj./n.|同等的；同等品|2|adj,mat
+@equivalent|adj./n.|同等的；同等品|2|adj,mat,rd
 The drawing says to use an SKF 6205 bearing or [equivalent].|圖面上寫使用 SKF 6205 軸承或同等品。|exclusive;itemized
 Is this Chinese bearing [equivalent] to the Japanese one?|這款大陸軸承跟日本那款同等級嗎？|exclusive;itemized
 We can supply an [equivalent] part at a lower price.|我們可以用較低的價格提供同等品。|itemized;overpriced
@@ -785,6 +800,9 @@ In Taiwan dollars, the price is [equivalent] to about NT$30,000.|換算成台幣
 S45C in Japan is roughly [equivalent] to AISI 1045 in the United States.|日本的 S45C 大致等同於美國的 AISI 1045。|allergic;resistant
 Is there a local [equivalent] of this German tool steel?|這種德國工具鋼有沒有本地的同等品？|fracture;crucible
 The two grades are [equivalent], so either one meets the drawing.|這兩種牌號是同等的，所以任何一種都符合圖面要求。|brittle;molten
+The judge said that a rubber ring was [equivalent] to the spring in the claim.|法官說，橡膠環和請求項中的彈簧是均等的。|allergic;unrelated
+Running 500 hours at high load is [equivalent] to five years of normal use.|高負載運轉 500 小時，相當於正常使用五年。|opposite;allergic
+Replacing a screw with an [equivalent] fastener does not avoid infringement.|用同等的緊固件取代螺絲，並不能避免侵權。|invisible;edible
 
 @on-time delivery|n.|準時交貨（率）|2|ship
 Their [on-time delivery] rate was only 70% last year.|他們去年的準時交貨率只有 70%。|volume discount;cost breakdown
@@ -802,13 +820,16 @@ She is the [sales representative] for southern Taiwan.|她是負責南台灣的�
 A good [sales representative] understands the customer's technical needs.|好的業務代表了解客戶的技術需求。|requisition;rebate
 The [sales representative] brought samples and a new catalog.|業務代表帶了樣品和新型錄來。|deadline;warehouse
 
-@exclusive|adj.|獨家的；專屬的|3|adj
+@exclusive|adj.|獨家的；專屬的|3|adj,rd
 They are our [exclusive] distributor in Japan, so we don't sell there directly.|他們是我們在日本的獨家經銷商，所以我們不在那裡直接銷售。|itemized;overpriced
 We have [exclusive] rights to sell this brand in Taiwan.|我們擁有在台灣銷售這個品牌的獨家權利。|itemized;overpriced
 The [exclusive] agreement means we can't sell to other dealers.|獨家協議表示我們不能賣給其他經銷商。|itemized;overpriced
 This design is [exclusive] to one customer and cannot be sold to others.|這個設計是某位客戶專屬的，不能賣給別人。|itemized;overpriced
 Being an [exclusive] supplier gives us a stable income.|身為獨家供應商讓我們收入穩定。|itemized;overpriced
 The [exclusive] contract ends next year, and they want to renew it.|獨家合約明年到期，他們想續約。|itemized;overpriced
+A patent gives you the [exclusive] right to make the product for a limited time.|專利讓你在有限的時間內擁有製造該產品的專屬權利。|public;empirical
+We gave one company an [exclusive] license, so no one else may use the patent.|我們給了一家公司專屬授權，所以其他人都不能使用這項專利。|public;approximate
+If the license is not [exclusive], the owner can sell the same rights to others.|如果授權不是專屬的，專利權人就能把同樣的權利賣給其他人。|edible;nonlinear
 
 @commission#1|n.|佣金|3
 Our agent earns a 5% [commission] on every machine he sells.|我們的代理商每賣一台機器可以抽 5% 佣金。|warehouse;signature
@@ -1062,13 +1083,16 @@ The [agreement] can be canceled with 90 days' notice.|協議可以在 90 天前�
 We are still waiting for the customer to sign the [agreement].|我們還在等客戶簽協議。|requisition;surcharge
 There is no written [agreement], only an email.|沒有書面協議，只有一封 email。|SKU;surcharge
 
-@clause|n.|條款|3
+@clause|n.|條款|3|rd
 The contract has a [clause] about late delivery penalties.|合約裡有一條延遲交貨罰款的條款。|requisition;warehouse
 Please read [clause] 7 carefully before you sign.|簽名前請仔細閱讀第 7 條。|requisition;SKU
 We asked them to remove the [clause] about price increases.|我們要求他們刪除漲價那一條。|SKU;warehouse
 The confidentiality [clause] lasts for five years after the contract ends.|保密條款在合約結束後仍有效五年。|requisition;surcharge
 Under this [clause], either side can end the contract with 60 days' notice.|依照這一條，任何一方都可以在 60 天前通知終止合約。|requisition;SKU
 A price adjustment [clause] protects us when steel prices go up.|價格調整條款在鋼價上漲時保護我們。|requisition;SKU
+Check the [clause] that says who owns the inventions made during the project.|請確認規定專案期間的發明歸誰所有的條款。|prototype;experiment
+The license has a [clause] that lets us inspect the partner's sales records.|授權合約有一項條款，讓我們可以查核合作夥伴的銷售紀錄。|curve;prototype
+One [clause] in my job contract says that my inventions belong to the company.|我的工作合約有一項條款，規定我的發明屬於公司。|equation;hypothesis
 
 @signature|n.|簽名|2|ship
 The contract is not valid without the manager's [signature].|沒有主管的簽名，合約無效。|requisition;surcharge
@@ -1080,13 +1104,16 @@ Is this the director's real [signature], or did someone else sign?|這是處長�
 The courier won't leave the box without a [signature].|沒有簽名，快遞不會把箱子留下。|typhoon;vessel
 Your [signature] on this form shows that all ten boxes arrived.|您在這張單子上簽名，表示十箱都收到了。|surcharge;depot
 
-@breach|n./v.|違約；違反|3
+@breach|n./v.|違約；違反|3|rd
 Under this agreement, late delivery is a [breach] of contract.|依照這份協議，延遲交貨構成違約。|concession;rebate
 The supplier [breached] the agreement by selling to our competitor.|供應商把貨賣給我們的競爭對手，違反了協議。|waive;deduct
 If you [breach] the contract, we can cancel the order.|如果你們違約，我們可以取消訂單。|waive;deduct
 Sharing our drawings is a [breach] of the NDA.|把我們的圖面給別人看是違反保密協議。|concession;lead time
 The supplier paid NT$1 million in damages for the [breach].|供應商為違約支付了新台幣 100 萬元的賠償。|concession;subtotal
 We sent a letter about the [breach] and asked them to fix it within 30 days.|我們寄信說明違約事項，要求他們 30 天內改正。|concession;rebate
+Showing the prototype to a rival is a [breach] of the confidentiality agreement.|把樣機拿給對手看，就是違反保密協議。|copy;draft
+The licensee [breached] the agreement by selling outside the agreed countries.|被授權方在約定以外的國家銷售，違反了協議。|sign;renew
+The engineer was sued for [breach] of contract after he took the test data with him.|這位工程師帶走測試數據後，被控違約。|renewal;approval
 
 @terminate|v.|終止|3
 We decided to [terminate] the contract because of poor quality.|因為品質差，我們決定終止合約。|waive;deduct
@@ -1096,13 +1123,16 @@ If you don't pay within 60 days, we have the right to [terminate] the contract.|
 They [terminated] the distributor agreement and opened their own office.|他們終止了經銷協議，自己開了辦事處。|waive;reconcile
 Our NDA does not end when the main contract is [terminated].|主合約終止時，保密協議不會跟著結束。|waive;reconcile
 
-@non-disclosure agreement|n.|保密協議（NDA）|3
+@non-disclosure agreement|n.|保密協議（NDA）|3|rd
 Please sign this [non-disclosure agreement] before we send the drawings.|我們寄圖面之前，請先簽這份保密協議。|purchase order;letter of credit
 The [non-disclosure agreement] covers all drawings and technical information.|保密協議涵蓋所有圖面和技術資料。|letter of credit;price list
 Under the [non-disclosure agreement], they cannot show our design to anyone.|依照保密協議，他們不能把我們的設計給任何人看。|letter of credit;price list
 We don't share prices with new suppliers until they sign a [non-disclosure agreement].|新供應商簽保密協議之前，我們不透露價格。|letter of credit;price list
 The [non-disclosure agreement] is valid for five years.|保密協議有效期五年。|letter of credit;price list
 Our lawyer reviewed the [non-disclosure agreement] before we signed it.|我們簽之前，律師先看過這份保密協議。|price list;volume discount
+Have the test lab sign a [non-disclosure agreement] before you send them the prototype.|把樣機送去之前，請測試實驗室先簽保密協議。|patent claim;feasibility study
+Thanks to the [non-disclosure agreement], showing the idea to our partner did not count as publishing it.|因為有保密協議，向夥伴展示構想不算公開。|trade fair;sample size
+The two R&D teams signed a [non-disclosure agreement] before they shared any test data.|兩個研發團隊先簽了保密協議，才分享測試數據。|control group;packing list
 
 @binding|adj.|有約束力的|3
 This quote is not [binding] until we receive your PO.|收到您的採購單之前，這份報價不具約束力。|itemized;overdue
@@ -1131,13 +1161,16 @@ To make a warranty [claim], send us the serial number and a photo of the fault.|
 We accepted the warranty [claim] and sent a new motor at our own cost.|我們接受了保固求償，並自費寄出一顆新馬達。|nameplate;interval
 The warranty [claim] was refused because the machine had not been maintained.|保固求償被拒絕，因為機器沒有保養。|lifespan;foundation
 
-@dispute|n./v.|爭議；糾紛；對…提出異議|3
+@dispute|n./v.|爭議；糾紛；對…提出異議|3|rd
 There is a [dispute] about who should pay for the shipping.|關於運費該由誰付有爭議。|concession;rebate
 We [dispute] this invoice because the quantity is wrong.|因為數量不對，我們對這張請款單有異議。|waive;terminate
 The [dispute] was settled after two months of discussion.|爭議在討論兩個月後解決了。|concession;rebate
 Payment is on hold until the [dispute] is resolved.|在爭議解決前，付款暫緩。|concession;warehouse
 To avoid [disputes], put all changes in writing.|為了避免糾紛，所有變更都要以書面記錄。|concession;rebate
 The contract says that any [dispute] will be handled by a court in Taipei.|合約規定任何爭議都由台北的法院處理。|concession;subtotal
+The [dispute] over who invented the lock lasted seven years.|關於誰發明了這把鎖的爭議持續了七年。|abstract;experiment
+Both labs claim the discovery, and a judge will settle the [dispute].|兩個實驗室都宣稱這項發現是自己的，將由法官裁決這場爭議。|royalty;equation
+Dated notebooks can help you win a [dispute] about who had the idea first.|寫有日期的筆記本，可以幫你在誰先有構想的爭議中勝出。|prototype;sample
 
 @guarantee|n./v.|保證；擔保|2
 We [guarantee] delivery within four weeks of receiving your deposit.|收到您的訂金後，我們保證四週內交貨。|waive;deduct
@@ -1293,7 +1326,7 @@ Thank you for the invitation, but I must [decline].|謝謝邀請，但我必須�
 Our bank [declined] the payment because the account details were wrong.|帳戶資料有誤，所以我們的銀行拒絕了這筆付款。|replenish;terminate
 They politely [declined] to give us a cost breakdown.|他們客氣地拒絕提供成本明細。|replenish;terminate
 
-@reject|v.|拒收；拒絕；退件|2|verb,qc,confuse
+@reject|v.|拒收；拒絕；退件|2|verb,qc,confuse,rd
 We [rejected] the shipment because half of the parts were rusty.|一半的零件生鏽了，所以我們拒收這批貨。|replenish;reconcile
 The customer [rejected] our price and chose another supplier.|客戶拒絕了我們的價格，選了別的供應商。|replenish;reconcile
 [Rejected] parts must be returned within seven days.|被退的零件必須在七天內退回。|replenish;reconcile
@@ -1303,6 +1336,9 @@ The bank [rejected] our application for a bigger loan.|銀行拒絕了我們提�
 The inspector will [reject] any part with a crack.|只要零件有裂縫，檢驗員就會退件。|deny;reply
 The machine automatically [rejects] bottles that are not full.|機器會自動剔除沒裝滿的瓶子。|reply;resign
 They [rejected] the whole batch because of rust.|他們因為生鏽而退掉整批貨。|deny;reply
+The examiner [rejected] claim 1, because the idea was already known.|審查委員核駁請求項 1，因為這個構想早就為人所知。|grant;invent
+The journal [rejected] the paper, since the experiment had no control group.|期刊退了這篇論文，因為實驗沒有對照組。|publish;praise
+If the data does not fit, we must [reject] the hypothesis.|如果數據不吻合，我們就必須否定這個假設。|patent;celebrate
 
 @validity|n.|有效期；效力|3
 The [validity] of this quote is 30 days.|這份報價的有效期是 30 天。|storage;consignment

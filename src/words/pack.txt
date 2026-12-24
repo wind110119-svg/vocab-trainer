@@ -1182,13 +1182,16 @@ Keep the [golden sample] in a locked box, and never ship it.|標準樣品要鎖�
 Compare the new parts with the [golden sample] that the customer approved.|把新零件和客戶認可的標準樣品做比較。|test escape;scribe line
 Both factories use the same [golden sample] to make sure that their results agree.|兩座工廠使用同一顆標準樣品，以確保結果一致。|labor cost;scrap
 
-@correlation|n.|相關性；（機台間的）比對|2
+@correlation|n.|相關性；（機台間的）比對|2|rd
 We ran a [correlation] between the two testers, and their results were almost the same.|我們做了兩台測試機的比對，結果幾乎相同。|refund;countermeasure
 There is a strong [correlation] between humidity and the number of bad bonds.|濕度和不良銲點的數量之間有很強的相關性。|discount;countermeasure
 Good [correlation] means that the wafer test can predict the final result.|相關性良好，表示晶圓測試能預測最終的結果。|adhesion;ventilation
 The chart shows no [correlation]: the points are scattered everywhere.|這張圖顯示沒有相關性，點散得到處都是。|warranty;deadline
 Before we move the product to a new tester, we check its [correlation] with the old one.|把產品移到新測試機之前，我們會先檢查它和舊機台的相關性。|inventory;dispute
 The study found a [correlation] between sleep and work mistakes, but not a cause.|這項研究發現睡眠和工作失誤有相關性，但不是因果關係。|contract;invoice
+A [correlation] between two factors does not prove that one causes the other.|兩個因素之間有相關性，並不能證明其中一個造成另一個。|collision;lawsuit
+We found a strong [correlation] between the wall thickness and the noise.|我們發現壁厚和噪音之間有很強的相關性。|friendship;patent
+The [correlation] between the simulation and the test is good, so we can trust the model.|模擬和測試之間的相關性很好，所以我們可以信任這個模型。|conflict;copyright
 
 @system-level test|n.|系統級測試（在接近實際使用的環境下測試，SLT）|3
 A [system-level test] runs the chip the way that a real product would use it.|系統級測試以真實產品的使用方式來運行晶片。|wafer sort;ball shear test
@@ -1351,13 +1354,16 @@ In the flat part of the [bathtub curve], failures are few and random.|在浴缸�
 The right end of the [bathtub curve] rises as the parts wear out.|隨著零件磨耗，浴缸曲線的右端會上升。|purchase order;fishbone diagram
 Our teacher drew a [bathtub curve] to explain how the failure rate changes with time.|老師畫了一條浴缸曲線，說明失效率如何隨時間變化。|wiring diagram;phase diagram
 
-@accelerated test|n.|加速試驗（用嚴苛條件縮短測試時間）|3
+@accelerated test|n.|加速試驗（用嚴苛條件縮短測試時間）|3|rd
 An [accelerated test] uses high stress to show in weeks what would take years.|加速試驗用嚴苛的條件，在幾週內看出原本要好幾年才會出現的結果。|visual inspection;incoming inspection
 We cannot wait ten years, so we run an [accelerated test] at 150°C.|我們沒辦法等十年，所以在 150°C 下做加速試驗。|audit;incoming inspection
 From the [accelerated test], we estimate that the chip will last 15 years at normal temperature.|從加速試驗，我們估計晶片在正常溫度下能用 15 年。|leak test;visual inspection
 Heat speeds up aging, and that is the idea behind the [accelerated test].|高溫會加速老化，這就是加速試驗的原理。|drop test;first article inspection
 If the [accelerated test] is too harsh, parts may break in ways that never happen in real use.|如果加速試驗太嚴苛，零件可能會以實際使用時不會發生的方式損壞。|visual inspection;questionnaire
 The [accelerated test] ran for 1,000 hours, equal to many years of normal use.|加速試驗進行了 1,000 小時，相當於正常使用許多年。|packing list;final inspection
+We have six months, not ten years, so the prototype goes through an [accelerated test].|我們只有六個月，不是十年，所以樣機要做加速試驗。|patent search;market research
+In the [accelerated test], higher heat makes the rubber age twenty times faster.|在加速試驗中，較高的溫度讓橡膠老化速度加快二十倍。|design review;visual inspection
+The formula turns hours in the [accelerated test] into years of normal use.|這個公式把加速試驗的小時數換算成正常使用的年數。|patent application;job interview
 
 @failure rate|n.|失效率；故障率|2
 The [failure rate] is five parts per million, or five bad chips in a million.|失效率是百萬分之五，也就是一百萬顆裡有五顆不良。|pin count;melting point

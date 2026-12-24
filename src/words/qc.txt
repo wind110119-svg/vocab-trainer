@@ -62,7 +62,7 @@ Safety [measures] must be in place before the test starts.|測試開始前，安
 The new [measures] reduced the defect rate by half.|新措施讓不良率減少一半。|burr;dent
 These [measures] are only effective if everyone follows them.|這些措施要大家都遵守才會有效。|dent;caliper
 
-@measurement|n.|量測；量測值|2
+@measurement|n.|量測；量測值|2|rd
 The [measurement] shows that the hole is 0.03 mm too big.|量測結果顯示孔大了 0.03 mm。|measure;calibrate
 Take three [measurements] at different points and use the average.|在不同位置量三次，取平均值。|measure;inspect
 [Measurement] results must be recorded on the inspection sheet.|量測結果必須記錄在檢驗表上。|measure;calibrate
@@ -71,6 +71,9 @@ Our [measurements] do not match the supplier's report.|我們的量測值跟供�
 Dimensional [measurement] of this part takes about 20 minutes on the CMM.|這個零件在三次元上做尺寸量測，大約要 20 分鐘。|calibrate;inspect
 Clean the part before [measurement] to remove oil and chips.|量測前先清潔零件，把油污和切屑去掉。|measure;calibrate
 The [measurement] error of this caliper is about 0.02 mm.|這把卡尺的量測誤差大約 0.02 mm。|measure;inspect
+Compare each [measurement] with the value that the theory predicts.|把每個量測值和理論預測的值做比較。|patent;inventor
+Repeat the [measurement] five times to see how much the numbers change.|重複量測五次，看看數字會有多少變化。|lawsuit;invention
+A single [measurement] proves little, because the sensor itself may be wrong.|單一量測值證明不了什麼，因為感測器本身可能就有誤差。|royalty;embodiment
 
 @instrument|n.|儀器；量具|2
 Every measuring [instrument] must have a valid calibration label.|每一件量測儀器都必須貼有有效的校正標籤。|inspector;inspection
@@ -372,13 +375,16 @@ Chips that [fail] the first test are cleaned and tested one more time.|第一次
 The memory chip [failed] at 125°C, although it worked at room temperature.|這顆記憶體晶片在 125°C 時不合格，雖然它在室溫下能運作。|pass;conform
 Three units [failed] after 500 temperature cycles, because their wires had broken.|有三顆在 500 次溫度循環後失效，因為線斷了。|pass;audit
 
-@failure|n.|故障；失效|2
+@failure|n.|故障；失效|2|rd
 Most hydraulic [failures] are caused by dirty oil.|大多數液壓故障都是油不乾淨造成的。|inspection;quality
 The [failure] happened after 3,000 cycles in the endurance test.|故障發生在耐久測試的第 3,000 次循環之後。|quality;accuracy
 We sent the broken shaft to the lab for [failure] analysis.|我們把斷掉的軸送到實驗室做失效分析。|accuracy;resolution
 Bearing [failure] is often caused by poor lubrication.|軸承損壞通常是潤滑不良造成的。|accuracy;resolution
 A [failure] of this valve could stop the whole line.|這個閥一旦故障，可能讓整條產線停擺。|quality;accuracy
 The machine has run for two years without a single [failure].|這台機器運轉了兩年，一次故障都沒有。|accuracy;resolution
+The [failure] of the first prototype taught us more than its success would have.|第一台樣機的失效，教給我們的比成功還多。|patent;royalty
+We loaded the part until [failure] and measured the force at that moment.|我們對零件加載直到失效，並量測那一刻的力量。|success;novelty
+The simulation predicted a [failure] at the weld after 20,000 cycles.|模擬預測銲道在循環 20,000 次後會失效。|trademark;abstract
 
 @acceptable|adj.|可接受的；允收的|1|adj
 A small scratch on the back side is [acceptable].|背面有一點小刮傷是可以接受的。|traceable;oversize
@@ -792,7 +798,7 @@ The auditor asked how we review the [effectiveness] of our quality system.|稽�
 The [effectiveness] of a countermeasure is shown by a lower defect rate.|對策的有效性，要看不良率有沒有下降。|containment;recurrence
 We doubt the [effectiveness] of more inspection as a long-term solution.|我們懷疑以加強檢驗作為長期解法的成效。|containment;disposition
 
-@failure mode|n.|失效模式|3|pack
+@failure mode|n.|失效模式|3|pack,rd
 The FMEA lists every possible [failure mode] of the valve.|FMEA 列出這個閥所有可能的失效模式。|containment;disposition
 The most common [failure mode] of this seal is wear.|這種油封最常見的失效模式是磨耗。|disposition;caliper
 A crack and a leak are two different [failure modes].|裂開和洩漏是兩種不同的失效模式。|containment;waiver
@@ -802,6 +808,9 @@ The test was designed to find new [failure modes] before mass production.|這項
 A lifted wire is the most common [failure mode] in our pull test.|線脫落是我們拉線測試中最常見的失效模式。|sampling plan;work instruction
 For each [failure mode], such as a broken wire or a cracked chip, we list the possible causes.|針對每種失效模式，例如斷線或晶片破裂，我們都列出可能的原因。|quality manual;lot number
 Popcorn cracking is a [failure mode] that happens when a wet package is heated.|爆米花式開裂是受潮的封裝體受熱時發生的失效模式。|control plan;visual inspection
+At the concept stage, we already ask what [failure modes] the new hinge could have.|在概念階段，我們就會問新鉸鏈可能有哪些失效模式。|filing date;patent attorney
+The endurance test revealed a [failure mode] that the simulation had missed.|耐久測試揭露了一種模擬沒有發現的失效模式。|trade secret;patent office
+For each [failure mode], write down a design change that could prevent it.|針對每種失效模式，寫下可以預防它的設計變更。|use case;filing date
 
 @FMEA|n.|失效模式與效應分析|3
 We do an [FMEA] for every new product design.|每個新產品設計，我們都會做 FMEA。|CMM;lot number
@@ -1030,21 +1039,27 @@ The [finding] was that the operators were using an old drawing.|缺失內容是�
 Our [findings] show that the problem started after the supplier changed.|我們的調查發現顯示，問題是在換了供應商之後才開始的。|burr;auditor
 Please reply to each audit [finding] with a corrective action.|請針對每一項稽核缺失提出矯正措施回覆。|containment;auditor
 
-@observation|n.|觀察事項；觀察|3
+@observation|n.|觀察事項；觀察|3|rd
 The auditor made one [observation] about our labeling.|稽核員對我們的標示提出一項觀察事項。|disposition;caliper
 An [observation] is not a nonconformance, but it shows a possible risk.|觀察事項不算不符合，但它顯示可能有風險。|containment;disposition
 Based on our [observation] of the operators, the work instruction is hard to follow.|根據我們對作業員的觀察，作業指導書不容易照著做。|containment;burr
 Close [observation] of the process showed that each shift loaded the parts differently.|仔細觀察製程後發現，每一班放置零件的方式都不一樣。|containment;disposition
 Please write your [observations] in the test report.|請把你的觀察寫在測試報告裡。|containment;disposition
 The audit report lists two findings and three [observations].|稽核報告列出兩項缺失和三項觀察事項。|disposition;inspector
+Every theory begins with an [observation], such as an apple falling from a tree.|每個理論都始於一個觀察，例如蘋果從樹上掉落。|infringement;inventor
+Careful [observation] of the first test showed that the leak starts at the corner.|仔細觀察第一次測試後，發現洩漏是從角落開始的。|litigation;ownership
+Write down each [observation] at once, before you try to explain it.|每個觀察都要立刻寫下來，之後再試著解釋。|patent;competitor
 
-@evidence|n.|證據；佐證|2
+@evidence|n.|證據；佐證|2|rd
 Please show [evidence] that the operator has been trained.|請出示操作員已經受訓的證據。|disposition;calibration
 The auditor needs objective [evidence], not just your word.|稽核員需要的是客觀證據，而不只是你的說法。|disposition;containment
 We have no [evidence] that the parts were inspected.|我們沒有證據顯示這些零件有被檢驗過。|containment;outlier
 Clear photos are good [evidence] of the damage during shipping.|清楚的照片是運送途中受損的好證據。|containment;severity
 The test results are [evidence] that the corrective action works.|測試結果證明了矯正措施有效。|disposition;containment
 Keep the broken part as [evidence] for the claim.|把壞掉的零件留下來，作為索賠的證據。|disposition;sampling
+The email from 2016 is strong [evidence] that they knew about our patent.|2016 年的這封電子郵件是有力的證據，證明他們知道我們的專利。|damage;royalty
+There is no [evidence] that the new coating works better; the two groups gave equal results.|沒有證據顯示新塗層比較好，兩組的結果一樣。|doubt;funding
+A scientist changes her mind when the [evidence] shows that she was wrong.|當證據顯示自己錯了，科學家就會改變想法。|copyright;invention
 
 @procedure|n.|程序；作業程序|2
 Follow the [procedure] when you find a nonconforming part.|發現不合格品時，要照程序處理。|evidence;finding
@@ -1150,7 +1165,7 @@ The [specification] limits the carbon content to between 0.42 and 0.48 percent.|
 Grain size is not in the [specification], so the mill did not test it.|規格中沒有列晶粒度，所以鋼廠沒有測試。|furnace;alloy
 The yield strength is 10 MPa below the [specification], so we cannot accept this heat.|降伏強度比規格低 10 MPa，所以我們不能接受這一爐鋼。|atmosphere;coating
 
-@requirement|n.|要求；規定|2|it
+@requirement|n.|要求；規定|2|it,rd
 The customer's [requirement] is a Cpk of 1.33 or higher.|客戶的要求是 Cpk 1.33 以上。|evidence;finding
 This part does not meet the hardness [requirement].|這個零件不符合硬度要求。|evidence;finding
 Read the customer's [requirements] carefully before you quote.|報價前，先仔細讀過客戶的要求。|evidence;finding
@@ -1160,8 +1175,11 @@ Safety is a basic [requirement] for every machine we sell.|安全是我們賣出
 List all your [requirements] before you ask the developer to write the program.|請開發人員寫程式之前，先列出你所有的需求。|firewall;keyboard
 The system [requirements] say that you need Windows 11 and 16 GB of memory.|系統需求寫明要 Windows 11 和 16 GB 記憶體。|cursor;firewall
 The customer changed the [requirements] twice, so the software is late.|客戶改了兩次需求，所以軟體延遲了。|keyboard;cursor
+List the customer's [requirements] first, and then start to sketch concepts.|先列出客戶的要求，再開始畫構想草圖。|competitor;salary
+Being new is only the first [requirement] for a patent.|新穎只是取得專利的第一項要求。|setback;inventor
+The concept meets every [requirement] except cost, so we need cheaper parts.|這個構想符合成本以外的所有要求，所以我們需要更便宜的零件。|inventor;setback
 
-@record#2|n./v.|紀錄；記錄|1|it
+@record#2|n./v.|紀錄；記錄|1|it,rd
 Keep a [record] of every measurement you take on this part.|這個零件你量的每一筆數值都要留下紀錄。|evidence;finding
 Please [record] the results on the inspection sheet.|請把結果記錄在檢驗表上。|evidence;finding
 Calibration [records] must be kept for five years.|校正紀錄必須保存五年。|finding;outlier
@@ -1171,6 +1189,9 @@ If it is not [recorded], the auditor will say it was not done.|如果沒有記�
 The database has 500 customer [records], but some are out of date.|資料庫裡有五百筆客戶紀錄，但有些已經過期。|browser;keyboard
 Search for the [record] by its part number and update the price.|用料號搜尋那筆紀錄，然後更新價格。|keyboard;browser
 The system does not let you delete a [record] after it is approved.|紀錄核准之後，系統就不讓你刪除。|browser;cursor
+[Record] the date and the result of every experiment in your notebook.|把每次實驗的日期和結果都記錄在筆記本裡。|infringe;invent
+Our test [records] helped us show when the invention was made.|我們的測試紀錄幫助我們證明發明是何時完成的。|competitor;setback
+We [recorded] the temperature every minute and drew a curve from the data.|我們每分鐘記錄一次溫度，再用數據畫出曲線。|abandon;patent
 
 @control plan|n.|管制計畫|3
 The [control plan] lists what to check, how often, and with which gauge.|管制計畫列出要檢查什麼、多久檢查一次，以及用哪個量具。|fishbone diagram;Pareto chart
@@ -1202,7 +1223,7 @@ The manager listened to our [complaint] about the cold soup and gave us a free d
 The restaurant gets many [complaints] about slow service on weekends.|這家餐廳週末常被抱怨上菜太慢。|appetite;specification
 I'd like to make a [complaint]: there's a hair in my noodles.|我要投訴，我的麵裡有一根頭髮。|reservation;recipe
 
-@test|n./v.|測試；試驗|1|it
+@test|n./v.|測試；試驗|1|it,rd
 Every machine runs a two-hour [test] before shipment.|每台機器出貨前都要做兩小時的測試。|outlier;finding
 We [tested] the valve at 1.5 times the working pressure.|我們用工作壓力的 1.5 倍測試這個閥。|retain;recur
 The samples did not pass the [test], so we cannot place an order.|樣品沒有通過測試，所以我們不能下單。|outlier;finding
@@ -1212,6 +1233,9 @@ This sensor has been [tested] for one million cycles.|這顆感測器做過一�
 We [test] every new version on one computer before we install it everywhere.|每個新版本都先在一台電腦上測試，再全面安裝。|log in;scroll
 Write a small [test] for each function so you can find bugs early.|每個函式都寫一個小測試，才能早點發現 bug。|keyboard;username
 Ten users helped us [test] the system for two weeks.|十位使用者幫我們測試系統兩個星期。|encrypt;scroll
+Change only one thing between [tests], or you won't know what made the difference.|每次測試之間只改變一項，否則你不會知道是什麼造成差異。|lawsuit;applicant
+We [tested] three concepts in the lab and dropped the two weaker ones.|我們在實驗室測試了三個構想，淘汰了較弱的兩個。|infringe;import
+The first [test] of the prototype lasted only ten minutes before the belt broke.|樣機的第一次測試只撐了十分鐘，皮帶就斷了。|patent;theory
 
 @leak test|n.|洩漏測試|2
 Every cylinder gets a [leak test] at 250 bar.|每支油壓缸都要做 250 bar 的洩漏測試。|salt spray test;histogram
@@ -1221,13 +1245,16 @@ We use helium for the [leak test] of the small valves.|小型閥的洩漏測試�
 Put the part under water during the [leak test] and look for bubbles.|洩漏測試時，把零件泡在水裡，看有沒有氣泡。|salt spray test;endurance test
 The [leak test] found a crack that visual inspection had missed.|洩漏測試找到了目視檢驗漏掉的裂縫。|salt spray test;histogram
 
-@endurance test|n.|耐久測試|3
+@endurance test|n.|耐久測試|3|rd
 The pump ran for 1,000 hours in the [endurance test].|泵浦在耐久測試中運轉了 1,000 小時。|leak test;salt spray test
 The spring broke after 500,000 cycles in the [endurance test].|彈簧在耐久測試中，經過 50 萬次循環後斷了。|leak test;salt spray test
 An [endurance test] shows how long a part will last.|耐久測試可以看出零件能用多久。|leak test;histogram
 The new seal passed the [endurance test] without any wear.|新油封通過了耐久測試，完全沒有磨耗。|salt spray test;histogram
 The [endurance test] will take three months to finish.|耐久測試要三個月才會做完。|leak test;histogram
 We do an [endurance test] on every new cylinder design.|每一款新的油壓缸設計，我們都會做耐久測試。|histogram;Pareto chart
+In the [endurance test], the prototype opened and closed the door 100,000 times.|在耐久測試中，樣機把門開關了十萬次。|patent search;design review
+While the [endurance test] runs day and night, the team works on the second version.|耐久測試日夜進行的同時，團隊在開發第二版。|filing date;sample size
+Only one of the three concepts survived the 2,000-hour [endurance test].|三個構想中，只有一個撐過 2,000 小時的耐久測試。|patent application;coffee break
 
 @salt spray test|n.|鹽霧測試|3
 The coating must pass a 500-hour [salt spray test].|塗層必須通過 500 小時的鹽霧測試。|leak test;histogram
@@ -1237,7 +1264,7 @@ The zinc-plated bolts failed the [salt spray test].|鍍鋅螺栓沒通過鹽霧�
 We sent ten samples to the lab for a [salt spray test].|我們送了十個樣品到實驗室做鹽霧測試。|histogram;Pareto chart
 Parts used on ships need a longer [salt spray test].|船上用的零件需要做更長時間的鹽霧測試。|leak test;histogram
 
-@reliability|n.|可靠度|2|pack,auto
+@reliability|n.|可靠度|2|pack,auto,rd
 Customers choose our presses because of their [reliability].|客戶選擇我們的壓床，是因為它們很可靠。|traceability;outlier
 The [reliability] of the control system has improved since we changed the relays.|換了繼電器之後，控制系統的可靠度提升了。|traceability;outlier
 We measure [reliability] by the average time between failures.|我們用平均故障間隔時間來衡量可靠度。|traceability;variation
@@ -1250,19 +1277,28 @@ The chip passed every electrical test, but its long-term [reliability] is still 
 The [reliability] of the vacuum robot matters most, because opening the chamber takes a whole day.|真空機器人的可靠度最重要，因為打開腔體要花一整天。|color;footprint
 We moved the gripper one million times to test its [reliability].|我們讓夾爪動作一百萬次，以測試它的可靠度。|resolution;weight
 Fewer cables and connectors mean better [reliability] for the whole machine.|電纜和接頭越少，整台機器的可靠度就越好。|latency;humidity
+Good performance is not enough; the prototype must also show [reliability] over a long time.|只有性能好還不夠，樣機還必須在長時間內展現可靠度。|novelty;infringement
+The R&D team ran the new valve day and night for months to prove its [reliability].|研發團隊讓新閥日夜運轉好幾個月，以證明它的可靠度。|royalty;novelty
+A clever concept is useless without [reliability]; nobody buys a machine that stops every week.|再巧妙的構想，沒有可靠度也沒用，沒有人會買每週都停機的機器。|ownership;inspiration
 
-@durability|n.|耐用度；耐久性|2
+@durability|n.|耐用度；耐久性|2|rd
 The [durability] of the new hose was tested for 100,000 pressure cycles.|新軟管的耐久性經過 10 萬次壓力循環測試。|traceability;outlier
 Stainless steel gives better [durability] in wet environments.|在潮濕環境中，不鏽鋼比較耐用。|outlier;evidence
 We chose a thicker coating for better [durability].|為了更耐用，我們選了比較厚的塗層。|traceability;outlier
 The [durability] of the seal depends on the oil temperature.|油封的耐久性取決於油溫。|traceability;disposition
 Customers expect at least ten years of [durability] from our machines.|客戶期望我們的機器至少能用十年。|traceability;outlier
 The plastic cover looks nice, but its [durability] is poor.|塑膠蓋好看，但不耐用。|sampling;outlier
+We bent the hinge 200,000 times to test its [durability].|我們把鉸鏈彎折 20 萬次，以測試它的耐久性。|novelty;ownership
+The first prototype worked well, but its [durability] was poor: it broke within a week.|第一台樣機運作良好，但耐用度很差：一週內就壞了。|accuracy;novelty
+The new coating improves [durability], so the tool lasts three times longer.|新塗層提升了耐用度，所以刀具壽命變成三倍。|visibility;ownership
 
-@validation|n.|確效；驗證|3
+@validation|n.|確效；驗證|3|rd
 Process [validation] is required for welding and heat treatment.|焊接和熱處理需要做製程確效。|validate;retain
 The [validation] of the new test bench took two weeks.|新測試台的驗證花了兩週。|validate;retain
 The [validation] report shows that the process meets all requirements.|確效報告顯示製程符合所有要求。|validate;retain
 Without [validation], we cannot be sure that the process always gives good parts.|沒有確效，我們就不能確定製程一定能做出好零件。|validate;retain
 Software [validation] is part of our design review.|軟體驗證是我們設計審查的一部分。|validate;retain
 The customer will witness the [validation] of the first machine.|客戶會來見證第一台機器的驗證。|validate;retain
+Design [validation] asks whether the product really works for the customer.|設計確效問的是：產品對客戶來說是否真的有用。|infringement;scrap
+For the final [validation], three customers used the prototype in daily work.|在最後的驗證階段，三位客戶在日常工作中使用樣機。|litigation;calculation
+A model without [validation] is only a guess, so compare it with real tests.|沒有經過驗證的模型只是猜測，所以要和實際測試做比較。|copyright;corrosion

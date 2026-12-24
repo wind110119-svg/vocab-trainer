@@ -584,7 +584,7 @@ When you [minimize] a window, the program is still running.|視窗縮到最小�
 Press the Windows key and D to [minimize] all the open windows.|按 Windows 鍵加 D，可以把所有開著的視窗縮到最小。|swipe;upload
 
 # ── D. 檔案與資料夾 ──
-@file|n.|檔案|1
+@file#1|n.|檔案|1
 The [file] is too big to send by email.|檔案太大，沒辦法用郵件寄。|pop-up;shortcut
 I can't open this [file] because I don't have the right software.|我沒有合適的軟體，所以打不開這個檔案。|printer;checkbox
 Save the [file] in the project folder on the server.|把檔案存到伺服器上的專案資料夾。|docking station;cursor
@@ -777,13 +777,16 @@ Let's agree on a [naming convention] before we create thousands of files.|在建
 According to the [naming convention], drawing numbers start with two letters.|依照命名規則，圖號要以兩個字母開頭。|hard drive;mandatory field
 
 # ── E. 資料與資料庫 ──
-@database|n.|資料庫|2
+@database|n.|資料庫|2|rd
 The [database] holds records of more than 20,000 parts.|這個資料庫存有兩萬多個零件的紀錄。|monitor;timeout
 All the test results are stored in one [database].|所有測試結果都存在同一個資料庫。|toolbar;icon
 We moved our customer list from Excel to a real [database].|我們把客戶名單從 Excel 搬到真正的資料庫。|checkbox;cursor
 The website is slow because the [database] has too many records.|資料庫裡的紀錄太多，所以網站很慢。|printer;checkbox
 Back up the [database] before you change its structure.|更改資料庫的結構之前，要先備份。|pop-up;webcam
 You can search the [database] by material, size, or supplier.|你可以用材質、尺寸或供應商來搜尋資料庫。|shortcut;keyboard
+The patent [database] has millions of documents from more than 100 countries.|這個專利資料庫收錄來自 100 多個國家的數百萬份文件。|examiner;royalty
+We keep all test data in one [database], so nobody repeats an old experiment.|我們把所有測試數據放在同一個資料庫，所以不會有人重做舊的實驗。|hypothesis;prototype
+Search the [database] by inventor name or by filing date.|你可以用發明人姓名或申請日在資料庫中檢索。|injunction;court
 
 @table#1|n.|表格；資料表|1
 The [table] below shows the size of each model.|下面的表格列出每個型號的尺寸。|loop;hacker
@@ -793,7 +796,7 @@ The database has one [table] for customers and another for orders.|這個資料�
 Please put these numbers in a [table] so they are easier to compare.|請把這些數字做成表格，比較好對照。|cursor;antivirus
 I copied the [table] from the PDF, but the columns were mixed up.|我從 PDF 複製表格，但欄位都亂掉了。|checkbox;plugin
 
-@field|n.|欄位（填寫資料的格子）|2
+@field#1|n.|欄位（填寫資料的格子）|2
 Please fill in every [field] marked with a red star.|有紅色星號的欄位都請填寫。|router;hacker
 The phone number [field] accepts only numbers, not letters.|電話號碼欄位只能輸入數字，不能輸入字母。|hacker;plugin
 Leave this [field] blank if you don't have an email address.|沒有電子郵件的話，這個欄位請留白。|driver;webcam
@@ -825,13 +828,16 @@ Open the [spreadsheet] and type the test results in column C.|打開試算表，
 A [spreadsheet] is good for small lists, but large ones need a database.|小清單用試算表就好，但大量資料就需要資料庫。|shortcut;tablet
 He made a [spreadsheet] to calculate the cylinder force at each pressure.|他做了一張試算表，計算每個壓力下的油缸出力。|router;timeout
 
-@formula#2|n.|公式（試算表、數學）|2
+@formula#2|n.|公式（試算表、數學）|2|rd
 The [formula] in this cell adds the numbers in column B.|這個儲存格裡的公式會加總 B 欄的數字。|checkbox;plugin
 Force equals pressure times area; that is the basic [formula].|力等於壓力乘以面積，這是基本公式。|memory;hacker
 The total is wrong because the [formula] is missing one row.|公式漏掉一列，所以總數不對。|webcam;hacker
 Drag the [formula] down to use it for all the rows.|把公式往下拖，套用到所有列。|scanner;bookmark
 Every Excel [formula] starts with an equal sign.|Excel 公式都是以等號開頭。|plugin;latency
 Someone typed a number over the [formula], so it no longer updates.|有人把數字直接打在公式上，所以它不會再更新了。|driver;webcam
+This [formula] gives the force if you know the pressure and the area.|只要知道壓力和面積，這個公式就能算出力量。|patent;prototype
+We checked the [formula] against fifty measurements, and the error was below 2 percent.|我們用五十個量測值檢查這個公式，誤差低於 2%。|lawsuit;inventor
+The [formula] works only for thin walls; for thick ones, use a simulation.|這個公式只適用於薄壁，厚壁則要用模擬。|trademark;examiner
 
 @format|n./v.|格式；設定格式|1
 Write the date in this [format]: year, month, day.|日期請用這個格式寫：年、月、日。|plugin;username
@@ -849,13 +855,16 @@ The wrong quantity was a simple [data entry] mistake.|數量不對只是單純�
 [Data entry] is boring, but one wrong number can cause big trouble.|輸入資料很無聊，但一個數字打錯就可能出大事。|help desk;response time
 With the new scanner, there is almost no manual [data entry].|有了新掃描器，幾乎不用人工輸入資料了。|operating system;search engine
 
-@keyword|n.|關鍵字|2
+@keyword|n.|關鍵字|2|rd
 Type a [keyword], such as "valve," into the search box.|在搜尋框輸入關鍵字，例如「valve」。|antivirus;folder
 Try a different [keyword] if you can't find the article.|找不到文章的話，換個關鍵字試試。|monitor;driver
 The search found 300 files with the [keyword] "cylinder."|搜尋找到 300 個含有關鍵字「cylinder」的檔案。|memory;hacker
 Your [keyword] is too general, so there are too many results.|你的關鍵字太籠統了，所以結果太多。|keyboard;hotspot
 Add a few [keywords] to each document so people can find it easily.|在每份文件加幾個關鍵字，大家比較好找。|router;tablet
 You can use more than one [keyword] to narrow your search.|你可以用不只一個關鍵字來縮小搜尋範圍。|icon;memory
+Choose the right [keywords], or your patent search will miss important documents.|要選對關鍵字，否則專利檢索會漏掉重要文件。|royalty;inventor
+The [keywords] under the abstract help other researchers find your paper.|摘要下方的關鍵字，能幫助其他研究人員找到你的論文。|lawsuit;footprint
+We searched with the [keyword] "gripper" and found 4,000 patents.|我們用關鍵字「gripper」檢索，找到 4,000 件專利。|equation;budget
 
 @sort#2|v.|排序|2
 [Sort] the list by price, from low to high.|把清單依價格由低到高排序。|encrypt;log in
@@ -865,13 +874,16 @@ If you [sort] only one column, the rows will no longer match.|如果只排序一
 Can you [sort] these orders so the oldest one comes first?|你可以把這些訂單排序，讓最舊的排在最前面嗎？|swipe;encrypt
 I [sorted] the emails by size to find the largest ones.|我把郵件依大小排序，找出最大的那些。|scroll;drag
 
-@invalid|adj.|無效的；不正確的|2
+@invalid|adj.|無效的；不正確的|2|rd
 The system says my password is [invalid], but I'm sure it is right.|系統說我的密碼無效，但我確定是對的。|user-friendly;online
 You entered an [invalid] date: there is no February 30.|你輸入了無效的日期，沒有 2 月 30 日。|outdated;read-only
 An email address without the @ sign is [invalid].|沒有 @ 符號的電子郵件地址是無效的。|read-only;online
 The part number is [invalid] because it has too many digits.|這個料號無效，因為位數太多。|read-only;offline
 The license became [invalid] when we changed the computer.|我們換電腦後，授權就失效了。|user-friendly;online
 If the code is [invalid], request a new one.|如果驗證碼無效，請重新索取一組。|online;user-friendly
+The patent was found [invalid], because the same device had been sold years before.|這項專利被認定無效，因為相同的裝置早在多年前就有人販售。|novel;rigorous
+If the test conditions were wrong, all the results are [invalid].|如果測試條件錯誤，所有結果都無效。|optimal;rigorous
+You cannot infringe an [invalid] patent, so the defendant tried to show that it had no force.|無效的專利不會有侵權問題，所以被告試圖證明它沒有效力。|valid;famous
 
 @character|n.|字元；字|3
 The password must be at least eight [characters] long.|密碼長度至少要八個字元。|hotspot;folder
@@ -1458,13 +1470,16 @@ The new version has a [function] for comparing two drawings.|新版有一個比�
 Write one [function] for each task to keep the code clean.|每個工作寫成一個函式，程式碼才會乾淨。|keyword;cookie
 The [function] returns zero if the file does not exist.|檔案不存在的話，這個函式會回傳零。|timeout;barcode
 
-@variable#1|n.|變數|3
+@variable#1|n.|變數|3|rd
 Store the pressure in a [variable] called "P1."|把壓力存到名為「P1」的變數裡。|hacker;plugin
 Give each [variable] a clear name, not just "a" or "b."|每個變數都要取清楚的名字，不要只用「a」或「b」。|pop-up;docking station
 The program failed because the [variable] had no value.|因為變數沒有值，所以程式執行失敗。|browser;router
 This [variable] counts how many parts have been made.|這個變數會計算已經做了幾個零件。|driver;toolbar
 Change the [variable] at the top, and the whole script will update.|更改最上面的變數，整個腳本就會跟著更新。|plugin;driver
 In our test, temperature was the only [variable]; everything else stayed the same.|在我們的測試裡，溫度是唯一的變數，其他條件都不變。|hacker;antivirus
+In this experiment, the temperature is the only [variable]; everything else stays the same.|在這個實驗中，溫度是唯一的變數，其他條件都不變。|constant;inventor
+Too many [variables] changed at once, so the test told us nothing.|太多變數同時改變，所以這次測試什麼也看不出來。|patent;competitor
+The equation shows how the force depends on two [variables]: speed and angle.|這個方程式顯示力量如何取決於兩個變數：速度和角度。|inventor;royalty
 
 @syntax|n.|語法（程式語言）|3
 The program won't run because of a [syntax] error in line 10.|第 10 行有語法錯誤，所以程式無法執行。|driver;keyboard
@@ -1653,13 +1668,16 @@ The website looks [outdated], as if it were made in 1999.|網站看起來很過�
 An [outdated] browser can be a security risk.|過時的瀏覽器可能有資安風險。|compatible;user-friendly
 The map in my car is [outdated], so it doesn't show the new highway.|我車上的地圖太舊，沒有顯示新的高速公路。|online;compatible
 
-@license|n.|授權；執照|2
+@license|n.|授權；執照|2|rd
 We have only five [licenses], so the sixth person can't open the program.|我們只有五套授權，所以第六個人開不了程式。|icon;docking station
 The software [license] must be renewed every year.|軟體授權每年都要續約。|router;icon
 Using software at work without a [license] is illegal.|在工作上使用沒有授權的軟體是違法的。|docking station;keyword
 The [license] allows you to install the program on two computers.|這份授權允許你把程式裝在兩台電腦上。|barcode;keyword
 A network [license] can be shared by everyone in the office.|網路版授權可以讓整個辦公室共用。|mouse;pop-up
 You need a driver's [license] to rent a car.|租車需要駕照。|syntax;processor
+We don't make the product ourselves; we sell a [license] to use our patent.|我們自己不生產產品，而是賣我們專利的使用授權。|prototype;lawsuit
+Without a [license], using their patented method would be infringement.|沒有授權就使用他們的專利方法，會構成侵權。|hypothesis;setback
+The [license] covers Asia only, so we may not sell the machine in Europe.|這項授權只涵蓋亞洲，所以我們不能在歐洲銷售這台機器。|abstract;iteration
 
 @subscription|n.|訂閱；訂閱制|2
 Our CAD [subscription] costs NT$80,000 per year for each user.|我們的 CAD 訂閱費每人每年八萬元。|bandwidth;timeout
@@ -1669,13 +1687,16 @@ My [subscription] ended, so I can't watch the videos anymore.|我的訂閱到期
 The company pays for a monthly [subscription] to a cloud service.|公司每月付費訂閱一項雲端服務。|digit;webcam
 If you stop the [subscription], you can still view your old files.|停止訂閱之後，你還是可以檢視舊檔案。|cookie;pop-up
 
-@open source|n./adj.|開放原始碼（的）|3
+@open source|n./adj.|開放原始碼（的）|3|rd
 This [open source] software is free, and anyone can change it.|這套開源軟體是免費的，任何人都可以修改。|read-only;real-time
 Linux is the best-known [open source] project in the world.|Linux 是全世界最知名的開源專案。|image recognition;outdated
 We used an [open source] library to save development time.|我們用了開源函式庫來節省開發時間。|corrupted;duplicate
 Because the tool is [open source], you can read all of its code.|因為這個工具是開源的，你可以看到它全部的程式碼。|outdated;corrupted
 Read the license carefully before you use [open source] code in a product.|在產品裡使用開源程式碼之前，要仔細閱讀授權條款。|corrupted;pivot table
 Many companies use [open source] databases instead of paying for one.|很多公司用開源資料庫，不花錢買。|corrupted;unauthorized
+The researchers made their code [open source], so anyone can use and improve it.|研究人員把程式碼開放原始碼，所以任何人都能使用和改良。|patent pending;top secret
+Even [open source] software has a license, and you must follow its rules.|即使是開放原始碼軟體也有授權條款，你必須遵守。|out of stock;raw material
+We built the prototype on an [open source] controller, because its design is free to copy.|我們用開放原始碼的控制器製作樣機，因為它的設計可以自由複製。|patent pending;proprietary
 
 @IT department|n.|資訊部門；IT 部門|1
 Call the [IT department] if your computer won't start.|電腦無法開機的話，請打給 IT 部門。|mandatory field;search engine
