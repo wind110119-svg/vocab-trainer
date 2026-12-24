@@ -831,7 +831,7 @@ One blocked [contact hole] is enough to make the whole chip fail.|只要一個�
 The [contact hole] is only 30 nm wide, so it is difficult to fill.|接觸孔只有 30 奈米寬，所以很難填滿。|barrier layer;cleanroom
 Clean the bottom of the [contact hole] before you deposit the metal.|沉積金屬之前，先清潔接觸孔的底部。|carrier gas;edge bead
 
-@via#2|n.|導通孔；介層窗|3|pack
+@via#2|n.|導通孔；介層窗|3|pack,elec
 A [via] connects a metal line to another one on the layer below.|導通孔把一條金屬線連接到下面那層的另一條線。|trench;scratch
 The [via] missed the metal line, so the circuit is open.|導通孔沒有對到金屬線，所以電路斷開了。|dose;particle counter
 A void inside the copper [via] made its resistance too high.|銅導通孔裡的空洞讓它的電阻過高。|insulator;notch
@@ -841,6 +841,9 @@ Two [vias] in parallel are safer than one, in case one of them fails.|並排兩�
 A copper-filled [via] carries the signal from the top of the substrate to the bottom.|填滿銅的導通孔，把訊號從基板上層傳到下層。|reticle;photon
 The laser drills each [via] through the insulating film down to the copper below.|雷射鑽穿絕緣膜，一直鑽到下方的銅，做出每個導通孔。|plasma;wavelength
 A crack in the [via] opened the circuit only when the board was hot.|導通孔裡的裂痕，只有在電路板發熱時才會造成斷路。|slurry;recipe
+The signal changes from layer 1 to layer 4 through a [via].|訊號經由導通孔從第 1 層換到第 4 層。|jumper;fiducial
+Place several [vias] under the hot chip to carry the heat to the back of the board.|在發熱的晶片底下放幾個導通孔，把熱導到板子背面。|fuse;silkscreen
+Do not put an open [via] in a pad, because the solder will run down into the hole.|不要在銲墊上放沒塞孔的導通孔，因為錫會往孔裡流。|jumper;fiducial
 
 @bias|n.|偏壓|3
 A higher [bias] pulls the ions toward the wafer with more force.|偏壓越高，就會用更大的力量把離子拉向晶圓。|humidity;wavelength

@@ -207,7 +207,7 @@ Light can reach a [bare die] and change its readings, so test it in the dark.|�
 We glue the [bare die] directly onto the board and then cover it with epoxy.|我們把裸晶片直接黏在電路板上，再用環氧樹脂蓋住。|carrier gas;air shower
 The [bare die] is delivered on tape or in a small tray, without any leads or molding.|裸晶片以膠帶或小托盤出貨，沒有任何引腳或膠體。|test program;clean room
 
-@pick and place|n./v.|取放（吸起再放到定位）|2|auto
+@pick and place|n./v.|取放（吸起再放到定位）|2|auto,elec
 The [pick and place] machine lifts each chip and puts it on the board.|取放機吸起每顆晶片，再放到電路板上。|wet etching;spin coating
 In [pick and place], a vacuum nozzle grabs the part and moves it to its position.|取放時，真空吸嘴吸住零件並移到定位。|back grinding;annealing
 The [pick and place] speed is 20,000 parts per hour.|取放速度是每小時 20,000 個零件。|melt flow index;humidity
@@ -217,6 +217,9 @@ We use a robot for simple [pick and place] work, such as moving parts from a tra
 A SCARA robot does this [pick and place] job in 0.4 seconds.|SCARA 機器人用 0.4 秒完成這個取放動作。|injection molding;heat treatment
 With a camera, the robot can [pick and place] parts that lie in any direction.|有了相機，不管零件朝哪個方向，機器人都能取放。|break down;melt
 The [pick and place] head has eight nozzles, so it carries eight parts at once.|取放頭有八個吸嘴，所以一次能搬八個零件。|heat treatment;lithography
+Load the reels into the [pick and place] machine before you start the new board.|開始做新板子之前，先把料盤裝到貼片機上。|wave soldering;in-circuit test
+We set 40 parts by hand, because our [pick and place] machine cannot hold such a big connector.|我們手工放了 40 顆零件，因為貼片機吸不起這麼大的連接器。|laser marking;in-circuit test
+The [pick and place] program uses the X and Y position of every part on the board.|貼片程式會用到板子上每個零件的 X、Y 座標。|purchase order;wave soldering
 
 @tweezers|n.|鑷子|2|med
 Use [tweezers] to pick up the small chip, not your fingers.|請用鑷子夾起小晶片，不要用手指。|goggles;beaker
@@ -313,13 +316,16 @@ Cable covers cause a lot of [outgassing], so use special vacuum cables in the ch
 The pressure drops slowly because of [outgassing] from the new O-rings.|因為新 O 型環的釋氣，壓力下降得很慢。|calibration;lighting
 Stainless steel has very low [outgassing], so it is a good material for vacuum chambers.|不鏽鋼的釋氣量很低，所以是真空腔體的好材料。|vibration;lighting
 
-@stencil|n.|鋼板；印刷模板（印錫膏用）|2
+@stencil|n.|鋼板；印刷模板（印錫膏用）|2|elec
 The solder paste is pushed through the holes in the [stencil] onto the board.|錫膏透過鋼板上的孔印到電路板上。|capillary;reel
 Wipe the bottom of the [stencil] after every ten prints.|每印十次，就要擦拭鋼板底面。|plasma;solder ball
 The thickness of the [stencil] decides how much solder paste goes on each pad.|鋼板的厚度決定每個銲墊上印多少錫膏。|reel;heat sink
 A hole in the [stencil] was blocked, so one pad got no paste.|鋼板上有一個孔堵住了，所以有一個銲墊沒有印到錫膏。|tweezers;flux
 The [stencil] is a thin steel sheet with openings cut by laser.|鋼板是一片薄鋼板，上面有雷射切割的開孔。|epoxy;underfill
 He held the [stencil] against the wall and sprayed paint through the letters.|他把鏤空模板貼在牆上，透過字母的開孔噴漆。|ladder;bucket
+We changed the pad size, so we need to order a new [stencil] for printing the paste.|我們改了銲墊尺寸，所以要重訂一片印錫膏用的鋼板。|soldering iron;feeder
+Line up the holes in the [stencil] with the pads before you spread the paste.|刮錫膏之前，先把鋼板的孔和銲墊對齊。|breadboard;ribbon cable
+The paste stuck in the small holes of the [stencil], because nobody had washed it.|鋼板沒有人洗，錫膏就卡在小孔裡。|jumper;breadboard
 
 @die shear test|n.|晶片推力測試（測試黏得牢不牢）|3
 In a [die shear test], a tool pushes the side of the chip until it breaks loose.|晶片推力測試用工具從側面推晶片，直到它脫落。|visual inspection;leak test
@@ -515,21 +521,27 @@ A nickel layer in the [under-bump metallization] stops the solder from reaching 
 The bump fell off, because the [under-bump metallization] below it was too thin.|凸塊掉了，因為下方的凸塊下金屬層太薄。|wafer notch;test program
 We sputter the [under-bump metallization] before we plate the solder on top of it.|我們先濺鍍凸塊下金屬層，再在上面電鍍銲錫。|glass fiber;molding compound
 
-@reflow|n./v.|迴焊；回流（加熱讓銲錫熔化再凝固）|2
+@reflow|n./v.|迴焊；回流（加熱讓銲錫熔化再凝固）|2|elec
 During [reflow], the solder melts and joins the chip to the board.|迴焊時，銲錫會熔化，把晶片接合到電路板上。|dicing;back grinding
 The boards pass through a [reflow] oven that has ten heating zones.|電路板會通過一台有十個加熱區的迴焊爐。|probe;storage
 The peak temperature in [reflow] is about 245°C for lead-free solder.|無鉛銲錫迴焊的峰值溫度約為 245°C。|sampling;storage
 Heat the board again to [reflow] the solder and fix the bad joint.|把電路板再加熱一次，讓銲錫重新熔化，修好不良的銲點。|polish;grind
 Moisture in the package turns to steam during [reflow] and can crack the plastic.|封裝體裡的濕氣在迴焊時會變成蒸汽，可能使塑膠裂開。|storage;dicing
 If the [reflow] is too short, some of the solder paste will not melt.|迴焊時間太短的話，部分錫膏會沒有熔化。|warranty;dicing
+Run a thermocouple through the oven to record the [reflow] temperature of the board.|讓熱電偶跟著過爐，記錄板子的迴焊溫度。|silkscreen;storage
+The plastic connector melted in the [reflow] oven, so we now solder it by hand.|塑膠連接器在迴焊爐裡熔掉了，所以現在改用手焊。|laundry;storage
+Parts on the bottom side go through [reflow] twice, once for each side of the board.|底面的零件會經過兩次迴焊，板子兩面各一次。|storage;packaging
 
-@flux|n.|助焊劑|2
+@flux|n.|助焊劑|2|elec
 [Flux] removes the oxide from the metal, so the solder can stick to it.|助焊劑去除金屬上的氧化物，讓銲錫能黏上去。|dust;sealant
 Clean off the leftover [flux] after soldering, or it may corrode the leads.|銲接後要把殘留的助焊劑清乾淨，否則可能腐蝕引腳。|gold wire;silicon
 Without [flux], the solder rolled off the dirty copper like water off wax.|沒有助焊劑時，銲錫就像水滴在蠟上一樣，從髒的銅面滾開。|grease;paint
 Dip the bumps in [flux] before you place the chip on the substrate.|把晶片放到基板之前，先將凸塊沾上助焊劑。|cement;photoresist
 Old [flux] works poorly, so the metal stays oxidized and the joints look dull.|放太久的助焊劑效果差，金屬表面仍有氧化物，銲點看起來也暗淡。|nitrogen;wax
 This solder wire has [flux] inside it, so you do not need to add any.|這種銲錫絲裡面含有助焊劑，所以不需要另外添加。|water;epoxy
+Brush some [flux] on the old joint, and the solder will flow again.|在舊的焊點上刷一點助焊劑，錫就會再次流動。|glue;conformal coating
+The white powder around the pins is dried [flux], and it wipes off with alcohol.|接腳周圍的白色粉末是乾掉的助焊劑，用酒精就能擦掉。|copper;insulation
+The [flux] smoke is bad for your lungs, so turn on the fan when you solder.|助焊劑的煙對肺不好，焊接時要開風扇。|coolant;copper
 
 @underfill|n.|底部填充膠；底膠|2
 [Underfill] is a liquid epoxy that fills the gap between the chip and the substrate.|底部填充膠是一種液態環氧樹脂，用來填滿晶片和基板之間的間隙。|dicing tape;photoresist
@@ -539,29 +551,38 @@ The [underfill] spreads the stress, so the small bumps do not carry it alone.|�
 A void in the [underfill] left one row of bumps without any support.|底部填充膠裡的一個空洞，讓一整排凸塊沒有任何支撐。|test program;coolant
 Leave enough space beside the chip, so the needle can apply the [underfill].|晶片旁邊要留足夠的空間，讓針頭能點底部填充膠。|heat sink;ultrapure water
 
-@solder joint|n.|銲點；焊點|2
+@solder joint|n.|銲點；焊點|2|elec
 A good [solder joint] is smooth and has no cracks or holes.|良好的銲點表面平滑，沒有裂痕或孔洞。|test program;lead time
 The [solder joint] at the corner of the package usually cracks first.|封裝體角落的銲點通常最先裂開。|scribe line;wafer notch
 Shaking and heat slowly break the [solder joint] between the lead and the board.|振動和熱會慢慢破壞引腳和電路板之間的銲點。|process flow;dicing tape
 We cut through the [solder joint] and looked at it under the microscope.|我們把銲點切開，放在顯微鏡下觀察。|lead time;test time
 Touch the bad [solder joint] with a hot iron, and add a little flux.|用熱烙鐵碰一下不良的銲點，並加一點助焊劑。|photoresist;cooling fan
 X-ray shows the [solder joints] that are hidden under the package.|X 光能顯示藏在封裝體底下的銲點。|test program;exposure
+The heavy capacitor shook in the truck until its [solder joints] cracked.|那顆很重的電容在卡車上一路晃動，最後銲點裂開了。|test point;silkscreen
+Under the microscope, the [solder joint] on pin 5 shows a thin crack around the lead.|在顯微鏡下，第 5 腳的銲點在引腳周圍有一道細裂紋。|test point;ground plane
+Glue the large parts to the board, so the [solder joints] do not carry all the weight.|大型零件要用膠黏在板子上，才不會讓銲點承受全部的重量。|silkscreen;jumper
 
-@solder bridge|n.|錫橋；銲錫橋接（相鄰銲點連在一起）|3
+@solder bridge|n.|錫橋；銲錫橋接（相鄰銲點連在一起）|3|elec
 A [solder bridge] joins two pads that should be separate and causes a short circuit.|錫橋把兩個應該分開的銲墊連在一起，造成短路。|cold joint;solder mask
 Too much solder paste may leave a [solder bridge] between two leads.|錫膏太多可能會在兩支引腳之間留下錫橋。|cold joint;dew point
 Remove the [solder bridge] with a hot iron, and check that the two pins are no longer connected.|用熱烙鐵把錫橋去除，並確認這兩支腳已經不再相連。|cold joint;heat sink
 The gap between the bumps is so small that a [solder bridge] forms easily.|凸塊之間的間隙非常小，所以很容易形成錫橋。|wafer notch;dicing saw
 The tester found a short between pins 7 and 8, and we saw a [solder bridge] there.|測試機發現第 7 腳和第 8 腳短路，我們在那裡看到了錫橋。|cold joint;gate oxide
 Solder mask between the pads helps prevent a [solder bridge].|銲墊之間的防焊層有助於避免錫橋。|power outage;wafer notch
+The two fine-pitch pins were shorted by a tiny [solder bridge], and the supply shut down.|兩支間距很小的接腳被一個小錫橋短路，電源就跳掉了。|cold joint;test point
+Drag a clean iron tip along the leads to take away the [solder bridge].|用乾淨的烙鐵頭沿著引腳拖過去，就能清掉錫橋。|ground plane;test point
+Printing less paste on each pad stopped the [solder bridges] between the pins.|每個銲墊少印一點錫膏後，接腳之間就不再出現錫橋了。|cold joint;test point
 
-@cold joint|n.|冷焊；虛焊（銲錫沒完全熔合的不良銲點）|3
+@cold joint|n.|冷焊；虛焊（銲錫沒完全熔合的不良銲點）|3|elec
 A [cold joint] forms when the solder does not get hot enough to melt fully.|銲錫溫度不夠高、沒有完全熔化時，就會形成冷焊。|solder bridge;burn mark
 The [cold joint] looks dull and rough, and it breaks with a light pull.|冷焊點看起來暗淡粗糙，輕輕一拉就斷。|heat sink;test program
 The signal comes and goes, because there is a [cold joint] on pin 3.|訊號時有時無，因為第 3 腳有冷焊。|copper pillar;heat sink
 Raise the peak temperature by ten degrees to avoid another [cold joint].|把峰值溫度提高十度，避免再出現冷焊。|burn mark;scribe line
 Heat the [cold joint] again until the solder flows and becomes shiny.|把冷焊點再次加熱，直到銲錫流動並變得光亮。|solder mask;test socket
 The big metal plate took the heat away, and the result was a [cold joint].|大片金屬板把熱帶走，結果造成冷焊。|burn mark;solder bridge
+Tap the board gently; if the LED flickers, look for a [cold joint].|輕敲板子，如果 LED 會閃，就去找有沒有虛焊。|test point;ground plane
+The iron was removed too early, which left a gray [cold joint] with a rough surface.|烙鐵太早移開，留下一個灰灰的、表面粗糙的虛焊點。|heat sink;test point
+The connector worked for a month, and then a [cold joint] opened and cut the power.|連接器正常用了一個月，後來有個虛焊點斷開，電就斷了。|test point;ground plane
 
 @wetting|n.|潤濕（銲錫、液體在表面鋪開並附著）|3
 Good [wetting] means that the molten solder spreads out and sticks to the metal.|潤濕良好表示熔化的銲錫會鋪開並附著在金屬上。|dicing;chipping
@@ -635,29 +656,38 @@ The wafer is very thin, so it may crack if the [debonding] force is too high.|�
 Put the wafer on a tape frame before [debonding], or it will have no support.|解接合之前先把晶圓放到膠帶框架上，否則它會沒有支撐。|doping;outsourcing
 The glass can be cleaned and used again after [debonding].|玻璃在解接合後可以清洗，再重複使用。|doping;epitaxy
 
-@solder mask|n.|防焊層；綠漆|3
+@solder mask|n.|防焊層；綠漆|3|elec
 The green layer on a circuit board is the [solder mask].|電路板上那層綠色的就是防焊層。|seed layer;dicing tape
 The [solder mask] covers the copper lines and leaves only the pads open.|防焊層蓋住銅線路，只露出銲墊。|test program;gold wire
 Without a [solder mask], solder could flow between the pads and short them.|沒有防焊層的話，銲錫可能會流到銲墊之間造成短路。|grinding wheel;heat sink
 The opening in the [solder mask] was too small, so the ball could not reach the pad.|防焊層的開口太小，所以錫球碰不到銲墊。|carrier gas;test program
 A scratch in the [solder mask] exposed the copper, and it started to oxidize.|防焊層上的刮痕讓銅露出來，並開始氧化。|ultrapure water;gold wire
 Most [solder masks] are green, but black and blue ones are also common.|大多數防焊層是綠色的，但黑色和藍色也很常見。|yellow light;native oxide
+Scrape off a little of the green [solder mask] to reach the copper trace.|把綠色的防焊層刮掉一點，就能碰到銅走線。|ground plane;silkscreen
+We chose black [solder mask], because the customer will see the board through the clear cover.|我們選了黑色的防焊漆，因為客戶會透過透明外蓋看到板子。|flux;solder paste
+There was no [solder mask] between the pins, so the solder joined them together.|接腳之間沒有防焊層，所以錫把它們連在一起了。|ground plane;silkscreen
 
-@solder paste|n.|錫膏|2
+@solder paste|n.|錫膏|2|elec
 [Solder paste] is a mix of tiny solder balls and flux.|錫膏是微小錫粒和助焊劑的混合物。|molding compound;slurry
 Print the [solder paste] on the pads, and then place the parts on top.|先把錫膏印在銲墊上，再把零件放上去。|dicing tape;coolant
 Keep the [solder paste] in the refrigerator, and let it warm up before use.|錫膏要放在冰箱裡，使用前先讓它回溫。|stencil;tweezers
 Too little [solder paste] leaves a weak joint, and too much causes a short circuit.|錫膏太少會讓銲點太弱，太多則會造成短路。|cleaning agent;photoresist
 The [solder paste] holds the parts until it melts in the oven.|錫膏在爐中熔化之前，會先把零件黏住。|deionized water;solder mask
 A camera measures how much [solder paste] was printed on each pad.|相機會量測每個銲墊上印了多少錫膏。|lead time;underfill
+The [solder paste] was left out all night, so it dried and will not print well.|錫膏放在外面一整晚，已經乾掉，印不好了。|ribbon cable;conformal coating
+Print height is checked first, because most bad joints start with poor [solder paste] printing.|要先檢查印刷高度，因為多數焊接不良都是錫膏沒印好造成的。|silkscreen;conformal coating
+For the prototype, we pushed [solder paste] onto each pad with a syringe.|做原型的時候，我們用針筒把錫膏擠到每個銲墊上。|conformal coating;insulation
 
-@lead-free|adj.|無鉛的|2
+@lead-free|adj.|無鉛的|2|elec
 [Lead-free] solder contains no lead, so it is safer for people and the environment.|無鉛銲錫不含鉛，所以對人和環境比較安全。|flammable;corrosive
 European rules made most electronics makers switch to [lead-free] solder.|歐洲的法規讓大多數電子廠改用無鉛銲錫。|counterfeit;toxic
 Common [lead-free] solder melts at about 217°C, higher than old tin-lead solder.|常見的無鉛銲錫約在 217°C 熔化，比舊的錫鉛銲錫高。|pneumatic;waterproof
 The product is not [lead-free]; the lab found 2% lead in the plating.|這個產品不是無鉛的，實驗室在鍍層裡驗出 2% 的鉛。|toxic;metallic
 This paint is [lead-free], so it is safe to use on children's toys.|這種油漆是無鉛的，所以用在兒童玩具上很安全。|toxic;explosive
 Do not mix [lead-free] boards with boards that contain lead.|不要把無鉛的電路板和含鉛的電路板混在一起。|ready;busy
+We keep one iron for [lead-free] solder only, so no lead gets on the new boards.|我們留一支烙鐵專門焊無鉛錫，新板子才不會沾到鉛。|wireless;insulating
+Boards sold in Europe must be [lead-free], so the old tin-lead solder cannot be used.|在歐洲販售的板子必須無鉛，所以不能用以前的錫鉛銲料。|waterproof;magnetic
+[Lead-free] joints often look a bit dull, even when they are good.|無鉛銲點就算是良品，看起來也常常有點霧霧的。|wireless;analog
 
 @fine-pitch|adj.|細間距的（接點排列很密的）|3
 In a [fine-pitch] package, the balls are only 0.4 mm apart.|在細間距封裝裡，錫球的間隔只有 0.4 mm。|oversized;pneumatic
@@ -692,13 +722,16 @@ This package has three [redistribution layers] instead of a separate substrate.|
 A crack in the copper of the [redistribution layer] cut the signal to the ball.|重佈線層的銅裂開，切斷了通往錫球的訊號。|molding compound;carrier gas
 We build the [redistribution layer] by coating, exposing, and plating the lines.|我們用塗佈、曝光和電鍍線路的方式做出重佈線層。|grinding wheel;purchase order
 
-@trace#3|n.|（電路板、基板上的）走線；線路|2
+@trace#3|n.|（電路板、基板上的）走線；線路|2|elec
 A copper [trace] on the board carries the signal from one chip to another.|電路板上的銅走線，把訊號從一顆晶片傳到另一顆。|stencil;flux
 The [trace] is broken near the connector, so no current reaches the LED.|走線在連接器附近斷了，所以電流到不了 LED。|flux;wafer
 Make the power [trace] wider, because it must carry 5 amps.|把電源走線加寬，因為它必須承載 5 安培。|solder mask;flux
 Two [traces] run side by side, and one picks up noise from the other.|兩條走線並排，其中一條會受到另一條的雜訊干擾。|fuse;wafer
 Keep the clock [trace] as short as possible to protect the signal.|時脈走線要盡量短，以保護訊號。|battery;flux
 The substrate has [traces] only 10 microns wide, printed on both sides.|這片基板兩面都有寬度只有 10 微米的走線。|stencil;screw
+Use a sharp knife to cut the [trace], and the two chips are no longer connected.|用銳利的刀片把走線割斷，兩顆晶片就不再相連。|silkscreen;solder mask
+A 0.1 mm [trace] will burn like a fuse if you put 10 amps through it.|0.1 mm 的走線如果通過 10 安培，會像保險絲一樣燒斷。|heat sink;stencil
+Do not route the sensor [trace] next to the motor driver.|感測器的走線不要拉在馬達驅動器旁邊。|reel;silkscreen
 
 @build-up film|n.|增層膜（IC 載板的絕緣膜，如 ABF）|3
 [Build-up film] is the insulating sheet between the copper layers of a substrate.|增層膜是基板各銅層之間的絕緣膜。|gold wire;solder paste
@@ -805,21 +838,27 @@ The metal pad under a [QFN] is soldered to the board to remove heat.|QFN 底部�
 A saw cuts the molded strip into single [QFNs] at the end of the line.|在產線最後，切割機把壓模好的料條切成單顆的 QFN。|motherboard;ingot
 A [QFN] is small and cheap, so it suits simple chips with fewer than 100 connections.|QFN 又小又便宜，適合接點少於 100 個的簡單晶片。|motherboard;scanner
 
-@surface-mount|adj.|表面黏著的（零件貼在板面，不穿孔）|2
+@surface-mount|adj.|表面黏著的（零件貼在板面，不穿孔）|2|elec
 [Surface-mount] parts are soldered on top of the board, so no holes are needed.|表面黏著零件焊在電路板表面，所以不需要鑽孔。|hydraulic;ultrasonic
 Most phone parts are [surface-mount], because they are small and need no long legs.|大多數手機零件是表面黏著型，因為它們體積小，又不需要長接腳。|edible;handmade
 This connector has pins that go through the board; it is not a [surface-mount] type.|這個連接器的接腳會穿過電路板，它不是表面黏著型。|hydraulic;metallic
 The line places [surface-mount] parts on solder paste and then sends the board to the oven.|產線把表面黏著零件放在錫膏上，再把電路板送進爐子。|hydraulic;disposable
 Changing to [surface-mount] parts let us use both sides of the board.|改用表面黏著零件後，我們就能利用電路板的兩面。|broken;oversized
 A [surface-mount] resistor can be smaller than a grain of rice.|表面黏著電阻可以比一粒米還小。|hydraulic;heavy-duty
+[Surface-mount] parts are soldered onto pads, so the board needs no holes for them.|表面黏著零件直接焊在銲墊上，板子不用為它們鑽孔。|through-hole;wireless
+These [surface-mount] resistors are so small that we hold them with tweezers.|這些表面黏著電阻小到要用鑷子夾。|through-hole;three-phase
+We changed to [surface-mount] parts, because the long leads of the old ones took up both sides.|我們改用表面黏著零件，因為舊零件的長引腳會佔用板子兩面。|through-hole;rechargeable
 
-@motherboard|n.|主機板|2
+@motherboard|n.|主機板|2|elec
 The processor, the memory, and the power cable all plug into the [motherboard].|處理器、記憶體和電源線都插在主機板上。|heat sink;keyboard
 The computer will not start, because the [motherboard] is damaged.|電腦無法開機，因為主機板壞了。|solder paste;mouse
 A large BGA was pulled off the [motherboard] when the server fell.|伺服器摔落時，一顆大型 BGA 從主機板上被扯了下來。|wafer;invoice
 Check that the [motherboard] has a free slot for the new card.|確認主機板上有空的插槽可以裝新的卡。|wafer map;solder ball
 The [motherboard] is the main circuit board that connects every part of a computer.|主機板是連接電腦每個零件的主要電路板。|lead frame;password
 He removed the screws and lifted the [motherboard] out of the case.|他拆下螺絲，把主機板從機殼裡拿出來。|firmware;software
+The camera module plugs into a slot on the [motherboard] of the industrial computer.|相機模組插在工業電腦主機板的插槽上。|breadboard;ribbon cable
+A leaking capacitor on the [motherboard] made the controller restart again and again.|主機板上有一顆電容漏液，讓控制器一再重新開機。|power cord;light bulb
+We design a small board for our circuit and buy a standard [motherboard] for the computer.|我們自己設計電路用的小板子，電腦用的主機板就買標準品。|breadboard;solar panel
 
 @laser marking|n.|雷射刻印；雷射打標|2|optic
 [Laser marking] writes the logo and the lot number on top of the package.|雷射刻印把商標和批號刻在封裝體上表面。|back grinding;die attach
@@ -840,13 +879,16 @@ Packages without leads, such as the BGA, do not need [trim and form].|BGA 這類
 Wrong settings in [trim and form] bent the legs too far, and the units failed coplanarity.|切腳成形的設定錯誤，把接腳彎得太多，所以共面度不合格。|wafer sort;laser marking
 We plate the leads first, and then we [trim and form] them.|我們先電鍍引腳，再把它們切斷成形。|log in;shut down
 
-@pin#3|n.|（晶片、連接器的）接腳；針腳|1
+@pin#3|n.|（晶片、連接器的）接腳；針腳|1|elec
 [Pin] 1 is marked with a small dot on the corner of the package.|第 1 腳用封裝體角落的小圓點標示。|wafer;flux
 Connect the 5-volt supply to [pin] 8 of the chip.|把 5 伏特電源接到晶片的第 8 腳。|flux;recipe
 One [pin] of the plug is bent, so it does not go into the socket.|插頭有一支針腳彎了，所以插不進插座。|solder paste;wafer
 The voltage on this [pin] stays at zero, so the chip sends no signal.|這支接腳的電壓一直是零，所以晶片沒有送出訊號。|label;coolant
 The datasheet lists the name and the function of every [pin].|規格書列出每支接腳的名稱和功能。|tray;warehouse
 The chip has 16 [pins], eight on each side.|這顆晶片有 16 支接腳，每側八支。|foundry;scribe line
+Count the [pins] on the connector before you order the cable.|訂電纜之前，先數一下連接器有幾支針腳。|fuse;coil
+The schematic shows that [pin] 4 goes to ground, but on the board it goes nowhere.|電路圖上第 4 腳接地，但板子上哪裡都沒接。|frequency;polarity
+Do not touch the [pins] of the chip with bare hands.|不要空手碰觸晶片的接腳。|coil;reel
 
 @heat spreader|n.|散熱蓋；均熱片|2
 The [heat spreader] is a metal lid that carries heat from the chip to a wider area.|散熱蓋是一片金屬蓋，把晶片的熱帶到更大的面積。|test socket;solder mask
@@ -888,13 +930,16 @@ We test [hermetic] packages with helium to find very small leaks.|我們用氦�
 A crack in the glass broke the [hermetic] seal, and water got inside.|玻璃上的裂痕破壞了氣密封，水就跑了進去。|porous;flammable
 The lid is welded on to make the package completely [hermetic].|蓋子焊上去後，封裝體就完全氣密。|porous;disposable
 
-@reel|n.|捲盤；線盤|2
+@reel|n.|捲盤；線盤|2|elec
 The parts are shipped on a [reel], which looks like a large film roll.|零件捲在捲盤上出貨，捲盤看起來像一大捲底片。|beaker;stencil
 One [reel] holds 3,000 chips on a long plastic tape.|一個捲盤的長塑膠帶上裝有 3,000 顆晶片。|wafer;magnifying glass
 Put the [reel] on the feeder, and pull the tape into the machine.|把捲盤裝到供料器上，再把帶子拉進機台。|heat sink;reticle
 The label on the [reel] shows the part number and the quantity.|捲盤上的標籤標示料號和數量。|kerf;plasma
 When the [reel] is empty, the machine stops and asks for a new one.|捲盤用完時，機台會停下來要求更換新的。|oven;capillary
 He wound the garden hose back onto its [reel].|他把花園的水管捲回捲盤上。|ladder;stencil
+We need only fifty resistors, but the supplier sells them by the [reel] of 5,000.|我們只需要五十顆電阻，但供應商是以 5,000 顆一盤來賣。|pad;amplifier
+The operator put the wrong [reel] on the feeder, so 200 boards got the wrong capacitor.|作業員把錯的料盤裝到供料器上，結果 200 塊板子都裝錯電容。|stencil;pad
+Scan the barcode on each [reel] before you load it into the machine.|每一盤料上機之前，都要先掃描料盤上的條碼。|test point;trace
 
 @tape and reel|n.|捲帶包裝（零件放入載帶再捲起）|3
 In [tape and reel], each chip sits in a small pocket of a long plastic tape.|捲帶包裝是把每顆晶片放在長塑膠帶的小凹槽裡。|wafer sort;burn-in
@@ -1329,13 +1374,16 @@ Putting the open parts in a dry cabinet stops the [floor life] clock.|把已開�
 Parts at level 1 have an unlimited [floor life], so no dry bag is needed.|第 1 級零件的現場壽命沒有限制，所以不需要乾燥袋。|loop height;exchange rate
 Record when you open the bag, so that you know how much [floor life] is left.|記下開袋的時間，這樣才知道現場壽命還剩多少。|pin count;test coverage
 
-@electrostatic discharge|n.|靜電放電（ESD）|2
+@electrostatic discharge|n.|靜電放電（ESD）|2|elec
 [Electrostatic discharge] from your finger can kill a chip, even if you feel nothing.|手指的靜電放電可能毀掉晶片，即使你毫無感覺。|thermal expansion;outgassing
 Wear a wrist strap to protect the chips from [electrostatic discharge].|戴上靜電手環，保護晶片不受靜電放電損壞。|wire sweep;residual stress
 [Electrostatic discharge] is more common in dry winter air.|靜電放電在乾燥的冬天空氣中更常發生。|popcorning;corrosion
 The chip has special diodes at its pins to survive [electrostatic discharge].|晶片在接腳處有特殊的二極體，用來承受靜電放電。|dicing;chipping
 Plastic bags can build up a charge and cause [electrostatic discharge], so use antistatic ones.|塑膠袋可能累積電荷而造成靜電放電，所以要用防靜電袋。|wire sweep;popcorning
 We test each design with a 2,000-volt pulse to check its [electrostatic discharge] protection.|我們用 2,000 伏特的脈衝測試每種設計，檢查它的靜電放電防護。|gravity;fall protection
+Put on a grounded wrist strap before you open the bag, to prevent [electrostatic discharge].|打開袋子前先戴上接地手環，防止靜電放電。|power outage;voltage drop
+The board failed after someone handled it without gloves, probably because of [electrostatic discharge].|有人沒戴手套就拿板子，之後板子就壞了，可能是靜電放電造成的。|power factor;alternating current
+A small diode next to the USB port protects the board against [electrostatic discharge].|USB 埠旁邊的小二極體能保護板子不受靜電放電損害。|humidity;voltage drop
 
 @electromigration|n.|電遷移（大電流把金屬原子推走）|3
 [Electromigration] happens when a strong current slowly pushes metal atoms along the wire.|強電流慢慢把導線裡的金屬原子推走，就是電遷移。|popcorning;outgassing

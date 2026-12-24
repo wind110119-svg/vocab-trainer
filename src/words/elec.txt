@@ -1645,3 +1645,187 @@ Leave some space on the [DIN rail] for future modules.|DIN 軌道上留一些空
 Cut the [DIN rail] to length and fix it with two screws.|把 DIN 軌道裁成需要的長度，用兩顆螺絲固定。|heat sink;solar panel
 The breakers are mounted side by side on the [DIN rail].|斷路器一個接一個並排裝在 DIN 軌道上。|solar panel;cooling fan
 Use an end stop on the [DIN rail] so the terminals do not slide.|在 DIN 軌道上加端板，端子才不會滑動。|heat sink;solar panel
+
+@pad|n.|銲墊；焊盤（板子上焊接零件的銅面）|2|pack
+The [pad] is the small copper area where the lead is soldered.|銲墊是用來焊接引腳的小塊銅面。|jumper;relay
+Too much heat lifted the [pad] off the board, and it cannot be soldered again.|加熱過度讓銲墊從板子上翹起來，沒辦法再焊了。|terminal block;fuse
+Each chip resistor sits on two [pads], one at each end.|每顆晶片電阻都跨在兩個銲墊上，一端一個。|reel;stencil
+Solder did not stick, because the copper on the [pad] was oxidized.|銲墊的銅面氧化了，所以錫吃不上去。|heat sink;enclosure
+Make the [pad] a little longer than the lead, so there is room for solder.|銲墊要比引腳長一點，才有空間讓錫附著。|insulation;fuse
+This chip has a large metal [pad] underneath that carries heat into the board.|這顆晶片底下有一塊大的金屬銲墊，把熱導到板子上。|insulation;reel
+
+@inductor|n.|電感；電感器|3
+An [inductor] is a coil of wire that stores energy in a magnetic field.|電感就是一圈圈的線圈，用磁場儲存能量。|insulator;encoder
+The [inductor] smooths the current at the output of the power supply.|電感讓電源供應器輸出的電流更平穩。|buzzer;connector
+We wound twenty turns of copper wire around a ferrite core to make an [inductor].|我們在鐵氧體磁芯上繞了二十圈銅線，做成一個電感。|LED;encoder
+We give the value of this [inductor] in henries, not in ohms or farads.|電感的數值單位是亨利，不是歐姆或法拉。|resistor;capacitor
+The [inductor] hums, because its winding shakes when the current changes.|電感會嗡嗡叫，因為電流變化時繞組會震動。|resistor;diode
+An [inductor] resists sudden changes in current, while a capacitor resists sudden changes in voltage.|電感會抵抗電流的突然變化，電容則抵抗電壓的突然變化。|LED;insulator
+
+@through-hole#2|adj.|插件式的；穿孔安裝的（引腳穿過電路板）|3|pack
+The leads of a [through-hole] part go into the board and are soldered on the other side.|插件式零件的引腳會穿進板子，在另一面焊接。|surface-mount;wireless
+Big connectors are often [through-hole], because the leads hold them firmly to the board.|大型連接器常用插件式的，因為引腳能把它牢牢固定在板子上。|surface-mount;waterproof
+Cut the long legs of the [through-hole] parts after you solder them.|插件式零件焊好以後，把過長的腳剪掉。|surface-mount;digital
+[Through-hole] resistors have two long wires that you bend and push into the board.|插件式電阻有兩根長長的腳，要折彎後插進板子。|surface-mount;rechargeable
+We had to drill the board, because the new switch is a [through-hole] type.|新的開關是插件式的，所以我們得在板子上鑽孔。|surface-mount;lead-free
+Workers insert the [through-hole] capacitors by hand, and then the board goes to wave soldering.|作業員用手把插件式電容插上去，然後板子送去過波焊。|surface-mount;fine-pitch
+
+@silkscreen|n.|絲印（電路板上印的文字和符號）；網版印刷|3
+The white letters and part numbers printed on the board are the [silkscreen].|板子上印的白色文字和零件編號就是絲印。|solder mask;barcode
+The [silkscreen] shows which way to place the diode.|絲印會標出二極體要朝哪個方向放。|ground plane;solder mask
+There is no space for text, so we removed the part names from the [silkscreen].|沒有空間放文字，所以我們把零件名稱從絲印上拿掉了。|solder paste;purchase order
+Do not print the [silkscreen] over the pads, or the solder will not stick.|絲印不要印到銲墊上，否則錫會吃不上去。|solder joint;solder paste
+The [silkscreen] says "R12", but the parts list calls this resistor R21.|絲印寫的是「R12」，但零件表把這顆電阻寫成 R21。|firmware;solder mask
+Add the board name and the revision to the [silkscreen], so that people can read them.|把板名和版次加到絲印上，讓大家看得到。|solder mask;solder paste
+
+@gerber file|n.|Gerber 檔（電路板製造用的圖檔）|3|drawing
+Send the [gerber files] to the board maker, and they will quote a price.|把 Gerber 檔寄給板廠，他們就會報價。|gold wire;log
+A [gerber file] describes the copper, solder mask, and silkscreen of one board layer.|Gerber 檔描述電路板某一層的銅箔、防焊和絲印。|ladder diagram;purchase order
+The factory cannot make the board from the schematic; it needs the [gerber files].|工廠沒辦法用電路圖做板子，需要 Gerber 檔。|wiring diagram;test report
+Open the [gerber file] in a viewer and check every hole before you order the boards.|訂板子之前，先用檢視軟體打開 Gerber 檔，檢查每一個孔。|packing list;ladder diagram
+The stencil maker cuts the openings from the solder paste layer in our [gerber files].|鋼板廠依照我們 Gerber 檔裡的錫膏層來切割開孔。|purchase order;wiring diagram
+We changed the layout but forgot to export new [gerber files], so the old boards were made.|我們改了布線卻忘了重新匯出 Gerber 檔，結果做成了舊版的板子。|test report;packing list
+
+@soldering iron|n.|烙鐵；電烙鐵|2
+Clean the tip of the [soldering iron] on a wet sponge before each joint.|每焊一點之前，先把烙鐵頭在濕海綿上擦乾淨。|multimeter;clamp meter
+Touch the lead and the pad with the [soldering iron], and then add solder.|用烙鐵頭同時碰引腳和銲墊，再加錫。|oscilloscope;tweezers
+Put the hot [soldering iron] back in its stand when you are not using it.|烙鐵很燙，不用的時候要放回架子上。|multimeter;circuit breaker
+Set the [soldering iron] to 350°C for lead-free solder.|焊無鉛錫時，把烙鐵調到 350°C。|clamp meter;oscilloscope
+He burned his finger on the [soldering iron] while he was fixing the board.|他修板子的時候，手指被烙鐵燙傷了。|oscilloscope;clamp meter
+The tip of the [soldering iron] is too big for these tiny parts.|這支烙鐵的頭太大，不適合這麼小的零件。|cooling fan;extension cord
+
+@jumper|n.|跳線；短路帽|3
+Move the [jumper] from pins 1 and 2 to pins 2 and 3 to select 24 volts.|把跳線帽從 1、2 腳移到 2、3 腳，就能選擇 24 伏特。|capacitor;fuse
+We soldered a [jumper] wire across the broken trace as a quick fix.|我們在斷掉的走線上焊了一條跳線，先應急。|ribbon cable;power cord
+The board has a small [jumper] that connects two pins to turn on test mode.|板子上有一個小跳線帽，把兩支腳接在一起就能進入測試模式。|transformer;heat sink
+Remove the [jumper], so the two circuits are no longer connected.|把跳線拿掉，這兩個電路就不再相連。|insulator;enclosure
+If the [jumper] is missing, the two pins stay open, and the drive will not start.|如果少了跳線，這兩支腳就是斷開的，驅動器不會啟動。|heat sink;insulator
+Later versions use software settings instead of [jumpers] to set the address.|後來的版本改用軟體設定位址，不再用跳線。|cooling fan;light bulb
+
+@microcontroller|n.|微控制器；單晶片|3|it
+The [microcontroller] reads the sensor and runs a small program to control the valve.|微控制器讀取感測器訊號，執行一個小程式來控制閥門。|transformer;resistor
+A [microcontroller] has a processor, memory, and inputs and outputs in one chip.|微控制器把處理器、記憶體和輸入輸出都放在同一顆晶片裡。|rectifier;relay
+Load the new firmware into the [microcontroller] through the USB port.|透過 USB 埠把新的韌體燒進微控制器。|transformer;circuit breaker
+We need a [microcontroller] with more memory, because the code no longer fits.|程式碼已經放不下了，我們需要記憶體更大的微控制器。|relay;connector
+Most washing machines and toys use a cheap [microcontroller] as their brain.|多數洗衣機和玩具都用便宜的微控制器當大腦。|contactor;heat sink
+The program in the [microcontroller] got stuck, and the board had to be reset.|微控制器裡的程式卡住了，板子只好重置。|rectifier;terminal block
+
+@impedance|n.|阻抗|3
+The [impedance] of this signal line must be 50 ohms.|這條訊號線的阻抗必須是 50 歐姆。|voltage;frequency
+Changing the trace width also changes its [impedance].|改變走線寬度也會改變它的阻抗。|polarity;firmware
+If the [impedance] of the cable and the connector do not match, part of the signal reflects back.|如果電纜和接頭的阻抗不匹配，部分訊號就會反射回來。|polarity;price
+For direct current it is simply resistance, but for alternating current we call it [impedance].|直流電時就叫電阻，交流電時則稱為阻抗。|voltage;leakage current
+At high frequency, the [impedance] of a coil rises, so less current flows through it.|頻率高的時候，線圈的阻抗會上升，通過的電流就變少。|length;polarity
+The board maker measures the [impedance] and promises 100 ohms within ten percent.|板廠會量測阻抗，保證在 100 歐姆正負百分之十以內。|frequency;voltage
+
+@conformal coating|n.|三防漆；保護塗層（塗在電路板上防潮防塵）|3|chem
+The [conformal coating] protects the finished circuit board from moisture and dust.|三防漆保護完成的電路板，不受濕氣和灰塵影響。|solder paste;flux
+Spray the [conformal coating] on the board, but keep it off the connectors.|把三防漆噴在板子上，但不要噴到連接器。|solder paste;thermal interface material
+The [conformal coating] glows blue under ultraviolet light, so we can see any missed area.|三防漆在紫外光下會發藍光，所以看得出哪裡漏噴。|stencil;solder paste
+Remove the [conformal coating] with a solvent before you replace the bad chip.|更換壞掉的晶片之前，先用溶劑去除三防漆。|solder joint;ground plane
+The controller works outdoors, so its board needs a [conformal coating] against salt and rain.|這台控制器在戶外使用，板子需要塗三防漆來抵擋鹽分和雨水。|lead frame;ground plane
+The [conformal coating] is only 0.1 mm thick and follows the shape of every part.|三防漆只有 0.1 mm 厚，會貼著每個零件的外形。|heat sink;enclosure
+
+@ground plane|n.|接地層；接地面（整片接地的銅）|3
+A [ground plane] is a large copper area connected to zero volts.|接地層是一大片接到零伏特的銅面。|solder mask;live wire
+Give the noisy circuit a solid [ground plane], so the return current has a short path.|給雜訊大的電路一整片接地層，讓回流電流有短的路徑。|solder mask;silkscreen
+Layer 2 of this four-layer board is a [ground plane], and layer 3 carries power.|這塊四層板的第二層是接地層，第三層走電源。|test point;live wire
+Each decoupling capacitor connects to the [ground plane] through a short via.|每顆去耦電容都透過短短的導通孔接到接地層。|cooling fan;silkscreen
+Do not cut a long slot in the [ground plane], or the signals above it will pick up noise.|不要在接地層上開長槽，否則上方的訊號會受雜訊干擾。|enclosure;silkscreen
+The [ground plane] draws away heat, so this grounded pin is hard to solder.|接地層會把熱帶走，所以這支接地腳很難焊。|silkscreen;solder mask
+
+@wave soldering|n.|波焊（板子通過熔錫波峰焊接）|3|pack
+In [wave soldering], the board passes over a wave of melted solder.|波焊時，板子會從熔化的錫波上方通過。|wire bonding;visual inspection
+[Wave soldering] joins hundreds of through-hole leads in a few seconds.|波焊能在幾秒內焊好幾百支插件引腳。|conformal coating;die attach
+Cover the gold contacts with tape before [wave soldering], or they will be covered in tin.|過波焊之前先用膠帶貼住金手指，不然會沾滿錫。|visual inspection;in-circuit test
+The solder pot for [wave soldering] holds 400 kilos of melted metal.|波焊用的錫爐裝著 400 公斤的熔融金屬。|laser marking;in-circuit test
+The parts on the bottom are glued down so they do not fall off during [wave soldering].|底面的零件用膠固定，過波焊時才不會掉下來。|visual inspection;data entry
+[Wave soldering] left bridges between the pins, so we changed the angle of the conveyor.|波焊後接腳之間出現錫橋，所以我們調整了輸送帶的角度。|laser marking;dicing
+
+@in-circuit test|n.|電路內測試（ICT；用探針逐一測板上零件）|3|qc
+The [in-circuit test] uses many small probes to check each part on the board.|電路內測試用許多小探針檢查板子上的每個零件。|visual inspection;tensile test
+A wrong resistor value was found by [in-circuit test], although the board looked perfect.|板子看起來很完美，但電路內測試發現有一顆電阻值不對。|visual inspection;hardness test
+For [in-circuit test], the board is pressed down onto a bed of nails.|做電路內測試時，板子會被壓在針床上。|X-ray;burn-in
+[In-circuit test] measures single parts, while the functional test checks how the whole board works.|電路內測試量的是個別零件，功能測試則是看整塊板子能不能正常運作。|drop test;system-level test
+Leave test points on the bottom side, so the probes can reach them during [in-circuit test].|底面要留測試點，電路內測試時探針才碰得到。|visual inspection;temperature cycling
+We build only fifty boards a year, so a bed of nails for [in-circuit test] costs too much.|我們一年只做五十塊板子，為電路內測試做針床不划算。|visual inspection;data entry
+
+@test point|n.|測試點（電路板上供量測用的接點）|2
+Put the probe on the [test point] and read the voltage.|把探針放在測試點上，讀取電壓。|setpoint;insulation
+Add a [test point] for each power supply, so we can measure it easily.|每一路電源都加一個測試點，方便我們量測。|time limit;setpoint
+The voltage at [test point] 3 should be five volts when the board is on.|板子通電時，測試點 3 的電壓應該是五伏特。|melting point;solder mask
+A [test point] is a small bare pad where you can touch the board with a probe.|測試點是一個小小的裸露銲墊，可以用探針去碰觸。|solder mask;setpoint
+Someone put a label over the [test point], so the meter could not touch the metal.|有人把標籤貼在測試點上，電錶碰不到金屬。|pain point;setpoint
+The manual shows the correct signal at every [test point] on the board.|手冊上標示了板子每個測試點的正確訊號。|solder mask;pain point
+
+@populate|v.|（把零件）裝到板子上；填入（資料）|3|it
+The machine [populates] the board with 500 parts in two minutes.|這台機器兩分鐘就能在板子上裝 500 顆零件。|encrypt;dissipate
+Do not [populate] R5; leave those two pads empty in this version.|R5 不要裝零件，這個版本這兩個銲墊要留空。|remove;unplug
+The top side is fully [populated], so there is no room for another chip.|正面已經裝滿零件，沒有空間再放一顆晶片。|ground;isolate
+The board can be ordered bare or [populated] with all its components.|這塊板子可以訂空板，也可以訂裝好所有零件的。|unplug;confuse
+We [populated] only two of the eight memory slots to save cost.|為了省成本，八個記憶體插槽我們只裝了兩個。|translate;dissipate
+The script reads the parts list and [populates] the table automatically.|這支程式會讀取零件表，自動填好表格。|delete;dissipate
+
+@desolder|v.|解焊；拆焊|3|pack
+Heat the joint and suck up the melted tin to [desolder] the bad chip.|加熱焊點，把熔化的錫吸掉，就能把壞掉的晶片拆下來。|crimp;energize
+It is hard to [desolder] a part with many legs without hurting the pads.|接腳很多的零件，要拆焊又不傷到銲墊很難。|charge;assemble
+We [desoldered] the old connector and put a new one in its place.|我們把舊的連接器拆焊下來，換上新的。|install;charge
+Use copper braid to [desolder] the pins one by one.|用吸錫線把接腳一支一支解焊。|crimp;assemble
+The capacitor was put in backwards, so I had to [desolder] it and turn it around.|電容裝反了，我只好把它解焊再轉過來。|charge;install
+This chip sits in a socket, so pull it out by hand; there is nothing to [desolder].|這顆晶片是插在插座上的，用手拔出來就好，沒有什麼需要解焊。|crimp;energize
+
+@amplifier|n.|放大器；擴大機|3
+The sensor signal is very weak, so we need an [amplifier] to make it stronger.|感測器的訊號很弱，需要放大器把它放大。|insulator;encoder
+The [amplifier] turns 2 millivolts from the load cell into 10 volts.|放大器把荷重元的 2 毫伏訊號變成 10 伏特。|fuse;timer
+Turn down the gain of the [amplifier], because the output is cut off at the top.|輸出波形的頂端被削掉了，把放大器的增益調低。|circuit breaker;indicator light
+The guitar is plugged into an [amplifier], so everyone in the hall can hear it.|吉他接到擴大機上，整個大廳都聽得到。|oscilloscope;indicator light
+An [amplifier] makes the signal bigger, but it makes the noise bigger too.|放大器會把訊號放大，但也會把雜訊一起放大。|insulator;indicator light
+Put the [amplifier] close to the sensor, before the weak signal picks up noise.|放大器要靠近感測器，趁微弱訊號還沒受到雜訊干擾之前就放大。|fuse;circuit breaker
+
+@converter|n.|轉換器；變流器|2
+This [converter] changes 24 volts DC into 5 volts DC for the control board.|這個轉換器把 24 伏特直流電轉成 5 伏特，供控制板使用。|resistor;capacitor
+We need a [converter] between the old RS-232 port and the new USB port.|舊的 RS-232 埠和新的 USB 埠之間需要一個轉換器。|resistor;heat sink
+The analog-to-digital [converter] reads the voltage 1,000 times per second.|類比數位轉換器每秒讀取電壓 1,000 次。|heater;battery
+A more efficient [converter] wastes less power and stays cooler.|效率較高的轉換器浪費的電較少，也比較不燙。|insulator;ruler
+The power [converter] in the wind turbine matches its output to the grid.|風力發電機裡的變流器會讓輸出電力符合電網的規格。|cord;outlet
+The signal [converter] takes a 4–20 mA input and gives a 0–10 V output.|這個訊號轉換器輸入 4–20 mA，輸出 0–10 V。|cable;wire
+
+@breadboard|n.|麵包板（免焊接的電路實驗板）|3
+You can build a test circuit on a [breadboard] without any soldering.|用麵包板搭測試電路，完全不用焊接。|motherboard;circuit board
+Push the leads into the holes of the [breadboard] to connect the parts.|把引腳插進麵包板的孔裡，就能把零件接起來。|dashboard;heat sink
+Try the idea on a [breadboard] first, and design the real board later.|先在麵包板上試試想法，之後再設計正式的板子。|dashboard;motherboard
+Wires on a [breadboard] come loose easily, so do not use it in a finished product.|麵包板上的線很容易鬆脫，所以不要用在成品上。|motherboard;transformer
+Each student got a [breadboard], a battery, and a bag of plug-in parts.|每個學生都拿到一塊麵包板、一顆電池和一包可以插接的零件。|contactor;dashboard
+When the test is done, pull the parts off the [breadboard] and use them again.|測試完成後，把零件從麵包板上拔下來，還可以再用。|die pad;dashboard
+
+@ribbon cable|n.|排線；扁平電纜|3
+The [ribbon cable] is flat and has twenty thin wires side by side.|這條排線是扁平的，有二十條細線並排。|extension cord;optical fiber
+A [ribbon cable] links the display to the main board inside the case.|機殼內有一條排線把顯示器接到主板。|power strip;cable gland
+The red edge of the [ribbon cable] marks pin 1.|排線上紅色的那一邊代表第 1 腳。|power cord;optical fiber
+Fold the [ribbon cable] flat, so it fits in the thin gap behind the screen.|把排線折平，才能放進螢幕後面的窄縫裡。|conduit;power strip
+The screen went blank, because the 40-pin [ribbon cable] was not fully pushed in.|螢幕沒有畫面，因為那條 40 針的排線沒有插到底。|power cord;optical fiber
+The print head moves all day, and the flat [ribbon cable] behind it finally cracked.|印字頭整天移動，後面那條扁平排線最後就斷裂了。|conduit;power strip
+
+@panel#1|n.|面板；鑲板|1|mech,site
+Open the front [panel] of the machine to reach the filter.|打開機器前面的面板，就能碰到濾網。|belt;hose
+The switches and lights are mounted on the front [panel].|開關和燈都裝在前面板上。|hinge;gasket
+Four screws hold the side [panel] on the cabinet.|機櫃的側板用四顆螺絲固定。|shaft;gear
+The steel [panels] of the cover shake and make noise at high speed.|高速運轉時，外罩的鋼板會震動並發出噪音。|sensor;fuse
+Cut a hole in the [panel] for the emergency stop button.|在面板上開一個孔，用來裝緊急停止按鈕。|fuse;hinge
+The wall is made of sound-absorbing [panels] that can be taken off.|這面牆是用可以拆下來的吸音板做成的。|pipe;hinge
+
+@panel#2|n.|連板（多片電路板連在一起的大板）|3|pack
+One [panel] holds twelve small boards, and we cut them apart after soldering.|一片連板有十二塊小板子，焊接完再切開。|motherboard;reel
+The boards are too small for the machine, so we ship them as a [panel] of ten.|板子太小，機器吃不下，所以我們做成十片一組的連板出貨。|schematic;layer
+Break the [panel] along the V-cuts to separate the boards.|沿著 V 型切槽把連板折開，就能分出一片片的板子。|stencil;reel
+A bad board in the [panel] is marked with an X, so the machine skips it.|連板裡的不良板會打上 X，機器就會跳過它。|stencil;schematic
+Leave a 5 mm edge around the [panel] for the conveyor to hold.|連板四周要留 5 mm 的板邊讓輸送帶夾持。|schematic;transistor
+With 20 boards on one [panel], printing solder paste takes much less time per board.|一片連板有 20 塊板子，平均每塊印錫膏的時間就少很多。|reel;pad
+
+@placement|n.|（零件的）擺放位置；貼片；放置|2|pack,mech
+Good [placement] of the parts keeps the signal lines short.|零件位置擺得好，訊號線就能短。|insulation;polarity
+The machine has a [placement] accuracy of 0.03 mm.|這台機器的貼片精度是 0.03 mm。|storage;payment
+Check the [placement] of each chip before the board enters the oven.|板子進爐之前，檢查每顆晶片的擺放位置。|voltage;warranty
+Poor [placement] left one end of the resistor off its pad.|貼片沒貼好，電阻的一端偏離了銲墊。|insulation;packaging
+Sensor [placement] matters: too close to the motor, and it picks up noise.|感測器放在哪裡很重要，離馬達太近就會收到雜訊。|polarity;warranty
+We changed the [placement] of the heater, and now the temperature is even.|我們改了加熱器的擺放位置，現在溫度就均勻了。|color;warranty

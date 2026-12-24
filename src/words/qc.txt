@@ -252,7 +252,7 @@ The serial number makes each machine [traceable] after it is sold.|有了序號�
 All welds should be [traceable] to the welder who made them.|每道焊道都應該能追溯到施焊的焊工。|cosmetic;oversize
 Use only [traceable] reference standards when you calibrate our gauges.|校正我們的量具時，只能用可追溯的參考標準件。|cosmetic;defective
 
-@visual inspection|n.|目視檢驗|2|pack
+@visual inspection|n.|目視檢驗|2|pack,elec
 A [visual inspection] showed rust on the surface.|目視檢驗發現表面有鏽。|calibration;repeatability
 Scratches and dents are found by [visual inspection].|刮傷和凹痕是靠目視檢驗找出來的。|calibration;traceability
 Good lighting is very important for accurate [visual inspection].|良好的照明對準確的目視檢驗非常重要。|calibration;outlier
@@ -262,6 +262,9 @@ Do a quick [visual inspection] of the hoses before you start the pump.|啟動泵
 During [visual inspection], a camera checks the leads and the marking of each package.|目視檢驗時，相機會檢查每顆封裝體的引腳和刻印。|corrective action;control chart
 [Visual inspection] cannot find voids under the chip, so we also use X-ray.|目視檢驗找不到晶片下方的空洞，所以我們也用 X 光。|management review;root cause
 We do a [visual inspection] of the wires before the plastic covers them.|在塑膠覆蓋銲線之前，我們會對線做目視檢驗。|failure mode;quality manual
+A camera does the [visual inspection] of every board and flags missing parts.|相機會對每塊板子做外觀檢查，標出缺件。|in-circuit test;wave soldering
+[Visual inspection] shows that the chip is turned the wrong way, with its dot at the bottom.|目視檢驗發現晶片方向放錯了，圓點在下方。|in-circuit test;electrostatic discharge
+Hidden joints under a BGA cannot be checked by [visual inspection].|BGA 底下看不到的銲點，沒辦法靠目視檢驗。|X-ray;drop test
 
 @first article inspection|n.|首件檢驗|3
 Mass production cannot start until the [first article inspection] is approved.|首件檢驗核准之前，不能開始量產。|repeatability;lot number
@@ -540,7 +543,7 @@ Keep the stainless [scrap] apart from the carbon steel, because it sells for mor
 Copper in the [scrap] cannot be removed and makes the new steel crack.|廢鋼裡的銅無法去除，會使新鋼材開裂。|solder;nitrogen
 We had to [scrap] ten wafers, because they were etched with the wrong recipe.|我們不得不報廢十片晶圓，因為它們用錯配方蝕刻了。|align;celebrate
 
-@rework|v./n.|重工；返工|2|mfg,semi,pack
+@rework|v./n.|重工；返工|2|mfg,semi,pack,elec
 The holes are too small, so we will [rework] them with a reamer.|孔太小，所以我們會用鉸刀重工。|scrap;inspect
 [Rework] takes time and must be checked again by QC.|重工很花時間，而且必須再由品管檢查一次。|scrap;sampling
 All [reworked] parts must be inspected again before they are used.|所有重工過的零件，使用前都必須重新檢驗。|scrap;calibrate
@@ -555,6 +558,7 @@ The [rework] rate rose to 5 percent, because the scanner was out of focus.|重�
 A chip covered in plastic cannot be opened for [rework], so we check the wires first.|被塑膠包住的晶片無法打開重工，所以我們會先檢查銲線。|calibration;traceability
 We can [rework] a missing solder ball by adding flux and a new ball.|少一顆錫球可以重工，做法是加上助焊劑和一顆新錫球。|calibrate;audit
 Each extra trip through the oven adds stress, so limit the [rework] to one time.|每多進一次爐子都會增加應力，所以重工限一次。|variation;evidence
+The [rework] station blows hot air to take a bad chip off the board.|重工站會吹熱風，把板子上壞掉的晶片拆下來。|placement;charging
 
 @quarantine|v./n.|隔離（待判定）|3|med
 [Quarantine] all parts from this lot until we know the cause.|在查出原因之前，這批的零件全部隔離。|rework;scrap
