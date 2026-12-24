@@ -409,13 +409,16 @@ Plot the [function] from x = 0 to x = 10.|畫出這個函數從 x = 0 到 x = 10
 The sine [function] goes up and down between minus 1 and 1.|正弦函數在負 1 和 1 之間上下變化。|denominator;triangle
 We need a [function] that describes how the force changes over time.|我們需要一個函數來描述力隨時間的變化。|denominator;vertex
 
-@slope|n.|斜率；斜坡|2
+@slope|n.|斜率；斜坡|2|weather
 The [slope] of the line shows how fast the pressure rises over time.|這條線的斜率表示壓力隨時間上升得多快。|origin;color
 In y = 3x + 2, the [slope] is 3 and the intercept is 2.|在 y = 3x + 2 裡，斜率是 3，截距是 2。|origin;radius
 A flat horizontal line has a [slope] of zero.|水平線的斜率是零。|length;midpoint
 The truck moved slowly up the steep [slope].|卡車慢慢開上陡峭的斜坡。|height;origin
 The floor has a slight [slope], so water runs toward the drain.|地板有一點斜度，所以水會流向排水孔。|width;symmetry
 The steeper the line, the greater its [slope].|線越陡，斜率就越大。|length;intercept
+Snow slid down the steep [slope] and covered the ski path.|雪從陡坡上滑落，蓋住了滑雪道。|puddle;horizon
+Houses built on a [slope] are at risk of landslides after heavy rain.|蓋在斜坡上的房子，大雨過後有山崩的風險。|horizon;puddle
+The [slope] was so icy that we couldn't walk up it.|斜坡結冰結得很厲害，我們根本走不上去。|puddle;river
 
 @intercept|n.|截距|3
 In y = 2x + 5, the [intercept] is 5.|在 y = 2x + 5 裡，截距是 5。|slope;variable
@@ -603,13 +606,16 @@ The bolt is half an [inch] thick, about 12.7 mm.|這支螺栓粗半英吋，大�
 A 10-[inch] pipe is about 25 centimeters across.|10 吋的管子直徑大約 25 公分。|foot;meter
 The drawing says 2 [inches], which is about 5 cm.|圖面上寫 2 英吋，大約是 5 公分。|foot;mile
 
-@millimeter|n.|公釐；毫米|1
+@millimeter|n.|公釐；毫米|1|weather
 There are ten [millimeters] in one centimeter.|一公分有十公釐。|meter;inch
 One inch is 25.4 [millimeters].|一英吋是 25.4 公釐。|centimeter;meter
 A thousand [millimeters] make one meter.|一千公釐是一公尺。|centimeter;inch
 All dimensions on this drawing are in [millimeters], so 1500 means 1.5 meters.|這張圖的尺寸單位都是公釐，所以 1500 就是 1.5 公尺。|inch;centimeter
 A credit card is a little less than one [millimeter] thick.|信用卡的厚度比一公釐少一點。|meter;foot
 This coin is about 2 [millimeters] thick, so use it to check the gap.|這枚硬幣大約 2 公釐厚，所以可以用它檢查間隙。|meter;foot
+The typhoon brought 600 [millimeters] of rain to the mountains in one day.|颱風一天內為山區帶來 600 毫米的雨量。|degree;percent
+Rainfall is measured in [millimeters], not in liters.|雨量是用毫米計算，不是公升。|degree;percent
+Only two [millimeters] of rain fell last month, so the ground is very dry.|上個月只下了兩毫米的雨，所以地面非常乾燥。|degree;percent
 
 @gram|n.|公克|1
 One kilogram is 1,000 [grams].|一公斤是 1,000 公克。|ton;meter
@@ -683,21 +689,27 @@ The engine has so little [horsepower] that the truck climbs the hill very slowly
 How many kilowatts is 5 [horsepower]? About 3.7.|5 馬力是幾千瓦？大約 3.7。|newton;pascal
 We replaced the engine with one that has more [horsepower], so the boat is faster now.|我們換了一具馬力更大的引擎，所以船現在更快了。|friction;gravity
 
-@Celsius|n.|攝氏|1
+@Celsius|n.|攝氏|1|weather
 Water boils at 100 degrees [Celsius] at sea level.|在海平面，水在攝氏 100 度沸騰。|Fahrenheit;kelvin
 Zero degrees [Celsius] is the same as 32 degrees Fahrenheit.|攝氏零度等於華氏 32 度。|kelvin;hertz
 In Taiwan, we give the temperature in [Celsius], so 35 degrees is a hot day.|台灣用攝氏表示氣溫，所以 35 度就是很熱的天氣。|Fahrenheit;kelvin
 A person with a fever may have a temperature of 39 degrees [Celsius].|發燒的人體溫可能到攝氏 39 度。|Fahrenheit;kelvin
 Keep the measuring room at 20 degrees [Celsius], which is 68 degrees Fahrenheit.|量測室請保持在攝氏 20 度，也就是華氏 68 度。|kelvin;pascal
 Keep the freezer at minus 18 degrees [Celsius], or about zero Fahrenheit.|冷凍庫請保持在攝氏零下 18 度，大約是華氏零度。|kelvin;decibel
+Tonight it will fall to zero degrees [Celsius], the point where water freezes.|今晚會降到攝氏零度，也就是水結冰的溫度。|Fahrenheit;percent
+The weather app shows 30 degrees [Celsius], so I'll wear shorts.|天氣 app 顯示攝氏 30 度，所以我要穿短褲。|Fahrenheit;kilometer
+In Taiwan, we use [Celsius], so 38 degrees means a very hot day.|台灣用攝氏，所以 38 度代表非常炎熱的一天。|Fahrenheit;kilometer
 
-@Fahrenheit|n.|華氏|2
+@Fahrenheit|n.|華氏|2|weather
 Water freezes at 32 degrees [Fahrenheit].|水在華氏 32 度結冰。|Celsius;kelvin
 The US customer said it was 90 degrees [Fahrenheit], about 32 degrees Celsius.|美國客戶說氣溫是華氏 90 度，大約攝氏 32 度。|kelvin;pascal
 An oven at 400 degrees [Fahrenheit] is at about 200 degrees Celsius.|烤箱華氏 400 度，大約是攝氏 200 度。|kelvin;hertz
 Normal body temperature is about 98.6 degrees [Fahrenheit].|正常體溫大約是華氏 98.6 度。|Celsius;kelvin
 Weather reports in the United States use [Fahrenheit], so 50 degrees feels cool.|美國的天氣預報用華氏，所以 50 度感覺涼涼的。|Celsius;decibel
 Water boils at 212 degrees [Fahrenheit] at sea level.|在海平面，水在華氏 212 度沸騰。|Celsius;kelvin
+Americans use [Fahrenheit], so when they say it's 90 degrees, they mean it's hot.|美國人用華氏，所以他們說 90 度時，是指天氣很熱。|Celsius;kilometer
+It's 20 degrees [Fahrenheit] outside, well below freezing, so the lake is solid ice.|外面是華氏 20 度，遠低於冰點，所以湖面結成了硬冰。|Celsius;percent
+My phone showed 77 degrees [Fahrenheit] while I was in New York, which is 25 degrees Celsius.|我在紐約時手機顯示華氏 77 度，等於攝氏 25 度。|millimeter;kilometer
 
 @dimensionless|adj.|無因次的；沒有單位的|3
 The friction coefficient is [dimensionless]; it has no unit.|摩擦係數是無因次的，沒有單位。|imperial;metric
@@ -708,13 +720,16 @@ Pi is a [dimensionless] number, about 3.14.|圓周率是沒有單位的數，大
 Don't write mm after this value; it is [dimensionless].|這個數值後面不要寫 mm，它沒有單位。|metric;linear
 
 # ── 角度與形狀 ──
-@degree#2|n.|度（角度、溫度）；程度|1
+@degree#2|n.|度（角度、溫度）；程度|1|weather
 A full circle has 360 [degrees].|一個完整的圓有 360 度。|percent;inch
 Turn the part 90 [degrees], a quarter of a full turn.|把零件轉 90 度，也就是四分之一圈。|percent;millimeter
 The water is at 25 [degrees], which feels cool.|水溫是 25 度，摸起來涼涼的。|liter;kilogram
 The three angles of a triangle add up to 180 [degrees].|三角形的三個角加起來是 180 度。|percent;meter
 Last night it was ten [degrees] colder than today, so I wore a coat.|昨晚比今天冷十度，所以我穿了外套。|meter;kilogram
 For very small angles, one [degree] is divided into 60 minutes.|角度很小的時候，會把一度分成 60 分。|meter;percent
+It's 35 [degrees] today, but it feels even hotter because it's so humid.|今天 35 度，但因為很潮濕，感覺更熱。|percent;millimeter
+Tomorrow will be five [degrees] colder than today, so wear a jacket.|明天會比今天低五度，所以要穿外套。|percent;kilometer
+At minus 20 [degrees], your wet hair freezes in a minute.|零下 20 度時，濕頭髮一分鐘就會結冰。|millimeter;kilometer
 
 @right angle|n.|直角|2
 A square has four [right angles].|正方形有四個直角。|acute angle;obtuse angle
@@ -1118,13 +1133,16 @@ If every value appears only once, the data has no [mode].|如果每個數值都�
 The tallest bar of the histogram shows the [mode].|直方圖最高的那一條就是眾數。|minimum;range
 A set of data can have two [modes] if two values are equally common.|如果有兩個數值一樣常見，一組數據就可以有兩個眾數。|mean;sum
 
-@range|n.|範圍；全距|2
+@range|n.|範圍；全距|2|weather
 The [range] is the largest value minus the smallest one.|全距就是最大值減最小值。|average;median
 The sensor works in a [range] of 0 to 100 bar.|這個感測器的工作範圍是 0 到 100 bar。|average;sum
 The highest reading is 18 and the lowest is 12, so the [range] is 6.|最高讀值是 18，最低是 12，所以全距是 6。|average;median
 The temperature is outside the normal [range], so stop the machine.|溫度超出正常範圍，所以請停機。|sum;slope
 This motor comes in a wide [range] of sizes, from 0.4 to 15 kW.|這款馬達的規格範圍很廣，從 0.4 到 15 kW 都有。|sum;width
 Choose a gauge whose [range] covers the pressure you want to read.|選一個量測範圍涵蓋你要讀的壓力的錶。|slope;weight
+The coldest spot was 5 degrees and the warmest 24, a [range] of 19 degrees.|最冷的地方 5 度，最暖的 24 度，溫差範圍達 19 度。|average;total
+The desert has a wide temperature [range]: 40 degrees by day and 5 at night.|沙漠的溫差很大，白天 40 度，晚上 5 度。|average;peak
+This tent can be used in a temperature [range] of minus 5 to 30 degrees.|這頂帳篷適用的溫度範圍是零下 5 度到 30 度。|average;peak
 
 @variance|n.|變異數；變異|3
 The standard deviation is the square root of the [variance].|標準差是變異數的平方根。|average;median
@@ -1271,13 +1289,16 @@ Speed is a [scalar]; velocity also tells you the direction.|速率是純量，�
 Multiply the vector by the [scalar] 2, and it becomes twice as long.|把向量乘以純量 2，它就變成兩倍長。|vector;unit
 Time is a [scalar]: 5 seconds does not point anywhere.|時間是純量：5 秒不會指向任何方向。|vector;coordinate
 
-@magnitude|n.|大小；量值；規模|2
+@magnitude|n.|大小；量值；規模|2|weather
 The [magnitude] of the force is 50 N, and its direction is up.|這個力的大小是 50 N，方向朝上。|direction;angle
 The length of the arrow shows the [magnitude] of the force, and the tip shows where it points.|箭頭的長度表示力的大小，箭尖表示力的方向。|direction;angle
 An earthquake with a [magnitude] of 7 can destroy buildings.|規模 7 的地震可以毀掉建築物。|direction;slope
 The two forces are equal in [magnitude] but opposite in direction.|兩個力大小相等，但方向相反。|symmetry;color
 We didn't understand the [magnitude] of the problem until half the parts failed.|直到一半的零件失效，我們才明白問題有多大。|symmetry;slope
 The [magnitude] of the error is only 0.01 mm.|誤差的大小只有 0.01 mm。|direction;angle
+The earthquake had a [magnitude] of 7.2 and was felt across the whole island.|這次地震規模 7.2，全島都有感。|temperature;altitude
+A quake of [magnitude] 3 is so small that most people don't notice it.|規模 3 的地震很小，大多數人不會注意到。|altitude;humidity
+Taiwan reports both the [magnitude] of an earthquake and how strongly each town shook.|台灣會同時公布地震規模和各地的震度。|humidity;season
 
 @matrix#2|n.|矩陣；矩陣表|3
 A [matrix] is a set of numbers arranged in rows and columns.|矩陣是一組排成列和欄的數字。|fraction;equation
@@ -1738,13 +1759,16 @@ Energy only changes its form; this is called the [conservation] of energy.|能�
 The result breaks the [conservation] of mass: 10 kg goes in, but 12 kg comes out.|這個結果違反質量守恆：進去 10 公斤，出來卻有 12 公斤。|center;rotation
 In an isolated system, the [conservation] of energy means that the total stays the same.|在孤立系統裡，能量守恆表示總量維持不變。|radiation;increase
 
-@temperature|n.|溫度|1
+@temperature|n.|溫度|1|weather
 The [temperature] of boiling water is 100°C at sea level.|在海平面，沸水的溫度是 100°C。|volume;weight
 Check the oil [temperature]; it should stay below 60°C.|檢查一下油溫，應該保持在 60°C 以下。|viscosity;density
 A thermometer measures [temperature].|溫度計是用來量溫度的。|pressure;speed
 Steel parts grow a little when the [temperature] rises.|溫度上升時，鋼製零件會稍微變大。|gravity;density
 The [temperature] in the freezer is minus 18 degrees.|冷凍庫的溫度是零下 18 度。|humidity;weight
 Room [temperature] is usually about 25 degrees.|室溫通常大約是 25 度。|volume;length
+The [temperature] fell to 9 degrees last night, the lowest this winter.|昨晚氣溫降到 9 度，是今年冬天最低溫。|humidity;rainfall
+What's the [temperature] outside? Do I need a coat?|外面氣溫幾度？我需要穿大衣嗎？|altitude;rainfall
+In the desert, the [temperature] can drop by 30 degrees after sunset.|沙漠在日落後，氣溫可能驟降 30 度。|horizon;altitude
 
 @heat|n./v.|熱；熱量；加熱|1
 [Heat] flows from the hot part to the cold part.|熱會從熱的地方流向冷的地方。|gravity;density

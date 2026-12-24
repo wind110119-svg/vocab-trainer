@@ -111,7 +111,7 @@ Use a 90-degree [fitting] to save space.|用 90 度接頭節省空間。|spool;r
 Don't overtighten the [fitting]; you may crack it.|接頭不要鎖太緊，可能會裂。|fluid;bladder
 The hose is fine, but the [fitting] at its end is cracked and needs to be replaced.|軟管沒問題，但末端的接頭裂了，需要更換。|reservoir;piston
 
-@reservoir|n.|油箱；儲槽|2
+@reservoir#1|n.|油箱；儲槽|2
 The oil [reservoir] holds 200 liters.|油箱容量 200 公升。|orifice;spool
 Fill the [reservoir] to the upper mark.|把油箱加到上限刻度。|fitting;gripper
 The return line brings oil back to the [reservoir].|回油管把油送回油箱。|breather;rod
@@ -927,7 +927,7 @@ The oil was not changed for ten years, so the valves were full of [sludge].|油�
 [Sludge] is soft and sticky, unlike hard metal particles.|油泥又軟又黏，和堅硬的金屬顆粒不同。|debris;exhaust
 Changing the oil on time prevents [sludge] from building up in the reservoir.|按時換油可以防止油泥在油箱裡堆積。|filtration;suction
 
-@debris|n.|碎屑；雜質|2
+@debris#1|n.|碎屑；雜質|2
 Metal [debris] from the broken pump spread through all the pipes.|損壞泵浦的金屬碎屑擴散到所有管子裡。|pressure;condensate
 Clean the [debris] out of the manifold after drilling.|鑽孔後把油路板裡的碎屑清乾淨。|flow rate;thrust
 The strainer catches large [debris] such as chips and bits of rubber.|粗濾網會攔住較大的雜質，例如鐵屑和橡膠碎片。|foam;moisture
@@ -1007,13 +1007,16 @@ Use a larger suction pipe to prevent [cavitation].|用較粗的吸油管來防�
 Oil that is too cold and thick can cause [cavitation] at the pump inlet.|油太冷太稠，可能在泵浦入口造成空蝕。|cushioning;compressed air
 Clean the blocked suction filter now, or [cavitation] will destroy the pump.|現在就清理堵塞的吸油濾網，否則空蝕會毀掉泵浦。|filtration;displacement
 
-@burst|v./n.|爆裂；爆開|2
+@burst|v./n.|爆裂；爆開|2|weather
 The old hose [burst] and sprayed oil all over the floor.|舊軟管爆裂，油噴得滿地都是。|retract;refill
 If the pressure goes above 600 bar, the pipe may [burst].|如果壓力超過 600 bar，管子可能會爆裂。|retract;seize
 A [burst] hose can injure anyone standing near the machine.|爆裂的軟管可能傷到站在機器附近的人。|residual;airtight
 We raised the pressure until the test pipe [burst] at 900 bar.|我們一直加壓，直到測試管在 900 bar 時爆裂。|retract;drain
 The tank could [burst] if the safety valve does not open.|如果安全閥沒有打開，桶子可能會爆裂。|retract;synchronize
 With a loud bang, the air hose [burst] and whipped across the room.|隨著一聲巨響，空氣軟管爆開並在室內亂甩。|retract;refill
+The river [burst] its banks after three days of rain and flooded the town.|連下三天雨後，河水潰堤，淹沒了城鎮。|freeze;evaporate
+Water pipes can [burst] when the water inside them freezes.|水管裡的水結冰時，水管可能會爆裂。|evaporate;erupt
+The old dam [burst], and a wall of water rushed down the valley.|老舊的水壩潰決，大水如高牆般沖下山谷。|melt;freeze
 
 @chafe|v.|磨擦損傷；磨破|3
 The hose [chafes] against the frame every time the arm moves.|手臂每次移動，軟管都會跟機架磨擦。|clog;refill
@@ -1178,7 +1181,7 @@ Please [flush] the toilet and wash your hands.|請沖馬桶，然後洗手。|sw
 Don't [flush] wet wipes down the toilet; they will block the pipe.|不要把濕紙巾丟進馬桶沖掉，會堵住水管。|scrub;fold
 The toilet doesn't [flush] because there is no water in the tank.|水箱裡沒有水，所以馬桶沖不了。|creak;fade
 
-@drain#1|v./n.|排放；排掉；排放口|2|home
+@drain#1|v./n.|排放；排掉；排放口|2|home,weather
 [Drain] the old oil into a bucket before you change the filter.|換濾網之前，先把舊油排到桶子裡。|refill;tighten
 Open the valve to [drain] the water from the air tank.|打開閥，把儲氣桶裡的水排掉。|pressurize;refill
 It takes an hour to [drain] 500 liters of oil from the tank.|把油箱裡的 500 公升油排完要一個小時。|lubricate;synchronize
@@ -1188,6 +1191,9 @@ The filter bowl [drains] automatically when it is full of water.|濾杯積滿水
 Hair blocked the shower [drain], and the water came up to my feet.|頭髮堵住淋浴間的排水孔，水淹到我的腳。|faucet;curtain
 Pull out the plug and let the bathwater [drain].|把塞子拔掉，讓浴缸的水流掉。|boil;overflow
 [Drain] the noodles in the sink before you add the sauce.|加醬汁之前，先在水槽把麵的水瀝乾。|fry;plant
+Clean the street [drains] before the typhoon season so that rain can flow away.|颱風季前要清理街道的排水孔，雨水才能排掉。|cliff;signboard
+The flood water [drained] into the river slowly, and the fields appeared again.|洪水慢慢排入河中，田地又露了出來。|freeze;erupt
+It took a week to [drain] the water from the flooded basement.|把淹水的地下室排乾，花了一個星期。|freeze;bury
 
 @vent#1|v./n.|排氣；通氣；通氣孔|2|plastic
 [Vent] the air from the cylinder before you remove the hose.|拆軟管之前，先把氣缸裡的空氣排掉。|tighten;lubricate

@@ -164,13 +164,16 @@ This software [allows] you to check stock levels online.|這套軟體可以讓�
 The slot [allows] the bracket to be adjusted up and down.|這個長孔讓支架可以上下調整。|avoid;plunge
 Our budget does not [allow] us to buy a second machine.|我們的預算不夠買第二台機器。|prevent;rebound
 
-@prepare|v.|準備|1
+@prepare|v.|準備|1|weather
 Please [prepare] the documents for the customer audit.|請準備客戶稽核要用的文件。|undergo;lag
 We are [preparing] the machine for shipment.|我們正在準備要出貨的機器。|digress;object
 I need two days to [prepare] the quotation.|我需要兩天準備報價。|occur;withstand
 Has the test report been [prepared] yet?|測試報告準備好了嗎？|depend;rely
 We should [prepare] for a possible price increase next year.|我們應該為明年可能的漲價做好準備。|obtain;undergo
 The sales team is [preparing] a presentation for the trade show.|業務團隊正在準備展覽用的簡報。|participate;insist
+We have two days to [prepare] for the typhoon, so let's check the windows and buy food.|我們有兩天可以做防颱準備，先檢查窗戶、買好食物吧。|recover;search
+The town [prepared] for the flood by putting sandbags along the river.|鎮上沿著河邊堆放沙包，為洪水做好準備。|recover;apologize
+How do you [prepare] for an earthquake? I keep water and shoes near my bed.|你怎麼做防震準備？我會在床邊放水和鞋子。|wait;search
 
 @complete#1|v.|完成；填寫（表格）|1
 We expect to [complete] the assembly by the end of May.|我們預計五月底前完成組裝。|comply;interfere
@@ -844,7 +847,7 @@ First make it work; then [optimize] it for cost and weight.|先讓它能運作�
 The computer [optimized] the shape of the bracket and cut its weight by 30 percent.|電腦把支架的形狀最佳化，讓重量減少 30%。|infringe;damage
 We ran forty experiments to [optimize] the mix of the three materials.|我們做了四十次實驗，把三種材料的配比調到最佳。|publish;abandon
 
-@predict|v.|預測；預料|2|rd
+@predict|v.|預測；預料|2|rd,weather
 It is hard to [predict] how long the seal will last.|很難預測油封能撐多久。|participate;insist
 Analysts [predict] that demand will recover next year.|分析師預測明年需求會回升。|comply;interfere
 The software can [predict] when a bearing needs to be replaced.|這套軟體可以預測軸承什麼時候需要更換。|hesitate;apologize
@@ -854,6 +857,9 @@ Can you [predict] the delivery date more accurately?|你能更準確地預估交
 The model [predicts] a life of 5,000 hours, and we will test this next month.|模型預測壽命為 5,000 小時，我們下個月會做測試驗證。|remember;patent
 A good theory can [predict] the result before you do the experiment.|好的理論可以在做實驗之前就預測結果。|forget;patent
 The simulation [predicted] a crack at the corner, and that is where it appeared.|模擬預測角落會出現裂痕，結果裂痕真的出現在那裡。|repair;prevent
+Scientists still can't [predict] exactly when an earthquake will happen.|科學家仍無法準確預測地震何時發生。|cause;remember
+The weather office [predicts] rain for the whole weekend.|氣象單位預測整個週末都會下雨。|prevent;cancel
+It's hard to [predict] the path of a typhoon more than three days ahead.|三天以上的颱風路徑很難預測。|prevent;remember
 
 @preserve|v.|保存；保留；保持|2|env
 The parts are coated with oil to [preserve] them during shipping.|零件上油，以便在運送途中保護它們。|rise;lag
@@ -882,13 +888,16 @@ We [recover] heat from the compressor and use it to warm the water.|我們回收
 The company [recovers] silver from old X-ray films.|這家公司從舊的 X 光片中回收銀。|emit;violate
 About 80 percent of the solvent is [recovered] and used again.|大約 80% 的溶劑會回收再利用。|contaminate;emit
 
-@resume|v.|恢復；重新開始；繼續|2
+@resume|v.|恢復；重新開始；繼續|2|weather
 Production will [resume] on Monday after the holiday.|連假過後，週一恢復生產。|obtain;include
 We [resumed] the test after replacing the sensor.|換了感測器之後，我們重新開始測試。|rise;lag
 Please wait until the power is back before you [resume] work.|請等恢復供電後再繼續工作。|digress;object
 Shipments to the customer have [resumed].|對這位客戶的出貨已經恢復了。|obtain;include
 The machine [resumes] from the last step after a power failure.|停電後機器會從上一個步驟繼續執行。|contain;rely
 Talks with the supplier will [resume] next week.|跟供應商的談判下週會繼續。|obtain;contain
+Flights will [resume] when the fog clears.|霧散了之後，班機就會恢復飛行。|suspend;cancel
+Classes [resumed] on Monday after three typhoon days.|放了三天颱風假後，星期一恢復上課。|evacuate;cancel
+Ferry service has [resumed], since the sea is calm again.|海面恢復平靜，渡輪已恢復行駛。|sink;suspend
 
 @reveal|v.|顯示出；揭露；透露|2
 The inspection [revealed] cracks in two of the welds.|檢查發現其中兩道焊道有裂痕。|undergo;adopt
@@ -938,7 +947,7 @@ She [supervises] a team of eight and approves their leave.|她督導一個八人
 Interns must be [supervised] by a full-time engineer at all times.|實習生必須隨時有正職工程師在旁督導。|imitate;obey
 Now that she [supervises] six people, she spends more time on managing than on drawing.|她現在督導六個人，花在管理上的時間比畫圖還多。|imitate;obey
 
-@track#1|v.|追蹤；記錄|2|ship
+@track#1|v.|追蹤；記錄|2|ship,weather
 You can [track] your shipment on the carrier's website.|您可以在貨運公司的網站上追蹤貨件。|depend;rely
 We [track] every machine by its serial number.|我們用序號追蹤每一台機器。|participate;insist
 The system [tracks] how long each job takes.|系統會記錄每項工作花了多久。|comply;interfere
@@ -947,6 +956,9 @@ Customer complaints are [tracked] until they are closed.|客訴會一路追蹤�
 Please [track] your hours on each project.|請記錄你在每個專案上花的工時。|plunge;rebound
 You can [track] your package online with this number.|你可以用這個號碼在網路上追蹤包裹。|arrive;unload
 We [tracked] the container all the way from Shanghai to Hamburg.|我們一路追蹤貨櫃，從上海到漢堡。|arrive;notify
+Satellites help scientists [track] the typhoon as it moves across the sea.|衛星幫助科學家追蹤颱風在海上的動向。|stop;cause
+You can [track] the storm on this website, which shows its position every hour.|你可以在這個網站追蹤暴風，它每小時會更新位置。|prevent;cause
+Researchers [track] the melting of the glacier by measuring it every summer.|研究人員每年夏天測量冰河，追蹤它的融化情況。|cause;speed up
 
 @undergo|v.|經歷；接受（測試、檢查、變更）|2
 Every machine [undergoes] a 24-hour test before shipping.|每台機器出貨前都要經過 24 小時測試。|rise;lag
@@ -1118,13 +1130,16 @@ A blocked filter [restricts] oil flow to the pump.|濾網堵塞會限制流到�
 The new law [restricts] the export of certain machine tools.|新法限制某些工具機的出口。|interfere;comply
 The hose bend is too tight and [restricts] the flow.|油管彎得太急，限制了流量。|increase;hesitate
 
-@seek|v.|尋求；尋找；要求|2
+@seek|v.|尋求；尋找；要求|2|weather
 We are [seeking] a distributor in Indonesia.|我們正在尋找印尼的代理商。|apologize;fluctuate
 You should [seek] advice from a lawyer before signing.|簽約前你應該先尋求律師的意見。|soar;plunge
 The company is [seeking] ways to reduce energy costs.|公司正在設法降低能源成本。|rebound;rise
 If the problem continues, [seek] help from our service team.|如果問題持續，請向我們的服務團隊求助。|lag;digress
 The customer is [seeking] compensation for the delay.|客戶正在要求延誤的賠償。|object;occur
 We [sought] a second opinion on the design.|我們針對這個設計另外徵詢了意見。|imply;rely
+People [sought] shelter in the school when the river overflowed.|河水氾濫時，人們到學校尋求庇護。|destroy;refuse
+If you get caught in a storm, [seek] a safe building, not a tree.|如果遇上暴風雨，要找安全的建築物，不要躲在樹下。|avoid;leave
+Many families [sought] help from the government because they had lost everything in the flood.|許多家庭在水災中失去一切，因此向政府求助。|refuse;offer
 
 @simplify|v.|簡化|2|rd,math
 We [simplified] the design to reduce assembly time.|我們簡化了設計，以縮短組裝時間。|depend;participate
@@ -1140,13 +1155,16 @@ You can [simplify] 8/12 to 2/3.|8/12 可以約分成 2/3。|multiply;double
 [Simplify] the equation first: 2x + 3x is just 5x.|先化簡方程式：2x + 3x 就是 5x。|rotate;exceed
 The units cancel out, which [simplifies] the answer to a plain number.|單位互相抵消，所以答案簡化成一個單純的數字。|exceed;propel
 
-@suspend|v.|暫停；停用|2
+@suspend|v.|暫停；停用|2|weather
 Production was [suspended] for two days because of the typhoon.|因為颱風，停工了兩天。|resume;rebound
 We have [suspended] shipments until the customer pays.|在客戶付款前，我們暫停出貨。|resume;rise
 The supplier's certificate was [suspended] after the audit.|稽核後，這家供應商的證書被暫停了。|object;occur
 Please [suspend] all work on this order until further notice.|在另行通知前，請暫停這張訂單的所有作業。|resume;exceed
 The project was [suspended] due to lack of funding.|專案因為缺乏資金而暫停。|launch;rely
 The account will be [suspended] if payment is not received within 60 days.|60 天內沒收到款項，帳戶就會被停用。|resume;depend
+Train service was [suspended] until the typhoon had passed.|火車暫停行駛，直到颱風過去。|resume;speed up
+The search was [suspended] at night because of the storm and began again at dawn.|因為暴風雨，搜尋工作夜間暫停，天亮後才重新展開。|intensify;extend
+The county will [suspend] work and classes tomorrow because of the typhoon.|因為颱風，該縣明天停班停課。|extend;resume
 
 @transform|v.|轉變；改造；轉換|2
 Automation has [transformed] the way we build machines.|自動化徹底改變了我們製造機器的方式。|participate;insist

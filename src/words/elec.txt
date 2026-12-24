@@ -390,13 +390,16 @@ The machine needs a stable [power supply], so we added a voltage stabilizer.|機
 Check the output of the [power supply] with a multimeter.|用三用電錶檢查電源供應器的輸出。|cooling fan;thermostat
 The customer's [power supply] is 440 V, 60 Hz.|客戶端的電源是 440 V、60 Hz。|power strip;power cord
 
-@generator|n.|發電機|2
+@generator|n.|發電機|2|weather
 The factory starts its backup [generator] when the power goes out.|停電時工廠會啟動備用發電機。|transformer;rectifier
 The diesel [generator] can run the critical machines for eight hours.|柴油發電機可以讓關鍵設備運轉八小時。|rectifier;transformer
 Wind turbines turn a [generator] to produce electricity.|風力機帶動發電機產生電力。|rectifier;transformer
 We test the emergency [generator] once a month.|我們每個月測試一次緊急發電機。|rectifier;resistor
 A portable [generator] powered our booth at the outdoor show.|戶外展覽時，我們的攤位靠一台移動式發電機供電。|rectifier;resistor
 The [generator] did not start because its battery was flat.|發電機沒有啟動，因為它的電瓶沒電了。|rectifier;resistor
+The shelter has a [generator], so it still has lights when the power is out.|避難所有發電機，所以停電時還是有燈。|barometer;sandbag
+Never run a gas [generator] indoors during a blackout; the fumes can kill you.|停電時絕不要在室內使用汽油發電機，廢氣可能致命。|flashlight;fan
+The [generator] made enough electricity for the village clinic after the earthquake.|地震後，那台發電機供應了村裡診所所需的電力。|siren;barometer
 
 @magnet|n.|磁鐵|2|mat,math
 A strong [magnet] holds the drawings on the steel cabinet door.|強力磁鐵把圖面吸在鐵製櫃門上。|fuse;diode
@@ -935,7 +938,7 @@ The bulb in the bathroom [burned out], so I brushed my teeth in the dark.|浴室
 Turn the blender off after one minute, or its motor may [burn out].|果汁機運轉一分鐘就要關掉，不然馬達可能會燒壞。|dry up;overflow
 The old lamp [burned out] while I was reading, and the room went dark.|我在看書時舊檯燈燒壞了，房間一片漆黑。|wake up;overflow
 
-@power outage|n.|停電|1|env,home
+@power outage|n.|停電|1|env,home,weather
 The [power outage] lasted three hours and stopped all production.|停電持續了三個小時，所有生產都停了。|light bulb;solar panel
 After a [power outage], check that every machine restarts safely.|停電之後，檢查每台機器都能安全地重新啟動。|power strip;solar panel
 The power company announced a planned [power outage] for Sunday morning.|電力公司公告週日上午計畫性停電。|light curtain;power strip
@@ -948,6 +951,9 @@ Our batteries can run the office for two hours during a [power outage].|停電�
 There was a [power outage] last night, so all the clocks in the house are wrong.|昨晚停電，所以家裡所有的時鐘都不準了。|gas leak;garage sale
 Keep candles and a flashlight at home in case of a [power outage].|家裡要準備蠟燭和手電筒，以防停電。|housewarming;water bill
 Don't open the fridge during a [power outage], and the food will stay cold longer.|停電時不要開冰箱，食物可以冰比較久。|housewarming;garage sale
+The typhoon caused a [power outage], so we cooked on a small gas stove.|颱風造成停電，所以我們用小瓦斯爐煮飯。|high tide;dry spell
+Lightning hit the power station and caused a [power outage] in our area.|閃電擊中變電所，造成我們這一區停電。|cold snap;water shortage
+Charge your phone before the storm in case there's a [power outage].|暴風雨來之前先把手機充好電，以防停電。|heat wave;water shortage
 
 @switch|n./v.|開關；切換|1|home
 The main [switch] is on the left side of the cabinet.|總開關在電控箱的左側。|resistor;buzzer
@@ -1546,7 +1552,7 @@ The DC bus voltage takes five minutes to [discharge] to a safe level.|直流母�
 Do not [discharge] a lithium battery completely, or it may be damaged.|鋰電池不要完全放電，否則可能損壞。|energize;trigger
 The tester shows how fast the battery [discharged] during the test.|測試器顯示電池在測試中放電的速度。|energize;trigger
 
-@waterproof|adj.|防水的|2|adj,home
+@waterproof|adj.|防水的|2|adj,home,weather
 Use a [waterproof] connector for the sensor in the washing area.|清洗區的感測器要用防水接頭。|three-phase;analog
 This junction box is [waterproof] to IP67, so it can be washed.|這個接線盒的防水等級是 IP67，所以可以水洗。|three-phase;analog
 The camera is not [waterproof], so keep it away from the coolant.|這台相機不防水，所以要遠離切削液。|three-phase;analog
@@ -1556,6 +1562,9 @@ All the outlets near the cooling tower must be [waterproof].|冷卻水塔附近�
 The bathroom needs [waterproof] paint, because the walls get wet every day.|浴室牆壁每天都會濕，所以需要防水漆。|soundproof;greasy
 We made the balcony floor [waterproof], and the ceiling below stopped leaking.|我們把陽台地板做了防水，樓下的天花板就不再漏水了。|soundproof;sticky
 This [waterproof] mattress cover is great for kids who wet the bed.|這種防水床墊套很適合會尿床的小孩。|soundproof;wobbly
+Put your phone in a [waterproof] bag before you go out in the typhoon.|颱風天出門前，把手機放進防水袋裡。|soaked;frozen
+My boots aren't [waterproof], so my socks got wet in the puddle.|我的靴子不防水，所以踩到水窪襪子就濕了。|damp;leaky
+You need a [waterproof] jacket for a rainy hike.|雨天健行需要一件防水外套。|damp;soaked
 
 @DIN rail|n.|DIN 軌道|3
 Mount the relays and terminals on the [DIN rail].|把繼電器和端子裝在 DIN 軌道上。|heat sink;light bulb

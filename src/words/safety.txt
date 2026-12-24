@@ -20,7 +20,7 @@ Used solvent that catches fire easily is classified as [hazardous] waste under T
 Keep [hazardous] waste away from the river and off the bare ground.|有害廢棄物要遠離河川，也不能直接放在裸露的地面上。|renewable;eco-friendly
 Can we replace this [hazardous] cleaner with a water-based one?|我們可以把這種有害的清潔劑換成水性的嗎？|biodegradable;eco-friendly
 
-@danger|n.|危險|1
+@danger|n.|危險|1|weather
 The sign on the door says "[Danger]! High voltage. Keep out."|門上的標誌寫著「危險！高壓電，禁止進入。」|exposure;precaution
 The workers were in [danger] because the crane was overloaded.|吊車超載，作業員當時身陷危險。|precaution;exposure
 Do not enter the tank until the safety officer says there is no [danger].|在安全人員確認沒有危險之前，不要進入槽體。|bandage;walkway
@@ -29,6 +29,9 @@ The red light warns people that they are in [danger].|紅燈是在警告人們�
 The old wiring is a fire [danger], so we must replace it.|舊線路有火災危險，我們必須更換。|precaution;posture
 He did not realize the [danger] of working alone at night.|他沒有意識到夜間獨自作業的危險。|precaution;ventilation
 Children are kept away from the machines because of the [danger].|因為有危險，所以讓小孩遠離機器。|bandage;padlock
+The [danger] is not over yet; more rocks could fall from the hill.|危險還沒過去，山上可能還會有落石。|relief;season
+Children don't understand the [danger] of swimming in high waves.|孩子不了解在大浪中游泳的危險。|forecast;comfort
+People living near the volcano are in [danger] if it erupts.|火山一旦爆發，附近的居民就有危險。|shelter;comfort
 
 @dangerous|adj.|危險的|1|adj
 It is [dangerous] to reach into the machine while it is running.|在機器運轉時把手伸進去很危險。|protective;corrosive
@@ -54,7 +57,7 @@ We replaced the old paint with one that has no [harmful] chemicals.|我們把舊
 Sitting in a bad posture all day can be [harmful] to your back.|整天坐姿不良可能傷害背部。|protective;flammable
 UV light from welding is [harmful] to the eyes.|焊接的紫外線對眼睛有害。|slippery;flammable
 
-@precaution|n.|預防措施；防範|2|med
+@precaution|n.|預防措施；防範|2|med,weather
 As a [precaution], we shut down the line until the leak was found.|為了預防起見，我們先停線，直到找到漏點。|hazard;exposure
 Always take [precautions] when you work with acids.|處理酸液時一定要做好防護措施。|hazard;exposure
 Wearing gloves is a simple [precaution] against cuts.|戴手套是防止割傷的簡單預防措施。|hazard;danger
@@ -66,6 +69,9 @@ Fire [precautions] include keeping exits clear and checking extinguishers.|防�
 As a [precaution], carry your medicine and prescription in your hand luggage.|為了預防萬一，把藥品和處方箋放在隨身行李裡。|treatment;symptom
 She took every [precaution] to protect the baby from the flu.|她採取了一切預防措施，不讓寶寶得流感。|infection;complication
 Boiling the water is a wise [precaution] when you camp in the mountains.|在山上露營時，把水煮沸是明智的預防措施。|disease;symptom
+As a [precaution], schools were closed before the typhoon arrived.|為了預防萬一，學校在颱風來之前就停課了。|disaster;tragedy
+Take [precautions] against the cold: wear layers and drink something warm.|做好禦寒準備，多層次穿衣，喝點溫熱的東西。|risk;shelter
+Fixing tall furniture to the wall is a simple earthquake [precaution].|把高的家具固定在牆上，是簡單的防震措施。|damage;warning
 
 @risk assessment|n.|風險評估|2
 A [risk assessment] must be done before any new machine is installed.|任何新機器安裝前都必須做風險評估。|near miss;trip hazard
@@ -218,13 +224,16 @@ The broken floor tile is a [trip hazard] near the door.|門口附近破掉的地
 We removed every [trip hazard] from the emergency route.|我們清除了緊急逃生路線上所有會絆倒人的東西。|risk assessment;confined space
 Uneven floors are a common [trip hazard] in old factories.|地面不平是老工廠常見的絆倒危險。|risk assessment;confined space
 
-@slippery|adj.|濕滑的；滑的|1|adj
+@slippery|adj.|濕滑的；滑的|1|adj,weather
 The floor is [slippery] after it is washed.|地板洗過之後很滑。|toxic;fatal
 Be careful; the steps are [slippery] in the rain.|小心，下雨時樓梯很滑。|toxic;fatal
 Oil makes the handle [slippery], so wipe it first.|油會讓把手變滑，所以先擦乾淨。|toxic;fatal
 Put up a "[Slippery] Floor" sign while the floor is wet.|地板濕的時候要放「地滑」的告示牌。|toxic;fatal
 His gloves were [slippery] and he dropped the part.|他的手套很滑，零件掉了下去。|toxic;fatal
 The ramp becomes [slippery] when ice forms in winter.|冬天結冰時斜坡會變得很滑。|toxic;fatal
+The rain made the stone steps [slippery], and she fell.|下雨讓石階變得濕滑，她滑倒了。|dusty;dry
+Drive slowly, because the road is wet and [slippery] after the storm.|開慢一點，暴風雨過後路面又濕又滑。|dusty;dry
+Ice made the bridge so [slippery] that cars couldn't stop.|結冰讓橋面滑到車子都停不下來。|dusty;narrow
 
 @falling object|n.|落下物；墜落物|2
 Wear a hard hat to protect yourself from [falling objects].|戴安全帽保護自己免受落下物撞擊。|moving parts;fumes
@@ -467,7 +476,7 @@ Do not block the [eyewash station] with boxes.|不要用箱子擋住洗眼器。
 New workers are shown where the [eyewash station] is on their first day.|新進人員第一天就會被告知洗眼器的位置。|fire drill;hearing loss
 The [eyewash station] in the lab gives out warm water.|實驗室的洗眼器出的是溫水。|assembly point;fire alarm
 
-@fatal|adj.|致命的|2|med
+@fatal|adj.|致命的|2|med,weather
 A fall from that height could be [fatal].|從那個高度摔下來可能致命。|dizzy;slippery
 The company had its first [fatal] accident in twenty years.|公司發生了二十年來第一起死亡事故。|dizzy;slippery
 Contact with the high-voltage line is often [fatal].|碰觸高壓線常常是致命的。|dizzy;slippery
@@ -477,6 +486,9 @@ One small mistake on the crane can have [fatal] results.|操作吊車時一個�
 Without treatment, the disease can be [fatal], but most patients survive if they get help early.|這種疾病不治療可能會致命，不過及早就醫，大多數病人都能活下來。|mild;harmless
 Mixing these two drugs can be [fatal], so never take them together.|混用這兩種藥可能會致命，絕對不要一起吃。|effective;harmless
 The snake's bite is not [fatal]; you will only have some pain and swelling.|這種蛇咬了不會致命，只會有點痛和腫。|painful;real
+Lightning strikes can be [fatal], so go indoors when you hear thunder.|雷擊可能致命，所以聽到雷聲就要進屋。|harmless;minor
+The flood was [fatal] for five people who tried to drive through it.|有五人試圖開車穿過洪水，結果不幸喪命。|harmless;minor
+Thanks to the early warning, there were no [fatal] accidents during the typhoon; everyone survived.|多虧及早預警，颱風期間沒有致命意外，人人平安。|minor;natural
 
 @lost-time injury|n.|失能傷害（需請假的職業傷害）|3
 A [lost-time injury] is one that keeps the worker away from the next shift.|失能傷害是指讓作業員無法上下一個班的傷害。|pinch point;eyewash station
@@ -574,13 +586,16 @@ The elastic band on the [goggles] is broken, so they keep slipping down.|護目�
 Welding [goggles] have dark lenses to protect against bright light.|焊接護目鏡有深色鏡片，可以阻擋強光。|earplugs;gloves
 Put the [goggles] over your eyes before you open the valve on the acid tank.|打開酸槽的閥門前，先把護目鏡戴到眼睛上。|earplugs;gloves
 
-@gloves|n.|手套|1
+@gloves|n.|手套|1|weather
 Always wear cut-resistant [gloves] when handling sharp sheet metal parts.|搬運銳利的鈑金零件時一定要戴防割手套。|goggles;earmuffs
 Do not wear [gloves] when using the drill press; they can get caught.|使用鑽床時不要戴手套，可能會被捲入。|goggles;earmuffs
 These rubber [gloves] protect your hands from the cleaning acid.|這雙橡膠手套保護你的手不接觸清洗用的酸液。|goggles;earmuffs
 His [gloves] were full of oil, so he changed them.|他的手套沾滿了油，所以他換了一雙。|earmuffs;smoke
 Leather [gloves] are the best choice for welding work.|皮手套是焊接作業的最佳選擇。|goggles;earplugs
 Take off your [gloves] before you touch the touch screen.|碰觸控螢幕前先脫掉手套。|goggles;earplugs
+My fingers are freezing; I should have brought my [gloves].|我的手指快凍僵了，早知道就帶手套。|boots;sunglasses
+Wear waterproof [gloves] when you play in the snow, or your hands will get cold.|玩雪時要戴防水手套，不然手會很冷。|boots;scarf
+He lost his [gloves] and had to keep his hands in his pockets all day.|他手套弄丟了，只好整天把手放在口袋裡。|boots;scarf
 
 @earplugs|n.|耳塞|1
 Put in your [earplugs] before you enter the press shop.|進沖壓廠之前先戴上耳塞。|goggles;gloves
@@ -875,7 +890,7 @@ The [scaffold] has guardrails and toe boards on every level.|鷹架每一層都�
 Strong wind can make a tall [scaffold] unsafe.|強風可能讓高鷹架變得不安全。|sling;padlock
 Tools left on the [scaffold] can fall on people below.|放在鷹架上的工具可能掉下來砸到下方的人。|sling;padlock
 
-@lift|v./n.|抬起；搬起；吊起|1|med
+@lift#1|v./n.|抬起；搬起；吊起|1|med
 Bend your knees and keep your back straight when you [lift] a heavy box.|搬重箱子時要彎膝、背打直。|collapse;ignite
 Do not [lift] more than 25 kg by yourself.|不要自己一個人搬超過 25 公斤的東西。|collapse;tip over
 Ask a coworker to help you [lift] the motor onto the bench.|請同事幫你把馬達抬到工作台上。|collapse;tip over
@@ -915,7 +930,7 @@ The tall vase [tipped over] when the cat jumped on the table.|貓跳上桌子時
 Don't stand up in the boat, or it will [tip over].|不要在船上站起來，不然船會翻。|wake up;eat out
 My coffee [tipped over] and ruined my new book.|我的咖啡打翻了，毀了我的新書。|get up;sign up
 
-@collapse|v./n.|倒塌；崩塌；昏倒|2|med
+@collapse|v./n.|倒塌；崩塌；昏倒|2|med,weather
 The shelf [collapsed] under the weight of the molds.|架子被模具壓垮了。|stack;lift
 The trench walls can [collapse] if they are not supported.|溝壁如果沒有支撐可能崩塌。|lift;stack
 He suddenly [collapsed] from the heat and was taken to hospital.|他因為高溫突然昏倒，被送到醫院。|lift;stack
@@ -925,6 +940,9 @@ The old brick wall [collapsed] during the earthquake last year.|那面舊磚牆�
 An old man [collapsed] in the waiting room, and two nurses ran to help him.|一位老先生在候診室昏倒，兩位護理師跑過去幫忙。|recover;sneeze
 She [collapsed] at the airport and was taken to the hospital by ambulance.|她在機場昏倒，被救護車送去醫院。|heal;yawn
 The runner [collapsed] just before the finish line because of the heat.|那位跑者因為太熱，在終點線前昏倒了。|heal;recover
+Two old buildings [collapsed] in the earthquake, and people were trapped inside.|兩棟老建築在地震中倒塌，有人受困在裡面。|melt;evaporate
+The roof [collapsed] under the weight of the snow.|屋頂被雪的重量壓垮了。|float;evaporate
+Rescue dogs searched the [collapsed] hotel for survivors.|搜救犬在倒塌的飯店裡搜尋生還者。|rebuild;freeze
 
 @pedestrian|n./adj.|行人；行人的|2
 Forklifts must give way to [pedestrians] in the warehouse.|在倉庫裡，堆高機必須禮讓行人。|ladder;sling
@@ -988,13 +1006,16 @@ Walk to the nearest [emergency exit] when the alarm sounds.|警報響起時，�
 Every floor has at least two [emergency exits].|每一層樓至少有兩個緊急出口。|fire drill;first aid
 The [emergency exit] door opens outward so people can get out quickly.|緊急出口的門向外開，讓人能迅速離開。|fire drill;first aid
 
-@evacuate#1|v.|疏散；撤離|2
+@evacuate#1|v.|疏散；撤離|2|weather
 [Evacuate] the building when the fire alarm sounds.|火災警報響起時，要疏散離開建築物。|inhale;rinse
 All staff were [evacuated] after the gas leak.|瓦斯外洩後，所有員工都被疏散了。|inhale;rinse
 It took six minutes to [evacuate] the whole factory during the drill.|演練時，全廠疏散花了六分鐘。|inhale;rinse
 The team leader checks that everyone has [evacuated] the area.|組長確認每個人都已撤離該區。|inhale;rinse
 Nearby homes were [evacuated] because of the chemical fire.|因為化學品火災，附近的住家被疏散了。|inhale;rinse
 Do not use the elevator when you [evacuate].|疏散時不要搭電梯。|inhale;rinse
+Three villages were [evacuated] because the river was about to overflow.|因為河水快要溢出，三個村莊的居民都撤離了。|rebuild;visit
+Police went door to door and asked people to [evacuate] before the tsunami arrived.|警察挨家挨戶請民眾在海嘯來之前撤離。|return;celebrate
+Thousands of tourists had to [evacuate] the island when the volcano began to smoke.|火山開始冒煙時，數千名遊客必須撤離該島。|rebuild;visit
 
 @fire drill|n.|消防演練|1
 We have a [fire drill] twice a year.|我們每年舉行兩次消防演練。|first aid;hot work
@@ -1012,7 +1033,7 @@ The [assembly point] is marked with a green sign.|集合點用綠色標誌標示
 Visitors should follow their host to the [assembly point].|訪客應該跟著接待人員到集合點。|eyewash station;fire alarm
 The [assembly point] must be far enough from the building to be safe.|集合點必須離建築物夠遠才安全。|eyewash station;fire alarm
 
-@emergency|n.|緊急狀況；緊急事件|1|med
+@emergency|n.|緊急狀況；緊急事件|1|med,weather
 In an [emergency], call 119 first and then tell your supervisor.|發生緊急狀況時，先打 119，再通知主管。|precaution;hygiene
 The machine has a big red button for use in an [emergency].|機器有一個大紅色按鈕，供緊急時使用。|precaution;exposure
 This side door is for [emergency] use only and must not be locked.|這扇側門僅供緊急狀況使用，不可上鎖。|precaution;posture
@@ -1024,6 +1045,9 @@ The [emergency] lights turn on automatically when the power fails.|停電時緊�
 Is this an [emergency], or can you wait until the doctor is free?|這是緊急狀況嗎？還是您可以等到醫生有空？|allergy;prescription
 A sudden pain in the chest is an [emergency], so don't wait until morning.|胸口突然疼痛是緊急狀況，不要等到早上。|prescription;ointment
 Write down the number to call in a medical [emergency] before you travel.|旅行前先記下發生緊急醫療狀況時要打的電話。|recovery;history
+Keep a bag with water and medicine ready for an [emergency] like an earthquake.|準備一個放了水和藥的包包，以備地震等緊急狀況。|holiday;season
+In a weather [emergency], the radio will tell you where to go.|遇到天氣緊急狀況時，廣播會告訴你該往哪裡去。|forecast;holiday
+The mayor declared an [emergency] after the river flooded the city center.|河水淹沒市中心後，市長宣布進入緊急狀態。|holiday;vacancy
 
 @emergency response|n.|緊急應變|2
 Our [emergency response] plan covers fire, chemical spills, and earthquakes.|我們的緊急應變計畫涵蓋火災、化學品溢漏和地震。|fire drill;first aid
@@ -1347,13 +1371,16 @@ The law limits factory noise at night to 55 [decibels] near homes.|法律規定�
 After we added a cover to the pump, the noise fell by 10 [decibels].|替泵浦加裝罩子後，噪音降低了 10 分貝。|kilowatt-hour;degree
 The meter at the fence showed 72 [decibels], so the neighbors were right to complain.|圍牆邊的噪音計顯示 72 分貝，所以鄰居的抱怨有道理。|tonne;kilowatt-hour
 
-@alert|adj./v.|警覺的；提醒；示警|2
+@alert|adj./v.|警覺的；提醒；示警|2|weather
 Drivers must stay [alert] when they work on the night shift.|開夜班時，駕駛必須保持警覺。|mandatory;corrosive
 Tiredness makes you less [alert] and more likely to make mistakes.|疲倦會讓你警覺性下降，更容易出錯。|mandatory;corrosive
 A light on the roof [alerts] people that the robot is moving.|屋頂上的燈提醒大家機器人正在移動。|inhale;rinse
 The sensor [alerted] the operator to the gas leak.|感測器向操作員發出瓦斯外洩的警示。|inhale;rinse
 Please [alert] the safety officer if you see anything unsafe.|看到任何不安全的情況，請通知安全人員。|inhale;rinse
 Stay [alert] near the crane, because loads can swing without warning.|在吊車附近要保持警覺，因為貨物可能毫無預警地晃動。|mandatory;corrosive
+Everyone's phone rang with an earthquake [alert] just before the shaking began.|搖晃開始前，每個人的手機都響起地震警報。|aftershock;souvenir
+The system [alerts] people near the coast within three minutes of a big quake.|大地震發生後三分鐘內，系統就會向沿海民眾示警。|bury;threaten
+Stay [alert] when you drive in the mountains after rain, because rocks may fall.|雨後在山區開車要保持警覺，因為可能有落石。|relaxed;sleepy
 
 @workplace|n.|工作場所；職場|1|hr
 The law requires every [workplace] to have a first aid kit.|法律規定每個工作場所都要有急救箱。|walkway;assembly point

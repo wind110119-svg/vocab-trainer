@@ -1,12 +1,15 @@
 # 旅行
 # A. 機場與航班
-@flight|n.|班機；航班；飛行|1
+@flight|n.|班機；航班；飛行|1|weather
 Our [flight] to Tokyo leaves at 7:40 tomorrow morning.|我們飛東京的班機明天早上 7:40 起飛。|gate;fare
 The [flight] from Taipei to Frankfurt takes about thirteen hours.|從台北飛法蘭克福大約要十三個小時。|terminal;fare
 I booked an early [flight] so I can attend the afternoon meeting.|我訂了早班機，這樣才趕得上下午的會議。|luggage;gate
 All [flights] to Hong Kong were canceled because of the typhoon.|因為颱風，所有飛香港的班機都取消了。|passport;gate
 How was your [flight]? Did you get any sleep on the plane?|飛行還順利嗎？你在飛機上有睡一下嗎？|gate;visa
 This is a long [flight], so wear comfortable clothes and drink plenty of water.|這是長途飛行，所以要穿舒服的衣服、多喝水。|fare;gate
+My [flight] was canceled because of the typhoon, so I'm still at the airport.|我的班機因為颱風取消了，所以我還在機場。|ferry;tide
+Heavy fog delayed all [flights] until ten o'clock.|濃霧使所有班機延誤到十點。|subway;forecast
+Our [flight] couldn't land in the storm, so the pilot flew to another airport.|我們的班機在暴風雨中無法降落，機師就飛往另一座機場。|ferry;forecast
 
 @airline|n.|航空公司|1
 Which [airline] are you flying with, EVA Air or China Airlines?|你搭哪家航空公司，長榮還是華航？|terminal;passport
@@ -78,7 +81,7 @@ Most passengers can get a visa on [arrival] in this country.|在這個國家，�
 Please inspect the crates on [arrival] and report any damage.|木箱一到請馬上檢查，有損壞就回報。|weight;signature
 The carrier will tell you the [arrival] date of the container.|船公司會告訴你貨櫃的抵達日期。|fragile;moisture
 
-@delay|n./v.|延誤；延遲|1|ship
+@delay|n./v.|延誤；延遲|1|ship,weather
 Sorry for the [delay]. We are waiting for a gate to open.|抱歉延誤了，我們在等空出登機門。|upgrade;fare
 Our flight was [delayed] by two hours because of bad weather.|我們的班機因為天氣不好延誤了兩小時。|cancel;board
 Heavy traffic [delayed] us, and we almost missed the train.|塞車耽誤了我們，我們差點錯過火車。|cancel;upgrade
@@ -89,8 +92,11 @@ The [delay] cost us our connecting flight in Hong Kong.|延誤害我們錯過了
 The train was [delayed] for forty minutes because of a signal problem.|火車因為號誌問題延誤了四十分鐘。|cancel;overbook
 Port congestion caused a ten-day [delay] in our shipment.|塞港讓我們的貨延誤了十天。|signature;label
 The ship was [delayed] by a storm, so the parts will arrive late.|船因為暴風雨延誤，所以零件會晚到。|wrap;withdraw
+Fog caused a two-hour [delay] at the airport this morning.|今天早上濃霧造成機場延誤兩小時。|drizzle;sunrise
+Snow on the tracks [delayed] our train, and we arrived late.|鐵軌積雪讓火車誤點，我們遲到了。|speed up;resume
+The storm will [delay] the shipment by three or four days.|暴風雨會讓出貨延遲三、四天。|resume;speed up
 
-@cancel|v.|取消|1|food
+@cancel|v.|取消|1|food,weather
 The airline [canceled] our flight because of the typhoon.|航空公司因為颱風取消了我們的班機。|upgrade;queue
 I need to [cancel] my hotel reservation for Friday night.|我需要取消星期五晚上的飯店訂房。|board;expire
 You can [cancel] for free up to 24 hours before check-in.|入住前 24 小時都可以免費取消。|fasten;expire
@@ -100,6 +106,9 @@ Several trains were [canceled] after the earthquake this morning.|今天早上�
 I'd like to [cancel] my table for tonight, because my son is sick.|我想取消今晚的訂位，因為我兒子生病了。|board;chew
 If you [cancel] the dinner less than a day before, you lose your deposit.|如果晚餐在前一天內才取消，訂金就不退。|board;season
 We waited so long that we [canceled] our order and went to another restaurant.|我們等太久，就取消點餐，去了別家餐廳。|board;swallow
+All flights were [canceled] because a snowstorm had closed the airport.|暴風雪使機場關閉，所有班機都取消了。|resume;extend
+We [canceled] the beach trip when we saw the typhoon warning.|看到颱風警報，我們就取消了海邊之旅。|enjoy;book
+If it rains, the outdoor market will be [canceled], and you'll get your money back.|如果下雨，戶外市集會取消，並且退費給你。|extend;resume
 
 @on time|adv.|準時|1|prep,idiom,ship
 The flight left [on time], even with the rain.|雖然下雨，班機還是準時起飛。|duty-free;one-way
@@ -283,13 +292,16 @@ I couldn't fasten my [seat belt] because it was stuck under the seat.|安全帶�
 Fasten your [seat belt] — we're expecting some turbulence.|請繫好安全帶，我們預計會遇到一些亂流。|boarding pass;jet lag
 The bus driver checked that every passenger was wearing a [seat belt].|司機確認每位乘客都繫上了安全帶。|boarding pass;overhead bin
 
-@turbulence|n.|亂流|3
+@turbulence|n.|亂流|3|weather
 The plane shook a lot when we flew through [turbulence].|飛機穿過亂流時晃得很厲害。|layover;customs
 Please stay seated; we expect [turbulence] for the next 20 minutes.|請留在座位上，接下來 20 分鐘預計會有亂流。|layover;immigration
 Strong [turbulence] made it impossible to serve hot drinks.|強烈亂流使得熱飲無法供應。|layover;customs
 The seat belt sign came on because of [turbulence] over the mountains.|因為山區上空的亂流，安全帶指示燈亮了。|layover;customs
 Light [turbulence] is normal on this route and is not dangerous.|這條航線有輕微亂流很正常，不危險。|immigration;layover
 The pilot flew higher to avoid the [turbulence].|機長飛高一點以避開亂流。|customs;layover
+Flying near a thunderstorm often means [turbulence], so keep your seat belt on.|在雷雨附近飛行常會遇到亂流，所以要繫好安全帶。|sunshine;landfall
+Drinks spilled everywhere when the plane hit [turbulence] over the ocean.|飛機在海洋上空遇到亂流，飲料灑得到處都是。|sunset;drizzle
+Strong winds over the mountains cause [turbulence], which makes small planes shake.|山區上空的強風會造成亂流，讓小飛機搖晃。|condensation;precipitation
 
 @take off#1|v.|（飛機）起飛|2|phv
 The plane will [take off] in about ten minutes, so please turn off your laptops.|飛機大約十分鐘後起飛，請關閉筆電。|check out;queue
@@ -880,13 +892,16 @@ We missed the last [shuttle] and had to walk back to the hotel.|我們錯過最�
 The resort [shuttle] takes guests to the beach and the town center.|度假村的接駁車載房客到海灘和市中心。|toll;platform
 Do I need to book the [shuttle], or can I just get on?|接駁車需要預約嗎，還是直接上車就好？|toll;platform
 
-@ferry|n.|渡輪|2
+@ferry|n.|渡輪|2|weather
 We took the [ferry] from Kaohsiung to Penghu.|我們從高雄搭渡輪去澎湖。|toll;crosswalk
 The [ferry] was canceled because the waves were too high.|浪太大，渡輪停駛了。|platform;time zone
 You can bring your scooter on the [ferry] for a small fee.|機車可以付一點費用帶上渡輪。|toll;crosswalk
 The [ferry] ride across the bay takes about 20 minutes.|搭渡輪過海灣大約 20 分鐘。|platform;scenery
 I felt seasick on the [ferry], so I stayed outside on the deck.|我在渡輪上暈船，所以待在外面甲板上。|platform;toll
 [Ferries] to the island leave every hour from the pier.|往島上的渡輪每小時從碼頭出發。|toll;platform
+The [ferry] to Lanyu stops running when the waves are over three meters.|浪高超過三公尺時，開往蘭嶼的渡輪就會停駛。|helicopter;subway
+Strong winds rocked the [ferry], and many passengers were seasick.|強風讓渡輪搖晃，許多乘客都暈船了。|subway;signboard
+No [ferry] could cross the sea during the typhoon, so tourists stayed on the island.|颱風期間沒有渡輪能渡海，遊客只好留在島上。|subway;tide
 
 @toll|n.|通行費|3
 The highway [toll] from Taipei to Taichung is about 200 NT dollars.|台北到台中的高速公路通行費大約兩百元台幣。|detour;platform
@@ -896,13 +911,16 @@ The GPS can show you a route with no [tolls].|GPS 可以幫你找一條不用付
 Japanese highway [tolls] are expensive, so we took the train instead.|日本的高速公路通行費很貴，所以我們改搭火車。|platform;detour
 You'll need cash for the [toll] booths on the old road.|舊路的收費站需要付現金。|detour;platform
 
-@detour|n.|繞道；繞路|3
+@detour|n.|繞道；繞路|3|weather
 The road was closed, so we had to take a [detour] through the mountains.|道路封閉，所以我們只好繞山路。|toll;platform
 A [detour] sign told us to turn left because of construction.|繞道標誌要我們因為施工左轉。|toll;timetable
 The bus made a short [detour] to pick up two more passengers.|公車稍微繞了一下路，去接另外兩位乘客。|platform;souvenir
 We took a [detour] to visit a famous temple on the way.|我們順路繞去參觀一座有名的寺廟。|timetable;fare
 Because of the marathon, there are [detours] around the city center.|因為馬拉松，市中心周邊有繞道。|toll;platform
 The [detour] added 40 minutes to our trip.|繞路讓我們的行程多了 40 分鐘。|platform;souvenir
+The bridge was washed away, so drivers must take a long [detour].|橋被沖毀了，駕駛人必須繞一大段路。|flight;shelter
+We made a [detour] around the flooded street to get home.|我們繞過淹水的街道回家。|puddle;forecast
+The landslide means a 50-kilometer [detour] through the next valley.|因為山崩，必須從隔壁山谷繞道 50 公里。|landfall;delay
 
 @bound for|adj.|開往……的；飛往……的|3
 This train is [bound for] Kaohsiung and stops at Taichung and Tainan.|這班列車開往高雄，停靠台中和台南。|abroad;on time

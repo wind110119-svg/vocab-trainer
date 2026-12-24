@@ -235,7 +235,7 @@ Do not let the cleaning tank [boil] dry.|別讓清洗槽燒乾了。|condense;di
 Add the noodles only after the water starts to [boil].|水滾了之後才能下麵。|condense;melt
 I just want some [boiled] vegetables without any oil.|我只想吃水煮青菜，不要加油。|fry;condense
 
-@evaporate|v.|蒸發；揮發|2|math
+@evaporate|v.|蒸發；揮發|2|math,weather
 The solvent [evaporates] quickly, so close the can after use.|溶劑揮發得很快，用完要把罐子蓋好。|condense;solidify
 Water in the coolant tank [evaporates] slowly in summer.|夏天時，切削液槽裡的水會慢慢蒸發。|solidify;neutralize
 Let the alcohol [evaporate] before you apply the glue.|先讓酒精揮發掉，再上膠。|condense;solidify
@@ -245,6 +245,9 @@ Liquids [evaporate] faster at higher temperatures and in dry, windy weather.|溫
 When water [evaporates], it takes heat away from the surface.|水蒸發時，會從表面帶走熱。|freeze;contract
 Wet clothes dry because the water in them [evaporates].|濕衣服會乾，是因為裡面的水蒸發了。|freeze;expand
 The water on the hot plate [evaporated], and now it is in the air as a gas.|熱板上的水蒸發了，現在以氣體的形式在空氣中。|freeze;sink
+In this heat, the puddles [evaporated] within an hour.|天氣這麼熱，水窪一小時內就蒸發了。|freeze;condense
+Water [evaporates] from the sea and later falls as rain.|海水蒸發後，會變成雨落下來。|freeze;erupt
+The lake is getting smaller because more water [evaporates] than flows in.|湖愈來愈小，因為蒸發掉的水比流進來的多。|freeze;overflow
 
 @condense|v.|凝結；冷凝|3
 Water vapor [condenses] on the cold pipe and drips onto the floor.|水蒸氣在冷管上凝結，滴到地上。|evaporate;dissolve
@@ -357,7 +360,7 @@ The underfill is too [viscous] at room temperature, so we warm it to make it flo
 A [viscous] molding compound pushes hard on the wires as it flows.|黏稠的封裝膠材流動時，會對銲線產生很大的推力。|soluble;explosive
 The glue became more [viscous] after a day and no longer came out of the needle.|膠放了一天後變得更黏稠，再也無法從針頭流出。|transparent;soluble
 
-@sticky|adj.|黏的；黏黏的|2|home
+@sticky|adj.|黏的；黏黏的|2|home,weather
 The surface is still [sticky], so the paint is not dry yet.|表面還黏黏的，所以油漆還沒乾。|brittle;transparent
 Old grease becomes [sticky] and collects dirt, so clean it off.|舊的潤滑脂會變黏、容易沾灰塵，所以要清掉。|brittle;transparent
 The tape left a [sticky] mark on the cover.|膠帶在蓋子上留下了黏黏的痕跡。|brittle;porous
@@ -367,6 +370,9 @@ The floor near the glue machine is always [sticky].|上膠機附近的地板總�
 The table is [sticky] where someone spilled juice.|有人打翻果汁，桌子那邊黏黏的。|sharp;dusty
 The kitchen floor feels [sticky]; my slippers make a noise when I lift them.|廚房地板黏黏的，拖鞋一抬起來就有聲音。|slippery;spotless
 Take the [sticky] label off the jar by soaking it in warm water.|把罐子泡在溫水裡，就能撕掉黏黏的標籤。|slippery;crooked
+It's hot and humid today, and my skin feels [sticky].|今天又熱又潮濕，我的皮膚覺得黏黏的。|crisp;frosty
+I took a shower because I was [sticky] with sweat after the walk.|散步後我滿身是汗、黏答答的，就去沖了個澡。|frozen;chilly
+Summer nights in Taipei are [sticky], so many people sleep with the air conditioner on.|台北的夏夜又悶又黏，所以很多人開著冷氣睡覺。|chilly;crisp
 
 @brittle|adj.|脆的；易碎的|2|plastic,mat
 Cast iron is hard but [brittle], so it can crack if you drop it.|鑄鐵硬但是脆，摔到可能會裂。|sticky;viscous
@@ -393,7 +399,7 @@ A filter made of [porous] ceramic lets water through but stops the dirt.|多孔�
 If the sintering temperature is too low, the part stays [porous] and weak.|如果燒結溫度太低，零件會保持多孔而且強度低。|dense;polished
 Oil soaks into the [porous] bronze bushing and feeds the shaft for years.|油滲入多孔的青銅襯套，可以持續潤滑軸好幾年。|solid;waterproof
 
-@humidity|n.|濕度|2|pack
+@humidity|n.|濕度|2|pack,weather
 High [humidity] makes the paint dry more slowly.|濕度高會讓油漆乾得比較慢。|density;purity
 Keep the [humidity] in the storage room below 60 percent.|倉庫的濕度要保持在 60% 以下。|density;purity
 The summer [humidity] in Taiwan can cause rust on bare steel.|台灣夏天的濕氣會讓裸露的鋼材生鏽。|density;purity
@@ -403,6 +409,9 @@ We use a dehumidifier to control the [humidity] in the paint room.|我們用除�
 Keep the [humidity] in the assembly area above 40% to reduce static electricity.|組裝區的濕度要保持在 40% 以上，以減少靜電。|purity;residue
 The parts sat for a week at 60% [humidity], so they must be baked.|零件在 60% 的濕度下放了一週，所以必須烘烤。|corrosion;polymer
 The reliability chamber runs at 85°C and 85% relative [humidity].|可靠度試驗箱在 85°C、相對濕度 85% 下運轉。|density;adhesion
+The [humidity] is 90 percent today, so my clothes won't dry.|今天濕度 90%，所以我的衣服乾不了。|visibility;altitude
+Dry heat is easier to bear than heat with high [humidity], which makes you feel sticky.|乾熱比高濕度的悶熱好受，後者會讓人覺得黏膩。|visibility;altitude
+High [humidity] stops your sweat from drying, so you feel hotter.|濕度高時汗水不容易乾，所以感覺更熱。|wind speed;visibility
 
 @absorb|v.|吸收；吸附|2|pack,env,math
 Put a cloth on the floor to [absorb] the spilled oil.|在地上放一塊布，把溢出來的油吸掉。|dissolve;condense
@@ -1256,7 +1265,7 @@ Use a plastic [beaker] for this acid, not a glass one.|這種酸要用塑膠燒�
 Rinse the [beaker] with distilled water after each test.|每次測試後都用蒸餾水沖洗燒杯。|reagent;density
 The [beaker] has lines that show the volume in milliliters.|燒杯上有標示毫升容量的刻度線。|reagent;sediment
 
-@thermometer|n.|溫度計|2|med
+@thermometer|n.|溫度計|2|med,weather
 Check the oil temperature in the tank with a [thermometer].|用溫度計檢查油箱的油溫。|beaker;reagent
 The [thermometer] shows that the tank is at 60°C.|溫度計顯示槽溫是 60°C。|beaker;reagent
 An infrared [thermometer] can measure temperature without touching the part.|紅外線溫度計不必接觸工件就能量測溫度。|beaker;catalyst
@@ -1266,6 +1275,9 @@ The old glass [thermometer] contains mercury, so handle it with care.|舊的玻�
 Put the [thermometer] under your tongue and wait until it beeps.|把體溫計放在舌頭下面，等到發出嗶聲。|stethoscope;syringe
 The [thermometer] says 38.7, so you'd better stay in bed.|體溫計顯示 38.7 度，你最好待在床上休息。|stethoscope;prescription
 Do you have a [thermometer]? I think my daughter has a fever.|你有體溫計嗎？我女兒好像發燒了。|stethoscope;crutch
+The [thermometer] outside our window says it's only 8 degrees.|我們窗外的溫度計顯示只有 8 度。|barometer;radar
+Hang the [thermometer] in the shade to measure the real air temperature.|把溫度計掛在陰涼處，才能量到真正的氣溫。|barometer;umbrella
+By noon, the [thermometer] had climbed to 37 degrees Celsius.|到了中午，溫度計已經升到攝氏 37 度。|barometer;speedometer
 
 @disposal|n.|處理；棄置|2|env
 The cost of waste [disposal] keeps going up.|廢棄物處理的費用一直在上漲。|additive;adhesion

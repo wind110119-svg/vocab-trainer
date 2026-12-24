@@ -959,7 +959,7 @@ The [Cpk] is low because the process is not centered.|Cpk 偏低，是因為製�
 Please calculate the [Cpk] from the 30 measurements.|請用這 30 筆量測值計算 Cpk。|FMEA;PDCA
 A high Cp but a low [Cpk] means the process has shifted to one side.|Cp 高但 Cpk 低，表示製程偏向一邊。|FMEA;SPC
 
-@average|n./adj.|平均；平均值；平均的|1|adj,math
+@average|n./adj.|平均；平均值；平均的|1|adj,math,weather
 The [average] diameter of the 30 parts is 25.012 mm.|30 個零件的平均直徑是 25.012 mm。|variation;tolerance
 The [average] is close to the nominal size, but the variation is large.|平均值接近公稱尺寸，但變異很大。|variation;tolerance
 Measure the diameter three times and take the [average].|直徑量三次，取平均值。|variation;tolerance
@@ -969,6 +969,9 @@ Each point on the chart is the [average] of five parts.|圖上的每一點是五
 The [average] of 4, 8, and 12 is 8.|4、8、12 的平均值是 8。|sum;maximum
 We drove 180 km in 3 hours, so our [average] speed was 60 km/h.|我們 3 小時開了 180 公里，所以平均時速是 60 公里。|maximum;total
 If one value is much too high, it pulls the [average] up.|如果有一個數值特別高，就會把平均值拉高。|minimum;exponent
+The [average] temperature in July is 30 degrees, but some days reach 37.|七月的平均氣溫是 30 度，不過有些日子會到 37 度。|maximum;extreme
+This month's rainfall was twice the [average] of the past thirty years.|這個月的雨量是過去三十年平均值的兩倍。|minimum;forecast
+On [average], three or four typhoons hit Taiwan each year.|平均每年有三、四個颱風侵襲台灣。|peak;total
 
 @standard deviation|n.|標準差|3|math
 The [standard deviation] shows how spread out the measurements are.|標準差顯示量測值分散的程度。|average;tolerance

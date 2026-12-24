@@ -65,7 +65,7 @@ We send small orders by [truck] and large ones by train.|小訂單我們用卡�
 The [truck] broke down on the highway, so the delivery was late.|卡車在高速公路上拋錨，所以送貨晚了。|carton;address
 Please tie down the machine so it doesn't move on the [truck].|請把機器綁牢，免得在卡車上移動。|route;arrival
 
-@typhoon|n.|颱風|1|env
+@typhoon|n.|颱風|1|env,weather
 The [typhoon] closed the port for two days, and our ship could not leave.|颱風讓港口關閉兩天，我們的船沒辦法開。|surcharge;label
 All flights were canceled because of the [typhoon].|因為颱風，所有航班都取消了。|signature;carton
 A strong [typhoon] is coming, so move the crates inside the warehouse.|強烈颱風要來了，把木箱搬進倉庫。|route;lead time
@@ -75,6 +75,9 @@ After the [typhoon] passed, the trucks were able to run again.|颱風過後，�
 The [typhoon] flooded the wastewater tanks and stopped the treatment plant.|颱風使廢水池淹水，處理廠因此停擺。|drought;heat wave
 Climate change may make each [typhoon] stronger and wetter.|氣候變遷可能使每個颱風更強、雨量更大。|drought;landfill
 Before a [typhoon] arrives, tie down the waste drums outside.|颱風來之前，要把室外的廢棄物桶綁好。|drought;pollutant
+The [typhoon] is moving northwest and may reach Taiwan on Thursday.|颱風正朝西北移動，可能在週四抵達台灣。|earthquake;drought
+Buy water and food before the [typhoon] makes landfall.|在颱風登陸前，先買好水和食物。|earthquake;drought
+Taiwan usually has three or four [typhoons] a year, most of them in summer.|台灣一年通常有三、四個颱風，大多在夏天。|blizzard;sandstorm
 
 @freight|n.|運費；貨運|2
 [Freight] from Keelung to Los Angeles has gone up by 30%.|基隆到洛杉磯的運費漲了 30%。|storage;signature
@@ -336,13 +339,16 @@ Each [transshipment] adds time and increases the risk of damage.|每轉運一次
 The contract says that [transshipment] is not allowed, so we need a direct ship.|合約規定不可轉運，所以我們需要直達船。|insurance;weight
 With a [transshipment] in Busan, the trip takes five days longer.|如果在釜山轉船，航程會多五天。|signature;tariff
 
-@port#2|n.|港口|1
+@port#2|n.|港口|1|weather
 The ship will reach the [port] of Rotterdam on Monday.|船星期一會抵達鹿特丹港。|carton;pallet
 Our factory is only 20 km from the [port], so trucking is cheap.|我們工廠離港口只有 20 公里，所以卡車運費很便宜。|label;typhoon
 The [port] was closed for two days because of the typhoon.|港口因為颱風關閉了兩天。|carton;label
 Thousands of containers pass through this [port] every day.|每天有數千個貨櫃經過這個港口。|pallet;signature
 The crate was dropped by a crane at the [port].|木箱在港口被吊車摔到地上。|surcharge;weight
 Which [port] do you want us to ship to, Osaka or Tokyo?|你們要我們運到哪個港口，大阪還是東京？|carton;typhoon
+Hundreds of fishing boats came back to [port] before the storm.|暴風雨來之前，數百艘漁船返回港口。|valley;reservoir
+High waves closed the [port], and no ships could enter or leave.|大浪使港口關閉，船隻無法進出。|airport;reservoir
+The tsunami threw boats from the [port] onto the streets of the town.|海嘯把港口的船沖到鎮上的街道。|airport;valley
 
 # 包裝與搬運
 @container|n.|貨櫃；容器|1
