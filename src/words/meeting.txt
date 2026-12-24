@@ -277,13 +277,16 @@ I missed the first [session], so I watched the recording.|我錯過了第一場�
 We had a long [session] with the customer to review the test data.|我們和客戶開了很長的會，檢討測試數據。|attendee;KPI
 Each [session] of the safety course ends with a short quiz.|安全課程的每一堂最後都有一個小測驗。|attendee;KPI
 
-@briefing|n.|簡報；簡短說明會|2
+@briefing|n.|簡報；簡短說明會|2|world
 There is a short safety [briefing] before every factory tour.|每次參觀工廠前都有簡短的安全說明。|attendee;venue
 The manager gave us a [briefing] on the customer's complaint.|經理向我們簡單說明了客戶的抱怨。|KPI;backlog
 I need a quick [briefing] on the project before I meet the client.|跟客戶見面前，我需要有人快速跟我說明一下專案。|attendee;consensus
 Our morning [briefing] usually takes only ten minutes.|我們的早上簡報通常只要十分鐘。|KPI;attendance
 After the [briefing], the team went to the customer's site.|說明會之後，團隊前往客戶現場。|KPI;attendance
 Please read the [briefing] notes before the visit.|參訪前請先閱讀簡報說明資料。|quorum;consensus
+At the daily press [briefing], the spokesperson answered questions about the war.|在每日新聞簡報會上，發言人回答了有關戰爭的問題。|ballot;embargo
+The president gets a security [briefing] every morning from his advisers.|總統每天早上都會聽取顧問的安全簡報。|verdict;inauguration
+Reporters were told at the [briefing] that two more suspects had been arrested.|記者在簡報會上得知又有兩名嫌犯落網。|riot;census
 
 @design review|n.|設計審查|2|rd
 The [design review] for the new press is scheduled for Thursday.|新壓床的設計審查排在星期四。|consensus;majority
@@ -571,13 +574,16 @@ After a big [argument], my sister slammed the door and didn't talk to me for day
 We had a silly [argument] over the TV remote.|我們為了電視遙控器傻傻地吵了一架。|promise;reason
 She hates [arguments], so she says yes to everything.|她討厭爭吵，所以什麼都說好。|compliment;agreement
 
-@debate|n./v.|辯論；討論；爭論|2
+@debate|n./v.|辯論；討論；爭論|2|world
 There was a long [debate] about whether to move production to Vietnam.|關於是否把生產移到越南，討論了很久。|deliverable;slide
 We [debated] the pros and cons of each supplier.|我們討論了每家供應商的優缺點。|object;attend
 The choice of color is still under [debate].|顏色的選擇還在討論中。|workload;calendar
 The managers are [debating] whether to hire more engineers.|主管們正在討論是否要多雇工程師。|object;attend
 After some [debate], the team agreed on the second option.|經過一番爭論，團隊同意了第二個方案。|typo;milestone
 There's no need to [debate] this again; the decision is made.|沒必要再爭論這件事了，已經決定了。|object;participate
+The three candidates answered questions on taxes during the TV [debate].|三位候選人在電視辯論中回答有關稅制的問題。|curfew;recount
+Lawmakers [debated] the bill for ten hours before they voted.|立法委員針對這項法案辯論了十小時才表決。|elect;abolish
+The shooting has started a national [debate] about gun control, with strong views on both sides.|這起槍擊案引發全國對槍枝管制的辯論，正反雙方立場都很強烈。|ceasefire;consensus
 
 @agree|v.|同意；意見一致|1
 I [agree] with you; the price is too high.|我同意你的看法，價格太高了。|object;oppose
@@ -613,13 +619,16 @@ The plan went ahead despite strong [objections] from the factory.|儘管工廠�
 I have no [objection] to working on Saturday.|我不反對星期六上班。|attendance;deadline
 If you disagree, please put your [objections] in writing by Friday.|如果你不同意，請在星期五前把反對意見寫成書面。|workload;calendar
 
-@oppose|v.|反對|2
+@oppose|v.|反對|2|world
 The purchasing manager [opposed] the plan to change suppliers.|採購經理反對更換供應商的計畫。|object;respond
 Many workers [oppose] the new shift system because it starts too early.|很多員工反對新的輪班制度，因為開始的時間太早。|object;participate
 I don't [oppose] the idea, but we need more data.|我不反對這個想法，但我們需要更多數據。|object;invite
 Why do you [oppose] using plastic for this part?|你為什麼反對這個零件用塑膠？|object;attend
 Two of the five members [opposed] the proposal.|五位成員中有兩位反對這個提案。|object;invite
 The finance team strongly [opposes] buying another machine this year.|財務團隊強烈反對今年再買一台機器。|participate;invite
+The minister [opposes] the death penalty and wants to end it.|這位部長反對死刑，想將它廢除。|support;enforce
+Residents who [oppose] the new airport marched to city hall.|反對興建新機場的居民遊行到市政廳。|support;approve
+Three parties [opposed] the bill and voted against it.|三個政黨反對這項法案，投下反對票。|draft;support
 
 @in favor of|phr.|贊成；支持|2|idiom,prep
 Who is [in favor of] the first option?|誰贊成第一個方案？|on the same page;pros and cons
@@ -632,31 +641,40 @@ My parents aren't [in favor of] my moving abroad.|我爸媽不贊成我搬到國
 Are you [in favor of] having pizza tonight, or do you want noodles?|你贊成今晚吃披薩嗎？還是你想吃麵？|as a result of;on behalf of
 More than half of the villagers were [in favor of] the new park.|超過一半的村民贊成蓋新公園。|on behalf of;instead of
 
-@vote|v./n.|投票；表決|1
+@vote|v./n.|投票；表決|1|world
 We can't agree, so let's [vote] on the two designs.|我們談不攏，那就對兩個設計進行表決吧。|object;attend
 The [vote] was five to three for the new layout.|表決結果是五比三，通過新配置。|whiteboard;agenda
 In the committee, everyone has one [vote], including the chair.|在委員會裡，每個人都有一票，主席也一樣。|venue;majority
 We [voted] to move the trade show budget to marketing.|我們投票決定把展覽預算移給行銷。|attend;participate
 The [vote] will take place at the end of the meeting.|表決會在會議最後進行。|calendar;opinion
 I'll [vote] for the second option because it's cheaper.|我會投第二個方案，因為它比較便宜。|object;attend
+Parliament will [vote] on the new law tomorrow, and it needs 151 votes to pass.|國會明天將表決這項新法律，需要一百五十一票才能通過。|testify;protest
+Citizens can [vote] at any polling station in their district.|公民可以在自己選區的任何投票所投票。|testify;elect
+Women won the right to [vote] in that country in 1918.|那個國家的女性在 1918 年取得投票權。|elect;invade
 
-@majority|n.|多數；大部分|2
+@majority|n.|多數；大部分|2|world
 The [majority] of our customers are in Asia.|我們大多數的客戶在亞洲。|quorum;consensus
 A [majority] of the team voted for the new schedule.|團隊多數人投票支持新時程。|consensus;venue
 The proposal was approved by a large [majority].|這項提案以壓倒性多數通過。|venue;agenda
 The [majority] of the defects come from one machine.|大部分的不良品來自同一台機器。|consensus;workload
 We need a two-thirds [majority] to change the rules.|修改規定需要三分之二的多數。|consensus;venue
 The [majority] wanted to finish early, so we skipped the last item.|大多數人想早點結束，所以我們跳過最後一項。|handout;agenda
+The ruling party won a clear [majority], with 160 of the 300 seats.|執政黨以三百席中的一百六十席取得明顯多數。|minority;ballot
+A [majority] of voters, about 58%, said yes in the referendum.|多數選民在公投中投下贊成票，約占百分之五十八。|minority;coalition
+The party lost its [majority] in parliament, so it now needs the support of a smaller party.|該黨失去國會多數，所以現在需要小黨支持。|minority;census
 
-@unanimous|adj.|一致的；全體同意的|3
+@unanimous|adj.|一致的；全體同意的|3|world
 The decision was [unanimous]: all nine members voted yes.|這是全體一致的決定，九位成員全都投贊成票。|punctual;temporary
 The board gave [unanimous] approval to the new plant.|董事會一致通過新廠案。|absent;fragile
 We reached a [unanimous] agreement on the price.|我們在價格上達成了全體一致的共識。|punctual;absent
 The vote was not [unanimous]; two people were against it.|表決結果不是全體一致，有兩人反對。|punctual;upright
 It's rare to get [unanimous] support for a big change.|大的變革很少能得到一致支持。|punctual;absent
 The customers were [unanimous] in their praise of the new model.|客戶們一致稱讚新機型。|punctual;portable
+In a [unanimous] vote of 15 to 0, the council condemned the attack.|理事會以 15 比 0 的一致表決譴責這起攻擊。|narrow;controversial
+The jury's verdict was [unanimous]: all twelve members found him guilty.|陪審團的裁決一致，十二名成員都認定他有罪。|anonymous;controversial
+The nine judges were [unanimous] in saying that the law was illegal.|九位法官一致認為這項法律違法。|anonymous;divided
 
-@consensus|n.|共識|3
+@consensus|n.|共識|3|world
 We need to reach a [consensus] before we talk to the customer.|跟客戶談之前，我們需要先達成共識。|workload;handout
 There is no [consensus] yet on the new design.|對新設計還沒有共識。|quorum;venue
 After two hours, the team finally reached a [consensus].|兩個小時後，團隊終於達成共識。|handout;workload
@@ -665,6 +683,9 @@ It's difficult to build [consensus] in such a large group.|在這麼大的團體
 Without a [consensus], the manager will make the final decision.|沒有共識的話，就由經理做最後決定。|projector;handout
 The [consensus] at the meeting was to delay the launch.|會議上的共識是延後上市。|whiteboard;typo
 We should look for [consensus] instead of just voting.|我們應該尋求共識，而不只是投票。|attendance;agenda
+The summit ended without a [consensus], as the leaders could not agree on emissions.|領袖們在排放問題上談不攏，高峰會未能達成共識就結束了。|controversy;ceremony
+There is broad [consensus] among all parties that the law must change.|各黨有廣泛共識，認為這項法律必須修改。|controversy;conflict
+The president wants to build a national [consensus] before he changes the constitution.|總統希望在修憲前先凝聚全國共識。|conflict;census
 
 @persuade|v.|說服|2|verb,mood
 I [persuaded] the customer to try our new seal.|我說服了客戶試用我們的新油封。|hesitate;oppose
@@ -895,13 +916,16 @@ The usual [approach] is to make the wall thicker, but we made the shape smarter 
 We tried a new [approach] to cooling: blowing air through the shaft itself.|我們嘗試一種新的冷卻做法：讓空氣從軸本身吹過。|setback;royalty
 If this [approach] fails, we will go back and test the other two concepts.|如果這個做法失敗，我們會回頭測試另外兩個構想。|abstract;examiner
 
-@strategy|n.|策略|2
+@strategy|n.|策略|2|world
 Our [strategy] is to focus on the Southeast Asian market.|我們的策略是專注在東南亞市場。|workload;presenter
 We need a clear pricing [strategy] for the new model.|新機型需要明確的定價策略。|milestone;time limit
 The sales [strategy] will be presented at the next meeting.|銷售策略會在下次會議中報告。|consensus;attendance
 Cutting prices is not a good long-term [strategy].|降價不是好的長期策略。|majority;workload
 What's our [strategy] if the customer says no?|如果客戶拒絕，我們的對策是什麼？|attendee;attendance
 The company changed its [strategy] after losing two big customers.|失去兩個大客戶後，公司改變了策略。|presenter;time limit
+The general explained his [strategy] for taking back the city.|將軍說明他奪回城市的策略。|verdict;treaty
+The party changed its campaign [strategy] to win more young voters.|該黨改變競選策略，以爭取更多年輕選民。|ballot;recount
+The government has no clear [strategy] for dealing with the refugee crisis, critics say.|批評者表示，政府沒有明確策略來處理難民危機。|verdict;embassy
 
 @pros and cons|n.|優缺點；利弊|2|idiom
 Let's list the [pros and cons] of each supplier.|我們把每家供應商的優缺點列出來。|presenter;projector
@@ -975,13 +999,16 @@ I don't agree with the [decision], but I will follow it.|我不同意這個決�
 The customer will tell us their [decision] next week.|客戶下週會告訴我們他們的決定。|handout;projector
 The [decision] was postponed because the data was not ready.|因為數據還沒好，決定延後了。|whiteboard;projector
 
-@resolution#1|n.|決議；（問題的）解決|3
+@resolution#1|n.|決議；（問題的）解決|3|world
 The board passed a [resolution] to build a new factory.|董事會通過了興建新廠的決議。|attendee;projector
 The [resolution] was approved by a large majority.|這項決議以多數通過。|projector;whiteboard
 We are still waiting for a [resolution] to the quality problem.|我們還在等品質問題的解決。|whiteboard;presenter
 The meeting ended without any [resolution], so we will meet again.|會議沒有做出任何決議就結束了，所以我們會再開一次。|projector;whiteboard
 Quick [resolution] of customer complaints is our top priority.|快速解決客訴是我們的首要任務。|attendee;projector
 The [resolution] of the dispute took three months.|這場糾紛花了三個月才解決。|projector;presenter
+The UN passed a [resolution] calling for an immediate ceasefire.|聯合國通過決議，呼籲立即停火。|coup;ballot
+Twelve countries voted for the [resolution], and three voted against it.|十二國投票贊成這項決議，三國反對。|summit;territory
+The peaceful [resolution] of the border dispute surprised many experts.|邊界爭端和平解決，讓許多專家感到意外。|escalation;invasion
 
 @finalize|v.|定案；完成最後確認|2|verb
 We need to [finalize] the design by the end of the month.|我們必須在月底前把設計定案。|hesitate;digress
@@ -1010,7 +1037,7 @@ The [outcome] of the negotiation was better than we expected.|談判的結果比
 I'm happy with the [outcome], even though it took a long time.|雖然花了很久，但我對結果很滿意。|majority;calendar
 The [outcome] depends on how fast the parts arrive.|結果取決於零件多快到貨。|whiteboard;attendance
 
-@result|n.|結果|1|rd,med
+@result|n.|結果|1|rd,med,world
 The test [results] will be ready on Monday.|測試結果星期一會出來。|consensus;objection
 As a [result] of the delay, we lost the order.|因為延遲，我們失去了這張訂單。|consensus;presenter
 The [results] show that the new seal lasts twice as long.|結果顯示新油封的壽命是兩倍。|calendar;presenter
@@ -1023,6 +1050,9 @@ We published the [results] of the study, including the tests that failed.|我們
 The clinic will call you when your test [results] are ready.|檢查結果出來時，診所會打電話通知你。|symptom;appointment
 My blood test [results] were good, except for my cholesterol.|我的驗血結果都不錯，只有膽固醇除外。|needle;nurse
 He was too nervous to open the letter with the [results] of his cancer test.|他太緊張了，不敢打開寫著癌症檢驗結果的信。|germ;cure
+The official [result] of the referendum was 52% for and 48% against.|公投的正式結果是百分之五十二贊成、四十八反對。|campaign;suspect
+Both candidates promised to accept the election [result].|兩位候選人都承諾接受選舉結果。|embassy;crime
+Thousands of supporters waited all night for the [results] of the vote.|數千名支持者整夜等候投票結果。|ballot;treaty
 
 @solve|v.|解決|1|verb,math
 We need to [solve] this problem before the customer arrives.|我們得在客戶到之前解決這個問題。|apologize;adjourn
@@ -1413,7 +1443,7 @@ The customer's [project manager] asked for a weekly report.|客戶的專案經�
 He was a design engineer before he became a [project manager].|他當專案經理之前是設計工程師。|milestone;KPI
 The [project manager] decided to add two more engineers.|專案經理決定再加兩位工程師。|agenda;target
 
-@representative|n.|代表|2|expo
+@representative|n.|代表|2|expo,world
 A [representative] from the supplier will attend the meeting.|供應商會派一位代表來參加會議。|milestone;handout
 Each department should send one [representative] to the safety meeting.|每個部門應該派一位代表參加安全會議。|milestone;time limit
 I'm here as a [representative] of the quality team.|我是代表品保團隊來的。|agenda;KPI
@@ -1423,6 +1453,9 @@ Our local [representative] in Vietnam will help with installation.|我們在越�
 Our sales [representative] will meet you at the booth at two o'clock.|我們的業務代表會在兩點到攤位和您見面。|brochure;raffle
 A [representative] of the city welcomed the foreign exhibitors with a short speech.|市府的一位代表簡短致詞，歡迎外國參展廠商。|pavilion;slogan
 If no one is at the booth, please call our [representative] at this number.|如果攤位上沒有人，請撥這個號碼找我們的代表。|souvenir;banner
+Each member country sends one [representative] to the committee.|每個會員國派一名代表加入委員會。|hostage;refugee
+The UN [representative] called on both sides to stop the fighting.|聯合國代表呼籲雙方停止交戰。|suspect;prisoner
+Citizens choose [representatives] to speak for them in parliament.|公民選出代表，在國會為他們發聲。|criminal;ballot
 
 @delegate|v.|委派；授權|3|verb,hr
 A good manager knows how to [delegate] work.|好的經理懂得委派工作。|attend;object

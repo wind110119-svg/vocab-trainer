@@ -1223,7 +1223,7 @@ The counter missed some [pulses] because the signal was too fast.|訊號太快�
 Check the [pulse] signal from the PLC with an oscilloscope.|用示波器檢查 PLC 送出的脈波訊號。|fuse;resistor
 The output gives a 100-millisecond [pulse] when the part is finished.|零件完成時，輸出點會送出一個 100 毫秒的脈衝。|phase;fuse
 
-@trigger|v./n.|觸發；觸發訊號|2|auto
+@trigger#1|v./n.|觸發；觸發訊號|2|auto
 The sensor [triggers] the camera when a part arrives.|零件一到，感測器就觸發相機拍照。|isolate;dissipate
 A temperature above 80°C will [trigger] the alarm.|溫度超過 80°C 就會觸發警報。|isolate;dissipate
 The spark from the motor [triggered] the smoke detector.|馬達產生的火花觸發了煙霧偵測器。|isolate;dissipate

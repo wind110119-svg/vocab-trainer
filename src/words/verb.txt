@@ -342,7 +342,7 @@ The machine is [operated] by a touch screen.|這台機器是用觸控螢幕操�
 We [operate] two shifts a day, six days a week.|我們一天兩班，一週工作六天。|rely;imply
 This valve can [operate] in temperatures down to −20°C.|這顆閥可以在低至 −20°C 的溫度下運作。|neglect;prohibit
 
-@identify|v.|找出；辨識|1|qc
+@identify|v.|找出；辨識|1|qc,world
 We have [identified] the cause of the noise.|我們已經找出噪音的原因了。|withstand;prohibit
 Each part is [identified] by a unique serial number.|每個零件都靠獨一無二的序號辨識。|insist;comply
 The audit [identified] three areas for improvement.|稽核找出了三個需要改善的地方。|interfere;hesitate
@@ -351,6 +351,9 @@ It is important to [identify] risks early in the project.|在專案初期找出�
 The customer could not [identify] the model number on the old machine.|客戶看不出舊機器上的型號。|rebound;rise
 Use the Pareto chart to [identify] the most common defects.|用柏拉圖找出最常見的不良。|recur;segregate
 Nonconforming parts must be clearly [identified] with a red tag.|不合格品必須用紅色吊牌清楚標識。|recur;calibrate
+Police have not yet [identified] the body found in the river.|警方尚未確認河中發現的遺體身分。|convict;elect
+The witness [identified] the suspect from a group of six men.|目擊者從六名男子中指認出嫌犯。|nominate;bribe
+Investigators used DNA to [identify] the soldiers who died in the war.|調查人員用 DNA 辨識戰爭中喪生士兵的身分。|recruit;rescue
 
 @adjust|v.|調整|1
 Please [adjust] the pressure to 120 bar.|請把壓力調到 120 bar。|lag;digress
@@ -572,15 +575,18 @@ Please update the BOM so that it [reflects] the actual parts used.|請更新 BOM
 The survey results [reflect] what customers really think.|調查結果反映了客戶真正的想法。|fluctuate;soar
 These changes will be [reflected] in the next revision of the manual.|這些變更會反映在下一版說明書裡。|plunge;rebound
 
-@recognize|v.|認出；辨識；認可；承認|2
+@recognize|v.|認出；辨識；認可；承認|2|world
 I didn't [recognize] him at first because he had cut his hair.|我一開始沒認出他，因為他剪了頭髮。|realize;rise
 The system [recognizes] the part by its barcode.|系統靠條碼辨識零件。|realize;lag
 Our certificate is [recognized] in most European countries.|我們的證書在大多數歐洲國家都被認可。|realize;digress
 We [recognize] that the delay has caused you problems.|我們承認這次延誤給您帶來了困擾。|occur;prevent
 The company [recognized] her work with a special bonus.|公司發了一筆特別獎金，肯定她的工作表現。|realize;object
 Can the camera [recognize] scratches smaller than 0.1 mm?|攝影機能辨識小於 0.1 mm 的刮痕嗎？|realize;rely
+Over a hundred countries [recognize] the new state and have sent ambassadors there.|有一百多個國家承認這個新國家，並派駐大使。|invade;elect
+The opposition refused to [recognize] the election result and asked for a recount.|反對黨拒絕承認選舉結果，要求重新計票。|violate;overthrow
+The witness [recognized] the robber from a police photo.|目擊者從警方的照片中認出搶匪。|nominate;convict
 
-@state|v.|說明；表明；規定|2
+@state#1|v.|說明；表明；規定|2
 The contract [states] that payment is due within 30 days.|合約規定付款期限為 30 天。|depend;participate
 Please [state] the reason for the return on the form.|請在表單上說明退貨原因。|insist;comply
 As [stated] in our last email, the price is valid until March.|如前封郵件所述，價格有效到三月。|occur;depend
@@ -749,7 +755,7 @@ The court must [interpret] the words of the claim before it decides on infringem
 Be careful when you [interpret] a graph with only three data points.|解讀只有三個數據點的圖表時要小心。|infringe;manufacture
 Two researchers [interpreted] the same data differently and argued for months.|兩位研究人員對同一份數據有不同的解讀，爭論了好幾個月。|invent;infringe
 
-@investigate|v.|調查|2|qc,rd
+@investigate|v.|調查|2|qc,rd,world
 We are [investigating] the cause of the oil leak.|我們正在調查漏油的原因。|rise;lag
 The customer asked us to [investigate] why the machine stopped.|客戶要求我們調查機器為什麼停了。|digress;object
 The accident is being [investigated] by the safety team.|安全團隊正在調查這起事故。|exceed;imply
@@ -761,6 +767,9 @@ We need more data before we can [investigate] further.|我們需要更多數據�
 This study [investigates] how humidity affects the strength of the glue.|這項研究探討濕度如何影響膠的強度。|infringe;prevent
 We [investigated] two new materials and found that only one can take the heat.|我們調查了兩種新材料，發現只有一種耐得了這樣的高溫。|infringe;insure
 The lawyers will [investigate] whether the competitor copied our source code.|律師會調查競爭對手是否抄襲我們的原始碼。|invent;imitate
+A special committee will [investigate] whether the minister broke the law.|特別委員會將調查部長是否違法。|elect;ignore
+Detectives are [investigating] the murder of a businessman.|警探正在調查一名商人的命案。|commit;prevent
+The UN sent a team to [investigate] reports of war crimes.|聯合國派團隊調查有關戰爭罪的通報。|commit;hide
 
 @justify|v.|證明…合理；說明理由；值得|2
 Can you [justify] the extra cost to the customer?|你能向客戶說明這筆額外費用的合理性嗎？|cancel;interfere
@@ -770,7 +779,7 @@ The price increase is [justified] by the higher quality.|品質提升，漲價�
 How do you [justify] a 20% price difference?|20% 的價差你要怎麼解釋？|soar;plunge
 The savings will [justify] the investment within two years.|省下的成本兩年內就能讓這筆投資回本。|avoid;rebound
 
-@launch|v.|推出；發起；啟動|2|it,expo,rd
+@launch|v.|推出；發起；啟動|2|it,expo,rd,world
 We will [launch] the new model at the trade show in April.|我們會在四月的展覽上推出新機型。|rise;digress
 The company [launched] a cost reduction program last year.|公司去年推出了降低成本的計畫。|object;occur
 Our new website was [launched] last week.|我們的新網站上週上線了。|imply;withstand
@@ -785,6 +794,7 @@ We [launched] the small press in Taiwan first and in Japan a year later.|我們�
 R&D finished the design in May, and we [launched] the product in September.|研發部五月完成設計，我們九月就推出產品。|infringe;invent
 Check for patents in each country before you [launch] the new pump there.|在每個國家推出新泵浦之前，先查清當地的專利。|abandon;discontinue
 Two years after the first sketch, the company was ready to [launch] the robot.|從第一張草圖起過了兩年，公司準備好推出這款機器人。|infringe;forget
+The army [launched] an attack on the rebel base before sunrise.|軍方在日出前對叛軍基地發動攻擊。|surrender;arrest
 
 @minimize#1|v.|降到最低；減到最少|2|env,math
 We need to [minimize] downtime during the upgrade.|升級期間我們需要把停機時間降到最低。|increase;apologize
@@ -899,13 +909,16 @@ Flights will [resume] when the fog clears.|霧散了之後，班機就會恢復�
 Classes [resumed] on Monday after three typhoon days.|放了三天颱風假後，星期一恢復上課。|evacuate;cancel
 Ferry service has [resumed], since the sea is calm again.|海面恢復平靜，渡輪已恢復行駛。|sink;suspend
 
-@reveal|v.|顯示出；揭露；透露|2
+@reveal|v.|顯示出；揭露；透露|2|world
 The inspection [revealed] cracks in two of the welds.|檢查發現其中兩道焊道有裂痕。|undergo;adopt
 The customer did not [reveal] who the other bidders were.|客戶沒有透露其他投標廠商是誰。|rely;depend
 The test data [revealed] a problem with the cooling system.|測試數據顯示冷卻系統有問題。|participate;insist
 A closer look [revealed] that the wrong seal had been installed.|仔細一看，才發現裝錯了油封。|comply;interfere
 We cannot [reveal] the price we offered to another customer.|我們不能透露給另一位客戶的報價。|hesitate;apologize
 The survey [revealed] that most users never read the manual.|調查顯示大多數使用者從來不看說明書。|fluctuate;soar
+The report [revealed] that the minister had taken secret payments.|這份報告揭露部長曾收受祕密款項。|elect;abolish
+The spy never [revealed] his real name, even to his wife.|這名間諜從未透露真實姓名，連太太也不知道。|elect;bribe
+Leaked documents [revealed] the army's plans to the enemy.|外洩的文件讓敵人得知軍方的計畫。|abolish;protect
 
 @satisfy|v.|滿足；使滿意；符合|2|math
 The new design [satisfies] all the customer's requirements.|新設計符合客戶所有的要求。|plunge;rebound
@@ -1097,13 +1110,16 @@ The inventory [omitted] the emergency generator, so we had to correct it.|盤查
 Do not [omit] any emission source, even if it is very small.|不要漏掉任何排放源，再小也不行。|recycle;generate
 The report [omits] the fines we paid last year, and that looks dishonest.|報告漏掉了我們去年繳的罰款，看起來不誠實。|recycle;generate
 
-@prohibit|v.|禁止|2
+@prohibit|v.|禁止|2|world
 Smoking is strictly [prohibited] in the factory.|工廠內嚴格禁止吸菸。|encourage;rebound
 The contract [prohibits] us from selling to their competitors.|合約禁止我們賣給他們的競爭對手。|allow;rise
 Mobile phones are [prohibited] in the clean room.|無塵室禁止攜帶手機。|object;depend
 Local law [prohibits] the use of this chemical.|當地法律禁止使用這種化學品。|occur;participate
 Entry is [prohibited] without safety shoes.|沒穿安全鞋禁止進入。|encourage;insist
 We [prohibit] operators from removing the guard.|我們禁止操作員拆下護罩。|allow;encourage
+The treaty [prohibits] the use of chemical weapons in war.|這項條約禁止在戰爭中使用化學武器。|encourage;elect
+The constitution [prohibits] the president from serving more than two terms.|憲法禁止總統任職超過兩任。|urge;nominate
+Protesters gathered in the square, although the city had [prohibited] all rallies.|雖然市政府禁止所有集會，抗議者仍聚集在廣場上。|encourage;celebrate
 
 @restore|v.|恢復；修復；還原|2|it,service,env
 Power was [restored] after two hours.|兩小時後恢復供電。|comply;interfere
@@ -1122,13 +1138,16 @@ The company paid to [restore] the wetland it had damaged.|這家公司出錢復�
 After ten years of cleaning, life in the river was finally [restored].|經過十年整治，河川的生機終於恢復了。|emit;contaminate
 Volunteers planted 3,000 trees to [restore] the burned forest.|志工種了三千棵樹，以復育燒毀的森林。|pollute;deplete
 
-@restrict|v.|限制|2
+@restrict|v.|限制|2|world
 Access to the server room is [restricted] to IT staff.|機房只限 IT 人員進入。|undergo;neglect
 The small door [restricts] the size of parts we can bring in.|門太小，限制了我們能搬進來的零件大小。|object;occur
 We have [restricted] overtime to ten hours a week.|我們把加班限制在每週十小時。|depend;participate
 A blocked filter [restricts] oil flow to the pump.|濾網堵塞會限制流到泵浦的油量。|increase;insist
 The new law [restricts] the export of certain machine tools.|新法限制某些工具機的出口。|interfere;comply
 The hose bend is too tight and [restricts] the flow.|油管彎得太急，限制了流量。|increase;hesitate
+The new law [restricts] the sale of guns to people over twenty-one.|新法限制只有二十一歲以上的人才能購買槍枝。|accuse;elect
+The government [restricted] travel to the war zone to protect its citizens.|政府限制前往戰區，以保護本國公民。|encourage;ratify
+Critics say that the rules [restrict] the freedom of the media.|批評者表示這些規定限制了媒體自由。|expand;liberate
 
 @seek|v.|尋求；尋找；要求|2|weather
 We are [seeking] a distributor in Indonesia.|我們正在尋找印尼的代理商。|apologize;fluctuate
@@ -1290,13 +1309,16 @@ He left to [pursue] a master's degree in Germany.|他離職去德國念碩士。
 The supplier is [pursuing] payment for the extra work.|供應商正在追討額外工作的款項。|participate;insist
 Should we [pursue] this customer or focus on existing ones?|我們該爭取這位客戶，還是專心顧好現有客戶？|comply;interfere
 
-@impose|v.|課徵；施加；強加|3
+@impose|v.|課徵；施加；強加|3|world
 The government [imposed] a 25% tariff on steel imports.|政府對進口鋼材課徵 25% 的關稅。|hesitate;apologize
 The customer [imposed] a penalty for late delivery.|客戶對延遲交貨處以罰款。|fluctuate;soar
 Strict rules were [imposed] on the use of chemicals.|化學品的使用受到嚴格規範。|plunge;rebound
 We don't want to [impose] extra work on the operators.|我們不想給操作員增加額外的工作。|rise;lag
 The small space [imposes] limits on the machine size.|空間太小，限制了機器的尺寸。|digress;object
 New safety rules have been [imposed] by the authorities.|主管機關實施了新的安全規定。|occur;imply
+The government [imposed] a curfew after the riots.|暴動後，政府實施了宵禁。|elect;testify
+Several countries [imposed] sanctions on the regime for attacking its neighbor.|因為這個政權攻擊鄰國，好幾國對它實施制裁。|lift;violate
+The military leaders [imposed] strict controls on the media.|軍事領導人對媒體實施嚴格管控。|elect;surrender
 
 @neglect|v.|忽略；疏忽|3|safety
 The machine broke down because maintenance had been [neglected].|機器故障是因為長期疏於保養。|depend;rely

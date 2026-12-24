@@ -1001,7 +1001,7 @@ There is no [specific] time for lunch; you can eat whenever you want.|午餐沒�
 Give me a [specific] example, such as a date and a machine number.|給我一個具體的例子，例如日期和機台編號。|general;specifically
 This grease is made for one [specific] type of bearing and nothing else.|這種油脂是專為某種特定軸承製造的，不能用在其他地方。|general;vague
 
-@general|adj.|一般的；大致的；總的|1
+@general#1|adj.|一般的；大致的；總的|1
 I have a [general] idea of how it works, but I don't know the details.|我大概知道它怎麼運作，但不清楚細節。|specific;generally
 As a [general] rule, we answer all emails within one day.|我們的通則是一天內回覆所有郵件。|specific;generally
 This is a [general] introduction; the next chapters cover each topic in detail.|這是總體介紹，後面幾章會詳細說明各個主題。|detailed;specific
@@ -1614,7 +1614,7 @@ It isn't [fair] that my brother can stay up late and I can't.|我哥可以晚睡
 Mom was always [fair] and cut the cake into equal pieces.|媽媽總是很公平，把蛋糕切成一樣大塊。|greedy;selfish
 Be [fair]: listen to both of them before you decide who is wrong.|公平一點，先聽他們兩個人說，再決定誰錯。|quick;selfish
 
-@eligible|adj.|有資格的；符合條件的|3|hr
+@eligible|adj.|有資格的；符合條件的|3|hr,world
 Employees are [eligible] for a bonus after one year of service.|員工服務滿一年後，就有資格領獎金。|suitable;able
 Is this machine still [eligible] for free repair, or has the warranty ended?|這台機器還符合免費維修的資格嗎？還是保固已經結束了？|able;capable
 Only people over 18 are [eligible] to vote in this country.|在這個國家，只有年滿十八歲的人才有資格投票。|possible;suitable
@@ -1624,6 +1624,9 @@ To be [eligible], you must have at least three years of experience.|要符合資
 New staff are not [eligible] for annual leave until they have worked here for six months.|新進人員要工作滿六個月，才有資格休特休。|responsible;famous
 Part-time workers are also [eligible] for health insurance in this country.|在這個國家，兼職人員也有資格加入健保。|famous;sorry
 To be [eligible] for promotion, you need two years in your present position.|要有資格升遷，現職必須做滿兩年。|sorry;grateful
+Citizens over eighteen are [eligible] to vote in the election.|十八歲以上的公民有資格在選舉中投票。|guilty;illegal
+Refugees are [eligible] for free language classes and housing.|難民有資格參加免費語言課程並申請住房。|famous;guilty
+Prisoners who behave well may become [eligible] for parole after five years.|表現良好的囚犯五年後可能符合假釋資格。|responsible;innocent
 
 @noisy|adj.|吵雜的|1|food,home
 The compressor is so [noisy] that we have to wear earplugs.|空壓機非常吵，我們必須戴耳塞。|quiet;noise
@@ -1723,13 +1726,16 @@ Minus 3 times 4 gives a [negative] number, minus 12.|負 3 乘以 4 會得到負
 A line that goes down from left to right has a [negative] slope.|從左往右下降的直線，斜率是負的。|positive;infinite
 A length can be zero or more, but it can't be [negative].|長度可以是零或更大，但不可能是負的。|positive;finite
 
-@official|adj.|官方的；正式的|2
+@official#1|adj.|官方的；正式的|2|world
 The [official] language of Brazil is Portuguese.|巴西的官方語言是葡萄牙語。|private;officially
 It's not [official] yet, so please don't tell anyone.|這還沒正式公布，所以請不要告訴任何人。|officially;secret
 Download the driver only from the company's [official] website.|只從公司官方網站下載驅動程式。|officially;illegal
 We need an [official] letter with a company stamp, not just a text message.|我們需要蓋有公司章的正式公文，不只是簡訊。|officially;personal
 The [official] opening of the new plant will be on May 1.|新廠的正式開幕日是五月一日。|officially;frequent
 According to [official] figures from the government, exports fell by 4 percent.|根據政府官方數據，出口下滑百分之四。|officially;random
+There has been no [official] statement from the government about the arrest yet.|政府尚未就這次逮捕發表正式聲明。|anonymous;juvenile
+The [official] result of the election will be announced on Friday, but early counts show a tie.|選舉的正式結果將在星期五公布，但初步計票顯示雙方平手。|anonymous;violent
+The king made an [official] visit to the neighboring country, his first since taking the throne.|國王對鄰國進行正式訪問，這是他登基以來第一次。|illegal;imminent
 
 @private|adj.|私人的；私下的|1
 Please don't read my [private] letters without asking me.|沒問過我，請不要看我的私人信件。|public;privately
