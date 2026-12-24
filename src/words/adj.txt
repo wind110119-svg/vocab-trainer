@@ -130,7 +130,7 @@ Don't stand on that box; it's [unstable] and you could fall.|不要站在那個�
 An [unstable] power supply can damage the controller.|不穩定的電源會損壞控制器。|stable;steady
 Oil prices have been [unstable] this year, going up and down every week.|今年油價一直不穩，每週漲漲跌跌。|stable;fixed
 
-@normal|adj.|正常的|1|med
+@normal#1|adj.|正常的|1|med
 The temperature is [normal]; there is nothing to worry about.|溫度正常，不用擔心。|abnormal;excessive
 It is [normal] to feel nervous before a big presentation.|重要簡報之前會緊張是很正常的。|abnormal;normally
 After the repair, the pressure went back to [normal] levels.|修好之後，壓力恢復到正常值。|abnormal;normally
@@ -368,7 +368,7 @@ The air is so [dry] in winter that my lips crack.|冬天空氣乾燥到我的嘴
 It will be [dry] and sunny all weekend, with no chance of rain.|整個週末都是乾爽的晴天，不會下雨。|rainy;stormy
 The river bed is [dry] because it hasn't rained since last year.|河床都乾了，因為去年到現在都沒下雨。|wet;damp
 
-@bright|adj.|明亮的；鮮豔的|1|weather
+@bright|adj.|明亮的；鮮豔的|1|weather,optic
 The light is too [bright]; could you turn it down a little?|燈光太亮了，可以調暗一點嗎？|quiet;deep
 Safety vests have [bright] colors so drivers can see workers easily.|安全背心顏色鮮豔，司機才容易看到工人。|invisible;hidden
 The room is [bright] because it has big windows on two sides.|這房間很明亮，因為兩面都有大窗戶。|wet;narrow
@@ -378,6 +378,9 @@ The warning label is [bright] yellow, so nobody can miss it.|警告標籤是亮�
 The sun was so [bright] that I couldn't look at the snow without sunglasses.|陽光太亮，不戴太陽眼鏡我根本沒辦法看雪地。|dim;gloomy
 A [bright] flash of lightning lit up the room.|一道明亮的閃電照亮了房間。|dark;gloomy
 The morning was [bright] and sunny, but it was dark and raining by noon.|早上陽光明媚，到了中午卻天色昏暗下起雨來。|gloomy;overcast
+The middle of the image is too [bright], because the lamp is reflected straight into the lens.|影像中間太亮，因為燈光直接反射進鏡頭。|dim;blurry
+On the infrared picture, hot areas look [bright] and cold areas look dark.|在紅外線影像上，熱的區域看起來亮，冷的區域看起來暗。|invisible;opaque
+Laser light is so [bright] that even its reflection can harm your eyes.|雷射光非常亮，連反射光都可能傷害眼睛。|dim;transparent
 
 @reliable|adj.|可靠的|2|mood
 We need a [reliable] supplier who always delivers on time.|我們需要一個總是準時交貨的可靠供應商。|careless;late
@@ -1689,13 +1692,16 @@ Put the warning label where it is clearly [visible].|把警告標籤貼在清楚
 There were no [visible] signs of damage, but the machine still didn't work.|外觀上沒有損壞的跡象，但機器還是不能動。|hidden;view
 The tower is [visible] from every part of the city, even at night.|從城市的任何角落都看得到這座塔，晚上也不例外。|hidden;invisible
 
-@invisible|adj.|看不見的|2
+@invisible|adj.|看不見的|2|optic
 The gas is [invisible], so you need a detector to find a leak.|這種氣體看不見，所以需要偵測器才能找到洩漏處。|visible;bright
 Air is [invisible], but we can feel it when the wind blows.|空氣看不見，但風吹時我們感覺得到。|visible;solid
 The crack was [invisible] to the eye and was only found by X-ray.|這條裂縫肉眼看不見，用 X 光才發現。|visible;obvious
 Germs are [invisible], so clean hands are not always free of them.|細菌是看不見的，所以乾淨的手不一定沒有細菌。|visible;irrelevant
 The repair was so good that the scratch became completely [invisible].|修得非常好，刮痕完全看不出來了。|visible;blurry
 In the story, he puts on a ring and becomes [invisible], so no one can see him.|故事裡他戴上戒指就會隱形，沒有人看得見他。|visible;famous
+Infrared laser light is [invisible], so you may not notice a dangerous reflection.|紅外線雷射光是看不見的，所以你可能不會注意到危險的反射。|dazzling;colorful
+The UV mark is [invisible] in daylight and glows only under a special lamp.|紫外線標記在日光下看不見，只有在特殊的燈下才會發光。|blinding;bright
+Put the clear part in the right oil, and it becomes almost [invisible], because both bend light equally.|把透明零件放進適合的油裡，它幾乎會消失不見，因為兩者折射光的程度相同。|opaque;reflective
 
 @hidden|adj.|隱藏的|2
 Check the contract for [hidden] costs that are not shown in the quote.|檢查合約有沒有報價單上沒列出的隱藏費用。|obvious;visible

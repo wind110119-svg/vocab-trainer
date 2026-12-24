@@ -164,13 +164,16 @@ Because [stealth dicing] removes almost no silicon, the scribe lines can be very
 Thin memory wafers are often cut by [stealth dicing] to avoid chipping.|薄的記憶體晶圓常用隱形切割來切，以避免崩邊。|forging;ion implantation
 The laser in [stealth dicing] must pass through silicon, so it uses infrared light.|隱形切割的雷射必須能穿過矽，所以使用紅外光。|lithography;electroplating
 
-@kerf|n.|切口寬度；刀痕（被刀切掉的寬度）|3
+@kerf|n.|切口寬度；刀痕（被刀切掉的寬度）|3|optic
 The [kerf] is the width of the cut that the blade leaves in the wafer.|切口寬度就是刀片在晶圓上留下的切痕寬度。|bump;yield
 A thinner blade makes a narrower [kerf] and wastes less silicon.|較薄的刀片切口較窄，浪費的矽也較少。|fillet;cassette
 The [kerf] must stay inside the scribe line, or the blade will hit the chips.|切口必須在切割道以內，否則刀片會切到晶片。|coolant;spindle
 We measured the [kerf] at 40 microns, which is wider than the blade itself.|我們量到的切口寬度是 40 微米，比刀片本身還寬。|voltage;humidity
 When you cut wood, allow 3 mm for the [kerf] of the saw.|切木頭時，要為鋸子的切口預留 3 mm。|glue;handle
 A wide [kerf] means that the blade is shaking or badly worn.|切口太寬表示刀片在晃動，或磨損得很嚴重。|dopant;recipe
+The laser [kerf] is 0.15 mm, so the program moves the path outward by half of that.|雷射切口寬 0.15 mm，所以程式會把路徑往外移一半的距離。|wavelength;focal length
+When the beam is out of focus, the [kerf] gets wider and the edge gets rougher.|光束失焦時，切口會變寬，邊緣也會更粗糙。|wavelength;pitch
+Compared with a saw, a laser leaves a much narrower [kerf] and wastes less metal.|和鋸子相比，雷射的切口窄得多，浪費的金屬也較少。|pixel;coating
 
 @chipping|n.|崩邊；（邊緣）碎裂缺角|2
 [Chipping] is the small pieces of silicon that break off along the edge of the cut.|崩邊是指矽沿著切口邊緣碎裂掉落的小塊。|wetting;doping
@@ -818,13 +821,16 @@ Check that the [motherboard] has a free slot for the new card.|確認主機板�
 The [motherboard] is the main circuit board that connects every part of a computer.|主機板是連接電腦每個零件的主要電路板。|lead frame;password
 He removed the screws and lifted the [motherboard] out of the case.|他拆下螺絲，把主機板從機殼裡拿出來。|firmware;software
 
-@laser marking|n.|雷射刻印；雷射打標|2
+@laser marking|n.|雷射刻印；雷射打標|2|optic
 [Laser marking] writes the logo and the lot number on top of the package.|雷射刻印把商標和批號刻在封裝體上表面。|back grinding;die attach
 [Laser marking] does not wear off, but printed ink can be wiped away.|雷射刻印不會磨掉，印刷的油墨則可能被擦掉。|wire bonding;singulation
 The [laser marking] was too shallow, so nobody could read the part number.|雷射刻印太淺，所以沒有人看得清楚料號。|pin count;final test
 If the [laser marking] goes too deep, it may reach the wires in a thin package.|如果雷射刻印太深，在薄型封裝裡可能會碰到銲線。|yield loss;test coverage
 Check the date code after [laser marking], because a wrong code means the wrong lot.|雷射刻印後要檢查日期碼，因為代碼錯了就代表批號弄錯。|back grinding;epitaxy
 [Laser marking] uses light instead of ink, so it needs no drying time.|雷射刻印用光而不用油墨，所以不需要乾燥時間。|wet etching;powder coating
+[Laser marking] can turn the steel black without removing any material.|雷射刻印可以讓鋼材變黑，而不去除任何材料。|laser cutting;machining
+White plastic needs a UV laser, or the letters made by [laser marking] will be too pale to read.|白色塑膠要用紫外線雷射，否則雷射刻印的字會太淡而看不清楚。|laser cutting;machine vision
+The code made by [laser marking] is read at once by a camera to make sure it is clear.|雷射刻印的條碼會立刻由相機讀取，確認是否清楚。|laser welding;laser cleaning
 
 @trim and form|n./v.|切腳成形（切斷並彎折引腳）|3
 In [trim and form], the leads are cut from the frame and bent into shape.|切腳成形時，會把引腳從導線架上切斷，再彎成需要的形狀。|wire bonding;back grinding

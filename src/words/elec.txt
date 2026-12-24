@@ -157,7 +157,7 @@ In [direct current], the electricity always flows in one direction.|直流電的
 Solar panels produce [direct current] that must be converted for the grid.|太陽能板產生的直流電必須轉換後才能併入電網。|alternating current;leakage current
 This small fan runs on 12 V [direct current] from the power supply.|這個小風扇用電源供應器提供的 12 V 直流電。|alternating current;leakage current
 
-@frequency|n.|頻率|2|math
+@frequency|n.|頻率|2|math,optic
 The power [frequency] is 60 Hz in Taiwan and 50 Hz in China.|台灣的電源頻率是 60 Hz，中國是 50 Hz。|voltage;polarity
 The inverter changes the [frequency] to control the motor speed.|變頻器改變頻率來控制馬達轉速。|polarity;resistance
 At a higher [frequency], the motor turns faster.|頻率越高，馬達轉得越快。|insulation;resistance
@@ -167,6 +167,9 @@ Machines exported to Europe must run at a [frequency] of 50 Hz.|外銷歐洲的�
 If one full swing takes 2 seconds, the [frequency] is 0.5 Hz.|如果擺動一次要 2 秒，頻率就是 0.5 Hz。|period;amplitude
 The higher the [frequency] of a sound, the higher the note you hear.|聲音的頻率越高，聽到的音就越高。|amplitude;period
 [Frequency] is the number of cycles per second.|頻率就是每秒的週期數。|amplitude;wavelength
+Blue light has a higher [frequency] than red light, because its wavelength is shorter.|藍光的頻率比紅光高，因為它的波長較短。|aperture;intensity
+When light enters glass, its speed and wavelength change, but its [frequency] stays the same.|光進入玻璃時，速度和波長會改變，但頻率不變。|focal length;aperture
+The crystal doubles the [frequency] of the infrared beam, so the light that comes out is green.|這塊晶體讓紅外線光束的頻率加倍，所以出來的光是綠色的。|focal length;aperture
 
 @phase#1|n.|相（電源的相）|2
 One [phase] of the power supply was missing, so the motor overheated.|電源缺了一相，所以馬達過熱。|pulse;circuit
@@ -192,7 +195,7 @@ The fuse blew because the current went over 5 [amps].|電流超過 5 安培，�
 A current of 2 [amps] is enough to run the small pump.|2 安培的電流就足以讓小泵浦運轉。|ohm;watt
 The clamp meter shows 8.6 [amps] on phase L2.|鉤錶顯示 L2 相電流是 8.6 安培。|ohm;watt
 
-@watt|n.|瓦特（功率單位）|2|math
+@watt|n.|瓦特（功率單位）|2|math,optic
 This LED lamp uses only 10 [watts] but is very bright.|這盞 LED 燈只耗電 10 瓦，但非常亮。|amp;ohm
 A 2,000-[watt] heater will trip a small breaker.|兩千瓦的加熱器會讓小的斷路器跳掉。|ohm;amp
 The power supply can deliver up to 150 [watts].|這個電源供應器最多可輸出 150 瓦。|ohm;amp
@@ -202,6 +205,9 @@ The soldering iron is rated at 60 [watts].|這支烙鐵的額定功率是 60 瓦
 One [watt] is one joule per second.|一瓦特就是每秒一焦耳。|newton;hertz
 Volts times amps gives the power in [watts].|伏特乘以安培，就得到以瓦特表示的功率。|newton;hertz
 A machine that does 500 joules of work in 5 seconds has a power of 100 [watts].|5 秒做了 500 焦耳功的機器，功率是 100 瓦。|newton;pascal
+A 1-[watt] laser pointer is far too strong and can blind you in an instant.|1 瓦的雷射筆太強了，一瞬間就能讓你失明。|centimeter;volt
+We cut 20 mm steel with a laser of 12,000 [watts].|我們用 12,000 瓦的雷射切割 20 mm 厚的鋼板。|degree;pixel
+The power meter shows 48 [watts], but the laser should give 50.|功率計顯示 48 瓦，但雷射應該有 50 瓦。|lux;micron
 
 @ohm|n.|歐姆（電阻單位）|3
 The resistor has a value of 470 [ohms].|這個電阻的值是 470 歐姆。|watt;amp
@@ -345,13 +351,16 @@ The [chip] is glued to the lead frame and then covered with black plastic.|晶�
 Five [chips] are stacked in this package, and each is thinner than a hair.|這個封裝體裡疊了五顆晶片，每顆都比頭髮還薄。|battery;plug
 We test every [chip] twice, once on the wafer and once after packaging.|每顆晶片我們都測兩次，一次在晶圓上，一次在封裝後。|outlet;frequency
 
-@LED|n.|發光二極體；LED|1
+@LED|n.|發光二極體；LED|1|optic
 A green [LED] shows that the sensor detects the target.|綠色 LED 亮代表感測器偵測到目標物。|plug;magnet
 We replaced all the old lamps in the workshop with [LED] lights.|我們把廠房的舊燈全部換成 LED 燈。|fuse;plug
 The red [LED] on the inverter is blinking, so check the alarm code.|變頻器上的紅色 LED 在閃，檢查一下警報代碼。|fuse;plug
 An [LED] uses much less power than an old light bulb.|LED 的耗電量比舊式燈泡低很多。|fuse;capacitor
 If the power [LED] is off, the module has no power.|如果電源 LED 沒亮，代表模組沒有電。|frequency;magnet
 Each input on the PLC has an [LED] that lights up when it is on.|PLC 每個輸入點都有一顆 LED，訊號進來時會亮。|plug;ferrule
+A single [LED] gives light of nearly one color, but the beam is not as narrow as a laser.|單顆 LED 發出的光接近單一顏色，但光束不像雷射那麼窄。|filter;prism
+The red [LED] lights up the label, and a red filter on the camera blocks all other light.|紅光 LED 照亮標籤，相機上的紅色濾光片則擋住其他的光。|lens;eyepiece
+An infrared [LED] shines in the dark, and only the camera can see it.|紅外線 LED 在黑暗中發光，只有相機看得到。|filter;tape
 
 @electronic|adj.|電子的|1
 Please keep all [electronic] devices away from the strong magnets.|請讓所有電子設備遠離那些強磁鐵。|three-phase;waterproof
@@ -908,7 +917,7 @@ Our factory is in the mountains, so every panel has a [surge protector].|我們�
 The window on the [surge protector] turns red when it needs replacing.|突波保護器上的小窗變紅時，就代表需要更換了。|heat sink;terminal block
 Plug the computers into a power strip with a built-in [surge protector].|電腦要插在內建突波保護的排插上。|heat sink;terminal block
 
-@interlock|n.|互鎖（裝置）|3|safety,auto
+@interlock|n.|互鎖（裝置）|3|safety,auto,optic
 The door [interlock] stops the machine when the guard is opened.|安全門互鎖裝置在防護門打開時會讓機器停止。|thermostat;buzzer
 Never bypass a safety [interlock] to save time.|絕對不要為了省時間把安全互鎖跳過。|thermostat;buzzer
 An electrical [interlock] prevents both contactors from closing at the same time.|電氣互鎖防止兩個電磁接觸器同時吸合。|thermostat;buzzer
@@ -918,6 +927,9 @@ The customer asked us to add an [interlock] between the press and the feeder.|�
 An [interlock] keeps the chamber door locked while there is a vacuum inside.|腔體內是真空時，互鎖裝置會讓門保持鎖定。|recipe;footprint
 The gas will not flow, because the exhaust [interlock] shows that the fan is off.|氣體不會流出，因為排氣互鎖顯示風扇沒開。|discount;conveyor
 For service work, a key turns off the door [interlock] and limits the robot to slow speed.|維修時，用鑰匙可以關閉門的互鎖，並限制機器人只能慢速移動。|torque;warranty
+The laser turns off at once when the [interlock] on the lab door opens.|實驗室門上的互鎖一打開，雷射就會立刻關閉。|nozzle;mirror
+A broken [interlock] is dangerous: the beam may stay on while the cover is open.|互鎖故障很危險：蓋子打開時，光束可能仍然亮著。|ruler;microscope
+Test the [interlock] every month by opening the cover and checking that the laser stops.|每個月測試一次互鎖：打開蓋子，確認雷射會停止。|filter;chiller
 
 @emergency stop|n.|緊急停止（按鈕）|1|safety,auto
 Press the [emergency stop] if anyone is in danger.|有人遇到危險就按下緊急停止按鈕。|indicator light;power strip
@@ -1104,7 +1116,7 @@ The filter wheel in the microscope is turned by a small [stepper motor].|顯微�
 A [stepper motor] is cheap, but it can lose its position if the load is too heavy.|步進馬達便宜，但負載太重時可能會失去位置。|barcode;thermocouple
 We replaced the [stepper motor] with a servo, because the feeder had to run faster.|我們把步進馬達換成伺服，因為送料機必須跑得更快。|signal tower;ceiling
 
-@encoder|n.|編碼器|3|auto
+@encoder|n.|編碼器|3|auto,optic
 The [encoder] measures how far the shaft has turned.|編碼器量測軸轉了多少。|thermostat;buzzer
 The position is wrong because the [encoder] cable is damaged.|位置不準，因為編碼器的線損壞了。|thermostat;buzzer
 An absolute [encoder] remembers its position after power-off.|絕對型編碼器斷電後仍會記住位置。|thermostat;buzzer
@@ -1114,6 +1126,9 @@ Dirt inside the [encoder] caused the servo alarm.|編碼器內部的髒汙引起
 The [encoder] on the stage can read steps of one nanometer.|載台上的編碼器可以讀到一奈米的刻度。|coupling;exhaust
 The camera is triggered by the [encoder], so it takes one picture every 5 mm of belt travel.|相機由編碼器觸發，皮帶每移動 5 mm 就拍一張。|gearbox;hinge
 If the [encoder] is dirty, the axis may stop at the wrong position.|如果編碼器髒了，軸可能會停在錯誤的位置。|signal tower;cabinet
+An optical [encoder] shines light through a disk with fine lines and counts them.|光學編碼器讓光穿過有細線的圓盤，並計算線數。|projector;diffuser
+Oil on the glass scale blocks the light, and the [encoder] gives a wrong position.|玻璃尺上的油擋住了光，編碼器就給出錯誤的位置。|diffuser;tripod
+The [encoder] tells the line scan camera when to take the next line.|編碼器告訴線掃描相機，何時該拍下一條線。|lens cap;polarizer
 
 @limit switch|n.|極限開關；限位開關|2|hyd,auto
 The [limit switch] stops the table at the end of its travel.|極限開關讓工作台在行程終點停下來。|power strip;solar panel
@@ -1140,7 +1155,7 @@ A [proximity sensor] tells the robot that the gripper is fully closed.|近接感
 The home position is found by a [proximity sensor] at the end of the rail.|原點位置由滑軌末端的近接感測器偵測。|cooling fan;suction cup
 The wafer box has no metal in it, so the [proximity sensor] could not detect it.|晶圓盒裡沒有金屬，所以近接感測器偵測不到它。|air bearing;vacuum pump
 
-@photoelectric sensor|n.|光電感測器|3|auto
+@photoelectric sensor|n.|光電感測器|3|auto,optic
 The [photoelectric sensor] detects boxes as they pass on the conveyor.|光電感測器偵測輸送帶上經過的箱子。|power factor;voltage drop
 Clean the lens of the [photoelectric sensor] if it gives false signals.|光電感測器誤動作時，清一下它的鏡面。|power factor;voltage drop
 A [photoelectric sensor] can detect plastic, glass, and paper.|光電感測器可以偵測塑膠、玻璃和紙。|power factor;voltage drop
@@ -1150,6 +1165,9 @@ We installed a [photoelectric sensor] to check that the part is in place.|我們
 A [photoelectric sensor] counts the wafers as the beam passes each slot.|光電感測器的光束經過每個槽位時，會計算晶圓的數量。|vacuum pump;air bearing
 The clear glass let the light through, so the [photoelectric sensor] did not see it.|透明玻璃讓光線穿過，所以光電感測器沒看到它。|load cell;thermocouple
 The robot waits until the [photoelectric sensor] sees a part at the end of the belt.|機器人會等到光電感測器在皮帶末端看到零件為止。|signal tower;cabinet
+The [photoelectric sensor] uses red light, so it has trouble seeing a dark part on a dark belt.|這個光電感測器用的是紅光，所以很難看到深色輸送帶上的深色零件。|pressure sensor;temperature sensor
+Shiny film sends the light away, and the [photoelectric sensor] misses the package.|亮面薄膜會把光反射到別處，光電感測器就漏掉了包裝。|pressure sensor;temperature sensor
+Put a polarizing filter on the [photoelectric sensor], so it can tell a mirror-like part from the reflector.|在光電感測器上加偏光片，它就能分辨像鏡子的零件和反射板。|proximity sensor;pressure sensor
 
 @thermocouple|n.|熱電偶|3|plastic
 The [thermocouple] measures the temperature of the barrel.|熱電偶量測料管的溫度。|potentiometer;contactor
@@ -1251,15 +1269,18 @@ Use the [digital] caliper for measurements under 150 mm.|150 mm 以下的量測�
 The factory is investing in [digital] tools to track production.|工廠正在投資數位工具來追蹤生產。|three-phase;rechargeable
 This [digital] multimeter has an automatic range function.|這台數位三用電錶有自動換檔功能。|three-phase;rechargeable
 
-@pulse#1|n.|脈波；脈衝|2
+@pulse#1|n.|脈波；脈衝|2|optic
 The PLC sends one [pulse] to the servo for every 0.01 mm of travel.|PLC 每移動 0.01 mm 就送一個脈波給伺服。|phase;buzzer
 The encoder on this motor gives 2,500 [pulses] per revolution.|這顆馬達上的編碼器每轉送出 2,500 個脈波。|phase;fuse
 A short [pulse] of current opens the latching valve.|一個短暫的電流脈衝就能讓自保持閥打開。|phase;ferrule
 The counter missed some [pulses] because the signal was too fast.|訊號太快，計數器漏掉了一些脈波。|phase;fuse
 Check the [pulse] signal from the PLC with an oscilloscope.|用示波器檢查 PLC 送出的脈波訊號。|fuse;resistor
 The output gives a 100-millisecond [pulse] when the part is finished.|零件完成時，輸出點會送出一個 100 毫秒的脈衝。|phase;fuse
+Each laser [pulse] makes a small round mark on the metal.|每個雷射脈衝都會在金屬上留下一個小圓點。|wavelength;photodiode
+The light [pulse] travels to the wall and back, and the timer calculates the distance.|光脈衝到牆壁再返回，計時器就能算出距離。|filter;shadow
+A single strong [pulse] can damage the camera, even if the average power is low.|就算平均功率很低，單一個強脈衝也可能損壞相機。|wavelength;pixel
 
-@trigger#1|v./n.|觸發；觸發訊號|2|auto
+@trigger#1|v./n.|觸發；觸發訊號|2|auto,optic
 The sensor [triggers] the camera when a part arrives.|零件一到，感測器就觸發相機拍照。|isolate;dissipate
 A temperature above 80°C will [trigger] the alarm.|溫度超過 80°C 就會觸發警報。|isolate;dissipate
 The spark from the motor [triggered] the smoke detector.|馬達產生的火花觸發了煙霧偵測器。|isolate;dissipate
@@ -1269,6 +1290,9 @@ What [triggered] the emergency stop at 3 a.m.?|凌晨三點是什麼觸發了緊
 An encoder pulse [triggers] the camera every time the stage moves 1 mm.|載台每移動 1 mm，編碼器脈衝就會觸發相機一次。|tighten;clean
 The light flashes at the same moment as the camera [trigger].|光源和相機的觸發訊號在同一瞬間閃光。|lens;cable
 Opening the cabinet door [triggers] an alarm on the main computer.|打開櫃門會觸發主電腦上的警報。|install;calibrate
+The camera sends a signal to [trigger] the strobe at the start of each exposure.|相機在每次曝光開始時發出訊號，觸發頻閃燈。|polish;absorb
+A light barrier [triggers] the laser when a bottle passes, and the date is marked.|瓶子經過時，光電開關會觸發雷射，刻上日期。|absorb;magnify
+The [trigger] comes too late, so the part is already out of the picture.|觸發訊號來得太晚，所以零件已經離開畫面了。|filter;shadow
 
 @reset|v./n.|重置；復歸|1|it
 Press the [reset] button after you clear the jam.|排除卡料後，按下復歸鈕。|phase;resistor
@@ -1556,7 +1580,7 @@ The camera's [firmware] is too old to work with the new vision software.|這台�
 All the servo drives must have the same [firmware] version.|所有伺服驅動器的韌體版本都必須相同。|serial;voltage
 After we updated the robot's [firmware], its path changed slightly, so we checked every point.|更新機器人韌體後，路徑有些微改變，所以我們檢查了每個點。|gripper;battery
 
-@flicker|v./n.|閃爍；忽明忽暗|2|home
+@flicker|v./n.|閃爍；忽明忽暗|2|home,optic
 The lights [flicker] every time the big press starts.|每次大壓床啟動，燈就會閃一下。|dissipate;isolate
 The screen [flickers] because the cable is loose.|螢幕會閃爍，因為線鬆了。|dissipate;isolate
 A [flicker] in the lights may mean a loose neutral wire.|燈光忽明忽暗，可能是中性線鬆了。|fuse;magnet
@@ -1566,6 +1590,9 @@ Some cheap LED lights [flicker] and give people headaches.|有些便宜的 LED �
 The hallway light [flickers] on and off, so I think the bulb is dying.|走廊的燈忽亮忽暗，我想燈泡快壞了。|squeak;leak
 When the washing machine starts, all the lights in the house [flicker].|洗衣機一啟動，家裡的燈就會全部閃一下。|creak;drip
 The candle [flickered] in the wind from the window and then went out.|蠟燭被窗邊的風吹得搖曳閃爍，然後就熄了。|creak;leak
+The room lamps [flicker] at 120 Hz, so some of our images are darker than others.|室內的燈以 120 Hz 閃爍，所以我們有些影像比其他的暗。|melt;rotate
+A stable DC power supply stops the [flicker] of the inspection light.|穩定的直流電源可以消除檢測光源的閃爍。|shadow;focus
+You cannot see the [flicker] with your eyes, but a fast camera shows the lamp going on and off.|你的眼睛看不出閃爍，但高速相機會拍到燈一亮一滅。|shadow;hue
 
 @buzzer|n.|蜂鳴器|2
 The [buzzer] sounds when the cycle is finished.|循環結束時，蜂鳴器會響。|rotor;stator

@@ -306,7 +306,7 @@ The large hose is fixed to the pump by a [flange] with four bolts.|大口徑軟�
 An O-ring sits in the face of the [flange] to stop oil from leaking.|法蘭面上裝有 O 型環，防止漏油。|belt;chain
 Bolt the front [flange] of the cylinder to the machine frame.|把油壓缸的前法蘭用螺栓鎖在機架上。|pressure;chain
 
-@beam|n.|樑|2|site
+@beam#1|n.|樑|2|site
 The crane runs along a steel [beam] under the roof.|吊車沿著屋頂下的鋼樑移動。|hinge;washer
 The [beam] bends slightly in the middle under full load.|滿載時，樑的中間會稍微彎曲。|washer;knob
 We used steel H-[beams] for the main structure of the platform.|平台的主結構我們用 H 型鋼樑。|clutch;spring
@@ -1233,7 +1233,7 @@ A crank changes rotary motion into [reciprocating] motion.|曲柄把旋轉運動
 The heavy [reciprocating] parts cause vibration as they move back and forth.|沉重的往復運動件在來回移動時會造成振動。|elastic;rigid
 Each [reciprocating] stroke of the press takes two seconds.|壓床每一次往復行程需要兩秒。|rotary;elastic
 
-@align|v.|對齊；對心；使一致|2|auto
+@align|v.|對齊；對心；使一致|2|auto,optic
 [Align] the motor shaft with the pump shaft before you tighten the bolts.|鎖螺栓之前，先把馬達軸和泵浦軸對心。|lubricate;loosen
 The two pulleys must be [aligned], or the belt will wear fast.|兩個皮帶輪必須對齊，不然皮帶會很快磨損。|lubricate;loosen
 Use a laser tool to [align] the shafts accurately.|用雷射工具把軸精準對心。|lubricate;tighten
@@ -1245,8 +1245,11 @@ The sensor is not [aligned] with the reflector, so it gives no signal.|感測器
 The camera [aligns] the chip with the pads before the arm puts it down.|手臂放下晶片之前，相機會先把晶片和銲墊對齊。|melt;polish
 Before each exposure, the stage [aligns] the wafer to the mask.|每次曝光之前，載台會把晶圓和光罩對齊。|dissolve;etch
 [Align] the robot with the load port, or the wafer will hit the edge of the slot.|把機器人和晶圓載入埠對齊，不然晶圓會撞到槽的邊緣。|lubricate;paint
+Use a low-power red beam to [align] the mirrors before you turn on the main laser.|開啟主雷射之前，先用低功率紅光束把反射鏡對準。|melt;evaporate
+It took two hours to [align] all six lenses on the optical table.|花了兩小時才把光學桌上的六片透鏡全部對準。|melt;magnify
+[Align] the camera with the stage so that the part moves straight across the image.|把相機和載台對齊，讓零件在影像中直直地移動。|polish;absorb
 
-@misalignment|n.|不對心；偏差；未對齊|3|pack,auto
+@misalignment|n.|不對心；偏差；未對齊|3|pack,auto,optic
 Shaft [misalignment] is a common cause of bearing failure.|軸不對心是軸承損壞的常見原因。|backlash;efficiency
 A flexible coupling can handle a small [misalignment].|撓性聯軸器可以容許小小的偏差。|backlash;efficiency
 Check the two shafts for [misalignment] with a dial gauge.|用量錶檢查兩根軸有沒有不對心。|hardness;efficiency
@@ -1259,6 +1262,9 @@ The molten solder pulls the chip into place and corrects a small [misalignment].
 A camera found a [misalignment] of 0.2 degrees between the board and the stage.|相機發現電路板和載台之間有 0.2 度的偏差。|vacuum;thickness
 Because of [misalignment] between the robot and the FOUP, the wafer was scratched.|因為機器人和 FOUP 沒有對準，晶圓被刮傷了。|lubrication;humidity
 The software measures the [misalignment] and turns the part back by the same angle.|軟體量出偏差角度，再把零件往回轉相同的角度。|payload;contrast
+A mirror [misalignment] of only 0.1 degrees moves the spot by several millimeters at the far end.|反射鏡只要偏 0.1 度，遠端的光點就會移動好幾毫米。|coating;brightness
+Because of a slight [misalignment], only 60 percent of the light enters the fiber.|因為稍微沒對準，只有 60% 的光進入光纖。|illumination;insulation
+The laser power fell after transport, and the cause was a [misalignment] of the mirrors.|運送之後雷射功率下降，原因是反射鏡沒有對準。|color;lubrication
 
 @lubricate|v.|潤滑；上油|2
 [Lubricate] the drive chain once a week with chain oil.|每週用鏈條油潤滑傳動鏈條一次。|align;rotate
@@ -1479,7 +1485,7 @@ A circle with a radius of 15 mm has a [diameter] of 30 mm.|半徑 15 mm 的圓�
 The [diameter] is the longest straight line across a circle.|直徑是穿過圓的最長直線。|radius;circumference
 If you double the [diameter] of a pipe, its cross-sectional area becomes four times larger.|管子的直徑變成兩倍，截面積就變成四倍。|length;weight
 
-@radius|n.|半徑；圓角半徑|2|drawing,math
+@radius|n.|半徑；圓角半徑|2|drawing,math,optic
 The [radius] of a circle is half of its diameter.|圓的半徑是直徑的一半。|thickness;pitch
 Add a 2 mm [radius] to the inside corner.|在內角加一個 R2 的圓角。|thickness;pitch
 The turning [radius] of the forklift is 2 meters.|堆高機的迴轉半徑是 2 公尺。|thickness;torque
@@ -1489,6 +1495,9 @@ The robot can reach any point within a [radius] of 1.5 meters.|機器人可以�
 The area of a circle with a [radius] of 10 cm is about 314 cm².|半徑 10 公分的圓，面積大約是 314 平方公分。|diameter;circumference
 A circle 80 mm in diameter has a [radius] of 40 mm.|直徑 80 mm 的圓，半徑是 40 mm。|circumference;area
 At the same speed, a curve with a smaller [radius] needs a larger centripetal force.|速度相同時，半徑越小的彎道，需要的向心力越大。|temperature;volume
+The [radius] of the laser spot is 25 microns, so it is 50 microns wide.|雷射光點的半徑是 25 微米，所以寬度是 50 微米。|circumference;focal length
+The mirror surface is part of a ball with a [radius] of 200 mm.|這個鏡面是球面的一部分，球的半徑是 200 mm。|wavelength;resolution
+Reduce the laser power at corners with a small [radius], or the edge will burn.|在半徑小的轉角要降低雷射功率，否則邊緣會燒焦。|focal length;brightness
 
 @thickness|n.|厚度|1|drawing,plastic,mat,pack
 The plate [thickness] is 12 mm, so use longer bolts.|板厚是 12 mm，所以要用長一點的螺栓。|torque;ratio
@@ -1776,7 +1785,7 @@ The servo [motor] controls the position very accurately.|伺服馬達能非常�
 Check the [motor] current to see if it is overloaded.|檢查馬達電流，看是否過載。|hinge;spring
 The [motor] speed is changed with an inverter.|馬達轉速用變頻器來調整。|bracket;gasket
 
-@sensor|n.|感測器|2|elec,auto,car
+@sensor|n.|感測器|2|elec,auto,car,optic
 A proximity [sensor] detects the metal part without touching it.|近接感測器不用接觸就能偵測到金屬工件。|bracket;spring
 The temperature [sensor] is mounted on the bearing housing.|溫度感測器裝在軸承座上。|spring;damper
 The [sensor] did not see the part, so the robot stopped.|感測器沒偵測到工件，所以機器人停了下來。|damper;shim
@@ -1789,6 +1798,9 @@ The door [sensor] tells the controller that the load lock is closed.|門的感�
 The parking [sensors] beep faster as you get closer to the wall.|越靠近牆壁，停車感測器的嗶嗶聲就越急促。|pedal;mirror
 A [sensor] in each tire warns the driver when the pressure is low.|每個輪胎裡都有感測器，胎壓太低就會警告駕駛。|spark plug;tread
 Rain hits a [sensor] on the windshield, and the wipers start by themselves.|雨水打到擋風玻璃上的感測器，雨刷就會自動啟動。|headrest;fuel gauge
+The laser [sensor] measures the height of the glue line without touching it.|雷射感測器不必接觸，就能量測膠線的高度。|pointer;photon
+Dust on the camera [sensor] shows up as a dark spot in every image.|相機感測器上的灰塵，會在每張影像上變成黑點。|tripod;battery
+Black rubber reflects so little light that the optical [sensor] cannot see it.|黑色橡膠反射的光太少，光學感測器看不到它。|adhesive;mirror
 
 @corrosion|n.|腐蝕；鏽蝕|3|chem,mat
 Salt water causes fast [corrosion] of bare steel parts.|鹽水會讓沒有保護的鋼件快速腐蝕。|fatigue;friction

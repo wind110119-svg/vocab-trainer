@@ -274,7 +274,7 @@ The alloy starts to [solidify] at 610°C and is completely solid at 550°C.|這�
 Grains grow inward from the mold wall as the metal [solidifies].|金屬凝固時，晶粒從模壁往內生長。|evaporate;corrode
 Cool the melt fast, so it [solidifies] before the elements can separate.|熔湯要快速冷卻，讓它在元素分離之前就凝固。|dissolve;expand
 
-@cure#1|v.|（膠、漆、混凝土）固化；硬化|3|pack,site
+@cure#1|v.|（膠、漆、混凝土）固化；硬化|3|pack,site,optic
 The epoxy needs 24 hours to [cure] at room temperature.|環氧樹脂在室溫下需要 24 小時才會固化。|dilute;dissolve
 Do not move the part until the glue has fully [cured].|膠完全固化之前，不要移動工件。|dissolve;dilute
 The paint [cures] faster in a warm, dry room.|油漆在溫暖乾燥的房間裡固化得比較快。|dilute;dissolve
@@ -287,6 +287,9 @@ If the glue does not fully [cure], the chip will shift during molding.|如果膠
 Concrete needs about four weeks to [cure] before it can carry a heavy machine.|混凝土大約要養護四週，才能承受重型機台。|evaporate;dissolve
 Keep the new slab wet while it [cures], or its surface will crack.|新樓板養護期間要保持濕潤，不然表面會裂開。|evaporate;corrode
 Don't walk on the epoxy floor for two days, because it is still [curing].|環氧地坪還在硬化，兩天內不要踩上去。|dissolve;corrode
+Shine the UV light on the glue for ten seconds to [cure] it.|用紫外線照射膠十秒，使它固化。|reflect;collimate
+The glue under the lens did not [cure], because the metal ring blocked the UV light.|鏡片下的膠沒有固化，因為金屬環擋住了紫外線。|diverge;focus
+Check the lens position before you [cure] the glue, because it cannot be moved afterward.|膠固化之前要先確認鏡片位置，因為之後就不能再移動了。|scan;focus
 
 @melting point|n.|熔點|2|mat,pack,math
 Tin has a low [melting point], so it is used in solder.|錫的熔點低，所以被拿來做焊錫。|flash point;purity
@@ -333,7 +336,7 @@ A 500 g block has a volume of 200 cm³, so its [density] is 2.5 g/cm³.|500 公�
 If you cut a block in half, its mass changes, but its [density] does not.|把物塊切成一半，質量會變，但密度不變。|weight;volume
 Warm air rises because it has a lower [density] than cold air.|暖空氣會上升，因為密度比冷空氣低。|temperature;speed
 
-@crystal|n.|晶體；結晶|2|mat
+@crystal|n.|晶體；結晶|2|mat,optic
 White salt [crystals] formed on the tank as the water dried.|水乾掉之後，槽子上形成了白色鹽結晶。|vapor;fumes
 Sugar dissolves faster as a powder than as large [crystals].|糖磨成粉會比大顆結晶溶得快。|vapor;fumes
 Quartz is a hard, clear [crystal] that is used in watches.|石英是一種堅硬透明的晶體，可以用在手錶裡。|vapor;solvent
@@ -343,8 +346,11 @@ The [crystal] structure of steel changes during heat treatment.|鋼的晶體結�
 Each grain in a metal is a small [crystal] with its own direction.|金屬中的每個晶粒都是一個有自己方向的小晶體。|bubble;solvent
 Pull the silicon [crystal] slowly, or defects will form in it.|矽晶體要慢慢拉，否則裡面會形成缺陷。|slag;solvent
 In a perfect [crystal], every atom sits in its right place.|在完美的晶體中，每個原子都在正確的位置上。|liquid;slurry
+The laser uses a [crystal] rod to make its beam, and a lamp shines on it from the side.|這台雷射用晶體棒產生光束，並有燈從側面照射它。|rubber;shadow
+A special [crystal] turns the invisible infrared beam into a green one.|一種特殊晶體能把看不見的紅外線光束變成綠光。|label;shutter
+Some [crystals] split one ray into two, so you see a double image through them.|有些晶體會把一道光線分成兩道，所以透過它會看到雙重影像。|adhesive;grease
 
-@transparent|adj.|透明的|2|plastic
+@transparent|adj.|透明的|2|plastic,optic
 The cover is made of [transparent] plastic so you can see the oil level.|蓋子是用透明塑膠做的，這樣才看得到油位。|brittle;porous
 Clean water should be [transparent], with no color.|乾淨的水應該是透明無色的。|sticky;brittle
 The coating is [transparent], so the color of the metal still shows.|塗層是透明的，所以還看得到金屬本來的顏色。|brittle;porous
@@ -354,6 +360,9 @@ A [transparent] window lets the operator watch the process.|透明視窗讓操�
 PMMA is as [transparent] as glass, so it is used for lenses and light covers.|PMMA 和玻璃一樣透明，所以用來做鏡片和燈罩。|porous;corrosive
 Any dust in the resin is easy to see in a [transparent] part.|塑膠原料裡只要有灰塵，在透明零件上就很容易看到。|viscous;opaque
 Do not mix regrind into [transparent] parts, or they will look yellow and cloudy.|透明零件不要混入二次料，不然會看起來又黃又霧。|black;explosive
+The laser beam passes through the [transparent] top layer and melts the black one below.|雷射光束穿過透明的上層，熔化下方的黑色層。|opaque;reflective
+Clean glass is so [transparent] that the sensor sees the table behind it.|乾淨的玻璃非常透明，所以感測器看到的是它後方的桌子。|opaque;reflective
+The lens glue must be [transparent] after it hardens, or the image will be darker.|鏡片膠硬化後必須是透明的，否則影像會變暗。|opaque;magnetic
 
 @viscous|adj.|黏稠的|3|pack
 Honey is more [viscous] than water, so it pours very slowly.|蜂蜜比水黏稠，所以倒的時候流得很慢。|transparent;brittle
@@ -419,7 +428,7 @@ The [humidity] is 90 percent today, so my clothes won't dry.|今天濕度 90%，
 Dry heat is easier to bear than heat with high [humidity], which makes you feel sticky.|乾熱比高濕度的悶熱好受，後者會讓人覺得黏膩。|visibility;altitude
 High [humidity] stops your sweat from drying, so you feel hotter.|濕度高時汗水不容易乾，所以感覺更熱。|wind speed;visibility
 
-@absorb|v.|吸收；吸附|2|pack,env,math
+@absorb|v.|吸收；吸附|2|pack,env,math,optic
 Put a cloth on the floor to [absorb] the spilled oil.|在地上放一塊布，把溢出來的油吸掉。|dissolve;condense
 Nylon [absorbs] water, so its size changes slightly.|尼龍會吸水，所以尺寸會稍微改變。|dissolve;evaporate
 Silica gel [absorbs] moisture inside the package and keeps the parts dry.|矽膠乾燥劑會吸收包裝裡的濕氣，讓零件保持乾燥。|evaporate;dilute
@@ -700,7 +709,7 @@ This [rust inhibitor] protects steel for up to six months indoors.|這種防鏽�
 Wipe off the [rust inhibitor] before you paint the part.|上漆之前先把防鏽劑擦掉。|catalyst;ion
 Without a [rust inhibitor], the steel parts rusted during the sea shipment.|沒有用防鏽劑，鋼件在海運途中生鏽了。|catalyst;ion
 
-@coating|n.|塗層；鍍層；被覆|1|mat
+@coating|n.|塗層；鍍層；被覆|1|mat,optic
 The [coating] protects the steel from rust and scratches.|塗層保護鋼材不生鏽，也不容易刮傷。|solvent;sediment
 A thin [coating] of oil keeps the parts from rusting.|薄薄一層油就能讓工件不生鏽。|solvent;crystal
 Measure the [coating] thickness at five points with a gauge.|用膜厚計在五個點量測塗層厚度。|solvent;catalyst
@@ -710,6 +719,9 @@ The rod has a hard chrome [coating] to resist wear.|活塞桿有一層硬鉻鍍�
 The [coating] on the insert is titanium nitride, only 3 microns thick.|刀片上的鍍膜是氮化鈦，只有 3 微米厚。|alloy;grain
 Heat the sample and cool it quickly to see if the [coating] cracks.|把試片加熱再快速冷卻，看鍍膜會不會裂開。|solvent;furnace
 A ceramic [coating] keeps the metal below it 150 degrees cooler.|陶瓷塗層能讓底下的金屬溫度低 150 度。|crucible;ore
+A dielectric [coating] on the mirror reflects more than 99 percent of the laser light.|反射鏡上的介電質鍍膜，能反射超過 99% 的雷射光。|scratch;wavelength
+The [coating] burned, because dust on the lens absorbed the beam.|鍍膜燒壞了，因為鏡片上的灰塵吸收了光束。|focal length;spectrum
+Without a [coating], a lens reflects about 8 percent of the light from its two surfaces.|沒有鍍膜的鏡片，兩個表面加起來會反射約 8% 的光。|pixel;shadow
 
 @primer|n.|底漆|2|mfg,site
 Apply a [primer] to the bare steel before the top coat.|上面漆之前，先在裸鋼上塗底漆。|catalyst;sediment
@@ -1234,7 +1246,7 @@ We [spray] the cutting fluid directly onto the tool.|我們把切削液直接噴
 [Spray] the cleaner on a cloth and then wipe the screen.|把清潔劑噴在布上，再擦拭螢幕。|stir;soak
 Hold the can 20 cm away from the surface when you [spray].|噴的時候，罐子要離表面 20 公分。|stir;soak
 
-@wipe|v.|擦；擦拭|1|food,home
+@wipe|v.|擦；擦拭|1|food,home,optic
 [Wipe] the oil off the surface with a clean cloth.|用乾淨的布把表面的油擦掉。|stir;soak
 [Wipe] the sensor lens once a week with a soft cloth.|每週用軟布擦拭一次感測器的鏡頭。|stir;soak
 He [wiped] his hands on a rag before he answered the phone.|他接電話前，先用抹布把手擦乾淨。|stir;soak
@@ -1247,6 +1259,9 @@ I [wiped] the chopsticks with a napkin before I used them.|我用筷子前先拿
 Please [wipe] the table with a damp cloth after dinner.|晚餐後請用濕布擦桌子。|sweep;fold
 She [wiped] the steam off the bathroom mirror with her hand.|她用手擦掉浴室鏡子上的霧氣。|sweep;iron
 [Wipe] the stove while the oil is still warm; it comes off easily.|趁油還溫熱時擦爐子，很容易就擦掉了。|boil;hang
+[Wipe] the lens once in one direction with a new tissue, and then throw the tissue away.|用新的拭鏡紙朝同一方向擦鏡片一次，然後把紙丟掉。|weld;engrave
+Never [wipe] a dry mirror, because hard dust will scratch the coating.|絕對不要乾擦反射鏡，因為堅硬的灰塵會刮傷鍍膜。|tilt;mount
+[Wipe] the protective window with alcohol before you put it back into the laser head.|把保護鏡片裝回雷射頭之前，先用酒精擦拭。|engrave;illuminate
 
 @stir|v.|攪拌|2|food
 [Stir] the paint well before you use it.|使用前要把油漆攪拌均勻。|wipe;peel

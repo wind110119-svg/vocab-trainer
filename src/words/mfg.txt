@@ -914,7 +914,7 @@ Fine [grinding] removes the deep scratches left by the first, rough pass.|細磨
 The wafer broke during [grinding], because it was already too thin.|晶圓在研磨時破了，因為它已經太薄了。|forging;casting
 Clean water carries away the heat and silicon dust from the [grinding].|乾淨的水會帶走研磨產生的熱和矽粉。|casting;anodize
 
-@polish|v./n.|拋光|2|plastic,mat,semi
+@polish|v./n.|拋光|2|plastic,mat,semi,optic
 [Polish] the piston rod until it shines like a mirror.|把活塞桿拋光到像鏡面一樣亮。|idle;automate
 The mold surface was [polished] by hand for two days.|模具表面花了兩天手工拋光。|idle;automate
 We [polish] the sealing surface to stop small leaks.|我們拋光密封面，防止微小的洩漏。|idle;automate
@@ -1015,13 +1015,16 @@ Keep your fingers away from the [press brake] tools.|手指遠離折床的模具
 The [press brake] operator follows the bending sequence on the drawing.|折床作業員依照圖面上的折彎順序作業。|unit cost;takt time
 We need a bigger [press brake] for the thick base plates.|厚的底板需要更大的折床。|work order;due date
 
-@laser cutting|n.|雷射切割|2
+@laser cutting|n.|雷射切割|2|optic
 The sheet metal parts are cut out by [laser cutting].|鈑金件是用雷射切割下料的。|work order;due date
 [Laser cutting] gives a clean edge with almost no burr.|雷射切割的切邊乾淨，幾乎沒有毛邊。|work order;due date
 We send the DXF file to the [laser cutting] supplier.|我們把 DXF 檔寄給雷射切割的供應商。|unit cost;overtime
 [Laser cutting] is fast for thin plates but slow for thick ones.|雷射切割薄板很快，厚板就慢。|unit cost;work order
 The small holes were too close to the edge for [laser cutting].|小孔離邊緣太近，不適合雷射切割。|due date;work order
 The [laser cutting] machine runs all night without an operator.|雷射切割機整夜無人運轉。|work order;labor cost
+In [laser cutting], a gas blows the melted metal out through the bottom.|雷射切割時，氣體會把熔化的金屬從底部吹出去。|laser marking;injection molding
+[Laser cutting] of brass and copper is harder, because they reflect much of the beam.|黃銅和銅比較難用雷射切割，因為它們會反射大部分的光束。|water jet cutting;sawing
+The focus position is wrong, so [laser cutting] leaves rough edges.|焦點位置不對，所以雷射切割後邊緣粗糙。|laser marking;photography
 
 @shear|v./n.|剪切；剪床|3|math
 We [shear] the steel sheet into strips before stamping.|沖壓前，我們先把鋼板剪成條狀。|idle;automate
@@ -1091,7 +1094,7 @@ The cover was [riveted] instead of bolted to save cost.|為了省成本，蓋板
 Drill out the [rivet] if you need to remove the panel.|如果要拆下面板，就把鉚釘鑽掉。|feeder;foreman
 Aluminum [rivets] are light but not very strong.|鋁鉚釘很輕，但強度不太高。|kanban;feeder
 
-@adhesive|n.|黏著劑；膠|2|chem,mat,pack
+@adhesive|n.|黏著劑；膠|2|chem,mat,pack,optic
 Apply the [adhesive] to both surfaces and wait five minutes.|在兩個表面都塗上膠，等五分鐘。|kanban;rivet
 The rubber pad is attached with a strong [adhesive].|橡膠墊是用強力黏著劑黏上去的。|coolant;foreman
 This [adhesive] needs 24 hours to reach full strength.|這種膠需要 24 小時才能達到完全強度。|coolant;pallet
@@ -1104,6 +1107,9 @@ Roughen the metal with sandpaper, so the [adhesive] can hold on to it.|用砂紙
 A thin film of [adhesive] holds each chip on top of the one below it.|一層薄薄的黏著劑，把每顆晶片固定在下面那顆上。|coolant;workpiece
 The [adhesive] on the tape loses its grip after it is exposed to UV light.|膠帶上的黏著劑照到紫外光後，就會失去黏性。|rivet;spindle
 Too little [adhesive] under the chip leaves one corner hanging in the air.|晶片下方的膠太少，會讓一個角落懸空。|plating;coolant
+The two lenses are joined with a clear optical [adhesive].|這兩片透鏡是用透明的光學膠接合的。|filter;fiber
+The [adhesive] must not shrink much, or it will pull the lens out of position.|黏著劑不能收縮太多，否則會把鏡片拉離位置。|beam;eyepiece
+Yellow [adhesive] between the lenses absorbs blue light and changes the colors in the photo.|鏡片之間變黃的膠會吸收藍光，改變照片的顏色。|shadow;aperture
 
 @quench|v.|淬火|3|mat
 The gears are heated to 850°C and then [quenched] in oil.|齒輪加熱到 850°C 後，再放進油裡淬火。|rivet;fabricate
@@ -1434,7 +1440,7 @@ The start-up [sequence] turns on the roughing pump first and the turbo pump last
 If one step fails, the [sequence] stops and the screen shows which step it was.|如果有一步失敗，流程順序就會停止，畫面會顯示是哪一步。|warranty;trajectory
 The robot must follow the right [sequence]: open the door, wait, and then go in.|機器人必須照正確的順序：開門、等待，然後進去。|resolution;frequency
 
-@distortion|n.|變形（焊接、熱處理造成）|3|mat
+@distortion#1|n.|變形（焊接、熱處理造成）|3|mat
 Welding heat often causes [distortion] in thin steel plates.|焊接的熱常讓薄鋼板變形。|throughput;manpower
 We machine the frame after welding to remove the [distortion].|我們在焊接後加工機架，消除變形。|throughput;manpower
 [Distortion] after heat treatment made the shaft bend by 0.3 mm.|熱處理後的變形讓軸彎了 0.3 mm。|throughput;manpower

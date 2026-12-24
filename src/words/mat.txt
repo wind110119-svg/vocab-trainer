@@ -238,7 +238,7 @@ We changed to a [carbide] drill, because the normal one wore out after 20 holes.
 [Carbide] is sintered from hard ceramic grains and a little cobalt.|硬質合金（鎢鋼）是由堅硬的陶瓷顆粒和少量的鈷燒結而成。|plywood;rubber
 Large [carbides] in the die steel can break out and leave small pits.|模具鋼中的大顆碳化物可能脫落，留下小坑。|liquid;magnet
 
-@glass|n.|玻璃|1|site
+@glass|n.|玻璃|1|site,optic
 Be careful, because the [glass] cover breaks easily if you hit it.|小心，玻璃蓋一敲就容易破。|rubber;leather
 [Glass] is transparent and hard, but it has almost no ductility.|玻璃透明又硬，但幾乎沒有延展性。|copper;rubber
 The oil level gauge has a small window made of [glass].|油位計有一個玻璃做的小窗。|steel;graphite
@@ -248,8 +248,11 @@ Thin fibers of [glass] are mixed into nylon to make it stronger.|把細細的玻
 The front of the office building is all [glass], so it gets a lot of sunlight.|辦公大樓正面全是玻璃，所以採光很好。|concrete;brass
 The [glass] in the door is 10 mm thick and will not break easily.|門上的玻璃厚 10 mm，不容易破。|lead;clay
 Four workers with suction cups carried the big sheet of [glass] to the window frame.|四名工人用吸盤把大片玻璃搬到窗框處。|cement;clay
+A lens made of [glass] scratches less easily than a plastic one.|玻璃製的透鏡比塑膠的更不容易刮傷。|paper;light
+Ordinary [glass] blocks 10.6-micron light, so it cannot be used as a CO2 laser lens.|一般玻璃會擋住 10.6 微米的光，所以不能當作二氧化碳雷射的透鏡。|air;vacuum
+The camera looks through a sheet of [glass], and dust on it shows in every picture.|相機隔著一片玻璃拍攝，上面的灰塵會出現在每張照片裡。|steel;plywood
 
-@quartz|n.|石英|3|semi
+@quartz|n.|石英|3|semi,optic
 [Quartz] is a very pure form of silicon dioxide found in sand.|石英是沙子裡一種很純的二氧化矽。|graphite;cobalt
 Furnace tubes are made of [quartz], because it can take heat and is very pure.|爐管用石英製成，因為它耐熱而且純度很高。|epoxy;tin
 A [quartz] watch keeps good time because the crystal vibrates at a fixed speed.|石英錶走時準確，因為晶體以固定的速度振動。|bronze;rubber
@@ -259,14 +262,20 @@ The kitchen counter is made of [quartz], a hard stone that does not scratch easi
 The mask is made of [quartz], because ultraviolet light can pass through it.|光罩用石英製成，因為紫外線可以穿過它。|copper;rubber
 Hydrofluoric acid attacks [quartz], so do not leave the tube in the acid too long.|氫氟酸會侵蝕石英，所以不要讓石英管在酸裡泡太久。|gold;platinum
 The [quartz] ring around the wafer wears away in the plasma and must be replaced.|晶圓周圍的石英環會被電漿消耗，必須更換。|liquid;ice
+A [quartz] plate can change the polarization of light, because it is a crystal.|石英片可以改變光的偏振，因為它是晶體。|rubber;aluminum
+The UV lamp has a [quartz] tube, because normal glass would block the ultraviolet light.|紫外燈的燈管是石英製的，因為一般玻璃會擋住紫外線。|copper;wooden
+The [quartz] window can stand the heat of the lamp, but a plastic one would melt.|石英窗片能承受燈的高溫，塑膠的則會熔化。|cardboard;acrylic
 
-@sapphire|n.|藍寶石|3
+@sapphire|n.|藍寶石|3|optic
 The watch has a [sapphire] window that is almost impossible to scratch.|這支錶的鏡面是藍寶石，幾乎刮不壞。|rubber;graphite
 [Sapphire] is a single crystal of aluminum oxide.|藍寶石是氧化鋁的單晶。|bronze;cement
 Her ring has a blue [sapphire] with small diamonds around it.|她的戒指上有一顆藍寶石，周圍鑲著小鑽石。|coal;clay
 Many LED chips are grown on thin [sapphire] wafers.|許多 LED 晶片是在薄薄的藍寶石晶圓上長成的。|rubber;plywood
 Only diamond tools can cut [sapphire] well, because it is so hard.|只有鑽石工具能切好藍寶石，因為它太硬了。|wax;aluminum
 We use a clear [sapphire] window in the vacuum chamber, because glass scratches too easily.|我們在真空腔體上使用透明的藍寶石視窗，因為玻璃太容易刮傷。|graphite;copper
+The scanner window is made of [sapphire], so metal parts sliding over it do not scratch it.|掃描器的窗片是藍寶石製的，所以金屬零件滑過也不會刮傷。|acrylic;rubber
+[Sapphire] lets both visible and infrared light through and is very hard.|藍寶石能讓可見光和紅外線通過，而且非常硬。|copper;rubber
+The phone's camera cover is [sapphire], which is much harder than normal glass.|這支手機的鏡頭保護蓋是藍寶石，比一般玻璃硬得多。|acrylic;rubber
 
 @diamond|n.|鑽石|2|pack
 [Diamond] is the hardest natural material in the world.|鑽石是世界上最硬的天然材料。|graphite;gold
@@ -421,7 +430,7 @@ Each [thin film] on the wafer is only a few to a few hundred nanometers thick.|�
 Stress in the [thin film] can bend the whole wafer.|薄膜裡的應力可能讓整片晶圓彎曲。|yellow light;process flow
 We measure the [thin film] with light, because it is too thin for a gauge.|我們用光量測薄膜，因為它太薄，無法用量具量。|load port;process flow
 
-@substrate|n.|基板；底材|3|semi,pack
+@substrate|n.|基板；底材|3|semi,pack,optic
 Clean the [substrate] well, or the coating will not stick to it.|底材要徹底清潔，否則塗層會附著不住。|coating;solvent
 The film is grown on a glass [substrate] that is 0.7 mm thick.|薄膜長在 0.7 mm 厚的玻璃基板上。|slurry;vapor
 Heat from the LED passes through the ceramic [substrate] to the heat sink.|LED 的熱經由陶瓷基板傳到散熱片。|coolant;glue
@@ -434,6 +443,9 @@ The etch must stop before it cuts into the silicon [substrate].|蝕刻必須在�
 The [substrate] is a small multilayer board that connects the chip to the solder balls.|基板是一塊小型多層板，把晶片連接到錫球。|ore;crucible
 Large AI chips need a [substrate] with more than ten copper layers.|大型 AI 晶片需要超過十層銅的基板。|specimen;slag
 The [substrate] absorbed moisture, so we dried it in an oven before die attach.|基板吸了濕氣，所以黏晶之前我們先用烤箱把它烘乾。|diamond;furnace
+The mirror has a thin silver layer on a thick glass [substrate].|這面鏡子是在厚玻璃基板上鍍一層薄銀。|wavelength;beam
+Choose a [substrate] that does not expand much, so that the mirror stays flat when it warms up.|選擇不太會膨脹的基板，鏡面變熱時才能保持平整。|photon;aperture
+The laser removes the paint but does not hurt the metal [substrate] below it.|雷射會去除漆層，但不會傷到底下的金屬基材。|photon;spectrum
 
 @hard coating|n.|硬質鍍膜|3
 A [hard coating] such as TiN makes the drill last three times longer.|TiN 這類硬質鍍膜能讓鑽頭壽命增加為三倍。|heat sink;raw material
@@ -1436,7 +1448,7 @@ Our lab does not have the equipment for [metallography], so we send the samples 
 The [metallography] report includes photos of ferrite and pearlite at 200 times.|金相報告附有放大 200 倍的肥粒鐵和波來鐵照片。|shipping;leakage
 We used [metallography] to check the depth of the nitrided layer.|我們用金相檢驗來確認氮化層的深度。|lubrication;plating
 
-@microscope|n.|顯微鏡|2|campus
+@microscope|n.|顯微鏡|2|campus,optic
 Look at the scratch under the [microscope] to see how deep it is.|用顯微鏡看這道刮痕，了解它有多深。|crucible;caliper
 The [microscope] shows the grains at 500 times their real size.|顯微鏡把晶粒放大到實際大小的 500 倍。|thermometer;furnace
 An electron [microscope] can show details that light cannot.|電子顯微鏡能顯示光學看不到的細節。|thermometer;crucible
@@ -1446,14 +1458,20 @@ The students used a [microscope] to look at the cells of a leaf.|學生們用顯
 In biology class, we looked at a drop of water under a [microscope].|生物課時，我們用顯微鏡看一滴水。|calculator;blackboard
 You can't see these cells without a [microscope], because they are too small.|這些細胞太小，沒有顯微鏡看不到。|ruler;beaker
 The lab has twenty [microscopes], so two students must share one to look at the leaf cells.|實驗室有二十台顯微鏡，所以兩個學生要共用一台看葉片細胞。|beaker;projector
+The [microscope] has three objective lenses: 5x, 10x, and 50x.|這台顯微鏡有三顆物鏡：5 倍、10 倍和 50 倍。|projector;flashlight
+Look through the [microscope] to measure the width of the laser cut, which is only 0.1 mm.|用顯微鏡觀察，量測雷射切口的寬度，只有 0.1 mm。|telescope;binoculars
+Dust on the sample looks like big rocks under the [microscope].|在顯微鏡下，樣品上的灰塵看起來像大石頭。|telescope;umbrella
 
-@magnification|n.|放大倍率|3
+@magnification|n.|放大倍率|3|optic
 At a [magnification] of 1,000 times, you can clearly see the needles of martensite.|在 1,000 倍的放大倍率下，可以清楚看到針狀的麻田散鐵。|temperature;thickness
 Start with low [magnification] to find the crack, and then zoom in.|先用低倍率找到裂縫，再放大觀察。|humidity;voltage
 Write the [magnification] under every microscope photo, for example 200x.|每張顯微照片下面都要寫上放大倍率，例如 200x。|temperature;supplier
 At higher [magnification], you see more detail but a smaller area.|放大倍率越高，細節越多，但看到的範圍越小。|pressure;hardness
 A simple hand lens gives a [magnification] of about ten times.|一般的手持放大鏡放大倍率大約是十倍。|density;pressure
 The image is not clear at high [magnification], because the sample is not flat.|高倍率下影像不清楚，因為試片不平。|humidity;elongation
+The lens has a [magnification] of 0.5, so a 10 mm part is 5 mm wide on the sensor.|這顆鏡頭的倍率是 0.5，所以 10 mm 的零件在感測器上寬 5 mm。|focal length;brightness
+A telescope with a [magnification] of 50 makes the moon look 50 times closer.|放大倍率 50 倍的望遠鏡，讓月亮看起來近了 50 倍。|wavelength;brightness
+With a telecentric lens, a part does not look bigger when it comes closer, because the [magnification] is constant.|使用遠心鏡頭時，零件靠近也不會看起來變大，因為放大倍率是固定的。|brightness;color temperature
 
 @etch|v.|（用化學藥劑）腐蝕；蝕刻|3|semi
 [Etch] the polished steel with weak acid for ten seconds to show the grains.|用弱酸腐蝕拋光後的鋼十秒，讓晶粒顯現。|paint;weld
@@ -1477,13 +1495,16 @@ For [failure analysis], we open the package with acid and look at the chip.|做�
 The customer sent back five dead chips and asked for a [failure analysis] report.|客戶退回五顆故障的晶片，並要求失效分析報告。|cold working;heat number
 [Failure analysis] showed that water had corroded the bond pads.|失效分析顯示，水氣腐蝕了銲墊。|recrystallization;yield strength
 
-@spectrometer|n.|光譜儀；分光儀|3
+@spectrometer|n.|光譜儀；分光儀|3|optic
 The [spectrometer] makes a spark on the steel and reads the light to find each element.|光譜儀在鋼上打火花，再讀取光線來找出各種元素。|caliper;furnace
 Check the bar with a [spectrometer] to make sure it is really SUS316 and not SUS304.|用光譜儀檢查這支棒材，確認它真的是 SUS316 而不是 SUS304。|micrometer;torque wrench
 The [spectrometer] shows 0.45 percent carbon and 0.7 percent manganese.|光譜儀顯示含碳 0.45%、含錳 0.7%。|thermometer;caliper
 Before pouring, the foundry tests a small sample of the melt in the [spectrometer].|澆注前，鑄造廠用光譜儀測試一小塊熔湯試樣。|crucible;conveyor
 A hand-held [spectrometer] can tell you the grade of an alloy in seconds.|手持式光譜儀幾秒鐘就能告訴你合金的牌號。|thermometer;crucible
 Calibrate the [spectrometer] with a standard sample of known composition.|用已知成分的標準試片校正光譜儀。|crucible;ladder
+The [spectrometer] shows that this lamp gives off more blue light than the old one.|光譜儀顯示，這盞燈發出的藍光比舊的多。|stopwatch;magnifying glass
+Light enters the [spectrometer] through a slit and is split into its wavelengths.|光從狹縫進入光譜儀，再被分成各種波長。|laser pointer;flashlight
+We checked the wavelength of the laser diode with a [spectrometer], and it was 658 nm.|我們用光譜儀檢查雷射二極體的波長，結果是 658 nm。|caliper;projector
 
 @chemical composition|n.|化學成分|2
 The [chemical composition] of S45C includes 0.45 percent carbon.|S45C 的化學成分包括 0.45% 的碳。|surface finish;tensile strength

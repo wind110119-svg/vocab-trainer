@@ -244,7 +244,7 @@ Honey has a much higher [viscosity] than water, so it flows slowly.|蜂蜜的黏
 The steel ball sinks slowly in the oil because of the oil's high [viscosity].|鋼球在油裡沉得很慢，因為油的黏度很高。|temperature;speed
 The higher the [viscosity], the lower the Reynolds number.|黏度越高，雷諾數就越低。|velocity;diameter
 
-@contamination|n.|污染（油品）|3|chem,semi,auto
+@contamination|n.|污染（油品）|3|chem,semi,auto,optic
 Most hydraulic failures are caused by oil [contamination].|大多數液壓故障是油污染造成的。|viscosity;filtration
 Water [contamination] makes the oil look milky.|進水污染會讓油看起來像牛奶般混濁。|pressure;suction
 Use a clean funnel to avoid [contamination].|用乾淨的漏斗避免污染。|viscosity;consumption
@@ -257,6 +257,9 @@ Copper tools are kept in a separate area to avoid [contamination] of other wafer
 Grease from the ball screw is a common source of [contamination] in a clean machine.|滾珠螺桿的潤滑脂是潔淨設備中常見的污染來源。|lighting;automation
 All moving parts are placed below the wafer to avoid [contamination].|所有運動零件都放在晶圓下方，以避免污染。|calibration;automation
 A fingerprint inside the chamber is enough [contamination] to spoil the vacuum.|腔體裡的一個指紋，就足以造成污染而破壞真空。|insulation;lubrication
+Oil [contamination] on the mirror absorbs the beam and burns a black spot.|反射鏡上的油污會吸收光束，燒出一個黑點。|reflection;magnification
+Keep the lens in a closed box to protect it from [contamination].|把鏡片放在密閉的盒子裡，以免受到污染。|magnification;illumination
+Clean, dry air flows through the beam tube to prevent [contamination] of the optics.|乾淨的乾燥空氣流過光束管，以防止光學元件受到污染。|refraction;polarization
 
 @port#1|n.|油口；接口|2
 Connect the pressure line to [port] P.|把壓力管接到 P 口。|rod;stroke
@@ -736,7 +739,7 @@ The [air tank] holds 500 liters at 8 bar.|這個儲氣桶容量 500 公升，壓
 By law, a pressurized [air tank] must be inspected regularly.|依法規定，受壓的儲氣桶必須定期檢查。|dew point;exhaust
 After the compressor stopped, there was enough air in the [air tank] for ten minutes.|空壓機停止後，儲氣桶裡的空氣還夠用十分鐘。|silencer;suction cup
 
-@compressed air|n.|壓縮空氣|1|site
+@compressed air|n.|壓縮空氣|1|site,optic
 [Compressed air] is stored in a tank and drives the pneumatic tools.|壓縮空氣存在儲氣桶裡，用來驅動氣動工具。|mineral oil;condensate
 Never point [compressed air] at your skin or eyes.|絕對不要把壓縮空氣對著皮膚或眼睛吹。|back pressure;dew point
 We use [compressed air] to blow chips off the finished parts.|我們用壓縮空氣吹掉成品上的鐵屑。|mineral oil;vacuum
@@ -746,6 +749,9 @@ Dry the part with [compressed air] after you wash it.|零件洗完後，用壓�
 We need a [compressed air] outlet beside every workbench in the new plant.|新廠每張工作台旁都需要一個壓縮空氣出口。|sludge;leakage
 The pipes for [compressed air] run along the ceiling and drop down to each machine.|壓縮空氣管沿著天花板走，再往下接到各機台。|sludge;rust
 The painters use [compressed air] to blow the dust off the wall.|油漆工用壓縮空氣把牆上的灰塵吹掉。|hydraulic oil;grease
+Do not clean a mirror with shop [compressed air], because it contains oil and water.|不要用工廠的壓縮空氣清潔反射鏡，因為裡面含有油和水。|visible light;sunlight
+Using [compressed air] instead of nitrogen for laser cutting is cheaper, but the edge turns a little dark.|雷射切割用壓縮空氣取代氮氣比較便宜，但切邊會稍微變黑。|laser light;red light
+A thin stream of [compressed air] blows the smoke away from the lens.|一道細細的壓縮空氣，把煙從鏡片前吹走。|sunlight;laser light
 
 @exhaust|n./v.|排氣；排出（廢氣）|2|auto,env,car
 The used air leaves the valve through the [exhaust] port.|用過的空氣從排氣口離開閥。|inlet;suction
@@ -966,7 +972,7 @@ Let the oil rest for an hour, and the [foam] will disappear.|讓油靜置一小�
 Good hydraulic oil has an additive that keeps it from [foaming].|好的液壓油含有防止起泡的添加劑。|retract;lubricate
 Because it is full of air, [foam] cannot carry pressure like normal oil.|因為充滿空氣，泡沫無法像正常的油那樣傳遞壓力。|debris;nitrogen
 
-@bubble#2|n.|氣泡|2|plastic
+@bubble#2|n.|氣泡|2|plastic,optic
 Small air [bubbles] in the oil make the cylinder move unevenly.|油裡的小氣泡會讓油壓缸動作不順。|orifice;pressure
 Soapy water forms [bubbles] where the air is leaking.|漏氣的地方，肥皂水會冒出氣泡。|sludge;debris
 Wait until no more [bubbles] come out of the bleed screw, then close it.|等排氣螺絲不再冒出氣泡，再把它鎖緊。|orifice;thread
@@ -976,8 +982,11 @@ Vapor [bubbles] collapse near the pump blades and damage the metal.|蒸氣氣泡
 Water in the resin turns to steam and leaves tiny [bubbles] in the clear part.|原料裡的水變成蒸氣，在透明件裡留下小氣泡。|thread;valve
 There is a [bubble] inside the thick lens, so light does not pass straight through.|厚鏡片裡有一個氣泡，所以光線無法直直穿過。|hose;gauge
 Dry the pellets well and raise the back pressure to get rid of the [bubbles].|把塑膠粒烘乾並提高背壓，就能消除氣泡。|piston;port
+A tiny [bubble] in the glue between two lenses shows as a dark ring.|兩片透鏡之間的膠裡若有微小氣泡，看起來會是一個暗圈。|photon;spectrum
+Hold the glass block against the light and look for tiny round air [bubbles] inside.|把玻璃塊對著光，檢查裡面有沒有微小的圓形氣泡。|fringe;wavelength
+The immersion oil had air [bubbles] in it, so the microscope image was blurry.|浸油裡有氣泡，所以顯微鏡影像模糊。|filter;photon
 
-@degrade|v.|劣化；變質|3|plastic,mat
+@degrade|v.|劣化；變質|3|plastic,mat,optic
 Hydraulic oil [degrades] quickly when it runs above 80°C.|液壓油在 80°C 以上運轉時會很快劣化。|retract;freeze
 Water and heat [degrade] the oil and shorten its life.|水和高溫會讓油劣化，縮短使用壽命。|refill;improve
 The rubber seals [degraded] after years of contact with the wrong oil.|橡膠油封長年接觸不適合的油，已經劣化了。|synchronize;improve
@@ -990,8 +999,11 @@ UV light [degrades] the garden chair, and its surface turns white and powdery.|�
 UV light [degrades] the epoxy matrix, so paint the composite for outdoor use.|紫外線會使環氧基材劣化，所以戶外使用的複合材料要塗裝。|harden;reinforce
 The magnet [degrades] if it stays above 150°C for a long time.|磁鐵如果長時間超過 150°C，性能就會劣化。|solidify;improve
 Moisture slowly [degrades] the bond between the glass fiber and the resin.|濕氣會慢慢使玻璃纖維和樹脂之間的結合劣化。|reinforce;measure
+Dust and heat [degrade] the mirror coating, and more light is lost every month.|灰塵和高溫會使反射鏡鍍膜劣化，每個月損失的光越來越多。|reflect;amplify
+The UV lamp has [degraded], so its light is only half as strong as before.|紫外燈已經劣化，光的強度只剩以前的一半。|expand;improve
+Strong UV light can [degrade] the glue between the lenses and turn it yellow.|強烈的紫外線會使鏡片間的膠劣化變黃。|collimate;repair
 
-@micron|n.|微米|2|pack,math
+@micron|n.|微米|2|pack,math,optic
 This filter stops particles larger than 10 [microns].|這個濾網能攔住大於 10 微米的顆粒。|liter;volt
 One [micron] is one thousandth of a millimeter.|一微米是千分之一公釐。|liter;bubble
 The gap between the spool and the body is only 5 [microns] wide.|閥芯和閥體之間的間隙只有 5 微米寬。|liter;horsepower
@@ -1004,6 +1016,9 @@ The bonder places each wire within one or two [microns] of its target.|打線機
 A [micron] is a millionth of a meter.|一微米是百萬分之一公尺。|millimeter;centimeter
 0.005 mm is the same as 5 [microns].|0.005 mm 就是 5 微米。|centimeter;inch
 A 1 m steel bar grows by about 12 [microns] when it becomes one degree warmer.|1 公尺的鋼棒升高一度，大約會伸長 12 微米。|meter;inch
+The laser beam is focused to a spot 30 [microns] wide, thinner than a hair.|雷射光束聚焦成 30 微米寬的光點，比頭髮還細。|centimeter;watt
+CO2 lasers work at a wavelength of 10.6 [microns].|二氧化碳雷射的波長是 10.6 微米。|millimeter;watt
+Each pixel of this camera is 3.45 [microns] wide.|這台相機的每個像素寬 3.45 微米。|centimeter;lux
 
 @filtration|n.|過濾|3
 Better [filtration] keeps the oil clean and doubles the life of the pump.|更好的過濾能保持油的清潔，讓泵浦壽命加倍。|cavitation;leakage
@@ -1049,13 +1064,16 @@ Straighten the [kink] in the hose and the flow will return.|把軟管折到的�
 The hose was bent too sharply and now has a permanent [kink].|軟管彎得太急，現在有一個無法復原的折痕。|vacuum;orifice
 Use a larger bend radius so that the hose does not [kink].|用大一點的彎曲半徑，軟管才不會折到。|refill;synchronize
 
-@pinhole|n.|針孔；小孔|3
+@pinhole|n.|針孔；小孔|3|optic
 Oil sprayed out through a [pinhole] in the hose.|油從軟管上的一個針孔噴出來。|thrust;magnet
 Never use your hand to look for a [pinhole], because high-pressure oil can go through your skin.|絕對不要用手去找針孔，因為高壓油會穿透皮膚。|setting;thread
 The leak came from a [pinhole] in the weld that we could hardly see.|漏油來自焊道上一個幾乎看不見的針孔。|bracket;kink
 Hold a piece of cardboard near the hose to find a [pinhole] leak safely.|拿一塊紙板靠近軟管，就能安全地找出針孔洩漏。|cushion;spool
 Rust made a [pinhole] in the pipe, and water drips from it.|生鏽在管子上蝕出一個小孔，水從那裡滴出來。|flange;kink
 Even a [pinhole] as small as 0.2 mm can waste a lot of compressed air.|即使是小到 0.2 mm 的針孔，也會浪費很多壓縮空氣。|flange;filter
+Light that passes through a [pinhole] makes an upside-down picture on the wall, even without a lens.|光通過針孔後，不用透鏡也能在牆上形成上下顛倒的影像。|mirror;prism
+We focus the beam through a 25-micron [pinhole] to clean up its shape.|我們讓光束聚焦後通過 25 微米的針孔，把形狀修乾淨。|prism;mirror
+A [pinhole] in the black curtain lets a thin ray of sunlight into the room.|黑色窗簾上的小孔，讓一道細細的陽光照進房間。|shadow;stain
 
 @drip|v./n.|滴；滴漏|2|home
 Oil is [dripping] from the valve, about one drop every minute.|油從閥上滴下來，大約每分鐘一滴。|burst;retract
@@ -1107,13 +1125,16 @@ We were [stuck] in traffic for two hours and missed the start of the concert.|�
 The truck got [stuck] in the mud, and we needed a tractor to pull it out.|卡車陷在泥巴裡動不了，我們得用曳引機把它拉出來。|parked;brand-new
 A bus is [stuck] under the low bridge because its roof is too high.|有輛巴士車頂太高，卡在那座低矮的橋下。|parked;loose
 
-@drift|v./n.|（未操作時）緩慢下滑；漂移|3
+@drift|v./n.|（未操作時）緩慢下滑；漂移|3|optic
 The table [drifts] down about 2 mm per hour when the pump is off.|泵浦關閉時，工作台每小時會慢慢下滑約 2 mm。|burst;clog
 Internal leakage lets the cylinder [drift] slowly under load.|內洩會讓油壓缸在負載下慢慢滑動。|refill;clog
 To stop the [drift], we added a check valve near the cylinder.|為了防止下滑，我們在油壓缸附近加了單向閥。|filtration;thrust
 The raised arm had [drifted] 5 cm lower by the next morning.|到了隔天早上，舉起的手臂已經下滑了 5 公分。|refill;pressurize
 Measure the [drift] by marking the rod position and checking it an hour later.|在活塞桿上做位置記號，一小時後再檢查，就能量出下滑量。|filtration;foam
 The load must not [drift] while a worker is under it, so lock it with a pin.|有人在負載下方時，負載絕對不能下滑，所以要用插銷鎖住。|clog;drain
+The laser power [drifts] during the first half hour, so let the machine warm up.|雷射功率在前半小時會漂移，所以要先讓機器暖機。|reflect;melt
+A small temperature change makes the spot position [drift] by a few microns.|溫度稍微變化，就會讓光點位置漂移幾微米。|shine;reflect
+There is a slow [drift] in the reading, although nothing is moving.|雖然沒有東西在動，讀數卻有緩慢的漂移。|flash;color
 
 @jerky|adj.|一頓一頓的；不平順的|3
 Air in the oil makes the cylinder's movement [jerky].|油裡有空氣會讓油壓缸的動作一頓一頓的。|smooth;milky
@@ -1312,7 +1333,7 @@ Wipe the [residual] oil off the part after you drain it.|零件瀝乾後，把�
 We measured 3 bar of [residual] pressure in the tank an hour after shutdown.|停機一小時後，我們在桶內量到 3 bar 的殘留壓力。|jerky;atmospheric
 Some [residual] cleaning liquid was still in the pipes and mixed with the new oil.|管子裡還有一些殘留的清洗液，混進了新油裡。|airtight;single-acting
 
-@transmit|v.|傳遞；傳送|3
+@transmit#1|v.|傳遞；傳送|3
 Oil [transmits] the force from the pump to the cylinder.|油把力從泵浦傳遞到油壓缸。|clog;contaminate
 In a closed system, a liquid [transmits] pressure equally in all directions.|在密閉系統中，液體會把壓力均勻地傳遞到各個方向。|drain;filter
 Hoses can [transmit] power to a moving arm more easily than gears.|要把動力傳到移動的手臂，軟管比齒輪容易。|flush;retract

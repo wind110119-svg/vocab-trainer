@@ -29,7 +29,7 @@ Cars older than five years must pass a safety [inspection] every year.|車齡超
 My scooter failed the [inspection] because its exhaust was too dirty.|我的機車沒通過檢驗，因為排氣太髒。|toll;car wash
 Take the car for its [inspection] this week, because the deadline is Friday.|這星期要把車開去驗車，因為期限是星期五。|speed limit;traffic jam
 
-@inspect|v.|檢驗；檢查|1|site
+@inspect|v.|檢驗；檢查|1|site,optic
 Please [inspect] the parts as soon as they arrive.|零件一到，請馬上檢驗。|inspection;inspector
 The customer will send an engineer to [inspect] the machine before shipment.|客戶會在出貨前派工程師來檢驗機器。|inspection;quality
 We [inspected] 50 pieces and found two with burrs.|我們檢驗了 50 件，發現有兩件有毛邊。|inspection;inspector
@@ -41,6 +41,9 @@ The operator [inspects] the first part after every tool change.|每次換刀後�
 The engineer [inspected] every weld on the roof frame before the panels went on.|裝上屋面板之前，工程師檢查了屋架的每一道焊接。|scratch;ship
 [Inspect] the floor for cracks before the machine is put on it.|放上機台之前，先檢查地面有沒有裂縫。|reject;approve
 Hidden pipes must be [inspected] before the wall is closed.|隱藏的管線必須在封牆前檢查。|reject;scratch
+[Inspect] the lens under a strong lamp to find dust and scratches.|在強光下檢查鏡片，找出灰塵和刮痕。|polarize;engrave
+A camera can [inspect] 20 parts per second for missing holes.|相機每秒可以檢查 20 個零件有沒有漏鑽孔。|weld;illuminate
+Turn off the laser before you [inspect] the mirrors with your eyes.|用眼睛檢查反射鏡之前，先關掉雷射。|absorb;emit
 
 @inspector|n.|檢驗員|2|site
 The [inspector] found a crack in the casting.|檢驗員在鑄件上發現一條裂痕。|inspect;calibration
@@ -181,7 +184,7 @@ The robot returns to the same point within 0.02 mm; this is its [repeatability].
 For pick-and-place work, [repeatability] matters more than speed.|對取放作業來說，重複精度比速度更重要。|color;humidity
 Backlash in the gearbox hurts the [repeatability] of the arm when it changes direction.|減速機的背隙在手臂換向時會影響重複精度。|payload;brightness
 
-@resolution#2|n.|解析度；最小刻度|3|semi,auto
+@resolution#2|n.|解析度；最小刻度|3|semi,auto,optic
 This caliper has a [resolution] of 0.01 mm.|這把卡尺的解析度是 0.01 mm。|inspector;waiver
 A gauge with a [resolution] of 0.01 mm cannot check a tolerance of ±0.005 mm.|解析度 0.01 mm 的量具，沒辦法檢驗 ±0.005 mm 的公差。|traceability;inspector
 The digital indicator has a higher [resolution] than the old dial type.|數位量錶的解析度比舊的指針式高。|traceability;inspector
@@ -194,6 +197,9 @@ An electron microscope has a much higher [resolution] than an optical one.|電�
 The encoder has a [resolution] of 1 nm, but the stage is not that accurate.|編碼器的解析度是 1 nm，但載台沒有那麼準。|payload;weight
 A camera with higher [resolution] shows smaller scratches but takes longer to process.|解析度更高的相機能看到更小的刮痕，但處理時間較長。|voltage;payload
 To see a defect of 10 microns, the image needs a [resolution] of about 3 microns per pixel.|要看到 10 微米的缺陷，影像解析度需要大約每像素 3 微米。|exposure;contrast
+The lens is the weak point: its [resolution] is worse than that of the camera chip.|弱點在鏡頭：它的解析度比相機晶片還差。|brightness;color temperature
+A lens with a larger numerical aperture has better [resolution] and can separate two very close lines.|數值孔徑較大的鏡頭解析度較好，能分辨兩條非常靠近的線。|depth of field;shutter speed
+We test the [resolution] of the lens with a card of finer and finer lines.|我們用線條越來越細的測試卡，來測試鏡頭的解析度。|color temperature;brightness
 
 @calibration|n.|校正|2|auto
 The [calibration] of this gauge expired last month.|這個量具的校正上個月就到期了。|calibrate;inspector
@@ -208,7 +214,7 @@ The camera needs [calibration], so that pixels can be turned into millimeters.|�
 After the [calibration], the robot hit the target within 0.1 mm.|校正之後，機器人命中目標的誤差在 0.1 mm 以內。|corrosion;delivery
 A plate with printed dots is used for the [calibration] of the vision system.|印有圓點的平板用來校正視覺系統。|insulation;lubrication
 
-@calibrate|v.|校正|2|auto
+@calibrate|v.|校正|2|auto,optic
 The lab will [calibrate] our gauges next week.|實驗室下週會校正我們的量具。|calibration;inspector
 Do you know when this pressure gauge was last [calibrated]?|你知道這個壓力錶上次是什麼時候校正的嗎？|calibration;inspector
 We [calibrate] the torque wrenches every three months.|我們每三個月校正一次扭力扳手。|calibration;accuracy
@@ -220,6 +226,9 @@ The gauge reads wrong because nobody [calibrated] it after the repair.|這個錶
 We [calibrate] the robot with a laser tracker after every crash.|每次碰撞之後，我們都用雷射追蹤儀校正機器人。|paint;unload
 [Calibrate] the camera again if you change the lens or the height.|如果更換鏡頭或高度，就要重新校正相機。|lubricate;recycle
 The mass flow controller was not [calibrated], so the film came out too thick.|質量流量控制器沒有校正，所以薄膜變得太厚。|polish;pack
+[Calibrate] the power meter once a year, because its black surface slowly changes.|功率計每年要校正一次，因為它的黑色表面會慢慢改變。|melt;illuminate
+We [calibrate] the camera with a glass plate that has dots exactly 1 mm apart.|我們用圓點間距剛好 1 mm 的玻璃板來校正相機。|engrave;absorb
+The marked square was 0.2 mm too large, so we had to [calibrate] the galvanometer.|刻出的正方形大了 0.2 mm，所以我們必須校正振鏡。|polarize;melt
 
 @traceability|n.|可追溯性|3|mat,env
 Lot numbers give us full [traceability] from raw material to finished machine.|批號讓我們從原料到整台機器都能完整追溯。|repeatability;resolution
@@ -617,7 +626,7 @@ The new cutting tool leaves fewer [burrs] on the edges.|新刀具在邊緣留下
 Drilling always leaves a [burr] on the exit side of the hole.|鑽孔一定會在孔的出口側留下毛邊。|kanban;feeder
 [Burrs] on the threads can make the nut hard to turn.|螺紋上的毛邊會讓螺帽很難轉動。|kanban;feeder
 
-@scratch|n./v.|刮痕；刮傷|1|ship,hyd,plastic,semi
+@scratch|n./v.|刮痕；刮傷|1|ship,hyd,plastic,semi,optic
 There is a deep [scratch] on the sealing surface.|密封面上有一道很深的刮痕。|burr;porosity
 Be careful not to [scratch] the chrome rod.|小心不要刮傷鍍鉻活塞桿。|rust;sort
 Light [scratches] on the cover are a cosmetic defect.|蓋板上的輕微刮痕屬於外觀缺陷。|porosity;rework
@@ -1035,7 +1044,7 @@ In 10, 11, 9, and 52, the number 52 is an [outlier].|在 10、11、9、52 裡，
 With the [outlier] removed, the average fell from 20.5 to 10.|拿掉離群值後，平均值從 20.5 降到 10。|median;unit
 The points follow a line, except for one [outlier] far above it.|這些點都沿著一條線，只有一個離群值遠高於它。|axis;slope
 
-@histogram|n.|直方圖|3|math
+@histogram|n.|直方圖|3|math,optic
 The [histogram] shows that most parts are near the nominal size.|直方圖顯示大部分零件都接近公稱尺寸。|fishbone diagram;Pareto chart
 A [histogram] with two peaks may mean the parts came from two machines.|直方圖出現兩個峰，可能代表零件來自兩台機器。|fishbone diagram;Pareto chart
 Please make a [histogram] of the 100 measurements from this lot.|請把這批的 100 筆量測值做成直方圖。|fishbone diagram;Pareto chart
@@ -1045,6 +1054,9 @@ From the [histogram], we can see the shape of the distribution.|從直方圖可�
 The [histogram] looks like a bell, so the data is close to a normal distribution.|直方圖的形狀像一座鐘，所以數據接近常態分布。|equation;percentage
 Divide the range into ten groups to draw the [histogram].|把全距分成十組，就能畫出直方圖。|equation;angle
 In the [histogram], the tallest bar is between 20 and 22 mm.|在直方圖裡，最高的長條在 20 到 22 mm 之間。|formula;average
+If all the bars of the [histogram] are at the right end, the image is too bright.|如果直方圖的長條全擠在最右端，表示影像太亮。|aperture;spectrum
+The [histogram] of the image shows how many pixels there are of each brightness.|影像的直方圖顯示每種亮度各有多少個像素。|spectrum;fishbone diagram
+Two clear peaks in the [histogram] mean that the dark part stands out well from the bright background.|直方圖上有兩個明顯的峰，表示暗色零件和亮背景分得很清楚。|flowchart;aperture
 
 @consistent|adj.|一致的；穩定的|2|adj
 The supplier's quality is not [consistent]; some lots are good and some are bad.|供應商的品質不穩定，有的批次好，有的批次差。|traceable;oversize

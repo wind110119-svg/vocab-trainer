@@ -464,7 +464,7 @@ Using [maximum material condition] gives bonus tolerance as the hole gets bigger
 At [maximum material condition], the part has the most material and the least clearance.|在最大實體狀態下，零件的材料最多、間隙最小。|centerline;title block
 Functional gauges are designed for parts at [maximum material condition].|功能量規是針對處於最大實體狀態的零件設計的。|bolt circle;title block
 
-@flatness|n.|平面度|2|qc,pack
+@flatness|n.|平面度|2|qc,pack,optic
 The [flatness] of the sealing face must be within 0.02 mm.|密封面的平面度必須在 0.02 mm 以內。|roundness;cylindricity
 We lapped the valve plate to improve its [flatness].|我們研磨閥板來改善它的平面度。|roundness;concentricity
 Poor [flatness] of the mounting base caused the motor to vibrate.|安裝座的平面度不良，造成馬達振動。|roundness;concentricity
@@ -474,6 +474,9 @@ Welding heat ruined the [flatness] of the cover.|焊接的熱讓蓋板的平面�
 The [flatness] of the substrate affects how well all the bumps touch it.|基板的平面度，會影響所有凸塊能不能良好接觸。|concentricity;quantity
 Check the [flatness] of the vacuum table, or the thin wafer will crack on it.|請檢查真空載台的平面度，否則薄晶圓會在上面破裂。|hatching;quantity
 The package lost its [flatness] after molding and curved upward at the edges.|封裝體壓模後失去平面度，邊緣往上翹。|cylindricity;revision
+The [flatness] of this mirror is one tenth of a wavelength, so the beam keeps its shape.|這面鏡子的平面度是十分之一波長，所以光束能保持形狀。|focal length;brightness
+Straight fringes tell us that the [flatness] of the glass is good.|條紋筆直，表示這片玻璃的平面度很好。|color;brightness
+If you tighten the clamp too much, the mirror bends and loses its [flatness].|如果夾具鎖得太緊，反射鏡會彎曲而失去平面度。|wavelength;transparency
 
 @straightness|n.|真直度|3
 The [straightness] of the long shaft is checked between centers.|長軸的真直度是架在兩頂心之間檢查的。|flatness;perpendicularity
@@ -830,7 +833,7 @@ A quarter of a circle is an [arc] of 90 degrees.|四分之一圓是 90 度的圓
 The ball followed an [arc] through the air, up and then down.|球在空中劃出一道弧線，先上升再落下。|diameter;edge
 In the same circle, a longer [arc] has a larger angle at the center.|在同一個圓裡，弧越長，圓心角就越大。|radius;diameter
 
-@perpendicular|adj.|垂直的（互成直角）|2|math
+@perpendicular|adj.|垂直的（互成直角）|2|math,optic
 The bore must be [perpendicular] to the mounting face.|內孔必須垂直於安裝面。|tangent;metric
 Draw a line [perpendicular] to the edge at the center of the hole.|在孔中心畫一條垂直於這條邊的線。|metric;concentric
 The two shafts are [perpendicular], so we use bevel gears.|兩根軸互相垂直，所以用傘齒輪。|parallel;metric
@@ -840,8 +843,11 @@ The cylinder must push [perpendicular] to the plate, or it will bend the rod.|�
 The x-axis and the y-axis are [perpendicular], so they meet at 90 degrees.|x 軸和 y 軸互相垂直，所以相交成 90 度。|parallel;concentric
 The normal force is [perpendicular] to the surface, and friction acts along it.|正向力垂直於表面，摩擦力則沿著表面作用。|parallel;equal
 The shortest path from a point to a line is [perpendicular] to that line.|從一點到一條直線的最短路徑，會垂直於那條直線。|parallel;tangent
+When the beam is [perpendicular] to the mirror, it goes straight back to where it came from.|光束和鏡面垂直時，會沿原路直直返回。|parallel;invisible
+The normal is always [perpendicular] to the surface.|法線永遠和表面垂直。|parallel;oblique
+Keep the laser head [perpendicular] to the plate, or the cut edge will be slanted.|雷射頭要和板子保持垂直，否則切邊會是斜的。|parallel;adjacent
 
-@parallel|adj.|平行的|2|math
+@parallel|adj.|平行的|2|math,optic
 The two guide rails must be [parallel] within 0.02 mm.|兩條導軌必須平行，誤差在 0.02 mm 以內。|perpendicular;concentric
 Draw a line [parallel] to the bottom edge.|畫一條跟底邊平行的線。|metric;concentric
 The top face is not [parallel] to the base, so the cover sits at a slight angle.|頂面跟底面不平行，所以蓋子裝上去有點歪。|metric;concentric
@@ -851,6 +857,9 @@ Keep the belt pulleys [parallel] to avoid side wear.|讓皮帶輪保持平行，
 The lines y = 2x and y = 2x + 3 have the same slope, so they are [parallel].|直線 y = 2x 和 y = 2x + 3 的斜率相同，所以互相平行。|perpendicular;concentric
 The opposite sides of a rectangle are [parallel].|長方形的對邊互相平行。|perpendicular;concentric
 Friction acts [parallel] to the surface, against the sliding.|摩擦力平行於表面作用，阻止滑動。|perpendicular;proportional
+Rays from the sun are almost [parallel] when they reach the Earth.|太陽的光線到達地球時幾乎是平行的。|perpendicular;opaque
+A collimator turns the spreading light into a [parallel] beam.|準直器把散開的光變成平行光束。|perpendicular;conical
+Two mirrors that are exactly [parallel] reflect each other again and again.|兩面完全平行的鏡子會不斷互相反射。|perpendicular;transparent
 
 @horizontal|adj.|水平的|1|math
 Mount the pump in a [horizontal] position next to the tank.|泵浦要水平安裝在油箱旁邊。|confidential;metric

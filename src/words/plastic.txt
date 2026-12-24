@@ -288,37 +288,49 @@ Because this material is [hygroscopic], the parts grow slightly in a humid room.
 We keep [hygroscopic] materials in sealed bags to protect them from wet air.|我們把吸濕性材料裝在密封袋裡，避免接觸濕空氣。|inert;airtight
 
 # ── 外觀與性質 ──
-@translucent|adj.|半透明的|3
+@translucent|adj.|半透明的|3|optic
 Light passes through the [translucent] cover, but you cannot see clearly what is behind it.|光線可以穿過半透明的蓋子，但看不清楚後面有什麼。|opaque;transparent
 Milk bottles are often [translucent], so you can see the level but not read through them.|牛奶瓶常是半透明的，看得到液面，但沒辦法透過瓶子看字。|opaque;metallic
 The lamp has a [translucent] white cover that makes the light soft.|這盞燈有白色半透明燈罩，讓光線變得柔和。|opaque;invisible
 Natural polypropylene is [translucent]: neither fully clear nor fully blocking light.|原色聚丙烯是半透明的：不是完全清澈，也不會完全擋住光線。|transparent;opaque
 Frosted bathroom glass is [translucent]; it lets in light but keeps your privacy.|浴室的霧面玻璃是半透明的，能透光又保有隱私。|transparent;flexible
 You can see the shape of the LED through the [translucent] button, but not its details.|透過半透明的按鍵，可以看到 LED 的輪廓，但看不到細節。|opaque;hollow
+A [translucent] white plate in front of the LEDs mixes their light, and you cannot see single lamps.|LED 前方的半透明白板會把光混合，所以看不到一顆顆的燈。|transparent;opaque
+Paper with a drop of oil on it becomes [translucent]: light comes through, but you cannot see a clear image.|紙沾到一滴油會變成半透明：光能透過，但看不到清楚的影像。|transparent;reflective
+Laser light spreads inside [translucent] plastic, so the marked letters look soft.|雷射光會在半透明塑膠內部散開，所以刻出的字看起來邊緣模糊。|opaque;metallic
 
-@opaque|adj.|不透明的|3
+@opaque|adj.|不透明的|3|optic
 The medicine bottle is [opaque], so no light can reach the pills.|這個藥瓶是不透明的，所以光線照不到藥丸。|transparent;translucent
 Add more white pigment until the cover is completely [opaque] and hides the wires.|多加一些白色顏料，直到蓋子完全不透明、能遮住電線。|clear;translucent
 You cannot see the oil level because the tank is [opaque].|因為油箱不透明，你看不到油位。|transparent;airtight
 The part must be [opaque] so that light from the LED does not shine through.|這個零件必須不透明，LED 的光才不會透出來。|see-through;waterproof
 At 1 mm thick the plastic lets some light through, but at 3 mm it is [opaque].|這種塑膠 1 mm 厚時還會透光，3 mm 厚時就不透明了。|transparent;brittle
 Use an [opaque] envelope so that nobody can read the letter inside.|請用不透明的信封，這樣就沒人能看到裡面的信。|empty;transparent
+Metal is [opaque] to visible light, so a backlight shows only its dark outline.|金屬不透可見光，所以背光只會照出它的黑色輪廓。|transparent;translucent
+The laser lab has an [opaque] curtain that stops every bit of the beam.|雷射實驗室有不透光的簾子，能完全擋住光束。|translucent;transparent
+Silicon looks [opaque] to our eyes, but infrared light goes through it.|矽在我們眼中是不透明的，但紅外線可以穿過它。|fluorescent;transparent
 
-@glossy|adj.|光亮的；亮面的|2
+@glossy|adj.|光亮的；亮面的|2|optic
 The mold is polished like a mirror, so the parts come out [glossy].|模具拋光得像鏡子一樣，所以做出來的零件是亮面的。|matte;rough
 Fingerprints show up clearly on a [glossy] surface that shines like a mirror.|指紋在像鏡子一樣發亮的亮面表面上特別明顯。|dull;texture
 A hotter mold makes the surface more [glossy], so it shines better.|模具溫度較高時，表面會更光亮、更有光澤。|dull;brittle
 The brochure is printed on [glossy] paper, which shines under the light.|這份型錄印在亮面紙上，在燈光下會發亮。|matte;opaque
 The customer prefers a [glossy] finish because it looks shiny and new.|客戶比較喜歡亮面處理，因為看起來閃亮又新。|rusty;matte
 Her hair looked [glossy] and healthy in the shampoo advertisement.|洗髮精廣告裡，她的頭髮看起來光亮又健康。|opaque;sticky
+Light bounces off a [glossy] surface in one direction, like off a mirror.|光在光亮的表面上會往一個方向反射，就像照到鏡子一樣。|matte;rough
+On [glossy] black plastic, the camera sees the reflection of the lamp.|在亮面的黑色塑膠上，相機會看到燈的倒影。|matte;rusty
+The gloss meter gives a high value for this [glossy] paint, which shines like glass.|光澤計量這種像玻璃一樣發亮的亮面漆，數值很高。|matte;dull
 
-@matte|adj.|霧面的；消光的|3
+@matte|adj.|霧面的；消光的|3|optic
 A [matte] surface does not shine, so it hides fingerprints and small scratches.|霧面表面不會反光，所以能遮住指紋和小刮痕。|glossy;polish
 The dashboard is [matte] so that sunlight does not reflect into the driver's eyes.|儀表板採霧面處理，這樣陽光才不會反射到駕駛的眼睛。|shiny;transparent
 We sandblasted the mold to give the parts a dull, [matte] look.|我們把模具噴砂，讓零件呈現暗沉的霧面外觀。|glossy;clear
 Do you want a shiny finish or a [matte] one for the front cover?|前蓋您要亮面還是霧面？|glossy;hollow
 The photo is printed on [matte] paper, so there is no reflection from the lamp.|這張照片印在霧面紙上，所以不會有燈光反射。|glossy;wet
 After weeks of use, the [matte] handle became smooth and shiny where hands touch it.|用了幾週後，霧面把手被手摸到的地方變得光滑發亮。|bright;polish
+A [matte] surface scatters light in all directions, so there is no bright reflection.|霧面會把光往四面八方散射，所以沒有明亮的反光。|glossy;polished
+Paint the inside of the lens tube [matte] black to stop reflections.|把鏡筒內側漆成霧面黑，以避免反光。|glossy;transparent
+The scanner works best on [matte] parts, because shiny ones reflect the light away.|掃描器最適合掃霧面零件，因為亮面的會把光反射走。|glossy;transparent
 
 @tough#1|adj.|堅韌的；耐打的|2|mat
 Polycarbonate is so [tough] that it does not break even when hit with a hammer.|聚碳酸酯非常堅韌，用鐵鎚敲也不會破。|brittle;fragile
@@ -490,7 +502,7 @@ On long flights, get up and [stretch] to keep your blood moving.|長途飛行時
 In yoga, we [stretch] slowly and hold each pose for thirty seconds.|做瑜伽時，我們慢慢伸展，每個動作維持三十秒。|sprint;throw
 The goalkeeper [stretched] out his arm and touched the ball with his fingertips.|守門員伸長手臂，用指尖碰到了球。|fold;kick
 
-@uniform#1|adj.|均勻的；一致的|2|mat
+@uniform#1|adj.|均勻的；一致的|2|mat,optic
 Keep the wall thickness [uniform], so that the whole part cools at the same speed.|壁厚要保持均勻，這樣整個零件才會以相同速度冷卻。|uneven;random
 The color is not [uniform]: one side is dark and the other is light.|顏色不均勻：一邊深、一邊淺。|visible;bright
 Several small gates give a more [uniform] flow than one gate at the end.|用幾個小澆口，流動會比只在末端開一個澆口更均勻。|uneven;irregular
@@ -500,6 +512,9 @@ Spray the mold release in a thin, [uniform] layer, not in one thick spot.|離型
 Hold the part at 850°C for an hour to get a [uniform] temperature inside.|把零件在 850°C 保溫一小時，讓內部溫度均勻。|brittle;corrosive
 The grains are small and [uniform], so the strength is the same everywhere.|晶粒細小又均勻，所以各處的強度都相同。|coarse;liquid
 A [uniform] film has the same thickness from the center to the edge of the wafer.|均勻的薄膜從晶圓中心到邊緣厚度都相同。|porous;magnetic
+The light must be [uniform], or one side of the image will be darker than the other.|光線必須均勻，否則影像的一側會比另一側暗。|dazzling;colorful
+A diffuser makes the light more [uniform], so you cannot see the single LEDs.|擴散片讓光更均勻，所以看不到一顆顆的 LED。|dazzling;sharp
+Take a picture of a white sheet to check that the brightness is [uniform] from corner to corner.|拍一張白紙，檢查亮度從一角到另一角是否均勻。|blurry;blinding
 
 @uneven|adj.|不均勻的；不平的|2
 [Uneven] cooling makes one side shrink more than the other, so the part bends.|冷卻不均會讓一側收縮得比另一側多，零件就會彎曲。|uniform;equal
@@ -812,13 +827,16 @@ A magnet in the [hopper] catches metal pieces before they reach the screw.|料�
 Keep the lid of the [hopper] closed, or dust will fall into the resin.|料斗的蓋子要蓋好，不然灰塵會掉進塑膠料裡。|screw;platen
 Pellets stuck together at the bottom of the [hopper] and stopped feeding.|塑膠粒在料斗底部黏成一團，就不下料了。|ejector pin;parting line
 
-@nozzle|n.|噴嘴|2
+@nozzle|n.|噴嘴|2|optic
 The [nozzle] at the front of the barrel presses against the sprue bushing.|料管前端的噴嘴會頂住澆道襯套。|hopper;platen
 Cold plastic blocked the [nozzle], so nothing came out during injection.|冷料堵住噴嘴，所以射出時什麼都沒出來。|conveyor;tie bar
 A heater band keeps the [nozzle] hot so that the plastic does not freeze at the tip.|加熱片讓噴嘴保持高溫，塑膠才不會在尖端凝固。|chiller;tie bar
 Melted plastic drips from the [nozzle] when its temperature is too high.|溫度太高時，熔化的塑膠會從噴嘴滴下來。|hopper;ejector pin
 Clean the printer [nozzle] with a thin needle if the plastic line is not smooth.|如果擠出的塑膠線不順，就用細針清理列印噴嘴。|screen;cable
 The firefighter held the [nozzle] and pointed the water at the fire.|消防員握著噴嘴，把水柱對準火源。|ladder;helmet
+The laser beam must pass through the exact center of the [nozzle].|雷射光束必須通過噴嘴的正中心。|chiller;spacer
+Gas comes out of the [nozzle] with the beam and keeps the lens clean.|氣體和光束一起從噴嘴噴出，讓透鏡保持乾淨。|mirror;chiller
+A damaged [nozzle] makes the cut good on one side and rough on the other.|噴嘴損壞時，切口會一邊良好、一邊粗糙。|tripod;eyepiece
 
 @barrel#2|n.|料管（射出機）|2
 The screw turns inside the [barrel] and moves the pellets forward.|螺桿在料管裡旋轉，把塑膠粒往前送。|cavity;platen
@@ -860,7 +878,7 @@ The [tie bars] stretch slightly when the full clamping force is applied.|施加�
 Wipe the [tie bars] and add a thin layer of grease, because the platen slides on them.|擦乾淨大柱並塗上薄薄一層油脂，因為模板會在上面滑動。|cavity;runner
 Machines without [tie bars] leave more space for wide molds and robots.|沒有大柱的機台，能留更多空間給寬模具和機械手臂。|power cord;nozzle
 
-@chiller|n.|冰水機|3|env
+@chiller|n.|冰水機|3|env,optic
 The [chiller] supplies 10-degree water to cool the mold.|冰水機供應 10 度的水來冷卻模具。|dryer;granulator
 On hot days the [chiller] cannot keep the water cold, and the cycle gets longer.|天氣熱時，冰水機沒辦法讓水維持低溫，週期就變長。|dryer;feeder
 The mold is too warm because the [chiller] stopped during the night.|模具太熱，因為冰水機在夜裡停了。|heater band;printer
@@ -870,6 +888,9 @@ Is the [chiller] running? The water going into the mold is 30 degrees.|冰水機
 The old [chiller] uses more electricity than all the lights in the building.|那台舊冰水機的耗電量，比整棟大樓的燈還多。|solar panel;chimney
 Check the [chiller] for refrigerant leaks, because the gas warms the climate.|請檢查冰水機是否漏冷媒，因為這種氣體會使氣候變暖。|solar panel;landfill
 Set the [chiller] one degree higher to save about 3 percent of its power.|把冰水機的溫度調高一度，大約可省 3% 的用電。|chimney;dust collector
+The laser needs a [chiller], because more than half of its electric power turns into heat.|雷射需要冰水機，因為一半以上的電力會變成熱。|telescope;furnace
+An alarm from the [chiller] stops the laser before the crystal gets too hot.|冰水機一發出警報，雷射就會在晶體過熱之前停止。|eyepiece;tripod
+Set the [chiller] to 25 degrees, because colder water makes drops form on the lens.|把冰水機設定在 25 度，因為水太冷會讓鏡片上結出水珠。|power meter;oven
 
 @granulator|n.|粉碎機；造粒機|3
 The runners fall into the [granulator] and are cut into small pieces.|流道料掉進粉碎機，被切成小碎片。|dryer;chiller
@@ -1131,13 +1152,16 @@ Deep [texture] needs more draft, or the surface will be scratched when the part 
 The [texture] on the mold is worn smooth, so the parts are now too shiny.|模具上的咬花磨平了，所以零件現在太亮。|coolant;color
 I like the soft [texture] of this bread.|我喜歡這個麵包鬆軟的口感。|price;volume
 
-@engrave|v.|雕刻；刻字|3
+@engrave|v.|雕刻；刻字|3|optic
 We [engrave] the part number into the mold with a small cutter.|我們用小刀具把料號刻在模具上。|pour;inject
 The logo is [engraved] in the steel, so it appears raised on the plastic part.|商標刻在鋼上，所以在塑膠零件上會是凸起的。|melt;dry
 A laser [engraves] the serial number on each metal plate.|雷射在每塊金屬銘板上刻出序號。|shrink;purge
 Letters are easy to [engrave] into steel, but raised letters need much more cutting.|在鋼上刻凹字很容易，做凸字則要多加工很多。|pump;swallow
 Her name is [engraved] on the back of the watch.|她的名字刻在手錶背面。|dissolve;drain
 Do not paint the cavity number; [engrave] it in the mold so that it never wears off.|不要用漆寫穴號，要刻在模具上，這樣永遠不會磨掉。|erase;pour
+The laser needs five passes to [engrave] the logo 0.3 mm deep.|雷射要來回走五次，才能把商標雕刻到 0.3 mm 深。|print;polish
+Use low power and high speed to [engrave] wood without burning it.|用低功率、高速度來雕刻木材，才不會燒焦。|weld;magnify
+It is hard to [engrave] letters into clear glass with a fiber laser, because most of the light goes straight through.|用光纖雷射很難在透明玻璃上刻字，因為大部分的光會直接穿過去。|weld;illuminate
 
 @mold release|n.|離型劑；脫模劑|3
 Spray a little [mold release] on the core so the part does not stick.|在模仁上噴一點離型劑，零件才不會黏住。|pigment;moisture
@@ -1212,7 +1236,7 @@ The inspector rejected the cover because its sink mark was deeper than the [limi
 We need a [limit sample] for gloss, because words cannot describe "slightly dull".|光澤度需要限度樣品，因為「稍微暗沉」用文字說不清楚。|chiller;packing list
 
 # ── 成型不良 ──
-@flash|n.|毛邊；溢料|2|pack
+@flash#1|n.|毛邊；溢料|2|pack
 Plastic escaped between the mold halves and left a thin [flash] on the edge.|塑膠從兩半模之間溢出，在邊緣留下薄薄的毛邊。|void;sink mark
 Increase the clamping force to stop [flash] along the parting line.|提高鎖模力，防止分模線出現毛邊。|discoloration;shrinkage
 The workers cut off the [flash] with a knife, which takes ten seconds per part.|作業員用刀子修掉毛邊，每個零件要花十秒。|void;haze
@@ -1531,13 +1555,16 @@ Close the cover and turn the [latch] to lock it.|關上蓋子，再轉動扣鎖�
 A spring pushes the [latch] into the hole, so the door cannot open by itself.|彈簧把門閂推進孔裡，所以門不會自己打開。|window;hinge
 Check that both [latches] on the lunch box are closed, or the soup will leak.|檢查便當盒兩邊的扣鎖都有扣好，不然湯會漏出來。|ladder;invoice
 
-@lens|n.|透鏡；鏡片|2
+@lens|n.|透鏡；鏡片|2|optic
 The camera [lens] is molded from clear acrylic.|這個相機鏡頭是用透明壓克力成型的。|gear;latch
 The LED needs a plastic [lens] to focus the light into a narrow beam.|LED 需要一個塑膠透鏡，把光聚成窄光束。|gasket;clip
 Do not touch the [lens], or your fingerprints will make the picture unclear.|不要碰鏡頭，不然指紋會讓畫面模糊。|floor;pallet
 A small void inside the [lens] bends the light the wrong way.|透鏡內部有小氣孔，會讓光線偏折到錯的方向。|tire;bucket
 My glasses need a new [lens], because the left one is scratched.|我的眼鏡要換鏡片，因為左邊那片刮傷了。|bottle;latch
 Clean the [lens] of the sensor every week so that it can see the parts.|每週清潔感測器的鏡片，讓它能看得到零件。|cable;screw
+A dirty [lens] absorbs part of the laser beam, gets hot, and may crack.|髒掉的透鏡會吸收部分雷射光束而發熱，可能會裂開。|spectrum;shadow
+Two [lenses] made of different glass are glued together to correct the colors.|把兩片不同玻璃做的透鏡膠合在一起，用來修正色差。|nozzle;pixel
+Change the 100 mm [lens] for a 200 mm one if you need more space above the part.|如果零件上方需要更多空間，就把 100 mm 的透鏡換成 200 mm 的。|wavelength;shutter
 
 @bumper|n.|保險桿|2|car
 The car's front [bumper] is one large plastic part that absorbs small impacts.|這輛車的前保險桿是一個大塑膠件，可以吸收輕微撞擊。|gearbox;steering wheel

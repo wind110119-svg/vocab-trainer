@@ -887,29 +887,38 @@ The spring in this old watch is a flat [spiral], wound around the center.|這隻
 The tool enters the metal in a [spiral], moving down as it goes around.|刀具以螺旋方式切入金屬，一邊繞圈一邊往下。|diagonal;rectangle
 A [spiral] starts at a center point and gets wider with every turn.|螺旋從中心點開始，每繞一圈就變大一些。|circle;triangle
 
-@convex|adj.|凸的|3
+@convex|adj.|凸的|3|optic
 A [convex] surface curves outward, like the outside of a ball.|凸面是向外彎的，就像球的外側。|concave;flat
 The back of a spoon is [convex], and the front is concave.|湯匙的背面是凸的，正面是凹的。|concave;flat
 A [convex] mirror at the corner lets drivers see a wider area.|轉角的凸面鏡讓駕駛看到更大的範圍。|concave;flat
 The bottom of the plate is slightly [convex], so it rocks on its high center.|板子的底部有點凸，所以會以中間的高點為支點搖晃。|concave;parallel
 A [convex] lens is thicker in the middle than at the edge.|凸透鏡中間比邊緣厚。|concave;hollow
 The tank wall bulged outward and became [convex].|槽壁向外鼓起，變成凸的。|concave;vertical
+Light from a distant lamp meets at one point after it passes through a [convex] lens.|遠處燈光通過凸透鏡後，會聚在一點。|concave;opaque
+A magnifying glass is a [convex] lens, thick in the middle.|放大鏡是一片中間厚的凸透鏡。|concave;polarized
+Older people often need glasses with [convex] lenses to read small print.|年長者常需要凸透鏡眼鏡來看小字。|concave;opaque
 
-@concave|adj.|凹的|3
+@concave|adj.|凹的|3|optic
 A [concave] surface curves inward, like the inside of a bowl.|凹面是向內彎的，就像碗的內側。|convex;flat
 Water collects in the middle, because the top is slightly [concave].|水會積在中間，因為頂面有點凹。|convex;flat
 The inside of a spoon is [concave], so it can hold soup.|湯匙的內側是凹的，所以可以盛湯。|convex;vertical
 A [concave] lens is thinner in the middle than at the edge.|凹透鏡中間比邊緣薄。|convex;solid
 If the seal face is [concave], only its outer edge touches the other part.|如果密封面是凹的，就只有外緣會碰到另一個零件。|convex;flat
 The steel ball sits in a [concave] seat that matches its shape.|鋼球放在和它形狀相符的凹座裡。|convex;flat
+A [concave] mirror collects parallel light at one point in front of it.|凹面鏡把平行光聚到鏡前的一點。|convex;opaque
+People who cannot see far wear glasses with [concave] lenses.|看不清楚遠處的人，戴的是凹透鏡眼鏡。|convex;opaque
+A [concave] lens spreads light out, so it can never focus sunlight and burn paper.|凹透鏡會把光散開，所以不可能把陽光聚焦來燒紙。|convex;polarized
 
-@curvature|n.|曲率；彎曲程度|3
+@curvature|n.|曲率；彎曲程度|3|optic
 A straight line has zero [curvature], because it never bends.|直線的曲率是零，因為它完全不彎。|length;area
 The smaller the radius, the greater the [curvature].|半徑越小，曲率就越大。|diameter;circumference
 The robot slows down where the path has a high [curvature], such as a tight turn.|機器人在路徑曲率大的地方會減速，例如急轉彎。|density;weight
 The [curvature] of the Earth is hard to see from the ground, so it looks flat.|從地面很難看出地球的曲率，所以地面看起來是平的。|weight;gravity
 A flat glass panel has zero [curvature].|平面玻璃的曲率是零。|thickness;weight
 Check the [curvature] of the lens surface; it must match the drawing.|檢查鏡片表面的曲率，它必須和圖面一致。|slope;volume
+A lens with a stronger [curvature] has a shorter focal length.|曲率較大的透鏡，焦距較短。|transparency;brightness
+A window is flat on both sides, so it has no [curvature] and does not focus light.|窗片兩面都是平的，沒有曲率，所以不會聚光。|thickness;weight
+Heat from the laser changed the [curvature] of the mirror, and the focus moved by 1 mm.|雷射的熱改變了反射鏡的曲率，使焦點移動了 1 mm。|color;frequency
 
 # ── 長度、面積與位置 ──
 @circumference|n.|圓周長|3
@@ -1089,13 +1098,16 @@ To [bisect] a line, find its midpoint.|要平分一條線段，就找出它的�
 A straight line through the center [bisects] the circle.|通過圓心的直線會把圓平分。|avoid;surround
 Use a compass to [bisect] the angle into two equal parts.|用圓規把這個角平分成兩等份。|double;multiply
 
-@overlap|v./n.|重疊|2
+@overlap|v./n.|重疊|2|optic
 The two sheets [overlap] by 10 mm, so we can weld them together.|兩張板材重疊 10 mm，這樣才能焊在一起。|separate;shrink
 If two circles [overlap], their centers are closer than the sum of their radii.|如果兩個圓重疊，圓心距離就小於半徑的和。|rotate;separate
 There is an [overlap] of 30 minutes when both shifts are at work.|兩班有 30 分鐘的重疊時間，那時兩班人都在。|gap;difference
 The size ranges [overlap], so some shafts are bigger than some holes.|兩個尺寸範圍重疊，所以有些軸比某些孔還大。|separate;disappear
 Each photo should [overlap] the next one by 20 percent, so the software can join them.|每張照片要和下一張重疊 20%，這樣軟體才能拼接。|avoid;replace
 The ranges 10–20 and 15–25 [overlap] between 15 and 20.|10–20 和 15–25 這兩個範圍在 15 到 20 之間重疊。|multiply;separate
+The laser spots must [overlap] by 70 percent to make a smooth, closed seam.|雷射光點必須重疊 70%，才能形成平順密合的焊道。|flicker;evaporate
+Where the two beams [overlap], you can see bright and dark fringes.|兩道光束重疊的地方，會看到亮暗條紋。|disappear;degrade
+Move the camera in steps of 40 mm so that the 50 mm pictures [overlap] by 10 mm.|相機每次移動 40 mm，讓 50 mm 寬的影像彼此重疊 10 mm。|shrink;tilt
 
 @diagram|n.|圖；示意圖|1
 The circuit [diagram] shows how the wires are connected.|電路圖顯示電線怎麼連接。|equation;decimal
@@ -1208,7 +1220,7 @@ The baby's weight is at the 40th [percentile] for her age.|這個寶寶的體重
 The 99th [percentile] of the response time is 2 seconds, so only 1% of users wait longer.|回應時間的第 99 百分位是 2 秒，所以只有 1% 的使用者等更久。|multiple;average
 Below the 25th [percentile], you find the lowest quarter of the data.|第 25 百分位以下，就是數據中最低的四分之一。|percentage;fraction
 
-@scatter|v./n.|散布；分散|2
+@scatter#1|v./n.|散布；分散|2
 The points are [scattered] all over the chart, so there is no clear trend.|點散布在整張圖上，所以看不出明顯的趨勢。|connect;align
 A [scatter] plot shows how two variables are related, with one dot for each pair.|散布圖用一個點代表一組數據，顯示兩個變數的關係。|decimal;slope
 The test results [scatter] widely, from 200 to 800 hours.|測試結果很分散，從 200 到 800 小時都有。|agree;overlap
@@ -1459,13 +1471,16 @@ In a crash, the air bag reduces the [deceleration] of the driver's head.|發生�
 During [deceleration], the motor works as a brake and sends energy back.|減速時，馬達會當煞車用，並把能量送回去。|acceleration;evaporation
 A longer stopping distance means a lower [deceleration].|停車距離越長，減速度就越小。|mass;density
 
-@displacement#2|n.|位移|3
+@displacement#2|n.|位移|3|optic
 He walked 3 m east and then 3 m back, so his [displacement] is zero.|他往東走 3 公尺再走回來 3 公尺，所以位移是零。|distance;weight
 [Displacement] is a vector: 5 m to the left is not the same as 5 m to the right.|位移是向量：往左 5 公尺和往右 5 公尺不一樣。|mass;temperature
 The laser sensor measures the [displacement] of the table from its start position.|雷射感測器量測工作台離起始位置的位移。|density;temperature
 The spring force is proportional to the [displacement] from the rest position.|彈簧力和離開靜止位置的位移成正比。|temperature;viscosity
 The simulation shows a maximum [displacement] of 0.3 mm at the end of the arm.|模擬顯示手臂末端的最大位移是 0.3 mm。|density;frequency
 She ran one full lap and came back to the start, so her [displacement] is 0 m.|她跑完一整圈回到起點，所以位移是 0 公尺。|distance;speed
+The laser sensor reads a [displacement] of 5 microns when you press on the plate.|按壓板子時，雷射感測器讀到 5 微米的位移。|brightness;wavelength
+One fringe on the interferometer equals a mirror [displacement] of half a wavelength.|干涉儀上移動一條條紋，等於反射鏡位移半個波長。|temperature;intensity
+A beam shines on the mirror, and its spot moves when there is a small [displacement] of the stage.|光束照在鏡子上，載台有微小位移時，光點就會移動。|color;transmittance
 
 @momentum#2|n.|動量|3
 [Momentum] is mass times velocity.|動量是質量乘以速度。|force;density
@@ -1851,13 +1866,16 @@ There is no [convection] in a vacuum, because there is no air to move.|真空中
 The cabinet is cooled by natural [convection]: hot air leaves through the top holes.|這個機櫃靠自然對流散熱：熱空氣從上面的孔排出。|conduction;evaporation
 A [convection] oven uses a fan to move hot air around the food.|旋風烤箱用風扇讓熱空氣在食物周圍流動。|radiation;conduction
 
-@radiation|n.|輻射|2
+@radiation|n.|輻射|2|optic
 The sun's heat reaches us through empty space by [radiation].|太陽的熱是以輻射穿過空無一物的太空傳到地球。|conduction;convection
 Heat [radiation] can travel through a vacuum.|熱輻射可以穿過真空。|conduction;convection
 X-rays are a kind of [radiation], so stay behind the screen.|X 光是一種輻射，所以請待在屏蔽後面。|convection;friction
 A shiny metal cover reflects heat [radiation] back to the hot side.|光亮的金屬罩會把熱輻射反射回熱的那一側。|conduction;convection
 Too much UV [radiation] from the sun can burn your skin.|太陽的紫外線輻射太多會曬傷皮膚。|convection;gravity
 The infrared thermometer reads the [radiation] from the hot part without touching it.|紅外線溫度計不用接觸，就能讀取高溫零件發出的輻射。|friction;conduction
+Infrared [radiation] is light that we feel as heat but cannot see.|紅外線輻射是我們能感受到熱，卻看不見的光。|noise;pollution
+The label on the laser says: Avoid exposure to laser [radiation].|雷射上的標籤寫著：避免暴露於雷射輻射。|vibration;pollution
+A hot plate gives off heat [radiation], and the thermal camera makes it visible.|熱板會放出熱輻射，熱像儀則讓我們看得到它。|insulation;resistance
 
 @thermal|adj.|熱的；保暖的|2
 Aluminum has a high [thermal] conductivity, so it carries heat away quickly.|鋁的熱傳導率高，所以能很快把熱帶走。|magnetic;chemical
@@ -1908,13 +1926,16 @@ Oil has about half the [specific heat] of water, so it warms up more quickly.|�
 [Specific heat] is the energy needed to warm one kilogram of a material by one degree.|比熱是讓一公斤的材料升高一度所需要的能量。|latent heat;melting point
 
 # ── 振動、波與電磁 ──
-@amplitude|n.|振幅|3
+@amplitude|n.|振幅|3|optic
 The [amplitude] is the largest distance the pendulum moves from its center position.|振幅是擺離開中心位置的最大距離。|frequency;period
 When you turn up the volume, the [amplitude] of the sound wave gets larger.|把音量轉大時，聲波的振幅就變大。|frequency;wavelength
 The machine vibrates with an [amplitude] of 0.02 mm.|這台機器振動的振幅是 0.02 mm。|frequency;period
 The waves have the same frequency, but the red one has twice the [amplitude], so it is taller.|兩個波的頻率相同，但紅色的振幅是兩倍，所以比較高。|period;wavelength
 Damping makes the [amplitude] smaller and smaller until the motion stops.|阻尼讓振幅越來越小，直到停止運動。|mass;gravity
 The vibration limit is given as an [amplitude] of 5 microns, not as a speed.|振動的上限是用振幅 5 微米表示，不是用速度。|frequency;weight
+The brightness of a light wave depends on its [amplitude]: the taller the wave, the brighter the light.|光波的亮度取決於振幅：波越高，光就越亮。|axis;aperture
+When two waves with the same [amplitude] meet peak to valley, the result is darkness.|兩道振幅相同的波，波峰碰到波谷時，結果就是黑暗。|pixel;focus
+If the [amplitude] of the light wave doubles, its intensity becomes four times as high.|光波的振幅變成兩倍時，強度會變成四倍。|aperture;color
 
 @period#1|n.|週期（一次循環的時間）|3
 The [period] is the time for one full cycle.|週期是完成一次完整循環的時間。|frequency;amplitude
@@ -1940,7 +1961,7 @@ The weight on the spring [oscillated] up and down for a minute before it stopped
 The reading kept [oscillating] between 48 and 52, so we took the average.|讀值一直在 48 和 52 之間振盪，所以我們取平均值。|multiply;overlap
 The bridge began to [oscillate] in the strong wind, moving up and down like a wave.|橋在強風中開始振盪，像波浪一樣上下起伏。|contract;evaporate
 
-@wave#1|n.|波；波浪|1|sport
+@wave#1|n.|波；波浪|1|sport,optic
 Sound is a [wave] that travels through the air.|聲音是在空氣中傳播的波。|liquid;lever
 The distance between two peaks of the [wave] is its wavelength.|波的兩個波峰之間的距離就是波長。|circle;slope
 Drop a stone in the water, and small [waves] spread out in circles.|把石頭丟進水裡，小波浪會一圈一圈散開。|magnet;angle
@@ -1950,6 +1971,9 @@ The ship rocked as the big [waves] hit its side.|大浪打在船的側面，船�
 Surfers got up early to catch the big [waves].|衝浪客一早起床，想追到大浪。|cloud;season
 A large [wave] hit the kayak and turned it over.|一道大浪打翻了獨木舟。|cloud;bridge
 The [waves] were too high for swimming, so we stayed on the sand.|浪太高不能游泳，所以我們待在沙灘上。|season;cloud
+Light is a [wave], but it also behaves like a stream of particles.|光是一種波，但它也表現得像一連串粒子。|mirror;lens
+In polarized light, all the [waves] vibrate in one direction.|在偏振光中，所有光波都朝同一個方向振動。|filter;lens
+When two light [waves] meet, they can make each other stronger or weaker.|兩道光波相遇時，可能互相增強或減弱。|prism;mirror
 
 @charge#3|n.|電荷|3
 An electron has a negative [charge], and a proton has a positive one.|電子帶負電荷，質子帶正電荷。|mass;volume

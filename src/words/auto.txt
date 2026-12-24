@@ -245,13 +245,16 @@ The ceramic part of the [feedthrough] cracked, so air leaked in around the pins.
 A rotary [feedthrough] lets a motor outside the chamber turn a shaft inside.|旋轉導引件讓腔體外的馬達能轉動裡面的軸。|vacuum gauge;viewport
 Choose a [feedthrough] with enough pins for all the sensor signals.|選擇針腳數量足夠接所有感測器訊號的導引件。|bellows;gate valve
 
-@viewport|n.|觀察窗（腔體上的玻璃窗）|2
+@viewport|n.|觀察窗（腔體上的玻璃窗）|2|optic
 Look through the [viewport] to check that the plasma is on.|從觀察窗看進去，確認電漿有點著。|flange;bellows
 The glass [viewport] lets us see the wafer without opening the chamber.|玻璃觀察窗讓我們不必打開腔體就能看到晶圓。|gate valve;vacuum pump
 A film slowly covered the [viewport], and now we cannot see anything inside.|觀察窗慢慢被一層膜蓋住，現在裡面什麼都看不到了。|suction cup;exhaust
 We put a camera in front of the [viewport] to watch the robot move.|我們在觀察窗前面放了一台攝影機，來看機器人移動。|turbo pump;foreline
 The [viewport] is made of thick quartz, so it is strong enough for the outside air pressure.|觀察窗用厚石英製成，強度足以承受外面的空氣壓力。|bellows;wire harness
 Cover the [viewport] when nobody is looking, because strong UV light comes out of it.|沒有人在看的時候要蓋住觀察窗，因為會有強烈的紫外線射出來。|vacuum gauge;leak rate
+The laser beam enters the vacuum chamber through a glass [viewport].|雷射光束透過玻璃觀察窗進入真空腔體。|reflector;exhaust pipe
+Choose a [viewport] made of the right glass, or the infrared camera will see nothing inside the chamber.|觀察窗要選對玻璃材質，否則紅外線攝影機看不到腔體內的任何東西。|tripod;gauge block
+A dark filter in front of the [viewport] protects your eyes from the light inside.|觀察窗前的深色濾光片，能保護你的眼睛不受內部強光傷害。|earplug;exhaust pipe
 
 @foreline|n.|前級管路（高真空泵浦和粗抽泵浦之間的管路）|3|semi
 The [foreline] is the pipe that joins the turbo pump to the dry pump behind it.|前級管路是連接渦輪分子泵浦和後方乾式泵浦的管子。|viewport;load port
@@ -541,13 +544,16 @@ Most heaters and servo drives use [PID control] to follow the setpoint.|大多�
 In [PID control], the integral part removes the small error that remains at the end.|在 PID 控制中，積分項會消除最後殘留的小誤差。|version control;inventory
 We changed from manual valve adjustment to [PID control], and the pressure became stable.|我們從手動調閥改成 PID 控制後，壓力變穩定了。|export control;version control
 
-@gain#2|n.|增益（控制器或放大器的放大倍率）|3|elec
+@gain#2|n.|增益（控制器或放大器的放大倍率）|3|elec,optic
 If the [gain] is too high, the motor shakes and makes a high-pitched noise.|如果增益太高，馬達會抖動並發出尖銳的聲音。|footprint;viscosity
 Raise the [gain] step by step until the axis responds quickly without shaking.|一步步調高增益，直到軸反應迅速又不抖動。|humidity;friction
 With a low [gain], the axis is slow and stops short of the target.|增益低時，軸的反應慢，還沒到目標就停下來。|humidity;footprint
 The amplifier has a [gain] of 100, so 1 millivolt becomes 100 millivolts.|這個放大器的增益是 100，所以 1 毫伏會變成 100 毫伏。|resistance;polarity
 After we made the load heavier, the old [gain] settings no longer worked well.|負載加重之後，原來的增益設定就不太好用了。|humidity;shipping
 Increase the camera [gain] in a dark room, but the picture will show more noise.|在暗房裡可以調高相機增益，但畫面雜訊會變多。|weight;tilt
+Set the camera [gain] to zero first, and add more light instead, to keep the noise low.|先把相機增益設為零，改用更強的光，才能保持低雜訊。|focal length;wavelength
+The photodiode signal is weak, so we raised the [gain] of the amplifier.|光電二極體的訊號很弱，所以我們調高放大器的增益。|wavelength;frame rate
+Doubling the [gain] makes the image brighter, but it makes the noise stronger as well.|增益加倍會讓影像變亮，但雜訊也會跟著變強。|focal length;resolution
 
 @tune|v.|調校（參數）；調音|2|elec
 [Tune] the servo after you change the load, or the axis may shake.|更換負載後要重新調校伺服，否則軸可能會抖動。|deliver;unpack
@@ -670,13 +676,16 @@ With a [linear encoder], the controller can correct the errors of the ball screw
 Mount the reading head 0.8 mm from the tape of the [linear encoder].|把讀頭裝在距離線性編碼器尺帶 0.8 mm 的位置。|linear guide;soft limit
 This [linear encoder] can see a movement as small as 1 nanometer.|這支線性編碼器能看到小到 1 奈米的移動。|linear motor;shock absorber
 
-@laser interferometer|n.|雷射干涉儀（用光波精密量測位移）|3|qc
+@laser interferometer|n.|雷射干涉儀（用光波精密量測位移）|3|qc,optic
 A [laser interferometer] uses light waves to measure distance to within a few nanometers.|雷射干涉儀利用光波量測距離，誤差只有幾奈米。|laser marking;caliper
 We check the accuracy of each axis with a [laser interferometer] before shipping.|出貨前，我們用雷射干涉儀檢查每個軸的精度。|laser cutting;torque wrench
 Air movement disturbs the [laser interferometer], so close the door during the measurement.|空氣流動會干擾雷射干涉儀，所以量測時要關門。|height gauge;plug gauge
 The [laser interferometer] sends a beam to a mirror on the stage and reads the light that returns.|雷射干涉儀把光束射向載台上的鏡子，再讀取反射回來的光。|dial indicator;pressure gauge
 A dial indicator is not accurate enough for this stage, so we rented a [laser interferometer].|量錶對這個載台來說不夠準，所以我們租了一台雷射干涉儀。|torque wrench;caliper
 The lithography scanner uses a [laser interferometer] to know where the wafer is at every moment.|微影曝光機用雷射干涉儀，隨時得知晶圓的位置。|thread gauge;leak detector
+Before measuring, let the [laser interferometer] warm up until its wavelength is stable.|量測之前，先讓雷射干涉儀暖機，直到波長穩定。|tape measure;magnifying glass
+The [laser interferometer] counts light waves as the mirror moves along the rail.|反射鏡沿著軌道移動時，雷射干涉儀會計算光波的數目。|flashlight;height gauge
+Enter the air temperature and pressure, because they change the wavelength used by the [laser interferometer].|要輸入氣溫和氣壓，因為它們會改變雷射干涉儀所用的波長。|dial indicator;feeler gauge
 
 @air bearing|n.|空氣軸承（用氣膜支撐、不接觸的軸承）|2|mech
 An [air bearing] floats on a thin film of air, so nothing touches and nothing wears.|空氣軸承浮在薄薄的氣膜上，沒有接觸也就沒有磨耗。|ball bearing;bushing
@@ -702,13 +711,16 @@ The piezo pushes on a [flexure], which guides the mirror without any bearings.|�
 The lid of a shampoo bottle turns on a thin plastic strip, a simple kind of [flexure].|洗髮精瓶蓋靠一條薄塑膠片轉動，那就是一種簡單的撓性鉸鏈。|ball bearing;gear
 We cut the [flexure] from one block of steel by wire EDM, so there are no joints.|我們用線切割從一整塊鋼切出撓性鉸鏈，所以沒有接縫。|lubricant;ball bearing
 
-@vibration isolation|n.|隔振（防止振動傳過去）|2|mech
+@vibration isolation|n.|隔振（防止振動傳過去）|2|mech,optic
 The microscope needs good [vibration isolation], or people walking nearby will blur the image.|顯微鏡需要良好的隔振，不然附近有人走動就會讓影像模糊。|heat treatment;mass production
 Air springs under the table provide [vibration isolation] from the floor.|工作台下方的空氣彈簧能隔絕來自地板的振動。|image recognition;cost reduction
 Without [vibration isolation], a passing truck can ruin the measurement.|如果沒有隔振，經過的卡車就可能毀掉量測結果。|heat treatment;mass production
 Rubber feet are a cheap kind of [vibration isolation] for a small pump.|橡膠腳墊是小型泵浦便宜的隔振方式。|quality control;surface treatment
 The lab is on the ground floor to make [vibration isolation] easier.|實驗室設在一樓，讓隔振比較容易。|market share;mass production
 Do not let any cable touch both the floor and the table, or the [vibration isolation] is lost.|不要讓電纜同時碰到地板和工作台，否則就失去隔振效果。|power consumption;delivery
+An interferometer without [vibration isolation] shows moving fringes all the time.|沒有隔振的干涉儀，條紋會一直晃動。|white balance;color temperature
+The optical table stands on air legs, which provide the [vibration isolation].|光學桌架在氣壓腳座上，由它們提供隔振效果。|illumination;autofocus
+We turned off the pumps, because the [vibration isolation] of the table was not good enough for the photo.|我們關掉泵浦，因為桌子的隔振效果不足以拍出清晰的照片。|image processing;white balance
 
 @thermal drift|n.|熱漂移（溫度變化造成的位置或讀值偏移）|3|mech,qc
 The machine warms up in the morning, and [thermal drift] moves the zero point by 5 microns.|早上機器逐漸變熱，熱漂移讓零點偏移了 5 微米。|surface finish;static electricity
@@ -925,13 +937,16 @@ For [machine tending], the robot must open the door, change the part, and press 
 Before we automated [machine tending], an operator had to change the part every two minutes.|機台上下料自動化之前，操作員每兩分鐘就要換一次工件。|data entry;surface finish
 
 # ── 機器視覺 ──
-@machine vision|n.|機器視覺|1|qc
+@machine vision|n.|機器視覺|1|qc,optic
 [Machine vision] uses cameras and software to check parts automatically.|機器視覺用相機和軟體自動檢查零件。|heat treatment;wire bonding
 With [machine vision], the robot can find parts that lie in any position.|有了機器視覺，不管零件怎麼擺，機器人都找得到。|preventive maintenance;powder coating
 We added [machine vision] to the line to find scratches that people often miss.|我們在產線上加裝機器視覺，找出人常常漏看的刮痕。|vibration isolation;inventory
 Good lighting is half of the work in [machine vision].|在機器視覺中，把打光做好就成功了一半。|cold working;customer service
 The [machine vision] system reads the code on every box and rejects the wrong ones.|機器視覺系統讀取每個箱子上的條碼，並剔除錯誤的箱子。|compressed air;motion control
 [Machine vision] checks 600 bottles per minute, much faster than a human inspector.|機器視覺每分鐘檢查 600 個瓶子，比人工檢驗員快得多。|market research;customer service
+In [machine vision], the right light and lens save a lot of programming work.|在機器視覺中，選對光源和鏡頭可以省下很多程式工作。|laser welding;heat treatment
+The [machine vision] camera checks whether the laser mark is complete.|機器視覺相機會檢查雷射刻印是否完整。|video call;night photography
+Changing daylight is a problem for [machine vision], so we put a dark cover over the station.|日光變化對機器視覺是個問題，所以我們在工作站上加了遮光罩。|spray painting;speech recognition
 
 @lighting|n.|照明；打光|1|safety,site
 Change the [lighting] from the top to the side, and the scratches will show up.|把打光從上方改到側面，刮痕就會顯現出來。|coolant;packaging
@@ -944,87 +959,117 @@ The [lighting] in the warehouse is too weak to read the labels.|倉庫的照明�
 Good [lighting] on the site is necessary for work at night.|夜間施工時，工地一定要有良好的照明。|suction;cooling
 We changed all the factory [lighting] to LED and cut the power bill by half.|我們把工廠照明全換成 LED，電費省了一半。|vacuum;friction
 
-@backlight|n.|背光（從物體後方打光）|2
+@backlight|n.|背光（從物體後方打光）|2|optic
 A [backlight] behind the part makes its outline look sharp and black.|零件後方的背光讓輪廓看起來又黑又清晰。|trigger;heat sink
 To measure the hole size, put the part between the camera and a [backlight].|要量測孔徑時，把零件放在相機和背光之間。|gearbox;ring light
 A [backlight] shows only the shape, so you cannot see scratches on the surface.|背光只能顯示外形，所以看不到表面的刮痕。|ring light;microscope
 The [backlight] of my phone screen is too bright at night.|我手機螢幕的背光晚上太亮了。|speaker;charger
 The glass sits on a [backlight], so every bubble inside it is easy to see.|玻璃放在背光板上，所以裡面的每個氣泡都很容易看到。|heater;sponge
 The [backlight] is getting old and dim, so the edges in the image are no longer clear.|背光老化變暗了，所以影像中的邊緣不再清楚。|trigger;gearbox
+With a [backlight], the hole looks white and the metal around it looks black.|使用背光時，孔看起來是白的，周圍的金屬則是黑的。|ring light;prism
+The [backlight] must be larger than the part, or its outer edge will not be clear.|背光必須比零件大，否則外緣會不清楚。|eyepiece;lens cap
+Put the liquid bottle in front of a [backlight] to see how full it is.|把裝液體的瓶子放在背光前面，就能看出裝了多少。|prism;nozzle
 
-@ring light|n.|環形光源|2
+@ring light|n.|環形光源|2|optic
 A [ring light] fits around the lens and lights the part evenly from all sides.|環形光源套在鏡頭外圍，從四面八方均勻照亮零件。|backlight;heat sink
 The [ring light] makes a bright circle on shiny metal, so we use a dome light instead.|環形光源會在光亮的金屬上照出一個亮圈，所以我們改用圓頂光。|laser marking;trigger
 The camera looks down through the hole in the middle of the [ring light].|相機從環形光源中間的孔往下看。|laser;light curtain
 Set the [ring light] 100 mm above the part to make the letters easy to read.|把環形光源設在零件上方 100 mm，讓文字容易辨識。|heater;barcode
 She uses a [ring light] when she films makeup videos at home.|她在家拍化妝影片時會用環形補光燈。|heat sink;flash memory
 Some LEDs in the [ring light] are dead, so one side of the image is darker.|環形光源有幾顆 LED 壞了，所以影像有一側比較暗。|lens;trigger
+The [ring light] has four parts that can be switched on one by one: top, bottom, left, and right.|這個環形光源分成上、下、左、右四個部分，可以分別點亮。|laser pointer;eyepiece
+A low [ring light] with a flat angle makes the engraved letters shine at the edges.|低角度的環形光源，會讓刻字的邊緣發亮。|backlight;eyepiece
+Screw the [ring light] onto the front of the lens, so that the light moves together with the camera.|把環形光源鎖在鏡頭前端，讓光源跟著相機一起移動。|backlight;laser level
 
-@glare|n.|反光；眩光|2|safety
+@glare|n.|反光；眩光|2|safety,optic
 [Glare] from the shiny surface hides the scratch in the image.|光亮表面的反光把影像中的刮痕遮住了。|vibration;smell
 Tilt the light a little to remove the [glare] on the metal.|把光源稍微傾斜，消除金屬上的反光。|rust;grease
 A polarizing filter in front of the lens cuts the [glare].|鏡頭前的偏光片能減少反光。|noise;vibration
 I could not read the screen because of the [glare] from the window.|因為窗戶的反光，我看不清楚螢幕。|draft;smell
 The [glare] of the headlights made it hard to see the road.|對向車燈的眩光讓人很難看清楚路。|sound;speed
 Matte paint causes less [glare] than glossy paint.|消光漆造成的反光比亮光漆少。|noise;heat
+[Glare] on the plastic bag makes it impossible to read the label inside.|塑膠袋上的反光，讓人無法讀取裡面的標籤。|contrast;magnification
+We turned the polarizer until the [glare] on the wet surface was gone.|我們轉動偏光片，直到潮濕表面上的反光消失。|focal length;resolution
+Use a dome light for the shiny can, because a single lamp gives too much [glare].|拍亮面的罐子要用圓頂光源，因為單一盞燈會造成太多反光。|resolution;magnification
 
-@contrast|n.|對比；對比度|2|it
+@contrast|n.|對比；對比度|2|it,optic
 Black letters on a white label have high [contrast], so the camera reads them easily.|白標籤上的黑字對比度高，所以相機很容易讀取。|friction;latency
 The gray part on the gray belt has almost no [contrast], so the camera cannot find it.|灰色零件放在灰色皮帶上幾乎沒有對比，所以相機找不到它。|gravity;friction
 Blue light gives better [contrast] on copper than red light does.|藍光照在銅上的對比比紅光好。|payload;friction
 Turn up the [contrast] of the screen if the text looks pale.|如果文字看起來很淡，就把螢幕的對比調高。|volume;payload
 There is a sharp [contrast] between the old noisy workshop and the quiet new one.|又舊又吵的廠房和安靜的新廠房形成強烈對比。|connection;distance
 The image is too bright, so the [contrast] between the crack and the metal is lost.|影像太亮，所以裂縫和金屬之間失去了對比。|contact;friction
+Red light makes the red print disappear, so the black letters show with better [contrast].|紅光會讓紅色印刷消失，黑色字的對比就更明顯。|wavelength;distortion
+Stray light inside the lens lowers the [contrast], and black areas look gray.|鏡頭內的雜散光會降低對比，黑色區域看起來變灰。|focal length;frame rate
+A low side light gives more [contrast] between the scratch and the flat surface.|低角度側光能讓刮痕和平面之間的對比更明顯。|frame rate;wavelength
 
-@field of view|n.|視野；視場（相機看得到的範圍）|2
+@field of view|n.|視野；視場（相機看得到的範圍）|2|optic
 The part is larger than the [field of view], so the camera must take two pictures.|零件比視野還大，所以相機必須拍兩張。|exposure time;frame rate
 Move the camera higher to get a wider [field of view].|把相機移高，就能得到更寬的視野。|frame rate;gate valve
 With a 20 mm [field of view] and 2,000 pixels, each pixel covers 0.01 mm.|視野為 20 mm、共 2,000 個像素時，每個像素對應 0.01 mm。|frame rate;exposure time
 The robot's arm blocked half of the camera's [field of view].|機器人的手臂擋住了相機一半的視野。|exposure time;error message
 A microscope has a very small [field of view], so it is easy to get lost on the wafer.|顯微鏡的視野很小，所以很容易在晶圓上找不到位置。|frame rate;light source
 The forklift's mast limits the driver's [field of view].|堆高機的門架限制了駕駛的視野。|payload;power consumption
+The [field of view] is 50 mm wide, so two parts fit in one picture.|視野寬 50 mm，所以一張照片可以容納兩個零件。|wavelength;shutter speed
+If you use a lens with a higher magnification, the [field of view] gets smaller.|使用放大倍率較高的鏡頭，視野就會變小。|image sensor;wavelength
+Lens A sees an area 100 mm wide, while the [field of view] of lens B is only 20 mm.|A 鏡頭看得到 100 mm 寬的範圍，B 鏡頭的視野則只有 20 mm。|exposure time;brightness
 
-@depth of field|n.|景深（能保持清楚的前後距離）|3
+@depth of field|n.|景深（能保持清楚的前後距離）|3|optic
 The top of the part is sharp but the bottom is blurry, because the [depth of field] is too small.|零件頂部清楚、底部模糊，因為景深太小。|frame rate;field of view
 Make the lens opening smaller to increase the [depth of field].|把鏡頭光圈縮小，可以增加景深。|file size;payload
 A strong microscope lens has a [depth of field] of only one micron.|高倍顯微鏡鏡頭的景深只有一微米。|frame rate;file size
 Tall parts need a large [depth of field] so that every height is in focus.|高的零件需要較大的景深，讓每個高度都對到焦。|gain;file size
 The photographer used a small [depth of field] to blur the background behind the face.|攝影師用淺景深讓臉後面的背景模糊。|flash memory;frame rate
 The parts may be up to 3 mm higher or lower, which is still within the [depth of field].|零件的高度可以相差 3 mm，仍在景深範圍內。|frame rate;exposure time
+A wide aperture lets in more light but gives a small [depth of field].|大光圈能讓更多光進來，但景深較小。|wavelength;frame rate
+We closed the aperture to f/11, and now the [depth of field] covers the whole height of the gear.|我們把光圈縮到 f/11，現在景深涵蓋了整個齒輪的高度。|white balance;exposure time
+The nearer the camera is to the part, the smaller the [depth of field] becomes.|相機離零件越近，景深就越小。|frame rate;wavelength
 
-@exposure time|n.|曝光時間|2|semi
+@exposure time|n.|曝光時間|2|semi,optic
 A longer [exposure time] makes the image brighter, but moving parts look blurry.|曝光時間越長影像越亮，但移動中的零件會看起來模糊。|field of view;cycle time
 The conveyor moves fast, so we set the [exposure time] to 50 microseconds.|輸送帶移動很快，所以我們把曝光時間設為 50 微秒。|depth of field;frame rate
 With a stronger light, we can use a shorter [exposure time].|光源夠強的話，就能用較短的曝光時間。|lead time;shelf life
 The picture is too dark. Please increase the [exposure time] a little.|照片太暗了，請把曝光時間增加一點。|response time;file size
 In lithography, the [exposure time] and the light power together decide the dose.|在微影中，曝光時間和光的功率共同決定劑量。|lead time;queue time
 To photograph stars, you need an [exposure time] of several seconds.|要拍星星，需要好幾秒的曝光時間。|frame rate;depth of field
+Cut the [exposure time] in half, and only half of the light reaches the sensor.|把曝光時間減半，到達感測器的光就只剩一半。|wavelength;frame rate
+A strobe is bright enough for an [exposure time] of 10 microseconds.|頻閃燈夠亮，曝光時間可以短到 10 微秒。|focal length;frame rate
+The welding arc is so bright that we use the shortest [exposure time] and a dark filter.|焊接電弧太亮，所以我們用最短的曝光時間再加深色濾光片。|focal length;wavelength
 
-@frame rate|n.|影格率；每秒張數|2|it
+@frame rate|n.|影格率；每秒張數|2|it,optic
 The camera has a [frame rate] of 120 images per second.|這台相機的影格率是每秒 120 張。|field of view;exposure time
 At a low [frame rate], the video looks jerky.|影格率低時，影片看起來一頓一頓的。|contrast;noise
 Use a smaller image to get a higher [frame rate], because there is less data to send.|影像小一點影格率就能更高，因為要傳輸的資料比較少。|depth of field;exposure time
 We used a [frame rate] of 10,000 per second to film how the bottle breaks.|我們用每秒 10,000 張的影格率，拍下瓶子破裂的過程。|field of view;file size
 The [frame rate] dropped to 5 per second because the network was too slow.|因為網路太慢，影格率降到每秒 5 張。|depth of field;payload
 Games feel smoother when the [frame rate] is above 60 per second.|影格率超過每秒 60 張時，遊戲感覺比較流暢。|file size;leak rate
+The exposure takes 20 ms, so the [frame rate] cannot be higher than 50 per second.|曝光需要 20 ms，所以影格率不可能超過每秒 50 張。|resolution;focal length
+To see the drops of melted metal fly, we need a [frame rate] of at least 5,000 per second.|要看清楚熔融金屬滴飛濺，影格率至少要每秒 5,000 張。|focal length;color temperature
+Read only half of the lines on the sensor to double the [frame rate].|只讀取感測器一半的行數，就能讓影格率加倍。|wavelength;aperture
 
-@pixel|n.|像素|1|it
+@pixel|n.|像素|1|it,optic
 A digital image is made of thousands of tiny squares called [pixels].|數位影像由成千上萬個稱為像素的小方格組成。|voltage;cursor
 The scratch is only two [pixels] wide, so the software often misses it.|刮痕只有兩個像素寬，所以軟體常常漏掉它。|volt;decibel
 Each [pixel] stands for 5 microns on the part.|每個像素代表零件上的 5 微米。|lens;trigger
 The camera has 12 million [pixels], but the lens is not sharp enough to use them all.|這台相機有 1,200 萬像素，但鏡頭不夠銳利，無法完全發揮。|ohm;liter
 One [pixel] on my new monitor is dead and always stays black.|我的新螢幕有一個像素壞了，一直都是黑的。|keyboard;cursor
 To convert [pixels] to millimeters, take a picture of a ruler first.|要把像素換算成毫米，先拍一張尺的照片。|volt;watt
+Bigger [pixels] collect more light, so the image has less noise.|像素越大，收集的光越多，所以影像雜訊較少。|wavelength;shutter
+The laser spot covers about ten [pixels] on the camera chip.|雷射光點在相機晶片上約佔十個像素。|photon;millisecond
+If you zoom in far enough, you can see the single square [pixels] of the photo.|只要放得夠大，就能看到照片中一格一格的方形像素。|photon;wavelength
 
-@grayscale|n./adj.|灰階（只有黑、白、灰）|3|it
+@grayscale|n./adj.|灰階（只有黑、白、灰）|3|it,optic
 A [grayscale] image has no colors, only shades between black and white.|灰階影像沒有色彩，只有黑白之間的深淺。|colorful;waterproof
 Most inspection cameras are [grayscale], because color is not needed to find scratches.|大多數檢測相機是灰階的，因為找刮痕不需要色彩。|waterproof;colorful
 In [grayscale], 0 means black and 255 means white.|在灰階中，0 代表黑色，255 代表白色。|metric;outline
 Change the photo to [grayscale] before you print it on a black-and-white printer.|用黑白印表機列印之前，先把照片轉成灰階。|plastic;full screen
 Red and green can look the same in [grayscale], so the camera may mix up the two wires.|紅色和綠色在灰階下可能看起來一樣，所以相機可能會把兩條電線搞混。|full screen;color
 The software converts the color picture to [grayscale] to make the calculation faster.|軟體把彩色圖片轉成灰階，讓運算更快。|audio;metric
+In a [grayscale] picture, a red cable and a green cable may both look the same gray.|在灰階影像中，紅色和綠色電線可能看起來是一樣的灰色。|colorful;fluorescent
+The laser marks a photo on wood in [grayscale] by changing its power from dot to dot.|雷射逐點改變功率，在木材上刻出灰階照片。|infrared;ultraviolet
+A [grayscale] sensor has no color filters, so each pixel gets more light.|灰階感測器沒有彩色濾光片，所以每個像素能得到更多光。|colorful;hydraulic
 
-@threshold|n.|門檻值；臨界值|2|qc,elec,env
+@threshold|n.|門檻值；臨界值|2|qc,elec,env,optic
 Any pixel darker than the [threshold] is counted as part of a defect.|任何比門檻值暗的像素，都算是缺陷的一部分。|lens;keyboard
 If the vibration goes above the [threshold], the machine sends an alarm.|如果振動超過門檻值，機器就會發出警報。|warranty;gearbox
 Set the [threshold] a little lower, because the sensor is missing some small parts.|把門檻值設低一點，因為感測器漏掉了一些小零件。|network;gearbox
@@ -1034,14 +1079,20 @@ When the pressure falls below the [threshold], the pump starts again.|壓力低�
 Companies above the 25,000-tonne [threshold] must report their emissions to the government.|排放量超過 25,000 公噸門檻的公司，必須向政府申報排放。|habitat;chimney
 The change was below the 3 percent [threshold], so we kept the old base year.|變動低於 3% 的門檻，所以我們維持原來的基準年。|landfill;pollutant
 A substance above the 0.1 percent [threshold] must be declared under REACH.|物質含量超過 0.1% 的門檻，就必須依 REACH 規定申報。|landfill;subsidy
+Below a certain current, called the [threshold], the laser diode gives almost no laser light.|電流低於某個稱為臨界值的大小時，雷射二極體幾乎不會發出雷射光。|wavelength;resolution
+The glass is damaged when the pulse energy goes above its [threshold].|脈衝能量超過臨界值時，玻璃就會受損。|focal length;spectrum
+Pixels brighter than the [threshold] of 128 become white, and all the others become black.|亮度高於門檻值 128 的像素會變成白色，其他的都變成黑色。|focal length;frame rate
 
-@edge detection|n.|邊緣偵測（找出影像中明暗交界的線）|3
+@edge detection|n.|邊緣偵測（找出影像中明暗交界的線）|3|optic
 [Edge detection] finds the lines where the image changes from dark to bright.|邊緣偵測會找出影像由暗變亮的那些線。|leak test;data entry
 The software uses [edge detection] to measure the width of the slot in the picture.|軟體用邊緣偵測來量測照片中槽的寬度。|data entry;leak test
 A blurry image makes [edge detection] difficult, because the border is not clear.|影像模糊會讓邊緣偵測變困難，因為邊界不清楚。|heat treatment;motion control
 With a strong backlight, [edge detection] is accurate to a tenth of a pixel.|在強背光下，邊緣偵測可以準確到十分之一個像素。|data entry;leak test
 [Edge detection] turned the photo of the part into a simple line drawing.|邊緣偵測把零件照片變成簡單的線條圖。|machine tending;motion control
 Dirt on the belt confuses the [edge detection], and it finds lines that are not real.|皮帶上的髒污會干擾邊緣偵測，讓它找到不存在的線。|motion control;leak detector
+A sharp lens and high contrast are what [edge detection] needs most.|邊緣偵測最需要的是清晰的鏡頭和高對比。|laser welding;speech recognition
+A shadow next to the part can fool the [edge detection] and make the part look wider.|零件旁邊的陰影會誤導邊緣偵測，讓零件看起來比較寬。|vibration isolation;color blindness
+[Edge detection] looks for places where the brightness jumps from one pixel to the next.|邊緣偵測會尋找相鄰像素之間亮度突然改變的地方。|white balance;vibration isolation
 
 @template matching|n.|樣板比對（在影像中尋找和樣板相同的圖形）|3
 In [template matching], the software compares a saved picture with each part of the new image.|樣板比對時，軟體會拿存好的圖片和新影像的每個部分做比較。|edge detection;motion control
@@ -1075,29 +1126,38 @@ An encoder on the belt tells the [line scan camera] when to take the next row.|�
 With a [line scan camera], we can take one long picture of a two-meter panel.|用線掃描相機，我們可以替兩公尺長的面板拍出一整張長影像。|microscope;barcode scanner
 A document scanner works like a [line scan camera], reading the page one thin row at a time.|文件掃描器的原理像線掃描相機，一次讀取頁面上細細的一列。|microwave;microscope
 
-@telecentric lens|n.|遠心鏡頭（物體遠近不影響成像大小）|3
+@telecentric lens|n.|遠心鏡頭（物體遠近不影響成像大小）|3|optic
 With a [telecentric lens], a part looks the same size even if it is a little closer to the camera.|使用遠心鏡頭時，零件就算離相機近一點，看起來大小也一樣。|ring light;magnifying glass
 We use a [telecentric lens] for measuring, because a normal lens makes near objects look bigger.|我們量測時用遠心鏡頭，因為一般鏡頭會讓近的物體看起來比較大。|ring light;magnifying glass
 A [telecentric lens] must be at least as wide as the part, so big ones are heavy and expensive.|遠心鏡頭至少要和零件一樣寬，所以大型的又重又貴。|trigger;firmware
 Through the [telecentric lens], you see straight into the hole, not its side walls.|透過遠心鏡頭，可以直直看進孔裡，不會看到側壁。|magnifying glass;ring light
 The parts vary in height by 1 mm, so only a [telecentric lens] gives the correct diameter.|零件高度相差 1 mm，所以只有遠心鏡頭能測出正確的直徑。|light bulb;cable carrier
 A [telecentric lens] works at one fixed distance, so you cannot zoom in with it.|遠心鏡頭只能在固定距離使用，所以不能拉近放大。|barcode scanner;viewport
+In a [telecentric lens], the rays from the part run parallel to the optical axis.|在遠心鏡頭中，來自零件的光線和光軸平行。|fisheye lens;eyepiece
+The diameter on the image does not change when the shaft moves closer to the camera, because we use a [telecentric lens].|軸靠近相機時，影像上的直徑不會改變，因為我們用的是遠心鏡頭。|ring light;fisheye lens
+A [telecentric lens] and a parallel backlight give the sharpest outline of a round part.|遠心鏡頭搭配平行背光，能得到圓形零件最清晰的輪廓。|wide-angle lens;laser pointer
 
-@optics|n.|光學元件；光學|2|semi
+@optics|n.|光學元件；光學|2|semi,optic
 Dust on the [optics] makes the laser weaker, so clean the lenses every week.|光學元件上的灰塵會讓雷射變弱，所以每週要清潔鏡片。|brake;wheel
 The [optics] in this scanner are the most accurate mirrors in the world.|這台曝光機的光學元件是全世界最精準的鏡子。|bolt;hose
 Never touch the [optics] with your fingers, because skin oil leaves marks on the glass.|絕對不要用手指碰光學元件，因為皮膚的油脂會在玻璃上留下痕跡。|keyboard;handle
 She studied [optics] at university and now designs camera lenses.|她在大學唸光學，現在負責設計相機鏡頭。|payroll;wiring
 The camera needs better [optics], because the corners of the image are always blurry.|這台相機需要更好的光學元件，因為影像的角落總是模糊。|packaging;speaker
 The laser beam travels through the [optics] and comes out as a very small spot.|雷射光束穿過光學元件，出來時變成很小的光點。|gearbox;air tank
+In [optics], we learn how light is reflected, bent, and focused.|在光學中，我們學習光如何反射、偏折和聚焦。|acoustics;chemistry
+Keep the [optics] in a dry cabinet, because mold can grow on the glass in humid weather.|光學元件要放在防潮櫃裡，因為潮濕天氣時玻璃上會長霉。|photon;plywood
+Half of the laser power was lost, because the [optics] were dirty.|雷射功率損失了一半，因為光學元件髒了。|label;photon
 
-@autofocus|n.|自動對焦|2|it
+@autofocus|n.|自動對焦|2|it,optic
 The [autofocus] moves the lens until the picture is sharp.|自動對焦會移動鏡頭，直到畫面清晰。|flash;shortcut
 The wafer is not perfectly flat, so the microscope uses [autofocus] at every point.|晶圓並非完全平坦，所以顯微鏡在每個點都會自動對焦。|antivirus;barcode
 My phone's [autofocus] is slow when the room is dark.|房間很暗時，我手機的自動對焦很慢。|keyboard;charger
 [Autofocus] adds 0.3 seconds per picture, but we get no more blurry images.|自動對焦讓每張照片多花 0.3 秒，但再也不會有模糊的影像。|packaging;calibration
 Turn off the [autofocus] if every part is at exactly the same height.|如果每個零件的高度完全相同，就把自動對焦關掉。|conveyor;ventilation
 The [autofocus] looked at the glass cover instead of the part behind it.|自動對焦對到玻璃蓋上，而不是後面的零件。|flash memory;gearbox
+The [autofocus] of the laser head measures the height of the plate and moves the lens.|雷射頭的自動對焦會量測板子的高度，並移動透鏡。|white balance;shutter
+Glass confuses the [autofocus], because it sees two surfaces instead of one.|玻璃會讓自動對焦搞混，因為它看到的是兩個表面，而不是一個。|white balance;flash
+The part heights differ by 5 mm, so the camera needs [autofocus].|零件高度相差 5 mm，所以相機需要自動對焦。|white balance;flash
 
 @false alarm|n.|誤報；假警報|2|qc,safety
 The camera reported a crack, but it was only a hair on the part; it was a [false alarm].|相機回報有裂縫，但其實只是零件上有一根頭髮，是誤報。|near miss;root cause

@@ -166,13 +166,16 @@ Demand is weak, so the company will [scale down] its plan to build new fabs.|需
 We [scaled down] the machine so that it takes less floor space in the cleanroom.|我們把機台縮小，讓它在無塵室裡少占一點地面空間。|hang up;show up
 The factory [scaled down] production after its biggest customer left.|最大的客戶離開後，工廠縮減了產量。|ramp up;turn on
 
-@nanometer|n.|奈米|2
+@nanometer|n.|奈米|2|optic
 One [nanometer] is one billionth of a meter.|一奈米是十億分之一公尺。|kilo;degree
 A human hair is about 80,000 [nanometers] thick.|人的頭髮大約 80,000 奈米粗。|meter;liter
 The thickness of this film is only 5 [nanometers], so you cannot see it.|這層薄膜的厚度只有 5 奈米，所以你看不見。|degree;meter
 A [nanometer] is one thousandth of a micron.|一奈米是一微米的千分之一。|meter;kilo
 EUV light has a wavelength of only 13.5 [nanometers].|極紫外光的波長只有 13.5 奈米。|meter;watt
 The line is 20 [nanometers] wide, far too small for a normal microscope.|這條線寬 20 奈米，小到一般顯微鏡根本看不見。|meter;volt
+Green light has a wavelength of about 530 [nanometers].|綠光的波長大約是 530 奈米。|millimeter;watt
+The coating on the lens is only 100 [nanometers] thick, thinner than the wavelength of light.|鏡片上的鍍膜只有 100 奈米厚，比光的波長還薄。|millimeter;lux
+With an interferometer, we can measure errors of a few [nanometers] on the mirror surface.|用干涉儀可以量測鏡面上幾奈米的誤差。|centimeter;degree
 
 @angstrom|n.|埃（0.1 奈米）|3
 One [angstrom] is one tenth of a nanometer.|一埃是十分之一奈米。|micron;liter
@@ -382,13 +385,16 @@ Metal test patterns in the [scribe line] clog the blade during dicing.|切割時
 We burn away the top layers in the [scribe line] with a laser before we saw the wafer.|切割晶圓之前，我們先用雷射把切割道的上面幾層燒掉。|load port;dummy wafer
 
 # ── 微影 ──
-@lithography|n.|微影（黃光製程）|2
+@lithography|n.|微影（黃光製程）|2|optic
 [Lithography] uses light to copy a pattern from a mask onto the wafer.|微影用光把光罩上的圖形複製到晶圓上。|oxidation;metrology
 The [lithography] area has yellow lights, because white light would expose the resist.|微影區使用黃光，因為白光會讓光阻曝光。|warehouse;electroplating
 Coating, exposure, and developing are the three main steps of [lithography].|塗佈、曝光和顯影是微影的三個主要步驟。|epitaxy;ion implantation
 EUV [lithography] can print much smaller lines than older light sources.|極紫外光微影能印出比舊光源更細的線。|diffusion;planarization
 If the [lithography] step goes wrong, we can strip the resist and do it again.|如果微影步驟出錯，可以去除光阻重做一次。|dry etching;doping
 ASML makes the exposure machines that most fabs use for [lithography].|ASML 製造大多數晶圓廠用於微影的曝光機。|deposition;annealing
+In [lithography], light shines through a mask and prints a tiny pattern on the resist.|微影是讓光穿過光罩，把微小的圖案印在光阻上。|metrology;polishing
+Shorter wavelengths and larger lenses have made [lithography] more and more precise.|更短的波長和更大的透鏡，讓微影越來越精密。|packaging;casting
+The lenses for [lithography] are among the most perfect optics ever made.|微影用的透鏡，是有史以來製作最完美的光學元件之一。|plumbing;welding
 
 @photoresist|n.|光阻|2
 [Photoresist] is a liquid that changes when light hits it.|光阻是一種照到光就會產生變化的液體。|ultrapure water;silicon
@@ -414,13 +420,16 @@ Each [reticle] is kept in its own clean box to protect it from dust.|每片倍�
 One [reticle] carries the pattern for only one or a few chips, not the whole wafer.|一片倍縮光罩只帶有一顆或幾顆晶片的圖形，而不是整片晶圓。|cleanroom;solvent
 We inspect the [reticle] often, because one defect on it repeats all over the wafer.|我們常檢查倍縮光罩，因為上面的一個缺陷會在整片晶圓上重複出現。|etchant;carrier gas
 
-@exposure#2|n.|曝光|2
+@exposure#2|n.|曝光|2|optic
 During [exposure], light passes through the mask and hits the photoresist.|曝光時，光穿過光罩，打在光阻上。|planarization;annealing
 In positive resist, the parts that received light during [exposure] become easy to dissolve.|正光阻在曝光時照到光的部分會變得容易溶解。|electroplating;ion implantation
 The wafer stage must not vibrate during [exposure], or the lines will be blurred.|曝光時晶圓載台不能振動，否則線條會模糊。|annealing;outsourcing
 A longer [exposure] gives the resist more light.|曝光時間越長，光阻得到的光就越多。|annealing;polishing pad
 Your photo is too bright, because the [exposure] was too long.|你的照片太亮了，因為曝光時間太長。|frame;battery
 Each wafer needs about a hundred [exposures] to cover its whole surface.|每片晶圓大約需要曝光一百次，才能涵蓋整個表面。|slurry;furnace
+The [exposure] was too short, so the photo of the weld is almost black.|曝光太短，所以焊道的照片幾乎是黑的。|focal length;polarization
+Set the [exposure] by hand, because the shiny part confuses the automatic mode.|手動設定曝光，因為亮面零件會讓自動模式判斷錯誤。|reflection;refraction
+During a long [exposure], moving headlights become lines of light.|長時間曝光時，移動的車燈會變成一道道光線。|reflection;magnification
 
 @expose#2|v.|（使）曝光|2
 The machine [exposes] the wafer with light that has a wavelength of 193 nm.|機台用波長 193 奈米的光讓晶圓曝光。|rinse;polish
@@ -462,7 +471,7 @@ After [immersion] exposure, water drops left on the wafer can cause defects.|浸
 [Immersion] of the wafer in hot acid for ten minutes removes the nitride layer.|把晶圓浸在熱酸裡十分鐘，可以去除氮化物層。|lithography;alignment
 The heater is designed for [immersion], so you can put it right into the tank.|這支加熱器是浸入式設計，可以直接放進槽裡。|scanning;ventilation
 
-@alignment|n.|對準；對位|2|pack,auto
+@alignment|n.|對準；對位|2|pack,auto,optic
 Poor [alignment] between two layers can break the connection between them.|兩層之間對準不良，可能會讓它們的連接斷掉。|purity;humidity
 The scanner uses special marks on the wafer for [alignment].|掃描機利用晶圓上的特殊標記來對準。|oxidation;ventilation
 Check the [alignment] of the motor and the pump shafts before you tighten the bolts.|鎖緊螺栓之前，先檢查馬達軸和泵浦軸的對準。|viscosity;flavor
@@ -475,6 +484,9 @@ Two cameras look up and down at the same time to check the [alignment] of the st
 The vision system does the [alignment] in 0.2 seconds, much faster than a person.|視覺系統用 0.2 秒完成對位，比人快得多。|lubrication;outgassing
 Check the [alignment] of the camera and the light after someone hits the bracket.|有人撞到支架後，要檢查相機和光源的對準狀況。|payload;recipe
 Good [alignment] of the two rails lets the stage move without sticking.|兩條滑軌對準良好，載台移動時就不會卡住。|insulation;voltage
+After changing a mirror, check the [alignment] of the beam with two small pinholes.|換掉反射鏡之後，用兩個小針孔檢查光束是否對準。|color;fluorescence
+Poor [alignment] of the nozzle lets the beam touch its edge and heat it.|噴嘴沒有對準時，光束會碰到它的邊緣，使它發熱。|lubrication;illumination
+Laser [alignment] of the pump and motor is faster and more accurate than using a dial gauge.|用雷射幫泵浦和馬達對心，比用千分錶更快也更準。|engraving;welding
 
 @overlay|n.|疊對（層與層之間的對準誤差）|3
 [Overlay] tells us how well one layer lines up with the layer below it.|疊對告訴我們某一層和下面那層對得有多準。|throughput;sheet resistance
@@ -492,23 +504,29 @@ A larger dose made the lines narrower, so the [critical dimension] was too small
 The gate length is the most important [critical dimension] on this layer.|閘極長度是這一層最重要的關鍵尺寸。|hard mask;queue time
 The [critical dimension] is 20 nm, with a tolerance of only 1 nm.|關鍵尺寸是 20 奈米，公差只有 1 奈米。|aspect ratio;process window
 
-@depth of focus|n.|焦深|3
+@depth of focus|n.|焦深|3|optic
 The [depth of focus] is the range of heights where the image stays sharp.|焦深是影像保持清晰的高度範圍。|sheet resistance;thermal budget
 The [depth of focus] is only 100 nm, so the wafer must be extremely flat.|焦深只有 100 奈米，所以晶圓必須非常平。|threshold voltage;melting point
 A lens with a larger numerical aperture has a smaller [depth of focus].|數值孔徑較大的鏡頭，焦深較小。|thermal budget;queue time
 One side of the wafer was outside the [depth of focus], so its lines were blurred.|晶圓的一側超出焦深範圍，所以那裡的線條是模糊的。|sheet resistance;critical dimension
 CMP flattens the surface so that every chip stays within the [depth of focus].|CMP 把表面磨平，讓每顆晶片都在焦深範圍內。|scribe line;removal rate
 A badly bowed wafer is hard to print, because its height changes by more than the [depth of focus].|翹曲嚴重的晶圓很難曝光，因為它的高度變化超過了焦深。|flash point;thermal budget
+A longer focal length gives a larger [depth of focus], which helps when we cut thick plates.|焦距較長，焦深就較大，切厚板時很有幫助。|field of view;frame rate
+The plate is not flat, but its height stays within the laser's [depth of focus] of 2 mm.|這塊板子不平，但高度變化仍在雷射 2 mm 的焦深之內。|wavelength;exposure time
+Focus the beam to a very small spot, and you get a very short [depth of focus].|把光束聚焦成非常小的光點，焦深就會非常短。|wavelength;field of view
 
-@numerical aperture|n.|數值孔徑（NA）|3
+@numerical aperture|n.|數值孔徑（NA）|3|optic
 The [numerical aperture] tells us how much light a lens can collect.|數值孔徑告訴我們鏡頭能收集多少光。|sheet resistance;dose
 A higher [numerical aperture] gives better resolution but a smaller depth of focus.|數值孔徑越高，解析度越好，但焦深越小。|queue time;aspect ratio
 The new EUV lens system has a [numerical aperture] of 0.55 instead of 0.33.|新的極紫外光鏡組數值孔徑是 0.55，而不是 0.33。|wavelength;sheet resistance
 Putting water under the lens allows a [numerical aperture] greater than 1.|在鏡頭下方加水，可以讓數值孔徑大於 1。|threshold voltage;line width
 NA stands for [numerical aperture], a basic property of every microscope lens.|NA 是數值孔徑的縮寫，是每個顯微鏡鏡頭的基本特性。|depth of focus;critical dimension
 To print finer lines, use a shorter wavelength or a lens with a larger [numerical aperture].|要印出更細的線，可以用較短的波長或數值孔徑較大的鏡頭。|flash point;defect density
+This fiber has a [numerical aperture] of 0.22, which tells us how wide the light spreads when it comes out.|這條光纖的數值孔徑是 0.22，代表光射出時會散開多大的角度。|exposure time;frame rate
+Oil between the lens and the glass raises the [numerical aperture] of the microscope from 0.95 to 1.4.|在鏡頭和玻璃之間滴油，可以把顯微鏡的數值孔徑從 0.95 提高到 1.4。|wavelength;frame rate
+A lens with a small [numerical aperture] collects less light but works farther from the sample.|數值孔徑小的鏡頭收集的光較少，但可以離樣品較遠。|shutter speed;wavelength
 
-@wavelength|n.|波長|2|math
+@wavelength|n.|波長|2|math,optic
 Red light has a longer [wavelength] than blue light.|紅光的波長比藍光長。|numerical aperture;dose
 The shorter the [wavelength], the smaller the lines we can print.|波長越短，能印出的線就越細。|queue time;ingot
 This laser has a [wavelength] of 1,064 nm, which your eyes cannot see.|這支雷射的波長是 1,064 奈米，眼睛看不見。|weight;voltage
@@ -518,6 +536,9 @@ Choose safety glasses that block the exact [wavelength] of your laser.|選擇能
 At the same speed, a higher frequency means a shorter [wavelength].|波速相同時，頻率越高，波長就越短。|amplitude;mass
 The [wavelength] is the distance from one wave peak to the next.|波長是一個波峰到下一個波峰的距離。|amplitude;frequency
 A 340 Hz sound has a [wavelength] of about 1 meter in air.|340 Hz 的聲音在空氣中的波長大約是 1 公尺。|period;weight
+Tell the supplier the [wavelength] of your laser, such as 532 or 1,064 nm, when you order the coating.|訂購鍍膜時，請告訴供應商你的雷射波長，例如 532 或 1,064 nm。|intensity;aperture
+Copper absorbs green light much better than infrared, so the [wavelength] matters when we weld it.|銅對綠光的吸收遠比紅外線好，所以焊接銅時波長很重要。|focal length;shutter speed
+The filter passes only one [wavelength] and stops all other colors.|這片濾光片只讓一種波長通過，擋住其他所有顏色。|focal length;brightness
 
 @developer#2|n.|顯影液|3
 The [developer] washes away the exposed areas of the positive resist.|顯影液把正光阻曝過光的區域洗掉。|slurry;pellicle
@@ -578,13 +599,16 @@ We measured the [line width] at the top and the bottom of each line.|我們量�
 When the [line width] of a copper wire is cut in half, its resistance goes up.|銅導線的線寬減半時，電阻會升高。|notch;tape-out
 Set the [line width] to 0.5 mm for the outlines on this drawing.|把這張圖上輪廓線的線寬設為 0.5 mm。|part number;melting point
 
-@light source|n.|光源|2
+@light source|n.|光源|2|optic
 The [light source] of this scanner is a laser with a wavelength of 193 nm.|這台掃描機的光源是波長 193 奈米的雷射。|flow rate;pellicle
 As the [light source] gets weaker, each exposure takes longer.|光源越來越弱，每次曝光就需要更久。|slurry;pellicle
 The sun is the main [light source] during the day.|白天時，太陽是主要的光源。|raw material;water tank
 Our vision system uses a red LED as the [light source].|我們的視覺系統用紅色 LED 當光源。|air filter;ball screw
 Move the [light source] to the side so that the scratches cast a shadow.|把光源移到側面，讓刮痕產生陰影。|wet bench;flow rate
 The [light source] in an EUV scanner makes light from drops of hot tin.|極紫外光掃描機的光源用高溫錫滴產生光。|vacuum pump;pellicle
+An LED is a good [light source] for inspection, because its brightness hardly changes for years.|LED 是很好的檢測光源，因為亮度多年幾乎不變。|image sensor;filter
+Keep the same distance between the [light source] and the part, or the image gets brighter or darker.|光源和零件之間要保持固定距離，否則影像會變亮或變暗。|keyboard;prism
+A laser is a [light source] with only one color and a very narrow beam.|雷射是只有一種顏色、光束非常窄的光源。|image sensor;prism
 
 @dose|n.|劑量|3|med
 If the exposure [dose] is too low, the resist does not dissolve completely.|曝光劑量太低的話，光阻無法完全溶解。|purity;orientation
@@ -597,13 +621,16 @@ If you miss a [dose], ask your pharmacist what to do.|如果忘了吃一次藥�
 The doctor started with a small [dose] and raised it slowly.|醫生從小劑量開始，再慢慢增加。|syringe;patient
 Children need a smaller [dose] of this medicine than adults.|這種藥，兒童需要的劑量比大人少。|disease;clinic
 
-@focus#2|n./v.|焦點；對焦|2
+@focus#2|n./v.|焦點；對焦|2|optic
 The image is not sharp, because the wafer is out of [focus].|影像不清晰，因為晶圓失焦了。|orientation;isolation
 A bump on the wafer stage put part of the pattern out of [focus].|晶圓載台上的一個凸點，讓部分圖形失焦。|warranty;circulation
 Turn this knob to [focus] the microscope until you see clear lines.|轉動這個旋鈕讓顯微鏡對焦，直到看見清楚的線條。|rinse;weigh
 The scanner checks the wafer height and adjusts the [focus] before each exposure.|掃描機在每次曝光前檢查晶圓高度並調整焦點。|vacancy;purity
 The lens [focuses] the laser beam onto a spot only 20 microns wide.|鏡頭把雷射光束聚焦到只有 20 微米寬的一點。|dissolve;purify
 My phone camera cannot [focus] on things that are too close.|我的手機相機無法對焦太近的東西。|expand;dissolve
+The cut is too wide, because the beam is not in [focus] on the steel.|切口太寬，因為光束沒有聚焦在鋼板上。|shadow;contrast
+Move the lens down 1 mm to bring the laser spot into [focus].|把透鏡往下移 1 mm，讓雷射光點對焦。|contrast;exposure
+A convex lens can [focus] sunlight onto a small point and burn paper.|凸透鏡可以把陽光聚焦在一個小點上，把紙燒穿。|scatter;block
 
 @track#2|n.|塗佈顯影機|3
 The [track] coats the wafer with resist and develops it after exposure.|塗佈顯影機在晶圓上塗光阻，曝光後再顯影。|scrubber;stepper
@@ -613,7 +640,7 @@ The [track] has spin cups, hot plates, and cooling plates inside.|塗佈顯影�
 We ran out of developer on the [track], so the scanner had to stop too.|塗佈顯影機的顯影液用完了，所以掃描機也得停下來。|furnace;scrubber
 Before the scanner, each wafer is coated and baked on the [track].|進掃描機之前，每片晶圓都在塗佈顯影機上塗佈並烘烤。|pellicle;load port
 
-@laser|n.|雷射|1|pack,auto
+@laser|n.|雷射|1|pack,auto,optic
 Never look into the [laser], because it can damage your eyes in an instant.|絕對不要直視雷射，因為它能在瞬間傷害眼睛。|wafer;ruler
 A powerful [laser] heats the surface of the wafer for less than a second.|強力的雷射在不到一秒內加熱晶圓表面。|notch;ruler
 The [laser] marks a tiny ID number near the notch of each wafer.|雷射在每片晶圓的缺口附近刻上微小的識別碼。|solvent;plasma
@@ -626,22 +653,31 @@ The [laser] drills tiny holes in the substrate, faster than any mechanical drill
 A [laser] measures the height of the stage a thousand times per second.|雷射每秒量測載台高度一千次。|spring;recipe
 The AMR uses a rotating [laser] to see walls, people, and boxes around it.|自主移動機器人利用旋轉的雷射，看見周圍的牆壁、人和箱子。|flywheel;magnet
 The door interlock turns off the [laser] when someone opens the cover.|有人打開護蓋時，門的互鎖裝置會關掉雷射。|granite;frame
+The [laser] is on whenever this red lamp is lit, so do not open the cover.|只要這盞紅燈亮著，雷射就是開啟的，所以不要打開蓋子。|shadow;telescope
+Let the [laser] warm up for 30 minutes until its power is stable.|讓雷射暖機 30 分鐘，直到功率穩定。|mirror;photon
+Unlike a light bulb, a [laser] sends all its light in one narrow beam.|和燈泡不同，雷射把所有的光集中成一道窄光束。|candle;shadow
 
-@ultraviolet|adj./n.|紫外線的；紫外線|2
+@ultraviolet|adj./n.|紫外線的；紫外線|2|optic
 [Ultraviolet] light has a shorter wavelength than violet light, so we cannot see it.|紫外線的波長比紫光短，所以我們看不見。|infrared;yellow
 Sunscreen protects your skin from the [ultraviolet] rays that cause sunburn.|防曬乳保護皮膚，不受會造成曬傷的紫外線傷害。|audible;infrared
 The glue hardens in a few seconds under an [ultraviolet] lamp.|這種膠在紫外線燈下幾秒鐘就會硬化。|yellow;broken
 Older photoresist is exposed with [ultraviolet] light at 365 nm.|較舊的光阻用 365 奈米的紫外線曝光。|infrared;yellow
 Normal window glass blocks most of the short-wave [ultraviolet] light.|一般窗玻璃會擋住大部分的短波紫外線。|visible;yellow
 We shine [ultraviolet] light on the water to kill bacteria.|我們用紫外線照射水來殺菌。|dim;green
+A 355 nm laser is [ultraviolet], so its beam cannot be seen.|355 nm 的雷射是紫外線，所以看不到它的光束。|infrared;yellow
+Plastic parts absorb [ultraviolet] laser light well, so the marks are clean and dark.|塑膠件很會吸收紫外線雷射光，所以刻印清楚又深。|pneumatic;acoustic
+Many small cracks can be seen when the dye glows under [ultraviolet] light.|當染劑在紫外線下發光時，就能看到許多細小的裂痕。|infrared;polarized
 
-@photon|n.|光子|3
+@photon|n.|光子|3|optic
 A [photon] is the smallest unit of light.|光子是光的最小單位。|proton;ion
 Each EUV [photon] carries about 14 times as much energy as one at 193 nm.|每個極紫外光光子的能量，大約是 193 奈米光子的 14 倍。|wafer;ingot
 When a [photon] hits the photoresist, it starts a chemical change.|光子打到光阻時，會引發化學變化。|cassette;pellicle
 A camera sensor turns each [photon] it catches into an electric signal.|相機感光元件把捕捉到的每個光子轉換成電訊號。|pixel;molecule
 [Photons] travel at the speed of light and have no mass.|光子以光速前進，而且沒有質量。|atom;particle counter
 If too few [photons] reach the resist, the edges of the lines become rough.|如果到達光阻的光子太少，線條的邊緣會變粗糙。|reticle;solvent
+The [photon] was absorbed by the atom, and its energy moved an electron to a higher level.|光子被原子吸收，它的能量把一個電子推到更高的能階。|lens;wavelength
+Blue [photons] carry more energy than red ones.|藍光光子攜帶的能量比紅光光子多。|shadow;pixel
+In a laser, one [photon] makes an atom give off a second one that is exactly the same.|在雷射裡，一個光子會讓原子放出第二個完全相同的光子。|electron;pixel
 
 @multiple patterning|n.|多重曝光（分多次做出一層圖形）|3
 [Multiple patterning] prints one dense layer in two or more steps.|多重曝光把一個密集的層分兩次以上印出來。|spin coating;electroplating
@@ -684,7 +720,7 @@ We use [wet etching] with diluted hydrofluoric acid to remove the thin oxide.|�
 After [wet etching], the wafers are rinsed in pure water to wash off the acid.|濕蝕刻之後，晶圓用純水沖洗，把酸液洗掉。|tape-out;dry etching
 The etching speed in [wet etching] depends on the temperature of the bath.|濕蝕刻的蝕刻速度取決於槽液的溫度。|dry etching;lithography
 
-@plasma|n.|電漿|2|pack,auto
+@plasma|n.|電漿|2|pack,auto,optic
 [Plasma] is a gas in which some atoms have lost their electrons.|電漿是一種部分原子失去電子的氣體。|slurry;solvent
 High-frequency power turns the gas in the chamber into a glowing [plasma].|高頻電源把腔體裡的氣體變成發光的電漿。|ingot;slurry
 The [plasma] went out because the gas pressure was too low.|電漿熄滅了，因為氣體壓力太低。|photoresist;wafer
@@ -697,6 +733,9 @@ We clean the bond pads with [plasma] so that the wires stick better.|我們用�
 The RF generator is on, but the [plasma] does not light, because the pressure is wrong.|射頻電源已經開了，但電漿點不著，因為壓力不對。|showerhead;wafer
 You can see the purple light of the [plasma] through the viewport.|透過觀察窗可以看到電漿的紫色光。|recipe;coolant
 Parts near the [plasma] get hot, so water pipes run through the chamber wall.|靠近電漿的零件會變熱，所以腔壁裡設有水管。|load port;recipe
+In deep laser welding, a small cloud of [plasma] glows above the hot metal.|深熔雷射焊接時，高溫金屬上方會有一小團發光的電漿。|ice;spectrum
+The [plasma] above the weld can absorb part of the CO2 laser beam before it reaches the steel.|焊道上方的電漿，會在二氧化碳雷射光束到達鋼材之前吸收掉一部分。|vacuum;fringe
+A very strong laser pulse can tear electrons from the air and make a spark of [plasma].|非常強的雷射脈衝，能把空氣中的電子扯離，產生電漿火花。|foundry;pixel
 
 @selectivity|n.|選擇比|3
 High [selectivity] means that the etch removes the target layer but hardly touches the others.|高選擇比代表蝕刻會去除目標層，但幾乎不傷到其他層。|humidity;aspect ratio
@@ -940,7 +979,7 @@ We need a [conformal] liner that covers the whole inside of the hole evenly.|我
 The circuit board has a thin [conformal] coating that follows the shape of every part.|電路板上有一層薄薄的保形塗層，貼合每個零件的形狀。|broken;planar
 Sputtered metal is usually less [conformal] than an ALD film.|濺鍍金屬的保形性通常比原子層沉積的薄膜差。|n-type;handmade
 
-@uniformity|n.|均勻度|2|auto
+@uniformity|n.|均勻度|2|auto,optic
 We measure the film thickness at 49 points to check its [uniformity] across the wafer.|我們在 49 個點量測膜厚，檢查整片晶圓的均勻度。|humidity;odor
 The [uniformity] is poor: the edge is 10 percent thicker than the center.|均勻度很差：邊緣比中央厚 10%。|purity;wavelength
 Rotating the wafer during deposition improves the [uniformity] of the film.|沉積時轉動晶圓，可以改善薄膜的均勻度。|purity;delivery
@@ -950,6 +989,9 @@ Adjust the pressure on the edge of the pad to improve polishing [uniformity].|�
 Three heating zones let us adjust the temperature [uniformity] of the plate.|三個加熱區讓我們能調整加熱板的溫度均勻度。|payload;footprint
 The light is brighter in the center, so check its [uniformity] before you use the camera.|光源中央比較亮，所以使用相機前要檢查它的均勻度。|voltage;warranty
 Pumping gas out from only one side of the chamber gives poor [uniformity] on the wafer.|只從腔體的一側抽氣，會讓晶圓上的均勻度變差。|payload;backlash
+Check the [uniformity] of the lamp by measuring the lux at nine points.|量測九個點的照度，來檢查燈光的均勻度。|wavelength;polarization
+A frosted plate improves the [uniformity], because it mixes the light of all the LEDs.|毛玻璃板能改善均勻度，因為它會混合所有 LED 的光。|sharpness;resolution
+The [uniformity] of the ring light got worse after three LEDs failed on one side.|環形光源有一側壞了三顆 LED，之後均勻度就變差了。|focal length;wavelength
 
 @nitride|n.|氮化物|3
 Silicon [nitride] is a hard film that stops water and metal ions from getting into the chip.|氮化矽是一種堅硬的薄膜，能阻止水和金屬離子進入晶片。|slurry;solvent

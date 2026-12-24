@@ -1,0 +1,1454 @@
+# 光學與雷射
+# ── 光的基本性質 ──
+@light#2|n.|光；光線|1
+[Light] travels about 300,000 kilometers in one second.|光一秒大約前進 30 萬公里。|sound;wind
+Turn off the room lamps, because stray [light] will disturb the measurement.|請關掉室內的燈，因為多餘的光會干擾量測。|dust;vibration
+White [light] is a mix of many different colors.|白光是由許多不同顏色混合而成的。|glass;ink
+A clean window lets more [light] into the room.|乾淨的窗戶能讓更多光線進到房間裡。|noise;shadow
+A solar cell turns [light] into electricity.|太陽能電池把光轉換成電。|coal;gravity
+We saw the lightning before we heard the thunder, because [light] is faster than sound.|我們先看到閃電，後來才聽到雷聲，因為光比聲音快。|rain;wind
+
+@visible light|n.|可見光|2|math
+[Visible light] has wavelengths from about 400 to 700 nm.|可見光的波長大約在 400 到 700 nm 之間。|ultraviolet;infrared
+Our eyes can only see [visible light], not X-rays or radio waves.|我們的眼睛只看得到可見光，看不到 X 光或無線電波。|infrared;radiation
+Red and violet are at the two ends of [visible light].|紅色和紫色位於可見光的兩端。|infrared;ultraviolet
+This fiber laser is dangerous because its beam is not [visible light], so you cannot see it.|這台光纖雷射很危險，因為它的光束不是可見光，你看不到。|infrared;radiation
+A normal color camera uses [visible light] to take pictures, just like our eyes.|一般的彩色相機和我們的眼睛一樣，利用可見光來拍照。|X-ray;microwave
+The glass blocks UV but lets [visible light] through, so the room is still bright.|這種玻璃會擋住紫外線，但讓可見光通過，所以房間還是很亮。|ultraviolet;moisture
+
+@infrared|adj./n.|紅外線的；紅外線|2|elec,math
+[Infrared] light has a longer wavelength than red light, so our eyes cannot see it.|紅外線的波長比紅光長，所以我們的眼睛看不到。|ultraviolet;violet
+The TV remote control sends signals with an [infrared] LED.|電視遙控器用紅外線 LED 傳送訊號。|ultrasonic;magnetic
+Warm objects give off [infrared] light, so this camera can see people in the dark.|溫暖的物體會放出紅外線，所以這台攝影機在黑暗中也看得到人。|ultraviolet;yellow
+An [infrared] thermometer measures the temperature of the mold without touching it.|紅外線溫度計不必接觸就能量測模具的溫度。|ultraviolet;hydraulic
+The 1,064 nm beam is [infrared], so use a special card to see where it hits.|1,064 nm 的光束是紅外線，所以要用特殊的卡片才能看出它打在哪裡。|ultraviolet;opaque
+The [infrared] heater warms the plastic sheet from a distance with invisible light.|紅外線加熱器用看不見的光，隔著距離加熱塑膠片。|pneumatic;hydraulic
+
+@spectrum|n.|光譜；頻譜|2|math
+A prism spreads white light into a [spectrum] of colors from red to violet.|稜鏡把白光分散成從紅到紫的光譜。|shadow;beam
+Visible light is only a small part of the whole electromagnetic [spectrum].|可見光只是整個電磁波譜中的一小部分。|lens;aperture
+The [spectrum] of the LED has a strong peak at 450 nm and a wide yellow part.|這顆 LED 的光譜在 450 nm 有明顯的峰值，黃光部分則分布很寬。|reflectivity;brightness
+Every gas gives off its own [spectrum], like a fingerprint made of colored lines.|每種氣體都會放出自己的光譜，就像由彩色線條組成的指紋。|shutter;focal length
+The meter shows the [spectrum] of the lamp, so we can see how much blue it contains.|儀器會顯示這盞燈的光譜，所以我們看得出它含有多少藍光。|shadow;focal length
+Sunlight has a continuous [spectrum], but a laser has only one narrow line.|陽光的光譜是連續的，雷射則只有一條很窄的線。|aperture;lens
+
+@ray|n.|（一道）光線；射線|2|math
+A [ray] of light travels in a straight line until it hits something.|一道光線會沿直線前進，直到碰到東西為止。|pixel;fringe
+Draw each [ray] as an arrow to show the direction of the light.|把每道光線畫成箭頭，表示光的方向。|pixel;lens cap
+The lens bends every [ray] toward the same point behind it.|透鏡把每道光線都折向後方的同一點。|shadow;aperture
+The software follows millions of [rays] from the lamp to the screen.|這套軟體會追蹤從燈到螢幕的數百萬道光線。|lens;filter
+A [ray] that passes through the center of a thin lens hardly changes direction.|通過薄透鏡中心的光線，方向幾乎不會改變。|shutter;scratch
+A [ray] of sunlight came in through a small hole in the curtain.|一道陽光從窗簾上的小洞照進來。|pinhole;shadow
+
+@photon energy|n.|光子能量|3
+[Photon energy] depends only on the wavelength, not on the power of the laser.|光子能量只取決於波長，和雷射的功率無關。|spot size;exposure time
+Blue light has a higher [photon energy] than red light, because its wavelength is shorter.|藍光的光子能量比紅光高，因為它的波長較短。|exposure time;frame rate
+The [photon energy] of UV light is high enough to break some chemical bonds.|紫外線的光子能量高到足以打斷某些化學鍵。|frame rate;depth of field
+If the wavelength is cut in half, the [photon energy] doubles.|波長減半，光子能量就變成兩倍。|working distance;focal length
+A brighter red lamp gives more photons, but the [photon energy] stays the same.|更亮的紅燈會給出更多光子，但光子能量不變。|brightness;illumination
+A silicon sensor cannot detect light whose [photon energy] is too low.|光子能量太低的光，矽感測器偵測不到。|working distance;frame rate
+
+@brightness|n.|亮度|1|it
+Turn down the [brightness] of the screen; it hurts my eyes at night.|把螢幕亮度調低一點，晚上看眼睛很不舒服。|sharpness;volume
+The [brightness] of the LED drops as it gets older.|LED 用久了，亮度會下降。|wavelength;focal length
+Use the knob to adjust the [brightness] of the ring light from 0 to 100 percent.|用旋鈕可以把環形光源的亮度從 0 調到 100%。|focal length;resolution
+The image was too dark, so I increased the [brightness].|影像太暗，所以我把亮度調高。|sharpness;magnification
+The phone changes its screen [brightness] by itself when you go outside into the sun.|你走到戶外陽光下時，手機會自動改變螢幕亮度。|resolution;volume
+Check that the [brightness] is the same in all four corners of the picture.|請確認畫面四個角落的亮度都一樣。|frame rate;wavelength
+
+@intensity#2|n.|（光的）強度|2|semi
+The [intensity] of the light drops to one quarter when you double the distance from a small lamp.|與小燈的距離變成兩倍時，光的強度會降到四分之一。|wavelength;frequency
+The laser [intensity] is highest at the center of the beam and lower at the edge.|雷射的強度在光束中心最高，到邊緣較低。|wavelength;frequency
+Focusing the beam onto a smaller spot raises its [intensity] enough to melt steel.|把光束聚焦成更小的光點，強度就會提高到足以熔化鋼材。|wavelength;refractive index
+The UV lamp has lost half of its [intensity], so the glue needs more time to cure.|這盞紫外線燈的強度只剩一半，所以膠需要更久才能固化。|wavelength;color temperature
+The detector gives a voltage that is proportional to the light [intensity].|偵測器輸出的電壓和光的強度成正比。|refractive index;focal length
+If the [intensity] is too high, the camera sensor saturates and the image turns white.|如果光的強度太高，相機感測器會飽和，影像就變成一片白。|focal length;working distance
+
+@reflect#2|v.|反射|1|math
+A mirror [reflects] almost all the light that hits it.|鏡子幾乎會反射所有照到它的光。|absorb;emit
+White walls [reflect] more light than dark walls, so the room looks brighter.|白牆比深色牆反射更多光，所以房間看起來比較亮。|absorb;block
+Clean copper [reflects] most of the 1,064 nm beam, so it is hard to weld.|乾淨的銅會反射大部分 1,064 nm 的光束，所以很難焊接。|absorb;transmit
+The shiny vest [reflects] the headlights back to the driver.|亮亮的背心會把車頭燈的光反射回去給駕駛。|absorb;leak
+Black paint absorbs light and does not [reflect] much of it back to the camera.|黑色塗料會吸收光，不太會把光反射回相機。|emit;melt
+Glass [reflects] about 4 percent of the light at each surface and lets the rest through.|玻璃的每個表面會反射約 4% 的光，其餘的則讓它通過。|emit;focus
+
+@reflection|n.|反射；倒影|1|auto,home
+The [reflection] from the metal surface was so strong that the camera saw only a white spot.|金屬表面的反射太強，相機只看到一片白點。|absorption;refraction
+You can see the [reflection] of the mountain in the still water of the lake.|平靜的湖面上可以看到山的倒影。|absorption;wavelength
+The law of [reflection] says that light leaves a mirror at the same angle at which it arrives.|反射定律說，光離開鏡子的角度和射入的角度相同。|refraction;diffraction
+A matte black paint inside the tube reduces [reflection] from the walls.|管內塗上霧面黑漆，可以減少管壁的反射。|absorption;magnification
+She saw her own [reflection] in the shop window and fixed her hair.|她在商店櫥窗上看到自己的倒影，順手整理了頭髮。|aperture;refraction
+Tilt the glass plate slightly so that the [reflection] does not go back into the laser.|把玻璃板稍微傾斜，讓反射光不會回到雷射裡。|absorption;magnification
+
+@reflective|adj.|會反光的；反射的|2|safety,auto
+Stick a piece of [reflective] tape on the shaft so that the sensor can count each turn.|在軸上貼一小片反光膠帶，讓感測器能計算每一圈。|transparent;opaque
+Aluminum is highly [reflective], so only a small part of the laser energy goes into the metal.|鋁的反射性很高，所以只有一小部分雷射能量進入金屬。|translucent;absorbent
+Workers on the road at night wear [reflective] vests that shine in the headlights.|夜間在路上工作的人，會穿在車燈下發亮的反光背心。|waterproof;transparent
+The part is as [reflective] as a mirror, so the camera sees the lamp instead of the surface.|這個零件像鏡子一樣會反光，所以相機看到的是燈，而不是表面。|opaque;translucent
+A thin silver layer makes the glass [reflective], and it becomes a mirror.|薄薄的銀層讓玻璃能反射光，於是變成了鏡子。|transparent;fragile
+Spray white powder on [reflective] parts before you scan them, or the scanner will miss some areas.|掃描會反光的零件前，先噴上白色粉末，否則掃描器會漏掉一些區域。|absorbent;matte
+
+@reflectivity|n.|反射率|3|semi
+The mirror has a [reflectivity] of 99.5 percent, so it loses very little light.|這面鏡子的反射率是 99.5%，所以幾乎不會損失光。|absorption;magnification
+Because of its high [reflectivity], copper sends most of the infrared beam back.|銅的反射率高，所以會把大部分的紅外線光束反射回來。|density;hardness
+Black velvet has a very low [reflectivity], so it looks dark even under a strong lamp.|黑色絨布的反射率非常低，所以在強光下看起來還是很暗。|absorption;magnification
+A layer of gold on the mirror raises its [reflectivity] for infrared light.|鏡面上的一層金，能提高它對紅外線的反射率。|transmittance;porosity
+The [reflectivity] of a dirty mirror drops, and the laser power at the workpiece goes down.|鏡子髒了，反射率會下降，工件上的雷射功率也跟著降低。|curvature;wavelength
+Steel melts better as it gets hotter, because its [reflectivity] falls and it takes in more light.|鋼材越熱越容易熔化，因為它的反射率下降，會吸收更多光。|absorption;focal length
+
+@refraction|n.|折射|2|math
+A straw in a glass of water looks bent because of [refraction].|水杯裡的吸管看起來彎彎的，是因為折射。|reflection;absorption
+[Refraction] happens when light passes from air into glass and changes direction.|光從空氣進入玻璃時改變方向，就是折射。|reflection;polarization
+A lens works by [refraction], while a mirror works by reflection.|透鏡靠折射運作，鏡子則靠反射運作。|absorption;diffraction
+Because of [refraction], the pool looks shallower than it really is.|因為折射，游泳池看起來比實際上淺。|diffraction;polarization
+There is no [refraction] if both materials bend light equally, so the glass seems to disappear in the oil.|如果兩種材料讓光彎折的程度相同，就不會產生折射，所以玻璃在油裡看起來像消失了。|absorption;magnification
+Raindrops split sunlight by [refraction], because each color bends at a slightly different angle.|雨滴靠折射把陽光分開，因為每種顏色彎折的角度略有不同。|absorption;polarization
+
+@refractive index|n.|折射率|3|chem
+The [refractive index] of water is about 1.33, and that of glass is about 1.5.|水的折射率約為 1.33，玻璃則約為 1.5。|wavelength;focal length
+A material with a higher [refractive index] bends light more strongly.|折射率越高的材料，讓光彎折的程度越大。|transmittance;aperture
+Light travels more slowly in a glass with a high [refractive index].|光在高折射率的玻璃中跑得比較慢。|spot size;brightness
+The glue must have the same [refractive index] as the glass, or you will see the joint.|膠的折射率必須和玻璃相同，否則會看到接合處。|focal length;exposure time
+The sugar content of juice can be found by measuring its [refractive index].|量測果汁的折射率，就能知道它的含糖量。|focal length;frame rate
+High-index glasses are thinner because their [refractive index] is higher than that of normal plastic.|高折射率的眼鏡比較薄，因為它的折射率比一般塑膠高。|focal length;aperture
+
+@diffraction|n.|繞射|3|semi,math
+When light passes through a very narrow slit, it spreads out because of [diffraction].|光通過非常窄的狹縫時，會因為繞射而散開。|absorption;reflection
+Even a perfect lens cannot make an endlessly small spot, because [diffraction] sets a limit.|就算是完美的透鏡，也無法做出無限小的光點，因為繞射設下了極限。|absorption;illumination
+If the lens opening is too small, [diffraction] makes the whole picture slightly soft.|如果鏡頭開口太小，繞射會讓整張照片稍微變得不清晰。|magnification;polarization
+Sound can be heard around a corner partly because of [diffraction]: the waves bend around the edge.|轉角另一邊也聽得到聲音，部分原因是繞射：聲波會繞過邊緣。|absorption;magnification
+X-ray [diffraction] shows how the atoms in a crystal are arranged.|X 光繞射可以看出晶體中的原子如何排列。|brightness;magnification
+A smaller hole causes more [diffraction], so the light behind it spreads wider.|孔越小，繞射越明顯，後方的光就散得越開。|absorption;reflection
+
+@grating|n.|光柵|3|auto
+A [grating] has thousands of fine parallel lines that split light into its colors.|光柵上有數千條細密的平行線，可以把光分成各種顏色。|mirror;shutter
+The [grating] in the spectrometer sends each wavelength in a different direction.|光譜儀裡的光柵把每個波長送往不同的方向。|shutter;eyepiece
+This [grating] has 1,200 lines per millimeter, so never touch its surface.|這片光柵每毫米有 1,200 條線，所以絕對不要碰它的表面。|filter;prism
+The tracks on a CD act like a [grating], and you can see rainbow colors on it.|CD 上的軌道就像光柵一樣，所以看得到彩虹般的顏色。|shutter;lens cap
+The linear encoder reads a glass scale with a [grating] whose lines are 20 microns apart.|線性編碼器讀取玻璃尺上的光柵，線與線的間距是 20 微米。|prism;pinhole
+If the lines of the [grating] are closer together, the colors spread farther apart.|光柵的線越密，各種顏色就分得越開。|prism;shutter
+
+@interference#3|n.|（光波的）干涉|3|math
+The colors on a soap bubble come from the [interference] of light waves in its thin wall.|肥皂泡上的色彩，來自光波在薄膜中的干涉。|absorption;magnification
+When two light waves meet and cancel each other, it is called destructive [interference].|兩道光波相遇並互相抵銷，稱為破壞性干涉。|reflection;illumination
+A thin film of oil on water shows rainbow colors because of [interference].|水面上的薄油膜會出現彩虹色，是因為干涉。|magnification;absorption
+We need a laser to see the [interference] of two beams that travel different distances.|要看到兩道行進距離不同的光束互相干涉，我們需要雷射。|brightness;absorption
+The bright and dark lines on the screen are caused by [interference] between the two waves.|螢幕上的亮線和暗線，是兩道波之間的干涉造成的。|magnification;focal length
+An anti-reflective coating uses [interference]: the two reflected waves cancel each other out.|抗反射鍍膜利用的是干涉：兩道反射波會互相抵銷。|absorption;magnification
+
+@interferometer|n.|干涉儀|3|qc
+An [interferometer] compares two light waves to measure a surface to within a few nanometers.|干涉儀比較兩道光波，量測表面的精度可達幾奈米。|eyepiece;projector
+The lens maker checks the shape of each polished surface with an [interferometer].|鏡片廠用干涉儀檢查每個拋光面的形狀。|power meter;chiller
+The [interferometer] splits one beam into two and then brings them back together.|干涉儀把一道光束分成兩道，再讓它們重新會合。|eyepiece;shutter
+Straight, even fringes on the [interferometer] mean that the mirror is flat.|干涉儀上的條紋筆直又均勻，表示鏡面是平的。|power meter;projector
+Vibration from the road makes the fringes in the [interferometer] jump.|馬路傳來的振動，讓干涉儀裡的條紋跳動。|magnifying glass;power meter
+A caliper reads to 0.01 mm, but an [interferometer] can detect changes smaller than one wavelength.|游標卡尺可讀到 0.01 mm，但干涉儀能偵測到比一個波長還小的變化。|magnifying glass;tape measure
+
+@fringe|n.|（干涉）條紋|3
+Each [fringe] is a bright or dark band made by two overlapping light waves.|每條條紋都是由兩道重疊的光波形成的亮帶或暗帶。|lens;pixel
+The [fringes] are straight and evenly spaced, so the surface is flat.|條紋筆直而且間距平均，所以表面是平的。|shutter;aperture
+If the table vibrates, the [fringes] move and the picture becomes blurred.|如果桌子振動，條紋就會移動，畫面也會變模糊。|threshold;wavelength
+Count how many [fringes] pass as the mirror moves, and you can calculate the distance.|數一數鏡子移動時經過了幾條條紋，就能算出距離。|lens;prism
+A curved [fringe] tells us that this part of the glass is not flat.|彎曲的條紋告訴我們，玻璃的這個部分不平。|shutter;threshold
+The pattern on the screen has one bright [fringe] in the middle and weaker ones on both sides.|螢幕上的圖案中間有一條亮紋，兩側則有較弱的條紋。|eyepiece;aperture
+
+@polarization|n.|偏振；偏光|3|elec
+[Polarization] describes the direction in which the light wave vibrates.|偏振描述的是光波振動的方向。|brightness;absorption
+Turn the filter by 90 degrees to see how the [polarization] of the light changes the image.|把濾鏡轉 90 度，看看光的偏振如何改變影像。|focal length;frequency
+Light reflected from water has mostly horizontal [polarization], so special sunglasses can block it.|水面反射的光大多是水平偏振，所以特殊的太陽眼鏡可以擋掉它。|magnification;brightness
+Laser cutting is smoother in all directions if the beam has circular [polarization].|光束如果是圓偏振，雷射切割在各個方向都會比較平順。|absorption;magnification
+An LCD screen controls the [polarization] of light to make each pixel bright or dark.|LCD 螢幕透過控制光的偏振，讓每個像素變亮或變暗。|focal length;magnification
+The clear plastic changes the [polarization] of the light where there is stress inside it.|透明塑膠內部有應力的地方，會改變光的偏振。|frequency;aperture
+
+@polarized|adj.|偏振的；偏光的|3|shop
+[Polarized] sunglasses cut the glare from the road and the water.|偏光太陽眼鏡能減少路面和水面的眩光。|telephoto;blurry
+In [polarized] light, all the waves vibrate in the same direction.|偏振光的所有光波都朝同一個方向振動。|dim;scattered
+If you turn two [polarized] lenses against each other, they block almost all the light.|把兩片偏光鏡片互相轉到某個角度，幾乎會擋住所有的光。|transparent;convex
+Use a [polarized] light source and a filter on the camera to remove the shine from the plastic bag.|使用偏振光源，再加上相機上的濾鏡，就能消除塑膠袋的反光。|dazzling;blurry
+The driver wears [polarized] glasses because reflections from wet roads bother him.|這位駕駛戴偏光眼鏡，因為濕路面的反光讓他很困擾。|blurry;concave
+My phone screen turned black when I looked at it through [polarized] lenses at a certain angle.|我透過偏光鏡片從某個角度看手機螢幕時，畫面變成一片黑。|transparent;telephoto
+
+@coherent|adj.|同調的；相干的（光波步調一致）|3
+Laser light is [coherent]: all the waves move in step with each other.|雷射光是同調的：所有光波的步調都一致。|opaque;scattered
+Light from a normal lamp is not [coherent], so it does not make clear interference fringes easily.|一般燈泡的光不是同調光，所以不容易產生清楚的干涉條紋。|visible;bright
+A hologram needs a [coherent] light source, such as a laser.|拍攝全像需要同調光源，例如雷射。|fluorescent;dim
+Because the two beams are [coherent], they can cancel each other completely at some points.|因為兩道光束是同調的，所以在某些點可以完全互相抵銷。|opaque;invisible
+The rough paper shows bright grains called speckle, because the laser is highly [coherent].|粗糙的紙上會出現稱為散斑的亮點，因為雷射的同調性很高。|transparent;dim
+The two lamps are not [coherent] with each other, so their light simply adds up.|這兩盞燈彼此不同調，所以它們的光只是單純相加。|reflective;visible
+
+@monochromatic|adj.|單色的（只有一種波長）|3
+[Monochromatic] light contains only one color, or a very narrow range of wavelengths.|單色光只含一種顏色，也就是範圍很窄的波長。|fluorescent;scattered
+A laser is almost [monochromatic], but a white lamp contains every color.|雷射幾乎是單色的，但白燈則包含各種顏色。|invisible;opaque
+With [monochromatic] light, the lens does not need to be corrected for different colors.|使用單色光時，鏡頭就不必針對不同顏色做校正。|scattered;dazzling
+White light is not [monochromatic], because a prism can split it into many colors.|白光不是單色光，因為稜鏡可以把它分成許多顏色。|visible;transparent
+A narrow filter in front of the lamp gives nearly [monochromatic] green light at 546 nm.|在燈前加一片窄波段濾光片，就能得到接近單色的 546 nm 綠光。|colorful;ultraviolet
+Replace the white lamp with a [monochromatic] red LED to avoid color errors in the lens.|把白燈換成單色的紅光 LED，以避免鏡頭的色差。|fluorescent;colorful
+
+@wavefront|n.|波前|3
+All points on a [wavefront] have the same phase.|波前上的每一點相位都相同。|lens mount;housing
+A perfect lens turns a flat [wavefront] into a round one that closes in on a single point.|完美的透鏡會把平面波前變成球面波前，並收斂到一個點。|aperture;threshold
+Hot air above the table bends the [wavefront], and the image moves slightly.|桌面上方的熱空氣使波前彎曲，影像因此稍微移動。|lens cap;tripod
+Drop a stone in a pond, and each round ripple is like a [wavefront] moving outward.|把石頭丟進池塘，每圈漣漪就像一道向外移動的波前。|filter;prism
+A tiny bump on the mirror changes the shape of the reflected [wavefront].|鏡面上的微小凸起會改變反射波前的形狀。|shutter;eyepiece
+The sensor measures the [wavefront] and tells us which part of the wave arrives late.|這個感測器量測波前，告訴我們波的哪一部分比較晚到。|threshold;lens cap
+
+@phase#4|n.|（波的）相位|3|math
+The two waves are in [phase], so their peaks line up and the light gets brighter.|兩道波相位相同，波峰對齊，光就變得更亮。|focus;frame
+When two equal waves are 180 degrees out of [phase], they cancel each other.|兩道相等的波相位相差 180 度時，會互相抵銷。|focus;range
+Moving the mirror by a quarter of a wavelength changes the [phase] of the returning beam by half a cycle.|鏡子移動四分之一個波長，返回光束的相位就會改變半個週期。|color;spot size
+The [phase] tells you where the wave is in its cycle at a given moment.|相位告訴你，波在某一瞬間位於週期的哪個位置。|brightness;wavelength
+A thin piece of clear glass in one path delays the light and shifts its [phase].|在其中一條光路放一片透明的薄玻璃，會使光延遲，並改變它的相位。|color;spectrum
+A camera records only the brightness of the light, not its [phase].|相機只會記錄光的亮度，不會記錄它的相位。|shadow;intensity
+
+@absorption|n.|吸收|2|chem,env
+A black surface heats up quickly in the sun because of its high [absorption] of light.|黑色表面在陽光下很快變熱，因為它對光的吸收率高。|reflection;scattering
+Copper has low [absorption] at 1,064 nm, so green lasers are often used to weld it.|銅對 1,064 nm 的吸收率低，所以常用綠光雷射來焊接。|reflectivity;density
+Water has strong [absorption] at 10.6 microns, so a CO2 laser heats it very fast.|水對 10.6 微米的光吸收很強，所以 CO2 雷射能很快把它加熱。|reflection;refraction
+The [absorption] of light in the dirty lens turned into heat and cracked the glass.|髒鏡片吸收光後轉變成熱，使玻璃裂開。|reflection;diffraction
+Adding carbon black to the plastic increases its [absorption], so the laser can melt it.|在塑膠裡加入碳黑會提高吸收率，雷射才能把它熔化。|transmittance;reflectivity
+In clear glass there is little [absorption], so almost all the light comes out the other side.|透明玻璃的吸收很少，所以幾乎所有的光都從另一側出來。|illumination;brightness
+
+@transmittance|n.|穿透率|3|plastic,chem
+The [transmittance] of this clear plastic is 92 percent, so very little light is lost.|這種透明塑膠的穿透率是 92%，損失的光非常少。|reflectivity;absorption
+A thicker colored glass has a lower [transmittance], so less light gets through.|有色玻璃越厚，穿透率越低，通過的光就越少。|refractive index;focal length
+Measure the [transmittance] by comparing the light power before and after the filter.|比較濾光片前後的光功率，就能量出穿透率。|magnification;focal length
+The coating raises the [transmittance] of the lens from 92 to 99 percent, so hardly any light is reflected.|鍍膜使鏡片的穿透率從 92% 提高到 99%，幾乎不會反射光。|reflectivity;absorption
+Car window film must have enough [transmittance] for the driver to see clearly at night.|汽車隔熱紙必須有足夠的穿透率，駕駛晚上才看得清楚。|reflectivity;absorption
+The yellow window has a [transmittance] of almost zero for blue light, so it blocks it.|黃色窗片對藍光的穿透率幾乎是零，所以會把它擋住。|reflectivity;refractive index
+
+@transmit#2|v.|讓（光）穿透；透射|2|chem
+Quartz [transmits] ultraviolet light, but ordinary window glass blocks most of it.|石英能讓紫外線穿透，但一般窗玻璃會擋住大部分。|absorb;reflect
+A red filter [transmits] red light and stops the other colors.|紅色濾光片讓紅光穿透，並擋住其他顏色。|absorb;reflect
+The window must [transmit] at least 98 percent of the laser beam, or it will overheat.|這片窗片必須讓至少 98% 的雷射光穿透，否則會過熱。|absorb;scatter
+A beam splitter reflects half of the light and [transmits] the other half to the camera behind it.|分光鏡反射一半的光，並讓另一半穿透到後方的相機。|absorb;emit
+Clear plastic can [transmit] the laser beam to the black layer below, where the heat is made.|透明塑膠可以讓雷射光穿透到下方的黑色層，在那裡產生熱。|absorb;polarize
+An opaque plate does not [transmit] any light at all.|不透明的板子完全不會讓光穿透。|absorb;block
+
+@scatter#2|v.|（使光）散射|2|chem
+Dust in the air [scatters] the beam, so you can see it from the side.|空氣中的灰塵會使光束散射，所以從側面看得到它。|focus;polarize
+Milk looks white because tiny drops of fat [scatter] light in all directions.|牛奶看起來是白色的，因為微小的脂肪滴會把光往四面八方散射。|absorb;focus
+A rough surface [scatters] light in many directions, but a mirror sends it one way.|粗糙表面會把光往許多方向散射，鏡子則只往一個方向反射。|focus;amplify
+The sky is blue because air [scatters] blue light more than red light.|天空是藍色的，因為空氣對藍光的散射比紅光強。|absorb;magnify
+A scratch [scatters] the light and shows up as a bright line on a dark background.|刮痕會使光散射，在暗色背景上呈現一條亮線。|absorb;polarize
+Fog [scatters] the light from the headlights back into the driver's eyes.|霧會把車頭燈的光散射回駕駛的眼睛。|absorb;focus
+
+@stray light|n.|雜散光（不該進來的光）|3|auto
+Switch off the ceiling lamps, because [stray light] is reaching the detector.|請關掉天花板的燈，因為有雜散光照到偵測器。|compressed air;vibration
+The sun was shining in, and [stray light] from the window made the reading too high.|陽光照了進來，窗邊的雜散光讓讀數變得太高。|dust;vibration
+The inside of the tube is painted black to absorb [stray light].|管子內部漆成黑色，用來吸收雜散光。|vibration;moisture
+With the laser off, the meter should read zero, but [stray light] gives it 2 mW.|雷射關掉時，儀器應該顯示零，但雜散光讓它顯示 2 mW。|focal length;numerical aperture
+A lens hood blocks [stray light] that comes from the side.|遮光罩可以擋住從側面來的雜散光。|vibration;noise
+Too much [stray light] lowers the contrast of the image, and black areas look gray.|雜散光太多會降低影像的對比，黑色的地方看起來變灰。|depth of field;numerical aperture
+
+@dispersion|n.|色散|3
+Because of [dispersion], a prism bends blue light more than red light.|因為色散，稜鏡使藍光彎折的程度大於紅光。|absorption;polarization
+[Dispersion] means that the refractive index changes with the wavelength.|色散是指折射率會隨波長而改變。|absorption;reflection
+Glass with low [dispersion] helps the lens bring all colors to the same point.|低色散玻璃有助於鏡頭把所有顏色聚到同一點。|transmittance;density
+Diamonds show flashes of different colors because of their strong [dispersion].|鑽石會閃現不同顏色的光，是因為它的色散很強。|hardness;absorption
+In a long fiber, [dispersion] makes a short pulse become longer, because its colors travel at different speeds.|在長光纖中，色散會讓短脈衝變長，因為各種顏色的速度不同。|reflection;magnification
+A mirror has no [dispersion], so all colors are reflected at the same angle.|鏡子沒有色散，所以所有顏色都以相同角度反射。|curvature;reflectivity
+
+@fluorescence|n.|螢光（現象）|3|med,chem
+In [fluorescence], a material absorbs UV light and gives off visible light.|在螢光現象中，材料吸收紫外線，並放出可見光。|reflection;refraction
+The [fluorescence] stops almost at once when you turn off the UV lamp.|關掉紫外線燈，螢光幾乎馬上就消失。|curvature;roughness
+We use [fluorescence] to find oil leaks: the dye in the oil glows green under UV light.|我們利用螢光找漏油：油裡的染劑在紫外線下會發出綠光。|magnification;diffraction
+Under the UV lamp, the blue [fluorescence] shows where glue is still left on the lens.|在紫外燈下，藍色螢光會顯示鏡片上哪裡還有殘膠。|shadow;aberration
+The microscope uses blue light to excite the cells and then records their green [fluorescence].|這台顯微鏡用藍光激發細胞，再記錄它們發出的綠色螢光。|absorption;focal length
+Real banknotes show [fluorescence] under UV light, but simple copies do not glow.|真鈔在紫外線下會呈現螢光，但粗糙的影印品不會發光。|transmittance;magnification
+
+# ── 光學元件 ──
+@optical|adj.|光學的|1|semi,auto
+An [optical] sensor counts the bottles by looking for a break in the light beam.|光學感測器藉由偵測光束是否中斷來計算瓶子數量。|acoustic;magnetic
+Our eyes are natural [optical] instruments with a lens that can change its shape.|我們的眼睛是天然的光學儀器，水晶體可以改變形狀。|hydraulic;magnetic
+Dirt and fingerprints are the biggest enemies of [optical] parts such as lenses and mirrors.|灰塵和指紋是鏡片、反射鏡等光學零件最大的敵人。|pneumatic;hydraulic
+An [optical] mouse uses a small light and a camera chip instead of a ball.|光學滑鼠用小燈和相機晶片，取代了滾球。|mechanical;hydraulic
+An [optical] illusion makes two equal lines look different in length.|視錯覺會讓兩條一樣長的線看起來不一樣長。|acoustic;electrical
+This company makes [optical] glass for camera and microscope lenses.|這家公司生產用於相機和顯微鏡鏡片的光學玻璃。|bulletproof;acoustic
+
+@prism|n.|稜鏡|2
+A [prism] splits white light into the colors of the rainbow.|稜鏡把白光分成彩虹的各種顏色。|mirror;shutter
+A [prism] is a solid piece of glass with flat sides, usually in the shape of a triangle.|稜鏡是有平整側面的實心玻璃，通常是三角形。|lens;pinhole
+Binoculars contain [prisms] that turn the upside-down image the right way up.|雙筒望遠鏡裡有稜鏡，能把上下顛倒的影像轉正。|shutter;diffuser
+The light is reflected inside the [prism] and leaves it at 90 degrees.|光在稜鏡內部反射，並以 90 度的方向離開。|slit;shutter
+Because each color bends by a different amount in a [prism], they come out separately.|因為每種顏色在稜鏡裡彎折的程度不同，所以會分開射出。|mirror;pinhole
+A surveyor holds a [prism] on a pole, and it sends the laser beam back to the instrument.|測量員拿著裝在桿子上的稜鏡，把雷射光送回儀器。|slit;light bulb
+
+@beam#2|n.|光束|1|semi,auto
+The laser [beam] is only 2 mm wide when it leaves the machine.|雷射光束離開機器時只有 2 mm 寬。|wavelength;nozzle
+Never put your hand in the path of the [beam], even at low power.|就算功率很低，也絕對不要把手放進光束的路徑。|spectrum;brightness
+Two mirrors guide the [beam] from the laser source to the cutting head.|兩面反射鏡把光束從雷射源導引到切割頭。|threshold;wavelength
+A lens focuses the wide [beam] onto a tiny spot.|透鏡把寬的光束聚焦成一個很小的點。|spectrum;pixel
+The [beam] of the flashlight reached the trees on the other side of the river.|手電筒的光束照到了河對岸的樹。|pixel;fringe
+When a box breaks the [beam] between the sender and the receiver, the counter goes up by one.|當箱子遮斷發射器和接收器之間的光束，計數就加一。|lens;wavelength
+
+@beam splitter|n.|分光鏡|3|auto
+A [beam splitter] sends half of the light to the camera and half to the detector.|分光鏡把一半的光送到相機，另一半送到偵測器。|lens cap;beam dump
+The [beam splitter] is a glass plate that reflects some of the light and lets the rest pass.|分光鏡是一片玻璃，會反射一部分的光，並讓其餘的通過。|diffuser;grating
+Put a [beam splitter] in the path so that two sensors can watch the same spot.|在光路中放一個分光鏡，讓兩個感測器可以觀察同一個點。|beam dump;lens cap
+A 90/10 [beam splitter] takes only 10 percent of the light for the power meter.|90/10 的分光鏡只取 10% 的光給功率計使用。|beam expander;eyepiece
+In an interferometer, a [beam splitter] divides the laser light into two paths.|在干涉儀中，分光鏡把雷射光分成兩條路徑。|beam expander;shutter
+With a 50/50 [beam splitter], the light source and the camera can look at the part from the same direction.|用 50/50 的分光鏡，光源和相機就能從同一個方向對著零件。|lens cap;eyepiece
+
+@filter#3|n.|濾光片；濾鏡|2|auto
+A red [filter] in front of the camera lets only red light through.|相機前的紅色濾鏡只讓紅光通過。|shutter;prism
+Put a special solar [filter] on the telescope before you look at the sun.|用望遠鏡看太陽之前，要先裝上專用的太陽濾光片。|eyepiece;mirror
+The [filter] blocks the light of the welding arc but passes the red laser line.|濾光片會擋住焊接電弧的光，但讓紅色雷射線通過。|aperture;shutter
+Without a [filter] that blocks infrared light, the colors in the picture look strange.|沒有擋住紅外線的濾光片，照片的顏色看起來會很奇怪。|shutter;tripod
+The photographer turned the polarizing [filter] until the reflection on the water was gone.|攝影師轉動偏光鏡，直到水面的反光消失。|eyepiece;shutter
+Each pixel of a color camera has a tiny red, green, or blue [filter] on top of it.|彩色相機的每個像素上方，都有一片微小的紅、綠或藍色濾光片。|mirror;aperture
+
+@bandpass filter|n.|帶通濾光片（只讓某段波長通過）|3|auto
+A [bandpass filter] lets only a certain range of wavelengths through.|帶通濾光片只讓某個範圍的波長通過。|beam expander;polarizer
+Put a 660 nm [bandpass filter] on the lens so that the camera sees only the red LED.|在鏡頭上裝 660 nm 的帶通濾光片，讓相機只看到紅光 LED。|diffuser;lens hood
+The [bandpass filter] removes both shorter and longer wavelengths than the one we need.|帶通濾光片會去除比我們所需波長更短和更長的光。|eyepiece;beam splitter
+With a [bandpass filter], the camera no longer sees the changing daylight in the workshop.|裝上帶通濾光片後，相機就不再受到廠房裡變化的日光影響。|beam expander;eyepiece
+Choose a [bandpass filter] whose center wavelength matches your laser.|選擇中心波長和你的雷射相符的帶通濾光片。|tripod;diffuser
+This [bandpass filter] is 10 nm wide, so it passes light from 527 to 537 nm.|這片帶通濾光片的頻寬是 10 nm，所以會讓 527 到 537 nm 的光通過。|neutral density filter;polarizer
+
+@neutral density filter|n.|中性密度濾光片；減光鏡（ND）|3
+A [neutral density filter] reduces all colors by the same amount, like gray sunglasses.|減光鏡會把所有顏色減弱相同的程度，就像灰色的太陽眼鏡。|bandpass filter;beam splitter
+The beam is too strong for the sensor, so add a [neutral density filter] to weaken it.|光束對感測器來說太強，所以要加一片中性密度濾光片來減弱它。|magnifying glass;ring light
+With a [neutral density filter], the photographer can use a long exposure in bright sunlight.|有了減光鏡，攝影師就能在強烈陽光下長時間曝光。|ring light;magnifying glass
+The [neutral density filter] is gray and does not change the color of the picture.|減光鏡是灰色的，不會改變照片的顏色。|bandpass filter;grating
+Two [neutral density filters] that each pass 10 percent will together pass only 1 percent.|兩片各讓 10% 光線通過的中性密度濾光片，疊在一起只會讓 1% 通過。|magnifying glass;eyepiece
+Use a [neutral density filter] to dim the light without changing the lens opening.|用減光鏡讓光線變暗，就不用改變光圈大小。|lens tissue;ring light
+
+@polarizer|n.|偏光片；偏振片|3|auto
+A [polarizer] lets through only the light that vibrates in one direction.|偏光片只讓朝某個方向振動的光通過。|diffuser;beam expander
+Rotate the [polarizer] on the lens until the glare on the plastic disappears.|轉動鏡頭上的偏光片，直到塑膠上的眩光消失。|tripod;eyepiece
+Two [polarizers] turned 90 degrees to each other block almost all the light.|兩片互相轉成 90 度的偏光片，幾乎會擋住所有的光。|prism;diffuser
+An LCD screen has a [polarizer] on the front and another one on the back.|LCD 螢幕的前面和後面各有一片偏光片。|lens hood;prism
+Put the clear part between two [polarizers] to see the stress in it as colored bands.|把透明零件放在兩片偏光片之間，就能看到應力以彩色條紋呈現。|mirror;diffuser
+The [polarizer] takes away about half of the light from a normal lamp, so we need a longer exposure.|偏光片會去掉一般燈光約一半的光，所以需要更長的曝光。|magnifying glass;tripod
+
+@waveplate|n.|波片（改變偏振狀態的元件）|3
+A quarter-wave [waveplate] can turn linear polarization into circular polarization.|四分之一波片可以把線偏振變成圓偏振。|shutter;diffuser
+Rotate the half-wave [waveplate] by 10 degrees, and the polarization turns by 20 degrees.|把二分之一波片轉 10 度，偏振方向就會轉 20 度。|pinhole;lens hood
+A [waveplate] is made of a crystal in which light travels at two different speeds.|波片是用晶體做成的，光在其中會以兩種不同的速度行進。|pinhole;shutter
+The [waveplate] changes the polarization of the beam, but almost no light is lost.|波片會改變光束的偏振，但幾乎不會損失光。|diffuser;beam dump
+We placed a [waveplate] and a polarizer in the beam to control its power smoothly.|我們在光路中放了波片和偏光片，用來平順地控制功率。|lens cap;tripod
+This [waveplate] is made for 532 nm and will not give the right phase delay at other wavelengths.|這片波片是針對 532 nm 設計的，在其他波長無法產生正確的相位延遲。|diffuser;slit
+
+@diffuser|n.|擴散片；柔光板|2|auto
+Put a white [diffuser] in front of the LED to make the light soft and even.|在 LED 前面放一片白色擴散片，讓光線柔和又均勻。|prism;polarizer
+Without the [diffuser], you can see every single LED reflected in the shiny part.|沒有擴散片的話，亮面零件上會看到每一顆 LED 的倒影。|grating;chiller
+The [diffuser] spreads the light in all directions, so there are no hard shadows.|擴散片會把光往各個方向散開，所以不會有明顯的陰影。|waveplate;grating
+The milky plastic cover of the lamp works as a [diffuser] and hides the bulb.|燈的乳白色塑膠罩有柔光板的作用，看不出裡面的燈泡。|mirror;prism
+The photographer held a thin white cloth in front of the flash as a [diffuser].|攝影師在閃光燈前拿著一塊薄白布，當作柔光板。|tripod;mirror
+A thicker [diffuser] hides the bright spots better but makes the light weaker.|較厚的擴散片更能遮掉亮點，但會讓光變弱。|prism;pinhole
+
+@diffuse|adj.|漫射的；柔和分散的|3
+[Diffuse] light comes from all directions, so it makes only soft shadows.|漫射光來自四面八方，所以只會產生柔和的影子。|coherent;collimated
+On a cloudy day, the light outside is [diffuse], and there are almost no shadows.|陰天時，室外的光是漫射的，幾乎沒有影子。|dazzling;coherent
+A sheet of white paper gives a [diffuse] reflection, not a clear image like a mirror.|白紙產生的是漫反射，不會像鏡子那樣出現清楚的影像。|specular;polarized
+Use [diffuse] lighting for shiny metal, so that no single bright spot appears.|拍亮面金屬時要用漫射照明，才不會出現單一亮點。|collimated;dazzling
+The dome light gives [diffuse] light because it bounces many times inside the white dome.|圓頂光源提供漫射光，因為光在白色圓頂內反射了很多次。|monochromatic;collimated
+Frosted glass turns the hard light of the bulb into soft, [diffuse] light.|毛玻璃把燈泡刺眼的光，變成柔和的漫射光。|dazzling;coherent
+
+@specular|adj.|鏡面反射的|3
+A mirror gives a [specular] reflection: the light leaves in only one direction.|鏡子產生鏡面反射：光只往一個方向離開。|diffuse;fluorescent
+The [specular] reflection from the polished ball shows a clear picture of the lamp.|拋光鋼球的鏡面反射，清楚映出燈的樣子。|diffuse;fluorescent
+Rough paper has almost no [specular] reflection, because it sends light everywhere.|粗糙的紙幾乎沒有鏡面反射，因為它會把光送往四面八方。|diffuse;scattered
+Move the camera away from the [specular] angle, or it will look straight at the reflected lamp.|把相機移開鏡面反射的角度，否則會直接拍到反射的燈。|translucent;diffuse
+On still water you see a [specular] reflection, but small waves break it up.|在平靜的水面上會看到鏡面反射，但小波浪會把它打散。|fluorescent;diffuse
+Polishing the metal increases the [specular] reflection, so it looks like a mirror.|金屬拋光後鏡面反射增加，所以看起來像鏡子。|diffuse;fluorescent
+
+@cylindrical lens|n.|柱面透鏡|3
+A [cylindrical lens] focuses light in only one direction, so it turns a round beam into a line.|柱面透鏡只在一個方向聚光，所以能把圓形光束變成一條線。|beam splitter;polarizer
+The line laser uses a [cylindrical lens] to spread the beam into a thin sheet of light.|線雷射利用柱面透鏡，把光束展開成薄薄的一片光。|polarizer;lens hood
+A [cylindrical lens] is curved along one axis and flat along the other.|柱面透鏡沿著一個軸是彎曲的，沿著另一個軸則是平的。|beam dump;aperture
+Glasses for astigmatism contain a [cylindrical lens] that corrects only one direction.|矯正散光的眼鏡含有柱面透鏡，只矯正一個方向。|beam splitter;diffuser
+The beam from the diode is oval, so a [cylindrical lens] makes it round.|二極體射出的光束是橢圓形，所以用柱面透鏡把它變圓。|neutral density filter;polarizer
+A glass rod works like a [cylindrical lens]: look through it, and letters are stretched in one direction only.|玻璃棒的作用就像柱面透鏡：透過它看，字母只會在一個方向被拉長。|beam splitter;polarizer
+
+@objective lens|n.|物鏡（靠近樣品的鏡頭）|3|semi
+The [objective lens] is the lens closest to the sample in a microscope.|物鏡是顯微鏡中最靠近樣品的鏡頭。|eyepiece;light bulb
+Turn the wheel to change from the 10x [objective lens] to the 50x one.|轉動轉盤，把 10 倍物鏡換成 50 倍的。|eyepiece;light source
+Be careful not to hit the sample with the [objective lens] when you raise the stage.|把載台升高時，小心不要讓物鏡撞到樣品。|eyepiece;power cord
+A 10x eyepiece and a 40x [objective lens] give a total magnification of 400 times.|10 倍目鏡搭配 40 倍物鏡，總放大倍率是 400 倍。|polarizer;light source
+With the 100x [objective lens], the gap between the glass and the sample is less than 1 mm.|使用 100 倍物鏡時，鏡片和樣品之間的距離不到 1 mm。|eyepiece;light source
+Put a drop of oil between the sample and the [objective lens] to get a sharper image.|在樣品和物鏡之間滴一滴油，可以得到更清晰的影像。|eyepiece;light bulb
+
+@eyepiece|n.|目鏡（靠近眼睛的鏡片）|3|sport
+Put your eye close to the [eyepiece] and turn the knob slowly.|把眼睛靠近目鏡，然後慢慢轉動旋鈕。|objective lens;lens cap
+The [eyepiece] is the part of a microscope that you look into.|目鏡是顯微鏡上讓你把眼睛湊上去看的部分。|objective lens;stage
+Take off your glasses if you cannot get close enough to the [eyepiece].|如果眼睛無法靠近目鏡，請把眼鏡拿下來。|light source;objective lens
+Makeup from her eye left a dirty mark on the [eyepiece].|她的眼妝在目鏡上留下了髒汙。|tripod;objective lens
+Our new microscope has a camera and a screen, so it does not need an [eyepiece].|我們的新顯微鏡有相機和螢幕，所以不需要目鏡。|objective lens;light source
+Change the telescope's [eyepiece] to a shorter one, and the moon will look bigger to your eye.|把望遠鏡的目鏡換成焦距較短的，眼睛看到的月亮就會更大。|tripod;lens cap
+
+@aperture|n.|光圈；（鏡頭的）開孔|2|sport,auto
+Open the [aperture] wider to let more light into the camera.|把光圈開大一點，讓更多光進入相機。|tripod;focal length
+A small [aperture] gives a large depth of field but a darker picture.|小光圈可以得到大景深，但照片會比較暗。|focal length;tripod
+The [aperture] is the hole in the lens that light passes through.|光圈是鏡頭裡讓光通過的孔。|tripod;pixel
+Set the [aperture] to f/8 and lock the ring with the small screw.|把光圈設定在 f/8，再用小螺絲鎖住調整環。|wavelength;frame rate
+A wide [aperture] blurs the background, so the face stands out in the photo.|大光圈會讓背景模糊，照片中的臉就更突出。|tripod;exposure time
+In dim light your pupils get bigger, just like the [aperture] of a camera.|在昏暗的光線下，你的瞳孔會變大，就像相機的光圈一樣。|eyepiece;tripod
+
+@iris|n.|可變光圈；（眼睛的）虹膜|3
+The [iris] has thin metal blades that slide to make the opening larger or smaller.|可變光圈有薄金屬葉片，滑動後可以把開口變大或變小。|prism;grating
+Close the [iris] until only the center of the beam passes through.|把可變光圈縮小，直到只有光束中心能通過。|prism;tripod
+Place two [irises] in the path and send the beam through the center of both to align it.|在光路中放兩個可變光圈，讓光束通過兩者的中心來對光。|diffuser;filter
+The [iris] is the colored part of the eye, and it controls how much light gets in.|虹膜是眼睛有顏色的部分，負責控制進入的光量。|retina;eyelid
+Turn the lever on the [iris] to change its hole from 1 mm to 25 mm.|轉動可變光圈上的撥桿，可以把孔從 1 mm 調到 25 mm。|grating;prism
+The door scanner reads the pattern in your [iris], which is different in every person.|門口的掃描器會讀取你虹膜的紋路，每個人都不一樣。|eyelid;eyebrow
+
+@slit|n.|狹縫|3
+Light enters the spectrometer through a narrow [slit] only 20 microns wide.|光從只有 20 微米寬的狹縫進入光譜儀。|lens cap;tripod
+A narrower [slit] gives better detail in the spectrum but lets in less light.|狹縫越窄，光譜細節越清楚，但進來的光也越少。|mirror;tripod
+Light that goes through two thin [slits] makes a pattern of bright and dark lines.|光通過兩條細狹縫後，會形成亮暗相間的圖案。|mirror;lens cap
+The [slit] is long and thin, not round like a pinhole.|狹縫又長又細，不像針孔是圓的。|iris;lens
+We cut a 1 mm [slit] in the metal plate so that only a line of light gets out.|我們在金屬板上切了 1 mm 的狹縫，只讓一條線狀的光射出。|prism;mirror
+Dust in the [slit] blocks part of the light and makes a dark line in the spectrum.|狹縫裡的灰塵擋住部分的光，在光譜上形成一條暗線。|chiller;tripod
+
+@collimate|v.|使（光）準直；變成平行光|3
+Use this lens to [collimate] the light from the fiber into a parallel beam.|用這片透鏡把光纖出來的光準直成平行光束。|scatter;absorb
+If you put a small lamp at the focal point of a lens, the lens will [collimate] its light.|把小燈放在透鏡的焦點上，透鏡就會把它的光變成平行光。|absorb;block
+We need to [collimate] the beam so that it does not get wider over a long distance.|我們必須把光束準直，讓它在長距離中不會變寬。|scatter;diffuse
+The first lens will [collimate] the light, and the second one will focus it onto the steel.|第一片透鏡會把光準直，第二片再把它聚焦到鋼材上。|absorb;block
+To [collimate] the light means to make all its rays parallel.|把光準直，意思是讓所有光線都變成平行。|scatter;reflect
+Move the lens back and forth to [collimate] the beam, and check that its size is the same near and far.|前後移動透鏡把光束準直，並確認它在近處和遠處的大小相同。|absorb;scatter
+
+@beam expander|n.|擴束鏡|3
+The [beam expander] makes the 2 mm laser beam 10 mm wide.|擴束鏡把 2 mm 的雷射光束變成 10 mm 寬。|beam dump;beam splitter
+Use a 5x [beam expander] before the focusing lens to get a smaller spot.|在聚焦鏡之前使用 5 倍擴束鏡，可以得到更小的光點。|beam dump;beam splitter
+A [beam expander] works like a telescope turned backward: a thin beam goes in and a wide one comes out.|擴束鏡就像倒過來用的望遠鏡：細光束進去，寬光束出來。|beam splitter;diffuser
+Without the [beam expander], the narrow beam would burn the coating on the mirror.|沒有擴束鏡的話，細窄的光束會燒壞反射鏡的鍍膜。|ring light;eyepiece
+Turn the ring on the [beam expander] until the wide beam stays parallel.|轉動擴束鏡上的調整環，直到變寬的光束保持平行。|beam splitter;beam dump
+A [beam expander] has at least two lenses, and their focal lengths decide how much wider the beam gets.|擴束鏡至少有兩片透鏡，它們的焦距決定光束會變寬多少。|beam dump;polarizer
+
+@reflector|n.|反射器；反光罩；反光片|2|elec,car
+The [reflector] behind the bulb sends all the light forward.|燈泡後方的反光罩把所有的光往前送。|diffuser;filter
+A bicycle must have a red [reflector] on the back so that drivers can see it at night.|腳踏車後面必須有紅色反光片，讓駕駛在晚上看得到。|shutter;lens cap
+The sensor sends out light, and the [reflector] on the other side sends it back.|感測器發出光，對面的反射器再把它送回來。|absorber;eyepiece
+Clean the [reflector] across the conveyor, or the sensor will not get its own light back.|請清潔輸送帶對面的反射器，否則感測器收不到自己發出的光。|shutter;eyepiece
+Photographers hold a white or silver [reflector] to bounce sunlight onto the face.|攝影師會拿著白色或銀色的反光板，把陽光反射到臉上。|polarizer;prism
+The curved [reflector] in the flashlight turns the light into a narrow beam.|手電筒裡的弧形反光罩，把光變成一道窄窄的光束。|filter;diffuser
+
+@anti-reflective coating|n.|抗反射鍍膜|3|shop
+The [anti-reflective coating] on my glasses reduces the reflections from the computer screen.|我眼鏡上的抗反射鍍膜，可以減少電腦螢幕的反光。|fluorescent dye;mirror finish
+Without an [anti-reflective coating], each glass surface loses about 4 percent of the light.|沒有抗反射鍍膜的話，每個玻璃表面會損失約 4% 的光。|optical axis;focal plane
+The lens looks slightly purple because of its [anti-reflective coating].|鏡片看起來帶點紫色，是因為有抗反射鍍膜。|focal length;optical axis
+The [anti-reflective coating] helps more light pass through the ten lenses in the camera.|抗反射鍍膜讓更多光線能通過相機裡的十片鏡片。|mirror finish;fluorescent dye
+Do not rub the lens with a dry cloth, or you will scratch the [anti-reflective coating].|不要用乾布摩擦鏡片，否則會刮傷抗反射鍍膜。|focal point;optical axis
+This [anti-reflective coating] is designed for 1,064 nm, so it still reflects some visible light.|這種抗反射鍍膜是針對 1,064 nm 設計的，所以仍會反射一些可見光。|fluorescent dye;image sensor
+
+@fused silica|n.|熔融石英|3|mat
+[Fused silica] hardly expands when it gets hot, so it is good for laser windows.|熔融石英受熱時幾乎不膨脹，所以很適合做雷射窗片。|aluminum;polycarbonate
+Unlike normal glass, [fused silica] lets deep ultraviolet light through.|和一般玻璃不同，熔融石英能讓深紫外線通過。|stainless steel;polycarbonate
+[Fused silica] is a very pure glass made of silicon dioxide.|熔融石英是以二氧化矽製成、純度很高的玻璃。|acrylic;sapphire
+The window is made of [fused silica], because plastic would melt near the hot beam.|窗片用熔融石英製成，因為塑膠在高溫光束附近會熔化。|acrylic;polycarbonate
+You can heat [fused silica] with a torch and drop it in water, and it will not crack.|把熔融石英用噴槍加熱再丟進水裡，它也不會裂。|acrylic;concrete
+Most optical fibers are made of [fused silica], because it absorbs so little light.|大多數光纖是用熔融石英製成的，因為它吸收的光非常少。|ceramic;stainless steel
+
+@optical fiber|n.|光纖|2|it,elec
+An [optical fiber] carries data as light instead of electric current.|光纖以光來傳送資料，而不是用電流。|copper wire;power cord
+Do not bend the [optical fiber] too sharply, or light will leak out.|不要把光纖彎得太急，否則光會漏出來。|copper wire;fuel hose
+The laser light travels through a 20-meter [optical fiber] to the cutting head.|雷射光經由 20 公尺長的光纖傳到切割頭。|copper wire;fuel hose
+An [optical fiber] is a glass thread about as thin as a human hair.|光纖是一條和頭髮差不多細的玻璃絲。|power cord;copper wire
+Because an [optical fiber] carries light, noise from nearby motors does not affect the signal.|因為光纖傳送的是光，附近馬達的雜訊不會影響訊號。|antenna;copper wire
+Dust on the end of the [optical fiber] can burn when the laser is switched on.|光纖端面上的灰塵，在雷射開啟時可能會燒起來。|fuel hose;power cord
+
+@cladding|n.|（光纖的）包層；披覆層|3|site
+The [cladding] is the outer glass layer that keeps the light inside the core of the fiber.|包層是外圍的玻璃層，讓光留在光纖的核心裡。|eyepiece;aperture
+Light stays in the core because the [cladding] has a slightly lower refractive index.|光會留在核心，因為包層的折射率稍微低一點。|eyepiece;lens cap
+In this fiber, the core is 9 microns wide and the [cladding] around it is 125 microns.|這條光纖的核心寬 9 微米，外圍的包層則是 125 微米。|slit;fringe
+Strip off the plastic, clean the glass [cladding] with alcohol, and then cut the fiber.|剝除塑膠層，用酒精清潔玻璃包層，然後切斷光纖。|aperture;eyepiece
+If the fiber is bent too much, light escapes from the core into the [cladding].|如果光纖彎得太厲害，光會從核心漏到包層。|aperture;spectrum
+The metal [cladding] on the outside wall protects the building from rain.|外牆的金屬披覆層能保護建築物不受雨淋。|plumbing;foundation
+
+@lens mount|n.|鏡頭接環|3|auto
+The camera has a C-type [lens mount], so this large photo lens will not fit.|這台相機是 C 型接環，所以裝不上這顆大型攝影鏡頭。|shutter speed;image sensor
+You need an adapter, because the two [lens mounts] are different.|你需要轉接環，因為兩者的鏡頭接環不同。|frame rate;focal length
+Screw the lens into the [lens mount] by hand until it stops.|用手把鏡頭旋進接環，直到轉不動為止。|image sensor;aperture
+A loose [lens mount] lets the lens move, and the measurement changes every day.|鏡頭接環鬆動會使鏡頭移動，量測值每天都不一樣。|frame rate;light source
+Check the [lens mount] before you buy a used lens for your camera.|幫相機買二手鏡頭之前，先確認接環規格。|exposure time;lens tissue
+There is dust around the [lens mount], so clean it before you change the lens.|鏡頭接環周圍有灰塵，換鏡頭前請先清乾淨。|shutter speed;frame rate
+
+@lens cap|n.|鏡頭蓋|1|sport
+The picture is completely black because you forgot to take off the [lens cap].|照片全黑，因為你忘了拿掉鏡頭蓋。|tripod;eyepiece
+Put the [lens cap] back on when you are not using the camera.|不用相機時，請把鏡頭蓋蓋回去。|tripod;shutter
+The [lens cap] protects the front glass from dust and scratches.|鏡頭蓋能保護前方玻璃，不沾灰塵也不被刮傷。|eyepiece;tripod
+I lost my [lens cap] on the trip, so I covered the lens with a clean cloth.|我旅行時弄丟了鏡頭蓋，所以用乾淨的布蓋住鏡頭。|shutter;tripod
+A small string ties the [lens cap] to the camera so that you cannot drop it.|一條小繩子把鏡頭蓋綁在相機上，才不會弄掉。|aperture;focus
+Leave the [lens cap] on until the camera is mounted, so no oil gets on the glass.|相機裝好之前不要拿掉鏡頭蓋，才不會有油沾到玻璃。|shutter;pixel
+
+@lens tissue|n.|拭鏡紙|2
+Clean the glass with [lens tissue] and a drop of alcohol, not with a paper towel.|用拭鏡紙加一滴酒精清潔玻璃，不要用廚房紙巾。|sandpaper;steel wool
+[Lens tissue] is very soft and leaves no fibers on the surface.|拭鏡紙非常柔軟，不會在表面留下纖維。|sandpaper;cardboard
+Use each sheet of [lens tissue] only once, or you will drag the dirt across the lens.|每張拭鏡紙只用一次，否則會把髒東西拖過鏡片。|bubble wrap;sandpaper
+Blow off the dust first, and then wipe the lens gently with [lens tissue].|先把灰塵吹掉，再用拭鏡紙輕輕擦拭鏡片。|steel wool;sandpaper
+Wrap the mirror in [lens tissue] before you put it back in its box.|把反射鏡放回盒子之前，先用拭鏡紙包起來。|sandpaper;steel wool
+Keep a pack of [lens tissue] and a bottle of alcohol next to the laser for daily cleaning.|在雷射旁邊放一包拭鏡紙和一瓶酒精，供每天清潔使用。|bubble wrap;sandpaper
+
+@tripod|n.|三腳架|2|sport,site
+Put the camera on a [tripod] so that it does not shake during the long exposure.|把相機架在三腳架上，長時間曝光時才不會晃動。|lens cap;eyepiece
+The [tripod] has three legs that you can make longer or shorter.|三腳架有三隻腳，可以拉長或縮短。|shutter;flashlight
+Set the [tripod] on firm ground, because soft soil lets one leg sink.|把三腳架放在堅固的地面上，因為鬆軟的土會讓一隻腳下陷。|projector;lens
+Without a [tripod], my hands shook and the night photos were blurry.|沒有三腳架，我的手會抖，夜景照片都糊了。|lens cap;reflector
+Fold the legs of the [tripod] before you carry it to the next point.|把三腳架搬到下一個點之前，先把腳收起來。|microscope;projector
+We fixed the laser scanner on top of a [tripod] and scanned the whole hall.|我們把雷射掃描儀固定在三腳架上，掃描了整個廠房。|shutter;eyepiece
+
+@magnifying glass|n.|放大鏡|1|home
+Grandpa uses a [magnifying glass] to read the small print on the medicine box.|爺爺用放大鏡看藥盒上的小字。|telescope;projector
+A [magnifying glass] is a convex lens with a handle.|放大鏡是有握把的凸透鏡。|telescope;microscope
+The boy used a [magnifying glass] to look at an ant on his hand.|小男孩用放大鏡看他手上的螞蟻。|telescope;projector
+Hold the [magnifying glass] close to the board, and you can see the cracked solder joint.|把放大鏡靠近電路板，就能看到裂開的銲點。|telescope;projector
+Do not leave a [magnifying glass] in the sun, because it can focus the light and start a fire.|不要把放大鏡放在太陽下，因為它會聚光而引發火災。|flashlight;tripod
+The jeweler looked at the diamond through a small [magnifying glass].|珠寶商用小型放大鏡看那顆鑽石。|telescope;projector
+
+# ── 成像 ──
+@focal length|n.|焦距|2|sport,auto
+A lens with a longer [focal length] makes distant objects look bigger.|焦距較長的鏡頭，會讓遠處的物體看起來更大。|frame rate;exposure time
+The [focal length] is the distance from the lens to the point where parallel light meets.|焦距是從透鏡到平行光會聚點的距離。|aperture;wavelength
+A zoom lens can change its [focal length], for example from 24 to 70 mm.|變焦鏡頭可以改變焦距，例如從 24 到 70 mm。|refractive index;lens cap
+For a wide view of the room, choose a short [focal length], such as 16 mm.|想拍到寬廣的房間，就選短焦距，例如 16 mm。|wavelength;exposure time
+With a 100 mm [focal length], the beam comes to its smallest spot 100 mm below the lens.|焦距是 100 mm 時，光束會在透鏡下方 100 mm 處縮到最小。|spot size;wavelength
+The stronger the curve of the lens, the shorter its [focal length].|透鏡的彎曲程度越大，焦距就越短。|wavelength;frame rate
+
+@focal plane|n.|焦平面|3|semi
+The image is sharpest exactly at the [focal plane].|影像在焦平面上最清晰。|lens cap;lens mount
+The camera chip must sit in the [focal plane] of the lens, or the picture will be blurred.|相機晶片必須位於鏡頭的焦平面上，否則照片會模糊。|light source;optical fiber
+If the steel plate is not at the [focal plane], the laser spot gets larger and the cut gets worse.|如果鋼板不在焦平面上，雷射光點就會變大，切割品質變差。|lens cap;color temperature
+The two ends of the tilted part are far above and below the [focal plane], so only the middle is clear.|傾斜零件的兩端遠高於或低於焦平面，所以只有中間清楚。|shutter speed;dynamic range
+A good flat-field lens keeps the [focal plane] flat from the center to the corners.|好的平場鏡頭，能讓焦平面從中心到角落都保持平坦。|frame rate;white balance
+Move the stage up until the surface of the sample is in the [focal plane].|把載台往上移，直到樣品表面位於焦平面上。|light source;lens cap
+
+@out of focus|phr.|失焦的；沒對到焦|1|auto,sport
+The background is [out of focus], so only her face is sharp.|背景失焦，所以只有她的臉是清晰的。|out of stock;in phase
+All the photos are [out of focus], because someone turned the ring on the lens.|所有照片都失焦了，因為有人轉動了鏡頭上的調整環。|in step;out of order
+When the laser is [out of focus], the spot is too large to cut the steel.|雷射失焦時，光點會太大，切不斷鋼材。|in phase;up to date
+If the letters look [out of focus], move the camera a little closer or farther away.|如果字看起來沒對到焦，就把相機移近或移遠一點。|out of stock;in a row
+The part was 5 mm too high and [out of focus], so the software could not find its edges.|零件高了 5 mm，影像失焦，所以軟體找不到它的邊緣。|out of date;in phase
+Without my glasses, everything far away looks [out of focus].|我沒戴眼鏡時，遠處的東西看起來都很模糊。|out of order;out of stock
+
+@working distance|n.|工作距離（鏡頭到物體的距離）|2|auto
+The [working distance] is the gap between the front of the lens and the part.|工作距離是鏡頭前端到零件之間的間隔。|focal plane;frame rate
+We need a [working distance] of at least 200 mm so that the robot arm can fit under the lens.|我們需要至少 200 mm 的工作距離，讓機械手臂能進到鏡頭下方。|focal plane;wavelength
+At high magnification, the [working distance] is so short that the lens may hit the sample.|高倍率時工作距離非常短，鏡頭可能會撞到樣品。|frame rate;pulse width
+A longer [working distance] keeps the lens away from the heat and the sparks.|較長的工作距離能讓鏡頭遠離高溫和火花。|exposure time;refractive index
+The camera hangs too low; raise it to the correct [working distance] of 300 mm.|相機掛得太低，請把它升高到 300 mm 的正確工作距離。|wavelength;depth of field
+How much space is there above the conveyor? I need to know the [working distance] before I choose a lens.|輸送帶上方有多少空間？選鏡頭之前，我得先知道工作距離。|exposure time;color temperature
+
+@magnify|v.|放大|2|qc
+This lens can [magnify] a small crack so that it looks ten times bigger.|這片透鏡可以放大細小的裂痕，讓它看起來大十倍。|absorb;polarize
+[Magnify] the image 50 times to see the grain of the metal.|把影像放大 50 倍，就能看到金屬的晶粒。|dim;block
+Concave lenses make things look smaller; they do not [magnify] them.|凹透鏡會讓東西看起來變小，不會放大。|absorb;reflect
+A drop of water on the page can [magnify] the letters under it.|書頁上的一滴水，可以放大底下的字。|polarize;emit
+The microscope can [magnify] the sample up to 1,000 times.|這台顯微鏡最多可以把樣品放大 1,000 倍。|attenuate;transmit
+Dentists wear special glasses that [magnify] the teeth, so they can see tiny holes.|牙醫會戴特殊眼鏡把牙齒放大，才能看到微小的蛀洞。|scatter;attenuate
+
+@sharp#3|adj.|（影像）清晰的|1|auto,sport
+The edges in the picture are [sharp], so the software can measure them accurately.|照片裡的邊緣很清晰，所以軟體能準確量測。|blurry;dim
+Turn the focus ring until the letters look [sharp].|轉動對焦環，直到字看起來清晰為止。|blurry;opaque
+A faster shutter gives a [sharp] picture of the moving part.|快門快一點，就能把移動中的零件拍得很清晰。|blurry;polarized
+The center of the photo is [sharp], but the corners are blurry.|照片的中心很清晰，但角落很模糊。|dim;blurred
+Hold the phone still, or the photo will not be [sharp].|手機要拿穩，不然照片會不清晰。|blurry;colorful
+With the new lens, even the smallest scratches look [sharp] and clear.|換上新鏡頭後，連最細的刮痕看起來都很清晰。|hazy;dazzling
+
+@blur|v./n.|（使）模糊；模糊|2|sport,auto
+Vibration will [blur] the image, so put the camera on a heavy base.|振動會使影像模糊，所以要把相機放在厚重的底座上。|magnify;illuminate
+The part moves during the exposure, and we see a [blur] instead of a sharp edge.|零件在曝光期間移動，所以我們看到的是一片模糊，而不是清晰的邊緣。|contrast;resolution
+Use a short exposure time to avoid motion [blur] on the fast conveyor.|在高速輸送帶上，要用短的曝光時間來避免動態模糊。|contrast;brightness
+A large aperture can [blur] the background and make the person stand out.|大光圈可以使背景模糊，讓人物更突出。|magnify;sharpen
+The fan turned so fast that its blades became a [blur].|風扇轉得很快，葉片看起來變成一片模糊。|reflection;shadow
+Oil on the lens will [blur] the picture, so wipe it off.|鏡頭上的油會使照片模糊，所以要擦掉。|sharpen;magnify
+
+@image|n.|影像；圖像|1|auto,it
+The camera sends an [image] of each part to the computer.|相機把每個零件的影像傳到電腦。|aperture;lens
+The [image] on the screen is dark, because the lamp is broken.|螢幕上的影像很暗，因為燈壞了。|shutter;eyepiece
+Save every [image] of a bad part so that we can train the software.|把每張不良品的影像存起來，才能用來訓練軟體。|lens;aperture
+A lens in our eye forms an [image] on the back of the eye.|我們眼睛裡的水晶體，會在眼球後方形成影像。|aperture;pixel
+The [image] has 5 million pixels and takes up 5 MB.|這張影像有 500 萬像素，佔 5 MB。|shutter;light source
+In a flat mirror, your [image] looks as far behind the glass as you are in front of it.|在平面鏡中，你的影像看起來和鏡面的距離，等於你站在鏡前的距離。|wavelength;filter
+
+@imaging|n.|成像；影像技術|3|med,semi
+Medical [imaging], such as X-rays and MRI, lets doctors look inside the body.|X 光和 MRI 等醫學影像技術，讓醫生能看到身體內部。|lighting;polishing
+Thermal [imaging] shows hot spots in the electrical cabinet as bright areas.|熱成像會把電氣櫃裡的過熱點顯示成亮區。|insulation;expansion
+For clear [imaging] of small parts, both the lens and the lighting matter.|要讓小零件成像清楚，鏡頭和打光都很重要。|storage;polishing
+Infrared [imaging] lets us look through the silicon and see the marks on the other side.|紅外線成像讓我們能透過矽，看到另一面的標記。|heating;welding
+The new [imaging] system takes pictures of the whole wafer in ten seconds.|新的成像系統十秒就能拍完整片晶圓。|cooling;lubrication
+3D [imaging] measures the height of every solder ball, not just its position.|3D 成像能量測每顆錫球的高度，而不只是位置。|printing;polishing
+
+@image sensor|n.|影像感測器|2|auto,elec
+The [image sensor] in a camera changes light into electric signals.|相機裡的影像感測器把光轉換成電訊號。|eyepiece;light source
+Dust on the [image sensor] leaves a dark spot at the same place in every photo.|影像感測器上的灰塵，會在每張照片的同一個位置留下黑點。|light source;tripod
+This [image sensor] has 12 million pixels, each 3.45 microns wide.|這顆影像感測器有 1,200 萬個像素，每個寬 3.45 微米。|neutral density filter;eyepiece
+A larger [image sensor] collects more light, so photos taken at night look better.|影像感測器越大，收集的光越多，所以夜間照片會更好看。|lens cap;memory card
+Digital cameras use an [image sensor] instead of film.|數位相機使用影像感測器，而不是底片。|eyepiece;diffuser
+When the [image sensor] gets hot, the picture shows more noise.|影像感測器變熱時，照片的雜訊會增加。|lens hood;lens cap
+
+@shutter|n.|（相機的）快門；百葉窗|2|sport,home
+A fast [shutter] freezes the motion of the machine in the photo.|快速的快門能在照片中凝結機器的動作。|filter;tripod
+Press the [shutter] button halfway to focus, and then press it all the way.|先半按快門鍵對焦，再完全按下去。|eyepiece;aperture
+The [shutter] opens for only 1/1000 of a second to let light reach the sensor.|快門只打開 1/1000 秒，讓光照到感測器。|prism;grating
+A safety [shutter] closes and stops the laser beam when the door is opened.|門一打開，安全快門就會關閉並擋住雷射光束。|lens;prism
+The [shutter] stayed open too long, so the running dog is just a blur.|快門開得太久，所以奔跑的狗只剩一片模糊。|tripod;filter
+Set the [shutter] speed to 1/500 to photograph the water drops.|把快門速度設定在 1/500 秒來拍水滴。|aperture;wavelength
+
+@inverted|adj.|倒立的；上下顛倒的|3
+The image on the camera chip is [inverted], so the software turns it the right way up.|相機晶片上的影像是倒立的，所以軟體會把它轉正。|translucent;blurry
+In many telescopes the moon looks [inverted], with its north side at the bottom.|在許多望遠鏡裡，月亮看起來是顛倒的，北側在下方。|opaque;monochromatic
+A pinhole camera makes an [inverted] image: the tree seems to hang from the top.|針孔相機產生倒立的影像：樹看起來像從上方垂下來。|opaque;polarized
+The image in a spoon is [inverted], because the inside of the spoon is concave.|湯匙裡的影像是倒立的，因為湯匙內側是凹面。|invisible;transparent
+An [inverted] microscope looks at the sample from below instead of from above.|倒立式顯微鏡從下方觀察樣品，而不是從上方。|polarized;concave
+Move the sample left, and it goes right in the eyepiece, because the image is [inverted].|把樣品往左移，在目鏡裡卻往右跑，因為影像是顛倒的。|blurry;dim
+
+@aberration|n.|像差|3|semi
+An [aberration] is an error of the lens that makes the image less than perfect.|像差是鏡頭造成的誤差，使影像無法完美。|aperture;reflection
+Even a perfectly made simple lens has some [aberration] and cannot focus all rays at one point.|就算製作完美，單片透鏡仍有像差，無法把所有光線聚到同一點。|polarization;illumination
+Designers combine several lenses so that the [aberration] of one cancels that of another.|設計師會組合多片透鏡，讓彼此的像差互相抵銷。|magnification;brightness
+Closing the aperture a little often reduces the [aberration] and makes the image sharper.|把光圈縮小一點，通常能減少像差，讓影像更清晰。|focal length;contrast
+Bending the mirror by a few nanometers can correct the [aberration] of the system.|讓反射鏡彎曲幾奈米，就能修正系統的像差。|frame rate;color temperature
+An expensive microscope lens has very little [aberration], so even tiny details look clear.|昂貴的顯微鏡鏡頭像差很小，所以連微小的細節都很清楚。|magnification;resolution
+
+@chromatic aberration|n.|色像差（不同顏色對焦位置不同）|3|auto
+[Chromatic aberration] appears as purple or green lines around bright objects.|色像差會在明亮物體的周圍出現紫色或綠色的線。|vignetting;motion blur
+A lens bends blue light more than red light, and this causes [chromatic aberration].|透鏡讓藍光彎折得比紅光多，因此造成色像差。|motion blur;stray light
+With only one color of light, [chromatic aberration] is no longer a problem.|只用一種顏色的光，色像差就不再是問題。|vibration;motion blur
+Two kinds of glass are glued together to reduce the [chromatic aberration] of the lens.|把兩種玻璃膠合在一起，可以減少鏡頭的色像差。|motion blur;shutter speed
+Because of [chromatic aberration], the red image is slightly larger than the blue one.|因為色像差，紅色影像比藍色影像稍大。|image noise;motion blur
+Mirrors reflect all colors in the same way, so they have no [chromatic aberration].|鏡子對所有顏色的反射都一樣，所以沒有色像差。|reflectivity;focal length
+
+@distortion#2|n.|（影像的）畸變；變形|3|auto
+Because of lens [distortion], straight lines near the edge of the picture look curved.|因為鏡頭畸變，靠近畫面邊緣的直線看起來是彎的。|contrast;brightness
+A very wide lens shows strong [distortion]: the door frame bends outward like a barrel.|超廣角鏡頭的畸變很明顯：門框像木桶一樣往外彎。|magnification;contrast
+Take a picture of a checkerboard to correct the [distortion] of the lens.|拍一張棋盤格的照片，用來校正鏡頭的畸變。|focal length;wavelength
+The [distortion] is only 0.1 percent, so squares still look like squares.|畸變只有 0.1%，所以正方形看起來還是正方形。|sharpness;aperture
+Before we measure in the corners of the image, the software must remove the [distortion].|在影像角落量測之前，軟體必須先消除畸變。|resolution;focal plane
+Her nose looks too big in the photo because of the [distortion] at such a short distance.|因為距離太近造成的變形，照片裡她的鼻子看起來太大。|resolution;contrast
+
+@astigmatism|n.|像散；散光|3|med
+I have [astigmatism], so vertical lines look clearer to me than horizontal ones.|我有散光，所以我看直線比橫線清楚。|color blindness;hearing loss
+With [astigmatism], the laser spot is an oval that turns 90 degrees as you move through the focus.|有像散時，雷射光點是橢圓形，通過焦點前後會轉 90 度。|magnification;polarization
+A tilted lens adds [astigmatism], and the round spot becomes a short line.|傾斜的透鏡會造成像散，使圓形光點變成短線。|absorption;brightness
+The eye doctor said my [astigmatism] can be corrected with special contact lenses.|眼科醫生說，我的散光可以用特殊的隱形眼鏡矯正。|toothache;hearing loss
+The lines are sharp in one direction and blurry in the other, which is a sign of [astigmatism].|線條在一個方向清晰，在另一個方向模糊，這就是像散的徵兆。|vignetting;overexposure
+[Astigmatism] happens when the front of the eye is curved more in one direction than in the other.|眼睛前方在某個方向的彎曲程度比另一個方向大，就會產生散光。|color blindness;pregnancy
+
+@vignetting|n.|暗角（影像四角變暗）|3
+[Vignetting] makes the corners of the photo darker than the center.|暗角會讓照片的四個角落比中心暗。|motion blur;polarization
+The lens hood is too long and causes [vignetting] in all four corners.|遮光罩太長，使四個角落都出現暗角。|overexposure;chromatic aberration
+Open the picture in the software and brighten the corners to remove the [vignetting].|在軟體裡打開照片，把角落調亮以消除暗角。|motion blur;overexposure
+[Vignetting] is easy to see in a photo of a white wall: only the middle looks truly white.|拍白牆時很容易看出暗角：只有中間看起來是真正的白色。|motion blur;chromatic aberration
+The lens is too small for this big sensor, so there is strong [vignetting] at the edges.|這顆鏡頭對大感測器來說太小，所以邊緣有很重的暗角。|overexposure;magnification
+Closing the aperture reduces the [vignetting], and the corners get as bright as the middle.|縮小光圈可以減少暗角，角落就會和中間一樣亮。|depth of field;image noise
+
+@spherical|adj.|球面的；球形的|2|math
+A [spherical] lens has a surface like part of a ball.|球面透鏡的表面就像球的一部分。|cylindrical;flat
+Polishing a [spherical] surface is easy, because the curve is the same everywhere.|拋光球面很容易，因為每個地方的曲率都一樣。|conical;rectangular
+Drops of water in space are perfectly [spherical], like little balls.|太空中的水滴是完美的球形，就像小球一樣。|cylindrical;flat
+A round bubble works like a small [spherical] lens inside the glass.|圓形的氣泡就像玻璃裡的一片小球面透鏡。|flat;rectangular
+[Spherical] aberration means that rays near the edge of the lens focus at a different point from the center rays.|球面像差是指靠近鏡片邊緣的光線，和中心光線聚焦在不同的點。|triangular;rectangular
+The end of the pin is [spherical], so it touches the flat plate at only one point.|銷的末端是球形，所以只有一個點接觸到平板。|cylindrical;square
+
+@aspheric|adj.|非球面的|3
+An [aspheric] lens has a curve that changes from the center to the edge.|非球面透鏡的曲率從中心到邊緣會變化。|spherical;flat
+One [aspheric] lens can replace two or three normal ones, so the camera gets lighter.|一片非球面鏡可以取代兩三片一般鏡片，所以相機更輕。|opaque;fluorescent
+It is hard to polish an [aspheric] surface, because it is not part of a simple ball.|非球面很難拋光，因為它不是單純球面的一部分。|spherical;flat
+Phone cameras use tiny molded [aspheric] lenses to stay thin and still give sharp images.|手機相機使用微小的模造非球面鏡片，既能維持輕薄，影像又清晰。|opaque;reflective
+The [aspheric] shape brings the edge rays and the center rays to the same point.|非球面的形狀，能讓邊緣光線和中心光線聚到同一點。|flat;rectangular
+Glasses with [aspheric] lenses look flatter and make your eyes look more natural.|非球面鏡片的眼鏡看起來比較平，眼睛看起來也更自然。|opaque;fluorescent
+
+@radius of curvature|n.|曲率半徑|3|math
+A flat mirror has an infinite [radius of curvature].|平面鏡的曲率半徑是無限大。|focal plane;reflectivity
+The smaller the [radius of curvature], the more strongly the lens surface bends.|曲率半徑越小，鏡片表面就彎得越厲害。|refractive index;working distance
+For a concave mirror, the focal length is half of the [radius of curvature].|凹面鏡的焦距是曲率半徑的一半。|refractive index;wavelength
+The lens surface is part of a ball with a [radius of curvature] of 50 mm.|這個鏡片表面是一顆球的一部分，曲率半徑是 50 mm。|wavelength;working distance
+Tolerance on the [radius of curvature] is 0.1 percent, so check both surfaces of the lens carefully.|曲率半徑的公差是 0.1%，所以要仔細檢查鏡片的兩面。|color temperature;frame rate
+Both sides of the lens have the same [radius of curvature], so you can mount it either way.|這片透鏡兩面的曲率半徑相同，所以哪一面朝前安裝都可以。|working distance;exposure time
+
+@optical axis|n.|光軸|3|auto
+The [optical axis] is a straight line through the center of every lens in the system.|光軸是一條直線，通過系統中每片透鏡的中心。|focal length;aperture
+The part must be perpendicular to the [optical axis] of the camera, or a circle will look like an oval.|零件必須和相機的光軸垂直，否則圓形看起來會像橢圓。|focal length;depth of field
+Light that travels along the [optical axis] passes straight through the lens.|沿著光軸行進的光，會直直穿過透鏡。|shadow;depth of field
+If one lens is off the [optical axis] by 0.1 mm, the image gets worse.|如果有一片透鏡偏離光軸 0.1 mm，影像就會變差。|spectrum;focal length
+Center the nozzle on the [optical axis] so that the beam comes out through the middle of the hole.|把噴嘴對準光軸中心，讓光束從孔的正中央射出。|wavelength;light source
+Slide the lens back and forth along the [optical axis] to focus the image.|讓透鏡沿著光軸前後滑動來對焦。|exposure time;focal plane
+
+@optical path|n.|光路；光程|3|auto
+The [optical path] goes from the laser through two mirrors and a lens to the workpiece.|光路從雷射出發，經過兩面反射鏡和一片透鏡，到達工件。|depth of field;focal length
+Keep the [optical path] closed, so that no dust or hands can get into the beam.|光路要保持封閉，灰塵和手才不會進到光束裡。|refractive index;wavelength
+Clean every mirror in the [optical path] if the power at the end is too low.|如果末端的功率太低，就清潔光路上的每一面反射鏡。|field of view;spectrum
+Adding a glass plate makes the [optical path] slightly longer, because light is slower in glass.|加一片玻璃板會讓光程稍微變長，因為光在玻璃中比較慢。|wavelength;frequency
+We folded the [optical path] with two mirrors to make the machine smaller.|我們用兩面反射鏡把光路摺起來，讓機器變小。|spectrum;light source
+Something is blocking the [optical path], because no light reaches the detector.|有東西擋住了光路，因為沒有光到達偵測器。|focal length;resolution
+
+@angle of incidence|n.|入射角|3|math
+The [angle of incidence] equals the angle of reflection when light hits a mirror.|光照到鏡子時，入射角等於反射角。|focal length;refractive index
+The [angle of incidence] is measured from a line perpendicular to the surface.|入射角是從垂直於表面的線開始量的。|focal length;refractive index
+At an [angle of incidence] of zero, the beam hits the surface straight on.|入射角是零度時，光束垂直照在表面上。|focal length;wavelength
+The coating works best at an [angle of incidence] of 45 degrees.|這種鍍膜在入射角 45 度時效果最好。|wavelength;working distance
+As the [angle of incidence] gets close to 90 degrees, even dark glass reflects like a mirror.|當入射角接近 90 度時，連深色玻璃也會像鏡子一樣反光。|color temperature;working distance
+Change the [angle of incidence] by turning the mirror, and the reflected spot moves on the wall.|轉動鏡子來改變入射角，牆上的反射光點就會移動。|refractive index;spectrum
+
+@incident#2|adj.|入射的（照到表面的）|3
+The [incident] beam hits the mirror, and the reflected beam leaves it at the same angle.|入射光束照到鏡子，反射光束則以相同的角度離開。|opaque;concave
+About 4 percent of the [incident] light is reflected at the glass surface.|約有 4% 的入射光會在玻璃表面反射。|opaque;concave
+Compare the [incident] power with the power behind the filter to calculate the loss.|把入射功率和濾光片後的功率相比，就能算出損失。|concave;hydraulic
+Draw the [incident] ray in blue and the reflected ray in red.|把入射光線畫成藍色，反射光線畫成紅色。|opaque;convex
+A black surface absorbs almost all of the [incident] light and gets warm.|黑色表面幾乎會吸收所有的入射光，並且變熱。|concave;opaque
+For a flat mirror, the [incident] angle and the reflected angle are always equal.|對平面鏡來說，入射角和反射角永遠相等。|fluorescent;opaque
+
+@normal#2|n.|法線（垂直於表面的線）|3|math
+The [normal] is an imaginary line that stands at 90 degrees to the surface.|法線是一條假想的線，和表面成 90 度。|fringe;aperture
+Measure the angle between the beam and the [normal], not between the beam and the surface.|要量光束和法線之間的夾角，而不是光束和表面之間的夾角。|spectrum;aperture
+When light enters glass from air, it bends toward the [normal].|光從空氣進入玻璃時，會往法線的方向偏折。|spectrum;filter
+Draw the [normal] to the surface as a dashed line at the point where the ray hits.|在光線照到的那一點，用虛線畫出表面的法線。|pixel;shadow
+On a curved surface, the direction of the [normal] changes from point to point.|在曲面上，每一點的法線方向都不同。|aperture;wavelength
+The incoming ray, the reflected ray, and the [normal] all lie in one plane.|入射光線、反射光線和法線都在同一個平面上。|brightness;frequency
+
+@oblique|adj.|斜的；斜向的|3|math
+[Oblique] lighting from a low side angle makes small scratches cast long shadows.|從側面低角度斜射的照明，會讓細小刮痕拉出長長的影子。|vertical;coaxial
+Light that hits the glass at an [oblique] angle is reflected more than light that hits it straight on.|斜斜照到玻璃的光，比垂直照射的光反射得更多。|vertical;perpendicular
+The camera looks at the plate from an [oblique] direction, so the square looks like a trapezoid.|相機從斜向看著板子，所以正方形看起來像梯形。|perpendicular;vertical
+The setting sun sends [oblique] rays into the room and lights up the dust on the floor.|夕陽把斜射的光線送進房間，照亮地板上的灰塵。|vertical;ultrasonic
+An [oblique] line is neither horizontal nor vertical.|斜線既不是水平線，也不是垂直線。|perpendicular;level
+The laser hits the surface at an [oblique] angle of 30 degrees, so its round spot becomes an oval.|雷射以 30 度的斜角照到表面，所以圓形光點變成橢圓。|vertical;coaxial
+
+@total internal reflection|n.|全反射|3
+[Total internal reflection] keeps the light inside the optical fiber.|全反射讓光一直留在光纖裡。|chromatic aberration;depth of field
+A prism in binoculars uses [total internal reflection], so it needs no silver coating.|雙筒望遠鏡裡的稜鏡利用全反射，所以不需要鍍銀。|motion blur;chromatic aberration
+[Total internal reflection] happens only when light goes from glass or water toward air, not the other way.|只有當光從玻璃或水射向空氣時，才會發生全反射，反過來則不會。|motion blur;depth of field
+If the angle is large enough, no light leaves the water, and we call this [total internal reflection].|如果角度夠大，光就完全不會離開水面，這稱為全反射。|motion blur;chromatic aberration
+Diamonds are cut so that [total internal reflection] sends the light back out of the top.|鑽石的切割方式，是讓全反射把光從頂部送回來。|vignetting;depth of field
+Water touching the glass can stop the [total internal reflection], and the rain sensor on a windshield uses this effect.|水碰到玻璃會破壞全反射，擋風玻璃上的雨滴感測器就是利用這個效應。|color temperature;motion blur
+
+@converge#2|v.|（光線）會聚|3
+A convex lens makes parallel rays [converge] at one point.|凸透鏡使平行光線會聚在一點。|scatter;diverge
+The beams from the three lasers [converge] on the same spot and heat it quickly.|三台雷射的光束會聚在同一點，很快把它加熱。|diverge;flicker
+After the lens, the rays [converge] at the focus and then spread out again.|通過透鏡後，光線在焦點會聚，然後再次散開。|flicker;scatter
+A concave mirror can make sunlight [converge] and heat water in a solar cooker.|凹面鏡可以讓陽光會聚，在太陽能爐裡把水加熱。|diverge;flicker
+The rays do not [converge] behind a concave lens; they spread apart.|光線在凹透鏡後方不會會聚，而是散開。|flicker;vaporize
+If the light does not [converge] exactly on the retina, we see a blurry image.|如果光沒有準確會聚在視網膜上，我們看到的影像就會模糊。|diverge;flicker
+
+@diverge|v.|（光線）發散；分開|3|math
+A concave lens makes parallel rays [diverge].|凹透鏡使平行光線發散。|converge;cure
+Light from a diode laser starts to [diverge] at once, so put a lens close to it.|二極體雷射的光一射出就開始發散，所以要把透鏡放在很近的地方。|converge;freeze
+After the focus, the rays [diverge] and the spot gets bigger again.|過了焦點之後，光線會發散，光點又再變大。|converge;freeze
+A laser beam does [diverge] a little, so it is much wider after 10 kilometers.|雷射光束還是會稍微發散，所以 10 公里後會寬得多。|vibrate;converge
+The two roads [diverge] after the bridge: one goes north and the other goes east.|兩條路過橋後就分開了：一條往北，另一條往東。|converge;overlap
+Without a collimating lens, the light will [diverge], and most of it will miss the detector.|沒有準直鏡的話，光會發散，大部分都照不到偵測器。|converge;cure
+
+@deflect|v.|使偏轉；使偏向|3|hyd
+Two small moving mirrors [deflect] the beam in the X and Y directions.|兩面會動的小反射鏡，使光束往 X 和 Y 方向偏轉。|absorb;attenuate
+The prism will [deflect] the beam by a few degrees to the left.|稜鏡會使光束往左偏轉幾度。|absorb;magnify
+A metal plate can [deflect] the sparks away from the operator.|金屬板可以把火花擋開，不會飛向操作員。|emit;absorb
+Tilt the mirror by 1 degree to [deflect] the beam by 2 degrees.|把反射鏡傾斜 1 度，光束就會偏轉 2 度。|attenuate;scatter
+Hot air above the furnace can [deflect] the laser beam and move the spot sideways.|爐子上方的熱空氣會使雷射光束偏轉，讓光點往旁邊移動。|engrave;absorb
+The goalkeeper managed to [deflect] the ball over the bar with his fingertips.|守門員用指尖把球撥出橫樑之外。|absorb;focus
+
+@ghost image|n.|鬼影|3|auto
+Light reflected between two lenses makes a [ghost image] next to the real one.|光在兩片鏡片之間反射，會在真正的影像旁邊形成鬼影。|focal plane;blind spot
+We saw a weak [ghost image] of the lamp on the other side of the picture.|我們在畫面的另一側看到燈的淡淡鬼影。|white balance;focal length
+Better coatings on the lenses will get rid of the [ghost image].|鏡片上更好的鍍膜可以消除鬼影。|focal length;image sensor
+The double glass of the window gives a [ghost image], so you see two moons instead of one.|雙層玻璃窗會產生鬼影，所以你會看到兩個月亮。|focal plane;light source
+The software counted the [ghost image] as a second part, but there was only one.|軟體把鬼影算成第二個零件，但其實只有一個。|white balance;depth of field
+Night photos of street lights often show a green [ghost image] caused by reflections inside the lens.|拍夜晚的路燈時，常會出現鏡頭內部反射造成的綠色鬼影。|focal plane;field of view
+
+@region of interest|n.|感興趣區域（影像中要分析的範圍）|3|it
+Draw a box around the screw hole as the [region of interest], and the software will ignore the rest.|在螺絲孔周圍畫一個框當作感興趣區域，軟體就會忽略其他部分。|light source;focal length
+A smaller [region of interest] makes the inspection faster, because fewer pixels are processed.|感興趣區域越小，檢查越快，因為要處理的像素較少。|working distance;light source
+The label was outside the [region of interest], so the software did not check it.|標籤在感興趣區域之外，所以軟體沒有檢查它。|focal length;frame rate
+Set one [region of interest] for each letter that you want to read.|為每個要讀取的字母各設定一個感興趣區域。|dynamic range;focal length
+The part moved to the left, so the [region of interest] must move with it.|零件往左移動了，所以感興趣區域也必須跟著移動。|color temperature;frame rate
+The camera sends only the [region of interest], not the whole picture, to save time.|為了節省時間，相機只傳送感興趣區域，而不是整張影像。|working distance;light source
+
+@dynamic range|n.|動態範圍（能同時分辨的最暗到最亮範圍）|3|auto,elec
+A camera with a high [dynamic range] shows details in both the bright sky and the dark shadows.|高動態範圍的相機，能同時呈現明亮天空和暗處陰影的細節。|focal length;frame rate
+The [dynamic range] is the ratio between the brightest and the darkest signal that the sensor can record.|動態範圍是感測器能記錄的最亮和最暗訊號之間的比值。|frame rate;wavelength
+The shiny weld and the black plate need more [dynamic range] than this sensor can offer.|亮晶晶的焊道和黑色鋼板，需要的動態範圍超過這顆感測器的能力。|focal length;working distance
+Take three pictures at different exposures and combine them to increase the [dynamic range].|用不同的曝光拍三張再合成，就能提高動態範圍。|working distance;magnification
+Our eyes have a huge [dynamic range]: we can see under the stars and in bright sunlight.|我們眼睛的動態範圍非常大：在星光下和大太陽下都看得見。|color temperature;wavelength
+The [dynamic range] is too small, so the bright areas are pure white and the dark areas are pure black.|動態範圍太小，所以亮處一片死白，暗處一片死黑。|focal length;field of view
+
+@signal-to-noise ratio|n.|訊噪比；信噪比|3|elec
+A stronger light improves the [signal-to-noise ratio] of the image, and it looks less grainy.|較強的光能改善影像的訊噪比，看起來顆粒感較少。|depth of field;working distance
+The [signal-to-noise ratio] tells you how much stronger the useful signal is than the random noise.|訊噪比告訴你，有用的訊號比隨機雜訊強多少。|refractive index;duty cycle
+Taking the average of 16 pictures makes the [signal-to-noise ratio] about four times better.|把 16 張影像取平均，訊噪比大約會變成四倍。|field of view;focal length
+With a poor [signal-to-noise ratio], weak defects are lost in the noise.|訊噪比不好時，微弱的缺陷會被雜訊蓋過去。|working distance;pulse width
+Cooling the detector reduces its noise and raises the [signal-to-noise ratio].|冷卻偵測器可以降低雜訊，提高訊噪比。|refractive index;focal length
+The signal is 100 mV and the noise is 1 mV, so the [signal-to-noise ratio] is 100 to 1.|訊號是 100 mV，雜訊是 1 mV，所以訊噪比是 100 比 1。|duty cycle;focal length
+
+@wide-angle|adj.|廣角的|2|sport
+A [wide-angle] lens can fit the whole room into one picture.|廣角鏡頭可以把整個房間拍進一張照片裡。|telephoto;magnetic
+Use the [wide-angle] camera on your phone if you cannot step back any farther.|如果沒辦法再往後退，就用手機的廣角鏡頭。|telephoto;infrared
+We mounted one [wide-angle] camera in the corner to watch the entire workshop.|我們在角落裝了一台廣角攝影機，監看整個廠房。|telephoto;handheld
+A [wide-angle] lens has a short focal length and makes near things look larger than far ones.|廣角鏡頭的焦距短，會讓近的東西看起來比遠的大很多。|telephoto;polarized
+For the group photo of forty people, he changed to a [wide-angle] lens.|為了拍四十人的合照，他換上了廣角鏡頭。|telephoto;opaque
+The backup camera uses a [wide-angle] lens so that the driver can see both corners behind the car.|倒車鏡頭使用廣角鏡頭，讓駕駛看得到車後的兩個角落。|telephoto;cylindrical
+
+@telephoto|adj.|望遠的（長焦距）|3|sport
+He used a [telephoto] lens to take a close picture of a bird on a faraway tree.|他用望遠鏡頭拍下遠處樹上一隻鳥的特寫。|wide-angle;polarized
+A [telephoto] lens has a long focal length and a narrow field of view.|望遠鏡頭的焦距長，視野窄。|wide-angle;cylindrical
+Sports photographers sit far from the players, so they need big [telephoto] lenses.|體育攝影師坐得離球員很遠，所以需要大型望遠鏡頭。|wide-angle;fluorescent
+Through the [telephoto] lens, we could read the label on top of the tower from the ground.|透過望遠鏡頭，我們在地面就能看清塔頂上的標籤。|wide-angle;opaque
+Hold a [telephoto] lens very still, because even a tiny shake blurs the distant subject.|望遠鏡頭要拿得很穩，因為一點點晃動就會使遠處的主體模糊。|wide-angle;fluorescent
+This [telephoto] lens is too long for the small room; it shows only one chair.|這顆望遠鏡頭對小房間來說太長，只拍得到一張椅子。|wide-angle;transparent
+
+@close-up|n.|特寫；近拍|2|sport
+Please send me a [close-up] of the serial number, because I can't read it in this photo.|請傳一張序號的特寫給我，這張照片裡我看不清楚。|landscape;floor plan
+Take one photo of the whole machine and one [close-up] of the broken gear.|拍一張整台機器的照片，再拍一張壞掉齒輪的特寫。|landscape;blueprint
+In the [close-up], you can see every tooth mark on the cut edge.|在特寫照片裡，看得到切割邊緣的每一道齒痕。|group photo;floor plan
+The [close-up] of the flower shows tiny drops of water on its leaves.|這張花的特寫，拍出了葉子上的小水滴。|floor plan;landscape
+For a [close-up] of the weld, switch your phone to macro mode and move in to 5 cm.|要拍焊道的特寫，請把手機切換到微距模式，靠近到 5 公分。|landscape;group photo
+The report needs a [close-up] of the crack with a ruler next to it.|報告裡需要一張裂痕的特寫，旁邊要放一把尺。|landscape;group photo
+
+# ── 照明與顏色 ──
+@illuminate|v.|照亮；照明|2|auto,home
+Two LED bars [illuminate] the part from both sides so that there are no shadows.|兩條 LED 燈條從兩側照亮零件，所以沒有陰影。|obscure;polish
+Small lamps [illuminate] the path in the garden at night.|晚上有小燈照亮花園裡的步道。|darken;block
+Use a flashlight to [illuminate] the inside of the hole while you look for burrs.|找毛邊時，用手電筒照亮孔的內部。|darken;engrave
+One lamp is not enough to [illuminate] such a large stage.|一盞燈不夠照亮這麼大的舞台。|obscure;magnify
+The microscope can [illuminate] the sample from below or from above.|這台顯微鏡可以從下方或上方照亮樣品。|darken;vaporize
+The full moon was bright enough to [illuminate] the road.|滿月亮得足以照亮道路。|obscure;absorb
+
+@illumination|n.|照明；照度|3|auto,semi
+Good [illumination] is as important as a good camera for finding scratches.|要找出刮痕，良好的照明和好相機一樣重要。|insulation;lubrication
+The [illumination] is not even: the left side of the image is darker than the right.|照明不均勻：影像左側比右側暗。|focal length;magnification
+Change the angle of the [illumination] until the engraved letters show clearly.|改變照明的角度，直到刻字清楚顯現。|resolution;insulation
+Dark-field [illumination] makes tiny dust shine like stars on a black background.|暗場照明會讓微小的灰塵像黑色背景上的星星一樣發亮。|magnification;ventilation
+The workshop has poor [illumination], so workers cannot read the scale without a lamp.|廠房照明不佳，工人沒有燈就看不清刻度。|ventilation;insulation
+The [illumination] on the inspection table must be at least 1,000 lux.|檢查桌上的照度必須至少有 1,000 勒克斯。|ventilation;resolution
+
+@lux|n.|勒克斯（照度單位）|3|safety
+The meter shows 500 [lux] on the desk, which is enough for reading.|儀器顯示桌面是 500 勒克斯，足夠閱讀。|watt;decibel
+Direct sunlight can reach 100,000 [lux], but a dark street at night has less than 10.|直射的陽光可達 100,000 勒克斯，但夜晚昏暗的街道還不到 10。|decibel;nanometer
+[Lux] is the unit for how much light falls on a surface.|勒克斯是表示有多少光照到表面上的單位。|decibel;newton
+Place the light meter on the inspection table and write down the value in [lux].|把照度計放在檢查桌上，並記下勒克斯值。|decibel;micron
+Move the lamp closer until the light on the part rises from 300 to 1,000 [lux].|把燈移近，直到零件上的光從 300 提高到 1,000 勒克斯。|nanometer;decibel
+The standard asks for at least 750 [lux] of light at the assembly bench.|標準要求組裝台的光線至少要有 750 勒克斯。|decibel;volt
+
+@shadow|n.|影子；陰影|1|auto,home
+The robot arm casts a [shadow] on the part, so the camera cannot see the hole.|機械手臂在零件上投下陰影，所以相機看不到那個孔。|wavelength;halo
+Light from the side makes a small scratch throw a long [shadow].|從側面照的光，會讓小刮痕拉出長長的影子。|spectrum;halo
+Your [shadow] is longest in the early morning and late afternoon.|清晨和傍晚時，你的影子最長。|reflection;halo
+We sat in the [shadow] of the building, because the sun was too hot.|太陽太大了，所以我們坐在建築物的陰影下。|glare;sunlight
+With light coming from all sides, there is hardly any [shadow] under the part.|光從四面八方照過來時，零件下方幾乎沒有陰影。|spectrum;brightness
+The software thought that the dark [shadow] was a hole.|軟體把那塊黑影誤認為是一個孔。|flash;beam
+
+@halo|n.|光暈|3
+There is a bright [halo] around every street light when it is foggy.|起霧時，每盞路燈周圍都有明亮的光暈。|slit;shadow
+Thin ice clouds can make a [halo] around the sun or the moon.|薄薄的冰晶雲會在太陽或月亮周圍形成光暈。|shadow;pixel
+The laser spot has a weak [halo] around it, because the lens is dirty.|雷射光點周圍有淡淡的光暈，因為鏡片髒了。|slit;shutter
+After the eye surgery, she saw a [halo] around lights at night for a few weeks.|眼睛手術後的幾週，她晚上看到燈的周圍有光暈。|shutter;wavelength
+In the old painting, the angel has a golden [halo] above her head.|在那幅古畫裡，天使頭上有金色的光環。|spectrum;shadow
+Too much sharpening in the software leaves a white [halo] along the dark edges.|軟體銳化過度，會在暗色邊緣留下一圈白色光暈。|pixel;pinhole
+
+@glow|v./n.|發光；光輝|2|home
+The steel began to [glow] red at about 600 degrees.|鋼材在大約 600 度時開始發出紅光。|freeze;reflect
+These stickers [glow] in the dark, so you can find the switch at night.|這些貼紙在黑暗中會發光，晚上也找得到開關。|fade;shrink
+The oil with the dye will [glow] green under the UV lamp.|加了染劑的油，在紫外燈下會發出綠光。|fade;freeze
+Even at night, the [glow] of the furnace lit up the whole yard.|就算在晚上，爐子發出的光也照亮了整個場地。|shadow;reflectivity
+The numbers on my watch [glow] for several hours after they are exposed to light.|我手錶上的數字照過光之後，會持續發光好幾個小時。|vibrate;freeze
+Do not touch the metal just because it does not [glow]; it may still be 400 degrees.|不要因為金屬沒發光就去摸，它可能還有 400 度。|shrink;leak
+
+@shiny|adj.|閃亮的；光亮的|1|plastic,home
+The surface is as [shiny] as a mirror, so the camera sees reflections instead of the letters.|表面像鏡子一樣亮，所以相機看到的是反射，而不是字。|matte;dull
+He polished his black shoes until they were [shiny].|他把黑皮鞋擦到發亮。|dull;opaque
+The new coin is [shiny], but the old one is dull and brown.|新硬幣亮晶晶的，舊的則暗沉又偏褐色。|rusty;matte
+Scanning a [shiny] part is difficult, because the light bounces off in one direction.|掃描光亮的零件很困難，因為光會往單一方向反射。|matte;fluorescent
+Birds sometimes steal [shiny] things such as rings and keys.|鳥有時會偷走戒指、鑰匙之類亮晶晶的東西。|invisible;dull
+Spray the [shiny] metal with white powder to get rid of the bright reflections.|在光亮的金屬上噴白粉，以消除明亮的反光。|dull;matte
+
+@dim|adj./v.|昏暗的；調暗|2|home
+The light in the restaurant was so [dim] that I could not read the menu.|餐廳的燈光太昏暗，我看不清菜單。|dazzling;loud
+Please [dim] the lights before you start the slide show.|開始播放投影片之前，請把燈光調暗。|brighten;polish
+The backlight has become [dim] after five years, so the image is darker than before.|背光用了五年後變暗了，所以影像比以前暗。|dazzling;transparent
+In [dim] light, the camera needs a longer exposure time.|光線昏暗時，相機需要較長的曝光時間。|dazzling;bright
+You can [dim] this lamp with the knob on the wall.|你可以用牆上的旋鈕把這盞燈調暗。|magnify;wipe
+The star was so [dim] that we could hardly see it without a telescope.|那顆星星太暗了，沒有望遠鏡幾乎看不到。|dazzling;concave
+
+@dazzling|adj.|耀眼的；刺眼的|3|weather
+The [dazzling] light of the welding arc can hurt your eyes in a second.|焊接電弧的刺眼光芒，一秒就能傷害你的眼睛。|dim;blurry
+We could not see the road because of the [dazzling] headlights of the other car.|因為對向車的車頭燈太刺眼，我們看不清路。|dim;translucent
+The snow was [dazzling] in the sun, so we all put on sunglasses.|陽光下的雪非常耀眼，所以我們都戴上太陽眼鏡。|dull;opaque
+Turn the lamp away from his face; it is so [dazzling] that he has to close his eyes.|把燈轉開，別照他的臉，太刺眼了，他只能閉上眼睛。|dim;blurry
+After the dark tunnel, the sunlight outside was [dazzling].|從黑暗的隧道出來後，外面的陽光很刺眼。|dim;dull
+The mirror sent a [dazzling] spot of sunlight right into my eyes.|鏡子把一點刺眼的陽光直接反射到我的眼睛裡。|dim;faint
+
+@ambient light|n.|環境光|2|auto,home
+Cover the machine so that [ambient light] from the windows does not affect the camera.|把機器罩起來，讓窗戶照進來的環境光不會影響相機。|relative humidity;room temperature
+The phone measures the [ambient light] and makes the screen brighter outdoors.|手機會偵測環境光，在戶外把螢幕調亮。|room temperature;focal length
+The image is brighter by day than at night, because [ambient light] reaches the part.|白天的影像比晚上亮，因為環境光會照到零件。|vibration;noise
+The flash is so much brighter than the [ambient light] that the camera hardly notices the room lamps.|閃光比環境光亮得多，所以相機幾乎不受室內燈光影響。|vibration;focal length
+Turn off your own lamp and measure only the [ambient light] in the room.|把你自己的燈關掉，只量測房間裡的環境光。|backlight;depth of field
+A red filter blocks most of the white [ambient light] but passes our red LED.|紅色濾光片會擋住大部分的白色環境光，但讓我們的紅光 LED 通過。|laser spot;vibration
+
+@coaxial light|n.|同軸光源（光和鏡頭同方向照下來）|3|auto
+A [coaxial light] shines straight down along the same line as the camera's view.|同軸光源沿著和相機視線相同的方向，直直往下照。|backlight;ring light
+On a flat mirror-like part, a [coaxial light] makes the surface white and the scratches dark.|在像鏡子一樣的平面零件上，同軸光源會讓表面變白、刮痕變暗。|backlight;safety light
+The [coaxial light] uses a beam splitter to send light down through the middle of the lens view.|同軸光源利用分光鏡，讓光從鏡頭視線的中間往下照。|backlight;ring light
+We read the marks on the polished wafer with a [coaxial light], because the light bounces straight back into the lens.|我們用同軸光源讀取拋光晶圓上的標記，因為光會直直反射回鏡頭。|backlight;warning light
+Use a [coaxial light] to look at the bottom of a deep hole, because light from the side cannot get in.|要看深孔的底部就用同軸光源，因為側面的光照不進去。|backlight;ring light
+The glass cover reflects the ring, so we changed the ring light to a [coaxial light].|玻璃蓋會映出環形燈的倒影，所以我們把環形光源換成同軸光源。|warning light;flashlight
+
+@strobe|n.|頻閃燈；頻閃光源|3|auto
+A [strobe] flashes for a few microseconds and makes the moving part look still.|頻閃燈閃光幾微秒，讓移動的零件看起來像靜止的。|projector;tripod
+The [strobe] flashes at the same speed as the fan, so the blades seem to stop.|頻閃燈閃爍的速度和風扇轉速相同，所以葉片看起來像停住了。|flashlight;reflector
+A [strobe] can be brighter than a normal lamp, because it is on for only a very short time.|頻閃燈可以比一般的燈更亮，因為它每次只亮很短的時間。|reflector;filter
+The camera and the [strobe] must be triggered at the same moment.|相機和頻閃燈必須在同一瞬間觸發。|tripod;lens mount
+Looking at the [strobe] for a long time gives some workers a headache, because it never stops flashing.|長時間看著頻閃燈會讓有些員工頭痛，因為它一直閃個不停。|reflector;telescope
+Set the [strobe] to 1,500 flashes per minute to check the speed of the shaft.|把頻閃燈設定在每分鐘閃 1,500 次，用來檢查軸的轉速。|projector;flashlight
+
+@flash#2|n./v.|閃光；閃光燈|1|auto,sport
+The warehouse was dark, but the [flash] on my phone lit up the labels for the photo.|倉庫裡很暗，但我手機的閃光燈照亮了標籤，才拍得清楚。|shutter;lens cap
+The [flash] bounced off the glass, so there is a white spot in the photo.|閃光在玻璃上反射，所以照片裡有一塊白點。|shadow;lens cap
+The alarm light [flashes] red when the laser is on.|雷射開啟時，警示燈會閃紅光。|absorb;melt
+Please turn off your [flash], because bright light can damage the old paintings.|請關掉閃光燈，因為強光會損壞古畫。|flash drive;ringtone
+We saw a [flash] of light and then heard a loud bang from the switch box.|我們看到一道閃光，接著聽到配電箱傳來一聲巨響。|shadow;curve
+Everyone's eyes were closed in the photo, because the [flash] was so bright.|照片裡每個人的眼睛都閉著，因為閃光燈太亮了。|shutter;lens cap
+
+@halogen lamp|n.|鹵素燈|3|car
+A [halogen lamp] is bright, but its tungsten wire turns most of the power into heat.|鹵素燈很亮，但它的鎢絲會把大部分的電力變成熱。|laser pointer;reflector
+We replaced the 50 W [halogen lamp] with a 7 W LED that is just as bright.|我們把 50 瓦的鹵素燈，換成同樣亮的 7 瓦 LED。|laser pointer;reflector
+Do not touch the glass of a new [halogen lamp] with bare fingers, because skin oil can make it break.|不要空手觸碰新鹵素燈的玻璃，因為手上的油脂可能使它破裂。|projector;laser pointer
+The old microscope still uses a [halogen lamp] with a thin tungsten wire inside.|那台舊顯微鏡還在用鹵素燈，裡面有細細的鎢絲。|laser pointer;lens cap
+The bulb in the headlight burned out, so I bought a new [halogen lamp] for my car.|車頭燈的燈泡燒壞了，所以我幫車子買了新的鹵素燈泡。|reflector;laser pointer
+A [halogen lamp] gives a continuous spectrum, so it is a good light source for a spectrometer.|鹵素燈的光譜是連續的，所以很適合當光譜儀的光源。|reflector;laser pointer
+
+@color temperature|n.|色溫|2|home
+Light with a low [color temperature], such as 2,700 K, looks warm and yellow.|低色溫的光，例如 2,700 K，看起來溫暖偏黃。|frame rate;focal length
+The office lamps have a [color temperature] of 6,500 K, so the light looks bluish white.|辦公室的燈色溫是 6,500 K，所以光看起來白中帶藍。|working distance;duty cycle
+Use lamps with the same [color temperature], or one side of the photo will look more yellow.|使用色溫相同的燈，否則照片的一側會看起來比較黃。|focal length;frame rate
+[Color temperature] is given in kelvins, but it does not tell you how hot the lamp is.|色溫的單位是 K，但它並不代表燈有多燙。|focal length;brightness
+For the bedroom, choose a bulb with a lower [color temperature] to help you relax.|臥室請選色溫較低的燈泡，有助於放鬆。|frame rate;refractive index
+When the sun goes down, the [color temperature] of daylight changes from bluish to orange.|太陽下山時，日光的色溫會從偏藍變成偏橘。|frame rate;focal length
+
+@hue|n.|色相；色調|3|plastic
+Red, yellow, and blue are different [hues].|紅、黃、藍是不同的色相。|brightness;shadow
+The two covers have the same [hue], but one is lighter than the other.|這兩個蓋子的色相相同，但其中一個比較淺。|pixel;shadow
+Only the [hue] is different: one part is slightly greener, but both are equally bright.|只有色調不同：其中一個稍微偏綠，但兩個一樣亮。|brightness;contrast
+The software finds the red wire by its [hue], even when the light gets weaker.|即使光線變弱，軟體仍能靠色相找出紅色電線。|brightness;shadow
+The evening sky changed its [hue] from orange to deep purple.|傍晚的天空，色調從橘色變成深紫色。|shutter;sharpness
+On the color wheel, the [hue] changes as you move around the circle.|在色環上，沿著圓周移動，色相就會改變。|focus;frequency
+
+@saturation|n.|飽和度（色彩）；飽和|3|auto
+A color with low [saturation] looks gray, while a pure, strong red has a high one.|低飽和度的顏色看起來偏灰，而純正鮮明的紅色飽和度很高。|frame rate;depth of field
+Turn up the [saturation] a little to make the colors in the photo stronger.|把飽和度調高一點，讓照片的顏色更鮮明。|focal length;sharpness
+If you reduce the [saturation] to zero, the color picture becomes black and white.|把飽和度降到零，彩色照片就會變成黑白的。|frame rate;brightness
+The pixel has reached [saturation], so more light will not make its value any higher.|這個像素已經達到飽和，所以再多的光也不會讓數值更高。|sharpness;magnification
+To avoid [saturation] of the sensor, use a shorter exposure time or a weaker light.|為了避免感測器飽和，要用較短的曝光時間或較弱的光。|distortion;polarization
+Old posters lose [saturation] in the sun, and their colors become pale.|舊海報在太陽下會失去飽和度，顏色變淡。|sharpness;resolution
+
+@white balance|n.|白平衡|2|sport
+Set the [white balance] with a sheet of white paper so that the colors look natural.|用一張白紙設定白平衡，讓顏色看起來自然。|shutter speed;depth of field
+The photo looks too blue, because the [white balance] is wrong.|照片看起來太藍，因為白平衡不對。|frame rate;focal length
+When you change the lamps, adjust the [white balance] again so that white paper looks white.|換燈之後要重新調整白平衡，讓白紙看起來是白的。|focal length;shutter speed
+The camera sets the [white balance] automatically, but under yellow light it often makes mistakes.|相機會自動設定白平衡，但在黃光下常常出錯。|frame rate;field of view
+The skin color in the video looks green; please check the [white balance].|影片裡的膚色偏綠，請檢查白平衡。|frame rate;depth of field
+A black-and-white camera has no [white balance], because it cannot see color.|黑白相機沒有白平衡，因為它看不到顏色。|exposure time;aperture
+
+@colorimeter|n.|色度計；色差計|3|plastic,qc
+Measure the color of the cover with a [colorimeter] instead of judging it by eye.|用色差計量測蓋子的顏色，不要用眼睛判斷。|thermometer;micrometer
+The [colorimeter] shows a difference of 0.8 between the sample and the standard color.|色差計顯示樣品和標準色的差異是 0.8。|pressure gauge;stopwatch
+Press the [colorimeter] flat against the surface so that no outside light gets in.|把色差計平貼在表面上，不要讓外面的光進去。|flashlight;stopwatch
+The customer sees the part as pink, but the [colorimeter] says it is within the red limit.|客戶覺得零件是粉紅色，但色差計顯示它在紅色的允許範圍內。|thermometer;caliper
+Calibrate the [colorimeter] on the white tile every morning.|每天早上用白色校正片校正色差計。|stopwatch;tape measure
+We use a [colorimeter] to check that every screen shows the same white.|我們用色度計檢查每個螢幕顯示的白色是否相同。|stethoscope;thermometer
+
+@phosphor|n.|螢光粉|3|elec
+A white LED is a blue chip covered with yellow [phosphor].|白光 LED 是在藍光晶片上覆蓋黃色螢光粉。|solder paste;grease
+The [phosphor] absorbs blue light and gives off yellow light.|螢光粉吸收藍光，並放出黃光。|solder paste;lens tissue
+If the [phosphor] layer in the LED is too thick, the white light looks yellowish.|如果 LED 裡的螢光粉層太厚，白光看起來就會偏黃。|solder mask;solder paste
+UV light hits the [phosphor] inside the tube, and the lamp shines white.|紫外線照到燈管內的螢光粉，燈就發出白光。|solder;grease
+A card coated with [phosphor] glows where the invisible infrared beam hits it.|塗有螢光粉的卡片，被看不見的紅外線光束照到的地方會發光。|grease;varnish
+Changing the mix of the red and green [phosphor] changes the color of the lamp.|改變紅色和綠色螢光粉的比例，就能改變燈的顏色。|solder;grease
+
+@laser pointer|n.|雷射筆|1|meeting
+He used a [laser pointer] to show us the line on the slide.|他用雷射筆指出投影片上的那一行給我們看。|barcode scanner;light bulb
+Never aim a [laser pointer] at an airplane or at anyone's eyes.|絕對不要用雷射筆對著飛機或任何人的眼睛。|microphone;barcode scanner
+The cat ran after the red dot of the [laser pointer].|貓追著雷射筆的紅點跑。|remote control;backlight
+A [laser pointer] is weak, but its thin beam can still reach a wall 100 meters away.|雷射筆功率雖弱，但細細的光束仍能照到 100 公尺外的牆壁。|light bulb;ring light
+The battery in my [laser pointer] is dead; I'll use a stick to point at the chart.|我的雷射筆沒電了，我用棍子指圖表好了。|tripod;reflector
+Move the green dot of the [laser pointer] slowly, so everyone can follow it.|雷射筆的綠點要慢慢移動，大家才跟得上。|light bulb;microphone
+
+# ── 雷射 ──
+@laser diode|n.|雷射二極體|3|elec
+A [laser diode] is a tiny chip that turns electric current directly into laser light.|雷射二極體是一顆微小的晶片，能直接把電流轉換成雷射光。|image sensor;light bulb
+Every laser pointer has a small [laser diode] inside.|每支雷射筆裡面都有一顆小小的雷射二極體。|image sensor;halogen lamp
+Static electricity can destroy a [laser diode], so wear a wrist strap.|靜電會毀掉雷射二極體，所以要戴防靜電手環。|beam dump;halogen lamp
+The [laser diode] gets hot, and its wavelength becomes slightly longer.|雷射二極體變熱後，波長會稍微變長。|image sensor;lens mount
+The beam from a [laser diode] spreads quickly and is oval in shape.|雷射二極體射出的光束會很快散開，而且形狀是橢圓的。|beam dump;image sensor
+Do not give the [laser diode] more current than its limit, or it will burn out at once.|供給雷射二極體的電流不要超過上限，否則會馬上燒毀。|beam expander;polarizer
+
+@fiber laser|n.|光纖雷射|2|mfg
+A [fiber laser] makes its beam inside a long, thin glass fiber.|光纖雷射是在又長又細的玻璃纖維裡產生光束。|CO2 laser;halogen lamp
+We bought a 6 kW [fiber laser] to cut stainless steel plates faster.|我們買了一台 6 kW 的光纖雷射，讓不鏽鋼板切得更快。|laser pointer;halogen lamp
+The [fiber laser] cuts the same steel plate with less electricity than our old CO2 laser.|切割同樣的鋼板，這台光纖雷射比我們的舊 CO2 雷射省電。|halogen lamp;light bulb
+The 1-micron light of a [fiber laser] can travel through a glass cable to the cutting head.|光纖雷射的 1 微米光，可以經由玻璃光纜傳到切割頭。|CO2 laser;halogen lamp
+A [fiber laser] needs little care, because there are no mirrors to align inside.|光纖雷射不太需要保養，因為內部沒有需要對準的反射鏡。|CO2 laser;printing press
+Clear acrylic lets the 1-micron beam of a [fiber laser] pass straight through, so it cannot cut it well.|透明壓克力會讓光纖雷射的 1 微米光束直接穿過，所以切不好。|CO2 laser;light bulb
+
+@CO2 laser|n.|二氧化碳雷射|3|mfg
+A [CO2 laser] sends out infrared light with a wavelength of about 10.6 microns.|二氧化碳雷射發出波長約 10.6 微米的紅外線。|fiber laser;laser pointer
+Use the [CO2 laser] for wood and acrylic, because they absorb its long wavelength well.|木材和壓克力要用二氧化碳雷射，因為它們很會吸收這種長波長的光。|fiber laser;laser pointer
+The [CO2 laser] makes its beam in a tube filled with gas.|二氧化碳雷射是在充滿氣體的管子裡產生光束。|fiber laser;laser diode
+Mirrors must guide the beam of a [CO2 laser], because glass fiber absorbs its light.|二氧化碳雷射的光束必須用反射鏡導引，因為玻璃光纖會吸收它的光。|fiber laser;laser diode
+The lens of a [CO2 laser] is made of zinc selenide, because normal glass blocks 10.6-micron light.|二氧化碳雷射的透鏡是硒化鋅做的，因為一般玻璃會擋住 10.6 微米的光。|fiber laser;laser pointer
+Our [CO2 laser] needs a new bottle of gas mixture every few months.|我們的二氧化碳雷射每隔幾個月就要換一瓶混合氣體。|light bulb;fiber laser
+
+@gain medium|n.|增益介質|3
+The [gain medium] is the material that makes the light stronger inside a laser.|增益介質是在雷射內部把光增強的材料。|beam dump;lens tissue
+In a CO2 laser, the [gain medium] is a mixture of gases.|在二氧化碳雷射中，增益介質是一種混合氣體。|optical axis;lens cap
+Each time the light passes through the [gain medium], it gets stronger.|光每次通過增益介質都會變得更強。|neutral density filter;beam dump
+A flash lamp pumps energy into the [gain medium] before the laser can work.|雷射運作之前，要先用閃光燈把能量送進增益介質。|lens cap;eyepiece
+This laser uses a crystal rod as its [gain medium], and the rod must be cooled with water.|這台雷射用晶體棒當增益介質，而且必須用水冷卻。|focal plane;cylindrical lens
+Without energy from outside, the [gain medium] absorbs light instead of making it stronger.|沒有外部能量時，增益介質會吸收光，而不是把光增強。|focal length;optical axis
+
+@excite|v.|激發|3|chem
+Blue light can [excite] the dye, and then it gives off green light.|藍光可以激發染劑，讓它放出綠光。|calm;polish
+An electric current can [excite] the atoms in the gas to a higher energy level.|電流可以把氣體中的原子激發到更高的能階。|deflect;measure
+The pump light must [excite] enough atoms before the laser starts to work.|幫浦光必須激發足夠多的原子，雷射才會開始運作。|cool;engrave
+Infrared light does not have enough energy to [excite] this material, so it stays dark.|紅外線的能量不足以激發這種材料，所以它不會發光。|block;reflect
+Use a 405 nm laser to [excite] the glue, and the leftover parts will glow.|用 405 nm 的雷射激發膠，殘留的部分就會發光。|dim;magnify
+When you [excite] an electron, it jumps up and later falls back, giving off light.|激發電子時，它會跳到高能階，之後再掉回來並放出光。|collimate;dim
+
+@pulsed|adj.|脈衝式的|3|semi
+A [pulsed] laser sends out light in short bursts, not all the time.|脈衝雷射以短促的方式一次次發光，而不是持續發光。|continuous;coaxial
+For drilling small holes, a [pulsed] laser causes less heat damage than a continuous one.|鑽小孔時，脈衝雷射造成的熱損傷比連續雷射少。|cylindrical;fluorescent
+The [pulsed] laser fires 1,000 times per second.|這台脈衝雷射每秒發射 1,000 次。|continuous;opaque
+[Pulsed] light from the LED is on for only 20 microseconds each time the camera takes a picture.|相機每次拍照時，LED 的脈衝光只亮 20 微秒。|constant;continuous
+The average power of the [pulsed] laser is low, but each shot is very strong.|這台脈衝雷射的平均功率低，但每一發都很強。|concave;continuous
+Between two shots, the material has time to cool down, which is why [pulsed] welding suits thin foil.|兩發之間材料有時間冷卻，所以脈衝焊接適合薄箔。|constant;continuous
+
+@pulse width|n.|脈寬；脈波寬度|3|elec
+A [pulse width] of 10 nanoseconds means that each burst of light lasts that long.|脈寬 10 奈秒，表示每次發光持續這麼久。|spot size;repetition rate
+With a shorter [pulse width], there is less time for heat to spread into the metal.|脈寬越短，熱擴散到金屬裡的時間就越少。|working distance;focal length
+For the same pulse energy, a shorter [pulse width] gives a higher peak power.|脈衝能量相同時，脈寬越短，尖峰功率越高。|focal length;wavelength
+The LED driver changes the [pulse width] to control how long the light stays on.|LED 驅動器改變脈寬，來控制燈每次亮多久。|refractive index;focal length
+Set the [pulse width] to 2 milliseconds for spot welding of the battery tabs.|點焊電池極片時，把脈寬設定為 2 毫秒。|repetition rate;spot size
+The oscilloscope measures the [pulse width] from the rising edge to the falling edge.|示波器從上升緣量到下降緣，得出脈波寬度。|spot size;color temperature
+
+@pulse energy|n.|脈衝能量|3
+The [pulse energy] is 1 millijoule, and there are 1,000 pulses per second, so the average power is 1 watt.|脈衝能量是 1 毫焦耳，每秒 1,000 發，所以平均功率是 1 瓦。|spot size;focal length
+If the [pulse energy] is too low, each shot only warms the metal and removes nothing.|如果脈衝能量太低，每一發只會加熱金屬，不會去除材料。|repetition rate;working distance
+Raise the [pulse energy] to make a deeper hole with each shot.|提高脈衝能量，讓每一發打出更深的孔。|working distance;frame rate
+Divide the average power by the number of shots per second to get the [pulse energy].|把平均功率除以每秒的發數，就得到脈衝能量。|wavelength;pulse width
+The [pulse energy] is measured in joules, not in watts.|脈衝能量的單位是焦耳，不是瓦特。|peak power;average power
+One shot was weaker than the others, so we checked the [pulse energy] of 1,000 shots in a row.|有一發比其他發弱，所以我們檢查了連續 1,000 發的脈衝能量。|focal length;refractive index
+
+@continuous wave|n.|連續波（CW，持續發光不中斷）|3
+In [continuous wave] mode, the laser beam stays on without any breaks.|在連續波模式下，雷射光束會一直亮著，不會中斷。|repetition rate;beam dump
+CW stands for [continuous wave], the opposite of pulsed.|CW 是連續波的縮寫，和脈衝式相反。|color temperature;working distance
+A 3 kW [continuous wave] laser gives a steady beam for long weld seams.|3 kW 的連續波雷射提供穩定的光束，適合長焊道。|repetition rate;duty cycle
+Switch from pulses to [continuous wave] if you want a smooth cut without small steps.|如果想要平順、沒有小階梯的切口，就從脈衝切換成連續波。|region of interest;white balance
+A [continuous wave] laser has no pulse width, because its power never stops.|連續波雷射沒有脈寬，因為它的功率不會中斷。|white balance;depth of field
+The beam in [continuous wave] operation has the same power from second to second.|以連續波運作時，光束每一秒的功率都相同。|white balance;duty cycle
+
+@repetition rate|n.|重複頻率（每秒幾個脈衝）|3
+The laser has a [repetition rate] of 50 kHz, so it fires 50,000 pulses per second.|這台雷射的重複頻率是 50 kHz，也就是每秒發射 50,000 個脈衝。|pulse width;peak power
+If you double the [repetition rate] at the same scan speed, the spots lie twice as close together.|掃描速度不變而重複頻率加倍時，光點的間距會縮小一半。|focal length;wavelength
+At a very high [repetition rate], the next pulse arrives before the metal has cooled.|重複頻率很高時，金屬還沒冷卻，下一個脈衝就到了。|focal length;working distance
+Pulse energy times [repetition rate] gives the average power.|脈衝能量乘以重複頻率，就是平均功率。|pulse width;wavelength
+Lower the [repetition rate] to 10 Hz so that you can count the single flashes.|把重複頻率降到 10 Hz，你就能數出一次次的閃光。|pulse energy;color temperature
+The marks look like separate dots, because the [repetition rate] is too low for this speed.|刻痕看起來像一個個分開的點，因為以這個速度來說重複頻率太低。|refractive index;color temperature
+
+@duty cycle|n.|工作週期；佔空比（開啟時間的比例）|3|elec,hyd
+A [duty cycle] of 25 percent means that the light is on for one quarter of the time.|佔空比 25% 表示燈有四分之一的時間是亮的。|focal length;field of view
+If the lamp is on for 2 ms and off for 8 ms, the [duty cycle] is 20 percent.|如果燈亮 2 ms、暗 8 ms，佔空比就是 20%。|frame rate;peak power
+At a low [duty cycle], the LED has time to cool, so you can use a higher current.|佔空比低時，LED 有時間冷卻，所以可以用較大的電流。|color temperature;refractive index
+A continuous laser has a [duty cycle] of 100 percent, because it is never off.|連續雷射的佔空比是 100%，因為它從不關閉。|pulse energy;reflectivity
+We dim the light by lowering the [duty cycle] from 80 to 30 percent.|我們把佔空比從 80% 降到 30%，讓燈變暗。|color temperature;focal length
+This solenoid is rated for a 50 percent [duty cycle], so it must rest half of the time.|這個電磁閥線圈的額定工作週期是 50%，所以有一半時間必須休息。|frame rate;power density
+
+@peak power|n.|尖峰功率|3|elec
+The [peak power] is the highest power that the laser reaches during each pulse.|尖峰功率是雷射在每個脈衝中達到的最高功率。|average power;repetition rate
+A pulse of 1 mJ that lasts 1 ns has a [peak power] of about 1 megawatt.|能量 1 mJ、持續 1 ns 的脈衝，尖峰功率約為 1 百萬瓦。|focal length;color temperature
+The average is only 10 W, but the [peak power] is high enough to turn metal into vapor.|平均只有 10 瓦，但尖峰功率高到足以讓金屬變成蒸氣。|average power;color temperature
+Shorter pulses with the same energy have a higher [peak power].|能量相同時，脈衝越短，尖峰功率越高。|focal length;average power
+Check the [peak power] of the pulses, because the coating may be damaged by a single strong one.|請確認脈衝的尖峰功率，因為單單一發過強的脈衝就可能損壞鍍膜。|average power;frame rate
+In a continuous laser, the average power and the [peak power] are the same.|連續雷射的平均功率和尖峰功率相同。|pulse width;spot size
+
+@average power|n.|平均功率|2|elec
+The power meter is slow, so it shows the [average power] of many pulses, not that of a single one.|功率計反應較慢，所以顯示的是許多脈衝的平均功率，而不是單一脈衝的。|peak power;pulse energy
+The laser gives 0.1 J per pulse and 50 pulses per second, so its [average power] is 5 W.|這台雷射每發 0.1 J、每秒 50 發，所以平均功率是 5 瓦。|peak power;pulse energy
+Pulses are short, so the [average power] is much lower than the peak power.|脈衝很短，所以平均功率比尖峰功率低得多。|color temperature;reflectivity
+The [average power] over one minute was 98 W, although it jumped between 90 and 106 W.|雖然功率在 90 到 106 瓦之間跳動，但一分鐘的平均功率是 98 瓦。|peak power;frame rate
+If you fire twice as many pulses per second with the same energy, the [average power] doubles.|每發能量不變，每秒的發數加倍，平均功率也會加倍。|pulse energy;peak power
+Our cutting speed depends on the [average power], so we need 6 kW rather than 3 kW for thick plates.|切割速度取決於平均功率，所以厚板需要 6 kW，而不是 3 kW。|frame rate;focal length
+
+@power density|n.|功率密度|3|mfg
+The [power density] is the laser power divided by the area of the spot.|功率密度是雷射功率除以光點面積。|repetition rate;working distance
+If the spot becomes twice as wide, the [power density] falls to one quarter.|如果光點的直徑變成兩倍，功率密度就會降到四分之一。|wavelength;repetition rate
+A 100 W beam can cut steel when its [power density] is high enough, but a 100 W bulb cannot.|只要功率密度夠高，100 瓦的光束就能切鋼，但 100 瓦的燈泡不行。|color temperature;refractive index
+Focus the beam to a smaller spot to raise the [power density] without changing the laser power.|把光束聚焦成更小的光點，不必改變雷射功率就能提高功率密度。|focal length;color temperature
+For heat treatment we use a large spot and a low [power density], so the steel does not melt.|熱處理時我們用大光點和低功率密度，這樣鋼材才不會熔化。|refractive index;frame rate
+The [power density] on the window is only 10 W per square centimeter, so it will not be damaged.|窗片上的功率密度每平方公分只有 10 瓦，所以不會損壞。|spot size;focal length
+
+@power meter|n.|功率計|2|elec
+Put the [power meter] in the beam to check whether the laser still gives 100 W.|把功率計放進光束中，檢查雷射是否還有 100 瓦。|beam expander;magnifying glass
+The [power meter] shows 85 W at the workpiece, but 100 W leaves the laser.|功率計顯示工件處是 85 瓦，但雷射射出的是 100 瓦。|interferometer;eyepiece
+Write down the reading of the [power meter] every Monday to see how fast the laser gets weaker.|每週一記下功率計的讀數，看看雷射衰減得多快。|stopwatch;magnifying glass
+Do not use a 10 W [power meter] with a 500 W laser, or its sensor will burn.|不要用 10 瓦的功率計量 500 瓦的雷射，否則感測器會燒毀。|eyepiece;tape measure
+The [power meter] turns the light into heat and measures how warm its black disk gets.|功率計把光變成熱，再量測黑色圓盤有多熱。|beam splitter;telescope
+We compared our [power meter] with a calibrated one, and the two values differed by 2 percent.|我們拿自己的功率計和校正過的比對，兩者數值相差 2%。|magnifying glass;tripod
+
+@spot size|n.|光點尺寸；光斑大小|2|semi
+The [spot size] is 50 microns, so the laser cannot cut a slot thinner than that.|光點尺寸是 50 微米，所以雷射切不出比這更細的槽。|repetition rate;refractive index
+A lens with a shorter focal length gives a smaller [spot size].|焦距較短的透鏡，可以得到較小的光點。|color temperature;frame rate
+We measured the [spot size] at the focus with a special camera: 30 microns in diameter.|我們用特殊相機量測焦點處的光斑大小：直徑 30 微米。|pulse energy;power density
+Moving the lens up by 2 mm increases the [spot size] and makes the weld wider.|把透鏡往上移 2 mm 會讓光點變大，焊道也變寬。|wavelength;repetition rate
+Because the [spot size] is so small, the laser marks letters only 0.2 mm high.|因為光點尺寸很小，雷射可以刻出只有 0.2 mm 高的字。|frame rate;repetition rate
+The sensor has a [spot size] of 0.5 mm, too large to measure the bottom of a 0.2 mm groove.|這個感測器的光點是 0.5 mm，太大了，無法量測 0.2 mm 槽的底部。|sampling rate;wavelength
+
+@spot|n.|點；斑點；光點|1|home
+The laser makes a tiny red [spot] on the wall.|雷射在牆上打出一個微小的紅點。|slit;grating
+A white [spot] in the image is only the reflection of the lamp, not a defect.|影像中的白點只是燈的反射，不是缺陷。|shutter;nozzle
+Focus the beam to a round [spot] only 20 microns in diameter.|把光束聚焦成直徑只有 20 微米的圓形光點。|grating;prism
+There is a dark [spot] in the middle of every photo, so there must be dust on the sensor.|每張照片中間都有一個黑點，所以感測器上一定有灰塵。|lens;shutter
+I dropped some sauce, and now there is a brown [spot] on my white shirt.|我滴到醬汁，現在白襯衫上有一個咖啡色的斑點。|sleeve;button
+The mark shows the exact [spot] where the beam hits the metal.|這個記號標出光束打到金屬的確切位置。|angle;lens
+
+@beam profile|n.|光束輪廓（光束截面的強度分布）|3
+The [beam profile] shows how the power is spread across the beam.|光束輪廓顯示功率在光束截面上如何分布。|focal length;beam dump
+A flat-top [beam profile] has the same intensity from the center to the edge.|平頂光束輪廓從中心到邊緣的強度都相同。|refractive index;laser head
+We used a camera to record the [beam profile], and it was not round.|我們用相機記錄光束輪廓，發現它不是圓的。|repetition rate;wavelength
+A dirty lens changed the [beam profile], and now there are two bright spots instead of one.|髒鏡片改變了光束輪廓，現在有兩個亮點，而不是一個。|frame rate;repetition rate
+Most lasers have a bell-shaped [beam profile] that is strongest in the middle.|大多數雷射的光束輪廓是鐘形，中間最強。|wavelength;beam dump
+For even heating, choose a [beam profile] with no strong peak in the center.|要加熱均勻，就選中心沒有明顯尖峰的光束輪廓。|working distance;laser head
+
+@divergence|n.|（光束的）發散；發散角|3|math
+A laser beam has very low [divergence], so it stays narrow over a long distance.|雷射光束的發散非常小，所以長距離後仍然很細。|coherence;brightness
+Because of its high [divergence], the light from an LED spreads out quickly.|LED 的發散角大，所以光很快就散開。|coherence;polarization
+A [divergence] of 1 milliradian makes the beam about 1 mm wider for every meter of travel.|發散角 1 毫弧度，會讓光束每前進 1 公尺就變寬約 1 mm。|wavelength;reflectivity
+Expanding the beam five times reduces its [divergence] to one fifth.|把光束擴大五倍，發散角會減少到五分之一。|wavelength;frequency
+The [divergence] was too large, and the spot on the far wall was as big as a plate.|發散角太大，遠處牆上的光點有盤子那麼大。|coherence;frequency
+Measure the beam width at two distances to calculate the [divergence].|在兩個距離量測光束寬度，就能算出發散角。|refractive index;reflectivity
+
+@beam dump|n.|光束收集器；擋光器（安全吸收雷射光）|3|safety
+Send the unused beam into a [beam dump], where it is safely turned into heat.|把用不到的光束導入光束收集器，安全地轉變成熱。|beam splitter;eyepiece
+The [beam dump] stops the laser light behind the test area so that it cannot hit anyone.|光束收集器在測試區後方擋住雷射光，避免照到任何人。|beam expander;magnifying glass
+A black [beam dump] absorbs the light and must be cooled with water at high power.|黑色的光束收集器會吸收光，高功率時必須用水冷卻。|beam splitter;prism
+Never use a shiny plate as a [beam dump], because it will reflect the light back.|絕對不要用亮面的板子當擋光器，因為它會把光反射回來。|reflector;mirror
+At the end of the optical path, there must be a [beam dump] to catch the rest of the light.|光路末端必須有光束收集器，接住剩下的光。|eyepiece;beam expander
+The [beam dump] became too hot, because it was made for 10 W and not for 100 W.|光束收集器變得太熱，因為它是為 10 瓦設計的，不是 100 瓦。|lens tissue;pixel
+
+@attenuate|v.|衰減；減弱|3|elec
+Use a dark filter to [attenuate] the beam to 1 percent before it reaches the camera.|光束到達相機之前，用深色濾光片把它衰減到 1%。|amplify;magnify
+The signal is too strong for the sensor, so we must [attenuate] it.|訊號對感測器來說太強，所以我們必須把它減弱。|amplify;strengthen
+Ten kilometers of fiber will [attenuate] the light to about 60 percent of its power.|十公里的光纖會使光衰減到約 60% 的功率。|amplify;collimate
+The thick wall can [attenuate] the noise from the press.|厚牆可以減弱沖床的噪音。|amplify;illuminate
+Heavy rain can [attenuate] the laser signal, so the range of the sensor becomes shorter.|大雨會使雷射訊號減弱，所以感測器的有效距離變短。|amplify;sharpen
+To avoid damage to the detector, [attenuate] the light first and then increase it slowly.|為避免損壞偵測器，先把光減弱，再慢慢增強。|focus;amplify
+
+@modulate|v.|調變|3|elec
+We [modulate] the laser at 10 kHz so that the sensor can tell it from normal room light.|我們以 10 kHz 調變雷射，讓感測器能把它和一般室內光區分開來。|polish;calibrate
+To send data through a fiber, the system must [modulate] the light very quickly.|要透過光纖傳送資料，系統必須非常快速地調變光。|absorb;collimate
+The driver can [modulate] the current, so the light gets brighter and dimmer a thousand times a second.|驅動器可以調變電流，讓光每秒變亮變暗一千次。|insulate;polish
+You can [modulate] the power during the cut to keep the corners from burning.|切割時可以調變功率，避免轉角燒焦。|collimate;insulate
+If you [modulate] the beam with a sine wave, its power goes smoothly up and down.|如果用正弦波調變光束，功率就會平順地起伏。|block;polish
+AM radio stations [modulate] the strength of the radio wave to carry sound.|AM 廣播電台會調變無線電波的強度來傳送聲音。|insulate;polish
+
+@tunable|adj.|可調的（波長、頻率可改變）|3
+A [tunable] laser can change its wavelength, for example from 700 to 1,000 nm.|可調雷射可以改變波長，例如從 700 到 1,000 nm。|fixed;disposable
+Because the filter is [tunable], we can select any color without changing the glass.|因為這個濾光片可調，我們不必更換玻璃就能選擇任何顏色。|fixed;fragile
+With a [tunable] light source, we measured the coating at one hundred different wavelengths.|我們用可調光源，在一百種不同波長下量測了這層鍍膜。|dim;monochromatic
+A normal red laser is not [tunable]; it always gives 633 nm.|一般的紅光雷射不可調，永遠是 633 nm。|visible;fragile
+This old radio is [tunable] from 88 to 108 MHz with a small knob.|這台舊收音機可以用小旋鈕在 88 到 108 MHz 之間調頻。|waterproof;fixed
+Turn the grating inside the [tunable] laser, and its color slowly changes.|轉動可調雷射裡的光柵，它的顏色就會慢慢改變。|disposable;monochromatic
+
+@nanosecond|n.|奈秒（十億分之一秒）|3|elec,math
+A [nanosecond] is one billionth of a second.|一奈秒是十億分之一秒。|nanometer;millisecond
+Light travels about 30 cm in one [nanosecond].|光在一奈秒內大約前進 30 公分。|millisecond;minute
+The laser fires a pulse that lasts only 5 [nanoseconds].|這台雷射發射的脈衝只持續 5 奈秒。|nanometer;micron
+One microsecond is equal to 1,000 [nanoseconds].|一微秒等於 1,000 奈秒。|millisecond;nanometer
+The sensor measures the travel time of the light to within one [nanosecond], which gives the distance to about 15 cm.|感測器量測光的來回時間，準確到一奈秒，換算成距離約為 15 公分。|minute;millisecond
+A computer running at 1 GHz does one step every [nanosecond].|以 1 GHz 運作的電腦，每一奈秒執行一個步驟。|millisecond;decade
+
+@femtosecond|n.|飛秒（千兆分之一秒）|3
+One [femtosecond] is a millionth of a nanosecond.|一飛秒是一奈秒的百萬分之一。|millisecond;minute
+A [femtosecond] laser removes material so quickly that almost no heat spreads.|飛秒雷射去除材料的速度非常快，熱幾乎來不及擴散。|continuous wave;millisecond
+Even light travels only 0.3 microns in one [femtosecond].|連光在一飛秒內也只前進 0.3 微米。|nanosecond;millisecond
+Eye doctors use [femtosecond] lasers to make very fine cuts in the front of the eye.|眼科醫生使用飛秒雷射，在眼睛前方做非常精細的切割。|millisecond;minute
+The pulses are 300 [femtoseconds] long, far too short for any electronic sensor to follow.|脈衝長度是 300 飛秒，短到任何電子感測器都跟不上。|minute;millisecond
+Because the pulse lasts only a few hundred [femtoseconds], the holes in the glass have no cracks.|因為脈衝只持續幾百飛秒，玻璃上的孔沒有裂痕。|millisecond;minute
+
+@ultrafast|adj.|超快的（脈衝極短的）|3|semi
+[Ultrafast] lasers fire pulses that are shorter than about ten picoseconds.|超快雷射發射的脈衝短於約十皮秒。|continuous;fluorescent
+With an [ultrafast] laser, the edges of the hole stay clean, because the metal has no time to melt.|使用超快雷射，孔的邊緣很乾淨，因為金屬來不及熔化。|continuous;outdated
+We use an [ultrafast] laser to cut thin glass for phone screens without cracks.|我們用超快雷射切割手機螢幕的薄玻璃，不會產生裂痕。|manual;coaxial
+An [ultrafast] camera can film a bullet passing through an apple.|超高速攝影機可以拍下子彈穿過蘋果的瞬間。|thermal;polarized
+[Ultrafast] pulses are so short that no electronic sensor can measure their length directly.|超快脈衝短到沒有電子感測器能直接量測它的長度。|continuous;inverted
+The price of an [ultrafast] laser is high, so we use it only where heat damage is not allowed.|超快雷射價格高，所以我們只用在不容許熱損傷的地方。|disposable;handmade
+
+@laser head|n.|雷射頭|2|mfg,auto
+The [laser head] moves above the steel plate and cuts out the parts.|雷射頭在鋼板上方移動，把零件切割下來。|beam dump;power meter
+A sensor keeps the [laser head] exactly 1 mm above the sheet.|感測器讓雷射頭保持在板材上方剛好 1 mm 處。|beam dump;chiller
+The [laser head] hit a part that was standing up, and its nozzle broke.|雷射頭撞到翹起來的零件，噴嘴斷了。|power meter;chiller
+The focusing lens sits inside the [laser head], just above the nozzle.|聚焦透鏡在雷射頭裡，就在噴嘴上方。|power meter;chiller
+We put the [laser head] on a robot arm so that it can weld from any direction.|我們把雷射頭裝在機械手臂上，讓它能從任何方向焊接。|beam dump;optical table
+Move the [laser head] to the corner of the plate and press the start button.|把雷射頭移到板子的角落，然後按下啟動鍵。|optical table;chiller
+
+@protective window|n.|保護鏡片（擋住噴濺、保護透鏡的窗片）|3|mfg
+The [protective window] keeps smoke and hot metal drops away from the focusing lens.|保護鏡片能擋住煙和高溫金屬液滴，不讓它們碰到聚焦透鏡。|beam expander;optical axis
+Check the [protective window] every day, because a dirty one gets hot and breaks.|每天都要檢查保護鏡片，因為髒了會發熱而破裂。|optical axis;focal plane
+It is much cheaper to change the [protective window] than to change the lens behind it.|更換保護鏡片比更換它後面的透鏡便宜得多。|laser head;chiller
+There is a burn mark on the [protective window], so the cut edge is rough.|保護鏡片上有燒痕，所以切割邊緣很粗糙。|focal length;optical axis
+Slide out the holder and replace the [protective window] in a clean area.|把支架抽出來，在乾淨的地方更換保護鏡片。|optical axis;focal plane
+Air blows across the [protective window] to keep the spatter from sticking to it.|空氣橫向吹過保護鏡片，避免噴濺物黏在上面。|focal point;power meter
+
+@galvanometer|n.|振鏡（快速轉動小鏡子來移動光束）|3|auto
+The [galvanometer] turns a small mirror very quickly to move the laser spot.|振鏡很快地轉動小鏡子來移動雷射光點。|chiller;light bulb
+With two [galvanometers], one for X and one for Y, the laser can draw any shape.|用 X 和 Y 兩個振鏡，雷射就能畫出任何形狀。|power meter;eyepiece
+A [galvanometer] moves only a tiny mirror, so it is much faster than moving the whole head.|振鏡只移動一片小鏡子，所以比移動整個雷射頭快得多。|chiller;beam dump
+The circle looks like an egg, so the Y [galvanometer] needs calibration.|圓看起來像雞蛋，所以 Y 軸振鏡需要校正。|chiller;light bulb
+The marking machine uses a [galvanometer] and can write 500 letters per second.|這台打標機使用振鏡，每秒可以刻 500 個字。|telescope;eyepiece
+If the [galvanometer] gets too warm, the marks slowly move away from their correct positions.|振鏡太熱時，刻印位置會慢慢偏離正確位置。|tripod;eyepiece
+
+@laser welding|n.|雷射焊接|2|mfg,auto
+[Laser welding] joins thin metal parts with a narrow seam and little heat.|雷射焊接以細窄的焊道和少量的熱，把薄金屬件接合起來。|laser marking;laser cleaning
+The battery case is closed by [laser welding], so no water can get in.|電池外殼用雷射焊接封起來，所以水進不去。|laser cutting;laser marking
+For [laser welding], the gap between the two sheets must be very small, because no wire is added.|進行雷射焊接時，兩片板材之間的間隙必須很小，因為沒有添加焊絲。|laser marking;laser cleaning
+[Laser welding] makes a deep, thin seam, while ordinary arc methods make a wide one.|雷射焊接產生又深又窄的焊道，一般的電弧方式則產生寬的焊道。|laser cutting;laser cleaning
+Argon protects the melted metal from the air during [laser welding].|雷射焊接時，氬氣保護熔化的金屬不接觸空氣。|optical inspection;laser marking
+After [laser welding], we pull the two parts apart to test how strong the joint is.|雷射焊接後，我們把兩個零件拉開，測試接合處有多牢固。|laser marking;laser cutting
+
+@laser cleaning|n.|雷射清潔；雷射除鏽|3|mfg,chem
+[Laser cleaning] removes rust from steel without sand or chemicals.|雷射清潔不用噴砂或化學藥劑，就能去除鋼材上的鏽。|laser welding;laser marking
+Before welding, we use [laser cleaning] to take the oil and oxide off the surface.|焊接之前，我們用雷射清潔去除表面的油和氧化物。|laser cutting;laser marking
+In [laser cleaning], the dirt absorbs the light and turns into dust or vapor.|雷射清潔時，髒污吸收光後變成粉塵或蒸氣。|laser welding;optical inspection
+[Laser cleaning] takes the old residue off the mold in ten minutes without water or brushes.|雷射清潔不用水也不用刷子，十分鐘就能去除模具上的舊殘留物。|laser cutting;laser welding
+Workers also need a mask during [laser cleaning], because old paint becomes harmful smoke.|雷射清潔時工人也需要戴口罩，因為舊漆會變成有害的煙。|color measurement;autofocus
+[Laser cleaning] took the black layer off the old statue without scratching the stone.|雷射清潔去掉了古老雕像上的黑色層，卻沒有刮傷石頭。|laser cutting;laser welding
+
+@ablation|n.|燒蝕（用雷射直接把材料氣化去除）|3|semi
+In laser [ablation], each pulse removes a very thin layer of material.|在雷射燒蝕中，每個脈衝去除一層非常薄的材料。|coating;reflection
+[Ablation] turns the solid surface directly into vapor, so there is little melted metal.|燒蝕會讓固體表面直接變成蒸氣，所以幾乎沒有熔化的金屬。|polarization;lubrication
+The depth of the [ablation] is about one micron per pulse, so ten pulses make a 10-micron hole.|燒蝕深度約為每個脈衝一微米，所以十個脈衝可打出 10 微米的孔。|illumination;reflection
+Below a certain energy, there is no [ablation], and the surface only gets warm.|低於某個能量時不會產生燒蝕，表面只會變熱。|reflection;polarization
+A fan removes the dust that comes from the [ablation] of the paint.|風扇會抽走漆面燒蝕時產生的粉塵。|absorption;polarization
+We use laser [ablation] to remove the thin metal film from the glass without touching it.|我們用雷射燒蝕去除玻璃上的薄金屬膜，完全不接觸玻璃。|lubrication;illumination
+
+@scribe|v.|劃線；劃刻（切出淺槽以便折斷）|3|semi,mat
+We [scribe] a shallow line on the ceramic plate and then break it by hand.|我們先在陶瓷板上劃一條淺線，再用手把它折斷。|weld;polish
+The laser can [scribe] glass, so it breaks cleanly along the line.|雷射可以在玻璃上劃線，讓它沿著線整齊斷開。|weld;collimate
+[Scribe] the line with a hard, sharp tool before you cut the sheet metal.|裁切鈑金之前，先用又硬又尖的工具劃線。|melt;polish
+Do not [scribe] too deep, or the wafer will break before the next step.|不要劃得太深，否則晶圓會在下一步之前就斷裂。|glue;paint
+It takes the laser one second to [scribe] a 100 mm line into the solar cell.|雷射在太陽能電池上劃一條 100 mm 的線，只要一秒。|glue;paint
+Use a diamond pen to [scribe] a number on the back of the sample.|用鑽石筆在樣品背面刻上編號。|glue;polish
+
+@dross|n.|（切割後黏在底部的）熔渣|3|mfg
+Small drops of [dross] stick to the bottom edge of the cut plate.|切割後的板子，底部邊緣黏著小滴的熔渣。|ink;dust
+Raise the gas pressure to blow out the melted metal, and there will be less [dross].|提高氣壓把熔化的金屬吹出去，熔渣就會減少。|moisture;rust
+The operator had to grind the [dross] off the bottom of every part.|操作員必須把每個零件底部的熔渣磨掉。|oil;moisture
+If you cut too slowly, the extra heat leaves heavy [dross] under the plate.|切得太慢時，多餘的熱會在板子下方留下厚厚的熔渣。|varnish;frost
+The cut edge is clean, with no [dross], so the part does not need any more work.|切割邊緣很乾淨，沒有熔渣，所以零件不需要再加工。|fluorescence;adhesive
+[Dross] is melted metal that became hard again before the gas could blow it away.|熔渣是還沒被氣體吹走就再次變硬的熔融金屬。|rust;grease
+
+@spatter|n.|噴濺（飛濺的熔融金屬）|3|mfg,safety
+[Spatter] flew out of the weld and left small metal balls on the surface.|噴濺物從焊道飛出，在表面留下小金屬球。|grease;moisture
+The protective window was covered with [spatter] after only one day of welding.|才焊接一天，保護鏡片上就布滿噴濺物。|moisture;fog
+Too much laser power makes the melted metal boil and causes a lot of [spatter].|雷射功率太高會讓熔融金屬沸騰，造成大量噴濺。|condensation;rust
+Wear a long-sleeved jacket so that hot [spatter] does not burn your arms.|請穿長袖外套，以免高溫的噴濺物燙傷手臂。|rust;drizzle
+We scraped the [spatter] off the parts, because the little balls would scratch the seal.|我們把零件上的噴濺物刮掉，因為小金屬球會刮傷油封。|varnish;moisture
+Moving the beam in small circles reduces the [spatter] when we weld copper.|焊接銅時，讓光束繞小圈移動可以減少噴濺。|frost;focal length
+
+@assist gas|n.|（切割用的）輔助氣體|3|mfg
+The [assist gas] blows the melted metal out of the cut.|輔助氣體把熔化的金屬從切口吹出去。|cutting oil;cooling water
+We use nitrogen as the [assist gas] to keep the edge of the stainless steel bright.|我們用氮氣當輔助氣體，讓不鏽鋼的切邊保持光亮。|cooling water;light source
+With oxygen as the [assist gas], thick carbon steel burns and is cut faster.|用氧氣當輔助氣體時，厚碳鋼會燃燒，切得更快。|cooling water;light source
+The [assist gas] flows through the nozzle around the laser beam.|輔助氣體在雷射光束周圍流過噴嘴。|cutting oil;glass fiber
+The pressure of the [assist gas] dropped, and metal stuck to the bottom of the plate.|輔助氣體的壓力下降，結果金屬黏在板子底部。|light source;image sensor
+[Assist gas] is a large part of the cutting cost, so many shops make their own nitrogen.|輔助氣體佔切割成本很大一部分，所以許多工廠自己製造氮氣。|cutting oil;cooling water
+
+@heat-affected zone|n.|熱影響區|3|mfg,mat
+The [heat-affected zone] is the metal next to the cut that got hot but did not melt.|熱影響區是切口旁邊受熱但沒有熔化的金屬。|optical axis;focal plane
+A fast cut leaves a narrow [heat-affected zone], so most of the steel keeps its strength.|切得快，熱影響區就窄，所以大部分的鋼材能保持強度。|depth of field;working distance
+The weld broke in the [heat-affected zone], where the steel had become hard and brittle.|焊接件在熱影響區斷裂，因為那裡的鋼變得又硬又脆。|optical path;field of view
+Very short pulses give almost no [heat-affected zone], so the plastic does not turn brown.|極短的脈衝幾乎不會產生熱影響區，所以塑膠不會變成褐色。|focal plane;depth of field
+We cut, polished, and etched the weld to see how wide the [heat-affected zone] is.|我們把焊道切開、拋光並蝕刻，看看熱影響區有多寬。|region of interest;optical axis
+Cut the sample across the weld to see the [heat-affected zone] under the microscope.|把樣品橫切過焊道，在顯微鏡下觀察熱影響區。|focal length;optical path
+
+@vaporize|v.|使汽化；氣化|3|chem
+The focused beam is hot enough to [vaporize] steel in an instant.|聚焦後的光束熱到能瞬間使鋼材氣化。|freeze;polarize
+Water starts to [vaporize] quickly when it touches the hot plate.|水碰到熱板後會很快開始汽化。|freeze;rust
+A low-power beam only warms the paint, but a strong pulse can [vaporize] it.|低功率光束只會讓漆變熱，但強脈衝能讓它氣化。|collimate;wet
+The laser must [vaporize] the ink completely, or a dark mark will stay on the paper.|雷射必須讓墨水完全氣化，否則紙上會留下黑印。|magnify;freeze
+When metals [vaporize], they form a cloud of gas above the surface.|金屬氣化時，會在表面上方形成一團氣體。|rust;shrink
+It takes much more energy to [vaporize] a metal than to melt it.|讓金屬氣化所需的能量，比讓它熔化多得多。|paint;polish
+
+@penetrate|v.|穿透；深入|2|mat,med
+Infrared light can [penetrate] silicon, so we can see the marks on the back.|紅外線可以穿透矽，所以我們能看到背面的標記。|reflect;polish
+The beam must [penetrate] the top sheet and melt part of the lower one.|光束必須穿透上層板材，並熔化一部分的下層板材。|avoid;polish
+Visible light cannot [penetrate] metal, but X-rays can go through thin pieces.|可見光無法穿透金屬，但 X 光可以穿過薄的部分。|collimate;polish
+Red light can [penetrate] deeper into the skin than blue light.|紅光能比藍光更深入皮膚。|reflect;shrink
+The laser did not [penetrate] deeply enough, so the weld was weak.|雷射穿透得不夠深，所以焊接強度不足。|scatter;blur
+Oil had to [penetrate] the rusty thread for an hour before we could turn the bolt.|油得花一小時滲入生鏽的螺紋，我們才轉得動螺栓。|repel;illuminate
+
+@eyewear|n.|護目用具；眼鏡類|2|safety
+Wear laser safety [eyewear] that matches the wavelength on the label.|請配戴和標籤上波長相符的雷射防護眼鏡。|footwear;earplug
+To protect your eyes, put on the laser [eyewear] before the beam is switched on.|為了保護眼睛，光束開啟前要先戴上雷射護目鏡。|footwear;software
+The number on the [eyewear] shows how much of the beam it blocks.|護目鏡上的數字，表示它能擋住多少光束。|footwear;nozzle
+Scratched [eyewear] may let the beam through to your eyes, so replace it.|刮傷的護目鏡可能讓光束穿過而照到眼睛，所以要更換。|footwear;hardware
+Even with the right [eyewear], never look directly into the beam.|就算戴了正確的護目鏡，也絕對不要直視光束。|footwear;posture
+This [eyewear] is made for green lasers and does not protect your eyes from infrared.|這款護目鏡是針對綠光雷射設計的，無法保護眼睛不受紅外線傷害。|hardware;footwear
+
+@retina|n.|視網膜|3|med
+The eye focuses the laser onto the [retina], where it can burn a hole.|眼睛會把雷射聚焦在視網膜上，可能燒出一個洞。|eyelid;eyebrow
+The [retina] is the layer at the back of the eye that senses light.|視網膜是眼睛後方感應光的那一層。|eyelid;eyebrow
+Damage to the [retina] often cannot be repaired, so always wear eye protection.|視網膜受損往往無法修復，所以一定要戴護眼裝備。|eyebrow;fingernail
+The [retina] works like the image sensor in a camera.|視網膜的作用就像相機裡的影像感測器。|eyebrow;forehead
+The doctor took a photo of my [retina] through the pupil.|醫生透過瞳孔，拍下我視網膜的照片。|elbow;eyelid
+Near-infrared light is dangerous, because it reaches the [retina] but you do not blink.|近紅外線很危險，因為它會照到視網膜，你卻不會眨眼。|eyebrow;fingernail
+
+@naked eye|n.|肉眼|2|qc,sport
+The scratch is too small to see with the [naked eye], so use a microscope.|這道刮痕太小，肉眼看不到，所以要用顯微鏡。|electron microscope;image sensor
+On a clear night, you can see about 3,000 stars with the [naked eye].|在晴朗的夜晚，用肉眼可以看到大約 3,000 顆星星。|microscope;magnifying glass
+The [naked eye] cannot see infrared light, but a phone camera sometimes can.|肉眼看不到紅外線，但手機相機有時看得到。|infrared camera;thermal camera
+To the [naked eye], the two colors look the same, but the instrument shows a difference.|用肉眼看，這兩種顏色一樣，但儀器顯示有差異。|bare hand;light source
+You do not need any tool: the crack is easy to see with the [naked eye].|不需要任何工具，用肉眼就能輕易看到裂痕。|magnifying glass;electron microscope
+Never look at the sun with the [naked eye], not even for a moment.|絕對不要用肉眼直視太陽，一下子都不行。|bare hand;backlight
+
+# ── 光學量測 ──
+@triangulation|n.|三角測量法|3|auto,math
+With [triangulation], the sensor works out the height from the angle of the reflected spot.|感測器用三角測量法，從反射光點的角度算出高度。|polarization;ventilation
+[Triangulation] uses a laser, a camera, and the known distance between them.|三角測量法利用雷射、相機，以及兩者之間的已知距離。|lubrication;polarization
+In laser [triangulation], the spot moves sideways on the sensor when the part gets closer.|在雷射三角測量法中，零件靠近時，光點會在感測器上往側邊移動。|insulation;polarization
+[Triangulation] fails in deep holes, because the side walls block the camera's view of the spot.|三角測量法在深孔裡行不通，因為側壁會擋住相機，看不到光點。|ventilation;coloring
+Surveyors use [triangulation]: they measure two angles and one side to find the position of a hill.|測量員使用三角測量法：量兩個角和一個邊，就能求出山丘的位置。|calibration;polarization
+The name [triangulation] comes from the triangle between the laser, the spot, and the camera.|三角測量法的名稱，來自雷射、光點和相機之間形成的三角形。|interferometer;colorimeter
+
+@confocal|adj.|共焦的|3|semi
+A [confocal] microscope has a pinhole that blocks light from above and below the focus.|共焦顯微鏡有一個針孔，會擋住焦點上方和下方的光。|telephoto;wide-angle
+The [confocal] sensor measures the thickness of clear glass, because it sees both surfaces.|共焦感測器能量測透明玻璃的厚度，因為它看得到兩個表面。|magnetic;wide-angle
+With a [confocal] microscope, we take many thin slices in focus and build a 3D picture.|用共焦顯微鏡，我們拍下許多清晰的薄層影像，再組成 3D 圖。|cylindrical;telephoto
+In a [confocal] system, only light from the exact focus point reaches the detector.|在共焦系統中，只有來自準確焦點的光能到達偵測器。|diffuse;wide-angle
+The color-coded [confocal] sensor focuses each wavelength at a different height.|彩色共焦感測器把每種波長聚焦在不同的高度。|magnetic;monochromatic
+A [confocal] scan of the surface shows its roughness without touching it.|用共焦方式掃描表面，不必接觸就能看出粗糙度。|telephoto;magnetic
+
+@structured light|n.|結構光（投影條紋來量 3D 形狀）|3|auto
+A [structured light] scanner projects stripes onto the part and watches how they bend.|結構光掃描器把條紋投影到零件上，再觀察條紋如何彎曲。|optical fiber;white balance
+[Structured light] measures a whole surface at once, not just one point or one line.|結構光一次就能量測整個表面，而不只是一個點或一條線。|laser pointer;crosshair
+The projector and the camera of the [structured light] system must not move after calibration.|結構光系統的投影機和相機在校正後不可以移動。|laser cutting;optical fiber
+[Structured light] does not work well in bright sunlight, because the stripes become too weak to see.|結構光在強烈陽光下效果不好，因為條紋會太淡而看不見。|sound insulation;laser marking
+Some phones use [structured light]: they send thousands of dots onto your face to unlock the screen.|有些手機使用結構光：把數千個光點投射到你的臉上來解鎖螢幕。|optical fiber;stray light
+With [structured light], the robot sees the 3D shape of the parts in the box.|有了結構光，機器人能看出箱子裡零件的 3D 形狀。|laser cleaning;motion blur
+
+@point cloud|n.|點雲（掃描得到的大量 3D 座標點）|3|auto,drawing
+The 3D scanner gives a [point cloud] with millions of points on the surface of the part.|3D 掃描器會產生點雲，包含零件表面上的數百萬個點。|focal length;color temperature
+We compare the [point cloud] with the CAD model to see where the casting is too thick.|我們把點雲和 CAD 模型比對，看看鑄件哪裡太厚。|light source;white balance
+Remove the points of the table from the [point cloud] before you measure the part.|量測零件之前，先把點雲中屬於桌面的點刪掉。|optical axis;light source
+The software turns the [point cloud] into a surface made of small triangles.|軟體把點雲轉換成由小三角形組成的曲面。|focal plane;light source
+There are holes in the [point cloud] where the shiny surface reflected the light away.|亮面把光反射走的地方，點雲上就會出現空洞。|focal length;frame rate
+Join the four scans into one large [point cloud] of the whole workshop.|把四次掃描合併成整個廠房的一個大點雲。|crosshair;light source
+
+@lidar|n.|光達（用雷射測距的雷達）|2|car,auto
+The [lidar] on the car sends out laser pulses and measures how long they take to come back.|車上的光達會發射雷射脈衝，並量測脈衝返回所需的時間。|headlight;rearview mirror
+Unlike a camera, [lidar] works well at night, because it brings its own light.|和相機不同，光達在夜間也能運作，因為它自己會發光。|solar panel;rearview mirror
+The robot uses [lidar] to draw a map of the warehouse and find its way.|機器人利用光達繪製倉庫地圖，找出路線。|backlight;microscope
+[Lidar] measures the distance to every object around the vehicle many times a second.|光達每秒會多次量測車輛周圍每個物體的距離。|horn;microscope
+In thick fog, the [lidar] sees the water drops instead of the road.|濃霧時，光達看到的是水滴而不是路面。|turn signal;microscope
+[Lidar] from an airplane can show the shape of the ground under the trees.|從飛機上使用光達，可以看出樹林底下的地形。|microscope;flashlight
+
+@rangefinder|n.|測距儀|3|sport,site
+Point the laser [rangefinder] at the wall and read the distance on the screen.|把雷射測距儀對準牆壁，然後讀取螢幕上的距離。|thermometer;stopwatch
+The golfer used a [rangefinder] to see how far it was to the flag.|高爾夫球員用測距儀看看離旗桿還有多遠。|stopwatch;microscope
+With a [rangefinder], one person can measure a 50-meter hall in a second.|有了測距儀，一個人一秒就能量好 50 公尺長的廠房。|caliper;magnifying glass
+The [rangefinder] cannot measure to clean glass, because the beam goes through it.|測距儀量不到乾淨玻璃的距離，因為光束會穿過去。|tape measure;power meter
+Hold the [rangefinder] level, or the distance to the wall will be a little too long.|測距儀要保持水平，否則量到牆壁的距離會稍微偏長。|colorimeter;stopwatch
+The laser [rangefinder] is accurate to 2 mm over 30 meters, so we no longer need the long tape.|這台雷射測距儀在 30 公尺內精度達 2 mm，所以我們不再需要長捲尺。|microscope;caliper
+
+@laser tracker|n.|雷射追蹤儀|3|qc,auto
+A [laser tracker] follows a round mirror target and measures its position in 3D.|雷射追蹤儀會跟著一顆球形反射靶，量測它的 3D 位置。|laser pointer;profile projector
+We use a [laser tracker] to check the shape of a 10-meter machine frame.|我們用雷射追蹤儀檢查 10 公尺長機架的形狀。|micrometer;microscope
+If someone walks through the beam of the [laser tracker], it loses its target.|如果有人穿過雷射追蹤儀的光束，它就會失去目標。|profile projector;colorimeter
+Move the ball along the rail, and the [laser tracker] records how straight it is.|讓靶球沿著軌道移動，雷射追蹤儀就會記錄軌道有多直。|light curtain;microscope
+The part is too big for the CMM, so we measured it with a [laser tracker] on the shop floor.|零件太大，三次元放不下，所以我們在現場用雷射追蹤儀量測。|microscope;laser pointer
+The [laser tracker] turns its head by itself to follow the target as it moves.|目標移動時，雷射追蹤儀會自己轉頭跟著它。|profile projector;power meter
+
+@profile projector|n.|光學投影機（投影量測輪廓；又稱 optical comparator）|3|qc
+The [profile projector] shows a large shadow of the part on its screen.|光學投影機在螢幕上顯示零件放大的影子。|laser tracker;power meter
+Put the small gear on the [profile projector] and compare its outline with the drawing.|把小齒輪放在光學投影機上，拿它的輪廓和圖面比對。|laser tracker;colorimeter
+At 20 times, the [profile projector] makes a 1 mm tooth look 20 mm high.|放大 20 倍時，光學投影機會讓 1 mm 的齒看起來有 20 mm 高。|micrometer;height gauge
+The [profile projector] cannot show the bottom of a blind hole, only the outside shape.|光學投影機看不到盲孔的底部，只能看到外形。|depth gauge;laser level
+We check the angle of the thread on a [profile projector], because it is too small for a protractor.|我們用光學投影機檢查螺紋的角度，因為對量角器來說它太小了。|tape measure;power meter
+The lamp in the [profile projector] is old, so the edge of the shadow is hard to see.|光學投影機的燈泡老舊了，所以影子的邊緣很難看清楚。|dial indicator;laser pointer
+
+@borescope|n.|工業內視鏡|3|qc,service
+Push the [borescope] into the pipe to look for cracks inside.|把工業內視鏡伸進管子裡，尋找內部的裂痕。|telescope;stethoscope
+A [borescope] has a tiny camera at the end of a long, thin cable.|工業內視鏡在又細又長的線纜末端，有一個微小的攝影機。|telescope;projector
+With a [borescope], the mechanic checked the cylinder without taking the engine apart.|技師用內視鏡檢查汽缸，不必拆開引擎。|telescope;tape measure
+We used a [borescope] to look for burrs where the two deep holes meet.|我們用內視鏡查看兩個深孔相交處有沒有毛邊。|telescope;laser level
+The [borescope] is 6 mm in diameter, so it fits through the spark plug hole.|這支內視鏡直徑 6 mm，所以能伸進火星塞孔。|projector;telescope
+Bend the tip of the [borescope] to see around the corner inside the valve block.|把內視鏡的前端彎曲，就能看到閥塊內部轉角的另一側。|laser level;stethoscope
+
+@thermal camera|n.|熱像儀|2|elec,site
+The [thermal camera] shows that one bearing is much hotter than the others.|熱像儀顯示，其中一個軸承比其他的燙得多。|X-ray machine;color camera
+We checked the electrical panel with a [thermal camera] and found a loose, hot connection.|我們用熱像儀檢查配電盤，發現有個接點鬆動發熱。|laser level;power meter
+On the [thermal camera], the floor near the leaking door looks dark blue, because it is cold.|在熱像儀上，漏風的門附近地板呈現深藍色，因為那裡很冷。|laser level;profile projector
+A [thermal camera] can find a person in complete darkness by body heat.|熱像儀能靠體溫，在完全黑暗中找到人。|color camera;microscope
+Shiny metal fools the [thermal camera], because it reflects the heat of other things.|亮面金屬會誤導熱像儀，因為它會反射其他東西的熱。|laser level;stopwatch
+The [thermal camera] shows the temperature of the whole mold in one picture, not just one point.|熱像儀用一張圖就能顯示整個模具的溫度，而不只是一個點。|thermometer;pressure gauge
+
+@emissivity|n.|放射率|3|chem,mat
+[Emissivity] tells how well a surface gives off heat radiation, on a scale from 0 to 1.|放射率表示表面放出熱輻射的能力，範圍從 0 到 1。|refractive index;thickness
+Shiny aluminum has a low [emissivity], so an infrared thermometer shows a value that is too cold.|亮面鋁的放射率低，所以紅外線溫度計顯示的溫度會偏低。|reflectivity;density
+Stick black tape on the metal, because the tape has a high and known [emissivity].|在金屬上貼黑色膠帶，因為膠帶的放射率高，而且數值已知。|reflectivity;hardness
+Set the [emissivity] on the thermometer to 0.95 before you measure painted steel.|量測塗漆的鋼材之前，先把溫度計的放射率設為 0.95。|focal length;density
+The temperature reading was 60 degrees too low, because the [emissivity] setting was wrong.|溫度讀數低了 60 度，因為放射率設定錯誤。|frame rate;hardness
+Rust increases the [emissivity] of steel, and the surface gives off more heat.|生鏽會提高鋼材的放射率，表面放出更多熱。|reflectivity;transmittance
+
+@photodiode|n.|光電二極體|3|elec
+A [photodiode] gives a small current when light falls on it.|光照到光電二極體時，它會產生微小的電流。|light bulb;laser diode
+The [photodiode] behind the mirror checks the laser power all the time.|反射鏡後方的光電二極體會隨時監測雷射功率。|laser diode;light bulb
+Cover the [photodiode] so that no light can get in, and its signal drops to zero.|把光電二極體遮住，不讓光進去，它的訊號就會降到零。|laser diode;resistor
+A laser diode sends out light, and a [photodiode] receives it on the other side.|雷射二極體發出光，另一側的光電二極體接收光。|resistor;light bulb
+The [photodiode] is so fast that it can measure pulses of one nanosecond.|這顆光電二極體反應很快，能量測一奈秒的脈衝。|thermometer;light bulb
+The brighter the light, the more current the [photodiode] produces.|光越亮，光電二極體產生的電流就越大。|resistor;fuse
+
+@detector|n.|偵測器|2|elec,safety
+The [detector] turns the light that comes back into an electric signal.|偵測器把返回的光轉換成電訊號。|light source;prism
+No light reaches the [detector], because a box is standing in the beam.|沒有光到達偵測器，因為有個箱子擋在光束中。|emitter;light source
+The smoke [detector] went off because of the steam from the kitchen.|煙霧偵測器因為廚房的蒸氣而響了。|eyepiece;extinguisher
+Replace the [detector], because its signal is weak even when the light is strong.|請更換偵測器，因為就算光很強，它的訊號還是很弱。|prism;light source
+Infrared [detectors] are often cooled so that their own heat does not disturb the measurement.|紅外線偵測器常常需要冷卻，以免自身的熱干擾量測。|lens cap;mirror
+A gas [detector] by the tank gives an alarm if there is a leak.|儲槽旁的氣體偵測器會在洩漏時發出警報。|nozzle;prism
+
+@hologram|n.|全像圖；全息圖|3|shop
+The silver [hologram] on the credit card changes when you tilt it.|信用卡上的銀色全像圖，傾斜時會產生變化。|barcode;fingerprint
+A [hologram] shows a 3D image that you can look at from different sides.|全像圖呈現 3D 影像，可以從不同側面觀看。|blueprint;barcode
+Each box has a [hologram] sticker, because it is hard to copy and proves that the product is real.|每個盒子都有全像貼紙，因為它很難複製，能證明產品是真的。|barcode;price
+A [hologram] is recorded with laser light, not with a normal lamp.|全像圖是用雷射光記錄的，而不是用一般的燈。|barcode;fingerprint
+Move your head, and you can see behind the cup in the [hologram].|移動你的頭，就能看到全像圖中杯子的後面。|floor plan;photograph
+Unlike a flat photo, a [hologram] stores both the brightness and the phase of the light.|和平面照片不同，全像圖同時記錄了光的亮度和相位。|barcode;blueprint
+
+@crosshair|n.|十字線；準星|3|auto
+Move the stage until the hole is exactly under the [crosshair].|移動載台，直到孔剛好在十字線下方。|lens cap;light bulb
+The [crosshair] in the eyepiece marks the center of the view with two thin lines.|目鏡裡的十字線，用兩條細線標出視野中心。|shutter;light source
+Put the horizontal line of the [crosshair] on the edge of the part and set the reading to zero.|把十字線的水平線對準零件邊緣，然後把讀數歸零。|lens tissue;shutter
+The laser hits the point where the two lines of the [crosshair] meet.|雷射會打在十字線兩條線相交的地方。|tripod;light source
+If the [crosshair] is not in the center of rotation, the edge seems to move when you turn the sample.|如果十字線不在旋轉中心，轉動樣品時邊緣看起來就會移動。|lens cap;light bulb
+In the game, a red [crosshair] shows where your arrow will land.|在遊戲裡，紅色準星會顯示你的箭會落在哪裡。|scoreboard;shadow
+
+@optical table|n.|光學桌（防振、有螺孔的平台）|3|auto
+All the lenses and mirrors are screwed to a heavy [optical table].|所有透鏡和反射鏡都用螺絲鎖在厚重的光學桌上。|optical fiber;conveyor belt
+The [optical table] floats on air legs, so vibration from the floor does not reach the laser.|光學桌浮在氣壓腳座上，所以地板的振動不會傳到雷射。|conveyor belt;optical fiber
+There are threaded holes every 25 mm in the top of the [optical table].|光學桌的桌面每隔 25 mm 就有一個螺孔。|coffee table;laser head
+Do not lean on the [optical table] during the measurement, or the image will move.|量測時不要靠在光學桌上，否則影像會移動。|laser pointer;point cloud
+The new [optical table] weighs 800 kg, so check the floor load before it arrives.|新的光學桌重 800 公斤，所以到貨前要先確認地板承重。|optical fiber;laser pointer
+Cover the [optical table] with a box to keep dust off the mirrors.|用罩子蓋住光學桌，避免灰塵落在反射鏡上。|operating table;conveyor belt
+
+@fingerprint|n.|指紋|1|safety,home
+Wear gloves when you hold the lens, or you will leave a [fingerprint] on the glass.|拿鏡片時要戴手套，否則會在玻璃上留下指紋。|footprint;barcode
+A [fingerprint] on the mirror absorbs laser light and can burn into the coating.|反射鏡上的指紋會吸收雷射光，可能燒進鍍膜裡。|hologram;wavelength
+My phone cannot read my [fingerprint] when my finger is wet.|手指濕濕的時候，手機讀不到我的指紋。|barcode;footprint
+Wipe off the greasy [fingerprint] with alcohol before you put the cover on.|蓋上蓋子之前，用酒精把油膩的指紋擦掉。|shadow;reflection
+No two people have the same [fingerprint], not even twins.|沒有兩個人的指紋是一樣的，連雙胞胎也不會。|nationality;birthday
+The door opens when you put your thumb on the [fingerprint] reader.|把拇指放在指紋辨識器上，門就會打開。|barcode;footprint
+
+@array|n.|陣列；排列整齊的一組|3|it,auto
+The light is an [array] of 100 small LEDs in ten rows.|這個光源是由 100 顆小 LED 排成十列的陣列。|drop;piece
+An image sensor is an [array] of millions of tiny light detectors.|影像感測器是由數百萬個微小的光偵測器排成的陣列。|drop;ray
+A micro-lens [array] puts one tiny lens over every pixel.|微透鏡陣列在每個像素上方放一片小透鏡。|beam;shadow
+The laser drills an [array] of 20 by 20 holes with equal spacing.|雷射鑽出 20 乘 20、間距相等的孔陣列。|slice;beam
+One LED in the [array] is dead, so there is a dark point in the pattern.|陣列中有一顆 LED 壞了，所以圖案上有一個暗點。|spectrum;wavelength
+Solar panels stand in a long [array] on the factory roof.|太陽能板在工廠屋頂上排成長長的陣列。|shadow;ray
+
+@UV curing|n.|紫外線固化|3|chem,pack
+[UV curing] turns the liquid glue solid in a few seconds under a lamp.|紫外線固化在燈光照射下，幾秒就能讓液態膠變硬。|air drying;laser cutting
+With [UV curing], we can move the lens to the right place first and then harden the glue at once.|採用紫外線固化，我們可以先把鏡片移到正確位置，再立刻讓膠硬化。|optical inspection;laser marking
+[UV curing] does not work under a black part, because the light cannot reach the glue.|黑色零件底下無法用紫外線固化，因為光照不到膠。|air drying;hot pressing
+The glue is still soft after [UV curing], so the lamp may be too old and weak.|紫外線固化後膠還是軟的，所以燈可能太舊、太弱了。|laser cutting;optical inspection
+The nail salon uses [UV curing] to harden the gel under a small lamp in about a minute.|美甲店用紫外線固化，在小燈下大約一分鐘就能讓凝膠變硬。|air drying;laser cutting
+Wear yellow glasses near the [UV curing] station, because its light can hurt your eyes.|靠近紫外線固化站時要戴黃色護目鏡，因為它的光會傷害眼睛。|packing;assembly
