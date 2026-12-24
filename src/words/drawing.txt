@@ -219,7 +219,7 @@ Move the [annotation] so it does not cross the dimension lines.|把註解移開�
 The weld symbols and notes are all [annotations] on the drawing.|焊接符號和註記都是圖面上的標註。|edge;taper
 Please clean up the [annotations] before you release the drawing.|發行圖面之前，請把標註整理乾淨。|taper;knurl
 
-@note|n.|註記；備註；筆記|1
+@note#1|n.|註記；備註；筆記|1
 See [note] 3 on the drawing for the surface treatment.|表面處理請見圖面上的註記 3。|arrow;edge
 The [note] near the title block says "Break all sharp edges."|標題欄附近的註記寫著「所有銳邊倒鈍」。|arrow;edge
 Add a [note] that the part must be cleaned before painting.|加一條註記，說明零件上漆前必須清潔。|arrow;taper
@@ -227,7 +227,7 @@ The general [notes] are listed above the title block.|一般註記列在標題�
 I missed the [note] about the thread depth and made it too shallow.|我漏看了螺紋深度的註記，結果做得太淺。|arrow;arc
 Please make a [note] of the customer's request in the meeting minutes.|請把客戶的要求記在會議記錄裡。|arrow;arc
 
-@label|n./v.|標籤；標示；貼標籤|1|safety,ship,shop,med
+@label#1|n./v.|標籤；標示；貼標籤|1|safety,ship,shop,med
 Each view has a [label] such as "SECTION A-A".|每個視圖都有一個標示，例如「SECTION A-A」。|arc;edge
 Put a [label] with the part number on the box.|在箱子上貼一張寫有料號的標籤。|arc;fillet
 The [label] under the detail view shows its scale.|局部放大圖下方的標示寫出了它的比例。|fillet;arc
@@ -1198,21 +1198,27 @@ Each [revision] of the drawing must be kept in the PDM system.|圖面的每個�
 The parts were made to an old [revision], so the holes are in the wrong place.|零件是照舊版做的，所以孔位不對。|quantity;drafter
 After the third [revision], the customer finally approved the design.|改到第三版，客戶終於核准了設計。|quantity;drafter
 
-@version|n.|版本|1|it
+@version|n.|版本|1|it,film
 Inventor 2021 cannot open files saved in a newer [version].|Inventor 2021 打不開用較新版本存的檔案。|quantity;drafter
 Please send me the PDF [version] of the drawing.|請寄給我這張圖面的 PDF 版。|quantity;drafter
 Which [version] of the software are you using?|你用的是哪個版本的軟體？|quantity;drafter
 The PDM keeps every saved [version] of the file.|PDM 會保留檔案每次存檔的版本。|quantity;drafter
 The new [version] of the manual includes the updated wiring diagram.|新版手冊包含了更新後的配線圖。|quantity;drafter
 The English [version] of the brochure is not ready yet.|型錄的英文版還沒好。|quantity;drafter
+The long [version] of the film includes twenty minutes that were cut before.|這部電影的加長版收錄了先前剪掉的二十分鐘。|genre;audience
+I prefer the slow [version] of the song, with only a guitar.|我比較喜歡這首歌只用吉他伴奏的慢板版本。|lyrics;concert
+There are three film [versions] of this story, and each has a different ending.|這個故事有三個電影版本，每版結局都不同。|audience;critic
 
-@release#1|v./n.|發行；發布|2
+@release#1|v./n.|發行；發布|2|film
 Do not [release] the drawing until the checker signs it.|檢圖者簽核之前，不要發行圖面。|deburr;knurl
 The drawing was [released] to production last Friday.|這張圖面上週五發行給生產單位了。|deburr;mirror
 Only [released] drawings may be sent to suppliers.|只有已發行的圖面才能寄給供應商。|mirror;zoom
 The software company will [release] a new version next month.|軟體公司下個月會發布新版本。|mirror;zoom
 After [release], any change must go through an ECN.|發行之後，任何變更都必須走 ECN。|zoom;mirror
 The [release] date of the drawing is in the title block.|圖面的發行日期寫在標題欄裡。|mirror;zoom
+The studio will [release] the film in December, just before the holidays.|片廠將在十二月假期前發行這部電影。|rehearse;audition
+The band has [released] five albums since 2015, and all of them sold well.|這個樂團從二○一五年以來發行了五張專輯，張張賣座。|rehearse;applaud
+Fans counted the days until the [release] of the new season.|粉絲倒數著新一季上架的日子。|rehearsal;lyrics
 
 @release#2|v.|鬆開；放開；釋放|2|mech,safety,world
 [Release] the pressure before you open the valve.|打開閥之前，先把壓力釋放掉。|tighten;knurl

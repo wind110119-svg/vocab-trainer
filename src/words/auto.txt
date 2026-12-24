@@ -555,7 +555,7 @@ Set the camera [gain] to zero first, and add more light instead, to keep the noi
 The photodiode signal is weak, so we raised the [gain] of the amplifier.|光電二極體的訊號很弱，所以我們調高放大器的增益。|wavelength;frame rate
 Doubling the [gain] makes the image brighter, but it makes the noise stronger as well.|增益加倍會讓影像變亮，但雜訊也會跟著變強。|focal length;resolution
 
-@tune|v.|調校（參數）；調音|2|elec
+@tune#1|v.|調校（參數）；調音|2|elec
 [Tune] the servo after you change the load, or the axis may shake.|更換負載後要重新調校伺服，否則軸可能會抖動。|deliver;unpack
 It took a whole day to [tune] the six axes of the machine.|調校這台機器的六個軸花了一整天。|recycle;import
 The drive can [tune] itself automatically by moving the motor back and forth.|驅動器會讓馬達來回轉動，自動調校自己。|pack;sell
@@ -948,7 +948,7 @@ In [machine vision], the right light and lens save a lot of programming work.|�
 The [machine vision] camera checks whether the laser mark is complete.|機器視覺相機會檢查雷射刻印是否完整。|video call;night photography
 Changing daylight is a problem for [machine vision], so we put a dark cover over the station.|日光變化對機器視覺是個問題，所以我們在工作站上加了遮光罩。|spray painting;speech recognition
 
-@lighting|n.|照明；打光|1|safety,site
+@lighting|n.|照明；打光|1|safety,site,film
 Change the [lighting] from the top to the side, and the scratches will show up.|把打光從上方改到側面，刮痕就會顯現出來。|coolant;packaging
 Poor [lighting] on the stairs can cause people to fall.|樓梯照明不足可能會害人跌倒。|ventilation;insulation
 The camera is good, but the [lighting] is uneven, so one corner of the image is dark.|相機很好，但打光不均，所以影像有一角是暗的。|paint;packaging
@@ -958,6 +958,9 @@ Soft [lighting] makes the restaurant feel warm and quiet.|柔和的燈光讓餐�
 The [lighting] in the warehouse is too weak to read the labels.|倉庫的照明太暗，看不清標籤。|suction;vibration
 Good [lighting] on the site is necessary for work at night.|夜間施工時，工地一定要有良好的照明。|suction;cooling
 We changed all the factory [lighting] to LED and cut the power bill by half.|我們把工廠照明全換成 LED，電費省了一半。|vacuum;friction
+Soft [lighting] makes the actress look younger in the love scene.|柔和的燈光讓女演員在愛情戲裡看起來更年輕。|script;soundtrack
+The stage [lighting] changed from blue to red when the villain appeared.|反派出場時，舞台燈光從藍色變成紅色。|soundtrack;script
+Poor [lighting] ruined the video: nobody could see the speaker's face.|打光太差毀了影片，根本看不到講者的臉。|script;subtitle
 
 @backlight|n.|背光（從物體後方打光）|2|optic
 A [backlight] behind the part makes its outline look sharp and black.|零件後方的背光讓輪廓看起來又黑又清晰。|trigger;heat sink

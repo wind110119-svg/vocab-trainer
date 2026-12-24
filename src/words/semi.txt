@@ -269,7 +269,7 @@ Even when the gate is off, a little current leaks from the [drain] to the source
 In a power MOSFET, the [drain] is often on the back of the chip.|在功率 MOSFET 裡，汲極常位於晶片的背面。|cleanroom;recipe
 The contact to the [drain] is too small, so its resistance is high.|汲極的接觸太小，所以電阻很高。|wavelength;reticle
 
-@channel|n.|通道（電晶體中電流通過的區域）|3
+@channel#1|n.|通道（電晶體中電流通過的區域）|3
 The [channel] is the area under the gate where the current flows.|通道是閘極下方電流流過的區域。|pellicle;cassette
 When the gate voltage is high enough, a [channel] forms between the source and the drain.|閘極電壓夠高時，源極和汲極之間會形成通道。|scratch;foundry
 A shorter [channel] makes the transistor faster but harder to turn off.|通道越短，電晶體越快，但也越難關閉。|cycle time;fab
