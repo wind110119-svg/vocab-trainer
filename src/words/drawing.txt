@@ -168,7 +168,7 @@ Our [title block] is in the bottom right corner of every sheet.|我們的標題�
 The revision letter in the [title block] does not match the file name.|標題欄裡的版次字母跟檔名不一致。|centerline;leader line
 We updated the [title block] in the template with the new company logo.|我們更新了範本裡的標題欄，換上新的公司標誌。|centerline;hidden line
 
-@sheet|n.|圖紙；（一）張|1
+@sheet#1|n.|圖紙；（一）張|1
 This drawing has three [sheets]; the BOM is on sheet 1.|這份圖面有三張圖紙，BOM 在第 1 張。|edge;hole
 The assembly is too big to fit on one A3 [sheet].|這個組立太大，一張 A3 圖紙放不下。|edge;arc
 Add a second [sheet] for the section views.|加第二張圖紙來放剖視圖。|edge;arc
@@ -929,7 +929,7 @@ The bolt hole [pattern] on the motor does not match the base.|馬達上的螺栓
 The [pattern] of wear on the gear shows that it was misaligned.|齒輪上的磨耗圖樣顯示它沒有對好心。|layer;mirror
 [Pattern] the slots along the edge every 50 mm.|沿著邊緣每 50 mm 陣列一個長槽孔。|layer;zoom
 
-@mirror|v./n.|鏡射；鏡像|2
+@mirror#1|v./n.|鏡射；鏡像|2
 [Mirror] the bracket to make the left-hand version.|把支架鏡射，做出左邊用的版本。|zoom;extrude
 The two parts are [mirror] images of each other.|這兩個零件互為鏡像。|zoom;grid
 Use the [mirror] command so you only have to draw half the sketch.|用鏡射指令，草圖只要畫一半。|zoom;export

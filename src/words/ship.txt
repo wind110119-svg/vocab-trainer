@@ -355,21 +355,27 @@ We need a special [container] with an open top for this tall machine.|這台機�
 Keep the cleaning oil in a closed metal [container].|清洗油要放在密閉的金屬容器裡。|route;border
 The empty [container] must go back to the port by Friday.|空櫃必須在星期五前還到港口。|signature;label
 
-@package#1|n.|包裹|1
+@package#1|n.|包裹|1|home
 A [package] came for you this morning; it's on your desk.|今天早上有你的包裹，放在你桌上。|warehouse;truck
 The [package] was too big for the mailbox, so I went to the post office.|包裹太大，放不進信箱，所以我去了郵局一趟。|address;route
 Open the [package] carefully, because there is glass inside.|小心打開包裹，裡面有玻璃。|deadline;route
 The [package] weighs 3 kg, so air shipping is not expensive.|包裹重 3 公斤，所以空運不貴。|address;warehouse
 Someone sent us a [package] without a return address.|有人寄了一個沒寫寄件人地址的包裹給我們。|warehouse;weight
 Is my [package] still at the post office, or has the courier picked it up?|我的包裹還在郵局，還是快遞已經取走了？|border;route
+Someone took a [package] from in front of our door.|有人把我們家門口的包裹拿走了。|hallway;doorknob
+The delivery man left the [package] with my neighbor because I was out.|我不在家，所以送貨員把包裹放在鄰居那裡。|doorbell;elevator
+My son opened the [package] and found the toy he had ordered.|我兒子打開包裹，看到他訂的玩具。|curtain;faucet
 
-@tape|n./v.|膠帶；用膠帶黏貼|1
+@tape|n./v.|膠帶；用膠帶黏貼|1|home
 Use strong [tape] to close the top and bottom of the box.|用強力膠帶把箱子的上下都封好。|moisture;weight
 [Tape] the bag of screws to the inside of the crate.|用膠帶把那包螺絲黏在木箱內側。|count;sail
 The [tape] came off, and the box opened during shipping.|膠帶脫落，箱子在運送途中打開了。|weight;port
 We need two more rolls of [tape] to finish packing these cartons.|我們還需要兩捲膠帶，才能把這些紙箱包完。|pallet;crate
 Put red [tape] across the lid so we can see if someone opened it.|在蓋子上貼紅色膠帶，這樣就看得出有沒有人打開過。|moisture;weight
 He [taped] the packing list to the outside of the box.|他用膠帶把裝箱單貼在箱子外面。|unload;sail
+Don't put [tape] on the wall; it pulls the paint off.|不要在牆上貼膠帶，會把油漆撕下來。|dust;water
+He used [tape] to hold the broken window glass together until morning.|他用膠帶把破掉的窗玻璃先黏住，撐到早上。|tissue;sandpaper
+Write "Kitchen" on the [tape] that closes each moving box.|在每個搬家紙箱的封箱膠帶上寫「廚房」。|glue;rope
 
 @return|v./n.|退回；歸還；退貨|1|shop
 You can [return] the parts within 14 days if they don't fit.|零件如果裝不上，14 天內可以退貨。|arrive;sail
@@ -440,13 +446,16 @@ It takes ten minutes to [wrap] one pallet with the machine.|用機器包一個�
 Could you [wrap] this sandwich for me? I'll eat it on the train.|可以幫我把這個三明治包起來嗎？我要在火車上吃。|chew;expire
 Each rice ball is [wrapped] in seaweed and a thin sheet of plastic.|每個飯糰都用海苔和一層薄塑膠膜包起來。|pour;sail
 
-@bubble wrap|n.|氣泡布；氣泡紙|2
+@bubble wrap|n.|氣泡布；氣泡紙|2|home
 Cover the gauge with [bubble wrap] before you put it in the box.|壓力錶先用氣泡布包好再放進箱子。|tracking number;forklift
 We ran out of [bubble wrap], so we used old newspaper instead.|氣泡布用完了，所以我們改用舊報紙。|lead time;storage
 Two layers of [bubble wrap] protected the screen from damage.|兩層氣泡布保護了螢幕，沒有受損。|sea freight;packing list
 Please put some [bubble wrap] between the glass plates.|請在玻璃板之間放一些氣泡布。|lead time;warehouse
 Children love to pop the [bubble wrap] that comes in packages.|小朋友很愛捏包裹裡的氣泡紙。|packing list;pallet
 The [bubble wrap] around the sensor was too thin, and the lens broke.|感測器外面的氣泡布包得太薄，鏡片破了。|net weight;delivery note
+Wrap the glasses in [bubble wrap] before you put them in the moving box.|把玻璃杯放進搬家紙箱前，先用氣泡布包好。|sandpaper;aluminum foil
+The kids love to pop the [bubble wrap] that came with the new lamp.|孩子們很愛捏破新檯燈附的氣泡紙。|sandpaper;wallpaper
+Two layers of [bubble wrap] kept the mirror safe during the move.|搬家時兩層氣泡布保護了鏡子。|wallpaper;tissue
 
 @foam#1|n.|泡棉；發泡材|2
 We cut the [foam] to fit the shape of the pump.|我們照著泵浦的形狀裁切泡棉。|surcharge;address
@@ -456,7 +465,7 @@ The [foam] is light and absorbs shocks during transport.|泡棉很輕，運送�
 The old [foam] broke into small pieces and got inside the valve.|老舊的泡棉碎成小塊，跑進閥裡面了。|address;route
 This black [foam] protects electronic parts from static electricity.|這種黑色泡棉可以保護電子零件，避免靜電。|rust;moisture
 
-@cushion|v./n.|緩衝；緩衝墊|2
+@cushion#1|v./n.|緩衝；緩衝墊|2
 Air bags inside the box [cushion] the product during shipping.|箱子裡的空氣袋能在運送時緩衝產品受到的撞擊。|declare;unload
 Put rubber blocks under the machine as a [cushion] against vibration.|在機器下面放橡膠塊，當作防震的緩衝墊。|surcharge;label
 The paper balls don't [cushion] the heavy parts well enough.|紙團對重零件的緩衝效果不夠。|unload;declare

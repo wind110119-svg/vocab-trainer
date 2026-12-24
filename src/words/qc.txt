@@ -556,7 +556,7 @@ Please record the final [disposition] on the nonconformance report.|請把最後
 The engineer's [disposition] was to rework the holes.|工程師的處置是把孔重工。|AQL;checklist
 What is the [disposition] of the 50 rusty shafts?|那 50 根生鏽的軸要怎麼處置？|AQL;Cpk
 
-@sort#1|v.|挑選；分類|2|pack,env
+@sort#1|v.|挑選；分類|2|pack,env,home
 We need two people to [sort] 3,000 parts by tomorrow.|我們需要兩個人在明天之前挑完 3,000 件零件。|calibrate;fail
 The supplier sent a team to [sort] the parts at our warehouse.|供應商派了一組人到我們倉庫挑料。|calibrate;fail
 [Sort] out the parts with burrs and put them in this box.|把有毛邊的零件挑出來，放進這個箱子。|calibrate;fail
@@ -569,6 +569,9 @@ We [sorted] 5,000 units by hand, because the marking machine had mixed two lots.
 Please [sort] the trash into paper, plastic, and metal before you throw it away.|丟垃圾前，請先分成紙類、塑膠和金屬。|pollute;emit
 Machines at the recycling plant [sort] bottles by color and material.|回收廠的機器依顏色和材質將瓶子分類。|contaminate;emit
 If the scrap is not [sorted], the recycler will pay us less.|如果廢料沒有分類，回收商付給我們的錢會比較少。|pollute;violate
+[Sort] the laundry into whites and colors before you wash it.|洗衣服前先把白色和有色衣物分開。|fold;iron
+We [sort] our trash at home into paper, plastic, and food waste.|我們在家會把垃圾分成紙類、塑膠和廚餘。|pour;sweep
+She [sorted] the old clothes into two piles: keep and give away.|她把舊衣服分成兩堆：留下的和送人的。|sew;wash
 
 @use-as-is|adj.|照原樣使用（特採）|3
 The customer approved a [use-as-is] decision for the 20 parts with small scratches.|客戶核准這 20 個有小刮傷的零件照原樣使用。|traceable;nonconforming
@@ -632,7 +635,7 @@ The [porosity] of the sintered part is 5 percent, so it is not fully dense.|這�
 Hot pressing the powder closes the pores and lowers the [porosity].|粉末熱壓能使孔洞閉合，降低孔隙率。|purity;strength
 More [porosity] means fewer solid paths, so the material is weaker.|孔隙越多，實心的承力路徑就越少，所以材料越弱。|purity;toughness
 
-@rust|n./v.|鏽；生鏽|1|ship,chem,mat
+@rust|n./v.|鏽；生鏽|1|ship,chem,mat,home
 Store the shafts in a dry place so that they do not [rust].|軸要放在乾燥的地方，才不會生鏽。|dent;scratch
 There is [rust] on the surface of the steel plates.|鋼板表面有鏽。|burr;dent
 Apply anti-[rust] oil before you pack the parts.|包裝零件前，先塗防鏽油。|dent;burr
@@ -642,6 +645,9 @@ Sea shipping can cause [rust] if the parts are not packed well.|零件沒包好�
 [Rust] is loose and porous, so it does not protect the steel below it.|鐵鏽鬆散多孔，所以無法保護底下的鋼。|chromium;zinc
 Weathering steel forms a tight layer of [rust] that slows further attack.|耐候鋼會形成緻密的鏽層，減緩進一步的侵蝕。|glue;coolant
 Pure copper turns green or brown but never forms red [rust].|純銅會變綠或變棕，但永遠不會生紅鏽。|gold;slag
+The balcony railing is covered with [rust] after years of rain.|陽台欄杆淋了好幾年的雨，都生鏽了。|dust;wallpaper
+If you leave the scissors in the wet sink, they will [rust].|把剪刀放在濕濕的水槽裡會生鏽。|melt;shrink
+The metal lock has turned brown with [rust], and the key won't turn.|金屬鎖生鏽變成褐色，鑰匙轉不動。|bleach;detergent
 
 @discoloration|n.|變色|3|plastic
 [Discoloration] near the weld shows that the area was overheated.|焊道附近的變色，表示那裡過熱了。|porosity;burr

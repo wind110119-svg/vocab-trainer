@@ -70,13 +70,16 @@ We agreed on the price, but not on the [payment terms]. They want to pay after 9
 Under these [payment terms], we receive the money after the machine is installed.|依照這個付款條件，我們要在機器安裝後才收到錢。|specification;budget
 Small suppliers often ask for shorter [payment terms] to keep cash flowing.|小供應商常要求較短的付款條件，好讓資金周轉。|specification;catalog
 
-@deposit#1|n.|訂金；押金|2
+@deposit#1|n.|訂金；押金|2|home
 Please pay a 30% [deposit] before we start production.|開始生產前請先付 30% 訂金。|discount;receipt
 Please note that the [deposit] is not refundable after production starts.|請注意，開始生產後訂金就不退了。|discount;quote
 We received your [deposit] of $3,000 today and will start production.|今天收到您 3,000 美元的訂金，我們會開始生產。|discount;catalog
 Only the [deposit] is paid now; the rest is due after delivery.|現在只付訂金，尾款在交貨後支付。|discount;budget
 If you cancel the order, you will lose the [deposit].|如果取消訂單，訂金就拿不回來了。|catalog;specification
 The customer paid the [deposit], so we ordered the raw materials.|客戶付了訂金，所以我們訂了原料。|catalog;discount
+The landlord asked for a [deposit] of two months' rent.|房東要收兩個月房租當押金。|receipt;lease
+I got my [deposit] back when I moved out because the room was clean.|我搬走時房間很乾淨，所以拿回了押金。|bill;tax
+He took 3,000 from my [deposit] to repair the hole in the wall.|他從我的押金扣了 3,000 元來修牆上的洞。|doorbell;mailbox
 
 @invoice|n./v.|發票；請款單|1
 We will send the [invoice] by email after the goods are shipped.|貨出了之後，我們會用 email 寄請款單。|quote;inquiry
@@ -926,13 +929,16 @@ I'm paying for my new phone in 12 monthly [installments] of 2,000 each.|我的�
 You can take the sofa home today and pay in six [installments] without interest.|你今天就能把沙發搬回家，分六期零利率付款。|surcharge;catalog
 One more [installment], and the washing machine will be completely paid for.|再繳一期，洗衣機的錢就全部付清了。|refund;sample
 
-@down payment|n.|頭期款；首付|2
+@down payment|n.|頭期款；首付|2|home
 We made a 20% [down payment] on the new press.|我們為新壓床付了 20% 的頭期款。|surcharge;signature
 The [down payment] is required to start the design work.|要付頭期款才能開始設計工作。|rebate;commission
 After the [down payment], the rest can be paid in installments.|付了頭期款之後，其餘可以分期付款。|rebate;surcharge
 How much is the [down payment] for this machine?|這台機器的頭期款是多少？|SKU;lead time
 The bank will lend us the money after we pay the [down payment].|我們付了頭期款之後，銀行就會借錢給我們。|rebate;SKU
 They asked for a large [down payment] because we are a new customer.|因為我們是新客戶，他們要求付較高的頭期款。|catalog;warehouse
+We saved for eight years to make the [down payment] on our apartment.|我們存了八年的錢，才付得出公寓的頭期款。|management fee;electricity bill
+The bank lends you 80% of the price, so your [down payment] is 20%.|銀行會貸給你房價的八成，所以頭期款是兩成。|phone bill;tax refund
+Her parents helped with the [down payment], and she pays the mortgage herself.|她爸媽幫忙出頭期款，房貸由她自己繳。|parking space;lease
 
 @advance payment|n.|預付款|2
 [Advance payment] is required for all orders from new customers.|新客戶的所有訂單都必須預付款項。|volume discount;cost breakdown
@@ -1154,7 +1160,7 @@ Showing the prototype to a rival is a [breach] of the confidentiality agreement.
 The licensee [breached] the agreement by selling outside the agreed countries.|被授權方在約定以外的國家銷售，違反了協議。|sign;renew
 The engineer was sued for [breach] of contract after he took the test data with him.|這位工程師帶走測試數據後，被控違約。|renewal;approval
 
-@terminate|v.|終止|3|hr
+@terminate|v.|終止|3|hr,home
 We decided to [terminate] the contract because of poor quality.|因為品質差，我們決定終止合約。|waive;deduct
 Either side can [terminate] the agreement with 90 days' notice.|任何一方都可以提前 90 天通知終止協議。|waive;deduct
 The contract was [terminated] after the supplier went bankrupt.|供應商破產後，合約就終止了。|waive;deduct
@@ -1164,6 +1170,9 @@ Our NDA does not end when the main contract is [terminated].|主合約終止時�
 The company may [terminate] your contract if you share its secrets.|如果你洩漏公司機密，公司可以終止你的合約。|extend;renew
 Her job was [terminated] after the company closed its Taipei office.|公司關閉台北辦公室後，她的工作也跟著終止了。|promote;extend
 The worker cried when HR [terminated] his contract and asked him to leave.|人資終止那位員工的合約、請他離開時，他哭了。|renew;extend
+The tenant wants to [terminate] the lease early because he found a job in another city.|房客在別的城市找到工作，所以想提早終止租約。|renew;frame
+If you [terminate] the lease before one year, you lose one month's deposit.|如果未滿一年就終止租約，會被扣一個月押金。|sign;extend
+The owner may [terminate] the lease if the rent is two months late.|如果房租遲繳兩個月，屋主可以終止租約。|decorate;extend
 
 @non-disclosure agreement|n.|保密協議（NDA）|3|rd,hr
 Please sign this [non-disclosure agreement] before we send the drawings.|我們寄圖面之前，請先簽這份保密協議。|purchase order;letter of credit
@@ -1315,7 +1324,7 @@ Fresh milk has a [shelf life] of about ten days in the fridge.|鮮奶放冰箱�
 Canned food has a long [shelf life], so people keep it for typhoon days.|罐頭食品的保存期限很長，所以大家會存著颱風天吃。|side dish;subtotal
 This bread has no preservatives, so its [shelf life] is only three days.|這麵包沒加防腐劑，所以保存期限只有三天。|lump sum;service charge
 
-@storage|n.|存放；儲存|2|ship,it
+@storage|n.|存放；儲存|2|ship,it,home
 The parts need dry [storage] to prevent rust.|零件要存放在乾燥處以防生鏽。|transaction;remittance
 [Storage] in the rented warehouse costs us NT$20,000 a month.|租來的倉庫每個月存放費用要新台幣 2 萬元。|transaction;requisition
 We don't have enough [storage] space for a large order.|我們沒有足夠的存放空間放大訂單的貨。|transaction;requisition
@@ -1325,6 +1334,9 @@ Long [storage] in a hot place can damage rubber parts.|在高溫處長期存放�
 My phone has no [storage] left, so I can't take more photos.|我的手機沒有儲存空間了，不能再拍照。|username;transaction
 We pay for 2 TB of cloud [storage] to keep our CAD files.|我們付費使用 2 TB 的雲端儲存空間來存放 CAD 檔。|username;requisition
 Videos take up a lot of [storage] on the server.|影片會占用伺服器很多儲存空間。|password;remittance
+There is extra [storage] under the bed for blankets and winter clothes.|床底下有額外的收納空間，可以放毯子和冬衣。|laundry;light
+We need more [storage] in this kitchen; the pots have no place to go.|這個廚房需要更多收納空間，鍋子都沒地方放。|clutter;noise
+I use plastic boxes for the [storage] of old photos and letters.|我用塑膠箱存放舊照片和信件。|cooking;cleaning
 
 @consignment|n.|寄售；寄賣（貨品）|3
 The supplier keeps [consignment] stock in our warehouse.|供應商在我們倉庫放寄售庫存。|remittance;requisition

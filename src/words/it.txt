@@ -48,7 +48,7 @@ Clean the dust between the keys of your [keyboard] once a month.|每個月清一
 I prefer a full-size [keyboard] with a number pad for entering data.|輸入資料時，我比較喜歡有數字鍵的全尺寸鍵盤。|mouse;scanner
 Press Ctrl and S on the [keyboard] at the same time to save.|同時按鍵盤上的 Ctrl 和 S 就能存檔。|monitor;printer
 
-@mouse|n.|滑鼠|1
+@mouse#1|n.|滑鼠|1
 Click the left button of the [mouse] to select a face.|按滑鼠左鍵選取一個面。|keyboard;shortcut
 Move the [mouse] slowly until the line turns blue.|慢慢移動滑鼠，直到線條變成藍色。|website;server
 A wireless [mouse] is more convenient, but the battery can run out.|無線滑鼠比較方便，但電池可能會沒電。|folder;cursor
@@ -126,13 +126,16 @@ The [processor] sits in the center of the package with memory on both sides.|處
 A server [processor] may have more than 4,000 contacts under its package.|伺服器處理器的封裝底部，可能有超過 4,000 個接點。|username;folder
 Each [processor] runs real programs for ten minutes before it is shipped.|每顆處理器出貨前，都會執行真正的程式十分鐘。|keyboard;password
 
-@router|n.|路由器；無線分享器|3
+@router|n.|路由器；無線分享器|3|home
 Restart the [router] if the Wi-Fi stops working.|Wi-Fi 不通的話，把路由器重新啟動。|mouse;bookmark
 The [router] is in the living room, so the signal in my bedroom is weak.|路由器在客廳，所以我房間的訊號很弱。|mouse;driver
 The password for the Wi-Fi is on a sticker under the [router].|Wi-Fi 密碼在路由器底部的貼紙上。|driver;app
 We need a second [router] to cover the whole warehouse.|我們需要第二台路由器，訊號才能涵蓋整個倉庫。|mouse;loop
 All the computers in the office connect to the internet through this [router].|辦公室所有電腦都透過這台路由器上網。|printer;barcode
 The lights on the [router] are off, so check its power cord.|路由器的燈沒亮，請檢查電源線。|loop;software
+The Wi-Fi is weak in my bedroom because the [router] is in the living room.|我臥室的 Wi-Fi 訊號很弱，因為無線分享器在客廳。|thermostat;doorbell
+Turn the [router] off and on again if the internet at home stops working.|家裡網路斷線時，把無線分享器關掉再打開。|water heater;lamp
+The password for our Wi-Fi is on the bottom of the [router].|我們家的 Wi-Fi 密碼在無線分享器底部。|thermostat;fridge
 
 @docking station|n.|擴充座|3
 I put my laptop on the [docking station], and both monitors turn on.|我把筆電接上擴充座，兩台螢幕就亮了。|bandwidth;webcam
@@ -460,7 +463,7 @@ A red [icon] appears next to the file when it is locked.|檔案被鎖定時，�
 My desktop is covered with [icons], so I can't find anything.|我的桌面滿滿都是圖示，什麼都找不到。|processor;timestamp
 The app's [icon] is a green leaf on a white background.|這個 app 的圖示是白底加一片綠葉。|password;cache
 
-@window|n.|視窗|1
+@window#1|n.|視窗|1
 Close this [window] and go back to the main page.|關掉這個視窗，回到主頁面。|mouse;barcode
 I keep the drawing and the BOM open in two [windows] side by side.|我把圖面和 BOM 開在兩個並排的視窗。|docking station;bookmark
 A small [window] appeared and asked for my password.|跳出一個小視窗，要我輸入密碼。|webcam;hotspot
@@ -1401,13 +1404,16 @@ The new system had a few [glitches] in the first week.|新系統第一週出了�
 We had a technical [glitch] during the online meeting.|線上會議時我們遇到一點技術小故障。|syntax;password
 The [glitch] disappeared by itself, so we never found the cause.|故障自己消失了，所以我們一直沒找到原因。|barcode;keyboard
 
-@fix|v./n.|修正；修好|1
+@fix|v./n.|修正；修好|1|home
 Can you [fix] this problem before the customer notices?|你可以在客戶發現之前修好這個問題嗎？|print;migrate
 The update [fixes] three bugs and adds a new report.|這次更新修正了三個 bug，並新增一份報表。|right-click;drag
 There is no easy [fix] for this kind of error.|這種錯誤沒有簡單的解法。|timeout;tablet
 IT [fixed] my email in five minutes without coming to my desk.|IT 五分鐘就修好我的電子郵件，連座位都不用過來。|toggle;calculate
 I tried to [fix] the printer myself, but I made it worse.|我試著自己修印表機，結果更糟。|swipe;minimize
 Restarting is only a temporary [fix], and the problem will come back.|重開機只是暫時的解法，問題還會再出現。|bandwidth;digit
+My dad [fixed] the leaking faucet with a new rubber ring.|我爸換了新的橡膠圈，把漏水的水龍頭修好了。|flush;clog
+Can you [fix] the toilet? It won't stop running.|你會修馬桶嗎？它的水一直流個不停。|decorate;fold
+He tried to [fix] the washing machine himself and made it worse.|他想自己修洗衣機，結果弄得更糟。|unpack;sweep
 
 @run|v.|執行；運作（程式、機器）|1
 [Run] the program as administrator if it does not start.|程式無法啟動的話，請以系統管理員身分執行。|encrypt;print

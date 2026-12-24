@@ -146,13 +146,16 @@ The scan showed something [abnormal] in her liver, so she needs more tests.|掃�
 An [abnormal] heartbeat can make you dizzy, so the doctor checked his heart twice.|心跳異常可能會讓人頭暈，所以醫生幫他檢查了兩次心臟。|normal;healthy
 Only one number on my health report was [abnormal]; the rest were fine.|我的健檢報告只有一個數值異常，其他都沒問題。|normal;perfect
 
-@broken|adj.|壞掉的；破損的；斷掉的|1
+@broken|adj.|壞掉的；破損的；斷掉的|1|home
 The elevator is [broken], so we have to take the stairs.|電梯壞了，所以我們只好走樓梯。|empty;ready
 Be careful! There is [broken] glass on the floor.|小心！地上有碎玻璃。|smooth;clean
 We found a [broken] bolt inside the gearbox; both pieces are here.|我們在齒輪箱裡找到一支斷掉的螺栓，兩截都在這裡。|loose;tight
 My phone is [broken]; the screen stays black when I turn it on.|我的手機壞了，開機後螢幕一直是黑的。|ready;active
 He can't drive because he has a [broken] arm.|他手臂骨折了，不能開車。|strict;spare
 Put the [broken] tools in this box; we will repair them later.|壞掉的工具放進這個箱子，我們之後會修。|excellent;useful
+The doorbell is [broken], so please knock on the door.|門鈴壞了，所以請敲門。|noisy;brand-new
+Wear shoes in the kitchen; there is [broken] glass on the floor.|在廚房要穿鞋，地上有碎玻璃。|spotless;dusty
+The washing machine is [broken], and we have to wash clothes by hand.|洗衣機壞了，我們只好用手洗衣服。|brand-new;sturdy
 
 @damaged|adj.|受損的；損壞的|1
 The box arrived [damaged], with a big hole in one side.|箱子送到時已經損壞，有一側破了個大洞。|ready;clean
@@ -170,13 +173,16 @@ Keep your work area [clean] so nobody slips on oil.|保持工作區乾淨，才�
 These gloves are not [clean]; please take a new pair.|這雙手套不乾淨，請拿一雙新的。|dirty;empty
 Assemble the pump in a [clean] room, away from dust and metal chips.|在乾淨的房間裡組裝泵浦，遠離灰塵和鐵屑。|dirty;noisy
 
-@dirty|adj.|髒的|1
+@dirty|adj.|髒的|1|home
 The filter is [dirty], so the oil cannot flow through it.|濾芯髒了，所以油流不過去。|clean;empty
 My shoes got [dirty] when I walked through the mud.|我走過泥巴時，鞋子弄髒了。|clean;dry
 Don't touch the white cover with [dirty] hands.|不要用髒手碰白色的外蓋。|clean;careful
 Put the [dirty] dishes in the sink, and I'll wash them later.|把髒盤子放到水槽，我等等洗。|clean;empty
 [Dirty] oil is the main reason these valves fail so early.|這些閥件這麼早壞掉，主要原因是油太髒。|clean;proper
 The sensor lens was [dirty], so it could not detect the part.|感測器的鏡頭髒了，所以偵測不到零件。|clean;accurate
+Put the [dirty] dishes in the dishwasher, and I'll start it.|把髒碗盤放進洗碗機，我來啟動。|spotless;broken
+The windows are so [dirty] that we can hardly see out.|窗戶髒到我們幾乎看不到外面。|spotless;crooked
+Don't sit on the bed in your [dirty] work clothes.|不要穿著髒工作服坐在床上。|brand-new;spotless
 
 @tight|adj.|緊的；緊湊的；緊繃的|1|shop
 These shoes are too [tight]; my toes have no room to move.|這雙鞋太緊了，我的腳趾頭完全沒有空間動。|loose;wide
@@ -307,21 +313,27 @@ The large ship cannot enter the harbor because it is too [shallow].|這座港口
 Use a [shallow] dish, because the water should be only one centimeter high.|請用淺盤，因為水只需要一公分高。|deep;thick
 The tapped hole is [shallow], so use a shorter bolt.|這個螺紋孔很淺，請用短一點的螺栓。|deep;wide
 
-@wet|adj.|濕的|1
+@wet|adj.|濕的|1|home
 The floor is [wet], so walk slowly or you may slip.|地板是濕的，走慢一點，不然會滑倒。|dry;rough
 I forgot my umbrella and got completely [wet] on the way home.|我忘了帶傘，回家路上全身都濕了。|dry;clean
 Never touch the switch with [wet] hands.|絕對不要用濕的手碰開關。|dry;empty
 Be careful, the paint is still [wet]; don't lean on the wall.|小心，油漆還沒乾，不要靠在牆上。|dry;smooth
 Hang the [wet] clothes outside in the sun.|把濕衣服掛到外面晒太陽。|dry;broken
 If the powder gets [wet], it becomes hard and we can't use it.|如果粉末受潮，就會變硬不能用。|dry;clean
+Don't walk on the [wet] floor; I've just mopped it.|地板是濕的，不要踩，我剛拖過。|dry;crooked
+My hair is still [wet], so I need the hair dryer.|我頭髮還是濕的，所以需要吹風機。|dry;tidy
+Hang up your [wet] raincoat in the bathroom so it doesn't drip on the carpet.|把濕雨衣掛在浴室，才不會滴到地毯。|dry;dusty
 
-@dry|adj.|乾的；乾燥的|1
+@dry|adj.|乾的；乾燥的|1|home
 Store the electronic parts in a [dry] place to prevent rust.|電子零件要存放在乾燥的地方，以免生鏽。|wet;dirty
 Wait until the paint is [dry] before you touch the cover.|等油漆乾了再碰外蓋。|wet;shallow
 It hasn't rained for months, and the ground is very [dry].|已經好幾個月沒下雨，地面非常乾。|wet;deep
 My hands get [dry] in winter, so I use cream every day.|我的手冬天會乾燥，所以每天擦乳霜。|wet;heavy
 Wipe the surface with a [dry] cloth to remove the water.|用乾布擦拭表面，把水擦掉。|wet;dirty
 A bearing should never run [dry]; add grease every month.|軸承絕對不能沒潤滑就運轉，要每個月加油脂。|wet;slowly
+Are the clothes on the balcony [dry] yet, or do they need more sun?|陽台的衣服乾了嗎？還是要再曬一下？|wet;dirty
+Keep the rice in a [dry] place, or it will get moldy.|米要放在乾燥的地方，不然會發霉。|damp;filthy
+Use a [dry] towel; this one is still damp from last night.|用乾的毛巾，這條從昨晚到現在還是濕的。|wet;dirty
 
 @bright|adj.|明亮的；鮮豔的|1
 The light is too [bright]; could you turn it down a little?|燈光太亮了，可以調暗一點嗎？|quiet;deep
@@ -635,13 +647,16 @@ The boxes are 40 kg each, so please use [heavy-duty] tape to close them.|每箱�
 A [heavy-duty] truck is needed to carry the 20-ton machine.|需要重型卡車來運送這台二十噸的機器。|portable;lightweight
 For high loads, choose the [heavy-duty] bearing, not the standard one.|高負載請選重負荷型軸承，不要選標準型。|lightweight;fragile
 
-@sturdy|adj.|堅固的；結實的|3
+@sturdy|adj.|堅固的；結實的|3|home
 The table is [sturdy] enough to hold a 200 kg machine.|這張桌子夠堅固，承受得了兩百公斤的機器。|fragile;hollow
 Wear [sturdy] shoes, because the path is rocky.|請穿堅固的鞋子，因為步道有很多石頭。|thin;fragile
 Pack the parts in a [sturdy] box so they don't get crushed.|把零件裝在堅固的箱子裡，才不會被壓壞。|fragile;thin
 The old wooden bridge is still [sturdy]; trucks cross it every day.|那座老木橋還很堅固，每天都有卡車經過。|unstable;broken
 This ladder is not [sturdy]; it shakes when I climb it.|這支梯子不夠穩固，我爬的時候會晃。|unstable;light
 We need a [sturdier] bracket, because the first one bent under the load.|我們需要更堅固的支架，因為第一個受力後彎掉了。|lightweight;fragile
+Buy a [sturdy] table, because the kids climb on everything.|買張堅固的桌子，因為孩子什麼都爬。|wobbly;crooked
+The bookshelf is [sturdy] enough to hold two hundred heavy books.|這個書架夠堅固，放得下兩百本厚重的書。|shabby;wobbly
+Pack the plates in a [sturdy] box that won't break when you lift it.|盤子要裝在堅固的箱子裡，搬的時候才不會破。|damp;worn out
 
 @fragile|adj.|易碎的；脆弱的|2|ship
 The box is marked "[Fragile]" because there is glass inside.|箱子上標著「易碎」，因為裡面有玻璃。|empty;sturdy
@@ -1496,7 +1511,7 @@ New staff are not [eligible] for annual leave until they have worked here for si
 Part-time workers are also [eligible] for health insurance in this country.|在這個國家，兼職人員也有資格加入健保。|famous;sorry
 To be [eligible] for promotion, you need two years in your present position.|要有資格升遷，現職必須做滿兩年。|sorry;grateful
 
-@noisy|adj.|吵雜的|1|food
+@noisy|adj.|吵雜的|1|food,home
 The compressor is so [noisy] that we have to wear earplugs.|空壓機非常吵，我們必須戴耳塞。|quiet;noise
 It's too [noisy] here to talk; let's go outside.|這裡太吵了，沒辦法講話，我們去外面吧。|quiet;noise
 Our [noisy] neighbors play music until two in the morning.|我們的吵鬧鄰居放音樂放到凌晨兩點。|quiet;noise
@@ -1506,6 +1521,9 @@ The restaurant was [noisy], and I couldn't hear what she said.|餐廳很吵，�
 This restaurant is too [noisy] for a business dinner; we'd have to shout.|這家餐廳談生意吃飯太吵了，我們得用喊的。|quiet;noise
 We asked for a different table because the group next to us was so [noisy].|隔壁那群人太吵，所以我們要求換桌。|silent;noise
 The beer house gets [noisy] after nine, when everyone starts singing.|九點過後大家開始唱歌，這家熱炒啤酒屋就會變得很吵。|quiet;noise
+The people upstairs are so [noisy] that I sleep with earplugs.|樓上的人很吵，我得戴耳塞睡覺。|messy;quiet
+Our old refrigerator is [noisy], and you can hear it from the bedroom.|我們的舊冰箱很吵，從臥室都聽得到。|cold;spotless
+The apartment is cheap because it faces a [noisy] road.|這間公寓很便宜，因為面對一條很吵的馬路。|quiet;furnished
 
 @visible|adj.|看得見的|2
 The crack is [visible] without a microscope; just look closely.|這條裂縫不用顯微鏡就看得見，仔細看就好。|invisible;view

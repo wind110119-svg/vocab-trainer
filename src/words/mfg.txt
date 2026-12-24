@@ -599,7 +599,7 @@ On the [semi-automatic] tool, a person loads each wafer, and the machine does th
 A [semi-automatic] machine is enough for the lab, because we test only ten wafers a day.|實驗室用半自動機器就夠了，因為我們一天只測十片晶圓。|disposable;edible
 The bonder is [semi-automatic]: the operator lines up the chip, and the machine presses it down.|這台接合機是半自動的：操作員對準晶片，機器再把它壓下。|unmanned;automatic
 
-@manual#1|n.|手冊；說明書|1|service
+@manual#1|n.|手冊；說明書|1|service,home
 Read the operating [manual] before you use the machine.|使用機器前請先閱讀操作手冊。|bottleneck;foreman
 The maintenance [manual] lists the oil type for each part of the machine.|保養手冊列出機器各部位使用的油品。|bottleneck;coolant
 We send an English [manual] with every machine we export.|每台外銷機器我們都附上英文手冊。|bottleneck;foreman
@@ -609,6 +609,9 @@ Please update the [manual] after we change the control panel.|操作面板改了
 The technician looked up the fault code in the service [manual].|技術員在維修手冊裡查故障代碼。|warranty;pallet
 Send the customer page 32 of the [manual], which shows how to change the seals.|把手冊第 32 頁寄給客戶，上面有更換油封的方法。|lifespan;technician
 The [manual] says the filter must be replaced every 1,000 hours.|手冊上寫濾網每 1,000 小時必須更換。|workbench;symptom
+I lost the [manual] for the washing machine, so I looked it up online.|我把洗衣機的說明書弄丟了，所以上網查。|mattress;detergent
+Read the [manual] to learn how to clean the filter in the air conditioner.|看說明書，學怎麼清洗冷氣的濾網。|lease;recipe
+The [manual] that came with the bed has only pictures and no words.|床附的組裝說明書只有圖，沒有文字。|receipt;mattress
 
 @manual#2|adj.|手動的；人工的|1|adj
 Switch the machine to [manual] mode before you adjust the tool.|調整刀具之前，先把機器切到手動模式。|skilled;rigid
@@ -843,13 +846,16 @@ The forging drawing shows the [machining allowance] in red lines.|鍛件圖用�
 Grinding needs only a small [machining allowance], usually about 0.2 mm.|研磨只需要很小的加工裕量，通常大約 0.2 mm。|unit cost;due date
 Check that the [machining allowance] is even before you clamp the part.|夾持工件之前，先確認加工裕量是否平均。|work order;due date
 
-@drill|n./v.|鑽頭；鑽孔|1
+@drill|n./v.|鑽頭；鑽孔|1|home
 [Drill] two 10 mm holes in the bracket.|在支架上鑽兩個 10 mm 的孔。|lubricate;idle
 The [drill] broke because the chips could not get out of the hole.|切屑排不出孔，鑽頭就斷了。|feeder;adhesive
 We need a longer [drill] for this deep hole.|這個深孔需要更長的鑽頭。|pallet;rivet
 The holes were [drilled] in the wrong position.|孔鑽錯位置了。|idle;lubricate
 Use a center [drill] first so the hole starts in the right place.|先用中心鑽，讓孔從正確的位置開始。|feeder;rivet
 It is easier to [drill] the holes before welding.|焊接之前先鑽孔比較容易。|idle;lubricate
+You need an electric [drill] to make holes in a concrete wall.|要在水泥牆上鑽洞，你需要電鑽。|hammer;screwdriver
+Please don't [drill] into the wall on Sunday morning; the neighbors are sleeping.|週日早上請不要鑽牆壁，鄰居在睡覺。|knock;fold
+He [drilled] four holes in the wall and put up the TV.|他在牆上鑽了四個洞，把電視裝上去。|paint;sweep
 
 @tap#1|n./v.|螺絲攻；攻牙|2
 [Tap] the hole with an M8 thread after drilling.|鑽孔後把這個孔攻成 M8 螺紋。|idle;lubricate
@@ -1181,13 +1187,16 @@ Only aluminum and a few other metals can be [anodized].|只有鋁和少數幾種
 Hard [anodizing] adds about 25 microns to each surface.|硬陽處理在每個面增加大約 25 微米。|rivet;automate
 Mask the threads before the parts are [anodized].|零件做陽極處理之前，要先把螺紋遮蔽起來。|rivet;automate
 
-@paint|n./v.|油漆；塗裝|1|chem
+@paint|n./v.|油漆；塗裝|1|chem,home
 The machine is [painted] in the customer's company color.|機器漆成客戶公司的代表色。|idle;automate
 The [paint] on the frame is peeling because the surface was oily.|機架上的漆在剝落，因為表面有油。|coolant;adhesive
 [Paint] the inside of the tank with oil-resistant paint.|油箱內部要塗耐油漆。|idle;automate
 Let the [paint] dry for 24 hours before assembly.|組裝前讓油漆乾燥 24 小時。|coolant;foreman
 Do not [paint] the machined surfaces or the threads.|不要在加工面或螺紋上噴漆。|idle;automate
 The [paint] color code is written in the title block.|油漆色號寫在標題欄裡。|coolant;kanban
+We chose white [paint] for the ceiling and light green for the walls.|天花板我們選了白色油漆，牆壁選了淺綠色。|glue;light
+The [paint] on the wall isn't dry yet, and some of it got on my sleeve.|牆上的油漆還沒乾，有一些沾到我的袖子。|tile;mirror
+We [painted] the baby's room yellow last weekend.|我們上週末把寶寶的房間漆成黃色。|sweep;rent
 
 @powder coating|n.|粉體塗裝|3
 [Powder coating] is thicker and harder than normal paint.|粉體塗裝比一般油漆更厚、更硬。|die casting;laser cutting
@@ -1227,7 +1236,7 @@ The [furnace] heats 100 wafers at once in a long quartz tube.|爐管在長長的
 Oxide grows slowly in the [furnace], so each batch takes several hours.|氧化層在爐管裡長得很慢，所以每一批要好幾個小時。|reticle;air shower
 Load the wafers into the [furnace] slowly, or the sudden heat will bend them.|把晶圓慢慢送進爐管，否則突然的高溫會讓它們彎曲。|metrology;reticle
 
-@assemble|v.|組裝|1
+@assemble|v.|組裝|1|home
 It takes two days to [assemble] one press.|組裝一台壓床要兩天。|anodize;quench
 The hydraulic unit is [assembled] and tested before it goes to the line.|液壓單元先組裝並測試，再送上產線。|anneal;quench
 [Assemble] the cylinder in a clean area to keep out dirt.|在乾淨的區域組裝油缸，避免灰塵進入。|anneal;quench
@@ -1236,6 +1245,9 @@ We ship the machine in three pieces and [assemble] it at the customer's site.|�
 Design the cover so that it can be [assembled] from only one side.|把蓋板設計成只要從單邊就能組裝。|anneal;quench
 Who [assembled] this valve? The O-ring is missing.|這個閥是誰組的？O 型環漏裝了。|anneal;quench
 Fully [assembled] machines are too big to fit in a container.|完全組裝好的機器太大，放不進貨櫃。|anneal;quench
+It took us three hours to [assemble] the wardrobe from forty pieces.|這個衣櫥有四十個零件，我們花了三小時才組裝好。|polish;recycle
+The chair comes in a flat box, and you [assemble] it yourself.|這張椅子裝在扁平的箱子裡，要自己組裝。|recycle;rent
+He [assembled] the baby's bed without reading the manual, and two screws were left over.|他沒看說明書就組裝嬰兒床，結果多出兩顆螺絲。|decorate;fold
 
 @subassembly|n.|次組件；次組立|3
 The pump and motor are built as a [subassembly] first.|泵浦和馬達先組成一個次組件。|feeder;furnace

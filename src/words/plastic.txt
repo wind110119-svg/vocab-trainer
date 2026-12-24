@@ -181,7 +181,7 @@ For food containers, only [virgin] plastic may be used, never scrap that was mel
 Clear parts turned yellow after we used regrind, so we went back to [virgin] material.|我們用了二次料後透明件變黃，所以又改回新料。|recycle;foam
 Recycled PET bottles are now almost as good as those made from [virgin] PET.|現在回收 PET 做的瓶子，幾乎和新料 PET 做的一樣好。|liquid;molten
 
-@recycle|v.|回收再利用|1|env
+@recycle|v.|回收再利用|1|env,home
 Please [recycle] your plastic bottles instead of throwing them in the trash.|請把塑膠瓶拿去回收，不要丟進垃圾桶。|waste;bury
 We grind and [recycle] the runners, so almost no material is wasted.|我們把流道料粉碎後回收再用，所以幾乎沒有浪費材料。|burn;scrap
 This bag is made from [recycled] plastic that used to be old fishing nets.|這個包包用回收塑膠製成，原料是舊漁網。|virgin;liquid
@@ -191,6 +191,9 @@ Our city [recycles] about half of its waste and burns the rest.|我們的城市�
 We [recycle] all our cardboard boxes and steel scrap.|我們的紙箱和廢鋼全部回收。|emit;violate
 Please rinse the bottles before you [recycle] them.|瓶子請先沖洗再回收。|pollute;incinerate
 The cooling water is cleaned and [recycled] instead of going down the drain.|冷卻水淨化後回收再利用，而不是直接排掉。|contaminate;emit
+We [recycle] glass bottles and paper instead of putting them in the trash.|我們把玻璃瓶和紙拿去回收，不丟進垃圾桶。|burn;scrub
+Rinse the milk box before you [recycle] it.|牛奶盒回收前要先沖洗。|boil;hang
+Can we [recycle] this old fan, or do we have to pay to throw it away?|這台舊電扇可以回收嗎？還是要付錢才能丟？|water;reheat
 
 @recyclable|adj.|可回收的|2|env
 Rinse the [recyclable] bottles before you put them in the blue bin.|把可回收的瓶子沖一沖，再放進藍色回收桶。|poisonous;molten
@@ -405,7 +408,7 @@ Normal PLA softens at 60°C, so it is not [heat-resistant] enough for car parts.
 Ceramic fiber is light and [heat-resistant], so it lines the furnace door.|陶瓷纖維又輕又耐熱，所以用來做爐門內襯。|flammable;magnetic
 Bolts inside the furnace must be [heat-resistant], or they will creep and loosen.|爐內的螺栓必須耐熱，否則會潛變而鬆脫。|transparent;wooden
 
-@shrink|v.|收縮；縮小|1|shop
+@shrink|v.|收縮；縮小|1|shop,home
 Plastic [shrinks] as it cools, so the mold must be slightly larger than the part.|塑膠冷卻時會收縮，所以模具要比零件稍微大一點。|expand;melt
 Nylon [shrinks] more than ABS, so the two materials cannot share one mold.|尼龍的收縮比 ABS 大，所以這兩種材料不能共用一副模具。|rust;evaporate
 My sweater [shrank] in hot water, and now it is too small for me.|我的毛衣泡熱水縮水了，現在對我來說太小。|stretch;dissolve
@@ -417,6 +420,9 @@ The hole will [shrink] by about 0.05 mm after molding, so make the pin bigger.|�
 Buy the jeans one size bigger, because they will [shrink] in the wash.|牛仔褲買大一號，因為洗了會縮水。|melt;expand
 The label says this shirt won't [shrink], but now the sleeves are too short.|標籤上說這件襯衫不會縮水，但現在袖子變太短了。|fade;soften
 Don't put wool in the dryer, or it will [shrink] to a child's size.|不要把羊毛衣放進烘乾機，不然會縮成童裝尺寸。|expand;fade
+Hot water will [shrink] this wool blanket to half its size.|熱水會讓這條羊毛毯縮到只剩一半大。|stain;bleach
+My jeans [shrank] in the dryer, and now I can't close the button.|我的牛仔褲在烘衣機裡縮水，現在扣子扣不起來。|fade;wrinkle
+The curtains [shrank] after the first wash and no longer reach the floor.|窗簾洗第一次就縮水了，現在碰不到地板。|fade;overflow
 
 @shrinkage|n.|收縮率；收縮量|2|mat
 The [shrinkage] of this plastic is 0.5%, so a 100 mm part becomes 99.5 mm.|這種塑膠的收縮率是 0.5%，所以 100 mm 的零件會變成 99.5 mm。|elongation;density
@@ -524,7 +530,7 @@ Silicon carbide is a hard [abrasive] that is used on sandpaper and grinding whee
 Use an [abrasive] paper of 1,200 grit before the final polish.|最後拋光之前，先用 1,200 號的砂紙研磨。|elastic;liquid
 The slurry is so [abrasive] that we made the nozzle from tungsten carbide.|這種漿料磨蝕性很強，所以我們用碳化鎢做噴嘴。|transparent;fragile
 
-@fade|v.|褪色；逐漸變淡|2|shop
+@fade|v.|褪色；逐漸變淡|2|shop,home
 The red cover [faded] to pink after two summers in the sun.|紅色蓋子曬了兩個夏天後褪成粉紅色。|rust;melt
 Add a UV stabilizer so that the color does not [fade] outdoors.|加入紫外線安定劑，這樣顏色在戶外就不會褪色。|shrink;boil
 The printed logo will [fade] if you clean it with alcohol every day.|如果每天用酒精清潔，印上去的商標會逐漸變淡。|harden;expand
@@ -534,6 +540,9 @@ The old photographs have [faded], and we can hardly see the faces.|老照片已�
 Black clothes [fade] to gray if you wash them in hot water too often.|黑色衣服太常用熱水洗，會褪成灰色。|shrink;melt
 The colors of this cheap T-shirt [faded] after only three washes.|這件便宜 T 恤只洗三次就褪色了。|harden;melt
 Turn your jeans inside out before washing so that the blue doesn't [fade].|洗牛仔褲前先翻面，藍色才不會褪掉。|shrink;melt
+The sofa by the window has [faded] in the sun, from blue to gray.|窗邊的沙發被太陽曬到褪色，從藍色變成灰色。|shrink;melt
+Dry dark clothes inside out so the colors don't [fade].|深色衣服要翻面晾，才不會褪色。|shrink;freeze
+The red curtains [faded] to pink after two summers.|紅色窗簾過了兩個夏天就褪成粉紅色。|shrink;fold
 
 # ── 製程與機台 ──
 @injection molding|n.|射出成型|1
@@ -628,7 +637,7 @@ With [3D printing], we can test a new shape the day after we draw it.|有了 3D 
 [3D printing] made the first prototype cheap, because no mold was needed.|3D 列印讓第一台樣機很便宜，因為不需要模具。|injection molding;patent search
 The lab uses metal [3D printing] to try shapes that no machine tool can cut.|實驗室用金屬 3D 列印，嘗試工具機切削不出來的形狀。|patent search;peer review
 
-@mold|n./v.|模具；成型|1|pack
+@mold#1|n./v.|模具；成型|1|pack
 The [mold] opens, and the finished part falls onto the conveyor.|模具打開，成品掉到輸送帶上。|resin;pellet
 A steel [mold] can make a million parts before it wears out.|一副鋼模可以做一百萬個零件才磨壞。|resin;ladder
 It takes six weeks to build the [mold] and one more week to test it.|做這副模具要六週，再加一週試模。|pigment;shift
@@ -775,13 +784,16 @@ If the powder is not [blended] well, the parts will show color lines.|如果粉�
 This coffee is a [blend] of beans from Brazil and Ethiopia.|這款咖啡是巴西豆和衣索比亞豆混合的配方。|shortage;menu
 [Blend] the fruit and milk for thirty seconds to make a smooth drink.|把水果和牛奶攪打三十秒，做成滑順的飲料。|freeze;peel
 
-@dryer|n.|乾燥機；烘料機|1
+@dryer|n.|乾燥機；烘料機|1|home
 Leave the nylon in the [dryer] for six hours to remove the water.|把尼龍放在乾燥機裡六小時，把水分除掉。|granulator;chiller
 The [dryer] blows hot, dry air through the pellets.|乾燥機把又熱又乾的空氣吹過塑膠粒。|chiller;feeder
 Silver lines appeared on the parts because the [dryer] was not working last night.|零件出現銀線，因為昨晚乾燥機沒有運轉。|printer;forklift
 Set the [dryer] to 80 degrees, or the pellets will stay wet inside.|把乾燥機設定到 80 度，不然塑膠粒內部還會是濕的。|chiller;label
 Clean the [dryer] filter every week so that hot air can flow freely.|每週清潔乾燥機的濾網，讓熱空氣能順暢流動。|gate;platen
 My wool sweater became smaller after I put it in the [dryer].|我把羊毛衣放進烘乾機後，它就變小了。|cabinet;drawer
+Take the shirts out of the [dryer] while they are still warm, and fold them.|趁襯衫還熱熱的，從烘衣機拿出來摺好。|laundry basket;closet
+My wool sweater shrank because I put it in the hot [dryer].|我把羊毛衣放進高溫的烘衣機，結果縮水了。|closet;laundry basket
+With a [dryer], we don't have to hang wet clothes on the balcony when it rains.|有了烘衣機，下雨天就不用把濕衣服晾在陽台。|washing machine;dishwasher
 
 @hopper|n.|料斗|2
 Pour the pellets into the [hopper] on top of the machine.|把塑膠粒倒進機台上方的料斗。|cavity;nozzle
@@ -1400,7 +1412,7 @@ The round hole was [distorted] into an oval by uneven shrinkage.|收縮不均讓
 A cheap speaker [distorts] the sound when the volume is high.|便宜的喇叭在音量大時，聲音會失真。|deliver;mute
 The newspaper [distorted] his words to make him look bad, and he was angry.|報紙扭曲了他說的話，讓他形象變差，他很生氣。|erase;repair
 
-@trap|v.|困住（空氣、水氣等）|2
+@trap#1|v.|困住（空氣、水氣等）|2
 Air is [trapped] in the corner of the cavity and cannot get out.|空氣困在模穴的角落，出不去。|polish;invite
 The melt closes the vent and [traps] gas at the end of the part.|熔膠封住了排氣槽，把氣體困在零件末端。|release;cool
 A lid that fits tightly [traps] water vapor inside the box.|蓋得很緊的蓋子會把水蒸氣困在盒子裡。|remove;escape
@@ -1428,7 +1440,7 @@ Blow molding is used for a [bottle], because its neck is narrower than its body.
 The baby finished her milk and threw the empty [bottle] on the floor.|寶寶喝完牛奶，把空瓶丟到地上。|drawer;lens
 Please bring your own water [bottle]; there are no paper cups in the office.|請自備水瓶，辦公室沒有紙杯。|pipe;meter
 
-@lid|n.|蓋子（容器的）|1|food
+@lid|n.|蓋子（容器的）|1|food,home
 Put the [lid] back on the box to keep out the dust.|把蓋子蓋回盒子上，以免灰塵跑進去。|handle;screw
 The [lid] does not close because its edge is bent.|蓋子蓋不上，因為邊緣彎了。|label;pellet
 Keep the [lid] on the pot so that the soup stays hot.|鍋蓋要蓋好，湯才會保持熱度。|ladder;pigment
@@ -1438,6 +1450,9 @@ The coffee spilled in the car because the [lid] was loose.|咖啡在車上灑出
 Be careful when you take the [lid] off the cup, because the coffee is hot.|打開杯蓋時要小心，咖啡很燙。|label;straw
 The clay pot came to the table with its [lid] on, and steam came out when we lifted it.|砂鍋蓋著蓋子上桌，我們一掀開，熱氣就冒了出來。|napkin;handle
 Please press the [lid] down tightly so the soup doesn't leak in the bag.|請把蓋子壓緊，湯才不會漏在袋子裡。|pellet;chopsticks
+I lost the [lid] of this box, so I covered it with plastic wrap.|這個盒子的蓋子不見了，所以我用保鮮膜蓋住。|label;handle
+Close the toilet [lid] before you flush.|沖水之前先蓋上馬桶蓋。|handle;bottom
+Close the [lid] of the trash can so the smell stays inside.|把垃圾桶蓋子蓋好，臭味才不會跑出來。|handle;bottom
 
 @cap|n.|瓶蓋；蓋帽|2
 Turn the [cap] to the left to open the bottle.|把瓶蓋往左轉就能打開瓶子。|label;tray
@@ -1461,13 +1476,16 @@ The tested chips are placed in a [tray] with 100 small pockets.|測試好的晶�
 Turn every chip the same way in the [tray], with pin 1 at the top left.|托盤裡每顆晶片的方向要一致，第 1 腳在左上角。|sprue;nozzle
 Use a [tray] that can stand 150°C if you need to bake the chips.|如果需要烘烤晶片，要用能耐 150°C 的托盤。|pellet;bumper
 
-@bucket|n.|水桶；桶子|1
+@bucket|n.|水桶；桶子|1|home
 Fill the [bucket] with water and carry it by the handle.|把水桶裝滿水，提著把手拿。|tray;wrench
 Put a [bucket] under the leaking hose to catch the water.|在漏水的軟管下面放一個水桶接水。|ladder;fan
 The paint comes in a 20-liter plastic [bucket] with a lid.|這種漆裝在有蓋子的 20 公升塑膠桶裡。|envelope;tube
 He emptied a [bucket] of pellets into the hopper.|他把一桶塑膠粒倒進料斗。|meter;label
 The [bucket] has a hole in the bottom, so the water runs out.|水桶底部有個洞，所以水會流掉。|sponge;mirror
 The boy built a sand castle on the beach with a small [bucket].|小男孩在沙灘上用小水桶堆沙堡。|battery;mirror
+Put a [bucket] under the leak to catch the water from the ceiling.|在漏水處下方放一個水桶，接天花板滴下來的水。|mop;ladder
+I filled the [bucket] with warm water and soap to mop the floor.|我在水桶裡裝溫水和肥皂來拖地。|broom;drawer
+Carry the dirty water out in the [bucket] and pour it down the drain.|用水桶把髒水提出去，倒進排水孔。|dustpan;rag
 
 @film|n.|薄膜；保護膜|2
 Peel off the protective [film] before you use the display.|使用螢幕前，先撕掉保護膜。|pallet;barrel
@@ -1528,7 +1546,7 @@ He bought his daughter a [toy] car for her birthday.|他買了一台玩具車給
 The [toy] broke on the first day, and the boy cried.|玩具第一天就壞了，小男孩哭了。|weather;meeting
 Pick up your [toys] and put them back in the box before dinner.|晚餐前把你的玩具收好，放回箱子裡。|shadow;weather
 
-@disposable|adj.|用完即丟的；拋棄式的|2|env
+@disposable|adj.|用完即丟的；拋棄式的|2|env,home
 [Disposable] gloves are used once and then thrown away.|拋棄式手套用一次就丟掉。|durable;reusable
 Bring your own cup, because we want to use fewer [disposable] ones.|請自備杯子，因為我們想減少使用免洗杯。|reusable;portable
 The nurse threw the [disposable] needle into the yellow box after one use.|護理師把拋棄式針頭用過一次後，丟進黃色盒子裡。|permanent;edible
@@ -1538,8 +1556,11 @@ The factory makes [disposable] lunch boxes that go into the trash after one meal
 The office has banned [disposable] cups, so please bring your own.|辦公室已經禁用免洗杯，所以請自備杯子。|reusable;renewable
 [Disposable] gloves full of oil must go into the hazardous waste bin.|沾滿油的拋棄式手套必須丟進有害廢棄物桶。|renewable;sustainable
 Taiwan now limits the use of [disposable] tableware in restaurants to cut trash.|台灣現在限制餐廳使用免洗餐具，以減少垃圾。|reusable;endangered
+We used [disposable] chopsticks at the party and threw them all out afterward.|派對上我們用免洗筷，結束後全部丟掉。|reusable;brand-new
+Wear [disposable] gloves when you use bleach, then put them in the trash.|用漂白水時戴拋棄式手套，用完就丟進垃圾桶。|reusable;furnished
+[Disposable] plates save time, but they make a lot of garbage.|免洗盤很省時間，但會製造很多垃圾。|reusable;adjustable
 
-@reusable|adj.|可重複使用的|2|env
+@reusable|adj.|可重複使用的|2|env,home
 These plastic boxes are [reusable]; the customer sends them back to us when they are empty.|這些塑膠箱可重複使用，客戶用空之後會寄回給我們。|disposable;fragile
 A [reusable] bag can be washed and used hundreds of times.|可重複使用的袋子可以洗，能用上好幾百次。|disposable;broken
 Buy a [reusable] bottle and fill it again every morning.|買一個可重複使用的瓶子，每天早上再裝滿。|disposable;broken
@@ -1549,6 +1570,9 @@ The mold base is [reusable]: take out the old inserts and use it for the next pr
 We ship parts to this customer in [reusable] plastic boxes that come back empty.|我們用可重複使用的塑膠箱出貨給這位客戶，空箱會再送回來。|hazardous;single-use
 Bring a [reusable] bag so that you do not need a new plastic one each time.|請自備可重複使用的袋子，就不必每次都拿新的塑膠袋。|toxic;hazardous
 The canteen gives a discount to people who bring [reusable] cups.|員工餐廳對自備環保杯的人提供折扣。|hazardous;single-use
+I wash my [reusable] food bags and hang them up to dry.|我把可重複使用的食物袋洗乾淨，掛起來晾乾。|disposable;torn
+We stopped buying plastic wrap and use [reusable] lids that last for years.|我們不再買保鮮膜，改用可以用好幾年的重複使用蓋。|disposable;moldy
+Old T-shirts make good [reusable] cloths for cleaning; just wash them after each use.|舊 T 恤很適合當重複使用的抹布，每次用完洗一洗就好。|disposable;adhesive
 
 @landfill|n.|垃圾掩埋場|3|env
 Trucks carry the city's trash to a [landfill], where it is covered with soil.|卡車把城市的垃圾載到掩埋場，再用土覆蓋。|lobby;warehouse
