@@ -1439,7 +1439,7 @@ My dad [fixed] the leaking faucet with a new rubber ring.|我爸換了新的橡�
 Can you [fix] the toilet? It won't stop running.|你會修馬桶嗎？它的水一直流個不停。|decorate;fold
 He tried to [fix] the washing machine himself and made it worse.|他想自己修洗衣機，結果弄得更糟。|unpack;sweep
 
-@run|v.|執行；運作（程式、機器）|1
+@run#1|v.|執行；運作（程式、機器）|1
 [Run] the program as administrator if it does not start.|程式無法啟動的話，請以系統管理員身分執行。|encrypt;print
 This software [runs] on Windows but not on Mac.|這套軟體可以在 Windows 上執行，但不能在 Mac 上。|type;reboot
 The simulation has been [running] for six hours.|模擬分析已經跑了六個小時。|double-click;swipe
@@ -1607,7 +1607,7 @@ The [latency] of the camera is 30 ms, so the part has already moved when the rob
 A servo network must have low [latency], or the axes will not move together.|伺服網路的延遲必須很低，否則各軸無法同步移動。|friction;torque
 We control the robot from another city, so the [latency] makes it react late.|我們從另一個城市操控機器人，所以延遲讓它反應變慢。|preload;contrast
 
-@timeout|n.|逾時；超時|3
+@timeout#1|n.|逾時；超時|3
 The connection failed with a [timeout] after 30 seconds.|連線在 30 秒後因逾時而失敗。|password;scanner
 Increase the [timeout] to 60 seconds for slow networks.|網路慢的話，把逾時時間加長到 60 秒。|shortcut;bandwidth
 A [timeout] error means the server did not answer in time.|逾時錯誤代表伺服器沒有及時回應。|cookie;monitor

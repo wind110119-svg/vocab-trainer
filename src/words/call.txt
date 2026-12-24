@@ -239,13 +239,16 @@ He is hard to [reach] because he is always on the factory floor.|他很難聯絡
 Customers can [reach] our service team 24 hours a day.|客戶一天 24 小時都能聯絡到我們的服務團隊。|spell;unmute
 I finally [reached] her after calling five times.|打了五次後，我終於聯絡上她。|spell;mute
 
-@reach#2|v.|到達；達到|1
+@reach#2|v.|到達；達到|1|sport
 The shipment will [reach] Hamburg on May 3.|這批貨會在 5 月 3 日抵達漢堡。|mute;spell
 We [reached] our sales target two months early.|我們提早兩個月達到業績目標。|dial;interrupt
 The pressure must not [reach] 350 bar.|壓力不能達到 350 bar。|repeat;spell
 After two days of talks, we finally [reached] an agreement.|談了兩天，我們終於達成協議。|mute;text
 The temperature [reached] 80°C during the test.|測試期間溫度達到了 80°C。|repeat;dial
 The train will [reach] Taichung in about an hour.|火車大約一小時後抵達台中。|spell;ring
+After a six-hour climb, we finally [reached] the top of the mountain.|爬了六個小時，我們終於抵達山頂。|miss;cancel
+She [reached] the finish line in under three hours.|她不到三小時就抵達終點線。|cancel;miss
+Our team won the semifinal and [reached] the final for the first time in ten years.|我們球隊贏得準決賽，十年來首次打進決賽。|miss;cancel
 
 @reach#3|v./n.|伸手（拿）；搆得到（的範圍）|2|safety,auto
 Keep the medicine out of [reach] of children.|藥品請放在兒童拿不到的地方。|signal;connection
@@ -1019,7 +1022,7 @@ Please don't share the [passcode] with people outside the company.|請不要把�
 The phone asks for a six-digit [passcode].|手機要求輸入六位數密碼。|bandwidth;echo
 For security, change the [passcode] every three months.|為了安全，每三個月更換一次密碼。|bandwidth;echo
 
-@host#1|n./v.|主持人；主辦；主持（會議、活動）|2|meeting,expo
+@host#1|n./v.|主持人；主辦；主持（會議、活動）|2|meeting,expo,sport
 The [host] can mute everyone in the meeting.|主持人可以把會議中所有人靜音。|participant;caller
 Who is going to [host] the video call tomorrow?|明天的視訊會議誰來主持？|spell;repeat
 Taiwan will [host] the machine tool show next year.|台灣明年將主辦工具機展。|repeat;spell
@@ -1029,6 +1032,9 @@ As the [host], you can let people in from the waiting room.|身為主持人，�
 Our company will [host] a dinner for all dealers on the second night.|我們公司會在第二天晚上為所有經銷商舉辦晚宴。|translate;escort
 The [host] poured tea for everyone and asked about our flight.|主人為每個人倒茶，並問候我們的飛行狀況。|slogan;pavilion
 Next week we will [host] visitors from two Indian companies at our plant.|下週我們工廠會接待兩家印度公司的訪客。|unveil;advertise
+Which city will [host] the next Olympics?|下一屆奧運將由哪個城市主辦？|visit;ban
+Our company is [hosting] a golf day for clients in October.|我們公司十月要為客戶舉辦高爾夫球日。|visit;compete
+As the [host] country, they automatically qualify for the tournament.|身為主辦國，他們自動取得參賽資格。|rival;foreign
 
 @host#2|n.|（電腦）主機|3|it
 The [host] computer controls all the robots on the line.|主控電腦控制產線上所有的機器人。|participant;caller
@@ -1038,13 +1044,16 @@ Each [host] on the network has its own IP address.|網路上每台主機都有�
 We moved the database to a new [host].|我們把資料庫移到新的主機。|participant;microphone
 The [host] cannot be reached. Check the network cable.|無法連上主機，請檢查網路線。|participant;transcript
 
-@participant|n.|參與者；與會者|2|meeting
+@participant|n.|參與者；與會者|2|meeting,sport
 All [participants] will receive the slides after the meeting.|所有與會者會後都會收到簡報。|host;caller
 The meeting is limited to 100 [participants].|會議人數上限 100 人。|host;transcript
 Can you see the list of [participants]?|你看得到與會者名單嗎？|caller;transcript
 Each [participant] has five minutes to present.|每位與會者有五分鐘報告。|caller;recording
 The host muted all [participants] during the presentation.|簡報時，主持人把所有與會者都靜音了。|host;passcode
 We asked the [participants] to fill in a short survey.|我們請與會者填一份簡短的問卷。|headset;host
+Each [participant] in the race gets a number to wear on the shirt.|每位參賽者都會拿到一個號碼牌別在衣服上。|sponsor;audience
+The oldest [participant] in the marathon was 84 years old.|這場馬拉松最年長的參賽者是八十四歲。|venue;medal
+All [participants] must sign a safety form before going rafting.|所有參加者泛舟前都必須簽署安全同意書。|audience;trophy
 
 @mute|v./n.|靜音；靜音鍵|1
 Please [mute] your microphone when you're not speaking.|不說話時請把麥克風靜音。|unmute;reconnect
@@ -1080,7 +1089,7 @@ We can't hear you well. Please speak closer to the [microphone].|我們聽不太
 Allow the app to use your [microphone] and camera.|允許 app 使用你的麥克風和鏡頭。|volume;bandwidth
 My laptop's built-in [microphone] picks up a lot of noise.|我筆電內建的麥克風收進很多雜音。|camera;battery
 
-@camera|n.|鏡頭；攝影機|1|auto
+@camera|n.|鏡頭；攝影機|1|auto,sport
 Please turn on your [camera] so we can see you.|請打開你的鏡頭，讓我們看得到你。|microphone;headset
 My [camera] isn't working, so I'll join with audio only.|我的鏡頭壞了，所以我只用語音加入。|microphone;headset
 Point the [camera] at the leaking valve.|把鏡頭對準漏油的閥。|microphone;webinar
@@ -1090,6 +1099,9 @@ Look at the [camera], not at the screen.|看鏡頭，不要看螢幕。|micropho
 The [camera] above the belt takes a picture of every part.|皮帶上方的相機會替每個零件拍照。|encoder;speaker
 A [camera] on the robot's wrist looks for the hole before the screw goes in.|鎖入螺絲之前，機器人手腕上的相機會先尋找孔的位置。|gearbox;microphone
 The [camera] sees only black, because the ring light is off.|相機只看到一片黑，因為環形光源沒開。|speaker;conveyor
+I bring my [camera] on every hike to take pictures of flowers and birds.|我每次健行都帶相機，拍花和鳥的照片。|dumbbell;telescope
+This old [camera] uses film, so you can't see the photos right away.|這台老相機用的是底片，所以不能馬上看到照片。|telescope;binoculars
+His [camera] has a long lens for shooting sports from far away.|他的相機有長鏡頭，可以從遠處拍攝運動比賽。|flashlight;scoreboard
 
 @headset|n.|耳麥；耳機麥克風|2
 Use a [headset] in the open office so you don't disturb others.|在開放式辦公室用耳麥，才不會吵到別人。|speakerphone;camera

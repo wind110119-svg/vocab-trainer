@@ -108,13 +108,16 @@ Both cranes are [occupied], so the unloading has to wait an hour.|兩台天車�
 Keep the children [occupied] with some games while we clean the kitchen.|我們打掃廚房時，讓孩子玩點遊戲，有事可做。|empty;absent
 Every hotel room in the city is [occupied] during the trade show.|展覽期間，市區每間飯店房間都住滿了。|empty;available
 
-@active|adj.|活躍的；啟用中的；主動的|2
+@active|adj.|活躍的；啟用中的；主動的|2|sport
 He is very [active]: he swims, runs, and climbs every week.|他非常好動，每週都游泳、跑步和爬山。|idle;reluctant
 Only 30 of our 200 customers are still [active]; the others stopped ordering.|我們兩百個客戶裡只有三十個還有往來，其他的都不下單了。|idle;former
 She takes an [active] part in every meeting and always shares her ideas.|她每次開會都積極參與，總是提出想法。|idle;absent
 The alarm stays [active] all night, so don't open the back door.|警報器整晚都在啟動狀態，所以不要開後門。|broken;absent
 Your account is not [active] yet; click the link to turn it on.|你的帳號還沒啟用，點這個連結來開啟。|busy;actually
 My grandmother is still [active] at 85 and walks to the market every day.|我奶奶八十五歲還很有活力，每天走路去市場。|idle;occupied
+My grandmother is 85 but still very [active]; she swims every morning.|我奶奶八十五歲了，仍然很有活力，每天早上游泳。|sedentary;lazy
+We had an [active] holiday, with hiking, cycling, and rafting.|我們度了一個動態的假期，健行、騎車、泛舟都有。|sedentary;boring
+Try to stay [active] in winter, even if you only walk indoors.|冬天也要盡量保持活動，就算只是在室內走走也好。|lazy;asleep
 
 @unstable|adj.|不穩定的|2
 The table is [unstable]; one leg is shorter than the others.|這張桌子不穩，有一支腳比較短。|stable;flat
@@ -320,13 +323,16 @@ The scratch is so [deep] that polishing can't remove it, so we must replace the 
 The baby was in a [deep] sleep and didn't hear the thunder.|寶寶睡得很沉，沒聽到打雷。|light;heavy
 The snow was so [deep] that we couldn't open the front door.|雪積得很深，我們連前門都打不開。|shallow;narrow
 
-@shallow|adj.|淺的|2
+@shallow|adj.|淺的|2|sport
 The water is [shallow] here, so even small children can stand up.|這裡的水很淺，連小朋友都站得起來。|deep;thin
 The scratch is [shallow]; you can polish it away in a minute.|這道刮痕很淺，一分鐘就能拋光掉。|deep;severe
 The groove is too [shallow], so the seal sticks out.|溝槽太淺，所以油封凸出來了。|deep;wide
 The large ship cannot enter the harbor because it is too [shallow].|這座港口太淺，大船進不來。|deep;wide
 Use a [shallow] dish, because the water should be only one centimeter high.|請用淺盤，因為水只需要一公分高。|deep;thick
 The tapped hole is [shallow], so use a shorter bolt.|這個螺紋孔很淺，請用短一點的螺栓。|deep;wide
+Children should stay at the [shallow] end of the pool, where they can stand.|小孩應該待在泳池的淺水區，腳才踩得到底。|deep;steep
+The water is too [shallow] for diving; you'll hit your head.|這裡水太淺不能跳水，會撞到頭。|deep;warm
+We crossed the river at a [shallow] spot, and only our ankles got wet.|我們從水淺的地方過河，只有腳踝弄濕。|deep;steep
 
 @wet|adj.|濕的|1|home,weather
 The floor is [wet], so walk slowly or you may slip.|地板是濕的，走慢一點，不然會滑倒。|dry;rough
@@ -934,13 +940,16 @@ The rules are [complicated], and even the lawyers can't agree on them.|這些規
 The new software makes a [complicated] job easy.|新軟體讓複雜的工作變得輕鬆。|simple;simply
 He gave a long, [complicated] explanation that nobody understood.|他做了一個又長又複雜的解釋，沒有人聽懂。|clear;simple
 
-@challenging|adj.|有挑戰性的|2
+@challenging|adj.|有挑戰性的|2|sport
 The project was [challenging], but we learned a lot from the difficulties.|這個專案很有挑戰性，但我們從困難中學到很多。|simple;basic
 Holding a tolerance of 0.002 mm is very [challenging], even for our best machinist.|要維持 0.002 mm 的公差非常有挑戰性，連我們最厲害的加工師傅也不例外。|simple;boring
 I want a more [challenging] job, because this one is too easy for me.|我想找更有挑戰性的工作，現在這份對我來說太簡單了。|basic;relaxing
 It has been a [challenging] year, with high costs and few orders.|這一年很艱難，成本高、訂單少。|excellent;profitable
 Teaching a class of forty children can be [challenging], and I'm tired every evening.|教一班四十個小孩很有挑戰性，我每天晚上都很累。|relaxing;simple
 The climb is [challenging], so only experienced hikers should try it.|這條路線很有難度，所以只有有經驗的登山客才適合挑戰。|simple;flat
+The last part of the trail is [challenging], with steep rocks and ropes.|步道最後一段很有挑戰性，有陡峭的岩石和繩索。|relaxing;gentle
+This jigsaw puzzle is [challenging] because almost every piece is blue.|這幅拼圖很有挑戰性，因為幾乎每片都是藍色的。|easy;familiar
+He wants a more [challenging] workout, since this one is too easy.|他想要更有挑戰性的訓練，因為現在這套太簡單了。|relaxing;gentle
 
 @tricky|adj.|棘手的；需要技巧的|3
 Removing the old seal is [tricky]; go slowly, or you'll scratch the bore.|拆舊油封需要技巧，慢慢來，不然會刮傷缸孔。|simple;basic
@@ -1196,7 +1205,7 @@ The [initial] speed is zero, because the car starts from rest.|初速是零，�
 The [initial] length was 100 mm, and after the pull it was 102 mm.|最初的長度是 100 mm，拉伸之後是 102 mm。|final;maximum
 With an [initial] height of 20 m, a dropped ball reaches the ground after about 2 seconds.|初始高度 20 公尺時，落下的球大約 2 秒後著地。|final;negative
 
-@final|adj.|最後的；最終的|1
+@final#1|adj.|最後的；最終的|1
 This is the [final] version of the drawing; there will be no more changes.|這是圖面的最終版，不會再改了。|initial;first
 The [final] step is to paint the machine; after that, it's done.|最後一步是幫機器上漆，做完就完成了。|initial;finally
 We passed the [final] inspection, and the machine shipped the next day.|我們通過了最終檢驗，機器隔天就出貨了。|initial;finally
@@ -1469,7 +1478,7 @@ He looks scary with all those tattoos, but he's really [friendly].|他身上那�
 She was [friendly] yesterday, but today she is cold and won't even look at me.|她昨天很友善，今天卻很冷淡，連看都不看我一眼。|rude;hostile
 Be [friendly] to the new student and show her around.|對新同學友善一點，帶她四處看看。|jealous;mean
 
-@professional|adj./n.|專業的；專業人士|1|hr
+@professional|adj./n.|專業的；專業人士|1|hr,sport
 The repair was quick and [professional], and the customer was impressed.|維修又快又專業，客戶印象深刻。|careless;professionally
 You should ask for [professional] advice from a lawyer before you sign.|簽約前，你應該先尋求律師的專業意見。|careless;professionally
 He took the photos himself, but they look [professional].|這些照片是他自己拍的，但看起來很專業。|professionally;polite
@@ -1479,6 +1488,9 @@ Don't try to repair the gas pipe yourself; call a [professional].|不要自己�
 Leave your personal problems at home and stay [professional] at work.|把私人問題留在家裡，上班時保持專業。|careless;personal
 Even after they broke up, the two coworkers kept a [professional] relationship in the office.|就算分手了，這兩位同事在辦公室裡仍維持專業的工作關係。|romantic;illegal
 Wear a suit to the interview if you want to look [professional].|如果想看起來專業，面試時就穿西裝。|casual;sloppy
+He's a [professional] golfer who earns his living from tournaments.|他是職業高爾夫球員，靠參加比賽維生。|amateur;retired
+She turned [professional] at eighteen and signed a contract with a big club.|她十八歲轉為職業選手，和大球隊簽約。|amateur;injured
+Even [professionals] miss free throws sometimes.|就算是職業選手，有時罰球也會失手。|spectator;referee
 
 @experienced|adj.|有經驗的|2|hr
 We need an [experienced] welder, not a beginner.|我們需要有經驗的焊工，不是新手。|experience;careless

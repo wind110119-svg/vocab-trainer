@@ -1302,7 +1302,7 @@ The test yield dropped from 98% to 80% in one day, so we reported an [excursion]
 The [excursion] came from one bad roll of gold wire, and 12 lots were affected.|這次異常來自一捲不良的金線，影響了 12 批。|baseline;wavelength
 During the [excursion], we stopped the molding line and held all the shipments.|異常期間，我們停下壓模線，並暫停所有出貨。|bandgap;recipe
 
-@qualify|v.|驗證合格；認證（可用於生產）|2|pack,auto
+@qualify#1|v.|驗證合格；認證（可用於生產）|2|pack,auto
 We must [qualify] the machine after maintenance before we run product wafers.|保養之後必須先驗證機台合格，才能跑產品晶圓。|scrap;dissolve
 It takes six months to [qualify] a new supplier of photoresist.|認證一家新的光阻供應商要六個月。|package;evaporate
 The new chamber is not [qualified] yet, so do not put any lots on it.|新的腔體還沒驗證合格，所以不要派任何批次上去。|scrap;postpone
