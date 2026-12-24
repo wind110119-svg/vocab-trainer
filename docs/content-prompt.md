@@ -84,4 +84,10 @@
 | semi | 半導體製程 | 晶圓廠前段製程與產業用語（wafer, foundry, fab, node, lithography, photoresist, etching, deposition, doping, cleanroom, yield…）。mask（光罩）、recipe（製程配方）、chip（晶片）這類字在其他主題是別的意思，要拆卡。 |
 | pack | 封裝測試 | 半導體後段：切割、黏晶、打線、覆晶、壓模、植球、測試與可靠度（dicing, die attach, wire bonding, flip chip, underfill, molding compound, warpage, burn-in, probe card…）。前段製程用字放 semi。 |
 | auto | 精密設備與自動化 | 半導體與精密設備的構造、真空、運動控制、機器人、機器視覺、設備性能（vacuum pump, load lock, servo, linear motor, end effector, machine vision, repeatability, uptime, footprint…）。已在 mech、elec、hyd、mfg 的字不要重複定義。 |
+| hr | 職場與人資 | 求職、面試、薪資福利、請假、考核、升遷、離職、教育訓練、同事相處（interview, salary, resign, probation, benefits, overtime, performance review, candidate…）。開會用字在 meeting。 |
+| med | 醫療與健康 | 看診、症狀、買藥、受傷、檢查、保險與日常健康（symptom, prescription, fever, clinic, dose, allergy, infection, swelling…）。例句用出差、旅行、日常生活的情境，以病人和家屬會用到的話為主，不要寫用藥劑量建議。 |
+| env | 環境與永續 | 溫室氣體盤查、節能、廢棄物、汙染、永續報告與法規（carbon footprint, greenhouse gas, emission, renewable, verification, wastewater, compliance…）。例句用工廠與客戶問卷的情境。職業安全用字在 safety。 |
+| home | 居家生活 | 家裡的物品、家事、維修、租屋、鄰居（faucet, laundry, landlord, lease, sink, drawer, chore, appliance…）。例句用生活情境。 |
+| mood | 個性與情緒 | 描述心情、個性、人際互動的字（anxious, relieved, embarrassed, stubborn, generous, awkward, get along with…）。例句用生活與同事相處的情境。近義字很多，特別注意答案要唯一。 |
+| math | 數學與物理 | 數字、比例、幾何、統計與基礎物理（ratio, fraction, decimal, perpendicular, diameter, average, velocity, friction, density, force…）。例句用看規格、設計計算、量測數據、跟客戶討論數字的情境。 |
 | confuse | 易混淆字 | 拼字或意思容易混淆的字組（affect/effect, ensure/insure, loose/lose, advice/advise, principal/principle, lie/lay…）。干擾項優先用同一組的混淆字，這是這個主題的重點。常用的可能不到 150，以實際數量為準。 |
