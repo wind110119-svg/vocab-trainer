@@ -378,7 +378,7 @@ If the 8 a.m. train is full, put me on [standby] for it.|如果早上八點的�
 We flew [standby] and didn't know if we would get seats until the last minute.|我們搭候補，直到最後一刻才知道有沒有位子。|duty-free;layover
 There are twelve people on the [standby] list ahead of you.|候補名單上你前面還有十二個人。|voucher;layover
 
-@compensation|n.|賠償；補償|3|ship
+@compensation#1|n.|賠償；補償|3|ship
 Passengers can get [compensation] if the flight is delayed more than three hours.|班機延誤超過三小時，旅客可以獲得賠償。|turbulence;layover
 The airline offered 200 euros in [compensation] for the canceled flight.|航空公司為取消的班機提供 200 歐元的賠償。|turbulence;customs
 I asked the hotel for [compensation] after they lost my laundry.|飯店弄丟我送洗的衣服後，我要求賠償。|turbulence;layover
@@ -652,13 +652,16 @@ All meals and drinks are included at this [resort].|這個度假村包含所有�
 Our company held its annual trip at a hot spring [resort] in Yilan.|公司在宜蘭的溫泉度假村舉辦員工旅遊。|lobby;terminal
 The [resort] is a 20-minute drive from the nearest town.|度假村離最近的小鎮要開車 20 分鐘。|lobby;minibar
 
-@extend#1|v.|延長|2
+@extend#1|v.|延長|2|hr
 Can I [extend] my stay for two more nights?|我可以多住兩晚嗎？|cancel;declare
 The meeting was [extended] by a day, so I need to change my flight.|會議延長一天，所以我要改機票。|cancel;board
 You can [extend] your visa once for another 30 days.|簽證可以申請延期一次，再多 30 天。|cancel;queue
 The museum [extends] its opening hours on Fridays.|博物館週五會延長開放時間。|board;fasten
 We [extended] the car rental by one day because of the typhoon.|因為颱風，我們把租車延長了一天。|cancel;declare
 If you want to [extend] your checkout time, ask at the front desk.|如果想延後退房時間，請到櫃台詢問。|board;cancel
+We [extended] his probation by one month, because he had been ill for three weeks.|我們把他的試用期延長一個月，因為他病了三個星期。|cancel;shorten
+Can I [extend] my parental leave until my son is two?|我可以把育嬰假延長到兒子滿兩歲嗎？|cancel;reserve
+Her contract was [extended] for another year, so she is staying with us.|她的合約再延長一年，所以她會繼續留在公司。|cancel;expire
 
 @confirmation number|n.|確認編號；訂位代號|2
 Please give me your [confirmation number], and I'll find your reservation.|請給我您的訂位代號，我來查您的預訂。|room rate;wake-up call
@@ -668,7 +671,7 @@ You need the [confirmation number] to change or cancel your booking online.|線�
 Without a [confirmation number], the rental company couldn't find our car.|沒有確認編號，租車公司找不到我們的車。|key card;wake-up call
 Your hotel [confirmation number] is HT-58201, and check-in is on May 3.|您的飯店確認編號是 HT-58201，入住日是 5 月 3 日。|room rate;wake-up call
 
-@vacancy|n.|空房|3
+@vacancy#1|n.|空房|3
 Sorry, we have no [vacancies] tonight. All rooms are full.|抱歉，今晚沒有空房，全部客滿了。|towel;lobby
 The sign outside the motel said "[Vacancy]," so we stopped for the night.|汽車旅館外的招牌寫著「有空房」，所以我們停下來過夜。|towel;minibar
 During the festival, it's almost impossible to find a [vacancy] in town.|節慶期間，鎮上幾乎找不到空房。|towel;lobby
@@ -1024,13 +1027,16 @@ Our bags were sent to the wrong [destination].|我們的行李被送到錯的目
 The final [destination] of this container is our customer's plant in Poland.|這個貨櫃的最終目的地是我們客戶在波蘭的工廠。|weight;signature
 Please write the [destination] port in large letters on every crate.|請在每個木箱上用大字寫上目的港。|moisture;weight
 
-@business trip|n.|出差|1
+@business trip|n.|出差|1|hr
 I'm going on a [business trip] to Germany next week.|我下週要去德國出差。|time zone;jet lag
 My boss is on a [business trip], so he can't join the meeting.|我老闆在出差，所以不能參加會議。|time zone;jet lag
 The company pays for meals and hotels during a [business trip].|出差期間的餐費和住宿由公司支付。|time zone;baggage claim
 This [business trip] was short: two days in Shanghai and then home.|這次出差很短：上海兩天就回來了。|jet lag;time zone
 Fill in the [business trip] form and get your manager to sign it.|填好出差申請單，請你的主管簽名。|jet lag;time zone
 After the [business trip], I need to write a visit report for the customer.|出差回來後，我要寫一份客戶拜訪報告。|jet lag;time zone
+You can claim overtime if you travel on a Sunday for a [business trip].|如果在星期日搭車出差，可以報加班。|vacation;honeymoon
+She goes on a [business trip] twice a month to train the staff in our Vietnam plant.|她每個月出差兩次，去訓練我們越南廠的員工。|honeymoon;vacation
+The job includes many [business trips], so candidates must be willing to travel.|這份工作常要出差，所以應徵者必須願意出遠門。|holiday;souvenir
 
 @journey|n.|旅程；路程|2|confuse
 The [journey] from Taipei to Hualien by train takes about two hours.|從台北搭火車到花蓮的路程大約兩小時。|souvenir;scenery
@@ -1043,13 +1049,16 @@ After a [journey] of three days, the explorers reached the lake.|經過三天的
 It was a long [journey], so we slept on the bus.|路途很長，所以我們在巴士上睡覺。|travel;tourist
 They wished us a safe [journey] home after the party.|派對結束後，他們祝我們一路平安回家。|travel;tourist
 
-@vacation|n.|假期；度假|1
+@vacation|n.|假期；度假|1|hr
 We're going to Okinawa for a five-day [vacation] in July.|我們七月要去沖繩度假五天。|souvenir;admission
 I'm on [vacation] next week, so please contact my colleague.|我下週休假，請聯絡我的同事。|souvenir;scenery
 How was your [vacation]? Did you get any rest?|你的假期過得如何？有好好休息嗎？|souvenir;admission
 Many people take their [vacation] during the Lunar New Year holiday.|很多人在農曆新年期間放假出遊。|souvenir;scenery
 The hotel was full of families on summer [vacation].|飯店擠滿了暑假出遊的家庭。|souvenir;admission
 I have ten days of [vacation] left this year.|我今年還剩十天假。|souvenir;scenery
+Nobody may take a [vacation] in December, because it's our busiest month.|十二月誰都不能休假，因為那是我們最忙的月份。|taxi;shuttle
+In his two-week [vacation] on the island, he didn't look at his work emails once.|他在島上度假的兩個星期裡，一次都沒看工作郵件。|meeting;shift
+Please tell your team your [vacation] dates before you book a flight.|訂機票之前，請先告訴團隊你的休假日期。|birthday;salary
 
 @abroad|adv.|在國外；到國外|2|confuse
 I've never lived [abroad], but I travel for work a lot.|我從沒在國外住過，但常因工作出差。|on time;one-way
@@ -1267,15 +1276,18 @@ Let's [withdraw] some cash before we go to the night market.|去夜市前我們�
 I tried to [withdraw] money, but the machine kept my card.|我想領錢，但提款機把我的卡吃掉了。|declare;extend
 It's cheaper to [withdraw] local currency than to exchange cash at the airport.|直接領當地貨幣比在機場換現金便宜。|extend;reimburse
 
-@expense|n.|費用；開銷|2
+@expense|n.|費用；開銷|2|hr
 The company covers all travel [expenses], including taxis.|公司負擔所有差旅費用，包括計程車。|souvenir;scenery
 Keep your receipts so you can claim your [expenses] later.|保留收據，之後才能申報費用。|souvenir;scenery
 Hotels are the biggest [expense] on a trip to Tokyo.|飯店是去東京旅行最大的開銷。|souvenir;scenery
 Please submit your [expense] report within a week of your return.|請在回來後一週內提交出差費用報告。|souvenir;scenery
 Meals with customers are a business [expense], not a personal one.|跟客戶吃飯算公司費用，不是個人開銷。|souvenir;scenery
 We shared the [expenses] for the rental car and gas.|我們分攤了租車和油錢的費用。|scenery;admission
+Attach all receipts when you hand in your travel [expenses] to accounting.|向會計報差旅費用時，請附上所有收據。|insurance;luggage
+Is a dinner with a job candidate a business [expense]?|跟應徵者吃晚餐，算是業務費用嗎？|fare;souvenir
+HR checks every [expense] over $100 before the money is paid back.|超過 100 美元的費用，人資會先核對過再還給你。|luggage;reservation
 
-@insurance|n.|保險|2|ship
+@insurance|n.|保險|2|ship,hr
 Buy travel [insurance] in case you get sick abroad.|買旅遊保險，以防在國外生病。|voucher;scenery
 The rental car comes with basic [insurance], but you can pay for more.|租車附基本保險，但你可以加購。|scenery;admission
 My credit card includes free travel [insurance] if I use it to buy the ticket.|如果用信用卡買機票，就附免費旅遊保險。|scenery;admission
@@ -1284,6 +1296,9 @@ The company buys [insurance] for every employee on a business trip.|公司為每
 Medical bills in the US are very high, so don't travel without [insurance].|美國的醫療費用很高，所以沒保險別去。|scenery;admission
 We bought [insurance] for the shipment in case it gets damaged at sea.|我們替這批貨買了保險，以防在海上受損。|moisture;congestion
 The [insurance] covers loss and damage from our factory to yours.|這份保險涵蓋從我們工廠到貴公司工廠的遺失和損壞。|typhoon;route
+The company buys accident [insurance] for all its employees, from the first day of work.|公司從到職第一天起，就為所有員工投保意外險。|souvenir;customs
+Before you accept the offer, ask if family members are covered by the [insurance].|接受工作前，先問問家人有沒有包含在保險裡。|currency;souvenir
+Part of your salary goes to [insurance], so you will be paid if you are hurt.|你的薪水有一部分用來繳保險，所以受傷時可以獲得給付。|souvenir;toll
 
 @pharmacy|n.|藥局；藥妝店|2
 Is there a [pharmacy] near the hotel? I need something for a headache.|飯店附近有藥局嗎？我需要頭痛藥。|embassy;lobby
@@ -1318,7 +1333,7 @@ The patent [expired] last month, so now any company can make this pump.|這項�
 Generic drugs appear soon after the original patent [expires].|原廠藥的專利到期後不久，學名藥就會出現。|begin;improve
 Our license will [expire] in December, and after that we may no longer sell the product.|我們的授權十二月到期，之後就不能再銷售這個產品。|continue;arrive
 
-@renew|v.|更新；換發；續約|2|rd
+@renew|v.|更新；換發；續約|2|rd,hr
 I need to [renew] my passport because it expires in two months.|我的護照兩個月後到期，所以需要換新。|declare;board
 You can [renew] your passport at the Bureau of Consular Affairs in Taipei.|你可以在台北的外交部領事事務局換發護照。|board;withdraw
 It took two weeks to [renew] my visa for China.|我的中國簽證花了兩週才更新好。|declare;board
@@ -1328,6 +1343,9 @@ I [renewed] my driver's license so I could rent a car abroad.|我把駕照換新
 We pay a fee to [renew] our trademark every ten years.|我們每十年付一次費用，延展我們的商標。|infringe;invent
 If you don't [renew] the license, you must stop using the patented method.|如果不續簽授權，你就必須停止使用這項專利方法。|cancel;terminate
 The government [renewed] the grant for two more years, so the research can continue.|政府把補助款再延續兩年，所以研究可以繼續。|reject;cancel
+Her one-year contract ends in May, and the company wants to [renew] it.|她的一年期合約五月到期，公司想要續約。|board;declare
+HR helps foreign staff [renew] their work permits every three years.|人資每三年會協助外籍員工更新工作許可。|lose;cancel
+They didn't [renew] his contract, so he has to look for a new job.|他們沒有和他續約，所以他得找新工作。|cancel;miss
 
 @roaming|n.|（國際）漫遊|3
 Turn off data [roaming] before you land, or you may get a huge phone bill.|降落前先關掉數據漫遊，不然可能收到很貴的帳單。|insurance;currency
@@ -1337,21 +1355,27 @@ I forgot about [roaming] and paid 5,000 NT dollars for one week of data.|我忘�
 Buy a [roaming] package from your carrier before you go abroad.|出國前向電信業者購買漫遊方案。|currency;admission
 With an eSIM, you don't need to pay for [roaming] at all.|用 eSIM 的話，就完全不用付漫遊費。|currency;admission
 
-@reimburse|v.|報銷；歸還（代墊費用）|3
+@reimburse|v.|報銷；歸還（代墊費用）|3|hr
 The company will [reimburse] you for taxis and meals during the trip.|公司會報銷你出差期間的計程車費和餐費。|declare;extend
 Keep all your receipts, or accounting can't [reimburse] you.|收據都要留著，不然會計沒辦法讓你報帳。|extend;overbook
 I paid for the hotel myself and was [reimbursed] a week later.|我自己先付了飯店錢，一週後拿到報銷款。|declare;fasten
 Will the airline [reimburse] us for the hotel if the flight is canceled?|如果班機取消，航空公司會給付我們的飯店費用嗎？|extend;withdraw
 Personal expenses like souvenirs and gifts are not [reimbursed].|紀念品和禮物這類個人花費不能報銷。|extend;fasten
 We [reimburse] travel costs within 30 days of receiving the expense report.|我們在收到費用報告後 30 天內報銷差旅費。|declare;extend
+The company [reimburses] you for training courses if you pass the exam.|如果通過考試，公司會補助你的課程費用。|declare;fine
+I bought safety shoes myself, and HR [reimbursed] me the next week.|我自己先買了安全鞋，隔週人資就把錢還給我。|overcharge;declare
+To be [reimbursed], hand in the form and the receipt before the end of the month.|要報銷費用，請在月底前交出申請表和收據。|promote;cancel
 
-@per diem|n.|（出差）日支費；每日津貼|3
+@per diem|n.|（出差）日支費；每日津貼|3|hr
 The company gives a [per diem] of 60 US dollars for meals in Japan.|公司在日本出差的餐費日支是 60 美元。|exchange rate;layover
 Your [per diem] covers meals and local transportation.|你的日支費涵蓋餐費和當地交通。|exchange rate;time zone
 If the customer pays for dinner, you can't claim the [per diem] for that meal.|如果客戶請晚餐，那一餐就不能報日支費。|exchange rate;layover
 The [per diem] rate is higher for Europe than for Southeast Asia.|歐洲的日支標準比東南亞高。|time zone;layover
 I saved part of my [per diem] by eating at convenience stores.|我靠吃便利商店省下了一部分日支費。|exchange rate;layover
 Please check the [per diem] table before you plan your trip budget.|規劃出差預算前，請先查日支費標準表。|layover;jet lag
+Staff who travel for training also get a [per diem] of NT$800 for food.|出差受訓的員工，也可以領每天八百元的膳雜費。|toll;fare
+You don't need receipts for the [per diem], because the amount is the same every day.|日支費不需要收據，因為每天的金額都一樣。|excess baggage;souvenir
+HR raised the [per diem] this year, since restaurants have become more expensive.|因為餐廳變貴了，人資今年調高了出差日支費。|jet lag;room rate
 
 @embassy|n.|大使館|3
 If you lose your passport, contact the nearest [embassy] or representative office.|如果護照遺失，請聯絡最近的大使館或代表處。|pharmacy;resort

@@ -94,13 +94,16 @@ The work instruction is displayed on a screen at each [workstation].|每個工�
 The slowest [workstation] decides the speed of the whole line.|最慢的工站決定了整條線的速度。|flywheel;gasket
 We redesigned the [workstation] so workers do not have to bend down.|我們重新設計了工位，讓作業員不必彎腰。|gasket;flywheel
 
-@shift#1|n.|班；輪班|1
+@shift#1|n.|班；輪班|1|hr
 The night [shift] starts at 8 p.m. and ends at 5 a.m.|夜班晚上八點開始，早上五點結束。|stroke;pitch
 We run two [shifts] a day to meet the delivery date.|為了趕上交期，我們一天跑兩班。|stroke;pitch
 Tell the next [shift] that the coolant is running low.|告訴下一班切削液快不夠了。|stroke;pitch
 Each [shift] fills in the production report before leaving.|每一班下班前都要填生產日報。|stroke;pitch
 He works the early [shift] and goes home at 3 p.m.|他上早班，下午三點下班。|stroke;pitch
 Running a third [shift] would need ten more operators.|要開第三班的話，需要再多十個作業員。|stroke;pitch
+I'm on the morning [shift] this week, so I get up at five.|我這星期上早班，所以五點就起床。|holiday;department
+Can you change [shifts] with me on Saturday? It's my son's birthday.|你星期六可以跟我換班嗎？那天是我兒子生日。|salary;boss
+After a twelve-hour [shift], she was too tired to cook dinner.|上了十二小時的班之後，她累到沒力氣煮晚餐。|vacation;weekend
 
 @shift#2|n./v.|轉移；移轉|2
 The company plans to [shift] some production to Thailand.|公司計畫把部分生產移轉到泰國。|tighten;lubricate
@@ -110,29 +113,38 @@ The customer's demand has [shifted] toward smaller machines.|客戶的需求已�
 Can we [shift] the production meeting to Thursday afternoon?|生產會議可以改到週四下午嗎？|tighten;lubricate
 A [shift] in priorities delayed the new fixture project.|優先順序改變，延誤了新治具的專案。|clearance;backlash
 
-@overtime|n./adv.|加班|1
+@overtime|n./adv.|加班|1|hr
 We need to work [overtime] this Saturday to finish the order.|這個星期六要加班才能把訂單做完。|clearance;backlash
 Our [overtime] costs have doubled since the last quarter.|我們的加班費從上一季以來增加了一倍。|clearance;backlash
 The workers were paid for four hours of [overtime].|作業員領到了四小時的加班費。|clearance;inertia
 Too much [overtime] makes people tired and causes mistakes.|加班太多會讓人疲累，也容易出錯。|backlash;inertia
 The supervisor must approve all [overtime] in advance.|所有加班都必須事先經過組長核准。|inertia;clearance
 If the material arrives late, we will have to run [overtime].|如果材料晚到，我們就得加班趕工。|backlash;inertia
+He missed his daughter's birthday party because he stayed at the office to work [overtime].|他留在公司加班，因此錯過了女兒的生日派對。|part-time;freelance
+The company pays 1.34 times the normal rate for the first two hours of [overtime].|加班的前兩小時，公司以平日工資的 1.34 倍計薪。|leave;commute
+No one should be forced to work [overtime] on a day off.|不應該強迫任何人在休假日加班。|unemployed;retired
 
-@labor|n.|人工；勞力|2
+@labor|n.|人工；勞力|2|hr
 [Labor] is the biggest cost in assembling this machine.|人工是組裝這台機器最大的成本。|friction;inertia
 We reduced [labor] time by using a new fixture.|我們用新治具減少了人工時間。|friction;resonance
 The quote from the supplier includes material and [labor].|供應商的報價包含材料和工資。|inertia;friction
 It is hard to find skilled [labor] in this area.|這一帶很難找到熟練的技術人力。|resonance;friction
 Automation can reduce [labor] costs, but the investment is high.|自動化可以降低人工成本，但投資很高。|inertia;resonance
 Each unit takes about 40 hours of [labor] to assemble.|每台大約需要 40 個工時來組裝。|friction;resonance
+Hiring a ten-year-old to work in a factory is child [labor], and it is illegal.|雇用十歲小孩在工廠工作就是使用童工，這是違法的。|luxury;seniority
+The company broke the law by using cheap foreign [labor] without permits.|這家公司雇用沒有許可的廉價外籍勞工，觸犯了法律。|currency;office
+As young people move to the cities, farms are running out of [labor].|年輕人搬到城市之後，農場的勞動力愈來愈缺。|seniority;traffic
 
-@skilled|adj.|熟練的；有技術的|2|adj
+@skilled|adj.|熟練的；有技術的|2|adj,hr
 Grinding this part to size needs a [skilled] operator.|把這個零件研磨到尺寸，需要熟練的作業員。|loose;axial
 [Skilled] welders are hard to find these days.|現在很難找到熟練的焊工。|loose;radial
 He is highly [skilled] at setting up the five-axis machine.|他非常擅長五軸機台的架機作業。|loose;axial
 We need more [skilled] workers before we can add another shift.|我們需要更多熟練的作業員，才能再增加一個班。|loose;radial
 Even a [skilled] technician needs two days to adjust this machine.|即使是熟練的技術員，也要兩天才能調好這台機器。|axial;radial
 The job pays well because it requires [skilled] hands.|這份工作需要熟練的技術，所以待遇不錯。|loose;axial
+We offer higher pay to [skilled] workers who can run three kinds of machines.|會操作三種機器的熟練員工，我們給的薪水比較高。|lazy;unemployed
+She is [skilled] at calming people down, so HR asks her to handle complaints.|她很會安撫人，所以人資請她處理申訴。|poor;afraid
+The country is losing [skilled] engineers because salaries abroad are much higher.|國外薪水高很多，所以這個國家的優秀工程師不斷流失。|careless;unskilled
 
 @technician|n.|技術員|2|it,service
 The service [technician] will arrive at the customer's site on Monday.|維修技術員週一會到客戶現場。|flange;gasket
@@ -155,13 +167,16 @@ Ask the [foreman] before you change the machine settings.|改機台設定之前�
 The [foreman] checked the first part and signed the record.|領班檢查了首件並在記錄上簽名。|bracket;gasket
 Each shift has a [foreman] who reports to the plant manager.|每一班都有一位領班，向廠長報告。|flywheel;gasket
 
-@trainee|n.|受訓人員；新進學員|2
+@trainee|n.|受訓人員；新進學員|2|hr
 The [trainee] is not allowed to run the press alone.|受訓人員不可以單獨操作壓床。|bracket;gasket
 We have three [trainees] in the assembly department this month.|這個月組裝部有三位受訓人員。|bracket;flange
 Each [trainee] works with a senior operator for the first month.|每位新人第一個月都跟著一位資深作業員工作。|flange;bracket
 The [trainee] made a mistake because the work instruction was unclear.|新人出錯，是因為作業指導書寫得不清楚。|gasket;flange
 After six months, the [trainees] can set up the lathe by themselves.|六個月後，學員就能自己架設車床。|flange;gasket
 Give the [trainee] a simple part to practice on first.|先給新人一個簡單的零件練習。|bracket;flange
+As a [trainee], you will earn 80 percent of the full salary for six months.|受訓人員在頭六個月領全薪的八成。|director;mentor
+The bank takes on twenty [trainees] each year and teaches them every part of the business.|這家銀行每年錄用二十名儲備人員，教他們業務的每個環節。|executive;customer
+The [trainee] was nervous on his first day and asked his mentor many questions.|那位受訓人員第一天很緊張，問了導師很多問題。|president;executive
 
 @cycle time|n.|週期時間；循環時間|2|plastic,semi,auto
 The [cycle time] for this part is 90 seconds.|這個零件的週期時間是 90 秒。|bolt circle;title block

@@ -96,13 +96,16 @@ We compare at least three [suppliers] before buying.|購買前我們至少比較
 The [supplier] couldn't deliver on time, so we canceled the order.|供應商無法準時交貨，所以我們取消了訂單。|catalog;budget
 We visited the [supplier]'s factory to check their quality system.|我們去供應商的工廠查看他們的品質系統。|catalog;invoice
 
-@negotiate|v.|談判；議價；協商|2
+@negotiate|v.|談判；議價；協商|2|hr
 We need to [negotiate] a better price with the supplier.|我們需要跟供應商談出更好的價格。|approve;estimate
 Sorry, the price is fixed, so there is nothing to [negotiate].|抱歉，價格是固定的，沒有議價空間。|approve;deliver
 She [negotiated] the payment terms with the customer.|她跟客戶談妥了付款條件。|estimate;budget
 Both sides sat down to [negotiate] the contract terms.|雙方坐下來協商合約條款。|estimate;deliver
 If you order more, we can [negotiate] the unit price.|如果你訂更多，我們可以商量單價。|deliver;sample
 It took two months to [negotiate] a new contract with the distributor.|跟經銷商談新合約花了兩個月。|estimate;deliver
+When you get a job offer, you can [negotiate] the salary before you say yes.|收到錄取通知後，在答應之前可以先談薪水。|earn;deduct
+The union will [negotiate] with the company for shorter working hours.|工會將和公司協商縮短工時。|apply;resign
+She [negotiated] two extra weeks of leave before she signed the contract.|她在簽約前談到了多兩個星期的假。|resign;cancel
 
 @minimum order quantity|n.|最小訂購量（MOQ）|2
 The [minimum order quantity] for this part is 500 pieces.|這個零件的最小訂購量是 500 個。|unit price;lead time
@@ -233,13 +236,16 @@ The [procurement] team chose a new supplier after comparing five quotes.|採購�
 Our [procurement] process is now fully online, from requisition to payment.|我們的採購流程現在全面線上化，從請購到付款都是。|sample;subtotal
 Engineers should not discuss prices with suppliers; that is [procurement]'s job.|工程師不該跟供應商談價格，那是採購的工作。|catalog;deposit
 
-@contract|n.|合約|1
+@contract|n.|合約|1|hr
 Both companies signed the [contract] yesterday in our Taichung office.|兩家公司昨天在我們台中辦公室簽了合約。|catalog;sample
 The [contract] is for two years and can be renewed.|合約為期兩年，可以續約。|catalog;deposit
 According to the [contract], late delivery costs 1% per day.|依合約，延遲交貨每天罰 1%。|catalog;warehouse
 Please read the [contract] carefully before you sign it.|簽名前請仔細閱讀合約。|catalog;sample
 The [contract] ends in December, so we must renew it.|合約十二月到期，所以我們必須續約。|catalog;sample
 Any change to the price must be written into the [contract].|任何價格變更都必須寫進合約。|sample;deposit
+Your [contract] says that you must give one month's notice before you leave.|你的合約上寫明，離職前必須提前一個月通知。|résumé;payslip
+He is on a one-year [contract], so his job may end next summer.|他簽的是一年期合約，所以工作可能到明年夏天就結束。|pension;payroll
+Don't start work until you have signed the [contract] and received a copy.|在簽好合約並拿到一份副本之前，先不要開始上班。|payslip;résumé
 
 @in stock|phr.|有現貨|2|shop
 Is this valve [in stock]? We need it today.|這個閥有現貨嗎？我們今天就要。|valid;competitive
@@ -746,7 +752,7 @@ She is responsible for the [sourcing] of electronic parts.|她負責電子零件
 Local [sourcing] shortens lead times and reduces shipping costs.|在地採購可以縮短交期並降低運費。|surcharge;concession
 We need better [sourcing] for castings; our only supplier is too slow.|鑄件需要找更好的貨源，我們唯一的供應商太慢了。|rebate;concession
 
-@evaluate|v.|評估；評鑑|2|verb,rd
+@evaluate|v.|評估；評鑑|2|verb,rd,hr
 We [evaluate] each supplier on quality, price and delivery.|我們從品質、價格和交期來評鑑每家供應商。|acknowledge;expedite
 The engineers are [evaluating] two different pumps for the new press.|工程師正在為新壓床評估兩款不同的泵浦。|acknowledge;expedite
 Please send a sample so we can [evaluate] it.|請寄樣品來，我們才能評估。|acknowledge;expedite
@@ -756,6 +762,9 @@ It is hard to [evaluate] a new supplier without visiting its factory.|沒去過�
 The team [evaluated] four concepts by cost, weight, and risk.|團隊依成本、重量和風險評估四個構想。|infringe;sue
 We need two weeks to [evaluate] the test results before the design review.|設計審查之前，我們需要兩週來評估測試結果。|infringe;invent
 An expert will [evaluate] how much our patents are worth.|專家會評估我們的專利值多少錢。|invent;extrapolate
+Your manager will [evaluate] your work at the end of the probation period.|試用期結束時，主管會評估你的工作表現。|resign;recruit
+We use the same five questions to [evaluate] every candidate fairly.|我們用同樣的五個問題，公平地評估每一位應徵者。|reward;dismiss
+Employees are [evaluated] on results, teamwork, and attitude once a year.|員工每年接受一次考評，項目包括成果、團隊合作和態度。|borrow;recruit
 
 @approved vendor list|n.|合格供應商名單（AVL）|3
 This supplier is not on our [approved vendor list].|這家供應商不在我們的合格供應商名單上。|price list;order confirmation
@@ -831,13 +840,16 @@ A patent gives you the [exclusive] right to make the product for a limited time.
 We gave one company an [exclusive] license, so no one else may use the patent.|我們給了一家公司專屬授權，所以其他人都不能使用這項專利。|public;approximate
 If the license is not [exclusive], the owner can sell the same rights to others.|如果授權不是專屬的，專利權人就能把同樣的權利賣給其他人。|edible;nonlinear
 
-@commission#1|n.|佣金|3
+@commission#1|n.|佣金|3|hr
 Our agent earns a 5% [commission] on every machine he sells.|我們的代理商每賣一台機器可以抽 5% 佣金。|warehouse;signature
 The [commission] is paid after the customer pays in full.|佣金在客戶付清款項後才支付。|surcharge;subtotal
 Sales staff get a [commission] in addition to their salary.|業務人員除了薪水還有佣金。|subtotal;lead time
 The distributor asked for a higher [commission] on large orders.|經銷商要求大訂單抽更高的佣金。|subtotal;SKU
 We don't pay [commission] on spare parts orders.|備品訂單我們不付佣金。|subtotal;SKU
 The [commission] rate is 3% for orders over $100,000.|超過 10 萬美元的訂單佣金比例是 3%。|SKU;warehouse
+Car salespeople earn a small salary plus a [commission] on each car they sell.|汽車業務員領少少的底薪，再加上每賣一台車的佣金。|deduction;pension
+I sold nothing in March, so I received no [commission], only my base salary.|我三月什麼都沒賣出去，所以沒有佣金，只領到底薪。|pension;penalty
+Because his pay depends on [commission], he works hard to find new customers.|他的收入要看佣金，所以很努力開發新客戶。|seniority;attendance
 
 @payment|n.|付款；款項|1
 We haven't received your [payment] yet; could you check with your bank?|我們還沒收到您的款項，可以請您向銀行確認一下嗎？|SKU;subtotal
@@ -1013,13 +1025,16 @@ Is the [handling fee] included in the quote?|報價有含手續費嗎？|order c
 The courier added a [handling fee] for the oversize box.|快遞公司因為箱子超大加收手續費。|volume discount;order confirmation
 Returns are accepted, but a 10% [handling fee] will be charged.|可以退貨，但會收取 10% 的手續費。|volume discount;cost breakdown
 
-@deduct|v.|扣除|3
+@deduct|v.|扣除|3|hr
 Please [deduct] the deposit from the final invoice.|請從最後一張請款單中扣除訂金。|outsource;acknowledge
 We [deducted] 5% because the delivery was late.|因為交貨延遲，我們扣了 5%。|outsource;acknowledge
 The bank charges were [deducted] from our payment.|銀行手續費從我們的款項中扣掉了。|outsource;acknowledge
 Tax is [deducted] before the commission is paid.|佣金支付前會先扣稅。|outsource;acknowledge
 The cost of the damaged parts will be [deducted] from the next payment.|損壞零件的費用會從下次付款中扣除。|outsource;acknowledge
 After we [deduct] the discount, the total is $4,560.|扣掉折扣後，總額是 4,560 美元。|outsource;acknowledge
+The company [deducts] the insurance fee from my salary every month.|公司每個月會從我的薪水扣掉保險費。|receive;add
+If you take unpaid leave, a day's pay will be [deducted].|如果你請無薪假，會被扣一天的薪水。|donate;add
+Is it legal to [deduct] money from my pay because I was five minutes late?|因為我遲到五分鐘就扣薪水，這樣合法嗎？|borrow;earn
 
 @waive|v.|免除；放棄（權利、費用）|3
 The supplier agreed to [waive] the setup fee.|供應商同意免收開機費。|outsource;expedite
@@ -1115,15 +1130,18 @@ Showing the prototype to a rival is a [breach] of the confidentiality agreement.
 The licensee [breached] the agreement by selling outside the agreed countries.|被授權方在約定以外的國家銷售，違反了協議。|sign;renew
 The engineer was sued for [breach] of contract after he took the test data with him.|這位工程師帶走測試數據後，被控違約。|renewal;approval
 
-@terminate|v.|終止|3
+@terminate|v.|終止|3|hr
 We decided to [terminate] the contract because of poor quality.|因為品質差，我們決定終止合約。|waive;deduct
 Either side can [terminate] the agreement with 90 days' notice.|任何一方都可以提前 90 天通知終止協議。|waive;deduct
 The contract was [terminated] after the supplier went bankrupt.|供應商破產後，合約就終止了。|waive;deduct
 If you don't pay within 60 days, we have the right to [terminate] the contract.|如果你們 60 天內不付款，我們有權終止合約。|waive;reconcile
 They [terminated] the distributor agreement and opened their own office.|他們終止了經銷協議，自己開了辦事處。|waive;reconcile
 Our NDA does not end when the main contract is [terminated].|主合約終止時，保密協議不會跟著結束。|waive;reconcile
+The company may [terminate] your contract if you share its secrets.|如果你洩漏公司機密，公司可以終止你的合約。|extend;renew
+Her job was [terminated] after the company closed its Taipei office.|公司關閉台北辦公室後，她的工作也跟著終止了。|promote;extend
+The worker cried when HR [terminated] his contract and asked him to leave.|人資終止那位員工的合約、請他離開時，他哭了。|renew;extend
 
-@non-disclosure agreement|n.|保密協議（NDA）|3|rd
+@non-disclosure agreement|n.|保密協議（NDA）|3|rd,hr
 Please sign this [non-disclosure agreement] before we send the drawings.|我們寄圖面之前，請先簽這份保密協議。|purchase order;letter of credit
 The [non-disclosure agreement] covers all drawings and technical information.|保密協議涵蓋所有圖面和技術資料。|letter of credit;price list
 Under the [non-disclosure agreement], they cannot show our design to anyone.|依照保密協議，他們不能把我們的設計給任何人看。|letter of credit;price list
@@ -1133,6 +1151,9 @@ Our lawyer reviewed the [non-disclosure agreement] before we signed it.|我們�
 Have the test lab sign a [non-disclosure agreement] before you send them the prototype.|把樣機送去之前，請測試實驗室先簽保密協議。|patent claim;feasibility study
 Thanks to the [non-disclosure agreement], showing the idea to our partner did not count as publishing it.|因為有保密協議，向夥伴展示構想不算公開。|trade fair;sample size
 The two R&D teams signed a [non-disclosure agreement] before they shared any test data.|兩個研發團隊先簽了保密協議，才分享測試數據。|control group;packing list
+New engineers sign a [non-disclosure agreement] so that they can't talk about our designs outside.|新進工程師要簽保密協議，不得對外談論我們的設計。|leave form;payslip
+Even after you leave the company, the [non-disclosure agreement] still applies to our secrets.|即使離開公司，保密協議對我們的機密仍然有效。|job title;leave form
+He broke his [non-disclosure agreement] by showing our drawings to his new employer.|他把我們的圖面拿給新雇主看，違反了保密協議。|work permit;résumé
 
 @binding|adj.|有約束力的|3
 This quote is not [binding] until we receive your PO.|收到您的採購單之前，這份報價不具約束力。|itemized;overdue
@@ -1326,7 +1347,7 @@ Thank you for the invitation, but I must [decline].|謝謝邀請，但我必須�
 Our bank [declined] the payment because the account details were wrong.|帳戶資料有誤，所以我們的銀行拒絕了這筆付款。|replenish;terminate
 They politely [declined] to give us a cost breakdown.|他們客氣地拒絕提供成本明細。|replenish;terminate
 
-@reject|v.|拒收；拒絕；退件|2|verb,qc,confuse,rd
+@reject|v.|拒收；拒絕；退件|2|verb,qc,confuse,rd,hr
 We [rejected] the shipment because half of the parts were rusty.|一半的零件生鏽了，所以我們拒收這批貨。|replenish;reconcile
 The customer [rejected] our price and chose another supplier.|客戶拒絕了我們的價格，選了別的供應商。|replenish;reconcile
 [Rejected] parts must be returned within seven days.|被退的零件必須在七天內退回。|replenish;reconcile
@@ -1339,6 +1360,9 @@ They [rejected] the whole batch because of rust.|他們因為生鏽而退掉整�
 The examiner [rejected] claim 1, because the idea was already known.|審查委員核駁請求項 1，因為這個構想早就為人所知。|grant;invent
 The journal [rejected] the paper, since the experiment had no control group.|期刊退了這篇論文，因為實驗沒有對照組。|publish;praise
 If the data does not fit, we must [reject] the hypothesis.|如果數據不吻合，我們就必須否定這個假設。|patent;celebrate
+HR [rejected] his application because he had no work permit.|人資沒有接受他的應徵，因為他沒有工作許可。|approve;hire
+I was [rejected] by ten companies before one finally gave me a job.|我被十家公司拒絕之後，才終於有一家給我工作。|hire;promote
+My boss [rejected] my leave request because three people were already off that week.|主管沒准我的假，因為那個星期已經有三個人休假。|approve;resign
 
 @validity|n.|有效期；效力|3
 The [validity] of this quote is 30 days.|這份報價的有效期是 30 天。|storage;consignment
@@ -1364,21 +1388,27 @@ Because it is [single source], we cannot negotiate the price much.|因為是單�
 The motor is [single source], so we keep three months of stock.|這款馬達只有單一來源，所以我們備三個月的庫存。|second source;lump sum
 Engineering should avoid designing in [single source] parts.|工程設計應避免使用單一來源的零件。|second source;credit note
 
-@qualified|adj.|合格的；經認證的|2|qc,adj
+@qualified|adj.|合格的；經認證的|2|qc,adj,hr
 Only [qualified] suppliers on our list can receive our RFQs.|只有名單上的合格供應商能收到我們的詢價單。|overdue;itemized
 The new supplier is not [qualified] yet; we are still testing its samples.|新供應商還沒通過認證，我們還在測試樣品。|overdue;itemized
 We need a [qualified] welder for this job.|這個工作需要一位有證照的焊工。|overdue;itemized
 The material must come from a [qualified] steel mill.|材料必須來自合格的鋼廠。|overdue;itemized
 It took four months to get the second supplier [qualified].|第二家供應商花了四個月才通過認證。|overdue;itemized
 Only [qualified] engineers with five years of experience can approve design changes.|只有具五年經驗的合格工程師能核准設計變更。|overdue;itemized
+We interviewed twelve people, but only two were [qualified] for the position.|我們面試了十二個人，但只有兩位符合這個職位的資格。|absent;overpaid
+She is highly [qualified]: she has a master's degree and ten years of experience.|她的資歷非常優秀，有碩士學位，還有十年經驗。|absent;unemployed
+He isn't [qualified] to drive a forklift, because he has never passed the test.|他沒有資格開堆高機，因為他從來沒通過考試。|afraid;reluctant
 
-@shortlist|n./v.|候選名單；列入候選|3
+@shortlist|n./v.|候選名單；列入候選|3|hr
 Three suppliers are on our [shortlist] for the new gearbox.|有三家供應商列入我們新齒輪箱的候選名單。|credit note;lump sum
 We [shortlisted] two companies after the factory visits.|看過工廠後，我們把兩家公司列入候選。|reconcile;waive
 Your company made it onto our [shortlist] for the new project.|貴公司進入了我們新專案的候選名單。|credit note;lump sum
 The [shortlist] will be ready by the end of the month.|候選名單月底前會出爐。|lump sum;safety stock
 We removed one supplier from the [shortlist] because of its long lead time.|我們因為交期太長，把一家供應商從候選名單中刪除。|credit note;lump sum
 Please [shortlist] the three best quotes and send them to me.|請挑出最好的三份報價列入候選，再寄給我。|waive;terminate
+From sixty résumés, HR made a [shortlist] of five people to interview.|人資從六十份履歷中，挑出五位列入面試名單。|contract;payroll
+I'm happy to tell you that you are on our [shortlist] for the manager position.|很高興通知您，您已進入經理職位的候選名單。|pension;floor plan
+Only the candidates on the [shortlist] will meet the director.|只有候選名單上的應徵者才會見到董事。|payslip;floor plan
 
 @partnership|n.|合作關係；夥伴關係|2
 We have a long-term [partnership] with our main steel supplier.|我們和主要鋼材供應商有長期合作關係。|deadline;subtotal

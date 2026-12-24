@@ -69,21 +69,27 @@ Thank you all for [attending] today on such short notice.|謝謝大家在這麼�
 If you cannot [attend], please send someone from your department.|如果你不能出席，請派你部門的人來。|absent;punctual
 Did your manager [attend] the meeting with the supplier yesterday?|你主管昨天有出席跟供應商的會議嗎？|absent;punctual
 
-@attendance|n.|出席（人數）；出席情況|2
+@attendance|n.|出席（人數）；出席情況|2|hr
 This month, [attendance] at the morning meeting has been low.|這個月晨會的出席人數一直很少。|agenda;minutes
 Please sign the [attendance] sheet before you leave.|離開前請在簽到表上簽名。|bottleneck;consensus
 The training is required, so we will check [attendance] at the door.|這個訓練必須參加，所以我們會在門口點名。|agenda;minutes
 His [attendance] at meetings has improved a lot since last year.|他開會的出席狀況比去年進步很多。|venue;majority
 Because of the typhoon, [attendance] was only about half.|因為颱風，出席人數只有大約一半。|agenda;timeline
 HR keeps a record of [attendance] for every training course.|人資部門保存每堂訓練課程的出席記錄。|whiteboard;majority
+Workers with perfect [attendance] for the whole year get an extra bonus.|全年全勤的員工可以拿到額外獎金。|absence;experience
+His skills are good, but his poor [attendance] is a problem: he misses work every week.|他技術很好，但出勤狀況很差是個問題：每星期都會缺勤。|salary;commute
+The supervisor checks the [attendance] record to see who came in late.|領班會查看出勤紀錄，看誰遲到。|payslip;salary
 
-@absent|adj.|缺席的|1|adj
+@absent|adj.|缺席的|1|adj,hr
 Two members were [absent] from the meeting because of the trade show.|有兩位成員因為參展而沒有出席會議。|punctual;responsible
 Mr. Wang is [absent] today, so we'll discuss his part next week.|王先生今天缺席，他的部分我們下週再談。|unanimous;responsible
 Please tell me in advance if you will be [absent].|如果你會缺席，請事先告訴我。|urgent;unanimous
 Anyone who was [absent] should read the minutes.|缺席的人應該讀一下會議記錄。|punctual;unanimous
 She has never been [absent] from a weekly meeting.|她從來沒缺席過週會。|punctual;reluctant
 The manager was [absent], so the vote was moved to Friday.|經理缺席，所以表決改到星期五。|punctual;unanimous
+If you are [absent] for three days without a reason, you can be dismissed.|如果無故缺勤三天，你可能會被解僱。|punctual;available
+He has been [absent] from work since Monday, and nobody knows why.|他從星期一就沒來上班，沒有人知道原因。|late;punctual
+When an operator is [absent], the team leader has to run the machine.|作業員缺勤時，組長得下去操作機台。|available;punctual
 
 @participate|v.|參與；參加|2|verb
 Everyone is welcome to [participate] in the discussion.|歡迎大家一起參與討論。|attend;invite
@@ -147,13 +153,16 @@ The [venue] for next year's show will be a new hall near the port.|明年展覽�
 All machines must arrive at the [venue] two days before the opening.|所有機器都必須在開幕前兩天運抵展場。|handshake;leaflet
 The show has grown so much that it needs a bigger [venue].|這個展覽規模成長很多，需要更大的場地。|accent;gesture
 
-@punctual|adj.|準時的；守時的|2
+@punctual|adj.|準時的；守時的|2|hr
 Please be [punctual]; the customer has another meeting at eleven.|請準時，客戶十一點還有另一個會議。|absent;unanimous
 German customers usually expect people to be [punctual].|德國客戶通常期望大家守時。|absent;temporary
 He is always [punctual], so it's strange that he is late today.|他一向準時，所以今天遲到很奇怪。|absent;upcoming
 Being [punctual] shows respect for other people's time.|守時是尊重別人的時間。|absent;overdue
 The trains in Japan are famous for being [punctual].|日本的火車以準時聞名。|absent;unanimous
 Our meetings would be shorter if everyone were more [punctual].|如果大家都更準時一點，我們的會議會比較短。|absent;unanimous
+Be [punctual] for the interview; arriving even five minutes late looks bad.|面試要準時，就算只遲到五分鐘，觀感也不好。|absent;nervous
+She is never late; in ten years she has been the most [punctual] person here.|她從不遲到，十年來一直是這裡最準時的人。|absent;careless
+He is so [punctual] that he sits down at his desk at 8:30 sharp every day.|他非常準時，每天八點半整就坐在位子上。|late;careless
 
 @postpone|v.|延期；延後|2
 We have to [postpone] the meeting until next week.|我們得把會議延到下週。|invite;absent
@@ -221,13 +230,16 @@ Please prepare a short project overview for the [kick-off meeting].|請為啟動
 We held a [kick-off meeting] with the supplier before the mold was made.|開模之前，我們跟供應商開了一場啟動會議。|KPI;overview
 Everyone's role was explained clearly in the [kick-off meeting].|在啟動會議上，每個人的角色都說明得很清楚。|KPI;venue
 
-@one-on-one|n./adj.|一對一（面談）|2
+@one-on-one|n./adj.|一對一（面談）|2|hr
 I have a [one-on-one] with my manager every two weeks.|我每兩週跟主管有一次一對一面談。|KPI;handout
 Let's talk about your career plans in our [one-on-one].|我們在一對一面談時聊聊你的職涯規劃吧。|KPI;handout
 She prefers [one-on-one] meetings to large group meetings.|比起大型會議，她比較喜歡一對一的會談。|unanimous;absent
 In a [one-on-one], people are usually more honest.|一對一的時候，人通常比較坦白。|KPI;handout
 The manager had a [one-on-one] with each new engineer.|經理跟每位新進工程師都做了一對一面談。|KPI;venue
 Can we have a quick [one-on-one] after lunch?|午餐後我們可以快速單獨談一下嗎？|workload;consensus
+My boss uses our [one-on-one] to ask how I feel about my work.|老闆會利用一對一面談，問我對工作的感受。|payslip;year-end party
+New staff have a [one-on-one] with their mentor every Friday afternoon.|新進人員每週五下午會和導師一對一面談。|résumé;payday
+Don't criticize him in front of others; do it in a [one-on-one] meeting.|不要在別人面前批評他，要在一對一會談時說。|public;hybrid
 
 @brainstorm|v./n.|腦力激盪|2|rd
 Let's [brainstorm] some ideas for reducing the noise of the pump.|我們來腦力激盪一下，想想降低泵浦噪音的辦法。|adjourn;postpone
@@ -240,13 +252,16 @@ In the first week of the project, we [brainstorm] ideas and do not judge any of 
 The [brainstorm] produced sixty ideas, and three of them became prototypes.|這次腦力激盪產生了六十個點子，其中三個做成了樣機。|lawsuit;injunction
 Invite people from sales to the [brainstorm]; they know what customers complain about.|邀請業務人員參加腦力激盪，他們知道客戶在抱怨什麼。|patent;abstract
 
-@workshop#1|n.|工作坊；研習會|2
+@workshop#1|n.|工作坊；研習會|2|hr
 I attended a two-day [workshop] on GD&T last month.|我上個月參加了兩天的幾何公差工作坊。|attendee;KPI
 The supplier held a [workshop] to teach us about their new sensors.|供應商辦了一場工作坊，教我們他們的新感測器。|KPI;venue
 In the [workshop], each group designed a simple gripper.|在工作坊中，每一組都設計了一個簡單的夾爪。|attendee;KPI
 The [workshop] was very practical, with many hands-on exercises.|這個研習會很實用，有很多實際操作的練習。|KPI;minutes
 We are planning a safety [workshop] for all operators.|我們正在規劃一場給所有操作員的安全研習。|attendee;venue
 Seats for the [workshop] are limited, so please sign up early.|工作坊名額有限，請盡早報名。|KPI;handout
+HR runs a [workshop] on writing a good résumé for students.|人資為學生開辦一場教寫履歷的工作坊。|job title;salary
+In the two-day [workshop], managers practiced how to handle conflicts in small groups.|在為期兩天的工作坊中，主管們分組練習如何處理衝突。|résumé;vacation
+After the communication [workshop], people in our team started to listen to each other.|上完溝通工作坊之後，我們團隊的人開始懂得傾聽彼此。|payslip;conflict
 
 @session|n.|（一段）會議；課程；時段|2
 The training is divided into three [sessions] of two hours each.|訓練分三堂，每堂兩小時。|KPI;handout
@@ -403,13 +418,16 @@ The first chapter of the manual gives an [overview] of the machine.|手冊的第
 Can you send me a one-page [overview] of the new process?|你可以寄給我一頁新製程的概要嗎？|workload;debate
 After a short [overview], we'll look at the details of each part.|簡短概述之後，我們再看每個零件的細節。|deadline;attendance
 
-@background|n.|背景（資訊）；經歷|2
+@background|n.|背景（資訊）；經歷|2|hr
 Let me give you some [background] on this customer before the meeting.|開會前我先跟你說一下這個客戶的背景。|attendee;workload
 She has a [background] in electrical engineering, so she understands the control system.|她有電機工程的背景，所以她懂控制系統。|attendee;objective
 For [background], this problem started after we changed the seal supplier.|先說明一下背景：這個問題是我們換了油封供應商之後開始的。|attendee;venue
 The new manager doesn't know the [background] of the project yet.|新經理還不清楚這個專案的來龍去脈。|attendance;venue
 I need more [background] information before I can make a decision.|我需要更多背景資料才能做決定。|majority;objection
 People with different [backgrounds] bring different ideas to the team.|背景不同的人為團隊帶來不同的想法。|KPI;venue
+The two candidates have the same educational [background]: both studied engineering in Tainan.|兩位應徵者的學歷背景相同，都是在台南念工程。|salary;weakness
+We welcome people from different [backgrounds], not only engineers.|我們歡迎不同背景的人，不限工程師。|résumé;salary
+Tell me a little about your [background] and why you chose this industry.|請簡單談談您的經歷，以及為什麼選擇這個產業。|landlord;payslip
 
 @discuss|v.|討論|1
 We need to [discuss] the delivery schedule with the customer.|我們需要和客戶討論交貨時程。|object;participate
@@ -1011,15 +1029,18 @@ Please update the status of your [action items] before Friday.|請在星期五�
 Good news: we closed five [action items] from last month's meeting this week.|好消息：我們這週結案了上個月會議的五個待辦事項。|projector;whiteboard
 Who owns the [action item] about the new seal supplier?|關於新油封供應商的那個待辦事項是誰負責？|projector;presenter
 
-@assign|v.|分配；指派|2|verb
+@assign|v.|分配；指派|2|verb,hr
 The manager [assigned] the drawing work to two engineers.|經理把繪圖工作分配給兩位工程師。|hesitate;adjourn
 Each action item is [assigned] to one person.|每個待辦事項都指派給一個人。|adjourn;digress
 I've been [assigned] to the new hydraulic press project.|我被指派到新的油壓機專案。|digress;convene
 Everyone is busy, so who should we [assign] this task to?|大家都很忙，這個任務我們應該指派給誰？|convene;reply
 Please [assign] a part number to the new bracket.|請給新支架編一個料號。|apologize;adjourn
 She [assigns] the jobs to the operators every morning.|她每天早上分派工作給操作員。|adjourn;digress
+HR [assigns] a mentor to every new employee on the first day.|人資會在第一天為每位新進員工指派一位導師。|fire;apologize
+She was [assigned] to the Tokyo office for a year.|她被派到東京辦公室一年。|resign;reject
+Each new worker is [assigned] a locker and a uniform.|每位新進員工都會分配到一個置物櫃和一套制服。|borrow;dismiss
 
-@responsible|adj.|負責的；造成…的|1|adj
+@responsible|adj.|負責的；造成…的|1|adj,hr
 Who is [responsible] for ordering the steel for this project?|這個專案的鋼材是誰負責訂的？|absent;unanimous
 I'm [responsible] for the design of the frame.|我負責機架的設計。|visible;unanimous
 The worn seal was [responsible] for the leak.|漏油是磨損的油封造成的。|reluctant;punctual
@@ -1028,14 +1049,20 @@ We need someone [responsible] for this project full time.|我們需要有人全�
 The supplier is [responsible] for any damage during shipping.|運送期間的任何損壞由供應商負責。|absent;punctual
 Who was [responsible] for checking the drawings before they were released?|圖面發行前，是誰負責檢查的？|unanimous;upcoming
 The person [responsible] for the test must sign the form.|負責測試的人必須在表格上簽名。|punctual;unanimous
+In my last job, I was [responsible] for training ten new operators a year.|我在上一份工作中，每年負責訓練十位新進作業員。|eligible;available
+Who is [responsible] for paying our salaries, HR or accounting?|是誰負責發薪水？人資還是會計？|eligible;grateful
+As a manager, you are [responsible] for the mistakes of your team, too.|身為主管，團隊犯的錯你也要負責。|eligible;proud
 
-@responsibility|n.|責任；職責|2
+@responsibility|n.|責任；職責|2|hr
 Quality is not only the QC team's job; it's everyone's [responsibility].|品質不只是品管部的工作，而是每個人的責任。|attendance;projector
 It's my [responsibility] to check the drawings before release.|發行前檢查圖面是我的職責。|consensus;presenter
 The supplier took [responsibility] for the mistake and replaced the parts.|供應商承擔了錯誤的責任，並更換了零件。|attendance;whiteboard
 Her main [responsibilities] include design, testing, and talking with suppliers.|她的主要職責包括設計、測試和跟供應商溝通。|presenter;projector
 We need to make each person's [responsibilities] clear.|我們需要把每個人的職責講清楚。|whiteboard;majority
 The customer is angry, so who will take [responsibility] for the delay?|客戶很生氣，誰要為延遲負責？|consensus;attendance
+With a higher position comes more [responsibility]: you must answer for your team's mistakes.|職位愈高，責任愈大：團隊犯錯，你就得負責。|vacation;permission
+Hiring people is the [responsibility] of the HR department.|招募人員是人資部的職責。|weakness;benefit
+He doesn't want to be a manager, because he is afraid of [responsibility].|他不想當主管，因為他害怕承擔責任。|freedom;vacation
 
 @task|n.|任務；工作|1
 My first [task] today is to finish the assembly drawing.|我今天的第一個任務是完成組立圖。|consensus;projector
@@ -1170,13 +1197,16 @@ The [objective] of this experiment is to find the speed at which the noise start
 Without a clear [objective], a research project can run for years and prove nothing.|沒有明確的目標，研究專案可能進行多年卻什麼也證明不了。|infringement;competitor
 The main [objective] of the new design is to cut the weight by 20 percent.|新設計的主要目標，是把重量減少 20%。|inventor;obstacle
 
-@goal|n.|目標|1
+@goal|n.|目標|1|hr
 Our [goal] is to ship the first machine in June.|我們的目標是六月出第一台機器。|attendee;whiteboard
 We reached our sales [goal] two months early.|我們提早兩個月達到業績目標。|consensus;presenter
 The [goal] of this test is to find the maximum pressure.|這項測試的目標是找出最大壓力。|handout;bottleneck
 Is this [goal] realistic with only three engineers?|只有三位工程師，這個目標實際嗎？|bottleneck;handout
 Everyone on the team should know the [goals] of the project.|團隊每個人都應該知道專案的目標。|attendee;presenter
 Our long-term [goal] is to design our own control system.|我們的長期目標是自行設計控制系統。|attendance;presenter
+At the start of each year, I set three [goals] with my manager.|每年年初，我會和主管一起設定三個目標。|salary;uniform
+Her career [goal] is to become a factory manager before she turns forty.|她的職涯目標是在四十歲前當上廠長。|weakness;salary
+If you don't reach your [goals], your bonus will be smaller.|如果沒有達成目標，你的獎金就會變少。|coworker;salary
 
 @target#1|n.|目標；指標|1
 The [target] is to reduce scrap to 1%.|目標是把報廢率降到 1%。|attendee;handout
@@ -1216,7 +1246,7 @@ Can you get extra [resources] from the other department?|你能從別的部門�
 Most of our [resources] are used on customer orders.|我們大部分的資源都用在客戶訂單上。|opinion;presenter
 We need to plan our [resources] carefully for next year.|我們需要仔細規劃明年的資源。|objection;presenter
 
-@workload|n.|工作量|2|mfg
+@workload|n.|工作量|2|mfg,hr
 My [workload] is very heavy this month because of the trade show.|因為展覽，我這個月工作量很重。|attendee;calendar
 We need to share the [workload] more evenly.|我們需要更平均地分擔工作量。|presenter;projector
 Hiring another engineer will reduce everyone's [workload] a lot.|再雇一位工程師會大幅減輕大家的工作量。|projector;opinion
@@ -1225,8 +1255,11 @@ Can you take this task, or is your [workload] too high?|你可以接這個任務
 The manager checks the [workload] of each team every week.|經理每週檢查各組的工作量。|venue;handout
 Check the [workload] of each machine before you accept the rush order.|接急單之前，先查看每台機器的負荷。|clearance;inertia
 The [workload] is uneven: the lathes are busy, but the mills are idle.|負荷不平均：車床很忙，銑床卻閒著。|backlash;inertia
+Since two people quit, the [workload] of the others has doubled.|自從兩個人離職後，其他人的工作量增加了一倍。|holiday;commute
+If your [workload] is too heavy, tell your manager before you burn out.|如果工作量太重，要在累垮之前告訴主管。|wallet;salary
+Part-time staff have half the [workload] and get half the pay.|兼職人員的工作量是一半，薪水也是一半。|coworker;office
 
-@manpower|n.|人力|2|mfg
+@manpower|n.|人力|2|mfg,hr
 We don't have enough [manpower] to finish this by Friday.|我們沒有足夠的人力在星期五前完成。|objection;presenter
 More [manpower] is needed on the assembly line.|組裝線需要更多人力。|presenter;whiteboard
 Automation helps us save [manpower] on simple, repetitive jobs.|自動化幫我們在簡單、重複的工作上節省人力。|whiteboard;majority
@@ -1235,6 +1268,9 @@ We will add [manpower] from the service team next week.|下週我們會從服務
 How much [manpower] does this installation job need, and for how long?|這份安裝工作需要多少人力、多長時間？|attendance;whiteboard
 We moved [manpower] from the paint shop to assembly.|我們把人力從噴漆廠調到組裝。|torque;clearance
 [Manpower] planning is done every Friday for the next week.|每週五會規劃下週的人力配置。|friction;torque
+The HR department plans next year's [manpower] with each manager in October.|人資部會在十月和各主管規劃隔年的人力。|weather;attitude
+Because of the low birth rate, many factories face a shortage of [manpower].|因為出生率低，許多工廠都面臨人力短缺。|seniority;gossip
+We asked for more [manpower], but the boss told us to work faster instead.|我們要求增加人力，但老闆卻叫我們做快一點。|gossip;humidity
 
 @bottleneck|n.|瓶頸|3|mfg,auto
 The painting process is the [bottleneck] of our production.|塗裝製程是我們生產的瓶頸。|attendance;objection
@@ -1257,15 +1293,18 @@ This project has many technical [challenges], especially the high pressure.|這�
 Meeting the deadline will be a real [challenge].|要趕上期限會是真正的挑戰。|handout;presenter
 New engineers like a [challenge], so give them this project.|新工程師喜歡挑戰，所以把這個專案交給他們。|quorum;time limit
 
-@manager|n.|經理；主管|1
+@manager|n.|經理；主管|1|hr
 I need to ask my [manager] before I can approve this.|我要先問我主管才能核准這個。|agenda;KPI
 The new sales [manager] starts on Monday and will meet the team.|新的業務經理星期一上任，會跟團隊見面。|target;milestone
 Our [manager] wants a status update every Friday.|我們主管每週五都要進度更新。|agenda;KPI
 Please copy your [manager] on the email to the customer.|寄給客戶的信請副本給你主管。|KPI;milestone
 The factory [manager] showed the visitors around the plant.|廠長帶訪客參觀工廠。|venue;target
 She was promoted to [manager] after five years.|她五年後升為經理。|milestone;KPI
+The HR [manager] will explain the salary and benefits to you.|人資經理會向您說明薪資和福利。|applicant;trainee
+People often join a company for the job but leave because of a bad [manager].|大家常常為了工作加入公司，卻因為差勁的主管而離開。|résumé;intern
+My [manager] approves my leave requests on her phone.|我的主管用手機就能核准我的假單。|intern;subordinate
 
-@supervisor|n.|主管；領班；督導|2|mfg
+@supervisor|n.|主管；領班；督導|2|mfg,hr
 Report any accident, even a small one, to your [supervisor] immediately.|任何事故，就算很小，都要立刻向你的主管報告。|agenda;milestone
 The night shift [supervisor] checked every machine before leaving.|夜班領班離開前檢查了每台機器。|workload;handout
 Ask your [supervisor] if you can leave early.|問你的主管你能不能提早離開。|KPI;calendar
@@ -1274,22 +1313,31 @@ My [supervisor] signed my overtime form this morning.|我的主管今天早上�
 Each line has one [supervisor] and ten operators.|每條產線有一位領班和十位操作員。|timeline;KPI
 The [supervisor] checks the production report at the end of each shift.|組長每班結束時都會檢查生產日報。|flange;gasket
 She was promoted to line [supervisor] last year.|她去年升為產線組長。|bracket;flange
+Your [supervisor] will teach you the rules and check your work every day.|你的主管會教你規則，並且每天檢查你的工作。|subordinate;applicant
+If you feel sick during your shift, tell your [supervisor] and go home.|上班時如果覺得不舒服，跟領班說一聲就回家休息。|applicant;competitor
+She was so good with people that they made her a [supervisor] after one year.|她很會帶人，所以才一年公司就升她當領班。|subordinate;job seeker
 
-@team leader|n.|組長；團隊負責人|2
+@team leader|n.|組長；團隊負責人|2|hr
 Each [team leader] reports progress at the Monday meeting.|每位組長在週一會議上報告進度。|agenda;milestone
 Talk to your [team leader] if you need more time.|如果你需要更多時間，跟你的組長說。|deadline;KPI
 He became [team leader] of the design group last year.|他去年成為設計組的組長。|milestone;workload
 The [team leader] assigned the tasks for this week.|組長分配了這週的工作。|projector;bottleneck
 A good [team leader] listens to the team members.|好的組長會傾聽組員的意見。|KPI;whiteboard
 The [team leaders] will meet after lunch to plan the schedule.|組長們午餐後會開會規劃時程。|milestone;workload
+The [team leader] writes the first draft of each member's performance review.|組長會寫每位組員考績的初稿。|new hire;job seeker
+As a new [team leader], he had to learn how to give orders to his friends.|剛當上組長時，他得學會怎麼對朋友下指令。|intern;subordinate
+Ask the [team leader] to change your shift if you have a doctor's appointment.|如果你約了看醫生，就請組長幫你換班。|headhunter;trainee
 
-@department|n.|部門|1
+@department|n.|部門|1|hr
 Nice to meet you. Which [department] do you work in?|很高興認識你，你在哪個部門工作？|calendar;milestone
 The purchasing [department] is on the second floor.|採購部在二樓。|agenda;KPI
 This problem involves three [departments], so we need a joint meeting.|這個問題牽涉到三個部門，所以我們需要開聯合會議。|milestone;handout
 Each [department] has its own budget for training and travel.|每個部門都有自己的訓練和差旅預算。|agenda;KPI
 I'll ask someone from the quality [department] to join the meeting.|我會請品保部的人來參加會議。|agenda;target
 She moved from the sales [department] to R&D.|她從業務部調到研發部。|target;agenda
+He asked for a transfer to a different [department] because he didn't like sales.|他申請調到別的部門，因為他不喜歡做業務。|résumé;salary
+The HR [department] is hiring two people to handle training.|人資部正在招募兩個人來負責教育訓練。|payslip;holiday
+Our [department] is small: one manager, five engineers, and a secretary.|我們部門很小，只有一位經理、五位工程師和一位秘書。|résumé;salary
 
 @stakeholder|n.|利害關係人；相關人員|3
 All [stakeholders] should agree before we change the design.|改設計之前，所有相關人員都應該同意。|handout;milestone
@@ -1307,13 +1355,16 @@ There will be a meeting between [management] and the union.|管理階層會和�
 Top [management] wants to reduce costs by 10%.|高層想要把成本降低 10%。|feasibility;agenda
 After ten years as an engineer, he moved into [management].|當了十年工程師後，他轉到管理職。|majority;handout
 
-@executive|n.|高階主管|2
+@executive|n.|高階主管|2|hr
 The [executives] will visit our factory next month.|高階主管們下個月會來參觀我們工廠。|agenda;KPI
 She is a senior [executive] at a big car company.|她是一家大型汽車公司的資深高階主管。|handout;milestone
 Our chief [executive] gave a speech at the dealer meeting.|我們的執行長在經銷商大會上致詞。|agenda;handout
 The report must be short because [executives] don't have much time.|報告必須簡短，因為高階主管沒什麼時間。|milestone;KPI
 Two [executives] from the customer joined the meeting by video.|客戶那邊有兩位高階主管用視訊參加會議。|KPI;slide
 The sales [executive] promised a discount to win the order.|業務主管承諾給折扣來爭取訂單。|target;handout
+The company pays its top [executives] fifty times more than its workers.|這家公司高階主管的薪酬是一般員工的五十倍。|intern;trainee
+A headhunter found the new chief [executive] at a rival firm.|獵人頭顧問從對手公司挖來了新的執行長。|trainee;applicant
+Only senior [executives] eat in the dining room on the top floor.|只有高階主管會在頂樓的餐廳用餐。|intern;job seeker
 
 @project manager|n.|專案經理|2
 The [project manager] is responsible for the schedule and budget.|專案經理負責時程和預算。|agenda;milestone
@@ -1334,13 +1385,16 @@ Our sales [representative] will meet you at the booth at two o'clock.|我們的�
 A [representative] of the city welcomed the foreign exhibitors with a short speech.|市府的一位代表簡短致詞，歡迎外國參展廠商。|pavilion;slogan
 If no one is at the booth, please call our [representative] at this number.|如果攤位上沒有人，請撥這個號碼找我們的代表。|souvenir;banner
 
-@delegate|v.|委派；授權|3|verb
+@delegate|v.|委派；授權|3|verb,hr
 A good manager knows how to [delegate] work.|好的經理懂得委派工作。|attend;object
 I [delegated] the testing to a junior engineer.|我把測試工作交給一位資淺工程師。|reply;participate
 You can't do everything yourself; you have to [delegate].|你不能什麼事都自己做，你得授權給別人。|adjourn;object
 He finds it hard to [delegate] because he wants everything perfect.|他很難把工作交給別人，因為他要求事事完美。|adjourn;convene
 Can you [delegate] some of your tasks to the new staff?|你可以把一些工作交給新同事嗎？|object;apologize
 The manager [delegated] the decision to the team leaders.|經理把決定權交給各組長。|respond;object
+Her boss told her to [delegate] more, because she was doing everybody's work.|老闆要她多把工作分派出去，因為她一個人在做大家的事。|resign;hesitate
+Before his vacation, he [delegated] his daily tasks to two coworkers.|休假前，他把每天的工作交給兩位同事。|apologize;dismiss
+New managers often fail to [delegate] and end up working until midnight.|新手主管常常不會把工作分派出去，結果自己做到半夜。|commute;retire
 
 @cross-functional|adj.|跨部門的；跨職能的|3|rd
 We formed a [cross-functional] team to solve the quality problem.|我們成立了跨部門小組來解決品質問題。|punctual;off topic
@@ -1458,7 +1512,7 @@ The new layout is a big [improvement] over the old one.|新配置比舊的好很
 We made several small [improvements] to the fixture.|我們對治具做了幾個小改善。|objection;opinion
 Continuous [improvement] is part of our quality system.|持續改善是我們品質系統的一部分。|debate;objection
 
-@performance|n.|性能；表現；績效|2|it
+@performance|n.|性能；表現；績效|2|it,hr
 The [performance] of the new pump is better than the old one.|新泵浦的性能比舊的好。|attendance;majority
 Your [performance] this year has been excellent, and the team noticed.|你今年的表現非常好，團隊都看在眼裡。|deadline;calendar
 We tested the machine's [performance] at high temperature.|我們測試了機器在高溫下的性能。|agenda;venue
@@ -1467,30 +1521,42 @@ Supplier [performance] is reviewed every quarter at the purchasing meeting.|供�
 Poor [performance] in winter is caused by thick oil.|冬天表現不佳是因為油太黏。|attendance;venue
 Adding memory improved the computer's [performance] a lot.|加了記憶體之後，電腦的效能提升很多。|username;agenda
 Turn off the shadows to get better [performance] with large assemblies.|處理大型組立件時，關掉陰影可以提升效能。|username;passcode
+Your bonus depends on your [performance], not on how long you have worked here.|你的獎金取決於績效，不是看你在這裡做了多久。|seniority;commute
+His [performance] has been poor since his father became ill, so be patient with him.|自從父親生病後，他的工作表現一直不好，所以對他多點耐心。|salary;résumé
+The manager praised her [performance] in the first three months and made her permanent.|主管稱讚她頭三個月的表現，並讓她轉為正職。|commute;absence
 
-@achieve|v.|達成；實現|2|verb
+@achieve|v.|達成；實現|2|verb,hr
 We [achieved] our sales target in November, a month early.|我們在十一月達成了業績目標，提早了一個月。|apologize;object
 How can we [achieve] better accuracy with the same machine?|用同一台機器，我們要怎麼達到更好的精度？|attend;participate
 The team [achieved] a lot in a very short time.|團隊在很短時間內完成了很多事。|invite;convene
 It's not possible to [achieve] this tolerance with our old lathe.|用我們的舊車床不可能達到這個公差。|respond;object
 What do you want to [achieve] in this meeting?|你希望這次會議達到什麼目的？|attend;object
 We [achieved] a 15% cost reduction by changing suppliers.|我們靠著更換供應商，達成了 15% 的成本降低。|hesitate;participate
+Write down what you [achieved] this year before your performance review.|績效考核前，先寫下你今年達成了什麼。|resign;borrow
+She [achieved] her dream and became the first woman to run the plant.|她實現了夢想，成為第一位掌管這座工廠的女性。|borrow;hire
+You can't [achieve] a good work-life balance if you never turn off your phone.|如果你從不關機，就不可能達到工作與生活的平衡。|avoid;hire
 
-@KPI|n.|關鍵績效指標|3
+@KPI|n.|關鍵績效指標|3|hr
 On-time delivery is one of our most important [KPIs].|準時交貨是我們最重要的關鍵績效指標之一。|attendee;handout
 Each department has three [KPIs] for this year.|每個部門今年有三個關鍵績效指標。|venue;attendee
 We review the [KPIs] at the monthly meeting.|我們在月會上檢討關鍵績效指標。|attendee;majority
 Our scrap rate [KPI] is 2%, but we are at 3.5% now.|我們報廢率的指標是 2%，但現在是 3.5%。|venue;attendee
 The [KPIs] are shown on the screen in the factory.|關鍵績效指標顯示在工廠的螢幕上。|projector;majority
 It's hard to choose a good [KPI] for an R&D team.|要為研發團隊選出好的績效指標很難。|quorum;majority
+My main [KPI] this year is to hire twenty engineers by December.|我今年主要的績效指標，是十二月前招募二十位工程師。|benefit;job title
+If all your [KPIs] are green, you will get the full bonus.|如果你所有的 KPI 都達標，就能領到全額獎金。|uniform;résumé
+He looks only at the [KPIs] and forgets that his staff are people.|他只看 KPI，忘了部屬也是人。|lunch break;parking lot
 
-@assess|v.|評估|3|verb
+@assess|v.|評估|3|verb,hr
 We need to [assess] the risk before we change the design.|改設計之前，我們需要評估風險。|reply;hesitate
 The engineer came to [assess] the damage to the machine.|工程師來評估機器的損壞情形。|apologize;participate
 How do you [assess] a new supplier's quality before the first order?|第一次下單前，你怎麼評估新供應商的品質？|respond;object
 The new operators are [assessed] after three months.|新操作員三個月後要接受評核。|attend;respond
 It's too early to [assess] the effect of the price increase.|現在評估漲價的影響還太早。|hesitate;participate
 Please [assess] whether we need a bigger motor.|請評估我們是否需要更大的馬達。|attend;participate
+The test [assesses] how well a candidate can solve problems under time limits.|這項測驗評估應徵者在時間限制下解決問題的能力。|motivate;employ
+Two managers will [assess] you during your three-month probation.|三個月的試用期間，會有兩位主管評估你。|resign;retire
+It's difficult to [assess] someone's character in a one-hour interview.|要在一小時的面試中評估一個人的品格，很不容易。|recruit;retire
 
 @summarize|v.|總結；摘要|2|verb
 Can you [summarize] the meeting in a short email?|你可以用一封短 email 摘要這次會議嗎？|reply;hesitate
