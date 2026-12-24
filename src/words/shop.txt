@@ -322,7 +322,7 @@ Her wallet is heavy because it is full of [coins].|她的錢包很重，因為�
 You need a [coin] to unlock the shopping cart, and you get it back later.|你需要一枚硬幣才能解鎖購物車，之後會退還。|coupon;barcode
 The old [coin] has a king's face on one side and a ship on the other.|這枚舊硬幣一面是國王的臉，另一面是一艘船。|collar;shelf
 
-@bill#1|n.|帳單|1|food
+@bill#1|n.|帳單|1|food,med
 The electricity [bill] was very high this month because of the air conditioner.|因為開冷氣，這個月的電費帳單很高。|discount;change
 Your phone [bill] must be paid by the 15th, or you will be charged a late fee.|你的電話費帳單要在 15 日前繳清，否則會收滯納金。|coupon;refund
 The credit card [bill] showed two payments that I didn't make.|信用卡帳單上有兩筆不是我刷的款項。|wallet;gift
@@ -333,6 +333,9 @@ Excuse me, could we have the [bill], please? We're ready to leave.|不好意思�
 Let me pay the [bill] this time; you bought dinner last week.|這次讓我付帳吧，上週晚餐是你請的。|recipe;coin
 There's a mistake on our [bill]: we had two beers, not four.|我們的帳單有錯，我們喝了兩瓶啤酒，不是四瓶。|coin;recipe
 The [bill] for the four of us came to 2,400 with the service charge.|我們四個人的帳單含服務費總共 2,400 元。|appetite;coupon
+The hospital [bill] was so high that she paid it over six months.|醫院帳單的金額太高，她分六個月才付清。|prescription;ward
+The insurance company will pay the [bill] directly to the hospital.|保險公司會直接把帳單的費用付給醫院。|patient;symptom
+Ask for a list of every test and medicine on your medical [bill].|請醫院在醫療帳單上列出每項檢查和藥品。|emergency;degree
 
 @bill#2|n.|紙鈔；鈔票|2
 Can you break a 1,000-dollar [bill]? I need some hundreds.|你能把千元鈔換開嗎？我需要幾張百元鈔。|coupon;receipt
@@ -954,29 +957,38 @@ Loafers are [casual] shoes, but they still look nicer than sandals.|樂福鞋是
 He bought some [casual] shirts for weekends, because all his others were for the office.|他買了幾件週末穿的休閒襯衫，因為其他的都是上班穿的。|formal;expired
 The restaurant is [casual]: nobody cares if you wear shorts.|這家餐廳很隨興，穿短褲也沒人在意。|formal;luxury
 
-@comfortable|adj.|舒服的；舒適的|1
+@comfortable|adj.|舒服的；舒適的|1|med
 These shoes are so [comfortable] that I can walk in them all day.|這雙鞋好舒服，我可以穿著走一整天。|tight;pricey
 The sofa looks beautiful, but it is not [comfortable] to sit on for long.|這張沙發看起來很漂亮，但坐久了不舒服。|expensive;available
 Choose soft, [comfortable] clothes for the long flight.|長途飛行要選柔軟舒適的衣服。|tight;formal
 The bed was [comfortable], so I slept very well and woke up without any pain.|床很舒服，我睡得很好，醒來也沒有哪裡痛。|narrow;broken
 High heels look elegant, but they are not [comfortable] to walk in.|高跟鞋看起來優雅，但走起來不舒服。|expensive;cheap
 Sit down and make yourself [comfortable] while I get your size.|請坐，放輕鬆，我去拿您的尺寸。|popular;famous
+The nurse put a pillow under my leg to make me more [comfortable].|護理師在我的腿下墊了枕頭，讓我舒服一點。|nervous;contagious
+Wear [comfortable] shoes if you stand all day, or your feet will hurt.|如果整天都要站著，就穿舒適的鞋子，不然腳會痛。|tight;painful
+Lie on your side if that's more [comfortable] for your back.|如果側躺會讓你的背比較舒服，就側躺吧。|harmful;painful
 
-@waist|n.|腰；腰圍|2
+@waist|n.|腰；腰圍|2|med
 These pants are too loose around the [waist], so I need a belt.|這條褲子腰圍太鬆，我需要皮帶。|sleeve;heel
 The tailor measured my [waist], and it was 80 centimeters around.|裁縫量了我的腰圍，是 80 公分。|finger;collar
 Her hair is so long that it covers her whole back and reaches her [waist].|她的頭髮很長，蓋住整個背，一直長到腰部。|collar;neck
 The dress is tight at the [waist] and wide at the bottom.|這件洋裝腰部收緊，下襬寬大。|heel;pocket
 My jeans size is 32 because my [waist] is 32 inches.|我牛仔褲穿 32 號，因為我的腰圍是 32 吋。|sleeve;neck
 After the holidays, my [waist] was bigger, and I couldn't close my belt.|放完假後我的腰變粗，皮帶都扣不上了。|sleeve;wallet
+The doctor measured my [waist] and said I had too much fat around my belly.|醫生量了我的腰圍，說我肚子周圍的脂肪太多。|wrist;ankle
+Bend from the [waist] and try to touch your toes.|從腰部往前彎，試著摸到腳趾。|wrist;jaw
+For this test, please take off your clothes above the [waist], including your shirt.|做這項檢查時，請脫掉腰部以上的衣物，包括襯衫。|ankle;forehead
 
-@heel|n.|（鞋）跟；腳跟|2
+@heel|n.|（鞋）跟；腳跟|2|med
 She can't run in shoes with ten-centimeter [heels].|穿著十公分的高跟鞋，她沒辦法跑步。|sleeve;collar
 The [heel] of my shoe broke off, and I had to walk home with one foot bare.|我的鞋跟斷了，只好一隻腳光著走回家。|zipper;sleeve
 New shoes often hurt the back of your foot, just above the [heel].|新鞋常常磨腳的後面，就在腳跟上方。|waist;collar
 I'm tall, so I prefer flat shoes without a [heel].|我很高，所以比較喜歡沒有鞋跟的平底鞋。|zipper;pattern
 Her sock has a hole at the [heel], where the shoe rubs against it.|她的襪子在腳跟處破了個洞，就是鞋子摩擦的地方。|waist;sleeve
 The repair shop put a new rubber [heel] on each of my boots.|修鞋店幫我的每隻靴子換上新的橡膠鞋跟。|sleeve;collar
+My [heel] hurts when I take my first steps in the morning.|我早上下床走頭幾步時，腳跟會痛。|elbow;wrist
+The new shoes gave me a blister on my left [heel].|新鞋把我左腳跟磨出水泡。|wrist;shoulder
+The nurse took a drop of blood from the baby's [heel], not from his arm.|護理師從寶寶的腳跟採了一滴血，而不是從手臂。|elbow;tongue
 
 @size|n.|尺寸；尺碼|1
 What [size] do you wear, medium or large?|你穿什麼尺寸？中號還是大號？|color;style
@@ -1061,13 +1073,16 @@ The hotel gives you small bottles of [shampoo] and body wash.|飯店提供小瓶
 Keep your eyes closed when I wash the [shampoo] out of your hair.|我幫你沖掉頭髮上的洗髮精時，眼睛要閉好。|tissue;toothpaste
 The baby [shampoo] doesn't hurt if it gets into the eyes.|這款嬰兒洗髮精就算跑進眼睛也不會刺痛。|mattress;perfume
 
-@toothpaste|n.|牙膏|1
+@toothpaste|n.|牙膏|1|med
 Put a little [toothpaste] on your brush and clean your teeth for two minutes.|在牙刷上擠一點牙膏，刷牙兩分鐘。|shampoo;perfume
 The [toothpaste] tastes like strawberries, so my son likes brushing his teeth.|這款牙膏是草莓口味，所以我兒子很喜歡刷牙。|soap;shampoo
 He squeezed the last bit of [toothpaste] out of the tube before going to bed.|他睡前把軟管裡最後一點牙膏擠出來刷牙。|tissue;perfume
 The dentist told me to use [toothpaste] with fluoride to protect my teeth.|牙醫叫我用含氟牙膏來保護牙齒。|soap;shampoo
 I forgot my [toothpaste], so I brushed with only water at the hotel.|我忘了帶牙膏，所以在飯店只用清水刷牙。|perfume;soap
 This [toothpaste] promises whiter teeth in two weeks.|這款牙膏號稱兩週就能讓牙齒變白。|shampoo;tissue
+The dentist told me to use a [toothpaste] for sensitive teeth.|牙醫叫我用敏感性牙齒專用的牙膏。|sunscreen;shampoo
+Don't swallow the [toothpaste] after you brush; spit it out.|刷完牙後牙膏不要吞下去，要吐出來。|breakfast;toothbrush
+The hotel gave me a toothbrush and a tiny tube of [toothpaste].|飯店給了我一支牙刷和一小條牙膏。|floss;cotton
 
 @soap|n.|肥皂|1
 Wash your hands with [soap] and warm water before dinner.|晚餐前用肥皂和溫水洗手。|toothpaste;perfume

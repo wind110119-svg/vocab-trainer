@@ -153,7 +153,7 @@ Each [actuator] on the machine has a sensor at both ends of its stroke.|機器�
 An electric [actuator] can stop at any point, but an air cylinder usually stops only at the ends.|電動致動器能停在任何位置，但氣缸通常只能停在兩端。|encoder;fuse
 The signal is fine, but the [actuator] does not move, so check its air supply.|訊號正常，但致動器不動，所以檢查它的供氣。|setpoint;recipe
 
-@stroke|n.|行程|2
+@stroke#1|n.|行程|2
 The cylinder moves 300 mm, so its [stroke] is 300 mm.|油壓缸移動 300 mm，所以行程是 300 mm。|bore;thrust
 A longer [stroke] needs a thicker rod to avoid buckling.|較長的行程需要較粗的活塞桿以避免挫屈。|port;viscosity
 Use a sensor to detect the end of the [stroke].|用感測器偵測行程終點。|manifold;fluid
@@ -250,7 +250,7 @@ We designed a custom [manifold] that holds all eight valves in one block.|我們
 Oil leaks between the valve and the [manifold].|閥與油路板之間漏油。|sight glass;piston
 The oil passages are drilled inside the [manifold], so there are fewer pipes to install.|油道都鑽在油路板裡面，所以要安裝的管子比較少。|O-ring;wiper
 
-@bleed|v.|排氣；放氣|3
+@bleed#1|v.|排氣；放氣|3
 [Bleed] the air from the system before starting.|啟動前要先排除系統內的空氣。|seal;actuate
 If the cylinder moves unevenly, you may need to [bleed] it.|如果油壓缸動作不順，可能需要排氣。|extend;buckle
 Open the [bleed] screw slowly.|慢慢打開排氣螺絲。|stroke;kink
@@ -469,7 +469,7 @@ We change the mold every day, so we use a [quick coupler] on each hose.|我們�
 You cannot push the two halves of the [quick coupler] together while the line is under pressure.|管路有壓力時，快速接頭的兩半是推不進去的。|sight glass;gauge
 Clean both ends of the [quick coupler] before you join them.|接合之前，先清潔快速接頭的兩端。|stroke;fluid
 
-@elbow|n.|彎頭（管件）|2
+@elbow#1|n.|彎頭（管件）|2
 Use a 90-degree [elbow] where the pipe turns the corner.|管子轉彎的地方用 90 度彎頭。|end cap;gauge
 Each [elbow] in the line adds some pressure drop, so keep the pipe straight.|管路上每個彎頭都會增加壓降，所以管子盡量走直線。|sensor;setting
 The hose was twisted near the port, so we added an [elbow] to change its direction.|軟管在油口附近扭到了，所以我們加了一個彎頭改變方向。|gauge;end cap
@@ -790,7 +790,7 @@ We could not repeat the customer's problem on our [test bench].|我們在自己�
 Our new [test bench] can check four cylinders at the same time.|我們的新試驗台可以同時測試四支油壓缸。|seal kit;reservoir
 The valve passed on the [test bench] but failed on the real machine.|這個閥在試驗台上通過測試，裝到實機卻故障。|stroke;viscosity
 
-@bladder|n.|（蓄壓器的）氣囊；皮囊|3
+@bladder#1|n.|（蓄壓器的）氣囊；皮囊|3
 The rubber [bladder] inside the accumulator holds the nitrogen.|蓄壓器裡的橡膠氣囊裝著氮氣。|spool;strainer
 The [bladder] broke, and nitrogen mixed with the oil.|氣囊破了，氮氣混進油裡。|sight glass;heat exchanger
 Fill the [bladder] with nitrogen slowly, or it may tear.|慢慢把氮氣充進氣囊，否則可能會撕裂。|gauge;tie rod
@@ -1064,13 +1064,16 @@ Pulling cannot make a rod [buckle]; only pushing can.|拉力不會讓活塞桿�
 The steel columns [buckled] when the crane dropped its load on the roof.|吊車把重物掉在屋頂上，鋼柱就被壓彎了。|drain;refill
 We checked by calculation that the 2-meter rod will not [buckle].|我們用計算確認這支 2 公尺的活塞桿不會挫屈。|clog;drip
 
-@swell|v.|膨脹；腫脹|3
+@swell|v.|膨脹；腫脹|3|med
 The rubber seal [swelled] in the wrong oil and got stuck in the groove.|橡膠油封在不適合的油裡膨脹，卡在溝槽裡。|shrink;evaporate
 Some oils make rubber [swell], so check the material first.|有些油會讓橡膠膨脹，所以要先確認材質。|freeze;drip
 The O-ring had [swollen] and was now too thick for its groove.|O 型環已經膨脹，變得太粗，裝不進溝槽了。|shrink;drain
 Wood [swells] when it takes in water.|木頭吸水後會膨脹。|shrink;melt
 We put the seal in oil for a week to see how much it would [swell].|我們把油封泡在油裡一週，看它會膨脹多少。|seize;drip
 The hose [swells] a little each time the pressure goes up.|每次壓力上升，軟管都會微微脹大。|shrink;clog
+My feet always [swell] on long flights, so I wear loose shoes.|我搭長途飛機時腳都會腫，所以會穿寬鬆的鞋子。|shrink;sneeze
+If your lips begin to [swell] after you eat nuts, call a doctor.|如果吃了堅果後嘴唇開始腫起來，就要叫醫生。|heal;shrink
+His cheek [swelled] up like a ball after the tooth was pulled.|他拔牙後，臉頰腫得像顆球。|heal;bleed
 
 # 動作與操作
 @retract|v.|縮回；收回|2
@@ -1140,7 +1143,7 @@ The [vent] is only 0.02 mm deep, so air can leave the mold but plastic cannot.|�
 Cut a [vent] at the last place to fill, or the trapped air will burn the part.|在最後充填的位置開一道排氣槽，不然困住的空氣會燒焦零件。|spool;hose
 The mold is not [vented] well, so gas stays inside and the corner does not fill.|模具排氣不良，所以氣體留在裡面，角落填不滿。|refill;retract
 
-@refill|v./n.|補充；重新加滿|1|food
+@refill|v./n.|補充；重新加滿|1|food,med
 [Refill] the tank with new oil after you clean it.|油箱清理完後，重新加滿新油。|drain;clog
 The oil level is low again, although we [refilled] the tank last week.|雖然我們上週才補滿油箱，油位又變低了。|drain;depressurize
 When the lubricator is empty, [refill] it with thin oil.|給油器空了的時候，補充低黏度的油。|drain;vent
@@ -1150,6 +1153,9 @@ We ordered two drums of oil for the next [refill].|我們訂了兩桶油，準�
 Coffee comes with free [refills], so you can drink as much as you want.|咖啡可以免費續杯，想喝多少都行。|leak;receipt
 Could you [refill] my water glass, please? It's empty.|可以幫我的水杯加水嗎？已經空了。|drain;chew
 The waiter [refilled] our teapot three times with hot water for free.|服務生幫我們的茶壺免費加了三次熱水。|drain;swallow
+You can [refill] this prescription two more times at any pharmacy.|這張處方箋還可以在任何一家藥局再領兩次藥。|swallow;examine
+My pills are almost gone, so I need a [refill] before the trip.|我的藥快吃完了，出發前得再領一次。|diagnosis;bandage
+The doctor said, "No more [refills]; come and see me first."|醫生說：「不能再直接續領藥了，要先回來看診。」|symptom;ambulance
 
 @shut off|phr. v.|關閉；切斷（供應）|1|phv
 [Shut off] the air supply before you change the hose.|換軟管之前，先關掉供氣。|fill in;hang up

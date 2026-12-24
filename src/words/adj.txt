@@ -124,21 +124,27 @@ Don't stand on that box; it's [unstable] and you could fall.|不要站在那個�
 An [unstable] power supply can damage the controller.|不穩定的電源會損壞控制器。|stable;steady
 Oil prices have been [unstable] this year, going up and down every week.|今年油價一直不穩，每週漲漲跌跌。|stable;fixed
 
-@normal|adj.|正常的|1
+@normal|adj.|正常的|1|med
 The temperature is [normal]; there is nothing to worry about.|溫度正常，不用擔心。|abnormal;excessive
 It is [normal] to feel nervous before a big presentation.|重要簡報之前會緊張是很正常的。|abnormal;normally
 After the repair, the pressure went back to [normal] levels.|修好之後，壓力恢復到正常值。|abnormal;normally
 Our [normal] working hours are from eight to five.|我們正常的上班時間是八點到五點。|normally;usually
 This much noise is not [normal]; please stop the machine and check it.|這麼大的噪音不正常，請停機檢查。|abnormal;unusual
 Under [normal] conditions, the filter lasts about six months.|在正常情況下，濾芯大約可以用六個月。|abnormal;normally
+Your blood pressure is [normal], so you don't need any medicine.|您的血壓正常，所以不需要吃藥。|severe;abnormal
+It's [normal] to have a sore arm after a vaccine, so don't worry.|打完疫苗手臂痠痛是正常的，不用擔心。|abnormal;fatal
+His temperature is back to [normal], so he can go to school tomorrow.|他的體溫恢復正常了，所以明天可以去上學。|unconscious;severe
 
-@abnormal|adj.|異常的；不正常的|2
+@abnormal|adj.|異常的；不正常的|2|med
 Stop the machine at once if you hear any [abnormal] noise.|如果聽到任何異音，請立刻停機。|normal;quiet
 The sensor sends an alarm when it detects an [abnormal] temperature.|感測器偵測到溫度異常時會發出警報。|normal;typical
 The blood test showed an [abnormal] result, so the doctor ordered more tests.|抽血結果異常，所以醫生安排了更多檢查。|normal;excellent
 Such [abnormal] wear after only one week means something is wrong.|才一個星期就有這樣的異常磨耗，表示有問題。|normal;slight
 Forty degrees in March is [abnormal] for this city.|這個城市三月就四十度，很不正常。|normal;typical
 Please report any [abnormal] vibration of the motor to the maintenance team.|馬達如有任何異常振動，請通報維修組。|normal;proper
+The scan showed something [abnormal] in her liver, so she needs more tests.|掃描發現她的肝臟有異常，所以需要做更多檢查。|normal;comfortable
+An [abnormal] heartbeat can make you dizzy, so the doctor checked his heart twice.|心跳異常可能會讓人頭暈，所以醫生幫他檢查了兩次心臟。|normal;healthy
+Only one number on my health report was [abnormal]; the rest were fine.|我的健檢報告只有一個數值異常，其他都沒問題。|normal;perfect
 
 @broken|adj.|壞掉的；破損的；斷掉的|1
 The elevator is [broken], so we have to take the stairs.|電梯壞了，所以我們只好走樓梯。|empty;ready
@@ -653,13 +659,16 @@ Bring only [essential] items, because the bag must weigh under 7 kg.|只帶必�
 Regular oil changes are [essential] if you want the pump to last.|如果想讓泵浦用得久，定期換油是必要的。|harmful;optional
 Previous experience is not [essential]; we will train you from the beginning.|不一定要有經驗，我們會從頭訓練你。|harmful;impossible
 
-@vital|adj.|極為重要的；攸關生死的|3
+@vital|adj.|極為重要的；攸關生死的|3|med
 The heart is a [vital] organ; we cannot live without it.|心臟是維持生命的器官，沒有它我們活不了。|minor;optional
 It is [vital] that every worker know where the emergency exit is.|每位員工都知道緊急出口在哪裡，這點極為重要。|optional;unlikely
 This small valve plays a [vital] role: if it fails, the whole system stops.|這個小閥件扮演關鍵角色，一旦故障，整個系統就會停擺。|minor;useless
 Exports are [vital] to Taiwan's economy, because its home market is small.|出口對台灣經濟極為重要，因為內需市場很小。|harmful;irrelevant
 The witness gave the police a [vital] piece of information that solved the case.|目擊者提供警方一項關鍵線索，讓案子得以偵破。|useless;minor
 Speed is [vital] in an emergency; every second counts.|緊急狀況下速度攸關生死，每一秒都很重要。|harmful;unnecessary
+Getting to the hospital within three hours is [vital] after a stroke.|中風後，三小時內送到醫院是攸關生死的。|optional;harmless
+The nurse checks the patient's [vital] signs, such as pulse and breathing, every hour.|護理師每小時檢查病人的脈搏、呼吸等生命徵象。|optional;minor
+Sleep is [vital] to your health, so don't cut it short to work more.|睡眠對健康極為重要，不要為了多工作而犧牲睡眠。|harmful;optional
 
 @necessary|adj.|必要的|1
 It is not [necessary] to print the file; I can read it on my screen.|不需要把檔案印出來，我在螢幕上看就好。|impossible;harmful
@@ -677,7 +686,7 @@ Turn off the lights you don't need to avoid [unnecessary] waste.|關掉不需要
 Don't take [unnecessary] risks; always wear your harness on the roof.|不要冒不必要的風險，在屋頂上一定要繫安全帶。|necessary;reasonable
 The second inspection turned out to be [unnecessary], since all parts had passed the first.|第二次檢驗結果是多餘的，因為所有零件第一次就通過了。|critical;necessary
 
-@critical|adj.|關鍵的；危急的；批評的|2
+@critical|adj.|關鍵的；危急的；批評的|2|med
 This dimension is [critical]: even a small error will cause a leak.|這個尺寸很關鍵，一點點誤差就會造成洩漏。|minor;optional
 The next two weeks are [critical]; if we miss the date, we lose the customer.|接下來兩週非常關鍵，如果錯過期限，就會失去這個客戶。|normal;minor
 He was in [critical] condition after the accident, and doctors worked all night to save him.|意外後他情況危急，醫生整晚搶救。|satisfactory;stable
@@ -686,6 +695,9 @@ The report was very [critical] of the company and listed twenty mistakes.|這份
 Temperature control is [critical] in heat treatment, because ten degrees can change the hardness.|熱處理中溫度控制很關鍵，差十度就可能改變硬度。|irrelevant;optional
 At the [critical] moment, the pump failed and the test had to stop.|在關鍵時刻，泵浦故障，測試只好中斷。|critically;minor
 She plays a [critical] role in the project; nobody else understands the software.|她在專案中扮演關鍵角色，沒有其他人懂這套軟體。|minor;critically
+She is no longer in [critical] condition, and her family can visit her now.|她已經脫離險境，家人現在可以去探望她了。|excellent;stable
+The first hour after a heart attack is [critical], so call an ambulance at once.|心臟病發作後的第一個小時非常關鍵，所以要馬上叫救護車。|harmless;optional
+The driver is in [critical] condition, and doctors don't know if he will live.|駕駛情況危急，醫生不知道他能不能活下來。|excellent;normal
 
 @crucial|adj.|至關重要的|3
 Choosing the right material is [crucial]; the wrong one will crack in a week.|選對材料至關重要，選錯的話一週內就會裂開。|optional;minor
@@ -724,7 +736,7 @@ Tokyo, London, and New York are [major] cities in the world of finance.|東京�
 The machine gets a [major] overhaul every five years, which takes a whole month.|這台機器每五年大修一次，要花整整一個月。|minor;majority
 Moving to another country was a [major] decision, and she needed two years to make it.|搬到另一個國家是重大決定，她花了兩年才下定決心。|minor;slight
 
-@severe|adj.|嚴重的；劇烈的|2
+@severe|adj.|嚴重的；劇烈的|2|med
 The [severe] storm knocked down trees and cut the power for three days.|強烈暴風雨吹倒樹木，停電三天。|slight;minor
 He felt a [severe] pain in his chest and was taken to the hospital at once.|他胸口劇烈疼痛，立刻被送往醫院。|mild;strict
 There is [severe] wear on the gear; half of each tooth is gone.|齒輪磨損嚴重，每顆齒都磨掉了一半。|slight;severely
@@ -733,6 +745,9 @@ The rust is so [severe] that you can push a finger through the plate.|鏽蝕非�
 The winters there are [severe], with temperatures of 40 degrees below zero.|那裡的冬天非常嚴酷，氣溫低到零下四十度。|mild;tight
 The company faced a [severe] penalty: a fine of ten million dollars.|這家公司面臨重罰，罰款一千萬美元。|minor;severely
 The machine is built for [severe] conditions, such as deserts and oil fields.|這台機器是為嚴苛的環境打造的，例如沙漠和油田。|mild;ideal
+If you have a [severe] headache that won't stop, go to the emergency room.|如果頭劇烈疼痛又一直不停，就去急診室。|mild;harmless
+Her allergy is so [severe] that one peanut could kill her.|她的過敏非常嚴重，一顆花生就可能要她的命。|mild;minor
+He was in the hospital for a month because of a [severe] infection.|他因為嚴重感染，在醫院住了一個月。|slight;mild
 
 @slight|adj.|輕微的；些微的|2
 There is a [slight] difference in color, but you can hardly see it.|顏色有些微差異，不過幾乎看不出來。|huge;slightly
@@ -1545,21 +1560,27 @@ One end of the beam is [fixed], and the other end can move.|樑的一端是固�
 We have no [fixed] plan; we'll decide when we get there.|我們沒有固定的計畫，到了再決定。|broken;frequent
 A [fixed] pump always gives the same flow, unlike a variable one.|定量泵浦的流量永遠相同，和變量泵浦不同。|variable;adjustable
 
-@positive|adj.|正面的；正極的；陽性的|2
+@positive|adj.|正面的；正極的；陽性的|2|med
 The customer's feedback was [positive]; he loves the new design.|客戶的反饋很正面，他很喜歡新設計。|negative;poor
 Connect the red wire to the [positive] terminal and the black one to the negative.|紅線接正極端子，黑線接負極。|negative;private
 Try to stay [positive]; things will get better soon.|盡量保持正面的心態，事情很快就會好轉。|negative;pessimistic
 His virus test was [positive], so he has to stay home for a week.|他的病毒檢測是陽性，所以必須在家待一星期。|negative;normal
 The training had a [positive] effect: the number of defects dropped by half.|訓練帶來正面效果，不良數減少了一半。|negative;harmful
 Any number greater than zero is [positive].|任何大於零的數都是正數。|negative;equal
+Her pregnancy test was [positive], so she and her husband called their parents with the news.|她的驗孕結果是陽性，她和先生馬上打電話跟爸媽分享這個消息。|negative;contagious
+I tested [positive] for the flu, so I canceled my flight.|我的流感檢測呈陽性，所以取消了班機。|negative;immune
+A [positive] result means that the virus is in your body.|陽性結果代表病毒在你體內。|negative;blurry
 
-@negative|adj.|負面的；負極的；陰性的|2
+@negative|adj.|負面的；負極的；陰性的|2|med
 The reviews were [negative]: most people said the app was slow.|評價很負面，大部分人說這個 app 很慢。|positive;excellent
 Minus five is a [negative] number, because it is below zero.|負五是負數，因為它小於零。|positive;partial
 The test was [negative], so he doesn't have the disease.|檢測結果是陰性，所以他沒有得這種病。|positive;fatal
 Don't be so [negative]; you haven't even tried it yet.|別這麼消極，你連試都還沒試。|positive;optimistic
 Smoking has a [negative] effect on your health.|抽菸對健康有負面影響。|positive;helpful
 Connect the black cable to the [negative] side of the battery.|把黑色電纜接到電池的負極。|positive;neutral
+My flu test came back [negative], so it's just a cold.|我的流感檢測結果是陰性，所以只是一般感冒。|positive;contagious
+You can leave the room after two [negative] tests show the virus is gone.|兩次檢測都呈陰性、確認沒有病毒後，你就可以離開房間。|positive;painful
+The result was [negative], which means they found no cancer cells.|結果是陰性，也就是說沒有發現癌細胞。|positive;fatal
 
 @official|adj.|官方的；正式的|2
 The [official] language of Brazil is Portuguese.|巴西的官方語言是葡萄牙語。|private;officially

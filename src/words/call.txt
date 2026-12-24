@@ -172,13 +172,16 @@ We need two [operators] on the night shift.|夜班需要兩名作業員。|calle
 The control panel should be easy for the [operator] to reach.|控制面板應該讓操作員容易搆到。|caller;participant
 Each [operator] checks the oil level before starting the machine.|每位作業員開機前都會檢查油位。|caller;participant
 
-@receptionist|n.|接待人員；總機人員|2|expo
+@receptionist|n.|接待人員；總機人員|2|expo,med
 The [receptionist] will give you a visitor badge.|接待人員會給您訪客證。|caller;participant
 Please wait in the lobby. The [receptionist] will call you.|請在大廳等候，接待人員會叫您。|caller;voicemail
 I asked the [receptionist] to book a meeting room for us.|我請接待人員幫我們訂會議室。|caller;participant
 Our [receptionist] answers the phone in English and Chinese.|我們的總機人員會用中英文接電話。|caller;participant
 When you arrive, tell the [receptionist] who you are visiting.|到了之後，告訴接待人員您要找誰。|caller;speakerphone
 The [receptionist] at the front desk is very friendly.|櫃檯的接待人員很親切。|caller;participant
+The clinic [receptionist] asked for my insurance card and told me to sit down.|診所的櫃檯人員請我出示健保卡，然後叫我坐下等。|surgeon;patient
+Call the dentist's [receptionist] if you need to change your appointment time.|如果需要改約診時間，請打電話給牙醫診所的櫃檯人員。|patient;paramedic
+The [receptionist] at the hospital front desk gave me a number and a form.|醫院服務台的櫃檯人員給了我一張號碼牌和一張表格。|surgeon;patient
 
 @dial#1|v.|撥（電話號碼）|1
 [Dial] 9 first to get an outside line.|先撥 9 才能打外線。|spell;hang up
@@ -464,13 +467,16 @@ The software can turn speech into [text].|這個軟體可以把語音轉成文�
 Make the [text] bold so people notice it.|把文字加粗，讓大家注意到。|ring;static
 The contract [text] was translated into Chinese.|合約內文已翻成中文。|signal;voicemail
 
-@press#1|v.|按；壓|1
+@press#1|v.|按；壓|1|med
 [Press] 1 for sales or 2 for service.|業務請按 1，服務請按 2。|spell;mute
 [Press] and hold the button for three seconds.|按住按鈕三秒。|spell;reconnect
 I [pressed] the mute button by mistake.|我不小心按到靜音鍵。|ring;spell
 [Press] the two parts together until you hear a click.|把兩個零件壓在一起，直到聽到喀一聲。|ring;text
 Don't [press] too hard on the screen.|不要太用力按螢幕。|ring;spell
 After you [press] the start button, the pump runs.|按下啟動鈕後，泵浦就會運轉。|text;ring
+The doctor [pressed] my belly gently and asked, "Does it hurt here?"|醫生輕輕按了按我的肚子，問：「這裡會痛嗎？」|swallow;inject
+[Press] this cotton ball on your arm until the bleeding stops.|用這顆棉球按住手臂，直到不再流血。|swallow;chew
+If you need help in the night, [press] the red button beside your bed.|夜裡如果需要幫忙，請按床邊的紅色按鈕。|swallow;ignore
 
 @press#2|n.|壓床；沖床；壓機|2|mech,hyd,mfg
 We make hydraulic [presses] for the auto parts industry.|我們生產汽車零件業用的油壓機。|headset;caller
@@ -927,7 +933,7 @@ There is a [freeze] on all new projects.|所有新專案都暫停了。|lag;echo
 The government announced a [freeze] on electricity prices.|政府宣布凍結電價。|lag;echo
 Our budget has been [frozen] because sales are down.|因為業績下滑，我們的預算被凍結了。|lag;spell
 
-@blurry|adj.|模糊的|2|adj,auto
+@blurry|adj.|模糊的|2|adj,auto,med
 Your video is [blurry]. Can you check your camera?|你的畫面很模糊，可以檢查一下鏡頭嗎？|toll-free;remote
 The photo of the nameplate is too [blurry] to read.|銘牌的照片太模糊，看不清楚。|toll-free;remote
 The text looks [blurry] when you zoom in.|放大後文字看起來很模糊。|toll-free;remote
@@ -937,6 +943,9 @@ The scanned drawing is [blurry], so please send the original file.|掃描的圖�
 The part was still moving when the camera took the picture, so the image is [blurry].|相機拍照時零件還在移動，所以影像是模糊的。|sharp;loud
 A [blurry] image makes it hard for the software to find the edge.|影像模糊會讓軟體很難找到邊緣。|sharp;silent
 Vibration from the pump makes the microscope picture [blurry].|泵浦的振動讓顯微鏡畫面變得模糊。|clear;heavy
+Everything looks [blurry] without my glasses, even people's faces.|不戴眼鏡時我看什麼都是模糊的，連人的臉也看不清。|clear;swollen
+The eye doctor put in some drops, and my vision was [blurry] for hours.|眼科醫生幫我點了藥水，之後好幾個小時視線都是模糊的。|sharp;numb
+The letters at the bottom of the eye chart were too [blurry] to read.|視力表最下面的字太模糊，我看不清楚。|sharp;dizzy
 
 @bandwidth#1|n.|頻寬|3|it,pack
 Video calls need a lot of [bandwidth].|視訊通話需要很大的頻寬。|static;extension

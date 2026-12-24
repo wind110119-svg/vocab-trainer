@@ -212,13 +212,16 @@ A SCARA robot does this [pick and place] job in 0.4 seconds.|SCARA 機器人用 
 With a camera, the robot can [pick and place] parts that lie in any direction.|有了相機，不管零件朝哪個方向，機器人都能取放。|break down;melt
 The [pick and place] head has eight nozzles, so it carries eight parts at once.|取放頭有八個吸嘴，所以一次能搬八個零件。|heat treatment;lithography
 
-@tweezers|n.|鑷子|2
+@tweezers|n.|鑷子|2|med
 Use [tweezers] to pick up the small chip, not your fingers.|請用鑷子夾起小晶片，不要用手指。|goggles;beaker
 The metal [tweezers] scratched the chip, so we changed to plastic ones.|金屬鑷子刮傷了晶片，所以我們改用塑膠的。|earplugs;solvent
 Hold the wire gently with the [tweezers] and bend it back into place.|用鑷子輕輕夾住線，把它彎回原位。|goggles;microscope
 She removed the splinter from my hand with [tweezers].|她用鑷子把我手上的木刺夾出來。|wrench;soap
 These [tweezers] have curved tips for reaching into small spaces.|這把鑷子的尖端是彎的，可以伸進小空間。|goggles;ladder
 Vacuum [tweezers] hold the wafer by suction instead of squeezing it.|真空吸筆靠吸力拿起晶圓，而不是用夾的。|furnace;solvent
+Use [tweezers] to pull the thorn out of your finger.|用鑷子把手指上的刺拔出來。|bandage;ointment
+Clean the [tweezers] with alcohol before you take out the splinter.|拔出小木刺前，先用酒精清潔鑷子。|ointment;pill
+The nurse picked bits of glass out of the cut with [tweezers].|護理師用鑷子把傷口裡的碎玻璃一片片夾出來。|cough syrup;stethoscope
 
 # ── 黏晶 ──
 @die attach|n.|黏晶；固晶（把晶片黏到基板或導線架上）|2
@@ -474,7 +477,7 @@ With a [flip chip], connections can cover the whole face of the chip, not only i
 Heat leaves a [flip chip] through its back, which faces up toward the heat sink.|覆晶的熱從朝上、面對散熱片的背面散出。|solder ball;reticle
 The circuit side faces down in a [flip chip], but it faces up in a wire-bonded chip.|覆晶的電路面朝下，打線晶片的電路面則朝上。|test socket;dicing tape
 
-@bump|n.|凸塊（晶片上的小金屬接點）；凸起|2
+@bump#1|n.|凸塊（晶片上的小金屬接點）；凸起|2
 Each tiny [bump] on the chip connects to one pad on the substrate.|晶片上的每個小凸塊，都連接到基板上的一個銲墊。|kerf;crack
 The chip has 5,000 solder [bumps] on its face, and every one must connect.|這顆晶片表面有 5,000 個銲錫凸塊，每一個都必須接上。|scratch;capillary
 One missing [bump] means one open connection, so the chip fails the test.|少一個凸塊就代表有一處沒接通，所以晶片測試會不合格。|burr;invoice

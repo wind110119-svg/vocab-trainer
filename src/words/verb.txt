@@ -121,7 +121,7 @@ The customer asked us to [reduce] the price by 5%.|客戶要求我們降價 5%�
 Speed must be [reduced] when the load is heavy.|負載重的時候必須降低速度。|apologize;fluctuate
 Regular cleaning [reduces] the risk of contamination.|定期清潔可以降低污染的風險。|increase;soar
 
-@prevent|v.|防止；預防|1|safety
+@prevent|v.|防止；預防|1|safety,med
 This valve [prevents] oil from flowing back into the pump.|這顆閥可以防止油回流到泵浦。|avoid;require
 A cover is used to [prevent] dust from entering the gearbox.|用護蓋防止灰塵進入齒輪箱。|avoid;include
 Regular checks can [prevent] most breakdowns.|定期檢查可以預防大部分故障。|cause;plunge
@@ -130,8 +130,11 @@ Nothing could have [prevented] the damage from the flood.|那次淹水造成的�
 Proper training [prevents] many workplace injuries.|適當的訓練可以預防許多職場傷害。|cause;digress
 The sensor [prevents] the door from opening while the machine is running.|感測器防止機器運轉時門被打開。|avoid;allow
 To [prevent] rust, the parts are coated with oil before packing.|為了防止生鏽，零件包裝前會先上油。|cause;include
+Washing your hands helps [prevent] colds and the flu.|洗手有助於預防感冒和流感。|spread;cause
+Wear sunscreen to [prevent] sunburn when you visit the beach.|去海邊時擦防曬乳，可以預防曬傷。|cause;cure
+A vaccine can [prevent] the disease, but it can't cure it.|疫苗可以預防這種疾病，但不能治好它。|spread;catch
 
-@avoid|v.|避免；避開|1|food
+@avoid|v.|避免；避開|1|food,med
 Please [avoid] using the machine during the power test.|電力測試期間請避免使用機器。|object;occur
 We should [avoid] sharp corners on this part to reduce stress.|這個零件要避免尖角，以減少應力。|include;rely
 To [avoid] delays, please confirm the order by Friday.|為了避免延誤，請在星期五前確認訂單。|cause;include
@@ -143,6 +146,9 @@ You should [avoid] standing under a raised load.|你應該避免站在吊起的�
 I [avoid] coffee after three, or I can't sleep at night.|我三點後就不碰咖啡，不然晚上會睡不著。|digest;occur
 To [avoid] the lunch crowd, we went to the restaurant at eleven.|為了避開午餐人潮，我們十一點就去餐廳。|season;occur
 He's allergic to milk, so he has to [avoid] cheese and cream.|他對牛奶過敏，所以得避開起司和鮮奶油。|apologize;marinate
+You should [avoid] hard food for a few days after the tooth is pulled.|拔牙後幾天內要避免吃硬的食物。|chew;prefer
+People with high blood pressure should [avoid] salty snacks.|高血壓的人應該避免吃太鹹的零食。|enjoy;swallow
+[Avoid] rubbing your eyes, because your hands carry germs.|避免揉眼睛，因為手上有病菌。|begin;enjoy
 
 @allow|v.|允許；讓…能夠|1
 The new layout [allows] two operators to work at the same time.|新的配置讓兩位操作員可以同時作業。|prevent;avoid
@@ -195,13 +201,16 @@ Many small factories [depend] on one big customer.|很多小工廠依賴一個�
 The size of the motor [depends] on the required torque.|馬達大小取決於需要的扭力。|contain;comply
 Whether we can ship this week [depends] on the inspection result.|這週能不能出貨，要看檢驗結果。|require;participate
 
-@remove|v.|移除；拆下；去除|1
+@remove|v.|移除；拆下；去除|1|med
 [Remove] the cover before you check the belt.|檢查皮帶前要先拆下護蓋。|imply;establish
 Please [remove] my name from the mailing list.|請把我的名字從郵寄名單中移除。|participate;insist
 All sharp edges must be [removed].|所有銳邊都必須去除。|comply;interfere
 We [removed] two parts from the design to save cost.|為了節省成本，我們從設計中拿掉了兩個零件。|hesitate;apologize
 The old machine will be [removed] next week to make space for the new line.|下週會把舊機器移走，騰出空間給新產線。|fluctuate;soar
 Use a soft cloth to [remove] dust from the screen.|用軟布清除螢幕上的灰塵。|plunge;rebound
+The nurse will [remove] your stitches next Tuesday.|護理師下星期二會幫你拆線。|swallow;infect
+The doctor [removed] a small piece of metal from his eye.|醫生從他的眼睛裡取出一小塊金屬。|swallow;treat
+She had surgery to [remove] a lump from her neck.|她動手術切除脖子上的腫塊。|grow;infect
 
 @replace|v.|更換；取代|1|service
 We need to [replace] the worn bearing as soon as possible.|我們必須盡快更換磨損的軸承。|imply;lag
@@ -299,13 +308,16 @@ I [applied] for twenty jobs and got only three interviews.|我應徵了二十份
 You can [apply] for a transfer after one year in your present job.|現職做滿一年後，你可以申請調職。|approve;assign
 If you want to [apply] for this position, send your résumé to HR by Friday.|如果想應徵這個職位，請在星期五前把履歷寄給人資。|hire;thank
 
-@apply#2|v.|塗抹；施加；套用；適用|1
+@apply#2|v.|塗抹；施加；套用；適用|1|med
 [Apply] a thin layer of grease to the O-ring before assembly.|組裝前在 O 型環上塗一層薄薄的黃油。|remove;hesitate
 The new tolerance standard will [apply] to all drawings from next month.|新的公差標準從下個月起適用於所有圖面。|include;consist
 Too much force was [applied] to the bolt, and it broke.|螺栓施力過大，所以斷了。|remove;fluctuate
 These rules [apply] only to orders over 100 units.|這些規定只適用於超過 100 台的訂單。|include;obtain
 We [applied] the same method to the second machine.|我們在第二台機器上用了同樣的方法。|apologize;soar
 A 10% discount will be [applied] to your next order.|你下一張訂單會打九折。|include;lag
+[Apply] the cream to the itchy skin after your shower.|洗完澡後，把藥膏塗在發癢的皮膚上。|swallow;inject
+Clean the wound first, and then [apply] a thin layer of ointment.|先清潔傷口，再塗上薄薄一層藥膏。|swallow;scratch
+[Apply] ice to the ankle for fifteen minutes to stop the swelling.|在腳踝上冰敷十五分鐘以止腫。|swallow;chew
 
 @operate|v.|操作；運轉；經營|1
 Only trained staff may [operate] this machine.|只有受過訓練的人員可以操作這台機器。|plunge;rebound
@@ -333,7 +345,7 @@ Turn this screw to [adjust] the flow rate.|轉這顆螺絲可以調整流量。|
 The schedule was [adjusted] because of the holiday.|因為放假，時程做了調整。|insist;comply
 You may need to [adjust] the sensor position after installation.|安裝後可能需要調整感測器的位置。|interfere;hesitate
 
-@raise#2|v.|提高；調漲；升起|1|confuse
+@raise#2|v.|提高；調漲；升起|1|confuse,med
 The supplier will [raise] its prices by 8% next month.|供應商下個月會調漲 8%。|rise;apologize
 We had to [raise] the oil pressure to lift the heavier load.|為了舉起更重的負載，我們必須提高油壓。|rise;reduce
 Higher steel costs have [raised] our production cost.|鋼材成本上升，墊高了我們的生產成本。|rise;reduce
@@ -346,6 +358,9 @@ The cylinder [raises] the table by 300 millimeters.|油壓缸把工作台升高 
 The crane slowly [raised] the pump onto the second floor.|吊車慢慢把泵浦吊上二樓。|rise;arise
 The boss agreed to [raise] my pay next month.|老闆同意下個月幫我加薪。|rise;arise
 Never [raise] a heavy load above the heads of other workers.|絕對不要把重物吊到其他工人的頭頂上方。|rise;arise
+[Raise] your arm slowly and tell me when it starts to hurt.|慢慢舉起手臂，開始痛的時候告訴我。|swallow;prescribe
+Too much coffee can [raise] your heart rate and keep you awake.|喝太多咖啡會讓心跳加快，睡不著覺。|cure;relieve
+Lie down and [raise] your legs on a pillow to help the swelling.|躺下來把腿抬高放在枕頭上，有助於消腫。|swallow;sneeze
 
 @remain|v.|仍然是；保持；剩下|1
 The price will [remain] the same until the end of the year.|價格到年底前都維持不變。|maintain;contain
@@ -607,13 +622,16 @@ The company [encourages] its employees to learn new skills by paying for courses
 My boss [encouraged] me to apply for the manager position, because he believed in me.|老闆鼓勵我去應徵經理的職位，因為他對我有信心。|forbid;refuse
 A kind word can [encourage] a new worker who has just made a mistake.|一句溫暖的話，可以鼓勵剛犯錯的新人。|replace;prevent
 
-@examine|v.|檢查；仔細查看；審查|2
+@examine|v.|檢查；仔細查看；審查|2|med
 The engineer [examined] the broken shaft under a microscope.|工程師在顯微鏡下檢查斷掉的軸。|hesitate;apologize
 Please [examine] the parts carefully before you sign the delivery note.|簽收送貨單前請仔細檢查零件。|fluctuate;soar
 We will [examine] the cause and send you a report.|我們會調查原因，再寄報告給您。|plunge;rebound
 All welds are [examined] by an X-ray test.|所有焊道都用 X 光檢查。|lag;digress
 The committee will [examine] each proposal in detail.|委員會會詳細審查每一份提案。|undergo;object
 After [examining] the data, we found the sensor was faulty.|檢查數據後，我們發現感測器故障。|withstand;imply
+The doctor [examined] my throat with a small light.|醫生用小燈檢查我的喉嚨。|swallow;prescribe
+After she [examined] the baby, the doctor said it was only a cold.|醫生檢查完寶寶後，說只是感冒。|infect;prescribe
+The dentist [examined] my teeth and found two cavities.|牙醫檢查我的牙齒，發現兩顆蛀牙。|chew;prescribe
 
 @execute|v.|執行|2|it
 The PLC [executes] the program every 10 milliseconds.|PLC 每 10 毫秒執行一次程式。|depend;rely
@@ -748,13 +766,16 @@ The blades are shaped to [maximize] airflow.|葉片的形狀是為了讓風量�
 To [maximize] battery life, turn off the screen when not in use.|為了讓電池使用時間最長，不用時請關閉螢幕。|minimize;rely
 We arranged the parts to [maximize] the number per sheet.|我們調整排版，讓每張板子能排最多的零件。|minimize;depend
 
-@monitor#1|v.|監控；監測；追蹤|2
+@monitor#1|v.|監控；監測；追蹤|2|med
 The system [monitors] oil temperature and pressure in real time.|系統即時監控油溫和壓力。|participate;insist
 We will [monitor] the machine for two weeks after the repair.|維修後我們會觀察這台機器兩週。|comply;interfere
 Please [monitor] the noise level and report any change.|請注意噪音大小，有任何變化就回報。|hesitate;apologize
 Supplier delivery performance is [monitored] every month.|供應商的交貨績效每個月都會追蹤。|fluctuate;soar
 A sensor [monitors] the position of the cylinder.|感測器監測油壓缸的位置。|plunge;rebound
 We need someone to [monitor] the test overnight.|我們需要有人整晚看著這個測試。|rise;lag
+The nurses [monitor] his heart rate and breathing all night.|護理師整晚監測他的心率和呼吸。|cure;prescribe
+This watch [monitors] your sleep and shows how long you slept.|這支手錶會監測你的睡眠，並顯示你睡了多久。|swallow;disturb
+You should [monitor] your blood pressure at home and write it down every day.|你應該在家監測血壓，並且每天記錄下來。|diagnose;prescribe
 
 @observe|v.|觀察；注意到；遵守|2|rd
 We [observed] a small crack near the weld.|我們觀察到焊道附近有一條小裂痕。|digress;object
@@ -797,7 +818,7 @@ Cooling the samples helps [preserve] their properties.|樣品冷藏有助於保�
 It is important to [preserve] good relations with local suppliers.|跟本地供應商保持良好關係很重要。|participate;insist
 Please [preserve] the damaged part for the insurance company.|請保留損壞的零件給保險公司看。|interfere;comply
 
-@recover|v.|恢復；回收（成本）；救回|2|it
+@recover|v.|恢復；回收（成本）；救回|2|it,med
 The pressure [recovered] quickly after the valve was opened.|閥打開後壓力很快就恢復了。|obtain;contain
 It will take two years to [recover] the cost of the new machine.|新機器的成本要兩年才能回收。|hesitate;apologize
 Demand has not [recovered] since the pandemic.|疫情之後需求一直沒有恢復。|obtain;contain
@@ -806,6 +827,9 @@ The company [recovered] from a difficult year with strong sales.|公司靠亮眼
 Oil from the cleaning process is [recovered] and reused.|清洗製程中的油會回收再利用。|plunge;rebound
 Can you [recover] a file after the recycle bin has been emptied?|資源回收筒清空之後，檔案還救得回來嗎？|log in;type
 The program tries to [recover] unsaved drawings after a crash.|程式當掉之後，會嘗試救回未存檔的圖面。|log in;print
+It took him a month to [recover] from the operation.|他花了一個月才從手術中恢復。|suffer;prescribe
+She is [recovering] at home and will be back at work next week.|她在家休養恢復中，下星期就會回來上班。|collapse;worsen
+Drink water and rest if you want to [recover] quickly from a cold.|感冒想快點好，就要多喝水、多休息。|suffer;sneeze
 
 @resume|v.|恢復；重新開始；繼續|2
 Production will [resume] on Monday after the holiday.|連假過後，週一恢復生產。|obtain;include

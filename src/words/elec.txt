@@ -72,7 +72,7 @@ Oil in this [circuit] flows from the pump through the valve to the cylinder and 
 Add a check valve to the hydraulic [circuit] so that the load cannot fall.|在油壓迴路裡加一個單向閥，負載才不會掉下來。|viscosity;voltage
 The clamp has its own [circuit], so its pressure stays constant when the main cylinder moves.|夾具有自己的迴路，所以主油壓缸動作時，夾具的壓力仍保持不變。|leakage;stroke
 
-@resistance|n.|電阻|2|pack
+@resistance#1|n.|電阻|2|pack
 The [resistance] of this heater should be about 32 ohms.|這個加熱器的電阻應該大約是 32 歐姆。|voltage;current
 A long, thin wire has a higher [resistance] than a short, thick one.|又細又長的電線，電阻比又粗又短的高。|polarity;frequency
 Always measure the [resistance] of a part with the power off.|量零件的電阻時，一定要先斷電。|voltage;current
@@ -1122,7 +1122,7 @@ Use the [digital] caliper for measurements under 150 mm.|150 mm 以下的量測�
 The factory is investing in [digital] tools to track production.|工廠正在投資數位工具來追蹤生產。|three-phase;rechargeable
 This [digital] multimeter has an automatic range function.|這台數位三用電錶有自動換檔功能。|three-phase;rechargeable
 
-@pulse|n.|脈波；脈衝|2
+@pulse#1|n.|脈波；脈衝|2
 The PLC sends one [pulse] to the servo for every 0.01 mm of travel.|PLC 每移動 0.01 mm 就送一個脈波給伺服。|phase;buzzer
 The encoder on this motor gives 2,500 [pulses] per revolution.|這顆馬達上的編碼器每轉送出 2,500 個脈波。|phase;fuse
 A short [pulse] of current opens the latching valve.|一個短暫的電流脈衝就能讓自保持閥打開。|phase;ferrule
@@ -1430,7 +1430,7 @@ A cobot needs no [light curtain], because it stops when it touches a person.|協
 The [light curtain] turns off for two seconds to let the pallet pass, but not a person.|安全光柵會關閉兩秒讓棧板通過，但不會讓人通過。|encoder;torque
 When someone crosses the [light curtain], the robot slows down and then stops.|有人穿越安全光柵時，機器人會先減速再停止。|ball screw;signal tower
 
-@discharge|v./n.|放電|2
+@discharge#1|v./n.|放電|2
 Wait for the capacitors to [discharge] before you touch the board.|等電容放完電後再碰電路板。|energize;trigger
 The battery [discharges] slowly even when it is not used.|電池即使不用也會慢慢放電。|energize;trigger
 A static [discharge] can damage the chips on the board.|一次靜電放電就可能損壞板子上的晶片。|fuse;magnet

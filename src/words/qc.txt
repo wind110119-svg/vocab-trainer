@@ -523,13 +523,16 @@ A chip covered in plastic cannot be opened for [rework], so we check the wires f
 We can [rework] a missing solder ball by adding flux and a new ball.|少一顆錫球可以重工，做法是加上助焊劑和一顆新錫球。|calibrate;audit
 Each extra trip through the oven adds stress, so limit the [rework] to one time.|每多進一次爐子都會增加應力，所以重工限一次。|variation;evidence
 
-@quarantine|v./n.|隔離（待判定）|3
+@quarantine|v./n.|隔離（待判定）|3|med
 [Quarantine] all parts from this lot until we know the cause.|在查出原因之前，這批的零件全部隔離。|rework;scrap
 The suspect parts are kept in the [quarantine] area.|有疑慮的零件放在隔離區。|sampling;yield
 We [quarantined] 200 bearings after the customer complaint.|客訴發生後，我們隔離了 200 顆軸承。|calibrate;dent
 Parts in [quarantine] cannot be used or shipped.|隔離中的零件不能使用，也不能出貨。|sampling;yield
 The lot will stay in [quarantine] until the lab results come back.|在實驗室結果出來之前，這批會一直隔離。|sampling;yield
 Who has the authority to release parts from [quarantine]?|誰有權把零件從隔離狀態放行？|sampling;yield
+The two sick passengers were kept in [quarantine] for a week so the virus wouldn't spread.|兩名生病的乘客被隔離了一個星期，以免病毒擴散。|exercise;surgery
+During the pandemic, travelers had to stay in a [quarantine] hotel for two weeks.|疫情期間，旅客必須在隔離飯店待兩個星期。|surgery;allergy
+Pets from abroad go into [quarantine] to make sure they don't carry a disease.|從國外來的寵物要接受隔離，確認沒有帶病。|nutrition;recovery
 
 @segregate|v.|分開；隔離|3
 [Segregate] the bad parts from the good ones immediately.|立刻把不良品跟良品分開。|calibrate;rework
@@ -774,13 +777,16 @@ We will monitor the line for three months to check for [recurrence].|我們會�
 The [recurrence] of a problem costs more than the first time.|問題再發的成本比第一次還高。|containment;waiver
 The customer wants proof that there is no risk of [recurrence].|客戶要我們證明沒有再發的風險。|containment;repeatability
 
-@recur|v.|再發生|3
+@recur|v.|再發生|3|med
 If the problem [recurs], we will stop the line.|如果問題再發生，我們會停線。|segregate;quarantine
 The leak [recurred] two weeks after the repair.|修好兩週後，又漏油了。|segregate;quarantine
 We must make sure that this defect does not [recur].|我們必須確保這個不良不會再發生。|segregate;sort
 The same crack has [recurred] three times this year.|同樣的裂痕今年已經發生三次了。|segregate;sort
 Problems [recur] when the root cause is not removed.|根本原因沒有排除，問題就會再發生。|segregate;sort
 The noise [recurs] every time the oil gets hot.|每次油溫升高，噪音就又出現。|segregate;sort
+The doctor said the back pain may [recur] if I stop exercising.|醫生說如果我不再運動，背痛可能會復發。|vaccinate;prescribe
+Her cancer has not [recurred] in the five years since the operation.|手術後五年來，她的癌症都沒有復發。|recover;vaccinate
+The rash [recurs] every summer when the weather gets hot.|每年夏天天氣變熱，疹子就會復發。|prescribe;digest
 
 @investigation|n.|調查|2
 The [investigation] showed that the wrong material was used.|調查顯示用錯了材料。|investigate;recur
@@ -991,13 +997,16 @@ Use the same gauge every time to get [consistent] results.|每次都用同一個
 The hardness is [consistent] across the whole surface.|整個表面的硬度都很均勻。|cosmetic;traceable
 His measurements of the same part are not [consistent] with mine.|他量同一個零件的結果跟我的不一致。|traceable;cosmetic
 
-@stable|adj.|穩定的|2|adj
+@stable|adj.|穩定的|2|adj,med
 The process is [stable], so we can reduce inspection.|製程很穩定，所以我們可以減少檢驗。|defective;nonconforming
 The pressure becomes [stable] after about two minutes.|大約兩分鐘後，壓力就會穩定下來。|defective;traceable
 Keep the room temperature [stable] while you measure precision parts.|量測精密零件時，要讓室溫保持穩定。|defective;traceable
 A [stable] process is not always a capable process.|穩定的製程不一定有足夠的製程能力。|defective;traceable
 The quality of this supplier has been [stable] for two years.|這家供應商的品質兩年來都很穩定。|defective;oversize
 Make sure the machine is [stable] before you start the test.|開始測試前，先確認機器已經穩定。|cosmetic;oversize
+The patient is [stable] now, so his family can go home and rest.|病人現在情況穩定，家屬可以回家休息了。|critical;severe
+Her blood sugar has been [stable] for months, thanks to the new diet.|多虧新的飲食方式，她的血糖好幾個月來都很穩定。|contagious;unstable
+Once his heartbeat was [stable], they moved him out of the emergency room.|他的心跳穩定後，他們就把他移出急診室。|abnormal;contagious
 
 @ISO|n.|ISO（國際標準）|1
 Our company has been certified to [ISO] 9001 since 2015.|我們公司從 2015 年起就通過 ISO 9001 認證。|CMM;Cpk

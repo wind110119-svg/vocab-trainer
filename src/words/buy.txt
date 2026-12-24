@@ -179,7 +179,7 @@ The patent is still [valid] for six more years, so we must wait or pay.|這項�
 A test is [valid] only if the sensors were checked before it started.|只有在開始前檢查過感測器，測試才有效。|harmful;proprietary
 The court decided that claim 1 is [valid], so the defendant has to pay.|法院判定請求項 1 有效，所以被告必須賠償。|invalid;fictional
 
-@sample|n.|樣品|1|expo,mat
+@sample#1|n.|樣品|1|expo,mat
 Can you send us a free [sample] before we order?|下單前可以寄免費樣品給我們嗎？|invoice;deposit
 The [sample] passed our test, so we will place an order.|樣品通過我們的測試，所以我們會下單。|catalog;budget
 We need ten [samples] to test before we approve the new supplier.|核准新供應商之前，我們需要十個樣品來測試。|invoice;clause
@@ -274,7 +274,7 @@ This is the [revised] version of the contract; the old one is no longer valid.|�
 Prices changed, so we need to [revise] our quotation.|價格變動，所以我們需要修改報價。|deliver;sample
 The supplier [revised] its price list after the steel price went up.|鋼價上漲後，供應商修改了價目表。|approve;deliver
 
-@receipt#1|n.|收據|2|travel,shop
+@receipt#1|n.|收據|2|travel,shop,med
 Please keep the [receipt] for your records in case you need to return it.|請保留收據備查，以防需要退貨。|deposit;discount
 I lost the [receipt], so I can't get my money back.|我把收據弄丟了，所以沒辦法退錢。|quote;sample
 Did the shop give you a [receipt] for the tools?|店家有給你買工具的收據嗎？|inquiry;deposit
@@ -284,6 +284,9 @@ Without a [receipt], the company will not pay you back.|沒有收據，公司不
 The shirt has a hole, so I'm taking it back with the [receipt] to get my money.|襯衫破了一個洞，所以我要帶著收據拿回去退錢。|discount;tender
 Check your [receipt] before you leave; the cashier scanned the milk twice.|離開前檢查一下收據，收銀員把牛奶掃了兩次。|quote;deposit
 In Taiwan, the number on your [receipt] may win you a prize every two months.|在台灣，你收據上的號碼每兩個月可能會中獎。|budget;catalog
+Keep the [receipt] from the clinic, because the insurance company will ask for it.|診所的收據要留著，因為保險公司會跟你要。|symptom;stethoscope
+The hospital [receipt] shows how much I paid for the X-ray and the medicine.|醫院收據上寫著我付了多少 X 光和藥品的費用。|diagnosis;blood type
+Ask the pharmacy for a [receipt] in English, so you can get your money back at home.|請藥局開一張英文收據，回國後才能申請退費。|blood type;recipe
 
 @receipt#2|n.|收到（正式用語）|3|mail,ship
 We confirm [receipt] of your payment and will ship the goods tomorrow.|我們確認已收到您的款項，明天會出貨。|invoice;sample
@@ -293,13 +296,16 @@ We will inspect the parts upon [receipt] and report any damage.|零件一收到�
 On [receipt] of your order, we will start production.|一收到您的訂單，我們就會開始生產。|deposit;discount
 Goods must be checked within seven days of [receipt].|貨物須在收到後七天內檢查。|budget;discount
 
-@urgent|adj.|緊急的|1|mail,adj
+@urgent|adj.|緊急的|1|mail,adj,med
 This is an [urgent] order. Please ship today.|這是急單，請今天出貨。|competitive;valid
 Please reply as soon as possible. It's [urgent].|請盡快回覆，這很緊急。|valid;competitive
 We have an [urgent] problem with the main pump.|主泵浦有緊急問題。|valid;competitive
 If it's [urgent], call me instead of sending an email.|如果很急，就打電話給我，不要寄 email。|valid;competitive
 There is an extra charge for [urgent] delivery.|急件交貨要額外收費。|valid;competitive
 We have an [urgent] need for 20 seals; the line has stopped.|我們急需 20 個油封，產線已經停了。|valid;competitive
+Her case is not [urgent], so she can wait until the clinic opens tomorrow.|她的情況不緊急，所以可以等到明天診所開門再去。|routine;minor
+He needs [urgent] surgery, because he is losing a lot of blood.|他大量失血，需要緊急動手術。|optional;regular
+The nurse sees the most [urgent] patients first, not the ones who came earliest.|護理師會先處理最緊急的病人，而不是最早到的。|comfortable;healthy
 
 @quotation|n.|報價單；報價|2
 Please send us a formal [quotation] with prices and lead times.|請寄一份正式報價單給我們，列出價格和交期。|deposit;receipt
@@ -1171,7 +1177,7 @@ Under the contract, it is our [obligation] to provide spare parts for ten years.
 Both sides must meet their [obligations] under the agreement.|雙方都必須履行協議中的義務。|rebate;catalog
 Paying on time is a basic [obligation] of the buyer.|準時付款是買方的基本義務。|concession;rebate
 
-@claim#1|n./v.|索賠；求償|3|ship,service
+@claim#1|n./v.|索賠；求償|3|ship,service,med
 We made a [claim] against the supplier for the damaged goods.|我們針對受損的貨物向供應商提出索賠。|surcharge;deadline
 The insurance company paid our [claim] within a month.|保險公司一個月內就賠付了我們的申請。|concession;surcharge
 Quality [claims] must be made within 30 days of delivery.|品質索賠必須在交貨後 30 天內提出。|concession;surcharge
@@ -1181,6 +1187,9 @@ Please send photos of the damaged parts to support your [claim].|請寄損壞零
 To make a warranty [claim], send us the serial number and a photo of the fault.|要申請保固理賠，請把序號和故障照片寄給我們。|toolbox;symptom
 We accepted the warranty [claim] and sent a new motor at our own cost.|我們接受了保固求償，並自費寄出一顆新馬達。|nameplate;interval
 The warranty [claim] was refused because the machine had not been maintained.|保固求償被拒絕，因為機器沒有保養。|lifespan;foundation
+I sent my hospital bill to the insurance company and made a [claim].|我把醫院帳單寄給保險公司，申請理賠。|premium;surgery
+To file a [claim], you need a medical certificate and the original receipt.|申請理賠需要診斷證明書和收據正本。|fever;symptom
+My travel insurance [claim] was approved, and they paid for my broken arm.|我的旅遊險理賠通過了，他們支付了我手臂骨折的費用。|premium;symptom
 
 @dispute|n./v.|爭議；糾紛；對…提出異議|3|rd
 There is a [dispute] about who should pay for the shipping.|關於運費該由誰付有爭議。|concession;rebate

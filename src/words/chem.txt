@@ -256,7 +256,7 @@ The alloy starts to [solidify] at 610°C and is completely solid at 550°C.|這�
 Grains grow inward from the mold wall as the metal [solidifies].|金屬凝固時，晶粒從模壁往內生長。|evaporate;corrode
 Cool the melt fast, so it [solidifies] before the elements can separate.|熔湯要快速冷卻，讓它在元素分離之前就凝固。|dissolve;expand
 
-@cure|v.|（膠、漆）固化；硬化|3|pack
+@cure#1|v.|（膠、漆）固化；硬化|3|pack
 The epoxy needs 24 hours to [cure] at room temperature.|環氧樹脂在室溫下需要 24 小時才會固化。|dilute;dissolve
 Do not move the part until the glue has fully [cured].|膠完全固化之前，不要移動工件。|dissolve;dilute
 The paint [cures] faster in a warm, dry room.|油漆在溫暖乾燥的房間裡固化得比較快。|dilute;dissolve
@@ -742,7 +742,7 @@ UV light weakens the tape, so the chips [peel] off without force.|紫外光會�
 The bond pad [peeled] off together with the wire in the pull test.|拉線測試時，銲墊和線一起剝落了。|evaporate;stir
 [Peel] the protective tape from the wafer after the grinding is done.|研磨完成後，把保護膠帶從晶圓上撕下。|melt;dilute
 
-@blister|n./v.|起泡；氣泡|3
+@blister#1|n./v.|起泡；氣泡|3
 Moisture under the paint can cause [blisters] when the sun heats the surface.|漆底下有濕氣的話，陽光曬熱表面時就會起泡。|oxide;catalyst
 The coating [blistered] after the salt spray test.|鹽霧測試後塗層起泡了。|stir;soak
 Small [blisters] appeared on the painted surface in the sun.|上了漆的表面在陽光下出現了小氣泡。|catalyst;oxide
@@ -836,13 +836,16 @@ A burning [odor] came from the motor, so we stopped the machine.|馬達傳出一
 The strong [odor] of the solvent gave me a headache.|溶劑的濃烈氣味讓我頭痛。|humidity;density
 Report any unusual [odor] in the plant to the safety officer.|廠內有任何異味，都要通報安全管理人員。|humidity;density
 
-@irritation|n.|刺激；（皮膚、眼睛）不適|3|safety
+@irritation|n.|刺激；（皮膚、眼睛）不適|3|safety,med
 This chemical can cause skin [irritation] if you do not wear gloves.|不戴手套的話，這種化學品可能造成皮膚刺激。|oxidation;adhesion
 The dust caused eye [irritation], so he went to wash his eyes.|粉塵讓他眼睛不舒服，所以他去洗眼睛。|oxidation;adhesion
 Wear gloves to avoid skin [irritation] from the cutting fluid.|戴上手套，避免切削液刺激皮膚。|oxidation;adhesion
 The vapor can cause [irritation] of the nose and throat.|這種蒸氣會刺激鼻子和喉嚨。|oxidation;adhesion
 Wash your eyes with water, and if the [irritation] continues, see a doctor.|先用清水沖洗眼睛，如果不適持續，就去看醫生。|oxidation;adhesion
 Section 2 of the SDS warns of possible [irritation] to the eyes and skin.|安全資料表第 2 節提醒，可能對眼睛和皮膚造成刺激。|oxidation;adhesion
+Contact lenses can cause eye [irritation] if you wear them too long.|隱形眼鏡戴太久，可能會造成眼睛不適。|eyesight;relief
+This soap has no perfume, so it causes less skin [irritation].|這款肥皂不含香料，比較不會刺激皮膚。|nutrition;relief
+Cigarette smoke causes [irritation] in his throat and makes him cough.|香菸的煙會刺激他的喉嚨，讓他咳嗽。|relief;cavity
 
 @polymer|n.|聚合物；高分子材料|3|plastic,mat
 Every kind of plastic is a type of [polymer].|每一種塑膠都是聚合物。|ceramic;oxide
@@ -940,7 +943,7 @@ Some rust inhibitors leave a thin [wax] film on the part.|有些防鏽劑會在�
 Remove the [wax] before painting, or the paint will not stick.|上漆前要把蠟去掉，否則油漆會附著不上。|fiber;sulfur
 Candle [wax] dripped onto the table and became hard.|蠟燭的蠟滴到桌上，變硬了。|fiber;sulfur
 
-@fiber|n.|纖維|2|mat
+@fiber|n.|纖維|2|mat,med
 Carbon [fiber] is light but very strong, so it is used in bicycles.|碳纖維很輕但非常堅固，所以被用在自行車上。|wax;sulfur
 Glass [fibers] in the plastic make it stronger.|塑膠裡的玻璃纖維讓它更堅固。|wax;sulfur
 Wear a mask when you cut insulation, because the [fibers] are harmful.|切割保溫棉時要戴口罩，因為那些纖維對人體有害。|wax;sulfur
@@ -950,6 +953,9 @@ This rope is made of synthetic [fiber], not steel.|這條繩子是合成纖維�
 The strength of the composite depends on the direction of each [fiber].|複合材料的強度取決於每根纖維的方向。|bubble;solvent
 Glass [fiber] is stiff and cheap, so it is often used to reinforce polymers.|玻璃纖維剛硬又便宜，所以常用來補強聚合物。|coolant;slag
 When the matrix cracks, the [fibers] still hold the two sides together.|基材裂開時，纖維仍會把兩側拉在一起。|slurry;grease
+Eat more [fiber], such as beans and vegetables, if you have trouble going to the toilet.|如果排便不順，就多吃豆類、蔬菜這類富含纖維的食物。|alcohol;cholesterol
+Brown rice has more [fiber] than white rice, so it helps with constipation.|糙米的纖維比白米多，所以有助於改善便祕。|alcohol;cholesterol
+The doctor said my diet has too much meat and not enough [fiber].|醫生說我的飲食肉太多，纖維不夠。|cholesterol;medicine
 
 @ceramic|n./adj.|陶瓷；陶瓷的|2|mat
 [Ceramic] parts can take very high temperatures without melting.|陶瓷零件能承受非常高的溫度而不熔化。|wax;rubber
@@ -970,13 +976,16 @@ Diamond and graphite are both forms of pure [carbon].|鑽石和石墨都是純�
 Black smoke from the chimney contains a lot of [carbon].|煙囪冒出的黑煙含有大量的碳。|chlorine;wax
 The [carbon] content is shown on the material certificate.|材質證明書上有標示碳含量。|wax;fiber
 
-@oxygen|n.|氧；氧氣|1
+@oxygen|n.|氧；氧氣|1|med
 Fire needs [oxygen] to burn, so a lid can put out a small fire.|火需要氧氣才能燃燒，所以用蓋子就能蓋熄小火。|nitrogen;carbon dioxide
 Rust forms when iron reacts with [oxygen] and water.|鐵和氧氣、水起反應就會生鏽。|nitrogen;chlorine
 The [oxygen] level in the tank must be checked before anyone goes in.|任何人進入槽內之前，都必須檢查氧氣濃度。|sulfur;carbon
 The air we breathe contains about 21 percent [oxygen].|我們呼吸的空氣含有大約 21% 的氧氣。|nitrogen;chlorine
 Welders use [oxygen] and acetylene to cut steel.|焊工用氧氣和乙炔來切割鋼材。|nitrogen;chlorine
 Fish die when there is not enough [oxygen] in the water.|水中的氧氣不夠，魚就會死。|nitrogen;sulfur
+The nurse put a mask on him to give him more [oxygen].|護理師替他戴上面罩，供給他更多氧氣。|blood;protein
+Your blood carries [oxygen] from your lungs to the rest of your body.|血液會把氧氣從肺部送到全身。|pollen;urine
+On high mountains there is less [oxygen], so you may get a headache.|高山上氧氣比較少，所以可能會頭痛。|sunlight;pollen
 
 @nitrogen|n.|氮；氮氣|2|hyd,mat,semi
 The accumulator is charged with [nitrogen], never with oxygen.|蓄壓器充填的是氮氣，絕對不能充氧氣。|chlorine;sulfur
@@ -1163,13 +1172,16 @@ Use a plastic [beaker] for this acid, not a glass one.|這種酸要用塑膠燒�
 Rinse the [beaker] with distilled water after each test.|每次測試後都用蒸餾水沖洗燒杯。|reagent;density
 The [beaker] has lines that show the volume in milliliters.|燒杯上有標示毫升容量的刻度線。|reagent;sediment
 
-@thermometer|n.|溫度計|2
+@thermometer|n.|溫度計|2|med
 Check the oil temperature in the tank with a [thermometer].|用溫度計檢查油箱的油溫。|beaker;reagent
 The [thermometer] shows that the tank is at 60°C.|溫度計顯示槽溫是 60°C。|beaker;reagent
 An infrared [thermometer] can measure temperature without touching the part.|紅外線溫度計不必接觸工件就能量測溫度。|beaker;catalyst
 Put the [thermometer] in the liquid and wait until the reading stops changing.|把溫度計放進液體中，等讀數不再變動。|beaker;sediment
 The [thermometer] in the room shows 35 degrees.|房間裡的溫度計顯示 35 度。|beaker;reagent
 The old glass [thermometer] contains mercury, so handle it with care.|舊的玻璃溫度計裡有水銀，拿的時候要小心。|wax;reagent
+Put the [thermometer] under your tongue and wait until it beeps.|把體溫計放在舌頭下面，等到發出嗶聲。|stethoscope;syringe
+The [thermometer] says 38.7, so you'd better stay in bed.|體溫計顯示 38.7 度，你最好待在床上休息。|stethoscope;prescription
+Do you have a [thermometer]? I think my daughter has a fever.|你有體溫計嗎？我女兒好像發燒了。|stethoscope;crutch
 
 @disposal|n.|處理；棄置|2
 The cost of waste [disposal] keeps going up.|廢棄物處理的費用一直在上漲。|additive;adhesion

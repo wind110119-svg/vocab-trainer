@@ -218,7 +218,7 @@ The general [notes] are listed above the title block.|一般註記列在標題�
 I missed the [note] about the thread depth and made it too shallow.|我漏看了螺紋深度的註記，結果做得太淺。|arrow;arc
 Please make a [note] of the customer's request in the meeting minutes.|請把客戶的要求記在會議記錄裡。|arrow;arc
 
-@label|n./v.|標籤；標示；貼標籤|1|safety,ship,shop
+@label|n./v.|標籤；標示；貼標籤|1|safety,ship,shop,med
 Each view has a [label] such as "SECTION A-A".|每個視圖都有一個標示，例如「SECTION A-A」。|arc;edge
 Put a [label] with the part number on the box.|在箱子上貼一張寫有料號的標籤。|arc;fillet
 The [label] under the detail view shows its scale.|局部放大圖下方的標示寫出了它的比例。|fillet;arc
@@ -232,6 +232,8 @@ Boxes without a clear [label] often go to the wrong place.|標籤不清楚的箱
 The [label] inside the sweater says you must wash it by hand.|毛衣內側的標籤寫著必須手洗。|scale;hole
 Read the [label] on the cream to see if it has anything that is bad for your skin.|看一下面霜上的標籤，確認有沒有對皮膚不好的成分。|radius;thread
 I cut the [label] out of my shirt because it was scratching my neck.|我把襯衫上的標籤剪掉，因為它一直刮我的脖子。|angle;sketch
+Read the [label] on the bottle to see how often to take the medicine.|看一下瓶子上的標籤，就知道多久吃一次藥。|symptom;tablet
+The [label] says to keep the eye drops in the fridge.|標籤上寫這瓶眼藥水要放冰箱。|symptom;syringe
 
 @symbol|n.|符號|1
 The [symbol] for diameter is a circle with a line through it.|直徑的符號是一個圓中間畫一條斜線。|label;arrow
@@ -350,13 +352,16 @@ Adding this length would over-define the part, so show it as a [reference dimens
 The [reference dimension] helps the operator but is not a requirement.|參考尺寸對操作員有幫助，但不是規格要求。|hatching;title block
 (35) is a [reference dimension], so no tolerance applies.|(35) 是參考尺寸，所以不適用公差。|hatching;title block
 
-@limit|n.|極限；上下限；限制|2
+@limit|n.|極限；上下限；限制|2|med
 The upper [limit] of the bore is 30.021 mm.|內孔的上限是 30.021 mm。|offset;fillet
 Any part outside the [limits] must be scrapped.|超出上下限的零件都必須報廢。|fillet;arc
 The lower [limit] of this dimension is 49.95 mm.|這個尺寸的下限是 49.95 mm。|fillet;arc
 Writing the [limits] directly, like 20.00/19.98, avoids calculation mistakes.|直接寫出上下限，例如 20.00/19.98，可以避免算錯。|fillet;arc
 There is a weight [limit] of 500 kg for this crane.|這台吊車有 500 kg 的重量限制。|fillet;arc
 The measured value is close to the [limit], so check the tool wear.|量測值接近極限了，所以要檢查刀具磨耗。|fillet;arc
+The doctor put a [limit] on how much salt I can eat each day.|醫生限制了我每天可以吃多少鹽。|cure;supplement
+There is no [limit] on how many times you can visit this clinic.|這家診所沒有看診次數的限制。|remedy;treatment
+My insurance has a [limit]: it pays no more than $10,000 a year.|我的保險有上限，一年最多給付一萬美元。|premium;cure
 
 @deviation|n.|偏差；（與規定的）差異|2|qc
 The upper [deviation] for this hole is +0.021 mm.|這個孔的上偏差是 +0.021 mm。|fillet;arc
@@ -559,13 +564,16 @@ Increase the [width] of the slot so the bolt can slide.|加大長槽孔的寬度
 The plate is 300 mm in [width] and 10 mm thick.|這塊板寬 300 mm、厚 10 mm。|angle;roughness
 Measure the [width] of the groove before ordering the seal.|訂油封之前，先量溝槽寬度。|quantity;offset
 
-@height|n.|高度|1
+@height|n.|高度|1|med
 The overall [height] of the unit is 1,850 mm.|這台機組的總高是 1,850 mm。|angle;roughness
 Adjust the [height] of the table to the worker's waist.|把工作台的高度調到作業員腰部的位置。|roughness;depth
 The center [height] of the pump must match the motor.|泵浦的中心高必須跟馬達一致。|angle;roughness
 The ceiling [height] limits how tall the press can be.|天花板高度限制了壓床能做多高。|angle;roughness
 The text [height] on the drawing should be at least 3.5 mm.|圖面上的文字高度至少要 3.5 mm。|angle;roughness
 Use shims to adjust the [height] of the motor.|用調整墊片調整馬達的高度。|width;roughness
+The nurse measured my son's [height] and said he had grown four centimeters.|護理師量了我兒子的身高，說他長高了四公分。|weight;temperature
+At the health check, they wrote down my [height] and weight.|健檢時，他們記錄了我的身高和體重。|vacation;hobby
+Take off your shoes so I can measure your [height] against the wall.|請脫鞋靠著牆，我幫您量身高。|pulse;eyesight
 
 @depth|n.|深度|1
 The hole [depth] is 20 mm, not including the drill point.|孔深 20 mm，不含鑽尖。|width;roughness
@@ -717,7 +725,7 @@ Clamp the part on its flat bottom [surface].|用零件平整的底面來夾持�
 Rust appeared on the [surface] after one week in storage.|在倉庫放了一週，表面就生鏽了。|angle;offset
 The bearing [surface] of the shaft must be hardened.|軸的軸承配合面必須淬硬。|angle;offset
 
-@rib|n.|肋；加強肋|2|plastic
+@rib#1|n.|肋；加強肋|2|plastic
 Add a [rib] to make the bracket stiffer.|加一條肋讓支架更硬。|knurl;taper
 The [ribs] on the casting stop it from bending.|鑄件上的肋可以防止它彎曲。|knurl;taper
 A thin [rib] is not hatched in a section view.|剖視圖中薄肋不畫剖面線。|knurl;taper

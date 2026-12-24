@@ -52,29 +52,38 @@ The contract became [void] when the company closed.|公司結束營業後，合�
 If the serial number is removed, the warranty will be [void].|如果序號被移除，保固將會無效。|on-site;responsive
 We had to [void] the warranty because the customer had changed the safety circuit.|因為客戶改了安全迴路，我們不得不取消保固資格。|jam;prolong
 
-@cover#2|v.|（保固、保險）涵蓋；給付|2|buy
+@cover#2|v.|（保固、保險）涵蓋；給付|2|buy,med
 The warranty [covers] parts and labor for the first year.|第一年保固涵蓋零件和工資。|dismantle;rattle
 Does the warranty [cover] damage caused by lightning?|保固有包含雷擊造成的損壞嗎？|diagnose;relocate
 Normal wear on belts and seals is not [covered].|皮帶和油封的正常磨損不在保固範圍內。|escalate;reassure
 Our insurance will [cover] the cost of the water damage.|我們的保險會給付淹水損失的費用。|recalibrate;jam
 The service contract [covers] two visits a year, including travel costs.|維修合約包含一年兩次到場服務，交通費也算在內。|squeak;stall
 Accidents during shipping are [covered] by the carrier, not by us.|運送途中的意外由運輸公司負責賠償，不是我們。|reassemble;fine-tune
+Does your travel insurance [cover] a stay in the hospital abroad?|你的旅遊險有給付國外住院的費用嗎？|cure;prescribe
+My plan doesn't [cover] glasses, so I had to pay for them myself.|我的保險不給付眼鏡，所以只能自己付錢。|wear;treat
+The insurance [covered] eighty percent of the bill for my surgery.|保險給付了我八成的手術費用。|cure;prescribe
 
-@coverage|n.|保固範圍；（保險的）保障範圍|2
+@coverage|n.|保固範圍；（保險的）保障範圍|2|med
 Warranty [coverage] does not include damage from floods or fire.|保固範圍不包括水災或火災造成的損壞。|vibration;diagnosis
 The premium plan gives you full [coverage] for parts, labor, and travel.|高級方案提供完整保障，包含零件、工資和差旅費。|downtime;foundation
 Our service contract offers wider [coverage] than the standard warranty.|我們的維修合約保障範圍比標準保固更廣。|lifespan;misuse
 Check the [coverage] of your insurance before you ship the machine.|寄送機器之前，先確認保險的保障範圍。|symptom;handover
 Electronic parts have 12 months of [coverage], and the frame has five years.|電子零件有 12 個月的保障，機架則有五年。|malfunction;toolbox
 The customer thought the seals were included, so we explained the [coverage] again.|客戶以為油封也包含在內，所以我們又說明了一次保固範圍。|foundation;expiration
+This plan gives you [coverage] for hospital stays, but not for the dentist.|這個方案保障住院費用，但不包括看牙醫。|surgery;recovery
+Before you ski, check that your insurance [coverage] includes accidents on the snow.|滑雪前先確認你的保險保障範圍包含雪地意外。|injury;treatment
+When he lost his job, he also lost his medical [coverage] and had to pay every bill himself.|他失業後也失去了醫療保障，所有帳單都得自己付。|history;record
 
-@exclusion|n.|（保固、保險的）除外項目；不保事項|3
+@exclusion|n.|（保固、保險的）除外項目；不保事項|3|med
 The warranty has a few [exclusions], such as seals, belts, and light bulbs.|保固有幾個除外項目，例如油封、皮帶和燈泡。|malfunction;toolbox
 Read the list of [exclusions] to learn what the warranty does not cover.|請看除外項目清單，了解保固不包含哪些東西。|interval;technician
 Damage from misuse is an [exclusion], so we cannot repair it for free.|使用不當造成的損壞屬於除外項目，所以我們無法免費維修。|interval;overhaul
 Most insurance policies have [exclusions] for war and earthquakes.|大多數保單都把戰爭和地震列為不保事項。|installation;diagnosis
 The [exclusions] are printed in small letters on the back of the warranty card.|除外項目用小字印在保固卡背面。|foundation;loaner
 We removed one [exclusion] from the contract, so filters are now covered too.|我們從合約中拿掉一個除外項目，所以現在濾網也有保固了。|symptom;workaround
+The travel policy has an [exclusion] for injuries caused by drinking.|這份旅遊保單把飲酒造成的受傷列為除外項目。|cure;treatment
+Diving is an [exclusion], so the insurance won't pay if you get hurt under water.|潛水屬於不保事項，所以在水裡受傷保險不會賠。|symptom;emergency
+Look for [exclusions] in the policy to see which illnesses the insurance won't pay for.|看看保單裡的除外項目，了解哪些疾病保險不會給付。|vaccine;refund
 
 @wear and tear|n.|正常使用的損耗；自然磨耗|2|idiom
 Scratches from daily use are normal [wear and tear], not a defect.|日常使用留下的刮痕是正常損耗，不是缺陷。|user error;proof of purchase
@@ -208,29 +217,38 @@ The servo drive shows [fault code] 21, which means the encoder cable is broken.|
 The robot sends its [fault code] to the PLC, so the HMI can show a clear message.|機器人把故障代碼傳給 PLC，讓人機介面能顯示清楚的訊息。|payload;gripper
 Take a photo of the [fault code] before you turn off the vacuum pump.|關掉真空泵浦之前，先把故障代碼拍下來。|backlash;vibration
 
-@symptom|n.|症狀；（故障的）徵兆|2
+@symptom|n.|症狀；（故障的）徵兆|2|med
 Noise and heat are common [symptoms] of a worn bearing.|噪音和發熱是軸承磨損的常見症狀。|warranty;toolbox
 Please describe the [symptoms], such as strange sounds or slow movement.|請描述症狀，例如異音或動作變慢。|toolbox;interval
 Changing the fuse only removes the [symptom]; we need to find the real cause.|換保險絲只能消除症狀，我們要找出真正的原因。|warranty;nameplate
 Two machines showed the same [symptom], but the causes were different.|兩台機器出現同樣的症狀，但原因不同。|foundation;loaner
 The first [symptom] of the pump problem was milky oil in the sight glass.|泵浦出問題的第一個徵兆是視窗裡的油變成乳白色。|overhaul;warranty
 He has all the [symptoms] of a cold: a sore throat, a cough, and a fever.|他感冒的症狀都有：喉嚨痛、咳嗽、發燒。|interval;workaround
+A runny nose and a cough are common [symptoms] of a cold.|流鼻水和咳嗽是感冒常見的症狀。|cure;vaccine
+Tell the doctor when your [symptoms] started and how bad they are.|告訴醫生你的症狀什麼時候開始、有多嚴重。|appointment;vaccine
+Some people have the virus but show no [symptoms] at all.|有些人感染了病毒，卻完全沒有症狀。|treatment;prescription
 
-@diagnose|v.|診斷；找出（故障原因）|2
+@diagnose|v.|診斷；找出（故障原因）|2|med
 The engineer connected his laptop to the PLC to [diagnose] the problem.|工程師把筆電接上 PLC 來診斷問題。|relocate;prolong
 It is hard to [diagnose] a fault over the phone without any photos.|沒有照片，很難在電話裡診斷故障。|retrofit;reassemble
 Our software can [diagnose] most motor faults in a few seconds.|我們的軟體幾秒鐘就能診斷出大多數馬達故障。|complain;relocate
 The technician [diagnosed] the noise as a broken gear tooth.|技術員診斷出這噪音是齒輪斷齒造成的。|reassemble;compensate
 The doctor could not [diagnose] his illness until the blood test came back.|驗血報告出來之前，醫生無法診斷他的病。|escalate;reinstall
 A pressure gauge at each port makes it easier to [diagnose] hydraulic problems.|每個油口都裝壓力錶，油壓問題就比較好診斷。|refurbish;reassure
+She was [diagnosed] with diabetes after a routine blood test.|她做例行驗血後，被診斷出糖尿病。|cure;infect
+Don't try to [diagnose] yourself on the Internet; see a real doctor.|不要自己上網診斷病情，要去看真正的醫生。|infect;vaccinate
+It's hard to [diagnose] this disease early, because it has few symptoms.|這種疾病症狀很少，所以很難早期診斷。|infect;prescribe
 
-@diagnosis|n.|診斷（結果）|2
+@diagnosis|n.|診斷（結果）|2|med
 The first [diagnosis] was wrong; the valve was fine, and the coil was burnt.|第一次的診斷錯了，閥沒問題，是線圈燒掉。|warranty;foundation
 A quick and correct [diagnosis] saves hours of downtime.|快速正確的診斷可以省下好幾個小時的停機時間。|interval;misuse
 We need more data before we can make a [diagnosis].|我們需要更多資料才能做出診斷。|nameplate;malfunction
 After a careful [diagnosis], the engineer decided to replace the main board.|仔細診斷之後，工程師決定更換主機板。|lifespan;toolbox
 The doctor explained the [diagnosis] and told her to rest for a week.|醫生說明診斷結果，並叫她休息一週。|loaner;handover
 Our remote [diagnosis] shows that the motor is drawing too much current.|我們的遠端診斷顯示馬達的電流過大。|compensation;foundation
+The [diagnosis] was a surprise: it wasn't the flu but pneumonia.|診斷結果令人意外：不是流感，而是肺炎。|cure;recovery
+The doctor needs a blood test before she can give you a [diagnosis].|醫生需要先驗血，才能告訴你診斷結果。|symptom;fever
+He asked another doctor to check the [diagnosis] before he agreed to surgery.|他同意動手術之前，請另一位醫生確認診斷結果。|recovery;appetite
 
 @intermittent|adj.|間歇性的；時有時無的|3|adj,elec
 [Intermittent] faults are hard to find because they come and go.|間歇性故障很難找，因為時有時無。|genuine;permanent
@@ -264,13 +282,16 @@ Our website was [down] for two hours, and customers could not place orders.|我�
 The machine will be [down] all day tomorrow for an oil change and cleaning.|明天機器要停機一整天，換油和清潔。|brand-new;recurring
 How long was the machine [down] before the technician fixed it?|技術員修好之前，機器停了多久？|genuine;compatible
 
-@act up|phr. v.|（機器、身體）出毛病；不聽使喚|3|phv
+@act up|phr. v.|（機器、身體）出毛病；不聽使喚|3|phv,med
 The old printer is [acting up] again; it prints every page twice.|舊印表機又在出毛病了，每頁都印兩次。|top up;rule out
 When the weather is wet, the door sensor starts to [act up].|天氣一潮濕，門的感測器就開始不正常。|narrow down;follow up
 My knee [acts up] whenever it rains.|每次下雨，我的膝蓋就會不舒服。|top up;rule out
 If the machine [acts up] at night, call the technician on duty.|如果機器晚上出狀況，請打給值班的技術員。|touch up;follow up
 My phone has been [acting up] since I dropped it in the kitchen.|我的手機自從在廚房摔過之後，就一直怪怪的。|rule out;top up
 The controller only [acts up] when the cabinet gets too hot.|只有電控箱太熱時，控制器才會不正常。|narrow down;top up
+My stomach is [acting up] again after that spicy hot pot.|吃了那頓麻辣鍋之後，我的胃又在鬧脾氣了。|work out;pass out
+His bad back [acts up] whenever he sits on a plane for hours.|他每次坐好幾個小時的飛機，背痛的老毛病就會發作。|calm down;clear up
+Her allergies [act up] every spring, so she keeps tissues in her bag.|她的過敏每年春天都會發作，所以包包裡隨時放著面紙。|clear up;calm down
 
 @break down|phr. v.|（機器、車輛）故障；拋錨|1|phv
 The machine [broke down] during the night shift, so we lost six hours.|機器在夜班時故障，害我們損失六個小時。|top up;rule out
@@ -329,7 +350,7 @@ The technician [traced] the wire from the panel to the broken sensor.|技術員�
 The bank is trying to [trace] the missing payment.|銀行正在追查那筆不見的款項。|dismantle;reassemble
 They [traced] the oil leak to a cracked fitting behind the pump.|他們追查漏油來源，找到泵浦後面一個裂開的接頭。|compensate;prolong
 
-@rule out|phr. v.|排除（可能性）|2|phv,rd
+@rule out|phr. v.|排除（可能性）|2|phv,rd,med
 We tested the motor first to [rule out] an electrical problem.|我們先測試馬達，以排除電氣問題。|top up;wear out
 The oil is clean, so we can [rule out] contamination as the cause.|油很乾淨，所以可以排除污染是原因的可能。|touch up;follow up
 The doctor ordered an X-ray to [rule out] a broken bone.|醫生安排照 X 光，以排除骨折的可能。|break down;top up
@@ -339,6 +360,9 @@ The police have not [ruled out] the possibility that the fire was started on pur
 A second experiment [ruled out] temperature as the cause of the change.|第二次實驗排除了溫度是造成變化的原因。|carry out;look after
 We tested both oils at the same speed to [rule out] any effect of speed.|我們用相同的轉速測試兩種油，以排除轉速的影響。|rely on;set up
 The patent search cannot [rule out] every risk, because new applications stay secret for 18 months.|專利檢索無法排除所有風險，因為新申請案有 18 個月不會公開。|look forward to;turn on
+The blood test [ruled out] diabetes, so something else is making him tired.|驗血排除了糖尿病，所以是別的原因讓他疲倦。|come down with;cut down on
+To [rule out] a heart problem, the nurse did a quick test on my chest.|為了排除心臟問題，護理師在我胸口做了簡單的檢查。|bring about;put up with
+The doctor can't [rule out] cancer until he sees the scan.|醫生要看到掃描結果，才能排除癌症的可能。|work out;look after
 
 @narrow down|phr. v.|縮小範圍|2|phv
 These three tests helped us [narrow down] the possible causes from ten to two.|這三項測試幫我們把可能的原因從十個縮小到兩個。|top up;act up
@@ -605,13 +629,16 @@ For [predictive maintenance], the pump's current and temperature are recorded ev
 [Predictive maintenance] warned us that the robot's reducer would wear out within a month.|預知保養提醒我們，機器人的減速機會在一個月內磨壞。|homing;outgassing
 Thanks to [predictive maintenance], we changed the turbo pump before it failed.|多虧預知保養，我們在渦輪分子泵浦故障前就把它換掉了。|thermal drift;power outage
 
-@routine|adj./n.|例行的；例行工作|2|adj
+@routine|adj./n.|例行的；例行工作|2|adj,med
 Changing the filter is part of our [routine] maintenance every month.|更換濾網是我們每月例行保養的一部分。|faulty;torn
 The leak was found during a [routine] check, before it caused any trouble.|漏油是在例行檢查時發現的，還沒造成麻煩。|rusty;faulty
 Cleaning the machine should be part of the operator's daily [routine].|清潔機器應該是作業員每天的例行工作。|warranty;symptom
 Don't worry; this is just a [routine] visit, and nothing is wrong.|別擔心，這只是例行拜訪，沒有出什麼問題。|void;unresponsive
 A cup of coffee and a short walk are part of my morning [routine].|喝杯咖啡、散個步，是我早上的例行公事。|foundation;malfunction
 [Routine] cleaning takes ten minutes at the end of each shift.|例行清潔在每班結束時花十分鐘。|unresponsive;torn
+My dentist found the cavity during a [routine] cleaning.|牙醫在例行洗牙時發現了蛀牙。|sudden;fatal
+Taking my pills after breakfast is part of my daily [routine].|早餐後吃藥是我每天的例行公事。|allergy;recovery
+The nurse said it was just a [routine] blood test, so there was nothing to fear.|護理師說只是例行驗血，沒什麼好怕的。|fatal;severe
 
 @interval|n.|間隔；（時間、距離的）間距|2|mech
 Change the oil at [intervals] of 2,000 hours.|每隔 2,000 小時換一次油。|toolbox;symptom
@@ -719,13 +746,16 @@ An [oil change] takes about an hour, because the old oil must drain completely.|
 Put a drip pan under the tank before you start the [oil change].|開始換油之前，先在油箱下面放接油盤。|service contract;user error
 Regular [oil changes] are the cheapest way to protect a pump.|定期換油是保護泵浦最便宜的方法。|fault code;user error
 
-@condition#1|n.|狀況；狀態|1
+@condition#1|n.|狀況；狀態|1|med
 The used machine is in good [condition] and runs quietly.|這台二手機器狀況很好，運轉也很安靜。|warranty;interval
 Check the [condition] of the belts for cracks or loose threads.|檢查皮帶的狀況，看有沒有裂痕或脫線。|expiration;diagnosis
 The car is ten years old, but it's still in excellent [condition].|那台車已經十年了，但車況還是非常好。|routine;symptom
 The report describes the [condition] of each part before and after the repair.|報告描述每個零件在維修前後的狀況。|interval;foundation
 We take photos to show the [condition] of the goods when they leave our factory.|我們會拍照，證明貨物離廠時的狀況。|satisfaction;toolbox
 The patient's [condition] is stable, and he can go home tomorrow.|病人的狀況穩定，明天就可以出院。|foundation;nameplate
+His [condition] got worse during the night, so the nurse called the doctor.|他的狀況在夜裡惡化，所以護理師叫了醫生。|bandage;prescription
+The doctor told the family that her [condition] was improving every day.|醫生告訴家屬，她的狀況每天都在好轉。|blood type;ward
+He is in no [condition] to travel; he can hardly stand up.|他現在的身體狀況不適合旅行，連站都快站不起來。|medicine;clinic
 
 @prolong|v.|延長（壽命、時間）|3
 Good lubrication will [prolong] the life of the chain.|良好的潤滑可以延長鏈條的壽命。|dismantle;diagnose
@@ -895,13 +925,16 @@ The company spends about $500 a year on [training] for each employee.|公司每�
 During the first week of [training], you will only watch and take notes.|受訓的第一個星期，你只需要觀看和做筆記。|retirement;warranty
 We offer free English [training] to staff who deal with foreign customers.|我們為需要接觸外國客戶的員工提供免費英文訓練。|warranty;menu
 
-@instructions|n.|操作說明；指示|1
+@instructions|n.|操作說明；指示|1|med
 Follow the [instructions] in the manual step by step to change the filter.|照手冊上的說明一步一步更換濾網。|symptom;utilities
 The [instructions] are only in Japanese, so I can't understand them.|說明只有日文，所以我看不懂。|spare parts;symptom
 The engineer gave clear [instructions] over the phone, and I fixed it myself.|工程師在電話裡給了清楚的指示，我就自己修好了。|spare parts;warranty
 Please read the [instructions] on the label before you use the glue.|使用膠水前，請先看標籤上的說明。|utilities;symptom
 He didn't follow the [instructions], and now the shelf is upside down.|他沒照說明做，現在架子裝顛倒了。|utilities;fault
 The box contains the sensor, two screws, and a sheet of [instructions].|盒子裡有感測器、兩顆螺絲和一張說明書。|utilities;training
+Follow the doctor's [instructions] and take the pills after meals.|請遵照醫生的指示，飯後吃藥。|symptom;diagnosis
+The [instructions] on the box are in Japanese, so I asked the pharmacist to explain them.|盒子上的用藥說明是日文，所以我請藥師解釋給我聽。|tablet;symptom
+The hospital gave her written [instructions] on how to clean the wound at home.|醫院給了她書面說明，告訴她在家如何清潔傷口。|stitch;painkiller
 
 @decommission|v.|（設備）除役；停止使用並拆除|3|mfg
 The old boiler was [decommissioned] and removed after 30 years of service.|舊鍋爐用了 30 年後除役拆除了。|reassure;fine-tune
@@ -976,7 +1009,7 @@ The customer wants an [SLA] that includes a penalty for slow service.|客戶要�
 Our [SLA] gives urgent cases a response time of two hours.|我們的服務水準協議規定緊急案件的回應時間是兩小時。|ETA;HMI
 Both companies signed the [SLA] before the support service began.|支援服務開始之前，雙方公司簽了服務水準協議。|ETA;LED
 
-@on call|phr.|待命的；隨時可以出勤|2|idiom
+@on call|phr.|待命的；隨時可以出勤|2|idiom,med
 An engineer is [on call] every weekend in case a customer has an emergency.|每個週末都有一位工程師待命，以防客戶有緊急狀況。|out of order;up and running
 I can't drink tonight because I'm [on call] and may have to go to the plant.|我今晚不能喝酒，因為我要待命，可能得去工廠。|on leave;out of order
 The doctor is [on call] tonight, so the hospital may phone her at any time.|那位醫生今晚待命，醫院隨時可能打給她。|out of warranty;on leave
@@ -986,6 +1019,9 @@ Who is [on call] this Sunday? The press at the Tainan plant is leaking.|這個�
 Dr. Wang can't leave the city this weekend because she's [on call].|王醫師這週末要待命，所以不能離開市區。|on vacation;out of stock
 As a volunteer firefighter, he is [on call] two nights a week.|他是義消，每週有兩個晚上要待命。|on fire;out of date
 The vet is [on call] all night in case an animal gets sick.|獸醫整晚待命，以防有動物生病。|on sale;out of town
+The surgeon was [on call] last night and was called in for two operations.|外科醫生昨晚待命，被叫進醫院動了兩次手術。|under the weather;out of breath
+There is always one doctor [on call] at the hotel for sick guests.|飯店隨時都有一位醫生待命，照顧生病的房客。|out of breath;out of stock
+My sister is a nurse, so she can't drink when she is [on call].|我姊姊是護理師，所以待命時不能喝酒。|on vacation;out of work
 
 @around the clock|phr.|全天候；日夜不停地|3|idiom
 Our hotline is open [around the clock], even on holidays.|我們的專線全天候服務，假日也不例外。|beyond repair;off topic
