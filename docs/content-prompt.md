@@ -90,4 +90,13 @@
 | home | 居家生活 | 家裡的物品、家事、維修、租屋、鄰居（faucet, laundry, landlord, lease, sink, drawer, chore, appliance…）。例句用生活情境。 |
 | mood | 個性與情緒 | 描述心情、個性、人際互動的字（anxious, relieved, embarrassed, stubborn, generous, awkward, get along with…）。例句用生活與同事相處的情境。近義字很多，特別注意答案要唯一。 |
 | math | 數學與物理 | 數字、比例、幾何、統計與基礎物理（ratio, fraction, decimal, perpendicular, diameter, average, velocity, friction, density, force…）。例句用看規格、設計計算、量測數據、跟客戶討論數字的情境。 |
+| weather | 天氣與自然災害 | 天氣、氣溫、季節、颱風地震等災害與防災（humid, chilly, drizzle, thunderstorm, earthquake, aftershock, flood, landslide, shelter…）。例句用日常聊天、出差、新聞的情境。 |
+| world | 國際時事與社會 | 政府、選舉、外交、軍事、法律與社會新聞（government, election, treaty, sanction, ceasefire, refugee, protest, legislation…）。例句用新聞報導的語氣，保持中立，不要寫真實人物、政黨或有立場的說法。財經用字在 news。 |
+| car | 汽車與交通 | 汽車構造、開車、機車、路況、停車、租車、修車（engine, tire, brake, windshield, lane, intersection, parking lot, traffic jam…）。搭飛機、住飯店的字在 travel。 |
+| sport | 運動與休閒 | 運動、健身、比賽、戶外活動、興趣（workout, hiking, stretch, tournament, score, teammate, camping, hobby…）。例句用生活和跟客戶、同事閒聊的情境。 |
+| family | 家庭與親友 | 家人親戚、育兒、人生大事、節日聚會（relative, cousin, sibling, toddler, kindergarten, wedding, anniversary, reunion…）。例句用自我介紹和聊天的情境。家事和家具在 home。 |
+| campus | 校園 | 學校、上課、考試、學位、線上課程（campus, semester, tuition, lecture, assignment, enroll, scholarship, thesis…）。 |
+| site | 廠房與營建 | 廠房、建築、施工、水電、裝機場地（concrete, foundation, ceiling, plumbing, crane, scaffold, renovation, load-bearing, contractor…）。例句以廠房、設備進場與安裝為主，也收日常房屋裝修。 |
+| optic | 光學與雷射 | 光學元件、光的性質、雷射加工、影像量測（lens, wavelength, reflection, refraction, aperture, intensity, polarization, beam splitter, depth of field…）。常用字可能不到 150，以實際數量為準。 |
+| film | 影視娛樂 | 電影、影集、音樂、表演、串流（episode, plot, character, director, subtitle, sequel, documentary, concert, genre…）。不要寫真實的作品、人物、台詞或歌詞。 |
 | confuse | 易混淆字 | 拼字或意思容易混淆的字組（affect/effect, ensure/insure, loose/lose, advice/advise, principal/principle, lie/lay…）。干擾項優先用同一組的混淆字，這是這個主題的重點。常用的可能不到 150，以實際數量為準。 |
