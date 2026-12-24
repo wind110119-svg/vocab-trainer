@@ -343,7 +343,7 @@ Wear sunglasses; the sun is very [bright] today.|戴上太陽眼鏡，今天陽�
 We need [brighter] lamps in the inspection area to find small scratches.|檢驗區需要更亮的燈，才找得到細小的刮痕。|quiet;heavy
 The warning label is [bright] yellow, so nobody can miss it.|警告標籤是亮黃色的，沒有人會沒看到。|invisible;blurry
 
-@reliable|adj.|可靠的|2
+@reliable|adj.|可靠的|2|mood
 We need a [reliable] supplier who always delivers on time.|我們需要一個總是準時交貨的可靠供應商。|careless;late
 My old car is still [reliable]; it has never broken down.|我的舊車還是很可靠，從來沒拋錨過。|unstable;broken
 This data is not [reliable], because the sensor was not calibrated.|這些數據不可靠，因為感測器沒有校正過。|reliability;responsible
@@ -352,6 +352,9 @@ Ask Kevin; he is very [reliable] and always keeps his promises.|去找 Kevin，�
 The bus here is not [reliable]: sometimes it comes, and sometimes it doesn't.|這裡的公車不可靠，有時候來，有時候不來。|occasional;possible
 We chose this pump because it is more [reliable] than the old one, which failed every month.|我們選這款泵浦，因為它比每個月都故障的舊款可靠。|fragile;reliability
 The news came from a [reliable] source, so I believe it.|這消息來自可靠的來源，所以我相信。|vague;reliability
+Ask Amy to feed your cat; she's [reliable] and never forgets.|請 Amy 幫你餵貓吧，她很可靠，從不忘記。|forgetful;lazy
+My brother isn't [reliable]; he said he'd pick me up, and he fell asleep.|我弟不可靠，他說要來接我，結果睡著了。|forgetful;lazy
+You need a [reliable] friend to call at three in the morning, not a fun one.|凌晨三點能打電話的，要是可靠的朋友，而不是好玩的朋友。|selfish;moody
 
 @accurate|adj.|準確的|2|env
 The scale is not [accurate]; it shows 10.2 kg for a 10 kg weight.|這台秤不準，10 公斤的砝碼顯示 10.2 公斤。|accuracy;heavy
@@ -385,7 +388,7 @@ Please pay the [exact] amount, because the driver has no change.|請付剛好的
 Two people gave me the [exact] same answer.|有兩個人給了我完全一樣的答案。|similar;exactly
 We need the [exact] model number to find the right spare part.|我們需要確切的型號，才能找到正確的備品。|rough;exactly
 Those were his [exact] words; I wrote them down.|這就是他的原話，我有寫下來。|exactly;rough
-@flexible|adj.|有彈性的；可彎曲的；靈活的|2|plastic,hr
+@flexible|adj.|有彈性的；可彎曲的；靈活的|2|plastic,hr,mood
 My working hours are [flexible]; I can start any time between eight and ten.|我的上班時間有彈性，八點到十點之間都可以開始。|rigid;fixed
 Use a [flexible] hose here, because the arm moves up and down.|這裡要用軟管，因為手臂會上下移動。|rigid;solid
 We can be [flexible] on the delivery date: any day in May is fine.|交貨日期我們可以彈性安排，五月哪一天都行。|strict;fixed
@@ -398,14 +401,20 @@ Add plasticizer to make the tube more [flexible], so it can go around corners.|�
 Because my boss is [flexible], I can leave early and finish the work at home.|我老闆很有彈性，所以我可以提早下班，在家把工作做完。|strict;impatient
 A small team must be [flexible], since everyone has to do different jobs at times.|小團隊必須有彈性，因為每個人有時都得做不同的工作。|overstaffed;lazy
 Our lunch time is [flexible]; you can take it any time between eleven and two.|我們的午餐時間很彈性，十一點到兩點之間隨時都可以吃。|fixed;occupied
+My mother is [flexible]; if the plan changes, she just smiles and says, "OK."|我媽很有彈性，計畫有變，她就笑笑說：「好啊。」|stubborn;strict
+Stubborn people find it hard to be [flexible] when things don't go their way.|固執的人在事情不如意時很難變通。|selfish;proud
+A good marriage needs two [flexible] people who can both give a little.|好的婚姻需要兩個懂得變通的人，彼此各讓一步。|stubborn;selfish
 
-@practical|adj.|實用的；實際的|2
+@practical|adj.|實用的；實際的|2|mood
 The idea sounds good, but it is not [practical]; it would cost too much.|這個想法聽起來不錯，但不實際，成本太高了。|expensive;practically
 She has ten years of [practical] experience on the shop floor.|她有十年的現場實務經驗。|sudden;practically
 A backpack is more [practical] than a handbag for a long trip.|長途旅行時，背包比手提包實用。|fragile;polite
 The course includes [practical] exercises, so bring your safety shoes.|課程包含實作練習，所以請帶安全鞋。|practically;useless
 He gave us some [practical] tips that we could use the same day.|他給了我們一些當天就能用的實用技巧。|useless;practically
 Be [practical]: we have only two people, so we can't finish ten machines a month.|實際一點，我們只有兩個人，一個月不可能完成十台機器。|optimistic;wet
+My sister is a dreamer, but I'm more [practical] and think about how to pay the bills.|我妹愛做夢，我比較務實，會想帳單該怎麼付。|romantic;childish
+He isn't romantic; he's [practical], so he gave me a vacuum cleaner for our anniversary.|他不浪漫，但很實際，所以結婚紀念日送了我一台吸塵器。|emotional;childish
+When you're upset, talk to a [practical] friend who can help you make a plan.|心煩的時候，找個務實、能幫你想辦法的朋友聊聊。|moody;helpless
 
 @feasible|adj.|可行的|3|rd
 The engineers studied the design and said it was [feasible] with our current machines.|工程師研究了設計，表示用我們現有的機器可行。|feasibility;willing
@@ -593,13 +602,16 @@ This knife is [useless]; it can't even cut paper.|這把刀沒用了，連紙都
 The data was [useless] because the sensor was broken during the test.|這些數據沒有用，因為感測器在測試時壞了。|accurate;useful
 All this expensive equipment is [useless] if nobody knows how to operate it.|如果沒人會操作，這些昂貴的設備都沒有用。|useful;valuable
 
-@helpful|adj.|有幫助的；樂於助人的|1
+@helpful|adj.|有幫助的；樂於助人的|1|mood
 The manual was very [helpful]; I fixed the machine in ten minutes.|說明書很有幫助，我十分鐘就修好機器了。|useless;confusing
 The staff were friendly and [helpful], and they carried our bags for us.|服務人員友善又熱心，還幫我們提行李。|careless;useless
 It would be [helpful] if you could send us some photos of the damage.|如果你能寄幾張損壞的照片給我們，會很有幫助。|harmful;willing
 Your comments were [helpful], and I have changed the drawing.|你的意見很有幫助，我已經修改圖面了。|useless;reluctant
 She is always [helpful] to new employees and answers all their questions.|她總是很樂意幫助新員工，回答他們所有問題。|reluctant;useless
 A [helpful] neighbor called the fire department when he saw the smoke.|一位熱心的鄰居看到煙，就打電話叫了消防隊。|harmful;useless
+It was [helpful] to talk to someone who had been through the same pain, and I felt much better.|能跟經歷過同樣痛苦的人聊聊很有幫助，我覺得好多了。|useless;cruel
+My son is in a [helpful] mood today; he has washed the dishes and walked the dog.|我兒子今天很樂意幫忙，碗洗了、狗也遛了。|lazy;selfish
+Shouting at a frightened child isn't [helpful]; a hug works better.|對受驚嚇的孩子大吼沒有幫助，抱一下比較有用。|harmful;cruel
 
 @worthwhile|adj.|值得的|3
 The training was [worthwhile]: our mistakes dropped by half.|這次訓練很值得，我們的錯誤減少了一半。|useless;worth
@@ -1237,13 +1249,16 @@ We'd like [separate] bills, please, because we are paying for our own meals.|我
 Please put the soup in a [separate] container, so the noodles don't get soft.|湯請用另外的容器裝，麵才不會泡爛。|same;separately
 The restaurant has a [separate] room for people who smoke.|這家餐廳有獨立的吸菸室。|similar;separately
 
-@independent|adj.|獨立的|2
+@independent|adj.|獨立的|2|mood
 The two circuits are [independent]: if one fails, the other still works.|兩個迴路是獨立的，一個故障，另一個還是能運作。|related;independently
 We asked an [independent] lab to test the steel, not the supplier's own.|我們請獨立實驗室測試鋼材，而不是供應商自己的。|independently;internal
 She became [independent] at eighteen and paid for her own studies.|她十八歲就獨立，自己付學費。|independently;reluctant
 Four [independent] suspension arms let each wheel move freely.|四支獨立的懸吊臂讓每個輪子都能自由活動。|independently;rigid
 The country has been [independent] since 1960, when the British left.|這個國家自 1960 年英國人離開後就獨立了。|independently;temporary
 He prefers [independent] work to working in a team.|比起團隊合作，他更喜歡獨立作業。|independently;mutual
+My daughter is very [independent] and doesn't want help with anything.|我女兒很獨立，什麼事都不要人幫忙。|helpless;lazy
+He's eighty, but he is still [independent] and lives on his own.|他八十歲了還是很獨立，自己一個人住。|helpless;childish
+Cats are more [independent] than dogs and are happy to be left alone.|貓比狗獨立，自己待著也很開心。|obedient;loyal
 
 @typical|adj.|典型的；一般的|2
 On a [typical] day, I answer about thirty emails.|平常一天，我大約要回三十封郵件。|typically;unusual
@@ -1288,13 +1303,16 @@ Thirty degrees in January is [unusual], even in the south.|一月就三十度很
 He has an [unusual] name, and people always ask him to spell it.|他的名字很特別，大家總是請他拼出來。|common;ordinary
 Stop and report it if you see any [unusual] marks on the rod.|如果在活塞桿上看到任何不尋常的痕跡，請停下來回報。|normal;unusually
 
-@strange|adj.|奇怪的；陌生的|1
+@strange|adj.|奇怪的；陌生的|1|mood
 There is a [strange] smell in here; is something burning?|這裡有股怪味，是不是有東西燒焦了？|normal;strangely
 The motor made a [strange] noise and then stopped.|馬達發出奇怪的聲音，然後就停了。|normal;strangely
 It's [strange] that nobody answered; the shop is usually open now.|奇怪，怎麼沒人接，這家店這時間通常都有開。|normal;typical
 I had a [strange] dream about a talking fish last night.|我昨晚做了一個會說話的魚的怪夢。|typical;ordinary
 She felt lonely in a [strange] city where she knew no one.|她身處陌生的城市，誰都不認識，覺得很孤單。|familiar;strangely
 The results are [strange]: the pressure went up when we opened the valve.|結果很奇怪，我們打開閥門，壓力反而上升了。|normal;expected
+He's been acting [strange] lately; he whispers on the phone and hides his messages.|他最近怪怪的，講電話壓低聲音，還把訊息藏起來。|normal;friendly
+It felt [strange] to be alone in the house after the children had left.|孩子們離開後，獨自待在屋裡的感覺很奇怪。|common;similar
+She has a [strange] sense of humor and laughs at things nobody else finds funny.|她的幽默感很怪，會為別人都不覺得好笑的事發笑。|normal;similar
 
 @familiar|adj.|熟悉的|2
 Are you [familiar] with this software, or do you need training?|你熟悉這套軟體嗎？還是需要受訓？|similar;common
@@ -1322,7 +1340,7 @@ She is young, but she is [capable] of leading a team of ten.|她雖然年輕，�
 We need a [capable] assistant who can handle problems without asking me every time.|我們需要一位能幹的助理，能自己處理問題，不必每次都來問我。|careless;lazy
 Give him harder tasks, because he is [capable] of much more than this.|給他難一點的任務吧，他的能力不只這樣。|afraid;sick
 
-@willing|adj.|願意的；樂意的|2|hr
+@willing|adj.|願意的；樂意的|2|hr,mood
 He is [willing] to help, so just ask him.|他很樂意幫忙，直接問他就好。|reluctant;possible
 Are you [willing] to work on Saturday if we pay you double?|如果付兩倍薪水，你願意星期六上班嗎？|capable;possible
 The supplier was not [willing] to lower the price, so we went to another one.|供應商不願意降價，所以我們找了另一家。|reluctant;possible
@@ -1332,8 +1350,11 @@ We need two people who are [willing] to travel abroad every month.|我們需要�
 Would you be [willing] to work abroad for two years if we doubled your pay?|如果薪水加倍，你願意到國外工作兩年嗎？|afraid;reluctant
 He is a good team member, always [willing] to stay and help others finish.|他是很好的隊友，總是願意留下來幫別人把事情做完。|reluctant;unable
 Few people are [willing] to take the night shift, even with extra pay.|就算有額外津貼，也很少人願意上夜班。|unable;reluctant
+She was [willing] to forgive him if he told her the truth.|只要他說實話，她願意原諒他。|afraid;unable
+A true friend is [willing] to listen, even when the story is long.|真正的朋友願意傾聽，就算故事很長。|reluctant;unable
+He's too proud and isn't [willing] to ask for help.|他自尊心太強，不願意求助。|afraid;ashamed
 
-@reluctant|adj.|不情願的；勉強的|3|hr
+@reluctant|adj.|不情願的；勉強的|3|hr,mood
 He was [reluctant] to admit his mistake, but in the end he did.|他不太願意承認錯誤，但最後還是承認了。|happy;impossible
 Many people are [reluctant] to change, because the old way feels safe.|很多人不太願意改變，因為舊方法讓人覺得安心。|willing;impossible
 The customer is [reluctant] to pay before the machine is fully tested.|機器完整測試之前，客戶不太願意付款。|willing;impossible
@@ -1343,6 +1364,9 @@ After a long discussion, he gave his [reluctant] approval.|經過長時間討論
 She was [reluctant] to complain about her boss, because she was afraid of losing her job.|她不太願意投訴主管，因為她怕丟掉工作。|eager;willing
 He seemed [reluctant] to talk about why he left his last job and changed the subject.|他似乎不太想談離開上一份工作的原因，還轉移了話題。|happy;eager
 Good people are [reluctant] to leave a company where they are treated well.|公司善待員工的話，優秀的人就不太想離開。|eager;ready
+She was [reluctant] to talk about her feelings and kept looking at the floor.|她不太願意談自己的感受，一直看著地板。|eager;excited
+He was [reluctant] to say goodbye and wouldn't let go of her hand.|他捨不得道別，不肯放開她的手。|ready;impatient
+The shy boy was [reluctant] to join the game, so we asked him twice.|害羞的男孩不太願意加入遊戲，所以我們問了他兩次。|eager;proud
 
 @careful|adj.|小心的；仔細的|1
 Be [careful] with that knife; it's very sharp.|小心那把刀，它非常鋒利。|careless;carefully
@@ -1352,15 +1376,18 @@ After [careful] checking, we found a tiny crack in the weld.|經過仔細檢查�
 He is [careful] with money and writes down everything he spends.|他用錢很謹慎，每筆花費都會記下來。|careless;afraid
 Making a watch needs steady hands and [careful] work.|製作手錶需要穩定的雙手和細心的工作。|careless;carefully
 
-@cautious|adj.|謹慎的|3
+@cautious|adj.|謹慎的|3|mood
 Investors are [cautious] this year and are keeping more cash.|投資人今年很謹慎，手上保留更多現金。|careless;cautiously
 Be [cautious] when you open emails from people you don't know.|打開不認識的人寄來的郵件時要謹慎。|careless;cautiously
 The boss is [cautious] and always asks for three quotes before buying anything.|老闆很謹慎，買任何東西前都要求三家報價。|careless;cautiously
 We are [cautious] about new suppliers, so we always start with a small order.|我們對新供應商很謹慎，所以總是先下小訂單。|careless;familiar
 She took a few [cautious] steps on the ice, afraid of falling.|她在冰上小心翼翼地走了幾步，怕跌倒。|confident;cautiously
 Doctors are [cautious] about giving this drug to children.|醫生對於讓兒童使用這種藥很謹慎。|careless;cautiously
+He was hurt before, so he's [cautious] about falling in love again.|他以前受過傷，所以對再談戀愛很謹慎。|impulsive;enthusiastic
+My [cautious] mother always locks the door twice and never opens it to strangers.|我那謹慎的媽媽總是把門鎖兩道，從不幫陌生人開門。|careless;adventurous
+She's a [cautious] person who never tells secrets to someone she has just met.|她是個謹慎的人，從不跟剛認識的人說祕密。|impulsive;talkative
 
-@polite|adj.|有禮貌的|1|hr
+@polite|adj.|有禮貌的|1|hr,mood
 It is [polite] to say "please" and "thank you."|說「請」和「謝謝」是有禮貌的。|rude;politely
 The new receptionist is very [polite] and always greets visitors with a smile.|新來的接待人員很有禮貌，總是微笑迎接訪客。|rude;strange
 Even though the customer was angry, she stayed [polite] and spoke softly.|雖然客戶很生氣，她仍然保持禮貌，輕聲說話。|rude;politely
@@ -1370,8 +1397,11 @@ He is too [polite] to say that he doesn't like the food.|他太客氣了，不�
 Stay [polite] in the interview, even if you don't like the question.|面試時就算不喜歡對方的問題，也要保持禮貌。|rude;absent
 Be [polite] and put your phone away when a coworker is talking to you.|同事跟你講話時要有禮貌，把手機收起來。|rude;absent
 He turned down the offer with a [polite] email and thanked them for their time.|他寫了一封有禮貌的信婉拒那份工作，並感謝他們撥空。|rude;silent
+He was [polite] to her parents, but he made faces behind their backs.|他對她爸媽很有禮貌，卻在背後扮鬼臉。|rude;cruel
+She gave a [polite] laugh, although the joke wasn't funny.|雖然笑話不好笑，她還是禮貌性地笑了一下。|furious;honest
+My kids are [polite] to strangers but shout at each other at home.|我的孩子對陌生人很有禮貌，在家卻互相大吼。|rude;violent
 
-@friendly|adj.|友善的|1|hr
+@friendly|adj.|友善的|1|hr,mood
 The people here are very [friendly]; everyone says hello to you.|這裡的人非常友善，每個人都會跟你打招呼。|rude;strange
 Our dog is [friendly] and never bites anyone.|我們家的狗很友善，從來不咬人。|dangerous;lonely
 We have a [friendly] relationship with this supplier and often have dinner together.|我們和這家供應商關係很好，常一起吃飯。|formal;rude
@@ -1381,6 +1411,9 @@ She has a [friendly] smile, so children like her at once.|她的笑容很親切�
 My new coworkers are [friendly] and invited me to lunch on my first day.|我的新同事很友善，第一天就約我一起吃午餐。|rude;strict
 Our boss is [friendly], and we can talk to him about anything.|我們老闆很親切，什麼事都可以跟他聊。|strange;strict
 The interviewer's [friendly] voice made me feel less nervous.|面試官親切的語氣，讓我比較不緊張。|angry;rude
+He looks scary with all those tattoos, but he's really [friendly].|他身上那麼多刺青看起來很可怕，其實人很友善。|hostile;dangerous
+She was [friendly] yesterday, but today she is cold and won't even look at me.|她昨天很友善，今天卻很冷淡，連看都不看我一眼。|rude;hostile
+Be [friendly] to the new student and show her around.|對新同學友善一點，帶她四處看看。|jealous;mean
 
 @professional|adj./n.|專業的；專業人士|1|hr
 The repair was quick and [professional], and the customer was impressed.|維修又快又專業，客戶印象深刻。|careless;professionally
@@ -1415,79 +1448,106 @@ A [senior] engineer with fifteen years in the company will be your mentor.|一�
 She is too young for such a [senior] position, some people say, but she runs the whole plant well.|有人說她太年輕，不適合這麼高階的職位，但她把整座工廠管理得很好。|low;temporary
 The [senior] staff get more days of leave than people who joined last year.|資深員工的假，比去年才進公司的人多。|new;unpaid
 
-@satisfied|adj.|（人）滿意的|2
+@satisfied|adj.|（人）滿意的|2|mood
 The customer is [satisfied] with the machine and wants to order another one.|客戶對機器很滿意，想再訂一台。|satisfactory;disappointed
 I'm not [satisfied] with this answer; please explain it again.|我對這個答案不滿意，請再解釋一次。|satisfactory;acceptable
 A [satisfied] customer will tell his friends about your shop.|滿意的客人會把你的店介紹給朋友。|satisfactory;disappointed
 Are you [satisfied] with your new phone, or do you want to return it?|你對新手機滿意嗎？還是想退貨？|satisfactory;careful
 He is never [satisfied]; he always wants more.|他從不滿足，總是想要更多。|satisfactory;recent
 The boss was [satisfied] with the results and gave everyone a day off.|老闆對結果很滿意，給大家放了一天假。|satisfactory;frustrated
+He gave a [satisfied] smile after a wonderful meal and rubbed his full stomach.|吃完美味的一餐，他露出滿足的微笑，摸摸吃飽的肚子。|hungry;nervous
+She is [satisfied] with her simple life and doesn't envy anyone.|她滿足於簡單的生活，不羨慕任何人。|jealous;bored
+My mother-in-law is never [satisfied]; she finds something wrong with every meal I cook.|我婆婆永遠不滿意，我煮的每一餐她都能挑出毛病。|offended;annoyed
 
-@disappointed|adj.|（人）失望的|2
+@disappointed|adj.|（人）失望的|2|mood
 We were [disappointed] with the quality and sent the goods back.|我們對品質很失望，把貨退了回去。|disappointing;satisfied
 She was [disappointed] that she didn't get the job.|她沒得到那份工作，很失望。|disappointing;pleased
 Don't be [disappointed]; you can try again next year.|別失望，你明年可以再試一次。|disappointing;optimistic
 The children looked [disappointed] when the trip was canceled.|旅行取消時，孩子們看起來很失望。|disappointing;delighted
 I'm [disappointed] in you; you promised to finish it yesterday.|我對你很失望，你答應昨天要完成的。|disappointing;grateful
 Many visitors were [disappointed], because the show ended before they arrived.|許多參觀者很失望，因為他們還沒到，展覽就結束了。|disappointing;satisfied
+She tried to smile, but I could see she was [disappointed] with the gift.|她試著微笑，但我看得出她對禮物很失望。|disappointing;delighted
+My son was [disappointed] when I couldn't come to his school play.|我沒辦法去看兒子的學校演出，他很失望。|disappointing;satisfied
+I expected an apology, so I was [disappointed] by his silence.|我以為他會道歉，所以他的沉默讓我很失望。|disappointing;impressed
 
-@concerned|adj.|擔心的；相關的|2
+@concerned|adj.|擔心的；相關的|2|mood
 We are [concerned] about the delay, because our customer needs the parts now.|我們很擔心延誤，因為客戶現在就需要零件。|concern;confident
 The doctor is [concerned] about his high blood pressure.|醫生擔心他的高血壓。|proud;concern
 As far as I'm [concerned], the design is ready for production.|就我來說，這個設計可以量產了。|worried;interested
 Please send a copy to all the people [concerned].|請寄一份副本給所有相關人員。|worried;concern
 She looked [concerned] when she heard the strange noise.|她聽到怪聲時，看起來很擔心。|concern;delighted
 Parents are [concerned] about how much time children spend on their phones.|家長很擔心孩子花太多時間在手機上。|satisfied;concern
+I'm [concerned] about Kevin; he has stopped talking to his friends.|我很擔心 Kevin，他都不跟朋友說話了。|happy;proud
+A [concerned] neighbor knocked on the door when she heard someone crying.|有個關心的鄰居聽到哭聲，就來敲門。|cheerful;indifferent
+"You look pale. Are you all right?" she asked in a [concerned] voice.|「你臉色好蒼白，還好嗎？」她用擔心的語氣問。|bored;proud
 
-@worried|adj.|擔心的|1
+@worried|adj.|擔心的|1|mood
 I'm [worried] about the leak, because it is getting bigger every day.|我很擔心漏油的問題，因為一天比一天嚴重。|worry;pleased
 Don't look so [worried]; the test went well!|別一臉擔心的樣子，測試很順利！|worry;relaxed
 She was [worried] that she would miss her flight.|她擔心會趕不上飛機。|worry;pleased
 His [worried] parents called the police when he didn't come home.|他沒回家，擔心的父母就報警了。|worry;delighted
 We are [worried] about the price of steel, which has doubled since January.|我們很擔心鋼材價格，從一月到現在已經翻倍了。|worry;satisfied
 The boss is [worried] because we have no new orders for next month.|老闆很擔心，因為下個月沒有新訂單。|worry;optimistic
+She was so [worried] about her lost cat that she couldn't eat dinner.|貓走失了，她擔心得吃不下晚餐。|amused;proud
+You look [worried]. Are you still thinking about what the doctor said?|你看起來很擔心，還在想醫生說的話嗎？|cheerful;bored
+I'm [worried] about my brother; he hasn't smiled for weeks.|我很擔心我弟，他好幾個星期沒笑過了。|jealous;proud
 
-@surprised|adj.|（人）驚訝的|1
+@surprised|adj.|（人）驚訝的|1|mood
 I was [surprised] to see him, because he said he wasn't coming.|看到他我很驚訝，因為他說過不來。|surprising;expected
 We were [surprised] at how quiet the new pump is.|新泵浦這麼安靜，讓我們很驚訝。|surprising;tired
 Don't be [surprised] if the price goes up again next month.|如果下個月價格又漲，不要驚訝。|surprising;similar
 She gave me a [surprised] look when I spoke to her in Japanese.|我用日文跟她說話時，她驚訝地看著我。|surprisingly;blurry
 Everyone was [surprised] by the news; nobody had expected it.|大家聽到消息都很驚訝，沒有人預料到。|surprising;bored
 The customer was [surprised] that we finished two weeks early.|我們提早兩週完成，讓客戶很驚訝。|surprising;expected
+I was [surprised] that such a quiet man could sing so loudly.|這麼安靜的人竟然能唱得那麼大聲，我很驚訝。|surprising;bored
+She was pleasantly [surprised] when her shy son made ten friends on the first day.|她害羞的兒子第一天就交了十個朋友，讓她又驚又喜。|surprising;disappointed
+Don't look so [surprised]; I told you I could cook!|別一臉驚訝，我跟你說過我會煮飯！|surprising;sleepy
 
-@frustrated|adj.|沮喪的；煩躁的|3
+@frustrated|adj.|沮喪的；煩躁的|3|mood
 He got [frustrated] when the program crashed for the fifth time.|程式第五次當掉時，他非常煩躁。|frustrating;relaxed
 She is [frustrated] because nobody listens to her ideas.|沒有人聽她的想法，讓她很沮喪。|frustrating;grateful
 After three hours of trying to fix the leak, we were tired and [frustrated].|修漏油修了三個小時，我們又累又沮喪。|frustrating;satisfied
 [Frustrated] customers called again and again, but nobody picked up the phone.|不滿的客戶一再打電話來，卻沒有人接。|satisfied;grateful
 Don't get [frustrated] if you can't remember every word; just keep practicing.|記不住每個單字也別灰心，持續練習就好。|frustrating;confident
 I feel [frustrated] with this slow computer; I waste an hour every day.|這台慢吞吞的電腦讓我很煩躁，每天浪費一個小時。|frustrating;pleased
+The little girl got [frustrated] and cried because she couldn't tie her shoes.|小女孩鞋帶一直綁不好，挫折得哭了。|frustrating;proud
+He was [frustrated] because he kept making the same mistake on the piano.|他彈琴一直犯同樣的錯，覺得很挫折。|satisfied;relieved
+When you feel [frustrated] with your kids, leave the room and take a deep breath.|對孩子感到煩躁時，先離開房間深呼吸一下。|satisfied;frustrating
 
-@optimistic|adj.|樂觀的|2
+@optimistic|adj.|樂觀的|2|mood
 We are [optimistic] about next year, because orders are already growing.|我們對明年很樂觀，因為訂單已經在成長。|pessimistic;worried
 The schedule is too [optimistic]; nobody can finish the job in two weeks.|這個時程太樂觀了，沒有人能在兩週內完成。|pessimistic;relaxed
 Even after losing his job, he stayed [optimistic] and said things would get better.|即使失業，他仍保持樂觀，說事情會好轉。|pessimistic;disappointed
 Analysts were [optimistic], and they raised their profit forecast.|分析師很樂觀，調高了獲利預測。|pessimistic;frustrated
 The doctor is [optimistic] that she will walk again soon.|醫生很樂觀，認為她很快就能再走路。|pessimistic;concerned
 An [optimistic] person sees the glass as half full.|樂觀的人會看到杯子還有半滿。|pessimistic;frustrated
+She's an [optimistic] person who believes that every bad day will end well.|她是個樂觀的人，相信再糟的一天最後都會好轉。|gloomy;moody
+Try to stay [optimistic]; you'll meet the right person one day.|試著保持樂觀，有一天你會遇到對的人。|pessimistic;suspicious
+My [optimistic] uncle never takes an umbrella, because he's sure it won't rain.|我那樂觀的叔叔從不帶傘，因為他確定不會下雨。|cautious;gloomy
 
-@pessimistic|adj.|悲觀的|3
+@pessimistic|adj.|悲觀的|3|mood
 He is so [pessimistic] that he always expects the worst.|他非常悲觀，總是預期最壞的情況。|optimistic;confident
 Economists are [pessimistic] and predict a long recession.|經濟學家很悲觀，預測會有長期衰退。|optimistic;delighted
 Don't be so [pessimistic]; we still have a good chance of winning.|別這麼悲觀，我們還是很有機會贏。|optimistic;proud
 The sales team is [pessimistic] about this quarter, as three big customers have left.|業務團隊對這一季很悲觀，因為走了三個大客戶。|optimistic;satisfied
 Her [pessimistic] view is that the company will close within a year.|她悲觀地認為公司一年內會倒閉。|optimistic;attractive
 After two failed tests, the engineers became [pessimistic] about the design.|兩次測試失敗後，工程師們對這個設計變得悲觀。|optimistic;proud
+My [pessimistic] friend thinks every date will end in tears.|我那悲觀的朋友覺得每次約會都會以淚水收場。|optimistic;cheerful
+He's so [pessimistic] that when he wins, he waits for something bad to happen.|他悲觀到連贏了都在等壞事發生。|confident;hopeful
+Don't be [pessimistic]; just because one friend let you down doesn't mean they all will.|別這麼悲觀，一個朋友讓你失望，不代表所有人都會。|optimistic;honest
 
-@strict|adj.|嚴格的|2
+@strict|adj.|嚴格的|2|mood
 The factory has [strict] rules: no phones, no food, and no photos.|這家工廠規定很嚴格，不能用手機、不能飲食、也不能拍照。|flexible;loose
 Our teacher was very [strict]; nobody dared to talk in class.|我們老師非常嚴格，沒有人敢在課堂上講話。|friendly;loose
 The customer is [strict] about quality and rejects any part with a scratch.|客戶對品質很嚴格，任何有刮痕的零件都會退。|careless;flexible
 He is on a [strict] diet and can't eat any sugar.|他在嚴格控制飲食，完全不能吃糖。|strictly;loose
 Food companies must follow [strict] standards for cleanliness.|食品公司必須遵守嚴格的清潔標準。|loose;strictly
 Her parents were [strict] and didn't let her go out after eight.|她爸媽很嚴格，晚上八點後不准她出門。|strictly;flexible
+My father was [strict]: homework first, no TV on school nights, and bed at nine.|我爸很嚴格：功課先寫、平日晚上不准看電視、九點上床。|easygoing;generous
+She's a [strict] mother with a lot of rules, but her children know that she loves them.|她是個規矩很多的嚴格媽媽，但孩子們知道她愛他們。|childish;cheerful
+Grandpa was [strict] with his own kids but lets us do anything we like.|爺爺對自己的孩子很嚴格，卻讓我們愛做什麼就做什麼。|gentle;kind
 
-@fair#1|adj.|公平的；合理的|1|hr
+@fair#1|adj.|公平的；合理的|1|hr,mood
 It's not [fair] that he gets paid more for the same work.|同樣的工作他薪水卻比較高，這不公平。|fairly;similar
 The price is [fair], and we don't need to negotiate.|價格合理，我們不需要議價。|excessive;fairly
 The judge must be [fair] to both sides.|法官必須對雙方公平。|fairly;relevant
@@ -1499,6 +1559,9 @@ It isn't [fair] to blame the operator, because the drawing was wrong.|怪罪操�
 A [fair] boss gives everyone the same chance, not only his friends.|公正的老闆會給每個人同樣的機會，而不是只給自己的朋友。|lazy;selfish
 She thinks her performance rating isn't [fair], because her boss forgot her biggest project.|她覺得自己的考績不公平，因為主管忘了她最大的專案。|familiar;secret
 Ten hours of work for eight hours of pay is not [fair].|做十小時的工，只領八小時的錢，這不公平。|unpaid;expensive
+It isn't [fair] that my brother can stay up late and I can't.|我哥可以晚睡我卻不行，真不公平。|strict;rude
+Mom was always [fair] and cut the cake into equal pieces.|媽媽總是很公平，把蛋糕切成一樣大塊。|greedy;selfish
+Be [fair]: listen to both of them before you decide who is wrong.|公平一點，先聽他們兩個人說，再決定誰錯。|quick;selfish
 
 @eligible|adj.|有資格的；符合條件的|3|hr
 Employees are [eligible] for a bonus after one year of service.|員工服務滿一年後，就有資格領獎金。|suitable;able

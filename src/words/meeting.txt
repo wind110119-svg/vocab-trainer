@@ -153,7 +153,7 @@ The [venue] for next year's show will be a new hall near the port.|明年展覽�
 All machines must arrive at the [venue] two days before the opening.|所有機器都必須在開幕前兩天運抵展場。|handshake;leaflet
 The show has grown so much that it needs a bigger [venue].|這個展覽規模成長很多，需要更大的場地。|accent;gesture
 
-@punctual|adj.|準時的；守時的|2|hr
+@punctual|adj.|準時的；守時的|2|hr,mood
 Please be [punctual]; the customer has another meeting at eleven.|請準時，客戶十一點還有另一個會議。|absent;unanimous
 German customers usually expect people to be [punctual].|德國客戶通常期望大家守時。|absent;temporary
 He is always [punctual], so it's strange that he is late today.|他一向準時，所以今天遲到很奇怪。|absent;upcoming
@@ -163,6 +163,9 @@ Our meetings would be shorter if everyone were more [punctual].|如果大家都�
 Be [punctual] for the interview; arriving even five minutes late looks bad.|面試要準時，就算只遲到五分鐘，觀感也不好。|absent;nervous
 She is never late; in ten years she has been the most [punctual] person here.|她從不遲到，十年來一直是這裡最準時的人。|absent;careless
 He is so [punctual] that he sits down at his desk at 8:30 sharp every day.|他非常準時，每天八點半整就坐在位子上。|late;careless
+My husband is [punctual] and hates waiting, but I'm always late, so we fight before every party.|我先生很準時又討厭等人，我卻老是遲到，所以每次參加派對前都會吵架。|forgetful;lazy
+She's so [punctual] that you can set your watch by her.|她準時到你可以拿她來對時。|careless;stubborn
+He is never [punctual]; I waited for him in the rain for forty minutes on our first date.|他從不準時，我們第一次約會我在雨中等了他四十分鐘。|impatient;forgetful
 
 @postpone|v.|延期；延後|2
 We have to [postpone] the meeting until next week.|我們得把會議延到下週。|invite;absent
@@ -543,21 +546,27 @@ It [makes sense] to take the train because parking is so expensive.|停車那麼
 The movie didn't [make sense] to me until the very end.|這部電影我一直看不懂，到最後才明白。|take part in;take a break
 Why would he sell a car he just bought? It doesn't [make sense].|他為什麼要賣掉剛買的車？這不合理啊。|fall asleep;take turns
 
-@argue|v.|爭論；主張|2
+@argue|v.|爭論；主張|2|mood
 The two engineers [argued] about which material to use.|兩位工程師為了要用哪種材料而爭論。|object;attend
 He [argued] that the old design was safer.|他主張舊設計比較安全。|circulate;participate
 Let's not [argue] about small details; we have bigger problems to solve.|我們別為了小細節爭吵，還有更大的問題要解決。|object;attend
 Sales [argued] for a lower price, but finance said no.|業務部主張降價，但財務部不同意。|object;convene
 They [argued] for an hour and still didn't agree.|他們吵了一個小時，還是沒有共識。|convene;participate
 It's hard to [argue] with the test results.|測試結果擺在那裡，很難反駁。|object;propose
+My parents never [argue] in front of us, but we can feel when they're angry.|我爸媽從不在我們面前吵架，但他們生氣時我們感覺得到。|laugh;hug
+We [argued] about whose turn it was to wash the dishes, and then we both laughed.|我們為了輪到誰洗碗而爭吵，後來兩個人都笑了。|agree;apologize
+It takes two to [argue], so I just walked away.|一個巴掌拍不響，所以我就走開了。|apologize;relax
 
-@argument|n.|爭論；論點|2
+@argument|n.|爭論；論點|2|mood
 There was a big [argument] about who should pay for the repair.|為了修理費該由誰付，發生了很大的爭執。|workload;whiteboard
 His [argument] is that a stronger motor will last longer.|他的論點是，大一點的馬達會比較耐用。|majority;calendar
 I don't want to get into an [argument] with the customer.|我不想跟客戶起爭執。|agenda;invitation
 That's a strong [argument] for buying the new machine.|那是支持購買新機器的有力論點。|handout;calendar
 The [argument] ended when the manager made a decision.|經理做了決定之後，爭論就結束了。|calendar;majority
 Your [argument] would be stronger with some test data.|如果有一些測試數據，你的論點會更有說服力。|venue;calendar
+After a big [argument], my sister slammed the door and didn't talk to me for days.|大吵一架後，我妹甩上門，好幾天不跟我說話。|hug;joke
+We had a silly [argument] over the TV remote.|我們為了電視遙控器傻傻地吵了一架。|promise;reason
+She hates [arguments], so she says yes to everything.|她討厭爭吵，所以什麼都說好。|compliment;agreement
 
 @debate|n./v.|辯論；討論；爭論|2
 There was a long [debate] about whether to move production to Vietnam.|關於是否把生產移到越南，討論了很久。|deliverable;slide
@@ -654,13 +663,16 @@ Without a [consensus], the manager will make the final decision.|沒有共識的
 The [consensus] at the meeting was to delay the launch.|會議上的共識是延後上市。|whiteboard;typo
 We should look for [consensus] instead of just voting.|我們應該尋求共識，而不只是投票。|attendance;agenda
 
-@persuade|v.|說服|2|verb
+@persuade|v.|說服|2|verb,mood
 I [persuaded] the customer to try our new seal.|我說服了客戶試用我們的新油封。|hesitate;oppose
 It took a long time to [persuade] the manager to buy the software.|花了很久才說服經理買這套軟體。|oppose;object
 Can you [persuade] the supplier to deliver earlier?|你可以說服供應商提早交貨嗎？|reply;object
 He tried to [persuade] us, but the data didn't support his idea.|他想說服我們，但數據不支持他的想法。|attend;object
 The test results [persuaded] the team to change the design.|測試結果說服了團隊修改設計。|oppose;apologize
 We need more evidence to [persuade] the board.|我們需要更多證據來說服董事會。|object;respond
+We finally [persuaded] our stubborn father to see a doctor.|我們終於說服固執的爸爸去看醫生。|forbid;prevent
+She was too shy to come, but I [persuaded] her to join the party.|她本來害羞不敢來，但我說服她參加派對。|forbid;refuse
+He tried to [persuade] her to forgive him, but she shook her head.|他想說服她原諒他，但她搖了搖頭。|thank;refuse
 
 @convince|v.|說服；使相信|2
 I'm not [convinced] that this design is strong enough.|我不相信這個設計夠堅固。|attend;punctual
@@ -697,21 +709,27 @@ Please [explain] the changes to the operators before Monday.|請在星期一前�
 I don't understand; can you [explain] it again more slowly?|我聽不懂，你可以再慢慢解釋一次嗎？|attend;invite
 The manual doesn't [explain] how to reset the alarm.|手冊沒有說明怎麼重設警報。|participate;object
 
-@express#1|v.|表達|2
+@express#1|v.|表達|2|mood
 Everyone should feel free to [express] their opinions.|每個人都應該可以自由表達意見。|object;apologize
 The customer [expressed] concern about the long lead time.|客戶對交期太長表示擔憂。|attend;participate
 It's hard to [express] complex ideas in a second language.|用第二語言表達複雜的想法很難。|attend;object
 I'd like to [express] my thanks to the whole team.|我想向整個團隊表達謝意。|invite;object
 He [expressed] his doubts about the new schedule.|他對新時程表示懷疑。|respond;invite
 Please [express] the numbers as percentages in the report.|報告中的數字請用百分比表示。|participate;object
+He finds it hard to [express] his feelings, so he writes songs.|他不擅長表達感情，所以用寫歌的方式。|hurt;translate
+She [expressed] her anger by slamming every door in the house.|她把家裡每扇門都用力甩上，來表達怒氣。|hide;forget
+A hug can [express] love better than words.|擁抱比言語更能表達愛。|hide;translate
 
-@doubt|n./v.|懷疑；疑慮|2
+@doubt|n./v.|懷疑；疑慮|2|mood
 I have some [doubts] about the test results.|我對測試結果有些疑慮。|venue;calendar
 I [doubt] that we can finish by Friday.|我懷疑我們星期五前能完成。|hesitate;participate
 There is no [doubt] that the seal caused the leak.|毫無疑問，漏油是油封造成的。|calendar;majority
 If you have any [doubts], please ask before you start.|如果有任何疑問，請在開始前提出。|calendar;venue
 The customer [doubts] whether our machine can run 24 hours a day.|客戶懷疑我們的機器能不能一天運轉 24 小時。|attend;invite
 When in [doubt], always check the latest drawing first.|有疑問的時候，一定要先查最新的圖面。|majority;outcome
+I began to [doubt] his love when he forgot my birthday three times.|他三次忘記我的生日，我開始懷疑他的愛。|enjoy;return
+She is full of [doubt] about herself, although everyone says she's talented.|雖然大家都說她有才華，她卻充滿自我懷疑。|pride;joy
+Without a [doubt], she is the kindest person I've ever met.|毫無疑問，她是我見過最善良的人。|choice;reason
 
 @on the same page|phr.|有共識；想法一致|3|idiom
 Before we start, let's make sure we're all [on the same page].|開始之前，先確定大家想法一致。|in favor of;in my opinion
@@ -1043,7 +1061,7 @@ HR [assigns] a mentor to every new employee on the first day.|人資會在第一
 She was [assigned] to the Tokyo office for a year.|她被派到東京辦公室一年。|resign;reject
 Each new worker is [assigned] a locker and a uniform.|每位新進員工都會分配到一個置物櫃和一套制服。|borrow;dismiss
 
-@responsible|adj.|負責的；造成…的|1|adj,hr
+@responsible|adj.|負責的；造成…的|1|adj,hr,mood
 Who is [responsible] for ordering the steel for this project?|這個專案的鋼材是誰負責訂的？|absent;unanimous
 I'm [responsible] for the design of the frame.|我負責機架的設計。|visible;unanimous
 The worn seal was [responsible] for the leak.|漏油是磨損的油封造成的。|reluctant;punctual
@@ -1055,6 +1073,9 @@ The person [responsible] for the test must sign the form.|負責測試的人必�
 In my last job, I was [responsible] for training ten new operators a year.|我在上一份工作中，每年負責訓練十位新進作業員。|eligible;available
 Who is [responsible] for paying our salaries, HR or accounting?|是誰負責發薪水？人資還是會計？|eligible;grateful
 As a manager, you are [responsible] for the mistakes of your team, too.|身為主管，團隊犯的錯你也要負責。|eligible;proud
+She is very [responsible] for a ten-year-old and gets her brother ready for school.|以十歲來說她很有責任感，還會幫弟弟準備上學。|childish;lazy
+I feel [responsible] for his sadness, because I was the one who said no.|我覺得他難過是我造成的，因為拒絕他的人是我。|thankful;famous
+Having a pet teaches children to be [responsible], because an animal needs care every day.|養寵物能教孩子負責任，因為動物每天都需要照顧。|selfish;careless
 
 @responsibility|n.|責任；職責|2|hr
 Quality is not only the QC team's job; it's everyone's [responsibility].|品質不只是品管部的工作，而是每個人的責任。|attendance;projector
