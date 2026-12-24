@@ -113,13 +113,16 @@ Do you want to [join] our badminton club? We play every Wednesday.|你想加入�
 He [joined] the team last year and is now its captain.|他去年加入球隊，現在是隊長。|leave;beat
 Come and [join] us for a barbecue by the river on Sunday!|星期天來河邊和我們一起烤肉吧！|compete;leave
 
-@invite|v.|邀請|1
+@invite|v.|邀請|1|family
 We'd like to [invite] you to our factory for a meeting.|我們想邀請您到我們工廠開會。|attend;join
 Did you [invite] the purchasing team to the design review?|你有邀請採購部參加設計審查嗎？|attend;join
 I was not [invited] to the meeting, so I didn't know about the change.|我沒有被邀請參加那場會議，所以不知道有變更。|attend;raise
 The customer [invited] us to visit their new plant in Thailand.|客戶邀請我們去參觀他們在泰國的新廠。|join;propose
 Please [invite] only the people who really need to be there.|請只邀請真正需要到場的人。|attend;agree
 They [invited] an expert from the university to give a talk.|他們邀請了一位大學專家來演講。|suggest;attend
+How many relatives should we [invite] to our wedding? The room holds only two hundred people.|我們婚禮該邀請多少親戚？場地只能坐兩百人。|adopt;introduce
+My son wants to [invite] his whole class to his birthday party on Saturday.|我兒子想邀請全班同學參加他星期六的生日派對。|babysit;celebrate
+We [invited] my wife's parents to live with us, and they said yes.|我們邀請岳父母來和我們同住，他們答應了。|resemble;inherit
 
 @organize|v.|籌辦；安排；整理|2|verb
 Who is going to [organize] the training for the new operators?|誰要負責籌辦新操作員的訓練？|invite;punctual
@@ -439,7 +442,7 @@ The first chapter of the manual gives an [overview] of the machine.|手冊的第
 Can you send me a one-page [overview] of the new process?|你可以寄給我一頁新製程的概要嗎？|workload;debate
 After a short [overview], we'll look at the details of each part.|簡短概述之後，我們再看每個零件的細節。|deadline;attendance
 
-@background|n.|背景（資訊）；經歷|2|hr
+@background|n.|背景（資訊）；經歷|2|hr,family
 Let me give you some [background] on this customer before the meeting.|開會前我先跟你說一下這個客戶的背景。|attendee;workload
 She has a [background] in electrical engineering, so she understands the control system.|她有電機工程的背景，所以她懂控制系統。|attendee;objective
 For [background], this problem started after we changed the seal supplier.|先說明一下背景：這個問題是我們換了油封供應商之後開始的。|attendee;venue
@@ -449,6 +452,9 @@ People with different [backgrounds] bring different ideas to the team.|背景不
 The two candidates have the same educational [background]: both studied engineering in Tainan.|兩位應徵者的學歷背景相同，都是在台南念工程。|salary;weakness
 We welcome people from different [backgrounds], not only engineers.|我們歡迎不同背景的人，不限工程師。|résumé;salary
 Tell me a little about your [background] and why you chose this industry.|請簡單談談您的經歷，以及為什麼選擇這個產業。|landlord;payslip
+Our families have very different [backgrounds]; his parents are farmers, and mine are doctors.|我們兩家的背景很不一樣，他爸媽是農夫，我爸媽是醫生。|honeymoon;anniversary
+My parents wanted to know about my boyfriend's family [background] before they met him.|我爸媽想在見面前先了解我男友的家庭背景。|gathering;reunion
+Children from every kind of [background] play together at this kindergarten.|來自各種背景的孩子在這所幼兒園一起玩。|curfew;anniversary
 
 @discuss|v.|討論|1
 We need to [discuss] the delivery schedule with the customer.|我們需要和客戶討論交貨時程。|object;participate
@@ -507,7 +513,7 @@ I'd like to [raise] one more point before we finish.|結束之前，我想再提
 Nobody [raised] any objections to the plan, so we started.|沒有人對這個計畫提出異議，所以我們就開始了。|rise;arise
 She [raised] the issue of overtime with her manager.|她向主管提出加班的問題。|rise;arise
 
-@bring up|v.|提出；提起（話題）|2|phv
+@bring up#1|v.|提出；提起（話題）|2|phv
 I didn't want to [bring up] the price again, but we had to.|我不想再提價格的事，但我們不得不提。|call off;put off
 He [brought up] the delivery problem at the end of the meeting.|他在會議最後提出了交貨問題。|call off;put off
 Please [bring up] any safety issues at the morning meeting.|有任何安全問題，請在早會上提出。|call off;put off
@@ -564,7 +570,7 @@ It [makes sense] to take the train because parking is so expensive.|停車那麼
 The movie didn't [make sense] to me until the very end.|這部電影我一直看不懂，到最後才明白。|take part in;take a break
 Why would he sell a car he just bought? It doesn't [make sense].|他為什麼要賣掉剛買的車？這不合理啊。|fall asleep;take turns
 
-@argue|v.|爭論；主張|2|mood
+@argue|v.|爭論；主張|2|mood,family
 The two engineers [argued] about which material to use.|兩位工程師為了要用哪種材料而爭論。|object;attend
 He [argued] that the old design was safer.|他主張舊設計比較安全。|circulate;participate
 Let's not [argue] about small details; we have bigger problems to solve.|我們別為了小細節爭吵，還有更大的問題要解決。|object;attend
@@ -574,8 +580,11 @@ It's hard to [argue] with the test results.|測試結果擺在那裡，很難反
 My parents never [argue] in front of us, but we can feel when they're angry.|我爸媽從不在我們面前吵架，但他們生氣時我們感覺得到。|laugh;hug
 We [argued] about whose turn it was to wash the dishes, and then we both laughed.|我們為了輪到誰洗碗而爭吵，後來兩個人都笑了。|agree;apologize
 It takes two to [argue], so I just walked away.|一個巴掌拍不響，所以我就走開了。|apologize;relax
+My parents never [argued] in front of us; they waited until we were asleep.|爸媽從不在我們面前吵架，會等到我們睡著。|cuddle;propose
+My sister and I used to [argue] about who should wash the dishes.|我和姊姊以前常為了誰該洗碗而爭吵。|resemble;celebrate
+Don't [argue] with your grandfather about politics at the New Year dinner.|吃年夜飯時別和爺爺爭論政治。|resemble;adopt
 
-@argument|n.|爭論；論點|2|mood
+@argument|n.|爭論；論點|2|mood,family
 There was a big [argument] about who should pay for the repair.|為了修理費該由誰付，發生了很大的爭執。|workload;whiteboard
 His [argument] is that a stronger motor will last longer.|他的論點是，大一點的馬達會比較耐用。|majority;calendar
 I don't want to get into an [argument] with the customer.|我不想跟客戶起爭執。|agenda;invitation
@@ -585,6 +594,9 @@ Your [argument] would be stronger with some test data.|如果有一些測試數�
 After a big [argument], my sister slammed the door and didn't talk to me for days.|大吵一架後，我妹甩上門，好幾天不跟我說話。|hug;joke
 We had a silly [argument] over the TV remote.|我們為了電視遙控器傻傻地吵了一架。|promise;reason
 She hates [arguments], so she says yes to everything.|她討厭爭吵，所以什麼都說好。|compliment;agreement
+We had an [argument] over money, and my husband slept on the sofa.|我們為錢吵了一架，我先生去睡沙發。|anniversary;celebration
+The [argument] between my two aunts started over a pair of earrings.|我兩個阿姨的爭執是從一對耳環開始的。|resemblance;friendship
+After a long [argument] with his teenage son, he agreed to change the curfew.|和十幾歲的兒子爭論許久後，他同意更改門禁時間。|lullaby;honeymoon
 
 @debate|n./v.|辯論；討論；爭論|2|world
 There was a long [debate] about whether to move production to Vietnam.|關於是否把生產移到越南，討論了很久。|deliverable;slide
@@ -882,7 +894,7 @@ An [idea] by itself cannot be patented; you must show how it works.|構想本身
 She drew her [idea] on a napkin, and two years later it was a real product.|她把點子畫在餐巾紙上，兩年後它就成了真正的產品。|salary;lawsuit
 Many good [ideas] come from customers who use the machine every day.|很多好點子來自每天使用機器的客戶。|infringement;examiner
 
-@propose|v.|提議；提出|2|confuse,rd
+@propose#1|v.|提議；提出|2|confuse,rd
 I [propose] that we meet every Monday instead of every day.|我提議我們改成每週一開會，而不是每天開。|attend;adjourn
 The engineers [proposed] a new layout for the assembly line.|工程師們提出了組裝線的新配置。|adjourn;digress
 What do you [propose] we do about the delay?|你提議我們怎麼處理延遲的問題？|digress;convene
@@ -1147,7 +1159,7 @@ Changing the seal is not a difficult [task].|換油封不是困難的工作。|p
 Good idea; I'll add it to my [task] list for next week.|好主意，我會把它加進我下週的待辦清單。|attendance;majority
 Each [task] in the project plan has a start and end date.|專案計畫中的每個任務都有開始和結束日期。|attendee;whiteboard
 
-@milestone|n.|里程碑；重要階段|3|rd
+@milestone|n.|里程碑；重要階段|3|rd,family
 The first [milestone] is the design review in March.|第一個里程碑是三月的設計審查。|attendance;opinion
 We reached an important [milestone]: the first machine was shipped.|我們達到了一個重要的里程碑：第一台機器出貨了。|projector;whiteboard
 According to the contract, payment is made at each project [milestone].|依照合約，每到一個專案里程碑就付一次款。|whiteboard;presenter
@@ -1157,6 +1169,9 @@ At every monthly meeting, let's check our progress against the [milestones].|每
 The next [milestone] in the project is a working prototype by the end of June.|專案的下一個里程碑，是在六月底前做出可運作的樣機。|setback;hypothesis
 Getting our first patent was an important [milestone] for the young company.|取得第一項專利，對這家年輕的公司是重要的里程碑。|mistake;criterion
 If we miss this [milestone], the investors will not pay the next part of the money.|如果錯過這個里程碑，投資人就不會支付下一筆資金。|theory;abstract
+A baby's first step is a big [milestone], so we wrote the date in her book.|寶寶踏出第一步是重要的里程碑，所以我們把日期記在她的本子裡。|tantrum;quarrel
+Turning eighteen is a [milestone] in anyone's life, so we planned a big party.|滿十八歲是人生的重要里程碑，所以我們籌備了盛大的派對。|curfew;chore
+Buying our first home together was a [milestone] in our marriage.|一起買下第一間房子，是我們婚姻的里程碑。|quarrel;tradition
 
 @timeline|n.|時程；時間表|2
 What's the [timeline] for launching the new product in Europe?|新產品在歐洲上市的時程是怎樣？|attendee;attendance
@@ -1182,7 +1197,7 @@ I'll email you the [next steps] after the meeting.|會後我會用 email 寄給�
 As a [next step], we will visit the customer's factory.|下一步，我們會去參觀客戶的工廠。|projector;attendee
 We can't take the [next step] until the budget is approved.|預算核准前，我們不能進行下一步。|attendee;majority
 
-@due date|n.|到期日；截止日|2|mfg
+@due date#1|n.|到期日；截止日|2|mfg
 The [due date] for this report is next Friday.|這份報告的截止日是下週五。|attendance;projector
 Please write a [due date] next to each action item.|請在每個待辦事項旁寫上期限。|projector;presenter
 We missed the [due date] because the parts arrived late.|因為零件晚到，我們錯過了截止日。|presenter;whiteboard

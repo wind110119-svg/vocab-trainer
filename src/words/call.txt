@@ -755,13 +755,16 @@ Call [reception] if you need anything during your stay.|住宿期間有任何需
 The [reception] desk is on the first floor.|接待櫃檯在一樓。|battery;connection
 I picked up my badge from [reception].|我在接待處拿了我的識別證。|signal;battery
 
-@reception#3|n.|招待會；歡迎酒會|3|expo
+@reception#3|n.|招待會；歡迎酒會|3|expo,family
 The company held a [reception] for the visiting customers.|公司為來訪的客戶舉辦了一場招待會。|battery;transcript
 Drinks will be served at the [reception] after the seminar.|研討會後的招待會會供應飲料。|headset;passcode
 We met many distributors at the welcome [reception].|我們在歡迎酒會上認識了很多經銷商。|signal;voicemail
 The wedding [reception] is at a hotel in Taichung.|婚宴在台中的一家飯店舉行。|passcode;microphone
 Are you going to the [reception] tonight?|你今晚會去酒會嗎？|area code;transcript
 The [reception] starts at 7 p.m. in the main hall.|招待會晚上七點在大廳開始。|passcode;microphone
+The wedding [reception] was held at a hotel right after the ceremony, with dinner and dancing.|婚禮儀式結束後，緊接著在飯店舉行婚宴，有晚餐也有跳舞。|honeymoon;engagement
+At the [reception], the bride and groom greeted all their guests and cut the cake.|在婚宴上，新郎新娘招呼所有賓客並切蛋糕。|honeymoon;blind date
+We couldn't go to the church, but we joined the [reception] afterward and ate with the family.|我們沒辦法去教堂，但之後參加了喜宴，和家人一起用餐。|honeymoon;engagement
 
 @connection#1|n.|（網路、電話）連線|1|it
 My internet [connection] is slow today, so I'll turn off my camera.|我今天網路連線很慢，所以我會關掉鏡頭。|passcode;caller
@@ -836,13 +839,16 @@ The ice [broke up] when the weather got warmer.|天氣變暖時，冰層碎裂�
 The party [broke up] around midnight, and everyone went home.|派對大約午夜散場，大家都回家了。|run into;put on
 A short walk helps [break up] a long day at the desk.|散個步可以讓整天坐在桌前的時間有個間斷。|hand out;turn into
 
-@break up#3|phr. v.|分手；（樂團）解散|2|phv
+@break up#3|phr. v.|分手；（樂團）解散|2|phv,family
 She [broke up] with her boyfriend last month.|她上個月跟男朋友分手了。|cut out;step out
 They [broke up] after five years together.|他們在一起五年後分手了。|cut out;hang up
 Why did you [break up] with him?|你為什麼跟他分手？|step out;fill in
 My favorite band [broke up] in 2010 after twenty years.|我最喜歡的樂團成軍二十年後，在 2010 年解散了。|cut out;log in
 I heard Tom and Lisa [broke up].|我聽說 Tom 跟 Lisa 分手了。|cut out;hang up
 It's hard to [break up] with someone you work with.|跟同事分手很難。|step out;sign for
+My daughter and her boyfriend [broke up], so she has been crying in her room.|我女兒和男友分手了，所以她一直在房間裡哭。|catch up;fall in love
+They [broke up] a month before the wedding and canceled everything.|他們在婚禮前一個月分手，取消了所有安排。|settle down;make up
+Why did you two [break up]? I thought you were going to get married.|你們兩個為什麼分手？我還以為你們要結婚了。|fall in love;grow up
 
 @disconnect|v.|斷線；斷開（電源、管路）|2|it
 We got [disconnected]. Let me call you again.|我們斷線了，我再打給你一次。|reconnect;unmute
@@ -1022,7 +1028,7 @@ Please don't share the [passcode] with people outside the company.|請不要把�
 The phone asks for a six-digit [passcode].|手機要求輸入六位數密碼。|bandwidth;echo
 For security, change the [passcode] every three months.|為了安全，每三個月更換一次密碼。|bandwidth;echo
 
-@host#1|n./v.|主持人；主辦；主持（會議、活動）|2|meeting,expo,sport
+@host#1|n./v.|主持人；主辦；主持（會議、活動）|2|meeting,expo,sport,family
 The [host] can mute everyone in the meeting.|主持人可以把會議中所有人靜音。|participant;caller
 Who is going to [host] the video call tomorrow?|明天的視訊會議誰來主持？|spell;repeat
 Taiwan will [host] the machine tool show next year.|台灣明年將主辦工具機展。|repeat;spell
@@ -1035,6 +1041,9 @@ Next week we will [host] visitors from two Indian companies at our plant.|下週
 Which city will [host] the next Olympics?|下一屆奧運將由哪個城市主辦？|visit;ban
 Our company is [hosting] a golf day for clients in October.|我們公司十月要為客戶舉辦高爾夫球日。|visit;compete
 As the [host] country, they automatically qualify for the tournament.|身為主辦國，他們自動取得參賽資格。|rival;foreign
+My aunt [hosts] the family dinner every New Year's Eve, and she cooks for twenty people.|每年除夕都由我阿姨作東辦年夜飯，她要煮二十人份。|inherit;babysit
+It's polite to bring fruit or wine for the [host] when you visit someone's home.|去別人家作客時，帶點水果或酒給主人比較有禮貌。|babysitter;orphan
+Who's going to [host] the baby shower, you or her sister?|誰要主辦迎嬰派對，你還是她姊姊？|babysit;adopt
 
 @host#2|n.|（電腦）主機|3|it
 The [host] computer controls all the robots on the line.|主控電腦控制產線上所有的機器人。|participant;caller
@@ -1148,13 +1157,16 @@ The factory can't handle this [volume] of orders.|工廠應付不了這麼大量
 Production [volume] will double after the new line starts.|新產線開工後產量會倍增。|area code;headset
 The [volume] of email I get every day is too much.|我每天收到的 email 量太多了。|signal;battery
 
-@chat|n./v.|（會議的）聊天室；文字訊息；聊天|1
+@chat|n./v.|（會議的）聊天室；文字訊息；聊天|1|family
 I'll post the link in the [chat].|我把連結貼在聊天室。|transcript;audio
 If you can't speak, type your question in the [chat].|如果不方便說話，請把問題打在聊天室。|audio;caller ID
 Let's [chat] about the drawing after the meeting.|會後我們聊一下圖面的事。|mute;dial
 Did you see my message in the [chat]?|你有看到我在聊天室的訊息嗎？|audio;transcript
 We [chatted] about the trade show over coffee.|我們邊喝咖啡邊聊展覽的事。|mute;ring
 Someone asked a question in the [chat], but nobody answered it.|有人在聊天室問了問題，但沒人回答。|audio;transcript
+My mom and my aunt can [chat] on the phone for two hours without a break.|我媽和我阿姨可以在電話上連續聊兩個小時。|cuddle;babysit
+We sat on the balcony and [chatted] about our kids over a cup of tea.|我們坐在陽台上，邊喝茶邊聊孩子的事。|adopt;nap
+I had a nice [chat] with my father-in-law while we were washing the car.|洗車時，我和岳父聊得很愉快。|tantrum;nap
 
 @recording|n.|錄影；錄音；錄影檔|2|meeting
 I missed the meeting. Is there a [recording]?|我錯過了會議，有錄影嗎？|passcode;bandwidth

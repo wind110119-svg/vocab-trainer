@@ -240,7 +240,7 @@ We [sincerely] thank you for your patience during the repair.|我們由衷感謝
 She [sincerely] believed the design was safe, but the test proved her wrong.|她真心相信這個設計是安全的，但測試證明她錯了。|shortly;briefly
 Thank you [sincerely] for your support over the past ten years.|由衷感謝您過去十年來的支持。|shortly;previously
 
-@introduce|v.|介紹|1|expo
+@introduce|v.|介紹|1|expo,family
 Let me [introduce] myself: I'm the new sales engineer for Southeast Asia.|讓我自我介紹一下：我是東南亞區的新業務工程師。|notify;inquire
 I'd like to [introduce] you to Ms. Lin, who will handle your orders from now on.|我想把林小姐介紹給你，之後由她負責你們的訂單。|clarify;inquire
 Could you [introduce] me to the person in charge of purchasing?|你可以把我介紹給負責採購的人嗎？|notify;inquire
@@ -250,6 +250,9 @@ Please allow me to [introduce] our new quality manager, Mr. Huang.|請容我介�
 Could you [introduce] me to the lady from the Turkish company?|可以請你把我介紹給土耳其公司的那位女士嗎？|unveil;exhibit
 He [introduced] himself, gave me his card, and asked about our pumps.|他自我介紹，給了我名片，並詢問我們的泵浦。|occupy;translate
 The host [introduced] every member of the delegation before dinner.|晚餐前，主人介紹了代表團的每一位成員。|advertise;browse
+I'm going to [introduce] my boyfriend to my parents this Sunday, and he's very nervous.|這個星期天我要把男友介紹給爸媽，他非常緊張。|adopt;resemble
+My cousin [introduced] me to her friend, and two years later we got married.|我表姊把她朋友介紹給我，兩年後我們就結婚了。|divorce;resemble
+Let me [introduce] my family: this is my wife, Anna, and these are our twins.|讓我介紹我的家人：這是我太太安娜，這是我們的雙胞胎。|raise;inherit
 
 @contact|v./n.|聯絡；聯絡方式|1|expo
 Please [contact] me if you have any questions about the quotation.|對報價有任何問題，請和我聯絡。|resend;attach
@@ -463,13 +466,16 @@ Grandma was [delighted] when all her grandchildren came home for New Year.|孫�
 He was [delighted] with the birthday card his daughter had drawn.|他很喜歡女兒畫的生日卡，開心得不得了。|ashamed;annoyed
 I'm [delighted] that you two have finally made up; this is wonderful news!|你們倆終於和好，我真的好高興，這真是好消息！|upset;ashamed
 
-@congratulations|n.|恭喜|1
+@congratulations|n.|恭喜|1|family
 [Congratulations] on your promotion to sales director for the Asia region!|恭喜你升任亞洲區業務總監！|apology;reminder
 Please accept our warm [congratulations] on the opening of your new factory.|恭喜貴公司新廠開幕，謹致誠摯祝賀。|apology;reminder
 [Congratulations] to the whole team on passing the ISO audit.|恭喜全體團隊通過 ISO 稽核。|apology;reminder
 I heard you got married last month — [congratulations]!|聽說你上個月結婚了——恭喜！|apology;typo
 The customer sent us a letter of [congratulations] on our 30th anniversary.|客戶寄了一封信，恭賀我們成立 30 週年。|apology;reminder
 [Congratulations] on winning the big order from the German customer.|恭喜拿到德國客戶的大訂單。|apology;priority
+[Congratulations] on your wedding! I hope you'll be very happy together.|恭喜你們結婚！祝你們永遠幸福。|condolences;farewell
+[Congratulations] on becoming a grandfather! Is it a boy or a girl?|恭喜你當爺爺了！是男孩還是女孩？|condolences;farewell
+"[Congratulations], you're having twins!" the doctor said with a smile.|醫生笑著說：「恭喜，你懷了雙胞胎！」|condolences;farewell
 
 @valued|adj.|受重視的；寶貴的|3
 As a [valued] customer, you will receive a 5% discount on spare parts.|身為我們重視的客戶，您購買備品可享 5% 折扣。|pending;timely
@@ -880,13 +886,16 @@ The customer asked for technical [assistance] with the new software.|客戶要�
 Our agent provides [assistance] to customers in Thailand.|我們的代理商為泰國客戶提供協助。|apology;congratulations
 Please contact the front desk for [assistance] with your luggage.|行李方面需要協助，請洽櫃檯。|apology;typo
 
-@favor|n.|幫忙；人情|2
+@favor|n.|幫忙；人情|2|family
 Could you do me a [favor] and check the drawing before Friday?|可以幫我個忙，在週五前看一下圖面嗎？|patience;priority
 I have a [favor] to ask: could you pick up the samples from the airport?|想請你幫個忙：可以去機場拿樣品嗎？|patience;typo
 The supplier did us a [favor] and shipped the parts early.|供應商幫了我們一個忙，提早出貨。|priority;signature
 I owe you a [favor] for helping me last week.|上週你幫了我，我欠你一個人情。|patience;priority
 Asking for a [favor] by email is easier than asking in person.|用 email 請人幫忙比當面開口容易。|priority;recipient
 As a [favor] to an old customer, we will waive the handling fee.|看在老客戶的份上，我們會免收手續費。|status;patience
+Could you do me a [favor] and pick up my kids from kindergarten today?|可以幫我個忙，今天去幼兒園接我的小孩嗎？|chore;visit
+My neighbor asked me for a [favor]: to feed her cat while she visits her mother.|鄰居請我幫個忙：她去看媽媽時幫忙餵貓。|secret;gift
+We do small [favors] for each other all the time; that's what friends are for.|我們常互相幫些小忙，朋友就是這樣嘛。|quarrel;vow
 
 @permission|n.|許可|2|it
 Do we have [permission] to use your logo in our brochure?|我們可以在型錄上使用貴公司的商標嗎？|patience;attention
@@ -942,7 +951,7 @@ What do you [recommend] for someone who doesn't eat spicy food?|不吃辣的人�
 The waiter [recommended] the fish, and it was the best dish of the night.|服務生推薦了魚，結果那是當晚最棒的一道菜。|apologize;digest
 I'd [recommend] sharing one dessert, because the portions are very big.|我建議一份甜點分著吃，因為份量很大。|apologize;remind
 
-@proposal|n.|提案；建議書|2|meeting,rd
+@proposal#1|n.|提案；建議書|2|meeting,rd
 We will send you a [proposal] for the new production line next week.|我們下週會寄新生產線的提案給您。|patience;permission
 The customer accepted our [proposal] to share the cost of the mold.|客戶接受了我們分攤模具費用的提議。|apology;inconvenience
 Please review the [proposal] and send me your comments.|請審閱提案，並把意見寄給我。|patience;favor
@@ -1288,7 +1297,7 @@ Breakfast is [available] only until 10:30, so we have to hurry.|早餐只供應�
 Is this dish [available] without meat? My wife is a vegetarian.|這道菜可以做成不加肉的嗎？我太太吃素。|pending;hungry
 Fresh crab is [available] only in autumn at this restaurant.|這家餐廳只有秋天才供應新鮮螃蟹。|pending;delighted
 
-@invitation|n.|邀請（函）|2|expo
+@invitation|n.|邀請（函）|2|expo,family
 Thank you for the [invitation] to visit your new factory.|謝謝您邀請我們參觀新工廠。|patience;priority
 We would like to send you an [invitation] to our 30th anniversary dinner.|我們想寄給您 30 週年晚宴的邀請函。|apology;inbox
 I'm afraid I have to decline your kind [invitation].|恐怕我得婉拒您的好意邀請。|recipient;typo
@@ -1298,6 +1307,9 @@ Did you get the meeting [invitation] I sent this morning?|你有收到我今天�
 We sent an [invitation] with two free tickets to each of our customers.|我們寄給每位客戶一份邀請函，附上兩張免費門票。|carpet;handshake
 Thank you for your kind [invitation] to dinner; we would love to come.|謝謝您盛情邀請我們吃晚餐，我們很樂意參加。|accent;registration
 Only people with an [invitation] can attend the opening night.|只有持邀請函的人才能參加開幕之夜。|slogan;crowd
+We mailed 150 wedding [invitations], each with a small photo of the two of us.|我們寄出一百五十張喜帖，每張都有我們倆的小照片。|bouquet;gift
+I got an [invitation] to my cousin's wedding, so I have to buy a suit.|我收到表弟的喜帖，所以得去買套西裝。|obituary;allowance
+My daughter made her own birthday party [invitations] and wrote the time and place on them.|我女兒自己做生日派對邀請卡，寫上時間和地點。|candle;balloon
 
 @accept|v.|接受|1|confuse
 We cannot [accept] orders of fewer than 10 pieces.|少於 10 件的訂單我們無法接受。|inquire;assure
@@ -1311,16 +1323,19 @@ Do you [accept] credit cards here, or only cash?|你們這裡收信用卡，還�
 Please [accept] our apology for the late reply.|回覆得晚，請接受我們的道歉。|except;expect
 She was happy to [accept] the job offer.|她很高興地接受了那份工作邀約。|except;expect
 
-@RSVP|abbr.|敬請回覆是否出席|3
+@RSVP|abbr.|敬請回覆是否出席|3|family
 Please [RSVP] by May 10 so we can book enough seats.|請在 5 月 10 日前回覆是否出席，我們才能訂足座位。|cc;bcc
 The invitation says "[RSVP] to Ms. Lin" at the bottom.|邀請函最下方寫著「請向林小姐回覆是否出席」。|typo;memo
 Only 20 people have [RSVP'd] for the customer dinner so far.|目前只有 20 人回覆會出席客戶晚宴。|cc;bcc
 If you can't come, please still [RSVP] and let us know.|如果不能來，也請回覆告訴我們。|cc;bcc
 Did you [RSVP] for the supplier conference next month?|你有回覆下個月供應商大會是否出席嗎？|cc;bcc
 The [RSVP] deadline for the seminar is this Friday.|研討會的出席回覆期限是這週五。|typo;memo
+Please [RSVP] by May 1 so we know how many guests are coming to the wedding.|請在五月一日前回覆是否出席，讓我們知道婚禮有多少賓客。|celebrate;propose
+The birthday invitation says "[RSVP] to Amy's mom," so I called her to say we'd be there.|生日邀請卡上寫著「請回覆艾咪的媽媽」，所以我打電話說我們會去。|marry;apologize
+Half of our relatives never [RSVP], so we don't know how much food to order.|我們有一半的親戚從不回覆是否出席，所以不知道該訂多少餐點。|quarrel;retire
 
 # G 道歉與問題處理
-@apologize|v.|道歉|1|food,mood
+@apologize|v.|道歉|1|food,mood,family
 We [apologize] for the delay in shipping your order.|您的訂單延遲出貨，我們深感抱歉。|hesitate;assist
 I [apologize] for not replying sooner; I was traveling all week.|很抱歉沒早點回覆，我整週都在出差。|assume;assure
 The supplier [apologized] and promised to replace the damaged parts.|供應商道了歉，並承諾更換損壞的零件。|assume;enclose
@@ -1335,6 +1350,7 @@ We [apologize], but the kitchen has run out of beef tonight.|很抱歉，廚房�
 He was too proud to [apologize], so they didn't speak for a year.|他太好面子不肯道歉，所以他們一年沒說話。|gossip;boast
 I want to [apologize] for what I said last night; I was angry.|我想為昨晚說的話道歉，我當時在氣頭上。|forgive;thank
 She [apologized] to her son for losing her temper.|她因為發脾氣向兒子道歉。|forgive;blame
+I [apologized] to my mother-in-law for breaking her favorite teapot.|我打破了婆婆最愛的茶壺，向她道歉。|propose;complain
 
 @apology|n.|道歉|2
 Please accept our [apology] for the late delivery.|對於延遲交貨，請接受我們的道歉。|congratulations;priority
