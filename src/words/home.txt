@@ -24,7 +24,7 @@ She was tired, so she went to her [bedroom] and lay down for an hour.|她累了�
 Street light comes into my [bedroom] at night and keeps me awake.|晚上路燈照進我的臥室，害我睡不著。|garage;kitchen
 The master [bedroom] has a double bed and a large closet.|主臥室有一張雙人床和一個大衣櫃。|doorway;bathroom
 
-@basement|n.|地下室|2|weather
+@basement|n.|地下室|2|weather,site
 We go down to the [basement] to park the car under the building.|我們到地下室停車，就在大樓底下。|balcony;attic
 The [basement] has no windows because it is below the ground.|地下室在地面以下，所以沒有窗戶。|balcony;garden
 After the heavy rain, water ran down the stairs into the [basement].|大雨過後，水沿著樓梯流進地下室。|roof;attic
@@ -34,6 +34,9 @@ He built a small gym in the [basement], one floor below the living room.|他在�
 Water filled the [basement] during the flood, and all the cars there were ruined.|淹水時地下室灌滿了水，裡面的車全毀了。|rooftop;balcony
 Go down to the [basement] if a tornado is coming, because it is under the ground.|龍捲風來時要躲到地下室，因為那裡在地面以下。|rooftop;balcony
 We moved the pump and the electrical box out of the [basement], since floods hit the lowest floor first.|我們把泵浦和電箱搬出地下室，因為淹水總是先淹最低的樓層。|attic;rooftop
+The pumps and the water tank are in the [basement], two floors below the street.|泵浦和水箱在地下室，比馬路低兩層樓。|attic;balcony
+They had to dig six meters down to build the [basement].|他們得往下挖六公尺來蓋地下室。|roof;balcony
+Groundwater comes in through the [basement] walls because the waterproofing has failed.|防水層失效，地下水從地下室的牆滲進來。|attic;rooftop
 
 @attic|n.|閣樓|3
 We climbed a ladder to the [attic] right under the roof.|我們爬梯子上到屋頂正下方的閣樓。|basement;garage
@@ -75,23 +78,29 @@ He walked quietly down the [hallway] so he wouldn't wake his parents.|他輕輕�
 A light in the [hallway] turns on when someone walks to their door.|有人走向家門時，走廊的燈就會亮。|closet;cupboard
 The [hallway] is so narrow that we couldn't carry the sofa through it.|走道太窄，我們沒辦法把沙發搬過去。|ceiling;backyard
 
-@staircase|n.|樓梯|2
+@staircase|n.|樓梯|2|site
 The elevator is broken, so we have to use the [staircase].|電梯壞了，所以我們得走樓梯。|balcony;fence
 The [staircase] has twenty steps and turns to the left halfway up.|這座樓梯有二十階，走到一半會往左轉。|ceiling;roof
 She slipped on the [staircase] and fell down five steps.|她在樓梯上滑倒，摔下五階。|ceiling;fence
 Hold on to the railing when you go up the [staircase].|上樓梯時要扶著欄杆。|roof;closet
 A narrow [staircase] leads from the kitchen down to the basement.|有一道窄窄的樓梯從廚房通往地下室。|ceiling;countertop
 Moving a bed up a spiral [staircase] is almost impossible.|要把床搬上螺旋樓梯幾乎不可能。|balcony;gutter
+A steel [staircase] on the outside wall leads down from each floor in case of fire.|外牆上有一座鋼梯從每層樓往下通，供火災時逃生。|gutter;fence
+The [staircase] is too narrow, so the cabinet must go up by crane.|樓梯太窄，櫃子得用吊車吊上去。|ceiling;roof
+They poured the concrete [staircase] together with the second floor.|他們把混凝土樓梯和二樓樓板一起澆置。|curtain;faucet
 
-@railing|n.|欄杆；扶手|3
+@railing|n.|欄杆；扶手|3|site
 Hold the [railing] when you walk down the wet steps.|走下濕滑的台階時要抓著扶手。|ceiling;doorbell
 The balcony [railing] is 120 centimeters high, so children can't climb over.|陽台欄杆高 120 公分，小孩爬不過去。|doormat;ceiling
 My grandmother can't climb the stairs without a [railing] to hold.|我奶奶爬樓梯時沒有扶手可以抓就上不去。|doorbell;curtain
 We put up a [railing] along the stairs so no one falls off the side.|我們沿著樓梯裝了欄杆，免得有人從側邊掉下去。|doormat;wallpaper
 He leaned on the balcony [railing] and looked down at the street.|他靠在陽台欄杆上，往下看著街道。|ceiling;doorknob
 The metal [railing] is rusty and moves when you put your hand on it.|金屬欄杆生鏽了，手一放上去就會晃。|quilt;wallpaper
+Never climb over the [railing] of the platform to reach a valve.|絕對不要為了碰到閥門而爬過平台的欄杆。|ceiling;gutter
+The steel [railing] along the mezzanine is 1.1 meters high.|夾層邊的鋼製欄杆高 1.1 公尺。|carpet;gutter
+We removed part of the [railing] to lift the pallet onto the second floor.|我們拆掉一段欄杆，好把棧板吊上二樓。|faucet;carpet
 
-@roof|n.|屋頂|1|weather
+@roof|n.|屋頂|1|weather,site
 Rain came through a hole in the [roof] and dripped into the attic.|雨水從屋頂的破洞滲進來，滴到閣樓裡。|floor;carpet
 They put solar panels on the [roof], where there is the most sun.|他們在日照最多的屋頂上裝了太陽能板。|basement;ceiling
 The typhoon blew some tiles off the [roof] and into the street.|颱風把屋頂上的幾片瓦吹落到街上。|floor;hallway
@@ -101,40 +110,55 @@ From the [roof] of our building, you can watch the fireworks in the open air.|�
 The hurricane tore the [roof] off the house, and rain fell straight into the bedroom.|颶風掀掉了房子的屋頂，雨直接落進臥室。|basement;doorway
 Heavy snow on the [roof] can make an old building collapse.|屋頂上厚重的積雪，可能讓老房子倒塌。|basement;hallway
 People climbed onto the [roof] and waited there while the flood filled the rooms below.|洪水淹滿樓下房間時，人們爬上屋頂等待。|basement;hallway
+The [roof] of the factory is made of metal sheets, so rain is very loud inside.|工廠屋頂是鐵皮，下雨時裡面很吵。|floor;basement
+Workers must wear a harness when they repair the [roof].|工人修理屋頂時必須穿安全帶。|floor;basement
+The steel frame is up, and the [roof] will be put on next week.|鋼構已經立好，下週要蓋屋頂。|basement;carpet
 
-@ceiling|n.|天花板|1
+@ceiling|n.|天花板|1|site
 There is a water stain on the [ceiling] above my bed.|我床鋪上方的天花板有一塊水漬。|floor;carpet
 He lay on his back and stared up at the [ceiling].|他仰躺著，盯著天花板看。|basement;carpet
 The [ceiling] is so low that tall people hit their heads.|天花板很低，高個子會撞到頭。|carpet;floor
 You need a ladder to change the light on the [ceiling].|要換天花板上的燈，你需要梯子。|floor;countertop
 We hung a fan from the [ceiling] in the middle of the room.|我們在房間正中央的天花板上吊了一台風扇。|floor;doormat
 A spider is hanging from the [ceiling] by a thin thread.|一隻蜘蛛從天花板上垂著細絲吊下來。|carpet;doormat
+The lights and the sprinklers hang from the [ceiling] of the workshop.|燈具和灑水頭都裝在工場的天花板上。|floor;door
+The machine is 3.5 meters tall and almost touches the [ceiling].|機台高 3.5 公尺，幾乎要碰到天花板了。|floor;door
+Above the [ceiling], there are air ducts, pipes, and hundreds of cables.|天花板上面有風管、水管和好幾百條電線。|door;window
 
-@floor#1|n.|地板|1
+@floor#1|n.|地板|1|site
 She dropped a glass, and it broke on the kitchen [floor].|她把玻璃杯掉了，在廚房地板上摔破了。|ceiling;roof
 Please take off your shoes; I just mopped the [floor].|請脫鞋，我剛拖過地。|ceiling;wall
 The [floor] is cold, so I wear slippers in winter.|地板很冰，所以我冬天會穿拖鞋。|curtain;ceiling
 The baby is crawling on the [floor] and putting everything in his mouth.|寶寶在地板上爬，什麼都往嘴裡放。|ceiling;roof
 Pick your dirty socks up off the [floor], please.|請把你的髒襪子從地板上撿起來。|wall;ceiling
 We sat on the [floor] because there were not enough chairs.|椅子不夠，所以我們坐在地板上。|wall;ceiling
+The [floor] must be flat to within 3 mm before the machine arrives.|機台到貨前，地面的平整度必須在 3 mm 以內。|ceiling;roof
+Drill four holes in the concrete [floor] for the anchor bolts.|在混凝土地面鑽四個孔來裝地腳螺栓。|ceiling;window
+Forklifts have damaged the [floor], so we will repair the holes this weekend.|堆高機把地面壓壞了，我們這個週末要修補坑洞。|ceiling;roof
 
-@floor#2|n.|樓層；樓|1
+@floor#2|n.|樓層；樓|1|site
 I live on the third [floor], so I usually walk up the stairs.|我住三樓，所以通常走樓梯上去。|roof;hallway
 Which [floor] do you live on? I'll press the button for you.|你住幾樓？我幫你按電梯。|street;door
 The building has twelve [floors] and only one elevator.|這棟大樓有十二層樓，卻只有一部電梯。|gate;roof
 Our neighbors on the [floor] above us have two noisy dogs.|我們樓上那層的鄰居養了兩隻很吵的狗。|roof;gate
 The elevator stopped between the fourth and fifth [floors].|電梯停在四樓和五樓之間。|gate;roof
 Rent is usually cheaper on the top [floor] when there is no elevator.|沒有電梯時，頂樓的租金通常比較便宜。|door;fence
+The assembly line is on the second [floor], and the heavy presses are downstairs.|組裝線在二樓，重型壓床在樓下。|step;wall
+This building has a freight elevator that stops on every [floor].|這棟建築有一部每層樓都停的貨梯。|wall;corner
+They are pouring the concrete for the fourth [floor] this week, with two more to go.|他們這週在灌第四層樓的混凝土，還剩兩層。|door;corner
 
-@wall|n.|牆；牆壁|1
+@wall|n.|牆；牆壁|1|site
 He hung a picture on the bedroom [wall].|他在臥室牆上掛了一幅畫。|floor;roof
 The [walls] are so thin that I can hear my neighbor's TV.|牆壁太薄了，我聽得到鄰居的電視聲。|carpet;lamp
 We painted the living room [walls] light blue.|我們把客廳的牆漆成淺藍色。|carpet;window
 Push the bed against the [wall] to make more space.|把床推到靠牆，空間會比較大。|ceiling;roof
 They knocked down the [wall] between the kitchen and the dining room.|他們把廚房和飯廳之間的牆打掉了。|carpet;roof
 My son drew on the [wall] with a red pen while I was cooking.|我在煮飯時，兒子用紅筆在牆上亂畫。|ceiling;lamp
+We must cut an opening in the [wall] to bring the furnace into the building.|我們必須在牆上開一個口，才能把爐子搬進廠房。|curtain;drawer
+The [wall] between the two rooms is made of brick and is 20 cm thick.|兩個房間之間的牆是磚砌的，厚 20 公分。|ceiling;floor
+Leave one meter between the machine and the [wall] so that we can open the back door.|機台和牆壁之間要留一公尺，我們才能打開後門板。|ceiling;roof
 
-@window#2|n.|窗戶|1|car
+@window#2|n.|窗戶|1|car,site
 Open the [window] to let some fresh air in.|打開窗戶，讓新鮮空氣進來。|drawer;cupboard
 Please close the [window]; the rain is coming in.|請關上窗戶，雨打進來了。|drawer;oven
 She sat by the [window] and watched people walking in the street.|她坐在窗邊，看著街上的行人。|cupboard;closet
@@ -144,22 +168,31 @@ My room has no [window], so I never know if it is raining.|我房間沒有窗戶
 Roll down the [window] and ask that man for directions.|把車窗搖下來，跟那位先生問路。|hood;trunk
 A thief broke the car [window] and took the bag on the seat.|小偷打破車窗，把座位上的包包拿走了。|tire;brake
 Don't put your arm out of the [window] while the car is moving.|車子行駛時，不要把手伸出窗外。|hood;mirror
+The [windows] in the office face the workshop, so managers can see the line.|辦公室的窗戶面向現場，主管可以看到產線。|gate;ceiling
+We took out a [window] and lifted the machine in through the hole with a crane.|我們拆掉一扇窗，用吊車把機台從那個洞吊進去。|roof;faucet
+Double glass in the [windows] keeps out the noise of the trucks.|窗戶裝雙層玻璃，隔絕卡車的噪音。|curtain;floor
 
-@fence|n.|圍籬；柵欄|2
+@fence|n.|圍籬；柵欄|2|site
 The dog jumped over the [fence] and ran into the neighbor's garden.|狗跳過圍籬，跑進鄰居的花園。|ceiling;lawn
 We built a wooden [fence] around the backyard to keep the dog in.|我們在後院四周搭了木圍籬，免得狗跑出去。|staircase;lawn
 There is a low [fence] between our yard and the house next door.|我們的院子和隔壁房子之間有一道矮圍籬。|ceiling;staircase
 He painted the garden [fence] white last weekend.|他上週末把花園的柵欄漆成白色。|lawn;backyard
 The neighbors talked to each other over the [fence].|鄰居們隔著圍籬聊天。|ceiling;lawn
 Strong wind knocked down part of the [fence] along the road.|強風吹倒了路邊的一段圍籬。|basement;lawn
+A two-meter [fence] keeps children out of the construction site.|兩公尺高的圍籬不讓小孩進入工地。|ceiling;curtain
+Put up a temporary [fence] before you start to dig.|開挖之前先架設臨時圍籬。|ceiling;carpet
+Drawings of the finished building hang on the [fence] around the site.|工地圍籬上掛著建築完工後的示意圖。|faucet;roof
 
-@gate#4|n.|（院子、圍牆的）大門；柵門|2
+@gate#4|n.|（院子、圍牆的）大門；柵門|2|site
 Please close the garden [gate], or the dog will run out.|請把花園的門關上，不然狗會跑出去。|fence;roof
 The [gate] in the fence was open, so the cows got into our yard.|圍籬的門沒關，所以牛跑進我們的院子。|ceiling;lawn
 He got out of the car to open the [gate] to the driveway.|他下車去打開車道的大門。|roof;lawn
 The front [gate] of the community is locked after midnight.|社區大門過了午夜就會上鎖。|lawn;fence
 The guard at the main [gate] asked me who I was visiting.|大門口的警衛問我要找誰。|attic;roof
 Press the button, and the iron [gate] will slide open for your car.|按下按鈕，鐵門就會滑開讓你的車進來。|ceiling;fence
+The site [gate] is locked at six, so trucks must leave before then.|工地大門六點上鎖，卡車要在那之前離開。|roof;wall
+The factory [gate] slides open to let the container truck in.|工廠大門滑開，讓貨櫃車進來。|ceiling;staircase
+We made the [gate] wider because long trucks could not turn into the yard.|長卡車轉不進廠區，所以我們把大門加寬。|roof;shelf
 
 @pantry|n.|食品儲藏室；食物櫃|3
 We keep rice, noodles, and canned food in the [pantry].|我們把米、麵條和罐頭放在食品儲藏室。|bathroom;wardrobe
@@ -169,13 +202,16 @@ Before the typhoon, she filled the [pantry] with instant noodles and bottled wat
 The [pantry] next to the kitchen is full of cans and jars.|廚房旁邊的食品儲藏室堆滿了罐頭和瓶瓶罐罐。|dresser;bathtub
 Dry food lasts for months in a cool, dark [pantry].|乾糧放在陰涼的食品儲藏室可以保存好幾個月。|bathtub;balcony
 
-@tile|n.|磁磚；瓦片|2
+@tile|n.|磁磚；瓦片|2|site
 One bathroom [tile] is cracked, so water gets under the floor.|浴室有一塊磁磚裂了，所以水滲到地板下。|blanket;curtain
 The kitchen wall is covered with small white [tiles] that are easy to wipe.|廚房的牆貼滿容易擦拭的白色小磁磚。|quilt;curtain
 Wet [tiles] are slippery, so put a mat in front of the shower.|磁磚濕了很滑，所以淋浴間前要放一塊踏墊。|carpet;blanket
 The worker put the floor [tiles] down one by one in straight lines.|工人把地磚一片一片排成直線鋪好。|lamp;blinds
 He dropped a hammer and broke a [tile] on the bathroom floor.|他把鐵鎚掉在地上，敲破了一塊浴室地磚。|rug;towel
 Dirt collects in the lines between the [tiles], so I use an old toothbrush.|磁磚之間的縫隙容易卡髒污，所以我用舊牙刷刷。|pillow;curtain
+A worker tapped each [tile] with a small hammer to find the hollow ones.|工人用小鎚子敲每塊磁磚，找出底下空心的。|curtain;pillow
+The [tiles] on the outside wall are coming loose, so we put a net below them.|外牆磁磚鬆脫了，所以我們在下面架了網子。|carpet;drawer
+Leave a 3 mm gap between the floor [tiles] and fill it later.|地磚之間留 3 mm 的縫，之後再填縫。|curtain;faucet
 
 @wallpaper|n.|壁紙|2
 The [wallpaper] in the bedroom is peeling off at the corners.|臥室壁紙的角落翹起來了。|window;mirror
@@ -185,13 +221,16 @@ Take off the old [wallpaper] before you paint the wall.|刷油漆之前，先把
 Because the wall was damp, the new [wallpaper] came off in a month.|因為牆壁潮濕，新壁紙一個月就掉了。|doormat;mirror
 Ten rolls of [wallpaper] are enough for all four walls of the room.|十捲壁紙就夠貼房間的四面牆。|doormat;mirror
 
-@gutter|n.|（屋簷）排水溝；雨水槽|3
+@gutter|n.|（屋簷）排水溝；雨水槽|3|site
 Leaves blocked the [gutter], and rainwater ran down the wall.|樹葉堵住屋簷的排水槽，雨水沿著牆流下來。|chimney;fence
 The [gutter] along the edge of the roof carries rain to the ground.|屋頂邊緣的雨水槽把雨水引到地面。|railing;chimney
 He climbed a ladder to clean leaves out of the [gutters].|他爬上梯子，清掉屋簷排水槽裡的樹葉。|doorbell;basement
 Clean the [gutter] before the rainy season, or water will pour over the edge of the roof.|雨季前要清理排水溝，不然水會從屋頂邊緣溢出來。|fireplace;railing
 A bird built a nest in the [gutter] just below the roof, and it stopped the water.|有隻鳥在屋簷下的雨水槽築巢，把水擋住了。|fireplace;basement
 The old metal [gutter] rusted through, so rain falls on our front door.|舊的金屬雨水槽鏽穿了，所以雨會滴在我們大門口。|fireplace;carpet
+The [gutter] on the factory roof is too small for heavy typhoon rain.|工廠屋頂的雨水槽太小，應付不了颱風的大雨。|chimney;curtain
+Rainwater flows off the metal roof into the [gutter] and then down a pipe.|雨水從鐵皮屋頂流進雨水槽，再順著管子往下排。|attic;fence
+The [gutter] came loose from the edge of the roof in the strong wind.|強風把雨水槽從屋頂邊緣吹鬆了。|carpet;faucet
 
 # ── 門與出入口 ──
 @doorbell|n.|門鈴|1
@@ -1060,13 +1099,16 @@ After the rainy season, my leather bag was [moldy] and had white spots.|雨季�
 The basement has a [moldy] smell because water got in last year.|地下室有股霉味，因為去年進過水。|spicy;fresh
 
 # ── 浴室 ──
-@toilet|n.|馬桶；廁所|1
+@toilet|n.|馬桶；廁所|1|site
 Don't put paper towels in the [toilet], or it will clog.|不要把擦手紙丟進馬桶，不然會堵住。|mirror;closet
 Please flush the [toilet] after you use it.|上完廁所請沖馬桶。|sink;razor
 The [toilet] keeps running, and water never stops filling its tank.|馬桶一直漏水，水箱的水停不下來。|bathtub;towel
 My son dropped his toy into the [toilet] and tried to flush it.|我兒子把玩具丟進馬桶，還想把它沖掉。|bathtub;mirror
 Put the seat down after you use the [toilet].|上完廁所後把馬桶座放下來。|bathtub;faucet
 Clean under the rim of the [toilet] with a brush.|用刷子清洗馬桶邊緣內側。|curtain;mirror
+The construction site has two mobile [toilets] near the gate.|工地大門附近有兩座流動廁所。|stove;sofa
+When the main pipe was closed, we could not flush the [toilets] on the second floor.|主水管關閉時，二樓的馬桶都不能沖水。|oven;closet
+Move the wall 20 cm so that the [toilet] door can open fully.|把牆移 20 公分，廁所的門才能完全打開。|faucet;pillow
 
 @toilet paper|n.|衛生紙|1
 We are out of [toilet paper]; can you bring a new roll to the bathroom?|衛生紙用完了，你可以拿一捲新的到浴室嗎？|shampoo;toothpaste
@@ -1076,13 +1118,16 @@ In Taiwan, most [toilet paper] can now be flushed down the toilet.|在台灣，�
 Before the storm, people bought huge packs of [toilet paper] with a hundred rolls.|暴風雨來之前，大家搶買一大包上百捲的衛生紙。|shampoo;toothpaste
 Each roll of [toilet paper] lasts our family about three days.|一捲衛生紙我們家大約用三天。|soap;shampoo
 
-@shower#1|n./v.|淋浴；沖澡|1
+@shower#1|n./v.|淋浴；沖澡|1|site
 I take a quick [shower] every morning before work.|我每天早上上班前都會快速沖個澡。|sink;towel
 The water in the [shower] suddenly turned cold while I was washing my hair.|我洗頭髮洗到一半，淋浴的水突然變冷。|toilet;kettle
 A five-minute [shower] uses much less water than a bath.|淋浴五分鐘的用水量比泡澡少很多。|laundry;nap
 He [showered] and changed his clothes after playing basketball.|他打完籃球後沖了澡、換了衣服。|snore;oversleep
 She sings loudly in the [shower] because she likes how the wet tiles echo.|她喜歡濕磁磚的回音，所以會在淋浴時大聲唱歌。|closet;pantry
 Our bathroom has no bathtub, only a [shower] behind a glass door.|我們的浴室沒有浴缸，只有一間有玻璃門的淋浴間。|toilet paper;fireplace
+The new factory has [showers] so that workers can wash after their shift.|新廠設有淋浴間，讓工人下班後可以沖洗。|drawer;stove
+The plumber is installing three [showers] next to the locker room.|水管工正在更衣室旁裝三間淋浴間。|shelf;pillow
+Hot water for the [showers] in the plant comes from the solar heater on the roof.|廠裡淋浴用的熱水來自屋頂的太陽能熱水器。|closet;curtain
 
 @bathtub|n.|浴缸|1
 Fill the [bathtub] with warm water; I want to relax in it.|把浴缸放滿溫水，我想泡澡放鬆一下。|toilet;sink
@@ -1128,13 +1173,16 @@ His scooter has only one [mirror], so he can't see cars coming up on the right.|
 The [mirror] was turned the wrong way, and all I could see was my own face.|後照鏡的角度轉錯了，我只看得到自己的臉。|headlight;horn
 
 # ── 修繕與 DIY ──
-@plumber|n.|水管工；水電工（修水管）|2
+@plumber|n.|水管工；水電工（修水管）|2|site
 The pipe under the sink is leaking, so I called a [plumber].|水槽下的水管漏水，所以我叫了水管工。|locksmith;babysitter
 The [plumber] cleared the blocked toilet in ten minutes.|水管工十分鐘就把堵住的馬桶通好了。|locksmith;electrician
 Our [plumber] replaced the old water pipes in the bathroom.|我們的水管工把浴室的舊水管換掉了。|locksmith;gardener
 A [plumber] charged me NT$1,500 to put in a new faucet.|水管工幫我裝新水龍頭，收了 1,500 元。|locksmith;gardener
 Turn off the main water valve and wait for the [plumber] to stop the leak.|先關掉總水閥，等水管工來止漏。|babysitter;locksmith
 There is no hot water in the shower, so the [plumber] is checking the pipes.|淋浴間沒有熱水，所以水管工正在檢查水管。|gardener;babysitter
+The [plumber] connected the cooling water pipes to our new machine.|水管工把冷卻水管接到我們的新機台。|electrician;gardener
+The [plumber] cut into the wrong pipe, and water sprayed all over the site.|水管工切錯管子，水噴得整個工地都是。|carpenter;painter
+Before the floor is tiled, the [plumber] must put in all the drain pipes.|鋪地磚之前，水管工必須先把排水管全部配好。|electrician;gardener
 
 @handyman|n.|（做各種小修繕的）雜工；修繕師傅|3
 Our [handyman] can fix doors, paint walls, and hang shelves.|我們的修繕師傅會修門、刷牆，也會釘層架。|tenant;babysitter
@@ -1152,29 +1200,38 @@ The [locksmith] opened my door in one minute without a key.|鎖匠沒用鑰匙�
 There is a [locksmith] on the corner who cuts keys while you wait.|街角有個鎖匠，打鑰匙立等可取。|tenant;plumber
 The key broke inside the lock, and only a [locksmith] could get it out.|鑰匙斷在鎖裡，只有鎖匠拿得出來。|plumber;electrician
 
-@renovate|v.|翻修；整修|2
+@renovate|v.|翻修；整修|2|site
 We are going to [renovate] the old kitchen with new cabinets and tiles.|我們打算翻修舊廚房，換上新的櫥櫃和磁磚。|evict;tidy up
 They bought a thirty-year-old apartment and [renovated] it before moving in.|他們買了三十年的老公寓，整修後才搬進去。|sublet;evict
 It took four months to [renovate] the house, including a new roof and floors.|整修房子花了四個月，包括新的屋頂和地板。|mop;rent
 The neighbors are [renovating], so we hear drilling all day.|鄰居在裝修，所以我們整天都聽到鑽孔聲。|oversleep;nap
 The landlord raised the rent after he [renovated] the bathroom.|房東翻修浴室後就漲了房租。|sublet;evict
 You need permission from the building committee before you [renovate] your home.|裝修房子前，要先取得管委會同意。|sweep;tidy up
+We [renovated] the old workshop and turned it into a training center.|我們整修舊工場，改成訓練中心。|sweep;rent
+They will [renovate] one floor at a time so that the office can stay open.|他們會一層一層整修，讓辦公室照常營運。|wipe;evict
+It costs less to [renovate] the plant than to build a new one.|整修廠房比蓋新廠便宜。|vacuum;fold
 
-@hammer|n.|鐵鎚；榔頭|1
+@hammer|n.|鐵鎚；榔頭|1|site
 Hit the nail with a [hammer], not with your shoe.|用鐵鎚敲釘子，不要用鞋子敲。|screwdriver;pliers
 He missed the nail and hit his thumb with the [hammer].|他沒敲中釘子，鐵鎚敲到大拇指。|paintbrush;tape measure
 You need a [hammer] and some nails to hang this picture.|掛這幅畫需要鐵鎚和幾根釘子。|sponge;ladle
 The head of the [hammer] is made of steel, and the handle is wood.|鐵鎚的頭是鋼做的，柄是木頭。|sandpaper;rope
 He used a [hammer] to break the old tiles off the wall.|他用鐵鎚把牆上的舊磁磚敲下來。|paintbrush;tape measure
 The neighbor's [hammer] went bang, bang, bang all morning.|鄰居的鐵鎚砰砰砰地敲了一整個早上。|paintbrush;sandpaper
+The mason tapped the brick into place with the handle of his [hammer].|泥水匠用鐵鎚的柄把磚塊敲到定位。|tape measure;saw
+Use a rubber [hammer] to knock the floor tiles level.|用橡膠鎚把地磚敲平。|broom;pliers
+He hit his thumb with the [hammer] while nailing the boards.|他釘木板時，鐵鎚打到自己的拇指。|tape measure;mop
 
-@nail#1|n.|釘子|1
+@nail#1|n.|釘子|1|site
 Hammer a [nail] into the wall to hang the clock.|在牆上釘一根釘子來掛時鐘。|hinge;tile
 Be careful: there is a sharp [nail] sticking out of the board.|小心，木板上有根尖尖的釘子突出來。|sponge;tile
 The picture fell because the [nail] was too small to hold it.|畫掉下來，因為釘子太小撐不住。|tile;lamp
 He pulled the old [nails] out of the wood with pliers.|他用鉗子把木頭上的舊釘子拔出來。|tile;glue
 She stepped on a rusty [nail] and went to the doctor.|她踩到生鏽的釘子，去看了醫生。|sponge;cushion
 The box is closed with six [nails], so bring a hammer to open it.|這個箱子用六根釘子釘住，帶鐵鎚來開。|clothespin;zipper
+Pull all the [nails] out of the old boards before you throw them away.|舊木板丟掉之前，先把釘子全部拔出來。|battery;hook
+He stepped on a [nail] at the site, and it went through his shoe.|他在工地踩到釘子，刺穿了鞋底。|tile;brick
+The carpenter held three [nails] in his mouth and hammered in the fourth.|木工嘴裡含著三根釘子，正在敲第四根。|tile;curtain
 
 @pliers|n.|鉗子；老虎鉗|2
 He held the wire tight with a pair of [pliers].|他用鉗子緊緊夾住鐵絲。|hammer;tape measure
@@ -1184,13 +1241,16 @@ Squeeze the handles of the [pliers] to cut the wire.|握緊鉗子的把手，把
 This pair of [pliers] is rusty and won't open.|這把鉗子生鏽了，打不開。|gloves;ladder
 She bent the thick wire into a hook with [pliers].|她用鉗子把粗鐵絲彎成掛鉤。|scissors;paintbrush
 
-@tape measure|n.|捲尺|2
+@tape measure|n.|捲尺|2|site
 Use a [tape measure] to check if the sofa will fit through the door.|用捲尺量一下沙發能不能過得了門。|hammer;ladder
 The [tape measure] says the wall is 3.2 meters long.|捲尺量出來牆壁長 3.2 公尺。|ladder;flashlight
 Hold one end of the [tape measure] while I walk to the other wall.|你拉住捲尺的一端，我走到另一面牆。|hammer;paintbrush
 I always take a [tape measure] to the furniture store to check the sizes.|我去家具店都會帶捲尺確認尺寸。|screwdriver;hammer
 He pulled out the [tape measure] and wrote down the height of the window.|他拉出捲尺，記下窗戶的高度。|sandpaper;pliers
 Without a [tape measure], I had to guess the width of the closet.|沒有捲尺，我只能猜衣櫃的寬度。|screwdriver;flashlight
+Use a [tape measure] to check that the doorway is wide enough for the machine.|用捲尺量門口，確認寬度夠機台通過。|hammer;screwdriver
+The end of my [tape measure] is bent, so the reading is 2 mm wrong.|我的捲尺前端彎了，所以讀數差了 2 mm。|saw;pliers
+Hold the other end of the [tape measure] against the wall, please.|請把捲尺另一端抵在牆上。|flashlight;mop
 
 @sandpaper|n.|砂紙|2
 Rub the wood with [sandpaper] until it feels smooth.|用砂紙磨木頭，直到摸起來光滑。|glue;tissue
@@ -1200,13 +1260,16 @@ Use fine [sandpaper] between two coats of paint.|兩層漆之間要用細砂紙�
 The [sandpaper] wore out after I rubbed down two chairs with it.|磨完兩張椅子後，砂紙就磨壞了。|hammer;wallpaper
 His hands are as rough as [sandpaper].|他的手粗得跟砂紙一樣。|tissue;sponge
 
-@saw|n./v.|鋸子；鋸|2
+@saw|n./v.|鋸子；鋸|2|site
 Cut the board in half with a [saw].|用鋸子把木板鋸成兩半。|hammer;screwdriver
 He [sawed] the legs of the table to make it shorter.|他把桌腳鋸短了。|glue;fold
 The [saw] has sharp teeth, so keep it away from children.|鋸子有鋒利的鋸齒，別讓小孩碰到。|pliers;tape measure
 We [sawed] the dead tree into short pieces for firewood.|我們把枯樹鋸成一段段當柴火。|sweep;fold
 This [saw] can't cut metal, only wood.|這把鋸子不能切金屬，只能鋸木頭。|hammer;paintbrush
 There was fine wood dust on the floor under the [saw].|鋸子下面的地板上有細細的木屑。|paintbrush;wrench
+The carpenter cut the boards to length with an electric [saw].|木工用電鋸把木板裁成需要的長度。|hammer;screwdriver
+A concrete [saw] with a diamond blade cut a new doorway in the wall.|用裝了鑽石鋸片的混凝土切割鋸，在牆上切出新的門口。|broom;hammer
+Don't [saw] the wood inside the office; the dust will go everywhere.|不要在辦公室裡鋸木頭，木屑會飛得到處都是。|mop;sweep
 
 @DIY|n.|自己動手做|2|sport
 He is good at [DIY] and built all the shelves himself.|他很會自己動手做，所有架子都是自己做的。|housework;shopping
@@ -1219,13 +1282,16 @@ He loves [DIY] and built his own surfboard in the garage.|他熱愛自己動手�
 Making a wooden bench is a good [DIY] project for the weekend.|做一張木製長椅是很適合週末的 DIY 計畫。|fitness;camping
 She watches [DIY] videos to learn how to make her own candles.|她看 DIY 影片，學怎麼自己做蠟燭。|travel;cooking
 
-@soundproof|adj.|隔音的|3
+@soundproof|adj.|隔音的|3|site
 The room is [soundproof], so nobody can hear me play the drums.|這房間有隔音，所以沒人聽得到我打鼓。|waterproof;fireproof
 We put in [soundproof] windows because the street is so noisy.|馬路太吵，所以我們裝了隔音窗。|waterproof;furnished
 The walls aren't [soundproof], and I can hear my neighbor sneeze.|牆壁沒有隔音，連鄰居打噴嚏我都聽得到。|waterproof;crooked
 She practices the piano in a [soundproof] room so she won't disturb anyone.|她在隔音的房間練鋼琴，才不會吵到別人。|waterproof;fireproof
 A thick, [soundproof] door keeps the TV noise out of the bedroom.|厚厚的隔音門讓電視聲傳不進臥室。|waterproof;wobbly
 Is there a cheap way to make my apartment [soundproof]? The traffic keeps me awake.|有沒有便宜的方法能讓公寓隔音？車聲吵得我睡不著。|fireproof;spacious
+The meeting room next to the press shop needs [soundproof] walls.|沖壓工場旁的會議室需要隔音牆。|muddy;greasy
+The generator stands in a [soundproof] box so that neighbors can sleep.|發電機放在隔音箱裡，鄰居才能好好睡覺。|spotless;leaky
+The new windows are almost [soundproof]; I can't hear the trucks anymore.|新窗戶幾乎完全隔音，我再也聽不到卡車聲了。|greasy;leaky
 
 # ── 房子的狀況與形容 ──
 @creak|v./n.|（木頭、門）嘎吱作響|3
@@ -1252,7 +1318,7 @@ The old fence is [crooked] and leans toward the road.|舊圍籬歪歪的，往�
 The wallpaper lines are [crooked] because he started from the wrong corner.|壁紙的線條歪了，因為他從錯的角落開始貼。|straight;stuffy
 After the earthquake, all the pictures on the wall were [crooked].|地震過後，牆上的畫全都歪了。|damp;furnished
 
-@damp|adj.|潮濕的；微濕的|2|weather
+@damp|adj.|潮濕的；微濕的|2|weather,site
 The walls feel [damp] after a week of rain, and mold is growing.|下了一週的雨，牆壁摸起來潮潮的，還長了黴。|dusty;drafty
 Clean the screen with a [damp] cloth, not a wet one.|用微濕的布擦螢幕，不要用濕答答的布。|greasy;filthy
 My clothes are still a little [damp], so leave them on the line.|我的衣服還有點潮，先繼續晾著。|crooked;dry
@@ -1262,6 +1328,9 @@ A dehumidifier helps when the air in the house is too [damp].|家裡空氣太潮
 The walls feel [damp] in the rainy season, and mold grows on them.|雨季時牆壁摸起來濕濕的，還會發霉。|crisp;dry
 My socks were still [damp] this morning because there was no sun to dry them.|因為沒有太陽曬，我的襪子今天早上還是微濕。|dry;scorching
 A cold, [damp] wind blew in from the sea and left our clothes slightly wet.|又濕又冷的海風吹來，把我們的衣服弄得有點濕。|scorching;dry
+The concrete is still [damp], so the floor paint will not stick.|混凝土還潮濕，地坪漆會附著不住。|spotless;cozy
+Store the cement in a dry place, because it gets hard in [damp] air.|水泥要存放在乾燥處，因為在潮濕空氣中會結塊。|stuffy;tidy
+A [damp] patch on the ceiling shows that the pipe above it is leaking.|天花板上有一塊濕痕，表示上面的管子在漏水。|cozy;tidy
 
 @drafty|adj.|有冷風灌入的；漏風的|3
 This old house is [drafty] in winter; cold air comes in around the windows.|這棟老房子冬天會漏風，冷空氣從窗邊灌進來。|stuffy;furnished
@@ -1279,7 +1348,7 @@ The carpet by the front door is [worn out] after ten years of footsteps.|大門�
 His jeans were so [worn out] that his knees showed through.|他的牛仔褲磨破到膝蓋都露出來了。|locked out;spotless
 The rubber gloves are [worn out], so water gets in when I wash dishes.|橡膠手套破了，我洗碗時水會跑進去。|locked out;brand-new
 
-@overflow|v.|溢出；滿出來|2|weather
+@overflow|v.|溢出；滿出來|2|weather,site
 Turn off the water before the bathtub [overflows].|浴缸的水滿出來之前先關水。|melt;shrink
 The toilet [overflowed], and water covered the bathroom floor.|馬桶的水滿出來，浴室地板都是水。|shrink;creak
 She left the faucet on, and the sink [overflowed].|她忘了關水龍頭，水槽的水溢了出來。|creak;melt
@@ -1289,6 +1358,9 @@ Leaves blocked the drain, so the balcony [overflowed] into the living room durin
 The river may [overflow] tonight if the heavy rain continues.|如果大雨持續，今晚河水可能會溢出來。|evaporate;freeze
 Leaves blocked the drain, and rainwater [overflowed] onto the road.|樹葉堵住排水溝，雨水溢到馬路上。|evaporate;thaw
 The reservoir was so full after the typhoon that it began to [overflow].|颱風過後水庫滿到開始溢流。|freeze;dry out
+The pump failed, and the pit [overflowed] onto the workshop floor.|泵浦故障，地坑的水滿出來流到工場地上。|shrink;evaporate
+Close the valve when the tank is full, or it will [overflow].|水塔滿了就關閥，不然會溢出來。|dry;shrink
+The street drain was blocked, so it [overflowed] into the loading area.|路邊排水溝堵住，水溢到卸貨區。|freeze;fold
 
 @rearrange|v.|重新擺放；重新安排|2
 Let's [rearrange] the furniture so the sofa faces the window.|我們把家具重新擺一下，讓沙發面對窗戶。|rinse;evict
@@ -1306,7 +1378,7 @@ The study felt [cramped] after we put a second desk in it.|書房放進第二張
 With all these boxes, the hallway is too [cramped] for two people to pass.|走道堆了這些箱子，窄到兩個人沒辦法錯身。|spacious;drafty
 We moved to a bigger place because our old one was too [cramped] for a baby.|舊家太擠，沒空間養小孩，所以我們搬到大一點的地方。|spacious;cozy
 
-@vacant|adj.|空著的；沒人住的|2|car
+@vacant|adj.|空著的；沒人住的|2|car,site
 The apartment upstairs has been [vacant] since the family moved out.|那家人搬走後，樓上的公寓就一直空著。|crowded;noisy
 Is the room still [vacant], or has someone already rented it?|那個房間還空著嗎？還是已經有人租了？|taken;crooked
 Nobody lives in the [vacant] house, and the garden is full of weeds.|那棟空屋沒人住，花園長滿雜草。|cozy;crowded
@@ -1316,6 +1388,9 @@ The shop below us has been [vacant] for a year, with a "For Rent" sign on the do
 A green light above the space means it is [vacant] and you can park there.|車位上方亮綠燈，表示是空位，可以停車。|occupied;reserved
 We drove around three floors before we found a [vacant] parking space.|我們繞了三層樓，才找到一個空車位。|occupied;congested
 The word "[vacant]" on the taxi's window tells you that nobody is inside.|計程車窗上顯示「空車」，表示裡面沒有乘客。|occupied;congested
+The land next to our plant is [vacant], and we want to buy it.|我們廠旁邊的土地是空地，我們想買下來。|furnished;crowded
+We moved the old machines into a [vacant] building in the industrial park.|我們把舊機台搬到工業區一棟空置的建築裡。|furnished;crowded
+Nobody has used the [vacant] warehouse for two years, so check the roof first.|那座空倉庫兩年沒人用了，所以要先檢查屋頂。|busy;brand-new
 
 @shabby|adj.|破舊的；簡陋的|3
 The hotel looked [shabby], with old carpets and paint falling off the walls.|那家旅館看起來很破舊，地毯老舊，牆上的油漆也剝落了。|brand-new;spotless
@@ -1334,29 +1409,38 @@ Is the studio [furnished], or do I need to buy a table and chairs?|這間套房�
 The owner rents the house [furnished], even down to the pots and pans.|屋主連家具一起出租，連鍋子都有。|cramped;empty
 
 # ── 租屋、搬家與鄰居 ──
-@landlord|n.|房東|1
+@landlord|n.|房東|1|site
 I pay my [landlord] 12,000 a month for this room.|這個房間我每個月付房東 12,000 元。|tenant;plumber
 The [landlord] owns three apartments and rents them all out.|這位房東有三間公寓，全都出租。|tenant;plumber
 Ask the [landlord] before you paint the walls of a rented room.|在租來的房間刷牆之前，要先問房東。|locksmith;tenant
 Our [landlord] kept part of the deposit because we broke a window.|我們打破一扇窗，所以房東扣了部分押金。|roommate;babysitter
 The [landlord] raised the rent by 5% this year.|房東今年把房租調漲了 5%。|tenant;handyman
 When the air conditioner broke, the [landlord] paid for a new one because it was his property.|冷氣壞了，因為是房東的財產，所以由他出錢換新的。|visitor;tenant
+The [landlord] agreed to let us build a loading dock behind the factory.|房東同意讓我們在廠房後面蓋卸貨平台。|babysitter;guest
+Ask the [landlord] who pays for the repair of the factory roof.|問一下房東，廠房屋頂的修理費由誰付。|guest;burglar
+Our [landlord] owns the whole building, and we rent two floors from him.|整棟大樓都是房東的，我們向他租了兩層。|roommate;tenant
 
-@tenant|n.|房客；租客|2
+@tenant|n.|房客；租客|2|site
 The landlord found a new [tenant] to rent the room.|房東找到新房客來租那個房間。|owner;plumber
 The last [tenant] moved out without paying two months of rent.|上一個房客沒付兩個月的房租就搬走了。|landlord;plumber
 [Tenants] must tell the owner one month before they leave.|房客要在搬走前一個月通知屋主。|guard;landlord
 She has been a quiet [tenant] and always pays her rent on time.|她是個安靜的房客，總是準時付房租。|landlord;gardener
 The owner asks every [tenant] for two months' deposit.|屋主向每位房客收兩個月押金。|landlord;locksmith
 Under the lease, the [tenant] pays the water and electricity bills to the landlord.|依照租約，水電費由房客付給房東。|visitor;neighbor
+The former [tenant] left anchor bolts sticking out of the factory floor.|前一個租戶留下幾根凸出廠房地面的地腳螺栓。|landlord;roommate
+Each [tenant] in the building pays for a share of the elevator repairs.|大樓裡每個租戶都要分攤電梯維修費。|burglar;plumber
+The [tenant] must ask the owner before he changes the walls of the workshop.|租戶要改動工場的牆，必須先問過屋主。|landlord;burglar
 
-@lease|n./v.|租約；租賃|2
+@lease|n./v.|租約；租賃|2|site
 I signed a one-year [lease] for the apartment.|我簽了這間公寓的一年租約。|roommate;receipt
 Read the [lease] carefully; it says you can't keep pets.|仔細看租約，上面寫不能養寵物。|key;deposit
 Our [lease] ends in June, so we need to renew it or move.|我們的租約六月到期，所以要續約或搬家。|deposit;furniture
 If you break the [lease] and leave early, you lose your deposit.|如果你違反租約提早搬走，押金就拿不回來。|key;rent
 The [lease] shows the monthly rent and the names of both sides.|租約上寫明每月租金和雙方姓名。|key;doorbell
 They [leased] the house for three years instead of buying it.|他們租了那棟房子三年，而沒有買下來。|renovate;evict
+Our [lease] on the factory ends in March, so we must renew it or move.|我們廠房的租約三月到期，必須續約或搬走。|curtain;chore
+Under the [lease], we must remove our machines and repair the floor when we leave.|依租約規定，我們搬走時必須移走機台並修好地板。|chore;grocery
+Read the [lease] carefully before you drill holes in the landlord's walls.|在房東的牆上鑽孔之前，先仔細看租約。|recipe;laundry
 
 @evict|v.|（把房客）趕走；勒令搬遷|3
 The landlord [evicted] him because he hadn't paid rent for six months.|他六個月沒付房租，所以房東把他趕走了。|renovate;decorate
@@ -1660,13 +1744,16 @@ She [pruned] the plant too much, and it had only three leaves left.|她把植物
 Cut just above a bud when you [prune] a branch.|修剪枝條時，要剪在芽點的正上方。|plant;paint
 If you don't [prune] the bushes, their long branches will block the path.|樹叢如果不修剪，長長的枝條會擋住小路。|plant;water
 
-@shovel|n./v.|鏟子；鏟|2
+@shovel|n./v.|鏟子；鏟|2|site
 Dig a hole for the tree with a [shovel].|用鏟子挖一個洞來種樹。|broom;watering can
 He broke the handle of the [shovel] while he was digging in hard ground.|他在硬土上挖洞時，把鏟子的柄弄斷了。|ladle;hammer
 We [shoveled] the sand into bags to stop the water.|我們把沙子鏟進袋子裡擋水。|fold;scrub
 Use the [shovel] to move the soil into the flower bed.|用鏟子把土移到花圃裡。|broom;hammer
 In Canada, he [shovels] snow from his driveway every winter morning.|他在加拿大，冬天每天早上都要鏟車道上的雪。|mop;fold
 The kids dug a big hole on the beach with a plastic [shovel].|孩子們用塑膠鏟在沙灘上挖了一個大洞。|umbrella;sponge
+A worker used a [shovel] to spread the wet concrete into the corners.|工人用鏟子把濕混凝土推到角落。|broom;hammer
+Two men [shoveled] sand into the mixer all morning.|兩個人整個早上都在把沙鏟進攪拌機。|sweep;hammer
+The excavator can't reach this corner, so dig it with a [shovel].|挖土機挖不到這個角落，用鏟子挖吧。|saw;pliers
 
 # ── 小物品與日常 ──
 @scissors|n.|剪刀|1

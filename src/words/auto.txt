@@ -393,13 +393,16 @@ The yellow light on the [signal tower] tells the operator that parts are running
 The customer wants a buzzer on top of the [signal tower], besides the three colors.|除了三種顏色，客戶還要在三色警示燈頂端加裝蜂鳴器。|foreline;ball screw
 Mount the [signal tower] on the highest point of the machine so everyone notices it.|把三色警示燈裝在機器的最高處，讓大家都注意得到。|drip pan;anchor bolt
 
-@footprint#1|n.|（設備的）佔地面積|2|mfg,semi
+@footprint#1|n.|（設備的）佔地面積|2|mfg,semi,site
 Cleanroom space is expensive, so customers want machines with a small [footprint].|無塵室空間很貴，所以客戶想要佔地面積小的機台。|torque;payload
 The new model has the same output but takes up a 20 percent smaller [footprint].|新機型產出相同，佔地面積卻小了 20%。|voltage;cycle time
 We put the cabinet on top of the machine to reduce its [footprint].|我們把電控箱放在機器上方，以縮小佔地面積。|height;resolution
 What is the [footprint] of the machine? We only have 3 by 4 meters of floor.|這台機器的佔地面積多大？我們只有 3 乘 4 公尺的地面。|warranty;frequency
 Leave 1 meter for service around the machine, in addition to its [footprint].|除了機器本身的佔地面積，周圍還要留 1 公尺的維修空間。|cycle time;payload
 Stacking the two chambers vertically cuts the [footprint] in half.|把兩個腔體上下堆疊，佔地面積就減少一半。|weight;base pressure
+Draw the [footprint] of each machine on the floor with tape before moving day.|搬遷日之前，先用膠帶在地上畫出每台機台的佔地範圍。|throughput;uptime
+The new pump room has a [footprint] of only 12 square meters.|新的泵浦間佔地只有 12 平方公尺。|payload;uptime
+A taller rack stores more goods on the same [footprint].|較高的料架在相同的佔地面積上可以放更多貨。|cycle time;vacuum
 
 @hook up|phr. v.|接上（電、氣、水等管線）；連接|2|service
 [Hook up] the power, air, and cooling water before you start the machine.|啟動機器之前，先把電、氣和冷卻水接上。|fill in;throw away
@@ -902,13 +905,16 @@ An [autonomous] taxi came to pick us up, and nobody was in the front seat.|一�
 The [autonomous] bus uses sensors to stop when somebody walks in front of it.|自動駕駛巴士用感測器偵測，有人走到前面就會停下。|overloaded;abandoned
 Insurance rules must change before [autonomous] vehicles can carry people without a driver.|無人駕駛的自駕車要能載客，保險規定必須先修改。|manual;second-hand
 
-@obstacle|n.|障礙物；阻礙|2|safety
+@obstacle|n.|障礙物；阻礙|2|safety,site
 The laser scanner sees an [obstacle] in the path, and the robot stops.|雷射掃描器看到路徑上有障礙物，機器人就停下來。|algorithm;schedule
 Someone left a chair in the aisle, and the AMR drove around the [obstacle].|有人把椅子留在走道上，自主移動機器人繞過了這個障礙物。|deadline;ceiling
 Plan the path so that the arm passes 50 mm above the highest [obstacle].|規劃路徑時，要讓手臂從最高的障礙物上方 50 mm 通過。|voltage;temperature
 High cost is the biggest [obstacle] to automation in small factories.|高成本是小工廠自動化最大的阻礙。|advantage;shortcut
 Remove every [obstacle] from the emergency exit right away.|立刻清除緊急出口前的所有障礙物。|deadline;shortcut
 A lack of English skills should not be an [obstacle] to your career.|英文能力不足不該成為你職涯的阻礙。|advantage;key
+A water pipe near the ceiling was the only [obstacle] on the moving route.|天花板附近的一根水管是搬運路線上唯一的障礙物。|gripper;sensor
+Remove [obstacles] such as pallets and hoses before the machine is moved in.|機台搬進來之前，先清掉棧板、軟管這類障礙物。|sensor;encoder
+The old foundation is an [obstacle]: we must break it before we dig.|舊地基是個障礙，我們得先把它打掉才能開挖。|actuator;interlock
 
 @machine tending|n.|機台上下料（由機器人替機器取放工件）|3|mfg
 In [machine tending], a robot loads raw parts into the lathe and takes out the finished ones.|機台上下料時，機器人把毛胚放進車床，再取出加工好的零件。|preventive maintenance;market research
@@ -927,13 +933,16 @@ Good lighting is half of the work in [machine vision].|在機器視覺中，把�
 The [machine vision] system reads the code on every box and rejects the wrong ones.|機器視覺系統讀取每個箱子上的條碼，並剔除錯誤的箱子。|compressed air;motion control
 [Machine vision] checks 600 bottles per minute, much faster than a human inspector.|機器視覺每分鐘檢查 600 個瓶子，比人工檢驗員快得多。|market research;customer service
 
-@lighting|n.|照明；打光|1|safety
+@lighting|n.|照明；打光|1|safety,site
 Change the [lighting] from the top to the side, and the scratches will show up.|把打光從上方改到側面，刮痕就會顯現出來。|coolant;packaging
 Poor [lighting] on the stairs can cause people to fall.|樓梯照明不足可能會害人跌倒。|ventilation;insulation
 The camera is good, but the [lighting] is uneven, so one corner of the image is dark.|相機很好，但打光不均，所以影像有一角是暗的。|paint;packaging
 We changed the workshop [lighting] to LED and saved 40 percent of the electricity.|我們把廠房照明換成 LED，省下 40% 的電。|furniture;wiring
 Sunlight changes during the day, so use a cover and your own [lighting].|日光在一天中會變化，所以要加遮罩並使用自己的光源。|ventilation;schedule
 Soft [lighting] makes the restaurant feel warm and quiet.|柔和的燈光讓餐廳感覺溫暖又安靜。|delivery;traffic
+The [lighting] in the warehouse is too weak to read the labels.|倉庫的照明太暗，看不清標籤。|suction;vibration
+Good [lighting] on the site is necessary for work at night.|夜間施工時，工地一定要有良好的照明。|suction;cooling
+We changed all the factory [lighting] to LED and cut the power bill by half.|我們把工廠照明全換成 LED，電費省了一半。|vacuum;friction
 
 @backlight|n.|背光（從物體後方打光）|2
 A [backlight] behind the part makes its outline look sharp and black.|零件後方的背光讓輪廓看起來又黑又清晰。|trigger;heat sink

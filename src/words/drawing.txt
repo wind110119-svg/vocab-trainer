@@ -18,13 +18,16 @@ Fully define the [sketch] before you extrude it.|擠出之前，先把草圖完�
 The customer sent a hand [sketch] instead of a proper drawing.|客戶寄來一張手繪草圖，而不是正式圖面。|hole;depth
 Can you [sketch] the layout so we can discuss it?|你可以先把配置畫個草圖，讓我們討論嗎？|deburr;knurl
 
-@blueprint|n.|藍圖；設計圖|2
+@blueprint|n.|藍圖；設計圖|2|site
 Old [blueprints] of the factory are kept in the archive room.|工廠的舊藍圖都保存在檔案室。|fillet;taper
 This plan serves as a [blueprint] for the new production line.|這份計畫就是新產線的藍圖。|fillet;runout
 We rebuilt the old press by following the original [blueprints].|我們照著原始藍圖把這台舊壓床重建起來。|fillet;arc
 The technician unrolled the [blueprint] on the table.|技術員把藍圖攤開在桌上。|taper;runout
 This report is a [blueprint] for reducing our energy use.|這份報告是我們降低能源用量的藍圖。|runout;fillet
 The architect's [blueprints] show where each machine will stand.|建築師的藍圖標出了每台機器擺放的位置。|taper;knurl
+The [blueprint] shows the size and position of every room in the plant.|藍圖標示了廠房每個房間的大小和位置。|tolerance;thread
+Keep a copy of the [blueprint] on the site so the workers can check it.|工地要放一份藍圖，讓工人可以查看。|chamfer;tolerance
+There is a pipe here that is not on the [blueprint] of the old building.|這裡有一條管子，舊建築的藍圖上並沒有。|datum;surface
 
 @detail drawing|n.|零件圖；細部圖|2
 Each machined part needs its own [detail drawing] showing all dimensions.|每個加工件都需要一張標出全部尺寸的零件圖。|hatching;leader line
@@ -577,7 +580,7 @@ If you double the [length] of a bar, it stretches twice as much under the same p
 The [length] of a pendulum decides how long each swing takes.|擺的長度決定每次擺動要多久。|color;weight
 Speed is the [length] of the path divided by the time.|速率是路徑的長度除以時間。|width;weight
 
-@width|n.|寬度|1|math
+@width|n.|寬度|1|math,site
 The [width] of the keyway is 8 mm.|鍵槽寬度是 8 mm。|angle;roughness
 The belt [width] must match the groove of the pulley.|皮帶寬度必須配合皮帶輪的溝槽。|roughness;quantity
 The door [width] is only 900 mm, so the machine must be taken apart.|門寬只有 900 mm，所以機器必須拆開才能搬進去。|angle;roughness
@@ -587,8 +590,11 @@ Measure the [width] of the groove before ordering the seal.|訂油封之前，�
 The area is 60 cm² and the length is 12 cm, so the [width] is 5 cm.|面積是 60 平方公分，長 12 公分，所以寬是 5 公分。|perimeter;volume
 If you keep the length and double the [width] of a rectangle, its area doubles.|長方形的長不變、寬變成兩倍，面積就變成兩倍。|angle;weight
 The road is 8 meters in [width], enough for two trucks side by side.|這條路寬 8 公尺，夠兩輛卡車並排。|depth;height
+Measure the [width] of the corridor at its narrowest point.|量走廊最窄處的寬度。|depth;radius
+The door has a [width] of 2.4 meters, just enough for the machine to pass.|門寬 2.4 公尺，剛好夠機台通過。|weight;roughness
+The [width] of the road from side to side must be at least six meters for the crane.|道路兩側之間的寬度至少要六公尺，吊車才能進來。|thickness;scale
 
-@height|n.|高度|1|med,math
+@height|n.|高度|1|med,math,site
 The overall [height] of the unit is 1,850 mm.|這台機組的總高是 1,850 mm。|angle;roughness
 Adjust the [height] of the table to the worker's waist.|把工作台的高度調到作業員腰部的位置。|roughness;depth
 The center [height] of the pump must match the motor.|泵浦的中心高必須跟馬達一致。|angle;roughness
@@ -601,6 +607,9 @@ Take off your shoes so I can measure your [height] against the wall.|請脫鞋�
 The [height] of the triangle is measured straight up from its base.|三角形的高是從底邊垂直往上量。|circumference;perimeter
 A ball dropped from a [height] of 5 m hits the ground in about one second.|從 5 公尺高落下的球，大約一秒就會著地。|width;weight
 Multiply the base area by the [height] to get the volume of the cylinder.|把底面積乘以高，就得到圓柱的體積。|diameter;angle
+The [height] of the building is limited to 21 meters in this area.|這一區的建築高度限制在 21 公尺。|angle;tolerance
+What is the [height] of the crane hook above the floor?|天車吊鉤離地面的高度是多少？|width;radius
+Lower the ceiling [height] to save on air conditioning.|把天花板高度降低，可以節省空調費用。|thickness;tolerance
 
 @depth|n.|深度|1|math
 The hole [depth] is 20 mm, not including the drill point.|孔深 20 mm，不含鑽尖。|width;roughness

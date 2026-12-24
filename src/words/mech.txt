@@ -306,21 +306,27 @@ The large hose is fixed to the pump by a [flange] with four bolts.|大口徑軟�
 An O-ring sits in the face of the [flange] to stop oil from leaking.|法蘭面上裝有 O 型環，防止漏油。|belt;chain
 Bolt the front [flange] of the cylinder to the machine frame.|把油壓缸的前法蘭用螺栓鎖在機架上。|pressure;chain
 
-@beam|n.|樑|2
+@beam|n.|樑|2|site
 The crane runs along a steel [beam] under the roof.|吊車沿著屋頂下的鋼樑移動。|hinge;washer
 The [beam] bends slightly in the middle under full load.|滿載時，樑的中間會稍微彎曲。|washer;knob
 We used steel H-[beams] for the main structure of the platform.|平台的主結構我們用 H 型鋼樑。|clutch;spring
 Calculate the deflection of the [beam] before choosing its size.|選尺寸之前先計算樑的撓度。|washer;knob
 The [beam] is supported at both ends by columns.|樑的兩端由立柱支撐。|knob;washer
 A longer [beam] needs a deeper section to stay stiff.|樑越長，斷面就要越高才能保持剛性。|gasket;knob
+A [beam] under the ceiling was too low, so the machine could not pass.|天花板下有一根樑太低，機台過不去。|shaft;spring
+The [beam] across the doorway carries the weight of the wall above it.|門口上方的樑承受著上面牆體的重量。|gasket;washer
+Do not drill through this [beam], or the floor above will lose its support.|不要在這根樑上鑽孔，不然上面的樓板會失去支撐。|washer;belt
 
-@column#1|n.|立柱；柱|2
+@column#1|n.|立柱；柱|2|site
 The drill head moves up and down along the [column].|鑽頭座沿著立柱上下移動。|hinge;spring
 The [column] of this machine is made of cast iron.|這台機器的立柱是鑄鐵製的。|washer;spring
 Four steel [columns] hold up the upper part of the press.|四根鋼柱撐起壓床的上半部。|spring;gear
 The [column] must be perfectly vertical, or the drilled holes will not be straight.|立柱必須完全垂直，不然鑽出來的孔會歪。|belt;spring
 A thicker [column] improves the rigidity of the machine.|較粗的立柱能提高機器的剛性。|knob;gasket
 The jib crane is fixed to a [column] in the workshop.|懸臂吊車固定在廠房的一根柱子上。|washer;lever
+There is a [column] every eight meters, so plan the layout around them.|每八公尺就有一根柱子，配置要避開它們。|shaft;gear
+A forklift hit the [column] and bent the steel at the bottom.|堆高機撞到柱子，把底部的鋼材撞彎了。|spring;gasket
+Each [column] of the building stands on its own concrete footing.|建築的每根柱子都立在各自的混凝土基腳上。|pulley;gear
 
 @column#2|n.|欄（表格的直行）|1|it
 Sort the list by the due date [column], from oldest to newest.|依到期日那一欄，由舊到新排序清單。|row;bracket
@@ -546,7 +552,7 @@ Weld [nuts] are welded onto thin sheet metal parts.|焊接螺帽是焊在薄鈑�
 An M12 [nut] needs a 19 mm wrench.|M12 螺帽要用 19 mm 的扳手。|washer;gasket
 Put a washer between the [nut] and the plate.|在螺帽和板子之間放一個墊圈。|spring;key
 
-@screw#1|n./v.|螺絲；鎖（螺絲、蓋子）|1|home
+@screw#1|n./v.|螺絲；鎖（螺絲、蓋子）|1|home,site
 Use four M4 [screws] to fix the cover.|用四支 M4 螺絲固定護蓋。|washer;belt
 This small [screw] needs a Phillips screwdriver, not a flat one.|這支小螺絲要用十字起子，不是一字的。|washer;nut
 The [screw] is stripped, so the screwdriver just slips.|螺絲滑牙了，起子一直打滑。|washer;nut
@@ -558,6 +564,9 @@ Remove the [screws] and lift off the cover.|拆下螺絲，把蓋子拿起來。
 One [screw] is loose, so the cupboard door doesn't close.|有一顆螺絲鬆了，所以櫥櫃門關不起來。|hammer;tile
 Keep the extra [screws] from the bed in a small bag.|把床多出來的螺絲收在小袋子裡。|pillow;blanket
 Turn the [screw] to the right until the shelf stops moving.|把螺絲往右轉，直到架子不再晃動。|nail;tape
+Use longer [screws] to fix the shelf to the wall through the plaster.|用長一點的螺絲穿過灰泥層，把層架固定在牆上。|washer;gasket
+Each ceiling panel is held by eight [screws] that turn into the metal frame.|每片天花板用八顆螺絲鎖在金屬骨架上。|bearing;spring
+[Screw] the door handle on after the paint is dry.|油漆乾了之後，再把門把鎖上去。|lubricate;weld
 
 @washer|n.|墊圈；華司|2
 Put a flat [washer] under the nut to spread the load.|在螺帽下面放一個平墊圈來分散受力。|key;gear
@@ -978,7 +987,7 @@ A linear motor has no [backlash], because there are no gears or screws in it.|�
 Worn reducers give the robot arm more [backlash], so its hand moves even when the motors are still.|減速機磨損使機械手臂背隙變大，所以馬達不動時手部也會晃動。|payload;contrast
 The controller adds 0.02 mm at each change of direction to make up for the [backlash].|控制器在每次換向時多走 0.02 mm，以補償背隙。|humidity;viscosity
 
-@clearance|n.|間隙；淨空|2|hyd
+@clearance|n.|間隙；淨空|2|hyd,site
 Leave 0.5 mm of [clearance] between the gear and the housing.|齒輪和殼體之間留 0.5 mm 的間隙。|torque;hardness
 The [clearance] in the bearing is too large, so the shaft wobbles.|軸承游隙太大，所以軸會晃。|hardness;stiffness
 There is not enough [clearance] for the wrench to turn.|空間不夠，扳手轉不動。|hardness;torque
@@ -990,6 +999,9 @@ Increase the [clearance] so that the parts do not rub when they get hot.|把間�
 The [clearance] between the spool and the valve body is only 5 microns.|閥芯和閥體之間的間隙只有 5 微米。|viscosity;pressure
 A larger [clearance] around the piston lets more oil leak past it.|活塞周圍的間隙越大，漏過去的油就越多。|friction;torque
 When the pump gears wear, the [clearance] grows and the flow drops.|泵浦齒輪磨損後，間隙會變大，流量也會下降。|hardness;stiffness
+The truck needs 4.2 meters of [clearance] to pass under the canopy.|卡車要有 4.2 公尺的淨空才能通過雨遮下方。|torque;friction
+Leave 80 cm of [clearance] behind the machine so a person can work there.|機台後方要留 80 公分的空間，讓人可以在那裡作業。|torque;lubrication
+There is only 3 cm of [clearance] on each side of the door, so move the crate slowly.|門的兩側各只有 3 公分的間隙，所以木箱要慢慢移動。|friction;backlash
 
 @preload|n./v.|預壓；預負荷|3|auto
 The bearings are [preloaded] to remove internal clearance.|軸承經過預壓，以消除內部游隙。|lubricate;rotate
@@ -1383,7 +1395,7 @@ Ceramic tiles are more [durable] than rubber ones where sand slides over them.|�
 Hard anodizing gives the aluminum a more [durable] surface.|硬質陽極處理使鋁的表面更耐用。|porous;liquid
 Carbide molds are expensive but [durable], and they last for millions of parts.|碳化鎢模具很貴但耐用，可以做出數百萬個零件。|disposable;flammable
 
-@compact|adj.|小巧的；結構緊湊的|2|adj,auto,car
+@compact#1|adj.|小巧的；結構緊湊的|2|adj,auto,car
 The new gearbox is more [compact] and fits in a smaller space.|新齒輪箱體積更小，能裝進更小的空間。|loose;radial
 We need a [compact] design because the machine must fit through the door.|機器必須能通過門口，所以我們需要精簡的設計。|loose;radial
 A planetary reducer is very [compact] for its torque.|以扭力來說，行星減速機非常小巧。|elastic;loose
@@ -1723,7 +1735,7 @@ Leave 2 mm of extra material for [machining].|預留 2 mm 的加工裕量。|fri
 The part warped after [machining] because of residual stress.|因為殘留應力，零件加工後變形了。|maintenance;inertia
 Milling, turning, and drilling are common [machining] processes.|銑削、車削和鑽孔是常見的加工方式。|assembly;maintenance
 
-@weld|v./n.|焊接；焊道|2|mfg,mat
+@weld|v./n.|焊接；焊道|2|mfg,mat,site
 [Weld] the bracket to the frame, then grind it smooth.|把支架焊到機架上，再磨平。|lubricate;loosen
 The [weld] on the bracket cracked under repeated loads.|支架上的焊道在反覆負載下裂開了。|grease;fatigue
 Stainless steel is harder to [weld] than mild steel.|不鏽鋼比低碳鋼難焊。|lubricate;loosen
@@ -1733,6 +1745,9 @@ Check every [weld] on the frame for cracks and holes.|檢查機架上每一道�
 Preheat high-carbon steel before you [weld] it, or cracks will form.|高碳鋼焊接前要預熱，否則會產生裂縫。|polish;weigh
 The grains next to the [weld] are coarse because of the heat.|焊道旁的晶粒因受熱而變得粗大。|catalyst;invoice
 The [weld] is harder than the plate, because it cooled very quickly.|焊道比鋼板硬，因為它冷卻得非常快。|liquid;atmosphere
+[Weld] the steel posts to the plates that are set in the concrete.|把鋼柱焊到預埋在混凝土裡的鋼板上。|lubricate;rotate
+Rain stopped the crew from [welding] the roof beams this morning.|今天早上下雨，施工班沒辦法焊接屋頂鋼樑。|rotate;lubricate
+Paint the [weld] on the handrail, or it will rust first.|扶手的焊道要上漆，不然那裡會先生鏽。|bearing;spring
 
 @heat treatment|n.|熱處理|3|mfg,mat
 [Heat treatment] makes the gear teeth harder and more wear resistant.|熱處理讓齒面更硬、更耐磨。|machining;assembly

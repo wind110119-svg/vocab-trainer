@@ -329,7 +329,7 @@ The baby cried when the plane [took off] but slept after that.|飛機起飛時�
 We watched the helicopter [take off] from the roof of the hospital.|我們看著直升機從醫院屋頂起飛。|log in;eat out
 Birds must be kept away before planes can [take off].|必須先把鳥趕走，飛機才能起飛。|save up;speak up
 
-@land|v.|降落；抵達|1
+@land#1|v.|降落；抵達|1
 We [landed] in Tokyo just after midnight local time.|我們在當地時間午夜剛過時降落東京。|fasten;expire
 Please stay seated until the plane has [landed] and stopped completely.|請留在座位上，直到飛機降落並完全停止。|board;withdraw
 The pilot said we will [land] about twenty minutes early.|機長說我們會提早約二十分鐘降落。|declare;overbook
@@ -594,7 +594,7 @@ The [room service] menu is on the desk next to the TV.|客房送餐菜單放在�
 I called [room service] and asked for a sandwich and some tea.|我打給客房送餐，點了一份三明治和一些茶。|lobby;wake-up call
 The [room service] arrived in twenty minutes with our dinner.|客房送餐二十分鐘就把晚餐送來了。|vacancy;lobby
 
-@elevator|n.|電梯|1|home
+@elevator|n.|電梯|1|home,site
 Take the [elevator] to the 15th floor for the breakfast restaurant.|搭電梯到 15 樓的早餐餐廳。|lobby;suite
 The [elevator] was broken, so we carried our bags up the stairs.|電梯壞了，所以我們把行李提上樓梯。|lobby;minibar
 You need your key card to use the [elevator] after 10 p.m.|晚上十點以後要用房卡才能搭電梯。|lobby;towel
@@ -604,6 +604,9 @@ Our suitcases were heavy, so we looked for the [elevator] at the MRT station.|�
 Our building is old and has no [elevator], so we carried the sofa up the stairs.|我們的大樓很舊沒有電梯，所以我們把沙發扛上樓。|staircase;balcony
 I met my new neighbor in the [elevator] on the way up to the ninth floor.|我搭電梯上九樓時遇到新鄰居。|mailbox;bathtub
 The [elevator] smells of dinner because someone took a pizza up to his flat.|電梯裡有晚餐的味道，因為有人帶披薩搭上樓。|gutter;mailbox
+The [elevator] carries 1,000 kg, so we moved the parts up in three trips.|電梯載重 1,000 公斤，所以我們分三趟把零件載上去。|escalator;staircase
+Cover the walls of the [elevator] with plywood before you move the equipment in it.|用電梯搬設備之前，先用合板把內壁保護好。|escalator;platform
+Until the [elevator] is installed, workers must carry the tiles up the stairs.|電梯裝好之前，工人只能走樓梯把磁磚搬上去。|lobby;entrance
 
 @guest|n.|房客；客人|1|expo,family
 Breakfast is free for hotel [guests], and the gym is open 24 hours.|飯店房客早餐免費，健身房 24 小時開放。|towel;suite
@@ -949,7 +952,7 @@ At [rush hour], it takes twice as long to drive across the city.|尖峰時段，
 Avoid [rush hour] and leave after 9:30, when the roads are clear.|避開尖峰時段，九點半以後再出發，那時路上比較不塞。|roadside;rest area
 The bus lane is only for buses during the morning and evening [rush hours].|早晚尖峰時段，公車道只限公車行駛。|parking lot;road trip
 
-@route|n.|路線；航線|2|ship,car
+@route|n.|路線；航線|2|ship,car,site
 What's the fastest [route] from the hotel to the exhibition center?|從飯店到展覽中心最快的路線是哪一條？|toll;platform
 This bus [route] goes past most of the main attractions.|這條公車路線經過大部分的主要景點。|timetable;toll
 We took the coastal [route] because the views are amazing.|我們走海岸路線，因為風景超美。|platform;lobby
@@ -961,6 +964,9 @@ The truck driver changed his [route] because the bridge was closed.|橋封閉了
 We took the coastal [route] because it has less traffic and better views.|我們走濱海路線，因為車少風景又好。|fare;speed
 What's the best [route] from here to the airport at this hour?|這個時間從這裡到機場，走哪條路線最好？|fare;parking
 Bus [route] 12 has changed and no longer stops at the hospital.|12 路公車改了路線，不再停靠醫院。|lane;toll
+Walk the whole [route] from the truck to the installation room before moving day.|搬遷日之前，從卡車到安裝房間的整條路線都要走一遍。|fare;ticket
+The [route] for the crane truck avoids the old bridge because of its weight limit.|因為舊橋限重，吊車的路線要避開它。|fare;schedule
+Clear the moving [route] and lay steel plates over the drain covers.|清空搬運路線，並在排水溝蓋上鋪鋼板。|ticket;luggage
 
 @shuttle|n.|接駁車|2|car
 A free [shuttle] runs between the hotel and the airport every 30 minutes.|飯店和機場之間每 30 分鐘有一班免費接駁車。|platform;scenery
@@ -1272,7 +1278,7 @@ Pay the [admission] fee at the gate, and keep your ticket.|在大門付入場費
 Children under 16 are not allowed [admission] because of the running machines.|因為現場有機器運轉，16 歲以下兒童不得入場。|slogan;accent
 Show this ticket at the gate for [admission] to all five halls.|在大門出示這張票，就能進入全部五個展館。|publicity;etiquette
 
-@entrance|n.|入口|1|expo,sport
+@entrance|n.|入口|1|expo,sport,site
 Let's meet at the main [entrance] of the train station.|我們在火車站正門入口碰面。|scenery;souvenir
 The [entrance] to the temple is on the other side of the street.|寺廟入口在馬路另一邊。|admission;scenery
 Use the side [entrance] if you have a wheelchair or a stroller.|如果有輪椅或嬰兒車，請走側門入口。|souvenir;scenery
@@ -1285,6 +1291,9 @@ Two staff members stood at the [entrance] and scanned every badge.|兩位工作�
 Let's meet at the main [entrance] of the zoo at ten.|我們十點在動物園大門口見。|season;trophy
 The [entrance] to the trail is behind the temple.|步道的入口在寺廟後面。|altitude;scenery
 There was a long line of fans at the [entrance] to the stadium.|體育場入口排了一長串球迷。|scoreboard;finish line
+Trucks must use the north [entrance], where the road is wider.|卡車必須走北側入口，那邊路比較寬。|corridor;lobby
+The [entrance] is only two meters wide, so the machine will not go in.|入口只有兩公尺寬，機台進不去。|elevator;ceiling
+A guard at the site [entrance] checks everyone's helmet and pass before they go in.|工地入口的警衛會先檢查每個人的安全帽和通行證，再讓他們進去。|lobby;platform
 
 @local|adj./n.|當地的；在地的；當地人|1|adj,food,world
 Try the [local] food; the beef noodles here are famous.|試試當地的食物，這裡的牛肉麵很有名。|opposite;one-way

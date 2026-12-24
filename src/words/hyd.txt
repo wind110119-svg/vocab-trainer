@@ -469,7 +469,7 @@ Start the [power unit] and let the oil warm up for ten minutes.|啟動動力單�
 The customer wants a [power unit] with two motors, one as a backup.|客戶想要一套有兩台馬達的動力單元，其中一台備用。|seal kit;check valve
 
 # 管路與油口
-@pipe|n.|管子；硬管|1|home
+@pipe|n.|管子；硬管|1|home,site
 The oil flows through a steel [pipe] along the wall.|油流經沿著牆面的鋼管。|gauge;piston
 Weld the [pipe] to the flange and clean the inside.|把管子焊到法蘭上，並清潔內部。|hose;fluid
 The [pipe] is too narrow for this flow rate.|這根管子對這個流量來說太細了。|gauge;viscosity
@@ -479,6 +479,9 @@ A steel [pipe] cannot bend like a hose, so the machine must not move.|鋼管不�
 A water [pipe] under the sink broke, and the kitchen floor was wet.|水槽下有根水管破了，廚房地板都是水。|tile;drawer
 In very cold weather, the water inside the [pipes] can freeze.|天氣非常冷時，水管裡的水會結冰。|drawer;tile
 I could hear water running through the [pipes] in the wall at night.|晚上我聽得到水流過牆壁裡水管的聲音。|gutter;wallpaper
+Paint each [pipe] a color that shows what flows inside: green for water, yellow for gas.|每條管子依裡面流的東西漆上顏色：綠色是水，黃色是瓦斯。|gauge;fluid
+The drain [pipe] slopes down so that water runs out by itself.|排水管往下傾斜，水才會自己流出去。|piston;filter
+We found an old [pipe] in the wall when we cut the new doorway.|開新門口時，我們在牆裡發現一條舊管子。|piston;pressure
 
 @tubing|n.|管材；細管|3
 Use 8 mm plastic [tubing] for the air lines.|空氣管路使用 8 mm 的塑膠管。|gauge;viscosity
@@ -733,13 +736,16 @@ The [air tank] holds 500 liters at 8 bar.|這個儲氣桶容量 500 公升，壓
 By law, a pressurized [air tank] must be inspected regularly.|依法規定，受壓的儲氣桶必須定期檢查。|dew point;exhaust
 After the compressor stopped, there was enough air in the [air tank] for ten minutes.|空壓機停止後，儲氣桶裡的空氣還夠用十分鐘。|silencer;suction cup
 
-@compressed air|n.|壓縮空氣|1
+@compressed air|n.|壓縮空氣|1|site
 [Compressed air] is stored in a tank and drives the pneumatic tools.|壓縮空氣存在儲氣桶裡，用來驅動氣動工具。|mineral oil;condensate
 Never point [compressed air] at your skin or eyes.|絕對不要把壓縮空氣對著皮膚或眼睛吹。|back pressure;dew point
 We use [compressed air] to blow chips off the finished parts.|我們用壓縮空氣吹掉成品上的鐵屑。|mineral oil;vacuum
 [Compressed air] is expensive, so fix every leak you can hear.|壓縮空氣很貴，所以聽得到的漏氣都要修好。|dew point;sludge
 The compressor makes [compressed air] at 7 bar for the packing line.|空壓機為包裝線製造 7 bar 的壓縮空氣。|mineral oil;vacuum
 Dry the part with [compressed air] after you wash it.|零件洗完後，用壓縮空氣吹乾。|mineral oil;condensate
+We need a [compressed air] outlet beside every workbench in the new plant.|新廠每張工作台旁都需要一個壓縮空氣出口。|sludge;leakage
+The pipes for [compressed air] run along the ceiling and drop down to each machine.|壓縮空氣管沿著天花板走，再往下接到各機台。|sludge;rust
+The painters use [compressed air] to blow the dust off the wall.|油漆工用壓縮空氣把牆上的灰塵吹掉。|hydraulic oil;grease
 
 @exhaust|n./v.|排氣；排出（廢氣）|2|auto,env,car
 The used air leaves the valve through the [exhaust] port.|用過的空氣從排氣口離開閥。|inlet;suction
@@ -1073,7 +1079,7 @@ Refrigerant [leakage] must be included in the greenhouse gas inventory.|冷媒�
 The low wall around the tank keeps any [leakage] away from the soil.|油槽周圍的矮牆可防止任何洩漏物接觸土壤。|sunlight;insulation
 We test the underground pipes every year for [leakage] into the groundwater.|我們每年檢測地下管線，看有沒有洩漏到地下水。|insulation;recycling
 
-@clog|v.|堵塞；塞住|2|home
+@clog|v.|堵塞；塞住|2|home,site
 Dirt [clogged] the filter, and the oil could not pass through.|髒東西堵住濾網，油過不去。|lubricate;flush
 The small hole [clogs] easily, so use only clean oil.|這個小孔很容易堵住，所以只能用乾淨的油。|retract;burst
 If the breather gets [clogged] with dust, the tank cannot take in air.|通氣器如果被灰塵塞住，油箱就吸不到空氣。|pressurize;lubricate
@@ -1083,6 +1089,9 @@ Paint had [clogged] the spray nozzle, so nothing came out.|油漆塞住了噴嘴
 Long hair [clogs] the shower drain, so I clean it every week.|長頭髮會堵住淋浴間的排水孔，所以我每週都清。|flush;melt
 Don't pour oil down the sink, or it will [clog] the pipe.|不要把油倒進水槽，不然會堵住水管。|scrub;flush
 The kitchen sink is [clogged] with food, and the water won't go down.|廚房水槽被食物殘渣堵住了，水流不下去。|rinse;polish
+Cement [clogged] the drain because a worker washed his tools in the sink.|工人在水槽洗工具，水泥把排水管堵住了。|extend;lubricate
+Leaves can [clog] the pipes on the roof during a typhoon.|颱風時樹葉可能會堵住屋頂的排水管。|retract;compress
+The floor drain [clogs] every month, so we put a finer cover on it.|地板排水口每個月都會堵，所以我們換了更細的蓋子。|rotate;extend
 
 @stuck|adj.|卡住的；動不了的|1|home,car
 The spool is [stuck], so the cylinder will not change direction.|閥芯卡住了，所以油壓缸不會換向。|airtight;smooth
@@ -1196,7 +1205,7 @@ Please [flush] the toilet and wash your hands.|請沖馬桶，然後洗手。|sw
 Don't [flush] wet wipes down the toilet; they will block the pipe.|不要把濕紙巾丟進馬桶沖掉，會堵住水管。|scrub;fold
 The toilet doesn't [flush] because there is no water in the tank.|水箱裡沒有水，所以馬桶沖不了。|creak;fade
 
-@drain#1|v./n.|排放；排掉；排放口|2|home,weather
+@drain#1|v./n.|排放；排掉；排放口|2|home,weather,site
 [Drain] the old oil into a bucket before you change the filter.|換濾網之前，先把舊油排到桶子裡。|refill;tighten
 Open the valve to [drain] the water from the air tank.|打開閥，把儲氣桶裡的水排掉。|pressurize;refill
 It takes an hour to [drain] 500 liters of oil from the tank.|把油箱裡的 500 公升油排完要一個小時。|lubricate;synchronize
@@ -1209,6 +1218,9 @@ Pull out the plug and let the bathwater [drain].|把塞子拔掉，讓浴缸的�
 Clean the street [drains] before the typhoon season so that rain can flow away.|颱風季前要清理街道的排水孔，雨水才能排掉。|cliff;signboard
 The flood water [drained] into the river slowly, and the fields appeared again.|洪水慢慢排入河中，田地又露了出來。|freeze;erupt
 It took a week to [drain] the water from the flooded basement.|把淹水的地下室排乾，花了一個星期。|freeze;bury
+The [drain] in the middle of the washing area is blocked with mud.|清洗區中央的排水口被泥巴堵住了。|piston;gauge
+Dig a ditch to [drain] the rainwater from the site.|挖一條水溝把工地的雨水排掉。|lubricate;compress
+[Drain] the pit before the crew goes down to weld the plates.|施工班下去焊鋼板之前，先把地坑裡的水排乾。|retract;tighten
 
 @vent#1|v./n.|排氣；通氣；通氣孔|2|plastic
 [Vent] the air from the cylinder before you remove the hose.|拆軟管之前，先把氣缸裡的空氣排掉。|tighten;lubricate

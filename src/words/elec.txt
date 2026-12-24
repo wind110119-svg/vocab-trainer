@@ -369,13 +369,16 @@ Taiwan's [electronics] industry depends heavily on exports to the U.S.|台灣的
 Moisture is the biggest enemy of [electronics] in a factory.|在工廠裡，濕氣是電子設備最大的敵人。|polarity;frequency
 The machine's [electronics] were designed by our partner in Taichung.|這台機器的電控部分是台中的合作廠商設計的。|frequency;copper
 
-@transformer|n.|變壓器|2
+@transformer|n.|變壓器|2|site
 The [transformer] steps 380 V down to 220 V for the control circuit.|變壓器把 380 V 降到 220 V 給控制迴路用。|rectifier;generator
 The power company's [transformer] outside the factory exploded during the storm.|暴風雨中，工廠外面電力公司的變壓器爆炸了。|rectifier;solenoid
 A [transformer] only works with alternating current, not DC.|變壓器只能用在交流電，不能用在直流電。|diode;solenoid
 The [transformer] is humming loudly and getting hot.|變壓器嗡嗡作響，而且越來越燙。|diode;resistor
 We need a step-up [transformer] for the machine going to the U.S.|要出貨到美國的那台機器需要一個升壓變壓器。|diode;resistor
 Choose a [transformer] with at least 20 percent more capacity than the load.|選用容量至少比負載大兩成的變壓器。|diode;resistor
+The [transformer] outside the plant changes 11,400 volts to 380 volts.|廠外的變壓器把 11,400 伏特降到 380 伏特。|battery;sensor
+A bigger plant needs a bigger [transformer] from the power company.|廠房變大，就需要電力公司裝更大的變壓器。|connector;relay
+Build a concrete base and a fence for the [transformer] in the yard.|在場區替變壓器做混凝土基座和圍籬。|fuse;wiring
 
 @rectifier|n.|整流器|3
 The [rectifier] converts the AC input into DC.|整流器把交流輸入轉換成直流。|transformer;generator
@@ -393,7 +396,7 @@ The machine needs a stable [power supply], so we added a voltage stabilizer.|機
 Check the output of the [power supply] with a multimeter.|用三用電錶檢查電源供應器的輸出。|cooling fan;thermostat
 The customer's [power supply] is 440 V, 60 Hz.|客戶端的電源是 440 V、60 Hz。|power strip;power cord
 
-@generator|n.|發電機|2|weather
+@generator|n.|發電機|2|weather,site
 The factory starts its backup [generator] when the power goes out.|停電時工廠會啟動備用發電機。|transformer;rectifier
 The diesel [generator] can run the critical machines for eight hours.|柴油發電機可以讓關鍵設備運轉八小時。|rectifier;transformer
 Wind turbines turn a [generator] to produce electricity.|風力機帶動發電機產生電力。|rectifier;transformer
@@ -403,6 +406,9 @@ The [generator] did not start because its battery was flat.|發電機沒有啟�
 The shelter has a [generator], so it still has lights when the power is out.|避難所有發電機，所以停電時還是有燈。|barometer;sandbag
 Never run a gas [generator] indoors during a blackout; the fumes can kill you.|停電時絕不要在室內使用汽油發電機，廢氣可能致命。|flashlight;fan
 The [generator] made enough electricity for the village clinic after the earthquake.|地震後，那台發電機供應了村裡診所所需的電力。|siren;barometer
+There is no power on the site yet, so the contractor uses a diesel [generator].|工地還沒有接電，所以承包商用柴油發電機。|fuse;outlet
+The [generator] sits outside because of its noise and exhaust gas.|因為噪音和廢氣，發電機放在室外。|sensor;circuit breaker
+Two welders and a pump are too much for this small [generator] to supply.|這台小發電機的電力不夠供應兩台焊機和一台泵浦。|sensor;fuse
 
 @magnet|n.|磁鐵|2|mat,math
 A strong [magnet] holds the drawings on the steel cabinet door.|強力磁鐵把圖面吸在鐵製櫃門上。|fuse;diode
@@ -559,7 +565,7 @@ Moving [cables] must be rated for continuous bending.|會移動的電纜必須�
 Please bring a network [cable] so I can connect my laptop to the PLC.|請帶一條網路線，我好把筆電接到 PLC。|fuse;switch
 How many meters of [cable] do we need for the new line?|新產線需要多少公尺的電纜？|timer;magnet
 
-@wiring|n.|配線；線路|1|home
+@wiring|n.|配線；線路|1|home,site
 The [wiring] inside the cabinet is very neat and easy to follow.|電控箱裡的配線非常整齊，很好追線。|insulation;polarity
 Bad [wiring] is a common cause of electrical fires.|配線不良是電線走火常見的原因。|frequency;copper
 We need two days to finish the [wiring] of the new machine.|新機器的配線需要兩天才能完成。|polarity;magnet
@@ -569,6 +575,9 @@ Our customer asked for all [wiring] to be done to UL standards.|客戶要求所�
 The [wiring] in this old house is dangerous and could start a fire.|這棟老房子的電線線路很危險，可能會引起火災。|bedding;tile
 An electrician replaced all the [wiring] in the walls before we moved in.|我們搬進去前，電工把牆內的線路全部換新。|wallpaper;bedding
 The mice chewed the [wiring] behind the fridge, and the lights went out.|老鼠咬壞冰箱後面的線路，結果燈都熄了。|curtain;rug
+The [wiring] in this old building cannot carry the current for new machines.|這棟老建築的配線承受不了新機台的電流。|battery;sensor
+Finish the [wiring] inside the walls before the plaster goes on.|抹灰泥之前，先把牆內的配線做好。|charging;resistance
+A fire started in the ceiling because of bad [wiring].|因為配線不良，天花板起火了。|frequency;brightness
 
 @power cord|n.|電源線|1
 The [power cord] of the drill is damaged, so do not use it.|電鑽的電源線破損了，不要使用。|terminal block;light curtain
@@ -625,7 +634,7 @@ Do not [unplug] the cable while the data is being transferred.|資料傳輸中�
 He [unplugged] the TV to use the outlet for the vacuum cleaner.|他拔掉電視插頭，把插座拿來插吸塵器。|mop;install
 Always [unplug] the toaster before you clean out the crumbs.|清麵包屑之前，一定要先拔掉烤麵包機的插頭。|preheat;plug in
 
-@outlet#1|n.|插座|1|home
+@outlet#1|n.|插座|1|home,site
 There is no [outlet] near the machine, so we need an extension cord.|機器附近沒有插座，所以我們需要延長線。|magnet;relay
 Each workbench has two 110 V [outlets] and one 220 V outlet.|每張工作台有兩個 110 V 插座和一個 220 V 插座。|relay;magnet
 The [outlet] is loose and sparks when you plug something in.|這個插座鬆了，插東西進去會冒火花。|relay;fuse
@@ -635,6 +644,9 @@ The [outlet] in the meeting room is not working, so try the one by the window.|�
 There is only one [outlet] in this room, so I use a power strip.|這房間只有一個插座，所以我用延長線插座。|light bulb;faucet
 Cover the [outlets] so the baby can't put his fingers in them.|把插座蓋起來，寶寶的手指才不會伸進去。|curtain;light bulb
 The fridge must have its own [outlet] because it uses so much power.|冰箱耗電量大，要有自己專用的插座。|faucet;drawer
+The plan shows a 220 V [outlet] on every column of the workshop.|平面圖上工場每根柱子都有一個 220 V 插座。|fuse;transformer
+Tell the electrician where you want each [outlet] before the walls are closed.|封牆之前，告訴電工每個插座要裝在哪裡。|motor;battery
+We added two floor [outlets] under the meeting table for laptops.|我們在會議桌下加了兩個地插給筆電用。|relay;motor
 
 @connector|n.|接頭；連接器|2|auto
 The sensor has an M12 [connector], so no wiring is needed.|這顆感測器用 M12 接頭，所以不需要配線。|resistor;capacitor
@@ -682,21 +694,27 @@ Each [wire harness] is tested for continuity before shipment.|每條線束出貨
 Please send us the drawing of the [wire harness] with all wire lengths.|請把標有所有線長的線束圖寄給我們。|heat sink;light bulb
 Every car needs a [wire harness] to connect its lights, sensors, and computers.|每輛車都需要線束來連接車燈、感測器和電腦。|heat sink;light bulb
 
-@conduit|n.|線管；導線管|3
+@conduit|n.|線管；導線管|3|site
 Run the motor cables through a metal [conduit] to protect them.|馬達電纜要穿過金屬線管加以保護。|solenoid;buzzer
 The [conduit] is full, so we cannot pull another cable through it.|線管滿了，沒辦法再穿一條電纜。|fuse;solenoid
 Flexible [conduit] is used where the cable moves with the machine.|電纜會隨機器移動的地方要用軟管。|solenoid;thermostat
 Water came into the box through the [conduit] from outside.|水從外面沿著線管流進盒子裡。|fuse;solenoid
 Fix the [conduit] to the wall every one meter.|線管每隔一公尺固定在牆上。|fuse;LED
 The electrician bent the steel [conduit] to go around the column.|電工把鋼製線管彎折，繞過柱子。|solenoid;magnet
+Lay the empty [conduit] in the floor now, and pull the cables through it later.|現在先把空的線管埋進地板，之後再把電纜穿過去。|fuse;transformer
+The wires on the outside wall run inside a steel [conduit].|外牆的電線走在鋼製線管裡。|relay;battery
+A worker drilled into a [conduit] in the wall and cut the wires inside it.|工人鑽到牆裡的線管，把裡面的電線弄斷了。|fuse;motor
 
-@cable tray|n.|電纜架；線槽|3
+@cable tray|n.|電纜架；線槽|3|site
 The power cables run in a [cable tray] above the machines.|電源電纜走在機台上方的電纜架裡。|heat sink;terminal block
 Keep signal cables and power cables on different [cable trays].|訊號線和動力線要放在不同的電纜架上。|terminal block;light bulb
 The [cable tray] is overloaded and starting to bend.|電纜架負載過重，開始變形了。|terminal block;power outage
 We need a cover for the [cable tray] to keep the dust out.|電纜架需要加蓋，避免灰塵進去。|heat sink;terminal block
 The new [cable tray] runs along the ceiling from the main panel to line 3.|新的電纜架沿著天花板從總配電盤拉到 3 號線。|terminal block;circuit board
 Each section of the [cable tray] must be connected to ground.|電纜架的每一段都必須接地。|heat sink;terminal block
+The [cable tray] hangs from the ceiling and carries all the power cables across the workshop.|電纜架吊在天花板上，承載橫越整個工場的動力電纜。|circuit breaker;control panel
+There is no space left in the [cable tray], so we must add a second one above it.|電纜架已經沒有空間，得在上方再加一層。|transformer;light bulb
+Bolt the [cable tray] to the roof beams every two meters.|電纜架每兩公尺用螺栓固定在屋頂樑上。|fuse;power cord
 
 @junction box|n.|接線盒|3
 The sensor cables meet in a [junction box] near the conveyor.|感測器電纜在輸送帶旁的接線盒裡匯集。|heat sink;cooling fan
@@ -766,7 +784,7 @@ A barrier layer keeps the [copper] wires from spreading into the oxide.|阻障�
 The [copper] in the lead frame carries heat away from the chip.|導線架裡的銅能把熱從晶片帶走。|insulation;static electricity
 Bare [copper] oxidizes in the oven, so we fill the oven with nitrogen.|裸露的銅在爐子裡會氧化，所以我們在爐中充滿氮氣。|glass;electricity
 
-@grounding|n.|接地|2|safety,auto
+@grounding|n.|接地|2|safety,auto,site
 Proper [grounding] of the machine protects people from electric shock.|機器確實接地，可以保護人員不會觸電。|polarity;voltage drop
 Check the [grounding] of the machine frame before you turn on the power.|送電之前，先檢查機架有沒有接地。|frequency;copper
 Poor [grounding] can cause noise in the sensor signals.|接地不良會讓感測器訊號出現雜訊。|polarity;frequency
@@ -776,6 +794,9 @@ The [grounding] rod was buried two meters deep next to the building.|接地棒�
 Bad [grounding] of the robot made the camera signal jump.|機器人接地不良，讓相機訊號跳動。|packaging;lubrication
 Good [grounding] of the shield keeps motor noise out of the encoder signal.|屏蔽層接地良好，可以防止馬達雜訊混入編碼器訊號。|packaging;cooling
 Check the [grounding] of the RF generator, or the plasma may become unstable.|檢查射頻電源的接地，不然電漿可能會不穩定。|color;footprint
+The electrician tests the [grounding] of the building before the power is connected.|送電之前，電工會測試建築的接地。|charging;brightness
+A copper rod is driven three meters into the soil for the [grounding].|一根銅棒打進土裡三公尺作為接地。|frequency;wiring
+Without proper [grounding], the metal frame of the workshop can give people a shock.|沒有做好接地，工場的金屬骨架可能會讓人觸電。|brightness;frequency
 
 @electric shock|n.|觸電；電擊|2|safety
 He got an [electric shock] when he touched the wet switch.|他碰到濕的開關，觸電了。|power factor;voltage drop
@@ -830,7 +851,7 @@ The lights in the kitchen went out because the [fuse] had blown.|廚房的燈熄
 In our old house, we had to change a [fuse] when we used too much power.|在我們的老房子，用電量太大時就得換保險絲。|faucet;lock
 The microwave is dead, but the repairman says it only needs a new [fuse].|微波爐沒反應，但維修人員說只要換條保險絲就好。|recipe;plate
 
-@circuit breaker|n.|斷路器；無熔絲開關|2|safety,home
+@circuit breaker|n.|斷路器；無熔絲開關|2|safety,home,site
 The [circuit breaker] tripped when the heater shorted.|加熱器短路時，斷路器跳掉了。|wiring diagram;power strip
 Reset the [circuit breaker] only after you find the cause of the trip.|找到跳脫原因之後，才可以把斷路器復歸。|wiring diagram;light bulb
 Each machine has its own [circuit breaker] in the main panel.|每台機器在總配電盤裡都有自己的斷路器。|wiring diagram;solar panel
@@ -842,6 +863,9 @@ Label every [circuit breaker] so people know which machine it controls.|每個�
 We used the oven and the kettle together, and the [circuit breaker] tripped.|我們同時用烤箱和熱水壺，結果斷路器跳掉了。|doorbell;faucet
 The lights went out, so he went to the hallway to check the [circuit breaker].|燈都熄了，所以他去走廊檢查斷路器。|mailbox;peephole
 Turn off the [circuit breaker] before you change the light switch.|換電燈開關之前，先關掉斷路器。|water heater;doorbell
+Add a separate [circuit breaker] for the new air compressor.|替新的空壓機加裝獨立的斷路器。|light bulb;antenna
+The [circuit breaker] shut off the power when a worker cut a live cable.|工人切到帶電電纜時，斷路器把電切斷了。|extension cord;battery
+Write the room name next to each [circuit breaker] in the electrical panel.|在配電盤的每個斷路器旁寫上房間名稱。|solar panel;motor
 
 @trip#1|v./n.|跳脫（斷路器、保護裝置）|2
 The breaker [trips] every time we start the big motor.|每次啟動大馬達，斷路器就跳。|display;dissipate
@@ -1365,7 +1389,7 @@ The first test checks the [continuity] of each pin, to be sure that every wire i
 No [continuity] on pin 5 means that its wire is broken.|第 5 腳沒有導通，表示它的線斷了。|overcurrent;insulation
 Bad [continuity] on many pins usually comes from a dirty socket.|很多接腳導通不良，通常是因為測試座髒了。|electricity bill;polarity
 
-@electrician|n.|電工；電氣技術員|1|home
+@electrician|n.|電工；電氣技術員|1|home,site
 Only a licensed [electrician] may work on the main panel.|只有持證電工可以在總配電盤上作業。|investor;broker
 Call the [electrician] if the breaker trips again.|斷路器再跳的話，就叫電工來。|investor;broker
 The [electrician] finished wiring the new machine in two days.|電工兩天就完成新機器的配線。|investor;broker
@@ -1375,6 +1399,9 @@ We hired an outside [electrician] to install the new transformer.|我們請了�
 An [electrician] put two new outlets in our kitchen.|電工在我們廚房多裝了兩個插座。|plumber;locksmith
 The lights keep going on and off, so we called an [electrician].|電燈一直忽亮忽暗，所以我們叫了電工。|plumber;gardener
 Don't touch those wires yourself; wait for the [electrician].|不要自己碰那些電線，等電工來。|locksmith;exterminator
+The [electrician] pulled new cables through the conduit in the ceiling.|電工把新電纜穿過天花板裡的線管。|plumber;painter
+Only a licensed [electrician] may connect our machine to the 380 V supply.|只有合格電工才能把我們的機台接上 380 V 電源。|carpenter;plumber
+The [electrician] needs two days to wire the lights in the new workshop.|電工需要兩天來配新工場的燈光線路。|painter;carpenter
 
 @wireless|adj.|無線的|2|it
 The new sensors are [wireless], so we do not need to run cables.|新的感測器是無線的，所以不用拉線。|three-phase;rechargeable
@@ -1567,7 +1594,7 @@ The DC bus voltage takes five minutes to [discharge] to a safe level.|直流母�
 Do not [discharge] a lithium battery completely, or it may be damaged.|鋰電池不要完全放電，否則可能損壞。|energize;trigger
 The tester shows how fast the battery [discharged] during the test.|測試器顯示電池在測試中放電的速度。|energize;trigger
 
-@waterproof|adj.|防水的|2|adj,home,weather
+@waterproof|adj.|防水的|2|adj,home,weather,site
 Use a [waterproof] connector for the sensor in the washing area.|清洗區的感測器要用防水接頭。|three-phase;analog
 This junction box is [waterproof] to IP67, so it can be washed.|這個接線盒的防水等級是 IP67，所以可以水洗。|three-phase;analog
 The camera is not [waterproof], so keep it away from the coolant.|這台相機不防水，所以要遠離切削液。|three-phase;analog
@@ -1580,6 +1607,9 @@ This [waterproof] mattress cover is great for kids who wet the bed.|這種防水
 Put your phone in a [waterproof] bag before you go out in the typhoon.|颱風天出門前，把手機放進防水袋裡。|soaked;frozen
 My boots aren't [waterproof], so my socks got wet in the puddle.|我的靴子不防水，所以踩到水窪襪子就濕了。|damp;leaky
 You need a [waterproof] jacket for a rainy hike.|雨天健行需要一件防水外套。|damp;soaked
+All the lights on the outside wall must be [waterproof].|外牆上的燈具全都必須防水。|conductive;three-phase
+The bathroom floor has a [waterproof] layer under the tiles.|浴室地板的磁磚底下有一層防水層。|digital;analog
+Use [waterproof] plugs on the site, because the cables lie on wet ground.|工地要用防水插頭，因為電線放在濕的地上。|wireless;analog
 
 @DIN rail|n.|DIN 軌道|3
 Mount the relays and terminals on the [DIN rail].|把繼電器和端子裝在 DIN 軌道上。|heat sink;light bulb

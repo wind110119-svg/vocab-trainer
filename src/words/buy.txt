@@ -358,21 +358,27 @@ The supplier [offers] free delivery for orders over NT$50,000.|供應商對超�
 Their [offer] is valid until the end of this week.|他們的報價本週末前有效。|deadline;budget
 We need to make a better [offer] to win this order.|我們要提出更好的報價才能拿下這張單。|deposit;deadline
 
-@bid|n./v.|投標；出價|2
+@bid|n./v.|投標；出價|2|site
 Five companies submitted a [bid] for the new production line.|五家公司為新產線投標。|deposit;receipt
 We lost the [bid] because our price was 10% too high.|我們的價格高了 10%，所以沒得標。|receipt;catalog
 Our company will [bid] for the government contract.|我們公司會去投標這個政府合約。|deposit;approve
 The lowest [bid] does not always win; quality also matters.|最低標不一定得標，品質也很重要。|deposit;deadline
 All [bids] must be received before noon on Friday.|所有標單必須在星期五中午前送達。|discount;catalog
 We decided not to [bid] on this project because the deadline was too short.|因為時間太趕，我們決定不投標這個案子。|estimate;deposit
+We received four [bids] for the renovation, and the highest was twice the lowest.|整修工程我們收到四份投標，最高價是最低價的兩倍。|receipt;warehouse
+The contractor visited the site before he sent in his [bid].|承包商先看過現場才送出投標書。|stock;receipt
+Local builders will [bid] on the new warehouse project next month.|本地營造商下個月會投標新倉庫工程。|refund;deliver
 
-@tender#1|n.|招標；投標|3
+@tender#1|n.|招標；投標|3|site
 The city opened a [tender] for 20 new buses.|市政府為 20 輛新公車公開招標。|deposit;catalog
 We won the [tender] for the hospital's air system.|我們標到了醫院的空調系統案。|deposit;catalog
 The [tender] documents must be submitted in a sealed envelope.|投標文件必須用密封信封遞交。|catalog;deposit
 Only companies with ISO 9001 can take part in this [tender].|只有通過 ISO 9001 的公司能參加這次投標。|catalog;budget
 The [tender] closes on March 31, and the result will be announced in May.|招標 3 月 31 日截止，結果五月公布。|deposit;catalog
 Public [tenders] usually choose the lowest price that meets the specifications.|公開招標通常選擇符合規格的最低價。|catalog;sample
+The [tender] for the new plant includes the drawings and a list of quantities.|新廠的招標文件包含圖面和數量清單。|deposit;inventory
+Three construction companies took part in the [tender] for the bridge.|三家營造公司參加了這座橋的招標。|warranty;inventory
+The [tender] was canceled because every price was above the budget.|因為每家報價都超出預算，這次招標取消了。|receipt;stock
 
 @price list|n.|價目表|1
 Please send us your latest [price list] for hydraulic fittings.|請寄給我們最新的液壓接頭價目表。|budget;lead time
@@ -773,13 +779,16 @@ The [OEM] puts its own logo on our machines.|代工客戶在我們的機器上�
 Is this an [OEM] seal or a copy?|這是原廠油封還是副廠的？|SKU;rebate
 We signed an [OEM] agreement to supply 500 gearboxes a year.|我們簽了代工合約，每年供應 500 台齒輪箱。|SKU;requisition
 
-@subcontractor|n.|外包商；協力廠|3
+@subcontractor|n.|外包商；協力廠|3|site
 We send heat treatment to a [subcontractor] in Changhua.|熱處理我們外包給彰化的協力廠。|SKU;clause
 The [subcontractor] delivered the welded frames two days late.|協力廠晚了兩天交焊接機架。|requisition;rebate
 We are responsible for the quality of our [subcontractors]' work.|協力廠做的東西，品質由我們負責。|requisition;concession
 The painting is done by a [subcontractor], not in our factory.|噴漆由協力廠做，不是在我們工廠。|requisition;SKU
 Please list all [subcontractors] you will use for this project.|請列出這個專案會用到的所有外包商。|rebate;lead time
 Our main [subcontractor] for machining is fully booked this month.|我們主要的加工協力廠這個月滿單了。|requisition;SKU
+The main contractor hired a [subcontractor] to do only the painting.|主承包商請了一家小包專門做油漆。|customer;landlord
+Each [subcontractor] on the building site does one trade, such as plumbing or tiling.|工地上每家小包各做一種工程，例如水管或貼磚。|customer;distributor
+The [subcontractor] that builds the scaffolding reports to the main contractor, not to us.|搭鷹架的下包是對總承包商負責，不是對我們。|client;landlord
 
 @outsource|v.|外包|2|mfg
 We [outsource] all the painting to another company.|我們把所有噴漆都外包給別家公司。|acknowledge;expedite
@@ -1323,13 +1332,16 @@ Long lead times mean we need more [safety stock].|交期長就表示需要更多
 We used up our [safety stock] during the typhoon.|颱風期間我們用掉了安全庫存。|subtotal;lump sum
 Keeping too much [safety stock] costs money and warehouse space.|保留太多安全庫存既花錢又佔倉庫空間。|subtotal;lump sum
 
-@warehouse|n.|倉庫|1|ship
+@warehouse|n.|倉庫|1|ship,site
 The parts are stored in our [warehouse] in Taoyuan.|零件存放在我們桃園的倉庫。|requisition;SKU
 The [warehouse] is full, so we can't accept more deliveries this week.|倉庫滿了，所以這週不能再收貨。|requisition;SKU
 Please deliver the goods to the [warehouse], not to the office.|請把貨送到倉庫，不要送到辦公室。|signature;clause
 Our [warehouse] staff check the quantity of every delivery.|我們的倉管人員會清點每批到貨的數量。|requisition;transaction
 We rent a second [warehouse] near the port.|我們在港口附近另外租了一間倉庫。|SKU;subtotal
 The [warehouse] is open from 8 a.m. to 5 p.m. for deliveries.|倉庫收貨時間是早上 8 點到下午 5 點。|requisition;transaction
+The [warehouse] is a simple steel building with a concrete floor and no windows.|這座倉庫是簡單的鋼構建築，水泥地、沒有窗戶。|supplier;invoice
+We added a second floor to the [warehouse] to store light goods.|我們在倉庫加了第二層來存放較輕的貨物。|purchase order;buyer
+Rainwater got into the [warehouse] under the door and wet the boxes on the floor.|雨水從門縫流進倉庫，弄濕了地上的箱子。|contract;supplier
 
 @excess|adj./n.|過多的；過剩|2|confuse,adj
 We have [excess] stock of this motor, so we are selling it at a discount.|這款馬達庫存過多，所以我們打折出售。|exclusive;itemized

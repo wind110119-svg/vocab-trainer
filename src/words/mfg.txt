@@ -54,21 +54,27 @@ The company has two [plants], one for machining and one for assembly.|公司有�
 The [plant] manager approved the overtime for this weekend.|廠長批准了這個週末的加班。|flange;gasket
 They closed the old [plant] and moved everything to the new site.|他們關掉舊廠，把所有東西搬到新廠址。|bearing;flange
 
-@factory|n.|工廠|1
+@factory|n.|工廠|1|site
 The [factory] runs two shifts from Monday to Friday.|工廠週一到週五兩班生產。|bracket;gasket
 Visitors must wear safety glasses inside the [factory].|訪客在工廠內必須戴安全眼鏡。|bracket;flange
 The [factory] is closed during the Lunar New Year holiday.|農曆春節期間工廠休息。|gasket;flange
 We built a bigger [factory] because orders kept growing.|因為訂單持續增加，我們蓋了一座更大的工廠。|bracket;gasket
 The [factory] floor was cleaned before the customer audit.|客戶稽核前，工廠現場打掃過了。|flange;gasket
 Many [factories] in this area make machine parts.|這一帶有很多工廠在做機械零件。|bracket;gasket
+The new [factory] has a high ceiling and a floor strong enough for heavy presses.|新工廠天花板很高，地板也夠強，放得下重型壓床。|office;vehicle
+We are looking for land to build a second [factory] near the port.|我們正在港口附近找地，要蓋第二座工廠。|machine;workbench
+Dust from the road gets into the [factory] through the open gate.|路上的灰塵從敞開的大門飄進工廠。|conveyor;fixture
 
-@workshop#2|n.|工廠；車間|2
+@workshop#2|n.|工廠；車間|2|site
 The machine [workshop] is next to the assembly area.|加工車間就在組裝區旁邊。|bearing;gasket
 We send small welding jobs to a [workshop] down the street.|小型焊接工作我們交給同一條街上的一家工廠。|gasket;flange
 The [workshop] has five CNC machines and two lathes.|這個車間有五台 CNC 和兩台車床。|flange;bracket
 Keep the [workshop] clean and put the tools back after use.|保持車間整潔，工具用完要放回原位。|gasket;bearing
 He runs a small family [workshop] that makes fixtures.|他經營一家做治具的家庭式小工廠。|flange;gasket
 The heat treatment [workshop] is very hot in summer.|熱處理車間夏天非常熱。|bracket;flange
+The [workshop] is 60 meters long, with an overhead crane at each end.|這個工場長 60 公尺，兩端各有一台天車。|workbench;crate
+We painted the [workshop] floor with gray epoxy to keep down the dust.|我們把工場地面塗上灰色環氧樹脂來減少粉塵。|toolbox;conveyor
+The walls of the [workshop] have no insulation, so it is hot inside in summer.|這間工場的牆沒有隔熱，所以夏天裡面很熱。|workbench;toolbox
 
 @shop floor|n.|生產現場|2
 Engineers should spend more time on the [shop floor].|工程師應該多花點時間待在生產現場。|title block;bolt circle
@@ -78,13 +84,16 @@ We collect data from the [shop floor] with simple barcode scanners.|我們用簡
 The new layout gave the [shop floor] more space for material.|新的布置讓生產現場有更多空間放物料。|bolt circle;leader line
 Ideas from the [shop floor] often solve problems faster than meetings.|來自現場的點子，常常比開會更快解決問題。|title block;bolt circle
 
-@facility|n.|設施；廠房|2
+@facility|n.|設施；廠房|2|site
 The new [facility] has a 20-ton overhead crane.|新廠房有一台 20 噸的天車。|backlash;hinge
 Our test [facility] can simulate high and low temperatures.|我們的測試設施可以模擬高低溫。|hinge;backlash
 The company is building a new production [facility] in the south.|公司正在南部興建新的生產廠房。|hinge;backlash
 The customer audited our [facility] before placing the first order.|客戶在下第一張訂單前稽核了我們的廠房。|backlash;inertia
 We rent storage [facilities] near the port for export goods.|我們在港口附近租了倉儲設施，存放外銷貨物。|hinge;inertia
 The [facility] runs on solar power during the day.|這座廠房白天使用太陽能供電。|hinge;inertia
+The new [facility] will have a cleanroom, a warehouse, and a laboratory.|新廠房會有無塵室、倉庫和實驗室。|operator;fixture
+It took two years to design and build this [facility] on the old farm land.|花了兩年才在這塊舊農地上設計並蓋好這座廠房。|batch;pallet
+All visitors to the [facility] must watch a safety video at the gate.|所有進入廠區的訪客都必須在大門看安全影片。|component;pallet
 
 @workstation|n.|工站；工位|2
 Each [workstation] has its own tools and a parts bin.|每個工站都有自己的工具和料盒。|flywheel;gasket
@@ -162,13 +171,16 @@ The [technician] arrived with his toolbox and fixed the leak in an hour.|技術�
 We will send a [technician] to your plant to replace the faulty valve.|我們會派一位技術員到貴廠更換故障的閥。|nameplate;warranty
 Please sign the service report before the [technician] leaves.|技術員離開前，請在維修報告上簽名。|symptom;foundation
 
-@foreman|n.|領班|3
+@foreman|n.|領班|3|site
 The [foreman] assigns jobs to each worker in the morning.|領班每天早上分派工作給每位作業員。|bracket;flywheel
 Report any injury to your [foreman] immediately, even a small one.|任何受傷都要立刻向領班報告，即使是小傷。|flywheel;gasket
 The welding [foreman] has 25 years of experience.|焊接領班有 25 年經驗。|flywheel;bracket
 Ask the [foreman] before you change the machine settings.|改機台設定之前先問領班。|gasket;flywheel
 The [foreman] checked the first part and signed the record.|領班檢查了首件並在記錄上簽名。|bracket;gasket
 Each shift has a [foreman] who reports to the plant manager.|每一班都有一位領班，向廠長報告。|flywheel;gasket
+The [foreman] told the crew to stop pouring concrete because of the rain.|因為下雨，領班叫施工班停止灌漿。|customer;trainee
+Ask the site [foreman] which door the machine should come through.|問一下工地領班，機台要從哪個門進來。|buyer;customer
+The [foreman] checks every morning that the workers are wearing hard hats.|領班每天早上檢查工人有沒有戴安全帽。|trainee;buyer
 
 @trainee|n.|受訓人員；新進學員|2|hr
 The [trainee] is not allowed to run the press alone.|受訓人員不可以單獨操作壓床。|bracket;gasket
@@ -861,7 +873,7 @@ The forging drawing shows the [machining allowance] in red lines.|鍛件圖用�
 Grinding needs only a small [machining allowance], usually about 0.2 mm.|研磨只需要很小的加工裕量，通常大約 0.2 mm。|unit cost;due date
 Check that the [machining allowance] is even before you clamp the part.|夾持工件之前，先確認加工裕量是否平均。|work order;due date
 
-@drill#1|n./v.|鑽頭；鑽孔|1|home
+@drill#1|n./v.|鑽頭；鑽孔|1|home,site
 [Drill] two 10 mm holes in the bracket.|在支架上鑽兩個 10 mm 的孔。|lubricate;idle
 The [drill] broke because the chips could not get out of the hole.|切屑排不出孔，鑽頭就斷了。|feeder;adhesive
 We need a longer [drill] for this deep hole.|這個深孔需要更長的鑽頭。|pallet;rivet
@@ -871,6 +883,9 @@ It is easier to [drill] the holes before welding.|焊接之前先鑽孔比較容
 You need an electric [drill] to make holes in a concrete wall.|要在水泥牆上鑽洞，你需要電鑽。|hammer;screwdriver
 Please don't [drill] into the wall on Sunday morning; the neighbors are sleeping.|週日早上請不要鑽牆壁，鄰居在睡覺。|knock;fold
 He [drilled] four holes in the wall and put up the TV.|他在牆上鑽了四個洞，把電視裝上去。|paint;sweep
+[Drill] the wall slowly, because there may be pipes behind it.|鑽牆要慢慢來，因為後面可能有水管。|polish;paint
+We need a longer [drill] to go through a 30 cm concrete wall.|要穿過 30 公分的混凝土牆，需要更長的鑽頭。|fixture;welder
+Do not [drill] into the ceiling before you check where the wires run.|鑽天花板之前，先查清楚電線走在哪裡。|polish;assemble
 
 @tap#1|n./v.|螺絲攻；攻牙|2
 [Tap] the hole with an M8 thread after drilling.|鑽孔後把這個孔攻成 M8 螺紋。|idle;lubricate
@@ -1049,13 +1064,16 @@ It is cheaper to [fabricate] this bracket than to buy it.|這個支架自己做�
 The base is [fabricated] by welding several thick plates together.|底座是把幾塊厚板焊在一起製作而成的。|idle;automate
 Can you [fabricate] the cover in stainless steel?|你們能用不鏽鋼做這個蓋板嗎？|idle;automate
 
-@welder|n.|焊工|2
+@welder|n.|焊工|2|site
 The [welder] must wear a mask to protect his eyes.|焊工必須戴面罩保護眼睛。|feeder;kaizen
 We need a certified [welder] for the pressure vessel.|壓力容器需要有證照的焊工。|overtime;reamer
 Our best [welder] can weld aluminum and stainless steel.|我們最好的焊工會焊鋁和不鏽鋼。|reamer;throughput
 Two [welders] work on the frame at the same time.|兩名焊工同時焊這個機架。|pallet;reamer
 The [welder] checked the drawing for the weld size.|焊工查看圖面上的焊道尺寸。|feeder;coolant
 Experienced [welders] are retiring, and few young people want the job.|有經驗的焊工陸續退休，願意做這行的年輕人很少。|feeder;furnace
+The [welder] joined the steel columns to the base plates.|焊工把鋼柱焊接到底板上。|painter;driver
+A certified [welder] must do this joint, because the beam carries the roof.|這個接點必須由合格焊工來焊，因為這根樑承受屋頂重量。|driver;trainee
+Sparks fell from the platform where the [welder] was working.|焊工作業的平台上有火花掉下來。|painter;buyer
 
 @brazing|n.|硬焊|3
 The copper pipes in the cooling unit are joined by [brazing].|冷卻單元裡的銅管是用硬焊接合的。|kaizen;overtime
@@ -1205,7 +1223,7 @@ Only aluminum and a few other metals can be [anodized].|只有鋁和少數幾種
 Hard [anodizing] adds about 25 microns to each surface.|硬陽處理在每個面增加大約 25 微米。|rivet;automate
 Mask the threads before the parts are [anodized].|零件做陽極處理之前，要先把螺紋遮蔽起來。|rivet;automate
 
-@paint|n./v.|油漆；塗裝|1|chem,home,car
+@paint|n./v.|油漆；塗裝|1|chem,home,car,site
 The machine is [painted] in the customer's company color.|機器漆成客戶公司的代表色。|idle;automate
 The [paint] on the frame is peeling because the surface was oily.|機架上的漆在剝落，因為表面有油。|coolant;adhesive
 [Paint] the inside of the tank with oil-resistant paint.|油箱內部要塗耐油漆。|idle;automate
@@ -1218,6 +1236,9 @@ We [painted] the baby's room yellow last weekend.|我們上週末把寶寶的房
 The scratch went through the [paint], and the metal underneath is starting to rust.|那道刮痕刮穿了烤漆，底下的金屬開始生鏽了。|gasoline;tire
 Bird droppings can damage the [paint] of your car, so wash them off quickly.|鳥糞會傷害車子的烤漆，所以要趕快洗掉。|horn;engine oil
 They [painted] the old van yellow, so it's easy to find in a parking lot.|他們把那輛舊廂型車漆成黃色，在停車場很好找。|refuel;tow
+Two layers of [paint] protect the steel beams from rust.|兩層油漆保護鋼樑不生鏽。|coolant;scrap
+We will [paint] yellow lines on the floor to mark the walkway.|我們會在地上漆黃線標示走道。|weld;drill
+The smell of fresh [paint] stayed in the new office for a week.|新辦公室的油漆味過了一個星期才散。|scrap;pallet
 
 @powder coating|n.|粉體塗裝|3
 [Powder coating] is thicker and harder than normal paint.|粉體塗裝比一般油漆更厚、更硬。|die casting;laser cutting
@@ -1294,7 +1315,7 @@ We raised the [workbench] so the workers do not have to bend over.|我們把工�
 The valve is repaired on the [workbench] in the service room.|閥在維修室的工作台上修理。|feeder;furnace
 Each assembler has a [workbench] with good lighting.|每位組裝員都有一張照明良好的工作桌。|furnace;feeder
 
-@forklift|n.|堆高機|1|safety,ship
+@forklift|n.|堆高機|1|safety,ship,site
 Move the pallet to the warehouse with the [forklift].|用堆高機把棧板移到倉庫。|furnace;workbench
 Only licensed drivers may operate the [forklift] in the warehouse.|在倉庫裡，只有持證的駕駛可以操作堆高機。|furnace;feeder
 The [forklift] can lift up to three tons.|這台堆高機最多可以舉起三噸。|workbench;furnace
@@ -1303,16 +1324,22 @@ The electric [forklift] is charged in the corner every night.|電動堆高機每
 The machine has lifting slots so a [forklift] can move it.|機器設有叉孔，讓堆高機可以搬運。|feeder;workbench
 Never stand under the raised forks of a [forklift].|絕對不要站在堆高機舉起的貨叉下面。|ladder;scaffold
 Sound the horn when the [forklift] comes to a blind corner.|堆高機開到看不見的轉角時要按喇叭。|ladder;scaffold
+The [forklift] is too heavy for the raised floor of the cleanroom.|堆高機太重，不能開上無塵室的高架地板。|operator;fixture
+The doors must be three meters high so that a [forklift] with a load can pass.|門必須有三公尺高，載貨的堆高機才過得去。|conveyor;workbench
+A [forklift] took the bags of cement off the truck.|堆高機把水泥袋從卡車上卸下來。|jig;conveyor
 
-@overhead crane|n.|天車；橋式起重機|2
+@overhead crane|n.|天車；橋式起重機|2|site
 Use the [overhead crane] to lift the frame onto the machine table.|用天車把機架吊到機台上。|torque wrench;unit cost
 The [overhead crane] in the assembly area can lift ten tons.|組裝區的天車能吊十噸。|torque wrench;due date
 Only trained workers may operate the [overhead crane].|只有受過訓練的人員可以操作天車。|torque wrench;work order
 The [overhead crane] is inspected by an outside company every month.|天車每個月由外部公司檢查一次。|work order;torque wrench
 We had to wait an hour because the [overhead crane] was busy.|天車在忙，我們只好等了一小時。|torque wrench;due date
 Never stand under a load hanging from the [overhead crane].|絕對不要站在天車吊著的貨物下方。|torque wrench;labor cost
+The columns must be strong enough to carry the rails of the [overhead crane].|柱子必須夠強，才能承受天車的軌道。|conveyor;forklift
+The new building has no [overhead crane], so we need a mobile crane to unload.|新廠房沒有天車，所以卸貨得叫吊車。|batch;workbench
+Install the [overhead crane] on its rails before the roof is closed.|屋頂封起來之前，先把天車裝到軌道上。|forklift;pallet
 
-@hoist|n./v.|吊車；吊起|2|safety
+@hoist|n./v.|吊車；吊起|2|safety,site
 Use the chain [hoist] to lift the motor.|用鏈條吊車把馬達吊起來。|furnace;workbench
 The engine was [hoisted] out of the frame.|引擎被從機架中吊出來。|anneal;quench
 The small electric [hoist] above the bench can lift 500 kg.|工作台上方的小型電動吊車可以吊 500 公斤。|furnace;feeder
@@ -1321,6 +1348,9 @@ We installed a small [hoist] above the workstation for heavy parts.|我們在工
 Check the hook of the [hoist] before every lift.|每次吊掛前都要檢查吊車的吊鉤。|workbench;furnace
 Inspect the [hoist] chain for wear and damage every month.|每月檢查吊車鏈條有沒有磨損或損傷。|walkway;pedestrian
 The [hoist] has a brake that holds the load if the power fails.|這台吊車有剎車，停電時能撐住負載。|walkway;pedestrian
+Workers use a small electric [hoist] to bring bricks up to the third floor.|工人用小型電動吊車把磚塊吊上三樓。|pallet;fixture
+The crane [hoisted] the air conditioner onto the roof before noon.|吊車在中午前把空調主機吊上屋頂。|weld;polish
+Hang the [hoist] from a strong steel beam, not from a water pipe.|吊車要掛在堅固的鋼樑上，不要掛在水管上。|conveyor;workbench
 
 @pallet|n.|棧板；托盤|2|ship
 Stack the boxes on a [pallet] and wrap them with plastic film.|把箱子疊在棧板上，用塑膠膜包起來。|furnace;workbench

@@ -274,7 +274,7 @@ The alloy starts to [solidify] at 610°C and is completely solid at 550°C.|這�
 Grains grow inward from the mold wall as the metal [solidifies].|金屬凝固時，晶粒從模壁往內生長。|evaporate;corrode
 Cool the melt fast, so it [solidifies] before the elements can separate.|熔湯要快速冷卻，讓它在元素分離之前就凝固。|dissolve;expand
 
-@cure#1|v.|（膠、漆）固化；硬化|3|pack
+@cure#1|v.|（膠、漆、混凝土）固化；硬化|3|pack,site
 The epoxy needs 24 hours to [cure] at room temperature.|環氧樹脂在室溫下需要 24 小時才會固化。|dilute;dissolve
 Do not move the part until the glue has fully [cured].|膠完全固化之前，不要移動工件。|dissolve;dilute
 The paint [cures] faster in a warm, dry room.|油漆在溫暖乾燥的房間裡固化得比較快。|dilute;dissolve
@@ -284,6 +284,9 @@ The [curing] time is shown on the data sheet.|技術資料表上有寫固化時�
 [Cure] the die attach paste at 175°C for one hour before wire bonding.|打線前，黏晶膠要在 175°C 固化一小時。|dilute;wipe
 The underfill has not [cured] yet, so do not move the board.|底部填充膠還沒固化，所以不要移動電路板。|boil;corrode
 If the glue does not fully [cure], the chip will shift during molding.|如果膠沒有完全固化，壓模時晶片會移位。|evaporate;corrode
+Concrete needs about four weeks to [cure] before it can carry a heavy machine.|混凝土大約要養護四週，才能承受重型機台。|evaporate;dissolve
+Keep the new slab wet while it [cures], or its surface will crack.|新樓板養護期間要保持濕潤，不然表面會裂開。|evaporate;corrode
+Don't walk on the epoxy floor for two days, because it is still [curing].|環氧地坪還在硬化，兩天內不要踩上去。|dissolve;corrode
 
 @melting point|n.|熔點|2|mat,pack,math
 Tin has a low [melting point], so it is used in solder.|錫的熔點低，所以被拿來做焊錫。|flash point;purity
@@ -708,13 +711,16 @@ The [coating] on the insert is titanium nitride, only 3 microns thick.|刀片上
 Heat the sample and cool it quickly to see if the [coating] cracks.|把試片加熱再快速冷卻，看鍍膜會不會裂開。|solvent;furnace
 A ceramic [coating] keeps the metal below it 150 degrees cooler.|陶瓷塗層能讓底下的金屬溫度低 150 度。|crucible;ore
 
-@primer|n.|底漆|2|mfg
+@primer|n.|底漆|2|mfg,site
 Apply a [primer] to the bare steel before the top coat.|上面漆之前，先在裸鋼上塗底漆。|catalyst;sediment
 The paint peeled because no [primer] was used.|因為沒上底漆，油漆剝落了。|catalyst;residue
 This [primer] helps the paint stick to aluminum.|這種底漆能幫助油漆附著在鋁上。|catalyst;sediment
 Let the [primer] dry for one hour before painting.|底漆要乾一個小時才能上面漆。|catalyst;vapor
 Use a zinc-rich [primer] on parts that go outdoors.|戶外用的零件要用富鋅底漆。|catalyst;electrolyte
 The gray [primer] shows through where the top coat is thin.|面漆比較薄的地方會透出灰色的底漆。|catalyst;sediment
+Brush a [primer] on the concrete first, or the floor paint will peel off.|先在混凝土上刷一層底漆，不然地坪漆會剝落。|solvent;catalyst
+The steel beams arrive with a red [primer] on them, and we paint them gray on site.|鋼樑運來時已上了紅色底漆，我們在現場再漆成灰色。|thinner;solution
+The wall must be dry before the [primer] goes on, and then the color coat follows.|牆面要乾了才能上底漆，之後再上面漆。|solvent;detergent
 
 @electroplating|n.|電鍍|3|mfg,semi
 [Electroplating] puts a thin layer of metal on the part.|電鍍是在工件上鍍一層薄薄的金屬。|oxidation;combustion
@@ -727,7 +733,7 @@ Hydrogen from [electroplating] can make high-strength bolts brittle.|電鍍時�
 Copper [electroplating] on wafers needs a thin seed layer to carry the current.|晶圓上的銅電鍍需要薄薄的晶種層來傳導電流。|exposure;evaporation
 We use [electroplating], not sputtering, because it fills narrow holes with copper better.|我們用電鍍而不是濺鍍，因為它能更好地把銅填進窄孔。|lithography;ion implantation
 
-@galvanized|adj.|鍍鋅的|2|mfg,mat
+@galvanized|adj.|鍍鋅的|2|mfg,mat,site
 [Galvanized] steel is coated with zinc to prevent rust.|鍍鋅鋼表面有一層鋅可以防鏽。|porous;brittle
 The outdoor frame is made of [galvanized] pipe.|戶外框架是用鍍鋅管做的。|porous;brittle
 Welding [galvanized] parts gives off toxic zinc fumes.|焊接鍍鋅件會產生有毒的鋅煙。|porous;transparent
@@ -737,6 +743,9 @@ Hot-dip [galvanized] parts have a thick, rough zinc layer.|熱浸鍍鋅件的鋅
 On [galvanized] steel, the zinc is attacked first, so the steel stays safe.|鍍鋅鋼上的鋅會先被侵蝕，所以鋼能保持完好。|sinter;polished
 Do not use [galvanized] bolts above 200°C, because the zinc layer may peel.|鍍鋅螺栓不要在 200°C 以上使用，因為鋅層可能會剝落。|seamless;ceramic
 A scratch on a [galvanized] sheet does not rust quickly, thanks to the zinc around it.|鍍鋅鋼板上的刮痕不會很快生鏽，多虧周圍的鋅。|polished;cold-rolled
+The outdoor stairs are made of [galvanized] steel, so they will not rust quickly.|戶外樓梯用鍍鋅鋼製作，不會很快生鏽。|flammable;soluble
+Rainwater runs through a [galvanized] pipe on the outside wall.|雨水從外牆的鍍鋅管流下去。|volatile;flammable
+The air ducts are made of thin [galvanized] sheets coated with zinc.|風管是用鍍了鋅的薄鋼板做的。|soluble;corrosive
 
 @anodizing|n.|陽極處理|3|mfg,mat
 [Anodizing] makes the aluminum surface harder and more resistant to corrosion.|陽極處理讓鋁的表面更硬，也更耐腐蝕。|pickling;combustion
@@ -966,7 +975,7 @@ The handle came off my mug, so I put it back with [glue].|馬克杯的把手掉�
 Wait ten minutes for the [glue] to dry before you use the chair.|等膠水乾十分鐘，再使用那張椅子。|dust;tape
 She [glued] the broken vase back together piece by piece.|她把破掉的花瓶一片一片黏回去。|fold;sweep
 
-@sealant|n.|密封膠；止洩膠|2|hyd,home
+@sealant|n.|密封膠；止洩膠|2|hyd,home,site
 Apply [sealant] to the threads to stop the leak.|在螺紋上塗密封膠來止漏。|catalyst;solvent
 The [sealant] needs 24 hours to cure before you test for leaks.|密封膠要固化 24 小時後，才能做洩漏測試。|solvent;vapor
 Thread [sealant] works better than tape on hydraulic fittings.|液壓接頭用螺紋止洩膠比止洩帶好。|solvent;sediment
@@ -979,8 +988,11 @@ Wait for the [sealant] on the pipe threads to dry before you turn on the air.|�
 Put new [sealant] around the bathtub to keep water out of the wall.|浴缸四周重新打上密封膠，水才不會滲進牆裡。|wallpaper;detergent
 The old [sealant] by the sink turned black with mold, so I cut it off.|水槽旁的舊填縫膠發霉變黑，所以我把它割掉。|faucet;tap water
 Rain came in around the window because the [sealant] had cracked.|窗框的密封膠裂了，所以雨水滲進來。|curtain;detergent
+Put [sealant] around the pipe where it goes through the wall.|管子穿牆處的四周要打密封膠。|solvent;detergent
+The [sealant] between the glass panels is old, so rain comes into the lobby.|玻璃板之間的密封膠老化，雨水會滲進大廳。|detergent;catalyst
+Fire-resistant [sealant] fills the gaps around the cables so smoke can't pass through.|電纜四周的縫隙用防火填縫膠封住，煙才不會穿過去。|acid;solvent
 
-@epoxy|n.|環氧樹脂|3|mat,pack
+@epoxy|n.|環氧樹脂|3|mat,pack,site
 Mix the two parts of the [epoxy] well before use.|使用前要把環氧樹脂的兩劑充分混合。|wax;fiber
 [Epoxy] glue is very strong after it cures.|環氧樹脂膠固化後非常牢固。|wax;fiber
 The workshop floor is covered with an [epoxy] coating.|工廠地板塗了一層環氧樹脂地坪。|fiber;sulfur
@@ -993,6 +1005,9 @@ Above 150°C, this [epoxy] softens, and the bonded joint gets weak.|超過 150°
 A drop of [epoxy] glues the chip to the lead frame.|一滴環氧樹脂把晶片黏到導線架上。|distilled water;oxygen
 The [epoxy] flowed onto the bond pad, so the wire could not be attached.|環氧樹脂流到銲墊上，所以線接不上去。|carbon dioxide;beaker
 Black [epoxy] covers the chip and keeps out light and water.|黑色環氧樹脂蓋住晶片，隔絕光線和水。|detergent;hydrogen
+The workshop floor is coated with gray [epoxy] so that oil does not soak in.|工場地面塗了灰色環氧樹脂，油才不會滲進去。|solvent;acid
+The anchor bolts are glued into the concrete with [epoxy].|地腳螺栓是用環氧樹脂黏在混凝土裡的。|alcohol;coolant
+We injected [epoxy] into the crack to bond the two sides of the beam.|我們在裂縫裡灌注環氧樹脂，把樑的兩側黏合。|detergent;water
 
 @lubricant|n.|潤滑劑|2|mech
 Apply [lubricant] to the slide every week to keep it moving smoothly.|每週在滑軌上塗潤滑劑，讓它保持滑動順暢。|detergent;sealant
