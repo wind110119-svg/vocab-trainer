@@ -1056,7 +1056,7 @@ Check the [origin] of the steel before accepting the batch.|驗收這批鋼材�
 These bearings are of Japanese [origin], so the price is higher.|這些軸承是日本產的，所以價格比較高。|revision;quantity
 Nobody knows the [origin] of this old drawing.|沒人知道這張舊圖面是從哪裡來的。|quantity;markup
 
-@constraint|n.|拘束（CAD）；限制條件|2|rd
+@constraint|n.|拘束（CAD）；限制條件|2|rd,meeting
 Add a [constraint] to keep the two lines parallel.|加一個拘束讓兩條線保持平行。|layer;grid
 The sketch is fully defined, so no more [constraints] are needed.|草圖已經完全定義，不需要再加拘束了。|layer;grid
 An assembly [constraint] holds the pin inside the hole.|組立拘束把銷固定在孔裡。|layer;grid
@@ -1066,6 +1066,9 @@ Delete the mate [constraint] so the part can move freely.|刪掉配合拘束，�
 Cost was our biggest [constraint], so we could not use titanium.|成本是我們最大的限制條件，所以不能用鈦。|advantage;patent
 Every design problem has [constraints], such as size, weight, and budget.|每個設計問題都有限制條件，例如尺寸、重量和預算。|inventor;royalty
 The existing patent is another [constraint]: we may not use a round pin.|現有的專利是另一個限制條件：我們不能使用圓銷。|breakthrough;benefit
+Time is our main [constraint], because the trade fair opens on May 3.|時間是我們最大的限制，因為展覽五月三日就開幕。|outcome;compliment
+We have only one test machine, and this [constraint] decides the whole schedule.|我們只有一台測試機，這個限制決定了整個時程。|agreement;achievement
+Tell us your [constraints] first, such as budget and staff, and then we will plan the project.|請先告訴我們有哪些限制，例如預算和人力，我們再規劃專案。|achievement;opinion
 
 @parameter|n.|參數|2|auto,rd
 Change the length [parameter] and the whole model updates.|改了長度參數，整個模型就會更新。|layer;grid
@@ -1239,13 +1242,16 @@ We issued an [ECN] to switch the material from aluminum to steel.|我們發出 E
 The [ECN] was approved by engineering, production, and purchasing.|這份 ECN 經過工程、生產和採購核准。|CAD;GD&T
 Each [ECN] has a number that is recorded in the revision table.|每份 ECN 都有編號，記錄在改版記錄表裡。|CAD;GD&T
 
-@change request|n.|變更申請|2
+@change request|n.|變更申請|2|meeting
 Production submitted a [change request] to make the bracket easier to weld.|生產單位提出變更申請，讓支架更容易焊接。|bolt circle;design intent
 Engineering reviews each [change request] before issuing an ECN.|工程部在發出 ECN 之前，會審查每一份變更申請。|bolt circle;title block
 The customer sent a [change request] for a longer stroke.|客戶寄來一份變更申請，要加長行程。|title block;fillet
 Your [change request] was rejected because it would increase the cost.|你的變更申請被駁回了，因為會增加成本。|title block;angle
 Fill in the [change request] form and attach a marked-up drawing.|填寫變更申請表，並附上一份標註修改的圖面。|bolt circle;tolerance zone
 We have ten open [change requests] waiting for review.|我們有十份變更申請還在等審查。|tolerance zone;angle
+The customer wants a bigger tank, so please file a [change request] and update the schedule.|客戶想要更大的油箱，所以請提出變更申請，並更新時程。|meeting room;business card
+Each [change request] must show the extra cost and the extra days.|每份變更申請都必須寫明增加的成本和天數。|name tag;meeting room
+The board rejected the [change request], so we will keep the original design.|委員會駁回了變更申請，所以我們會維持原本的設計。|group photo;time zone
 
 @BOM|n.|物料清單（bill of materials）|1
 The [BOM] lists every part and its quantity.|BOM 列出每個零件和它的數量。|CAD;GD&T
