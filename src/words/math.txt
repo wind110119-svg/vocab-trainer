@@ -409,7 +409,7 @@ Plot the [function] from x = 0 to x = 10.|畫出這個函數從 x = 0 到 x = 10
 The sine [function] goes up and down between minus 1 and 1.|正弦函數在負 1 和 1 之間上下變化。|denominator;triangle
 We need a [function] that describes how the force changes over time.|我們需要一個函數來描述力隨時間的變化。|denominator;vertex
 
-@slope|n.|斜率；斜坡|2|weather
+@slope|n.|斜率；斜坡|2|weather,car
 The [slope] of the line shows how fast the pressure rises over time.|這條線的斜率表示壓力隨時間上升得多快。|origin;color
 In y = 3x + 2, the [slope] is 3 and the intercept is 2.|在 y = 3x + 2 裡，斜率是 3，截距是 2。|origin;radius
 A flat horizontal line has a [slope] of zero.|水平線的斜率是零。|length;midpoint
@@ -419,6 +419,9 @@ The steeper the line, the greater its [slope].|線越陡，斜率就越大。|le
 Snow slid down the steep [slope] and covered the ski path.|雪從陡坡上滑落，蓋住了滑雪道。|puddle;horizon
 Houses built on a [slope] are at risk of landslides after heavy rain.|蓋在斜坡上的房子，大雨過後有山崩的風險。|horizon;puddle
 The [slope] was so icy that we couldn't walk up it.|斜坡結冰結得很厲害，我們根本走不上去。|puddle;river
+Pull the parking brake hard when you park on a [slope].|在斜坡上停車時，手煞車要拉緊。|sidewalk;highway
+The car rolled backward down the [slope] as soon as he released the brake.|他一放開煞車，車子就沿著斜坡往後滑。|tunnel;crosswalk
+A loaded truck needs a low gear to climb this long [slope].|滿載的卡車要用低速檔，才爬得上這段長坡。|crosswalk;speed limit
 
 @intercept|n.|截距|3
 In y = 2x + 5, the [intercept] is 5.|在 y = 2x + 5 裡，截距是 5。|slope;variable
@@ -673,21 +676,27 @@ The frame shakes at a frequency of 35 [hertz].|這個機架以 35 赫茲的頻�
 A 120-[hertz] screen updates the picture 120 times a second.|120 赫茲的螢幕每秒更新畫面 120 次。|decibel;watt
 A wheel that makes 10 turns every second has a frequency of 10 [hertz].|每秒轉 10 圈的輪子，頻率就是 10 赫茲。|newton;kilogram
 
-@rpm|n.|每分鐘轉數（轉速單位）|2
+@rpm|n.|每分鐘轉數（轉速單位）|2|car
 The motor turns at 1,450 [rpm].|這顆馬達的轉速是 1,450 rpm。|newton;degree
 At 60 [rpm], the shaft makes exactly one turn every second.|轉速 60 rpm 時，軸正好每秒轉一圈。|hertz;watt
 The spindle speed is 3,000 [rpm], or 50 turns per second.|主軸轉速是 3,000 rpm，也就是每秒 50 轉。|hertz;newton
 The display shows 900 [rpm], so the shaft is turning too slowly.|顯示器顯示 900 rpm，所以軸轉得太慢了。|degree;pascal
 Drill large holes in steel at a low speed, about 200 [rpm].|在鋼上鑽大孔要用低轉速，大約 200 rpm。|decibel;hertz
 The gearbox cuts the motor speed from 1,500 to 300 [rpm].|齒輪箱把馬達轉速從 1,500 降到 300 rpm。|joule;degree
+Shift to a higher gear when the engine reaches 2,500 [rpm].|引擎達到 2,500 轉時，就換到高一檔。|horsepower;gallon
+When the car is stopped, the engine turns at about 800 [rpm].|車子停著時，引擎轉速大約 800 轉。|horsepower;mile
+This motorcycle engine is loud, because it spins at up to 12,000 [rpm].|這顆機車引擎很吵，因為轉速最高可達一萬兩千轉。|kilometer;horsepower
 
-@horsepower|n.|馬力|2
+@horsepower|n.|馬力|2|car
 The motor is rated at 10 [horsepower], about 7.5 kilowatts.|這顆馬達的額定功率是 10 馬力，大約 7.5 千瓦。|newton;joule
 One [horsepower] is about 746 watts.|一馬力大約是 746 瓦。|pascal;newton
 This car engine has 150 [horsepower].|這具汽車引擎有 150 馬力。|joule;degree
 The engine has so little [horsepower] that the truck climbs the hill very slowly.|引擎的馬力很小，所以卡車爬坡非常慢。|gravity;resistance
 How many kilowatts is 5 [horsepower]? About 3.7.|5 馬力是幾千瓦？大約 3.7。|newton;pascal
 We replaced the engine with one that has more [horsepower], so the boat is faster now.|我們換了一具馬力更大的引擎，所以船現在更快了。|friction;gravity
+This sports car has 500 [horsepower], five times as much as my old hatchback.|這輛跑車有 500 匹馬力，是我那輛舊掀背車的五倍。|legroom;mileage
+A scooter with only eight [horsepower] struggles uphill with two people on it.|只有八匹馬力的機車，載兩個人上坡會很吃力。|rpm;mileage
+More [horsepower] means a higher top speed but usually a bigger fuel bill.|馬力越大極速越高，但油錢通常也越多。|legroom;tread
 
 @Celsius|n.|攝氏|1|weather
 Water boils at 100 degrees [Celsius] at sea level.|在海平面，水在攝氏 100 度沸騰。|Fahrenheit;kelvin
@@ -1036,13 +1045,16 @@ The seat back is [inclined] by 10 degrees, not straight up.|椅背傾斜 10 度�
 An [inclined] pipe lets the water run out by itself.|傾斜的管子可以讓水自己流出來。|horizontal;level
 On an [inclined] road, a parked car needs its hand brake.|在傾斜的路面上，停好的車要拉手煞車。|flat;horizontal
 
-@steep|adj.|陡的；急遽的|2
+@steep|adj.|陡的；急遽的|2|car
 The hill is too [steep] for the truck to climb.|這個坡太陡，卡車爬不上去。|flat;gentle
 The curve is very [steep] here: a small change in x makes a big change in y.|曲線在這裡很陡：x 變一點點，y 就變很多。|flat;horizontal
 Stairs at 60 degrees are too [steep] to carry heavy boxes up safely.|60 度的樓梯太陡，搬重箱子上去不安全。|flat;smooth
 After the crack started, there was a [steep] drop in strength, not a slow one.|裂紋出現後，強度急遽下降，不是慢慢下降。|gradual;gentle
 A line with a slope of 10 looks very [steep].|斜率 10 的線看起來非常陡。|flat;horizontal
 The roof is [steep], so the snow slides off easily.|屋頂很陡，所以積雪很容易滑下來。|flat;level
+The hill is so [steep] that my old scooter can't climb it with two people.|那個坡太陡，我的舊機車載兩個人就爬不上去。|flat;paved
+Use a low gear on this [steep] road, or your brakes will get too hot.|走這條陡坡要用低速檔，不然煞車會過熱。|flat;wide
+Turn the wheels toward the curb when you park on a [steep] street.|在陡坡上停車時，要把前輪轉向路緣石。|flat;deserted
 
 @intersect|v.|相交|3
 Two parallel lines never [intersect].|兩條平行線永遠不會相交。|rotate;expand
@@ -1109,7 +1121,7 @@ A [random] sample gives every part the same chance of being chosen.|隨機樣本
 The failures look [random], so we can't find a single cause.|這些故障看起來是隨機的，所以找不到單一原因。|identical;consecutive
 We check the lot by [random] sampling, not by testing every part.|我們用隨機抽樣來檢查這一批，不是每個零件都測。|complete;constant
 
-@median|n.|中位數|3
+@median#1|n.|中位數|3
 The [median] of 2, 5, and 9 is 5.|2、5、9 的中位數是 5。|average;sum
 Half of the values are above the [median], and half are below it.|一半的數值高於中位數，一半低於中位數。|maximum;range
 One very high salary raises the average but hardly changes the [median].|一份特別高的薪水會拉高平均值，但幾乎不會改變中位數。|sum;maximum
@@ -1133,7 +1145,7 @@ If every value appears only once, the data has no [mode].|如果每個數值都�
 The tallest bar of the histogram shows the [mode].|直方圖最高的那一條就是眾數。|minimum;range
 A set of data can have two [modes] if two values are equally common.|如果有兩個數值一樣常見，一組數據就可以有兩個眾數。|mean;sum
 
-@range|n.|範圍；全距|2|weather
+@range#1|n.|範圍；全距|2|weather
 The [range] is the largest value minus the smallest one.|全距就是最大值減最小值。|average;median
 The sensor works in a [range] of 0 to 100 bar.|這個感測器的工作範圍是 0 到 100 bar。|average;sum
 The highest reading is 18 and the lowest is 12, so the [range] is 6.|最高讀值是 18，最低是 12，所以全距是 6。|average;median
@@ -1390,21 +1402,27 @@ No machine can make energy from nothing; that would break a basic [law] of physi
 Hooke's [law] says the force of a spring is proportional to its stretch.|虎克定律說，彈簧的力和伸長量成正比。|radius;digit
 Pascal's [law] explains how a small force can lift a heavy load in a hydraulic press.|帕斯卡定律解釋了油壓機為什麼能用小力舉起重物。|axis;sum
 
-@speed|n.|速度；速率|1
+@speed|n.|速度；速率|1|car
 [Speed] is distance divided by time.|速率是距離除以時間。|density;force
 The car is moving at a [speed] of 90 km/h.|這輛車以時速 90 公里行駛。|weight;force
 The [speed] of sound in air is about 340 meters per second.|聲音在空氣中的速度大約是每秒 340 公尺。|mass;temperature
 Light travels at a [speed] of about 300,000 km per second.|光的速度大約是每秒 30 萬公里。|pressure;weight
 At this [speed], we will reach the airport in 30 minutes.|照這個速度，我們 30 分鐘就會到機場。|weight;depth
 The pump makes too much noise at high [speed], above 1,800 rpm.|泵浦在 1,800 rpm 以上的高轉速時噪音太大。|gravity;density
+The police measured his [speed] at 142 km/h on a 100 km/h road.|警方測到他在限速 100 的路上，車速高達 142 公里。|distance;mileage
+At this [speed], we'll reach Hualien in about two hours.|照這個速度，我們大約兩小時就會到花蓮。|fuel;fare
+Reduce your [speed] when it rains, because your tires grip less.|下雨時要降低車速，因為輪胎抓地力變差。|legroom;horsepower
 
-@accelerate|v.|加速|2
+@accelerate|v.|加速|2|car
 A ball [accelerates] as it falls, getting faster and faster.|球落下時會加速，越來越快。|decelerate;freeze
 The car can [accelerate] from 0 to 100 km/h in eight seconds.|這輛車八秒內就能從 0 加速到時速 100 公里。|decelerate;bounce
 If there is no force on an object at rest, it will not [accelerate].|如果靜止的物體沒有受力，它就不會加速。|exist;weigh
 A heavier load needs more force to [accelerate] at the same rate.|負載越重，要以同樣的速率加速就需要越大的力。|freeze;dissolve
 The stage [accelerates] from rest to 1 m/s in 0.1 seconds.|平台在 0.1 秒內從靜止加速到 1 m/s。|decelerate;bounce
 Press the pedal gently to [accelerate], and the car will slowly pick up speed.|輕踩踏板加速，車子就會慢慢變快。|decelerate;brake
+Electric cars [accelerate] quickly because the motor gives full torque at once.|電動車加速很快，因為馬達一開始就能輸出最大扭力。|brake;overheat
+[Accelerate] on the ramp until you reach the speed of the highway traffic.|在匝道上加速，直到和高速公路的車流一樣快。|park;brake
+If you [accelerate] hard at every green light, you'll burn a lot more gas.|如果每次綠燈都猛加速，會多耗很多油。|yield;park
 
 @deceleration|n.|減速；減速度|3
 Hard braking causes a high [deceleration], so everyone leans forward.|用力煞車會產生很大的減速度，所以大家都往前傾。|temperature;viscosity
@@ -1662,13 +1680,16 @@ The parked car stays on the hill because of [static friction] between the tires 
 High [static friction] in the seals makes the cylinder jerk when it starts to move.|密封件的靜摩擦力大，會讓油壓缸啟動時抖一下。|boiling point;potential energy
 The seal sticks after a long stop, so the [static friction] is higher at the first start.|停機很久後密封件會黏住，所以第一次啟動時靜摩擦力比較大。|melting point;air resistance
 
-@collide|v.|碰撞；相撞|2
+@collide|v.|碰撞；相撞|2|car
 The two balls [collide] and bounce off in different directions.|兩顆球相撞，然後彈向不同的方向。|expand;overlap
 If the two robot arms [collide], both will be damaged.|如果兩隻機械手臂相撞，兩隻都會損壞。|separate;weigh
 When gas molecules [collide] with the wall, they create pressure.|氣體分子撞到壁面時，就會產生壓力。|agree;evaporate
 The two cars [collided] at the corner, but nobody was hurt.|兩輛車在轉角相撞，但沒有人受傷。|separate;multiply
 Set a limit so that the tool cannot [collide] with the table.|設定極限，讓刀具不會撞到工作台。|agree;compete
 The truck [collided] with the gate because the brakes failed.|煞車失靈，所以卡車撞上了大門。|overlap;agree
+A bus and a truck [collided] in the fog, and both drivers were injured.|一輛巴士和一輛卡車在霧中相撞，兩名駕駛都受傷了。|overtake;merge
+If both drivers go first, their cars will [collide] in the middle of the intersection.|如果雙方都搶先，兩輛車就會在路口中間相撞。|yield;refuel
+The scooter [collided] with a car door that opened suddenly.|那輛機車撞上一扇突然打開的車門。|merge;yield
 
 @bounce|v.|彈起；反彈|2
 The rubber ball [bounces] back up when it hits the floor.|橡膠球碰到地板就會彈起來。|sink;melt

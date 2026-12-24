@@ -578,13 +578,16 @@ A higher gain makes the [following error] smaller, because the motor reacts fast
 The [following error] is largest when the axis speeds up quickly.|軸快速加速時，跟隨誤差最大。|error message;travel range
 We plotted the [following error] of both axes to see why the circle was not round.|我們畫出兩軸的跟隨誤差，想看看圓為什麼不圓。|error message;purchase order
 
-@decelerate|v.|減速|2|mech
+@decelerate|v.|減速|2|mech,car
 The stage must [decelerate] smoothly before it reaches the end of the rail.|載台到達滑軌末端之前，必須平順地減速。|expand;evaporate
 If the conveyor [decelerates] too quickly, the bottles will fall over.|如果輸送帶減速太快，瓶子會倒下來。|rust;leak
 The axis speeds up for 0.1 seconds and then [decelerates] to a stop.|軸先加速 0.1 秒，然後減速停下。|accelerate;expand
 The train began to [decelerate] as it came near the station.|火車接近車站時開始減速。|accelerate;evaporate
 A heavy load needs more distance to [decelerate].|負載越重，就需要越長的距離來減速。|corrode;shrink
 When the sensor sees the part, the motor [decelerates] from full speed to 10 percent.|感測器看到零件時，馬達會從全速減速到 10%。|accelerate;melt
+The driver [decelerated] as he came near the toll booth.|接近收費站時，那位駕駛開始減速。|accelerate;overtake
+When you [decelerate] in an electric car, the motor charges the battery.|電動車減速時，馬達會幫電池充電。|accelerate;park
+[Decelerate] before the curve, not in the middle of it.|要在進彎前減速，不要在彎道中才減速。|accelerate;skid
 
 @jerk|n./v.|加加速度（加速度變化的快慢）；猛然一動|3|mech
 A move with low [jerk] starts and stops softly.|加加速度低的動作，起步和停止都很柔和。|price;color
@@ -820,7 +823,7 @@ Tilt the tool by five degrees to keep the arm away from the [singularity].|把�
 A stretched-out arm is in a [singularity]: it cannot reach any farther.|完全伸直的手臂處於奇異點，已經無法再往前伸了。|gearbox;warranty
 The simulation showed a [singularity] on the path, so we added another waypoint.|模擬顯示路徑上有奇異點，所以我們多加了一個路徑點。|discount;footprint
 
-@collision|n.|碰撞；相撞|2|safety,math
+@collision|n.|碰撞；相撞|2|safety,math,car
 The simulation shows a [collision] between the gripper and the machine door.|模擬顯示夾爪和機器的門會發生碰撞。|gearbox;permit
 After the [collision], the robot was no longer accurate and had to be calibrated again.|碰撞之後，機器人不再精準，必須重新校正。|warranty;breakfast
 A sensor in the wrist feels a [collision] and stops the arm in milliseconds.|手腕裡的感測器會感覺到碰撞，在幾毫秒內停住手臂。|discount;smell
@@ -830,6 +833,9 @@ Nobody was hurt in the [collision] between the two cars.|兩車相撞的事故�
 In a [collision] with no outside force, the total momentum stays the same.|沒有外力的碰撞中，總動量維持不變。|friction;evaporation
 After the [collision], the two balls moved in opposite directions.|碰撞之後，兩顆球往相反的方向移動。|evaporation;equilibrium
 A soft bumper makes the [collision] last longer, so the force is smaller.|柔軟的保險桿讓碰撞的時間變長，所以力比較小。|orbit;equation
+The [collision] pushed the small car ten meters down the road.|那次撞擊把小車往前推了十公尺。|parking;detour
+A camera warns the driver and brakes to avoid a [collision] with the car ahead.|攝影機會警告駕駛並自動煞車，避免撞上前車。|shortcut;tune-up
+After the [collision], both drivers got out and called the police.|兩車相撞後，雙方駕駛都下車報警。|test drive;car wash
 
 @force sensor|n.|力感測器|2|elec
 The [force sensor] in the wrist tells the robot how hard it is pushing.|手腕上的力感測器告訴機器人自己推得多用力。|barcode;light source
@@ -855,13 +861,16 @@ The lamp has an [articulated] arm that you can fold and move in any direction.|�
 Compared with a gantry, an [articulated] robot is less stiff, because every joint bends a little.|和龍門式相比，多關節機器人的剛性較差，因為每個關節都會有些變形。|spare;frozen
 The measuring arm is [articulated], so you can touch points on every side of the part.|量測臂是多關節的，所以可以碰到零件每一面的點。|welded;rigid
 
-@grip|v./n.|夾住；握緊；抓力|1|mech
+@grip|v./n.|夾住；握緊；抓力|1|mech,car
 The robot [grips] the bottle gently so that it does not break.|機器人輕輕夾住瓶子，以免把它弄破。|weigh;paint
 The rubber pads give the fingers a better [grip] on the wet glass.|橡膠墊讓夾指在濕玻璃上抓得更牢。|view;tolerance
 The part slipped out, because the gripper did not [grip] it tightly enough.|零件滑掉了，因為夾爪夾得不夠緊。|label;measure
 [Grip] the part on its flat sides, not on the thread.|夾零件的平面，不要夾在螺紋上。|count;melt
 Worn tires have poor [grip] on wet roads.|磨損的輪胎在濕滑路面上抓地力很差。|color;height
 Soft fruit is hard for a robot to [grip] without damaging it.|機器人很難夾住柔軟的水果而不弄傷它。|count;describe
+The new tires have much better [grip], so the car doesn't slide in the rain.|新輪胎的抓地力好很多，所以車子雨天不會打滑。|mileage;horsepower
+[Grip] the handlebar firmly when a big truck passes you.|大卡車從旁邊經過時，要握緊把手。|release;inflate
+On ice, normal tires have almost no [grip], so use snow chains.|在冰上，一般輪胎幾乎沒有抓地力，所以要用雪鏈。|legroom;tire pressure
 
 @AGV|n.|無人搬運車（沿固定路線行走，AGV）|2|mfg
 The [AGV] follows a magnetic tape on the floor from the warehouse to the line.|無人搬運車沿著地上的磁帶，從倉庫走到產線。|overhead crane;SCARA robot
@@ -879,13 +888,16 @@ The [AMR] rides the elevator by itself and brings the parts to the third floor.|
 Hotels now use an [AMR] to bring towels and snacks to the guests' rooms.|現在有些飯店用自主移動機器人把毛巾和點心送到客房。|forklift;machine tool
 We put a robot arm on top of an [AMR], so it can load any machine in the shop.|我們把機械手臂裝在自主移動機器人上，讓它能替廠內任何一台機器上料。|ladder;limit switch
 
-@autonomous|adj.|自主的；自動駕駛的|2|it
+@autonomous|adj.|自主的；自動駕駛的|2|it,car
 An [autonomous] robot can decide its own path without help from a person.|自主機器人不用人幫忙，就能決定自己的路徑。|manual;broken
 [Autonomous] trucks drive themselves inside the mine day and night.|自動駕駛卡車日夜在礦場裡自行行駛。|manual;broken
 The cart is fully [autonomous], so no one has to push it or steer it.|這台推車完全自主，不需要有人推或操控方向。|manual;heavy
 Before an [autonomous] car can turn, it must check for people on the road.|自駕車轉彎之前，必須先檢查路上有沒有人。|broken;damaged
 The robot is not really [autonomous]; an operator controls it with a joystick.|這台機器人其實不是自主的，是由操作員用搖桿控制。|manual;expensive
 An [autonomous] vacuum cleaner finds its way back to the charger by itself.|自走式吸塵器會自己找到路回充電座。|handheld;manual
+An [autonomous] taxi came to pick us up, and nobody was in the front seat.|一輛自動駕駛計程車來接我們，前座沒有人。|manual;stolen
+The [autonomous] bus uses sensors to stop when somebody walks in front of it.|自動駕駛巴士用感測器偵測，有人走到前面就會停下。|overloaded;abandoned
+Insurance rules must change before [autonomous] vehicles can carry people without a driver.|無人駕駛的自駕車要能載客，保險規定必須先修改。|manual;second-hand
 
 @obstacle|n.|障礙物；阻礙|2|safety
 The laser scanner sees an [obstacle] in the path, and the robot stops.|雷射掃描器看到路徑上有障礙物，機器人就停下來。|algorithm;schedule

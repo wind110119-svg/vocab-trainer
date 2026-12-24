@@ -1,6 +1,6 @@
 # 售後與維修
 # ── A. 保固 ──
-@warranty|n.|保固；保固書|1|buy,home
+@warranty|n.|保固；保固書|1|buy,home,car
 The machine comes with a two-year [warranty] that covers parts and labor.|這台機器附兩年保固，零件和工資都包含在內。|nameplate;toolbox
 The pump failed after 26 months, so the 24-month [warranty] no longer applies.|泵浦在第 26 個月故障，24 個月的保固已經不適用了。|symptom;foundation
 If you open the gearbox yourself, you will lose the [warranty].|如果你自行打開齒輪箱，就會失去保固。|interval;diagnosis
@@ -11,6 +11,9 @@ My new phone has a one-year [warranty], so Apple replaced the battery for free.|
 The fridge is still under [warranty], so the repair is free.|冰箱還在保固期內，所以維修免費。|mortgage;lease
 The [warranty] on our washing machine ended a week before it broke.|我們的洗衣機保固才過期一週就壞了。|manual;filter
 Keep the receipt, because you need it for the TV's two-year [warranty].|收據要留著，電視的兩年保固會用到。|remote control;lease
+The car has a five-year [warranty], so the new gearbox cost us nothing.|這輛車保固五年，所以換新變速箱沒花我們一毛錢。|speed limit;deposit
+Racing the car on a track may void the [warranty], and then you pay for repairs.|把車開上賽道可能會讓保固失效，之後維修就要自費。|mileage;fuel tank
+The battery of this electric car is under [warranty] for eight years.|這輛電動車的電池有八年保固。|construction;traffic
 
 @warranty period|n.|保固期|1
 The [warranty period] starts on the day the machine is installed.|保固期從機器安裝當天開始算。|serial number;fault code
@@ -163,21 +166,27 @@ We issued an [RMA] for the three defective valves the customer wants to return.|
 The [RMA] form asks for the serial number and the reason for the return.|退貨授權單上要填序號和退貨原因。|ETA;SLA
 Your [RMA] has been approved, so you can ship the sensor back to us.|您的退貨申請已核准，可以把感測器寄回給我們了。|LED;ETA
 
-@liability#2|n.|（法律上的）賠償責任|3
+@liability#2|n.|（法律上的）賠償責任|3|car
 We accept no [liability] for damage caused by improper use.|使用不當造成的損壞，我們不負賠償責任。|symptom;diagnosis
 The contract limits our [liability] to the price of the machine.|合約把我們的賠償責任限制在機器售價以內。|vibration;downtime
 The company denied [liability] for the accident and refused to pay.|公司否認對這起事故有賠償責任，並拒絕付錢。|satisfaction;routine
 Product [liability] insurance protects us if our machine hurts someone.|如果我們的機器傷到人，產品責任險可以保障我們。|downtime;foundation
 The lawyer said the driver had full [liability] for the crash.|律師說駕駛要對這起車禍負全部賠償責任。|coverage;handover
 Our [liability] ends if the customer changes the safety system.|如果客戶更改安全系統，我們的賠償責任就終止。|toolbox;symptom
+[Liability] insurance pays for the damage you cause to other people's cars.|責任險會賠償你對別人車子造成的損害。|speeding;mileage
+Never admit [liability] at the scene; let the police decide who was at fault.|在現場不要承認責任，讓警方判斷是誰的過失。|visibility;mileage
+The rental company accepts no [liability] for things you leave in the car.|車上遺留的物品，租車公司概不負責。|deposit;insurance claim
 
-@recall|v./n.|召回（產品）；回收|2|news
+@recall|v./n.|召回（產品）；回收|2|news,car
 The company [recalled] 5,000 heaters because they could catch fire.|公司召回 5,000 台電暖器，因為它們可能起火。|refurbish;reassure
 The carmaker announced a [recall] of 20,000 cars with bad brakes.|車廠宣布召回兩萬輛煞車有問題的車。|warranty;lifespan
 We had to [recall] the whole batch after two hoses burst at customer sites.|有兩條軟管在客戶端爆裂後，我們不得不召回整批產品。|reassure;fine-tune
 Customers were told about the [recall] by email and asked to return the product.|客戶收到召回通知的 email，並被要求退回產品。|interval;overhaul
 A product [recall] costs a lot of money and hurts the company's name.|產品召回要花很多錢，也傷害公司名聲。|symptom;toolbox
 Stop using this charger, because it was [recalled] last week for safety reasons.|別再用這個充電器了，上週它因為安全問題被召回。|recalibrate;dismantle
+There's a [recall] on my car because the airbag may not open in a crash.|我的車被召回，因為撞車時安全氣囊可能不會爆開。|discount;detour
+The maker [recalled] the scooters to replace a faulty brake part for free.|車廠召回那批機車，免費更換有問題的煞車零件。|overtake;tow
+Type in your car's number to see if it is part of the [recall].|輸入你的車身號碼，看看是不是在召回範圍內。|traffic jam;road trip
 
 # ── B. 故障與診斷 ──
 @malfunction|n./v.|故障；運作不正常|2|mech,it
@@ -302,7 +311,7 @@ My stomach is [acting up] again after that spicy hot pot.|吃了那頓麻辣鍋�
 His bad back [acts up] whenever he sits on a plane for hours.|他每次坐好幾個小時的飛機，背痛的老毛病就會發作。|calm down;clear up
 Her allergies [act up] every spring, so she keeps tissues in her bag.|她的過敏每年春天都會發作，所以包包裡隨時放著面紙。|clear up;calm down
 
-@break down|phr. v.|（機器、車輛）故障；拋錨|1|phv
+@break down|phr. v.|（機器、車輛）故障；拋錨|1|phv,car
 The machine [broke down] during the night shift, so we lost six hours.|機器在夜班時故障，害我們損失六個小時。|top up;rule out
 My car [broke down] on the highway, and I had to call a tow truck.|我的車在高速公路上拋錨，只好叫拖吊車。|touch up;narrow down
 If the pump [breaks down], use the spare one until we can repair it.|如果泵浦故障，先用備用的，等我們修好。|top up;follow up
@@ -310,14 +319,20 @@ Old machines [break down] more often if nobody takes care of them.|舊機器如�
 The bus [broke down], so all the passengers had to walk to the next stop.|公車拋錨，所有乘客只好走到下一站。|follow up;rule out
 Our air conditioner always [breaks down] on the hottest day of the year.|我們的冷氣總是在一年中最熱的那天壞掉。|rule out;narrow down
 The compressor has never [broken down] in five years of daily use.|這台空壓機每天用，五年來從沒故障過。|rule out;top up
+Our van [broke down] in the tunnel, and all the cars behind us had to wait.|我們的廂型車在隧道裡拋錨，後面的車都只好等。|speed up;fill up
+If your car [breaks down] at night, turn on the hazard lights and stand behind the guardrail.|車子晚上拋錨時，要打開雙黃燈，站到護欄外面。|speed up;fill up
+A car that is serviced every year rarely [breaks down].|每年都保養的車子，很少會拋錨。|fill up;pick up
 
-@stall#1|v.|（馬達、引擎）停轉；熄火|3|mech
+@stall#1|v.|（馬達、引擎）停轉；熄火|3|mech,car
 If the load is too heavy, the motor will [stall] and get very hot.|如果負載太重，馬達會停轉而且變得很燙。|relocate;complain
 The engine [stalled] at the traffic light, and I could not start it again.|引擎在紅綠燈前熄火，我就再也發不動了。|dismantle;refurbish
 The conveyor motor [stalls] whenever a box gets stuck between the rollers.|每次有箱子卡在滾筒之間，輸送帶馬達就會停轉。|reassure;prolong
 Do not let the pump [stall], because the coil may burn.|不要讓泵浦停轉，否則線圈可能燒毀。|complain;overhaul
 A larger motor will not [stall] even when the oil is cold and thick.|換大一點的馬達，即使油又冷又稠也不會停轉。|realign;diagnose
 The drill [stalled] in the hard steel, and the bit broke.|鑽頭鑽到硬鋼時卡住停轉，鑽頭就斷了。|escalate;compensate
+I forgot to press the clutch, and the car [stalled] in the middle of the intersection.|我忘了踩離合器，車子就在路口中央熄火了。|merge;accelerate
+Water got into the engine on the flooded street, and the scooter [stalled].|淹水的街道上，水跑進引擎，機車就熄火了。|speed;accelerate
+Give it a little gas on the hill so the engine doesn't [stall].|在坡上要補一點油門，引擎才不會熄火。|honk;merge
 
 @jam|v./n.|卡住；卡料|2|mech,mfg
 The parts are too long, so they [jam] in the feeder.|零件太長，所以會卡在送料機裡。|complain;recalibrate
@@ -327,15 +342,18 @@ Stop the conveyor and clear the [jam] before you restart the line.|先停下輸�
 The lock is [jammed], so the key won't turn.|鎖卡住了，所以鑰匙轉不動。|accessible;reassure
 The new guide keeps the boxes straight, so they no longer [jam].|新的導板讓箱子保持筆直，所以不再卡住了。|escalate;expire
 
-@rattle|v./n.|喀喀作響；喀喀聲|3|mech
+@rattle|v./n.|喀喀作響；喀喀聲|3|mech,car
 The cover [rattles] because two of the screws are missing.|蓋子喀喀作響，因為少了兩顆螺絲。|complain;expire
 I can hear a [rattle] inside the motor, as if something is loose.|我聽到馬達裡面有喀喀聲，好像有東西鬆了。|warranty;nameplate
 The windows [rattle] every time a truck drives past.|每次有卡車經過，窗戶就喀喀作響。|expire;complain
 Tighten the bracket so that the pipes don't [rattle] when the pump starts.|把支架鎖緊，管子才不會在泵浦啟動時喀喀作響。|expire;diagnose
 The [rattle] stopped as soon as we tightened the loose bolts.|我們一鎖緊鬆掉的螺栓，喀喀聲就停了。|expiration;coverage
 My old car starts to [rattle] when I drive faster than 90 km/h.|我的舊車開超過時速 90 公里就開始喀喀響。|compensate;diagnose
+Something loose under the seat [rattles] whenever we go over a bump.|只要經過顛簸處，座位下就有鬆動的東西喀喀作響。|inflate;overheat
+The [rattle] stopped when the mechanic tightened the exhaust pipe.|技師把排氣管鎖緊後，喀喀聲就沒了。|puncture;dent
+I can hear coins [rattling] in the cup holder when the car shakes.|車子搖晃時，我聽得到硬幣在杯架裡喀喀作響。|leak;rust
 
-@squeak|v./n.|吱吱叫；吱吱聲|3|mech,home
+@squeak|v./n.|吱吱叫；吱吱聲|3|mech,home,car
 The door hinge [squeaks], so please put a drop of oil on it.|門的鉸鏈會吱吱叫，請滴一滴油上去。|expire;evaporate
 The belt makes a high [squeak] when it slips on the pulley.|皮帶在皮帶輪上打滑時，會發出尖銳的吱吱聲。|symptom;vacancy
 My new shoes [squeak] when I walk on a wet floor.|我的新鞋走在濕地板上會吱吱叫。|expire;stall
@@ -345,6 +363,9 @@ The wheels of the cart [squeak] because nobody has ever lubricated them.|推車�
 The door [squeaks] every time someone goes to the bathroom at night.|每次有人晚上去上廁所，門就會吱吱叫。|leak;bark
 My new sneakers [squeak] on the kitchen tiles.|我的新球鞋踩在廚房磁磚上會吱吱叫。|drip;fade
 Is that a mouse, or is it just the [squeak] of the old chair?|那是老鼠嗎？還是只是舊椅子的吱吱聲？|stain;odor
+The brakes [squeak] every time I stop at a light.|我每次在紅綠燈前停車，煞車都會吱吱叫。|inflate;leak
+There's a high [squeak] from the belt when I start the engine on a cold morning.|寒冷的早晨發動引擎時，皮帶會發出尖銳的吱吱聲。|dent;scratch
+My bike's chain [squeaks] like a mouse because it needs oil.|我腳踏車的鏈條缺油，吱吱叫得像老鼠一樣。|leak;overheat
 
 @pinpoint|v.|精確找出；準確指出|3
 Thermal cameras help us [pinpoint] the exact spot where the wire is overheating.|熱像儀幫我們精確找出電線過熱的位置。|prolong;relocate
@@ -631,13 +652,16 @@ Good [service] is the main reason why customers buy from us again.|好的服務�
 There is a small charge for this [service], but delivery is free.|這項服務要酌收一點費用，但送貨免費。|symptom;malfunction
 Our [service] team can answer questions in English, Chinese, and Japanese.|我們的服務團隊可以用英文、中文和日文回答問題。|fault;foundation
 
-@service#2|v./n.|保養；檢修（機器、車輛）|2|mech
+@service#2|v./n.|保養；檢修（機器、車輛）|2|mech,car
 The compressor must be [serviced] every 2,000 hours.|空壓機每 2,000 小時必須保養一次。|complain;expire
 I take my car in for a [service] once a year.|我每年把車開去保養一次。|symptom;warranty
 The machine has not been [serviced] for three years, so the oil is black.|機器三年沒保養了，所以油都黑了。|escalate;expire
 During the [service], we changed the oil, the filters, and two belts.|這次保養我們換了油、濾網和兩條皮帶。|fault;foundation
 Our engineer will [service] all six presses during the holiday.|我們工程師會在假期間保養全部六台壓床。|reassure;complain
 The elevator is closed for one hour while it is being [serviced].|電梯保養期間暫停使用一小時。|expire;misuse
+The car is due for a [service], because it has gone 20,000 kilometers.|這輛車跑了兩萬公里，該保養了。|speed limit;shortcut
+I had my scooter [serviced] before the trip so it wouldn't break down.|出遊前我先把機車送去保養，免得半路拋錨。|crash;steal
+The garage washes your car for free after every [service].|這家修車廠每次保養後都會免費洗車。|detour;accident
 
 @predictive maintenance|n.|預知保養；預測性維護|3|mfg,auto
 [Predictive maintenance] uses sensor data to find problems before a machine breaks down.|預知保養利用感測器數據，在機器故障前就發現問題。|user error;proof of purchase
@@ -759,13 +783,16 @@ The technician [topped up] the hydraulic oil and checked for leaks.|技術員把
 If you have to [top up] the tank every week, there must be a leak somewhere.|如果每週都要補油，那一定有地方在漏。|follow up;wear out
 You can [top up] your phone credit at any convenience store.|你可以在任何一家便利商店儲值手機預付卡。|narrow down;wear out
 
-@oil change|n.|換油|1|mech
+@oil change|n.|換油|1|mech,car
 The first [oil change] should be done after 500 hours of running.|第一次換油應該在運轉 500 小時後進行。|serial number;access panel
 My car is due for an [oil change] and a new filter.|我的車該換機油和濾芯了。|anchor bolt;user error
 During the [oil change], we found metal powder at the bottom of the tank.|換油時，我們發現油箱底部有金屬粉。|serial number;anchor bolt
 An [oil change] takes about an hour, because the old oil must drain completely.|換油大約要一小時，因為舊油必須完全排掉。|access panel;warranty period
 Put a drip pan under the tank before you start the [oil change].|開始換油之前，先在油箱下面放接油盤。|service contract;user error
 Regular [oil changes] are the cheapest way to protect a pump.|定期換油是保護泵浦最便宜的方法。|fault code;user error
+My car needs an [oil change] every 10,000 kilometers or once a year.|我的車每一萬公里或每年要換一次機油。|parking space;license plate
+During the [oil change], the mechanic drained the old oil and put in a new filter.|換機油時，技師把舊油放掉，並裝上新的濾芯。|car wash;tire rotation
+An [oil change] takes half an hour and costs about 1,500 dollars at this garage.|在這家修車廠換一次機油要半小時，大約 1,500 元。|traffic jam;speeding ticket
 
 @condition#1|n.|狀況；狀態|1|med
 The used machine is in good [condition] and runs quietly.|這台二手機器狀況很好，運轉也很安靜。|warranty;interval

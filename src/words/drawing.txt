@@ -929,13 +929,16 @@ Send the customer a simplified [model] without the internal parts.|寄給客戶�
 The supplier asked for a [model] in STEP format.|供應商要一個 STEP 格式的模型。|BOM;ECN
 I [modeled] the bracket and calculated its weight.|我把支架建模，算出它的重量。|zoom;supersede
 
-@model#2|n.|型號|1|buy
+@model#2|n.|型號|1|buy,car
 Which [model] of pump are you using on this machine?|你們這台機器用的是哪個型號的泵浦？|layer;grid
 This [model] has been discontinued; the new one is the X200.|這個型號已經停產了，新的是 X200。|layer;grid
 Please tell us the [model] and serial number on the nameplate.|請告訴我們銘牌上的型號和序號。|layer;grid
 The new [model] is 20% more efficient than the old one.|新型號比舊的效率高 20%。|layer;grid
 We stock spare parts for every [model] we have sold in the past ten years.|過去十年賣過的每個型號，我們都有備品庫存。|layer;grid
 The customer ordered the larger [model] with a 15 kW motor.|客戶訂了配 15 kW 馬達的較大型號。|layer;grid
+This year's [model] has bigger screens and a longer range than last year's.|今年的車款，螢幕比去年的大，續航也更長。|license plate;speed limit
+The dealer gave us a discount on the old [model] because a new one was coming out.|因為新款即將上市，經銷商給我們舊款車折扣。|mileage;dealership
+Which [model] did you test drive, the two-door or the four-door?|你試駕的是哪一款？兩門還是四門？|lane;exit
 
 @feature#1|n.|特徵（CAD／幾何）|2
 Each hole, chamfer, and fillet is a [feature] in the model tree.|每個孔、倒角和圓角都是模型樹裡的一個特徵。|layer;grid

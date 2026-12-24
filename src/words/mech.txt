@@ -1,6 +1,6 @@
 # 機械通用
 
-@gear|n.|齒輪|1
+@gear#1|n.|齒輪|1
 The motor drives a small [gear] that turns the larger one.|馬達帶動一個小齒輪，再由它轉動大齒輪。|handle;washer
 The [gear] teeth are worn, so the machine makes a grinding noise.|齒輪的齒磨損了，所以機器發出摩擦聲。|bracket;washer
 We changed the [gear] ratio to get more torque at the output.|我們改了齒輪比，讓輸出端有更大的扭力。|spring;bracket
@@ -38,13 +38,16 @@ Remove the [coupling] guard before you check the shaft alignment.|檢查軸對�
 A rigid [coupling] needs very accurate shaft alignment.|剛性聯軸器需要非常精準的軸對心。|bracket;spring
 The [coupling] slipped on the motor shaft because the set screw was loose.|固定螺絲鬆了，所以聯軸器在馬達軸上打滑。|bracket;belt
 
-@gearbox|n.|齒輪箱|2
+@gearbox|n.|齒輪箱|2|car
 The [gearbox] reduces the motor speed from 1,500 to 30 rpm.|齒輪箱把馬達轉速從 1,500 降到 30 rpm。|coupling;bearing
 Check the oil level in the [gearbox] every month.|每個月檢查齒輪箱的油位。|belt;coupling
 Open the [gearbox] and check whether any gear teeth are broken.|打開齒輪箱，檢查有沒有齒輪斷齒。|bearing;coupling
 The [gearbox] output shaft is connected to the conveyor.|齒輪箱的輸出軸連接到輸送機。|bearing;bracket
 A worm [gearbox] can hold the load when the motor stops.|蝸桿齒輪箱在馬達停止時可以撐住負載。|coupling;bearing
 We need a [gearbox] with a ratio of 20 to 1.|我們需要減速比 20 比 1 的齒輪箱。|bearing;coupling
+The car makes a grinding noise in third, so the [gearbox] must be opened.|車子打到三檔會有磨齒聲，所以變速箱得拆開檢查。|windshield;radiator
+This truck has a manual [gearbox] with ten forward speeds.|這輛卡車配的是十個前進檔的手排變速箱。|radiator;fuel tank
+Oil was dripping from the [gearbox], and it became hard to shift.|變速箱在滴油，換檔也變得很吃力。|muffler;tire
 
 @reducer|n.|減速機|2
 The [reducer] lowers the speed and increases the torque.|減速機降低轉速並增加扭力。|coupling;bearing
@@ -73,13 +76,16 @@ The rubber [belt] is cracked and needs to be replaced.|橡膠皮帶裂了，需�
 The parts move along the conveyor [belt] to the next station.|零件沿著輸送帶移動到下一站。|shaft;hinge
 A [belt] drive is quieter than a chain drive and needs no oil.|皮帶傳動比鏈條傳動安靜，而且不需要上油。|spring;shaft
 
-@chain|n.|鏈條|1
+@chain|n.|鏈條|1|car
 The [chain] needs oil to prevent rust and wear.|鏈條需要上油，以防生鏽和磨耗。|belt;gasket
 The roller [chain] connects the two sprockets on the conveyor.|滾子鏈連接輸送機上的兩個鏈輪。|belt;shaft
 The [chain] has stretched, so we need to adjust the sprocket position.|鏈條拉長了，所以要調整鏈輪位置。|shaft;lever
 A broken [chain] link stopped the conveyor for two hours.|鏈條斷了一節，讓輸送機停了兩個小時。|belt;gear
 Remove one link to shorten the [chain] if it is too long.|鏈條太長的話，拆掉一節來縮短它。|belt;shaft
 A [chain] drive can carry heavy loads at low speed.|鏈條傳動可以在低速下承受重負載。|washer;bracket
+Put some oil on the bicycle [chain], because it squeaks when you pedal.|腳踏車的鏈條上點油吧，你一踩就吱吱叫。|kickstand;saddle
+The motorcycle's [chain] was too loose and jumped off the gear.|機車的鏈條太鬆，從齒盤上跳掉了。|helmet;handlebar
+My pants got caught in the bike [chain], and now they're covered in black grease.|我的褲子被腳踏車鏈條捲進去，沾滿了黑油。|kickstand;headlight
 
 @sprocket|n.|鏈輪|3
 The drive chain runs on two [sprockets] of different sizes.|傳動鏈條在兩個大小不同的鏈輪上運轉。|pulley;bushing
@@ -175,15 +181,19 @@ The [keyway] width must match the key size.|鍵槽寬度必須配合鍵的尺寸
 A [keyway] slightly reduces the strength of the shaft.|鍵槽會讓軸的強度稍微降低。|flange;washer
 The gear has a [keyway] and a set screw to hold it in place.|齒輪有鍵槽和固定螺絲來把它固定住。|spring;belt
 
-@clutch|n.|離合器|3
+@clutch|n.|離合器|3|car
 The [clutch] connects or disconnects the motor from the load.|離合器讓馬達和負載接合或分離。|coupling;bearing
 When the [clutch] is engaged, the output shaft starts to turn.|離合器一接合，輸出軸就開始轉動。|brake;bearing
 The electromagnetic [clutch] engages when it receives a 24 V signal.|電磁離合器收到 24 V 訊號時就會接合。|coupling;bearing
 The [clutch] slips when the torque is too high, protecting the gears.|扭力過大時離合器會打滑，保護齒輪。|bearing;bracket
 Replace the [clutch] plates when they are worn.|離合器片磨損時要更換。|bearing;hinge
 The press stops when the [clutch] is released and the brake is applied.|離合器分離、煞車作動時，沖床就會停止。|bearing;coupling
+In a manual car, press the [clutch] with your left foot before you change gear.|開手排車時，換檔前要用左腳踩離合器。|horn;brake light
+He let the [clutch] out too quickly, and the engine stopped.|他離合器放得太快，引擎就熄火了。|trunk;turn signal
+Automatic cars have no [clutch] pedal, so your left foot can rest.|自排車沒有離合器踏板，所以左腳可以休息。|brake;gas
+A burning smell and a slipping [clutch] mean the plate is worn out.|有燒焦味又打滑的離合器，表示離合器片磨光了。|headlight;airbag
 
-@brake|n./v.|煞車；制動器；煞停|2|confuse
+@brake|n./v.|煞車；制動器；煞停|2|confuse,car
 The motor has a [brake] to hold the load when the power is off.|馬達有煞車，在斷電時撐住負載。|clutch;coupling
 Press the [brake] pedal slowly to stop the cart.|慢慢踩煞車踏板，讓推車停下來。|clutch;bearing
 The [brake] pads are worn and need to be replaced.|煞車來令片磨損了，需要更換。|coupling;bearing
@@ -194,6 +204,9 @@ The [brake] stops the motor in half a second.|煞車能在半秒內讓馬達停�
 He hit the [brakes] when a dog ran into the road.|有隻狗衝到路上，他趕緊踩煞車。|break;breath
 Test the crane's [brake] before you lift a heavy load.|吊重物之前，先測試吊車的煞車。|break;breath
 My bike needs new [brakes]; it doesn't stop well.|我的腳踏車需要換新煞車，它停不太下來。|break;breath
+The [brakes] failed on the way down the mountain, and the truck couldn't stop.|下山途中煞車失靈，卡車停不下來。|headlight;horn
+Squeeze the front [brake] gently on a scooter, or you'll fly over the handlebar.|騎機車時前煞車要輕按，不然會從龍頭飛出去。|horn;helmet
+You have to [brake] earlier in the rain because wet roads are slippery.|下雨時要提早煞車，因為路面濕滑。|honk;refuel
 
 @cam|n.|凸輪|3
 The [cam] turns and pushes the follower up and down.|凸輪轉動，把從動件上下推動。|hinge;washer
@@ -211,13 +224,16 @@ Make sure the [flywheel] is well balanced to avoid vibration.|飛輪要做好平
 The mechanical press has a large [flywheel] at the top.|機械沖床頂部有一個大飛輪。|washer;shim
 Never touch the [flywheel] while it is still moving.|飛輪還在轉的時候，絕對不要碰它。|frame;washer
 
-@transmission|n.|傳動；變速箱|2
+@transmission|n.|傳動；變速箱|2|car
 Power [transmission] from the motor to the spindle uses a belt.|從馬達到主軸的動力傳動採用皮帶。|friction;deflection
 Gears, belts, and chains are common [transmission] parts.|齒輪、皮帶和鏈條是常見的傳動元件。|fastener;seal
 Some energy is lost in the [transmission] because of friction.|傳動過程中有部分能量因為摩擦而損失。|fastener;gasket
 The truck's [transmission] has six forward speeds and one reverse.|這台卡車的變速箱有六個前進檔和一個倒檔。|coupling;bearing
 A direct-drive motor removes the need for a [transmission].|直驅馬達省去了傳動機構。|resonance;friction
 The [transmission] efficiency of this gearbox is about 95%.|這台齒輪箱的傳動效率大約 95%。|friction;fatigue
+The car has an automatic [transmission], so you never have to shift by hand.|這輛車是自排變速箱，所以完全不用手動換檔。|suspension;radiator
+Repairing the [transmission] cost more than the old car was worth.|修變速箱的錢，比那輛舊車的價值還高。|floor mat;license plate
+If the [transmission] slips, the engine speeds up but the car doesn't go faster.|變速箱打滑時，引擎轉速會升高，車速卻沒變快。|headlight;sunroof
 
 @frame|n.|機架；框架|1|auto
 The machine [frame] is welded from thick steel plates.|機架是用厚鋼板焊接而成。|hinge;washer
@@ -594,7 +610,7 @@ Let's start a new [thread] for the shipping issue.|出貨的問題我們另開�
 The [thread] is getting too long, so let's have a call instead.|這串討論太長了，我們直接通個電話吧。|catalog;deadline
 Scroll down the [thread] to see the supplier's first reply.|往下捲這個郵件串，就能看到供應商的第一封回覆。|deadline;budget
 
-@tighten|v.|鎖緊；拉緊；收緊|1|home
+@tighten|v.|鎖緊；拉緊；收緊|1|home,car
 [Tighten] the cover bolts in a cross pattern, a little at a time.|以對角順序分次鎖緊護蓋螺栓。|lubricate;align
 Do not [tighten] the screw too much, or the plastic will crack.|螺絲不要鎖太緊，不然塑膠會裂。|loosen;lubricate
 [Tighten] the belt until it moves only about 10 mm when pressed.|把皮帶拉緊，直到按壓時只有大約 10 mm 的撓度。|lubricate;rotate
@@ -606,8 +622,11 @@ The government plans to [tighten] the safety rules next year.|政府打算明年
 The table shakes, so [tighten] the screws under it.|桌子會晃，把下面的螺絲鎖緊。|loosen;polish
 He [tightened] the pipe under the sink, and the leak stopped.|他把水槽下的水管鎖緊，就不漏水了。|loosen;clog
 [Tighten] the lid on the jar, or ants will get in.|把罐子的蓋子轉緊，不然螞蟻會跑進去。|open;loosen
+[Tighten] the wheel nuts again after driving 50 kilometers.|開了 50 公里後，要把輪胎螺帽再鎖緊一次。|loosen;inflate
+The chain on my motorcycle is loose, so I need to [tighten] it.|我機車的鏈條鬆了，得把它調緊。|refuel;loosen
+He forgot to [tighten] the cap, and oil sprayed all over the engine.|他忘了把蓋子鎖緊，機油噴得整顆引擎都是。|loosen;polish
 
-@loosen|v.|鬆開；使鬆動|2|confuse
+@loosen|v.|鬆開；使鬆動|2|confuse,car
 [Loosen] the four bolts and slide the motor to adjust the belt.|鬆開四支螺栓，滑動馬達來調整皮帶。|tighten;lubricate
 Strong vibration can [loosen] the screws on the cover over time.|強烈振動久了可能讓護蓋上的螺絲鬆脫。|tighten;lubricate
 To [loosen] the nut, turn it counterclockwise with a wrench.|要鬆開螺帽，就用扳手逆時針轉。|tighten;lubricate
@@ -619,8 +638,11 @@ If the nut is stuck, heat it to [loosen] it.|螺帽卡住的話，可以加熱�
 Use a wrench to [loosen] the nut, but don't remove it.|用扳手把螺帽鬆開，但不要拆下來。|lose;loss
 If the cap is too tight, warm water will help [loosen] it.|如果瓶蓋太緊，用溫水可以幫助鬆開它。|lose;loss
 He [loosened] his tie after the long meeting.|漫長的會議結束後，他鬆開了領帶。|lose;loss
+[Loosen] the nuts while the wheel is still on the ground, and then lift the car.|趁輪子還在地面時先鬆開螺帽，再把車頂起來。|inflate;tighten
+The nut was rusted, so he sprayed some oil on it to [loosen] it.|螺帽鏽住了，他噴了一點油讓它鬆動。|tighten;inflate
+Bumps in the road can [loosen] the screws on your license plate.|路面顛簸可能會把車牌的螺絲震鬆。|tighten;refuel
 
-@wrench|n.|扳手|2|home
+@wrench|n.|扳手|2|home,car
 Use a 13 mm [wrench] to turn the M8 nut.|用 13 mm 扳手轉 M8 螺帽。|screwdriver;clamp
 An adjustable [wrench] fits many sizes of nuts.|活動扳手能用在很多尺寸的螺帽上。|screwdriver;clamp
 A torque [wrench] tells you when the bolt is tight enough.|扭力扳手會告訴你螺栓是否已經鎖到位。|clamp;caster
@@ -630,6 +652,9 @@ An open-end [wrench] cannot reach this nut, so use a socket.|開口扳手搆不�
 The plumber used a [wrench] to turn the nut under the sink.|水管工用扳手轉水槽下面的螺帽。|hammer;saw
 I need a [wrench] to take the legs off this bed; they are held by bolts.|這張床的床腳是用螺栓固定的，我需要扳手才能拆。|paintbrush;hammer
 He tightened the shower pipe with a [wrench] to stop the leak.|他用扳手把淋浴水管鎖緊，止住漏水。|saw;tape measure
+Use this [wrench] to loosen the nuts on the wheel.|用這支扳手鬆開輪子上的螺帽。|hammer;spark plug
+The nuts were so tight that he had to stand on the [wrench] to turn them.|螺帽太緊，他得站到扳手上才轉得動。|pedal;screwdriver
+Keep a [wrench] with your spare tire, because you can't take off a wheel by hand.|扳手要和備胎放在一起，因為徒手拆不了輪子。|hammer;headlight
 
 @screwdriver|n.|螺絲起子|1|home
 Use a flat [screwdriver] to open the cover.|用一字起子打開蓋子。|wrench;clamp
@@ -1033,7 +1058,7 @@ When the bus stops suddenly, [inertia] makes the passengers move forward.|公車
 The more mass an object has, the greater its [inertia].|物體的質量越大，慣性就越大。|viscosity;temperature
 Because of [inertia], a puck keeps sliding on the ice after you hit it.|因為慣性，冰球被打出去後會在冰上一直滑。|buoyancy;friction
 
-@acceleration|n.|加速度；加速|2|auto,math
+@acceleration|n.|加速度；加速|2|auto,math,car
 The axis reaches full speed in 0.2 seconds, so the [acceleration] is high.|軸在 0.2 秒內就達到全速，所以加速度很大。|inertia;friction
 High [acceleration] needs a motor with more torque.|加速度高就需要扭力更大的馬達。|efficiency;backlash
 [Acceleration] is measured in meters per second squared.|加速度的單位是公尺每平方秒。|ratio;backlash
@@ -1046,6 +1071,9 @@ Lower the [acceleration] when the robot carries a full FOUP.|機器人搬運裝�
 If the velocity does not change, the [acceleration] is zero.|如果速度沒有改變，加速度就是零。|mass;displacement
 The [acceleration] of a falling object is about 9.8 m/s² without air.|沒有空氣時，落下物體的加速度大約是 9.8 m/s²。|density;weight
 A 10 N force on a 2 kg block gives an [acceleration] of 5 m/s².|10 N 的力作用在 2 公斤的物塊上，加速度是 5 m/s²。|momentum;torque
+The [acceleration] of an electric car pushes you back into the seat.|電動車的加速力道會把你往椅背推。|parking;mileage
+With five people in the car, the [acceleration] is slow, so be careful when you overtake.|車上坐五個人時加速比較慢，超車要小心。|legroom;visibility
+This engine gives strong [acceleration] from 0 to 60, but it's weak at high speed.|這顆引擎從零到時速 60 加速很猛，但高速時就沒力。|visibility;braking distance
 
 @efficiency|n.|效率|2|mfg,hyd,env,math
 The [efficiency] of this pump drops when the oil is too hot.|油溫太高時，這台泵浦的效率會下降。|inertia;backlash
@@ -1094,7 +1122,7 @@ The [rated] speed of this bearing is 6,000 rpm.|這顆軸承的額定轉速是 6
 At [rated] load, the motor current is 4.8 A.|在額定負載下，馬達電流是 4.8 A。|loose;compact
 The hoist is [rated] at 500 kg, so do not lift more than that.|這台吊具的額定負重是 500 kg，所以不要吊超過。|mount;loosen
 
-@overload|n./v.|過載；超載|2|elec,hyd
+@overload|n./v.|過載；超載|2|elec,hyd,car
 The motor stopped suddenly because of an [overload] on the conveyor.|輸送機過載，馬達突然停了下來。|axis;efficiency
 Do not [overload] the cart; the limit is 150 kg.|推車不要超載，上限是 150 kg。|lubricate;align
 The [overload] clutch slips to protect the gearbox.|過載離合器會打滑，以保護齒輪箱。|resonance;efficiency
@@ -1104,6 +1132,9 @@ A short [overload] is acceptable, but not for more than one minute.|短時間過
 The relief valve opens to protect the system from [overload].|釋壓閥會打開，保護系統不會過載。|lubrication;stroke
 If you [overload] the lifting table, the cylinder cannot raise it.|如果升降台超載，油壓缸就舉不起來。|lubricate;drain
 An [overload] of 30% bent the cylinder rod.|超載 30% 讓油壓缸的活塞桿彎掉了。|viscosity;clearance
+The van was [overloaded] with boxes, and its rear almost touched the ground.|那輛廂型車載了太多箱子，車尾幾乎碰到地面。|inflate;overtake
+Police stop trucks and weigh them to see if they are [overloaded].|警方會攔下卡車過磅，看有沒有超載。|inflate;overtake
+Don't [overload] your scooter; four people on it is illegal and dangerous.|機車不要超載，載四個人既違法又危險。|refuel;steer
 
 @safety factor|n.|安全係數|3|rd,math
 We use a [safety factor] of 3 for the lifting hook.|吊鉤我們用 3 倍的安全係數。|pitch;efficiency
@@ -1352,7 +1383,7 @@ Ceramic tiles are more [durable] than rubber ones where sand slides over them.|�
 Hard anodizing gives the aluminum a more [durable] surface.|硬質陽極處理使鋁的表面更耐用。|porous;liquid
 Carbide molds are expensive but [durable], and they last for millions of parts.|碳化鎢模具很貴但耐用，可以做出數百萬個零件。|disposable;flammable
 
-@compact|adj.|小巧的；結構緊湊的|2|adj,auto
+@compact|adj.|小巧的；結構緊湊的|2|adj,auto,car
 The new gearbox is more [compact] and fits in a smaller space.|新齒輪箱體積更小，能裝進更小的空間。|loose;radial
 We need a [compact] design because the machine must fit through the door.|機器必須能通過門口，所以我們需要精簡的設計。|loose;radial
 A planetary reducer is very [compact] for its torque.|以扭力來說，行星減速機非常小巧。|elastic;loose
@@ -1362,6 +1393,9 @@ The [compact] layout saves floor space in the factory.|緊湊的配置節省了�
 The new vacuum pump is so [compact] that it fits inside the machine frame.|新的真空泵浦很小巧，可以裝進機架裡面。|noisy;transparent
 A [compact] robot is needed, because there is only 50 cm between the two machines.|需要一台小巧的機器人，因為兩台機器之間只有 50 公分。|huge;hydraulic
 Fabs like [compact] tools, because every square meter of cleanroom costs a lot.|晶圓廠喜歡小巧的機台，因為無塵室每平方公尺都很貴。|huge;outdated
+We asked for a [compact] car because the streets in the old town are narrow.|老城區的街道很窄，所以我們要了一輛小型車。|spacious;overloaded
+A [compact] car costs less to rent and uses less gas than a big sedan.|小型車的租金比大轎車便宜，也比較省油。|spacious;luxury
+This parking space is marked "[compact]," so our wide SUV won't fit.|這個車位標示「小型車」，我們這輛寬大的休旅車停不下。|spacious;congested
 
 @mechanism|n.|機構；機制|2|auto,rd
 This clamping [mechanism] uses a toggle to hold the part.|這個夾緊機構利用肘節來夾住工件。|efficiency;grease
@@ -1727,7 +1761,7 @@ The servo [motor] controls the position very accurately.|伺服馬達能非常�
 Check the [motor] current to see if it is overloaded.|檢查馬達電流，看是否過載。|hinge;spring
 The [motor] speed is changed with an inverter.|馬達轉速用變頻器來調整。|bracket;gasket
 
-@sensor|n.|感測器|2|elec,auto
+@sensor|n.|感測器|2|elec,auto,car
 A proximity [sensor] detects the metal part without touching it.|近接感測器不用接觸就能偵測到金屬工件。|bracket;spring
 The temperature [sensor] is mounted on the bearing housing.|溫度感測器裝在軸承座上。|spring;damper
 The [sensor] did not see the part, so the robot stopped.|感測器沒偵測到工件，所以機器人停了下來。|damper;shim
@@ -1737,6 +1771,9 @@ A pressure [sensor] sends a 4–20 mA signal to the PLC.|壓力感測器送出 4
 A [sensor] on the robot's hand checks that the wafer is really there.|機器人手上的感測器會確認晶圓真的在那裡。|bearing;hinge
 This [sensor] works in a vacuum, but its cable must not give off gas.|這個感測器可以在真空中使用，但電纜不能釋出氣體。|suction cup;fan
 The door [sensor] tells the controller that the load lock is closed.|門的感測器告訴控制器載入鎖定腔已經關閉。|handle;hinge
+The parking [sensors] beep faster as you get closer to the wall.|越靠近牆壁，停車感測器的嗶嗶聲就越急促。|pedal;mirror
+A [sensor] in each tire warns the driver when the pressure is low.|每個輪胎裡都有感測器，胎壓太低就會警告駕駛。|spark plug;tread
+Rain hits a [sensor] on the windshield, and the wipers start by themselves.|雨水打到擋風玻璃上的感測器，雨刷就會自動啟動。|headrest;fuel gauge
 
 @corrosion|n.|腐蝕；鏽蝕|3|chem,mat
 Salt water causes fast [corrosion] of bare steel parts.|鹽水會讓沒有保護的鋼件快速腐蝕。|fatigue;friction
@@ -1749,7 +1786,7 @@ Chlorine causes [corrosion] of stainless steel in the form of tiny deep holes.|�
 When steel touches aluminum in salt water, the aluminum suffers the [corrosion].|鋼和鋁在鹽水中接觸時，被腐蝕的是鋁。|quench;abrasion
 We weigh the specimen before and after the acid test to measure the [corrosion].|我們在酸試驗前後各秤一次試片，以量測腐蝕量。|hardness;stiffness
 
-@maintenance|n.|保養；維護|2|service,mfg
+@maintenance|n.|保養；維護|2|service,mfg,car
 Regular [maintenance] keeps the machine running well for many years.|定期保養讓機器多年保持良好運轉。|assembly;machining
 Turn off the power before any [maintenance] work.|進行任何保養工作前都要先關電源。|machining;heat treatment
 The [maintenance] schedule is in chapter 5 of the manual.|保養計畫在手冊第 5 章。|machining;heat treatment
@@ -1759,6 +1796,9 @@ Preventive [maintenance] costs less than repairs after a breakdown.|預防保養
 The customer pays NT$60,000 a year for the [maintenance] of three machines.|客戶每年付六萬元，請我們保養三台機器。|malfunction;misalignment
 Our technician showed the operators how to do simple [maintenance] by themselves.|我們的技術員教作業員怎麼自己做簡單的保養。|warranty;vibration
 Poor [maintenance] was the reason for the failure, so the warranty does not apply.|故障原因是保養不良，所以保固不適用。|inertia;satisfaction
+Regular [maintenance] keeps a car safe and helps it last longer.|定期保養能讓車子安全又耐用。|speeding;congestion
+The car's [maintenance] book shows when the oil and brakes were last checked.|車子的保養手冊會記錄機油和煞車上次檢查的時間。|speeding;parking
+Electric cars need less [maintenance] because they have no oil or spark plugs to change.|電動車需要的保養比較少，因為不用換機油或火星塞。|parking;electricity
 
 @install|v.|安裝|1|service,it,home
 The technician will [install] the machine next Monday.|技術人員下週一會來安裝機器。|lubricate;loosen

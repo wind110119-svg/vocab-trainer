@@ -70,7 +70,7 @@ We agreed on the price, but not on the [payment terms]. They want to pay after 9
 Under these [payment terms], we receive the money after the machine is installed.|依照這個付款條件，我們要在機器安裝後才收到錢。|specification;budget
 Small suppliers often ask for shorter [payment terms] to keep cash flowing.|小供應商常要求較短的付款條件，好讓資金周轉。|specification;catalog
 
-@deposit#1|n.|訂金；押金|2|home
+@deposit#1|n.|訂金；押金|2|home,car
 Please pay a 30% [deposit] before we start production.|開始生產前請先付 30% 訂金。|discount;receipt
 Please note that the [deposit] is not refundable after production starts.|請注意，開始生產後訂金就不退了。|discount;quote
 We received your [deposit] of $3,000 today and will start production.|今天收到您 3,000 美元的訂金，我們會開始生產。|discount;catalog
@@ -80,6 +80,9 @@ The customer paid the [deposit], so we ordered the raw materials.|客戶付了�
 The landlord asked for a [deposit] of two months' rent.|房東要收兩個月房租當押金。|receipt;lease
 I got my [deposit] back when I moved out because the room was clean.|我搬走時房間很乾淨，所以拿回了押金。|bill;tax
 He took 3,000 from my [deposit] to repair the hole in the wall.|他從我的押金扣了 3,000 元來修牆上的洞。|doorbell;mailbox
+The rental company holds a [deposit] on your credit card until you bring back the car.|租車公司會先在你的信用卡上預扣押金，還車後才解除。|fare;mileage
+You get the full [deposit] back if there are no new scratches on the car.|如果車子沒有新刮痕，押金會全額退還。|license plate;fare
+I paid a small [deposit] so the dealer would hold the car for me until Monday.|我付了一點訂金，請車商幫我把車保留到星期一。|toll;parking fee
 
 @invoice|n./v.|發票；請款單|1
 We will send the [invoice] by email after the goods are shipped.|貨出了之後，我們會用 email 寄請款單。|quote;inquiry
@@ -161,7 +164,7 @@ Parliament must pass next year's [budget] before the end of December.|國會必�
 The defense [budget] will grow by 8% so that the army can buy new weapons.|國防預算將增加百分之八，讓軍隊能購買新武器。|minister;treaty
 The opposition says that the [budget] spends too little on education.|反對黨表示，這份預算在教育上花得太少。|ballot;constitution
 
-@estimate|n./v.|估計；估價|2|service,env
+@estimate|n./v.|估計；估價|2|service,env,car
 Can you give me a rough [estimate] of the cost?|可以給我一個大概的成本估計嗎？|deposit;receipt
 We [estimate] that the repair will take three days.|我們估計修理要三天。|approve;negotiate
 This is only an [estimate], not a final price.|這只是估價，不是最終價格。|invoice;inquiry
@@ -174,6 +177,9 @@ The customer approved our [estimate], so we ordered the spare parts.|客戶同�
 We had no meter, so we [estimated] the water use from the pump's running hours.|我們沒有水表，所以用泵浦的運轉時數估算用水量。|recycle;discharge
 This is only an [estimate]; the real emissions will be known after we get the bills.|這只是估計值，拿到帳單後才會知道實際排放量。|pollutant;permit
 Please [estimate] how many tonnes of CO2 the new boiler will save.|請估算新鍋爐可以減少多少公噸二氧化碳。|emit;insulate
+Get a written [estimate] from the garage before they start the repair.|修車廠動工之前，先請他們開一份書面估價。|license;parking ticket
+The [estimate] for fixing the door and painting it was 12,000 dollars.|修車門加烤漆的估價是 12,000 元。|mileage;speed limit
+The mechanic [estimated] that the repair would take two days.|技師估計修車要兩天。|refuel;honk
 
 @approve|v.|核准；批准|1|verb,world
 The manager must [approve] all orders over $10,000.|超過一萬美元的訂單都需要主管核准。|estimate;deliver
@@ -933,7 +939,7 @@ Please pay the remaining [balance] before we ship the machine.|出貨前請付�
 After the deposit, the [balance] of $18,000 is due on delivery.|扣掉訂金後，18,000 美元的尾款在交貨時支付。|SKU;requisition
 The [balance] will be paid by letter of credit.|尾款會以信用狀支付。|SKU;lead time
 
-@installment|n.|分期付款（的一期）|3|shop
+@installment|n.|分期付款（的一期）|3|shop,car
 We will pay for the machine in three [installments].|我們會分三期支付這台機器的款項。|surcharge;signature
 The first [installment] is due when the order is placed.|第一期款在下單時支付。|catalog;surcharge
 Paying in monthly [installments] helps our cash flow.|按月分期付款對我們的資金周轉有幫助。|rebate;surcharge
@@ -943,8 +949,11 @@ Can we pay the balance in two [installments]?|尾款可以分兩期付嗎？|reb
 I'm paying for my new phone in 12 monthly [installments] of 2,000 each.|我的新手機分 12 期付款，每期 2,000 元。|discount;receipt
 You can take the sofa home today and pay in six [installments] without interest.|你今天就能把沙發搬回家，分六期零利率付款。|surcharge;catalog
 One more [installment], and the washing machine will be completely paid for.|再繳一期，洗衣機的錢就全部付清了。|refund;sample
+He is paying for his motorcycle in 24 monthly [installments].|他的機車分 24 個月付款。|toll;mileage
+After the last [installment], the car will finally be ours.|付完最後一期之後，車子就終於是我們的了。|gas station;detour
+If you miss two [installments], the bank can take your car.|如果有兩期沒繳，銀行可以把你的車收走。|traffic light;exit
 
-@down payment|n.|頭期款；首付|2|home
+@down payment|n.|頭期款；首付|2|home,car
 We made a 20% [down payment] on the new press.|我們為新壓床付了 20% 的頭期款。|surcharge;signature
 The [down payment] is required to start the design work.|要付頭期款才能開始設計工作。|rebate;commission
 After the [down payment], the rest can be paid in installments.|付了頭期款之後，其餘可以分期付款。|rebate;surcharge
@@ -954,6 +963,9 @@ They asked for a large [down payment] because we are a new customer.|因為我�
 We saved for eight years to make the [down payment] on our apartment.|我們存了八年的錢，才付得出公寓的頭期款。|management fee;electricity bill
 The bank lends you 80% of the price, so your [down payment] is 20%.|銀行會貸給你房價的八成，所以頭期款是兩成。|phone bill;tax refund
 Her parents helped with the [down payment], and she pays the mortgage herself.|她爸媽幫忙出頭期款，房貸由她自己繳。|parking space;lease
+We made a [down payment] of 200,000 dollars on the car and will pay the rest monthly.|我們付了 20 萬的頭期款買車，其餘按月付。|toll;refund
+A bigger [down payment] on the car means a smaller loan.|買車的頭期款付越多，貸款就越少。|mileage;speed limit
+The ad says you can drive the car home with no [down payment].|廣告說不用頭期款，就能把車開回家。|speed limit;gasoline
 
 @advance payment|n.|預付款|2
 [Advance payment] is required for all orders from new customers.|新客戶的所有訂單都必須預付款項。|volume discount;cost breakdown
@@ -1222,7 +1234,7 @@ Under the contract, it is our [obligation] to provide spare parts for ten years.
 Both sides must meet their [obligations] under the agreement.|雙方都必須履行協議中的義務。|rebate;catalog
 Paying on time is a basic [obligation] of the buyer.|準時付款是買方的基本義務。|concession;rebate
 
-@claim#1|n./v.|索賠；求償|3|ship,service,med
+@claim#1|n./v.|索賠；求償|3|ship,service,med,car
 We made a [claim] against the supplier for the damaged goods.|我們針對受損的貨物向供應商提出索賠。|surcharge;deadline
 The insurance company paid our [claim] within a month.|保險公司一個月內就賠付了我們的申請。|concession;surcharge
 Quality [claims] must be made within 30 days of delivery.|品質索賠必須在交貨後 30 天內提出。|concession;surcharge
@@ -1235,6 +1247,9 @@ The warranty [claim] was refused because the machine had not been maintained.|�
 I sent my hospital bill to the insurance company and made a [claim].|我把醫院帳單寄給保險公司，申請理賠。|premium;surgery
 To file a [claim], you need a medical certificate and the original receipt.|申請理賠需要診斷證明書和收據正本。|fever;symptom
 My travel insurance [claim] was approved, and they paid for my broken arm.|我的旅遊險理賠通過了，他們支付了我手臂骨折的費用。|premium;symptom
+After the crash, I made a [claim], and the insurance paid for the new door.|車禍後我申請了理賠，保險付了新車門的錢。|toll;parking ticket
+If you make no [claims] for a year, your car insurance gets cheaper.|如果一年都沒有出險，車險保費就會變便宜。|recall;detour
+Send the police report with your [claim] so that the insurer can process it.|申請理賠時要附上警方報告，保險公司才能處理。|toll;fare
 
 @dispute|n./v.|爭議；糾紛；對…提出異議|3|rd,world
 There is a [dispute] about who should pay for the shipping.|關於運費該由誰付有爭議。|concession;rebate
@@ -1495,13 +1510,16 @@ This tool is sold in [retail] stores for about $40.|這個工具在零售店大�
 The [retail] version comes in a nicer box.|零售版的包裝盒比較好看。|overdue;binding
 Online [retail] sales of hand tools are growing fast.|手工具的網路零售額成長很快。|binding;overdue
 
-@dealer|n.|經銷商（地區銷售商）|2
+@dealer|n.|經銷商（地區銷售商）|2|car
 Please buy the spare parts from your local [dealer].|備品請向您當地的經銷商購買。|requisition;remittance
 The local [dealer] also provides installation and service for our machines.|當地經銷商也為我們的機器提供安裝和維修服務。|requisition;remittance
 We now have [dealers] in 20 countries around the world.|我們現在在全球 20 個國家有經銷商。|requisition;deadline
 The [dealer] price is 25% below the list price.|經銷價比定價低 25%。|remittance;signature
 A new [dealer] in Indonesia ordered five machines.|印尼一家新經銷商訂了五台機器。|requisition;remittance
 Our [dealer] meeting is held every year before the trade show.|我們每年在展覽前召開經銷商大會。|requisition;remittance
+The [dealer] offered me free floor mats if I bought the car that day.|車商說如果我當天買車，就送我腳踏墊。|cyclist;pedestrian
+Our car [dealer] has five models in stock, but the red one must be ordered.|我們的汽車經銷商有五款現車，但紅色那款要預訂。|mechanic;passenger
+Buying from a [dealer] costs more than from a private owner, but you get a warranty.|向車商買比向個人車主買貴，但是有保固。|pedestrian;commuter
 
 @pricing|n.|定價（方式）；價格|2
 Our [pricing] is based on the cost of material plus 30%.|我們的定價方式是材料成本加 30%。|sourcing;storage

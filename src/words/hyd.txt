@@ -24,13 +24,16 @@ The [cylinder] moves too slowly when the oil is cold.|油冷時油壓缸動作�
 Replace the seals inside the [cylinder].|更換油壓缸內部的油封。|hose;viscosity
 When oil enters the rear port, the [cylinder] extends and lifts the platform.|油從後端油口進入時，油壓缸伸出並舉起平台。|accumulator;breather
 
-@piston|n.|活塞|2
+@piston|n.|活塞|2|car
 The [piston] moves inside the cylinder.|活塞在缸筒內移動。|end cap;elbow
 Oil pressure pushes the [piston] forward.|油壓把活塞往前推。|reservoir;strainer
 The [piston] seal was worn out.|活塞油封磨損了。|gauge;viscosity
 The [piston] is connected to the rod.|活塞與活塞桿相連。|breather;heat exchanger
 Scratches on the [piston] can cause internal leakage.|活塞上的刮痕可能造成內洩。|gauge;silencer
 The [piston] divides the inside of the cylinder into a rod side and a cap side.|活塞把油壓缸內部分成有桿側和無桿側。|wiper;strainer
+The burning fuel pushes the [piston] down inside the engine cylinder.|燃燒的燃料把汽缸內的活塞往下推。|headlight;muffler
+Without oil, a [piston] can get stuck in the engine block and destroy it.|沒有機油的話，活塞可能卡死在引擎裡，把引擎毀掉。|spare tire;airbag
+A four-cylinder engine has four [pistons], one in each cylinder.|四缸引擎有四個活塞，每個汽缸各一個。|windshield;clutch
 
 @valve|n.|閥|1
 Open the [valve] slowly to release the pressure.|慢慢打開閥門來釋放壓力。|gauge;piston
@@ -569,7 +572,7 @@ Wipe the chamber door [O-ring] with alcohol every time you open the chamber.|每
 A hair on the [O-ring] is enough to stop the chamber from reaching high vacuum.|O 型環上只要有一根頭髮，就足以讓腔體抽不到高真空。|signal tower;encoder
 Plasma attacks rubber, so the chamber needs an [O-ring] made of a special material.|電漿會侵蝕橡膠，所以腔體需要特殊材質的 O 型環。|encoder;alarm
 
-@wiper|n.|刮塵圈；防塵圈|3
+@wiper#1|n.|刮塵圈；防塵圈|3
 The [wiper] cleans dust off the rod as it goes back into the cylinder.|活塞桿縮回油壓缸時，刮塵圈會把上面的灰塵刮乾淨。|cushioning;breather
 Without a good [wiper], dirt on the rod is pulled into the cylinder.|沒有好的刮塵圈，活塞桿上的髒東西就會被帶進油壓缸。|gauge;accumulator
 The [wiper] sits at the outer end of the gland and scrapes mud off the rod.|刮塵圈裝在前蓋最外側，把泥土從活塞桿上刮掉。|piston;backup ring
@@ -738,7 +741,7 @@ We use [compressed air] to blow chips off the finished parts.|我們用壓縮空
 The compressor makes [compressed air] at 7 bar for the packing line.|空壓機為包裝線製造 7 bar 的壓縮空氣。|mineral oil;vacuum
 Dry the part with [compressed air] after you wash it.|零件洗完後，用壓縮空氣吹乾。|mineral oil;condensate
 
-@exhaust|n./v.|排氣；排出（廢氣）|2|auto,env
+@exhaust|n./v.|排氣；排出（廢氣）|2|auto,env,car
 The used air leaves the valve through the [exhaust] port.|用過的空氣從排氣口離開閥。|inlet;suction
 Do not block the [exhaust], or the cylinder will not move.|不要堵住排氣口，否則氣缸不會動。|stroke;setting
 The noise comes from the [exhaust] when the air leaves the valve.|空氣離開閥時，噪音是從排氣口來的。|inlet;vacuum
@@ -751,6 +754,9 @@ The tool has its own [exhaust] to carry heat and gas out of the cleanroom.|機�
 The [exhaust] gas from the oven passes through a carbon filter before release.|烘箱的廢氣排放前會先經過活性碳過濾器。|raw material;groundwater
 We measure the solvent level in the [exhaust] air four times a year.|我們每年量測四次排氣中的溶劑濃度。|sludge;groundwater
 Hot [exhaust] from the furnace is used to heat water for the washing line.|爐子的高溫排氣用來加熱清洗線用水。|refrigerant;sewage
+Black smoke from the [exhaust] means the engine is burning too much fuel.|排氣管冒黑煙，表示引擎燒掉太多燃料。|radiator;headlight
+Don't stand behind the bus; the [exhaust] is bad for your lungs.|不要站在公車後面，廢氣對肺不好。|coolant;brake fluid
+He burned his leg on the hot [exhaust] pipe of the motorcycle.|他的腿被機車發燙的排氣管燙傷了。|brake;fuel
 
 @condensate|n.|冷凝水|3
 Drain the [condensate] from the air tank every morning.|每天早上把儲氣桶裡的冷凝水排掉。|dew point;thrust
@@ -776,13 +782,16 @@ A strong magnetic field nearby can make the [reed switch] give a false signal.|�
 The [reed switch] is outside the cylinder and feels the magnet through the wall.|磁簧開關裝在氣缸外面，隔著缸壁感應磁鐵。|pressure switch;piston
 We moved the [reed switch] 5 mm because the signal came too early.|訊號來得太早，所以我們把磁簧開關移了 5 mm。|air tank;condensate
 
-@shock absorber|n.|緩衝器；避震器|2
+@shock absorber|n.|緩衝器；避震器|2|car
 The [shock absorber] stops the moving table gently at the end.|緩衝器讓移動的工作台在終點平穩停下。|limit switch;air dryer
 Replace the [shock absorber] when the slide starts to bang.|滑台開始發出撞擊聲時，就要更換緩衝器。|sight glass;dew point
 A [shock absorber] turns the energy of the moving load into heat.|緩衝器把移動負載的能量轉成熱。|reed switch;ball valve
 The slide hits too hard; please install a bigger [shock absorber].|滑台撞得太大力，請裝大一點的緩衝器。|air tank;pressure switch
 Oil leaked out of the [shock absorber], so it no longer softens the impact.|緩衝器漏油，所以無法再緩和衝擊。|silencer;reed switch
 Calculate the weight and speed of the load before choosing a [shock absorber].|選緩衝器之前，先計算負載的重量和速度。|dew point;sight glass
+The car keeps bouncing after every bump, so the [shock absorbers] are worn out.|車子每次過顛簸處都一直彈，表示避震器壞了。|spark plug;headlight
+A leaking [shock absorber] makes the wheel jump on rough roads.|避震器漏油，會讓車輪在不平的路面上跳動。|fuel tank;headrest
+New [shock absorbers] made my old car ride as smoothly as a new one.|換了新避震器後，我的舊車開起來和新車一樣平穩。|license plate;wiper
 
 @airtight|adj.|氣密的；不漏氣的|2
 The box must be [airtight], or the vacuum will be lost.|箱子必須氣密，否則真空會消失。|pneumatic;residual
@@ -1075,7 +1084,7 @@ Long hair [clogs] the shower drain, so I clean it every week.|長頭髮會堵住
 Don't pour oil down the sink, or it will [clog] the pipe.|不要把油倒進水槽，不然會堵住水管。|scrub;flush
 The kitchen sink is [clogged] with food, and the water won't go down.|廚房水槽被食物殘渣堵住了，水流不下去。|rinse;polish
 
-@stuck|adj.|卡住的；動不了的|1|home
+@stuck|adj.|卡住的；動不了的|1|home,car
 The spool is [stuck], so the cylinder will not change direction.|閥芯卡住了，所以油壓缸不會換向。|airtight;smooth
 The valve got [stuck] because there was dirt in the oil.|因為油裡有髒東西，閥卡住了。|airtight;magnetic
 The piston is [stuck] halfway and will not move in or out.|活塞卡在一半，進退都動不了。|loose;residual
@@ -1085,6 +1094,9 @@ The gauge needle is [stuck] at 50 bar even when the pump is off.|就算泵浦關
 The window is [stuck], and I can't open it to let in fresh air.|窗戶卡住了，我打不開來通風。|loose;spotless
 My son's head got [stuck] between the bars of the stair railing.|我兒子的頭卡在樓梯欄杆的縫隙裡。|loose;clean
 The drawer is [stuck] because a spoon is blocking it.|抽屜卡住了，因為有支湯匙擋在裡面。|empty;spacious
+We were [stuck] in traffic for two hours and missed the start of the concert.|我們在路上塞了兩小時，錯過了演唱會開場。|parked;lost
+The truck got [stuck] in the mud, and we needed a tractor to pull it out.|卡車陷在泥巴裡動不了，我們得用曳引機把它拉出來。|parked;brand-new
+A bus is [stuck] under the low bridge because its roof is too high.|有輛巴士車頂太高，卡在那座低矮的橋下。|parked;loose
 
 @drift|v./n.|（未操作時）緩慢下滑；漂移|3
 The table [drifts] down about 2 mm per hour when the pump is off.|泵浦關閉時，工作台每小時會慢慢下滑約 2 mm。|burst;clog
@@ -1102,13 +1114,16 @@ The [jerky] movement of the arm made the load swing.|手臂一頓一頓的動作
 After we bled the air, the motion was no longer [jerky].|我們排掉空氣後，動作就不再一頓一頓的了。|smooth;brittle
 A [jerky] start shakes the glass, so set a slower ramp on the valve.|啟動時一頓一頓會震動玻璃，所以把閥的斜坡時間調慢一點。|gentle;airtight
 
-@worn|adj.|磨損的；磨耗的|2
+@worn|adj.|磨損的；磨耗的|2|car
 The lip of this seal is thin and [worn] after five years of use.|這個油封用了五年，唇口已經磨薄、磨損了。|brand-new;airtight
 The pump is ten years old, and its gears are badly [worn].|這台泵浦用了十年，齒輪磨損得很嚴重。|airtight;milky
 A [worn] piston ring lets oil pass from one side to the other.|磨損的活塞環會讓油從一側漏到另一側。|airtight;brand-new
 The tires of the forklift are [worn] smooth.|堆高機的輪胎已經磨平了。|jerky;magnetic
 If the wiper is [worn], dust will get into the cylinder.|如果刮塵圈磨損，灰塵就會跑進油壓缸。|airtight;single-acting
 The coupling teeth were so [worn] that the pump shaft slipped.|聯軸器的齒磨損得太厲害，泵浦軸都打滑了。|sharp;hydraulic
+The brake pads are [worn], so the car takes longer to stop.|煞車片磨損了，所以車子要更久才停得下來。|brand-new;tight
+Don't drive in the rain on [worn] tires, because they can't hold the road.|輪胎磨平了就不要在雨天開車，因為抓不住地面。|brand-new;inflated
+The rubber on the gas pedal is [worn] after 300,000 kilometers.|跑了 30 萬公里後，油門踏板的橡膠都磨損了。|brand-new;tinted
 
 @buckle|v.|挫屈；受壓彎曲|3
 A long, thin rod may [buckle] under a heavy push load.|細長的活塞桿在很大的推力負載下可能會挫屈。|leak;shorten

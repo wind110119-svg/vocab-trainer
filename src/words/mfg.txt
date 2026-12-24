@@ -124,7 +124,7 @@ He missed his daughter's birthday party because he stayed at the office to work 
 The company pays 1.34 times the normal rate for the first two hours of [overtime].|加班的前兩小時，公司以平日工資的 1.34 倍計薪。|leave;commute
 No one should be forced to work [overtime] on a day off.|不應該強迫任何人在休假日加班。|unemployed;retired
 
-@labor|n.|人工；勞力|2|hr
+@labor|n.|人工；勞力|2|hr,car
 [Labor] is the biggest cost in assembling this machine.|人工是組裝這台機器最大的成本。|friction;inertia
 We reduced [labor] time by using a new fixture.|我們用新治具減少了人工時間。|friction;resonance
 The quote from the supplier includes material and [labor].|供應商的報價包含材料和工資。|inertia;friction
@@ -134,6 +134,9 @@ Each unit takes about 40 hours of [labor] to assemble.|每台大約需要 40 個
 Hiring a ten-year-old to work in a factory is child [labor], and it is illegal.|雇用十歲小孩在工廠工作就是使用童工，這是違法的。|luxury;seniority
 The company broke the law by using cheap foreign [labor] without permits.|這家公司雇用沒有許可的廉價外籍勞工，觸犯了法律。|currency;office
 As young people move to the cities, farms are running out of [labor].|年輕人搬到城市之後，農場的勞動力愈來愈缺。|seniority;traffic
+The part cost only 500 dollars, but the [labor] was 2,000.|零件只要 500 元，工資卻要 2,000 元。|toll;fuel
+The garage charges 1,000 dollars an hour for [labor], so a long repair is expensive.|這家修車廠工資一小時 1,000 元，所以修得久就很貴。|gasoline;mileage
+Under the warranty, both parts and [labor] are free.|在保固內，零件和工資都免費。|mileage;tire pressure
 
 @skilled|adj.|熟練的；有技術的|2|adj,hr
 Grinding this part to size needs a [skilled] operator.|把這個零件研磨到尺寸，需要熟練的作業員。|loose;axial
@@ -276,7 +279,7 @@ Every hour of [downtime] on this tool costs the fab 5,000 dollars.|這台機台�
 Sensors on the pump warn us early, so there is less sudden [downtime].|泵浦上的感測器會提早警告我們，所以突然停機的情況變少了。|payload;throughput
 We made the robot easy to swap, which cut the [downtime] from six hours to one.|我們讓機器人容易更換，把停機時間從六小時縮短到一小時。|resolution;stiffness
 
-@idle|adj./v.|閒置的；空轉|2|confuse,adj,env
+@idle|adj./v.|閒置的；空轉|2|confuse,adj,env,car
 The lathe was [idle] for three days because there was no material.|因為沒料，車床閒置了三天。|rigid;axial
 Do not let the engine [idle] for a long time.|不要讓引擎長時間空轉。|mount;align
 [Idle] machines still cost money for space and maintenance.|閒置的機器還是要花空間和保養費用。|rigid;axial
@@ -289,6 +292,9 @@ Ten workers sat [idle] because the parts didn't arrive.|因為零件沒到，十
 An [idle] machine still uses power, so switch it off at lunch.|閒置的機器仍會耗電，所以午休時要關機。|renewable;biodegradable
 Two machines stood [idle] all week and still used power, because nobody switched them off.|兩台機器閒置了一整週卻仍在耗電，因為沒有人關機。|recyclable;reusable
 The energy audit found that [idle] equipment used 15 percent of our electricity.|能源診斷發現，閒置設備用掉了我們 15% 的電力。|recyclable;endangered
+Don't let your car [idle] for more than three minutes, or you may be fined.|車子不要怠速超過三分鐘，不然可能會被罰款。|rust;crash
+The engine shakes when it [idles] at a red light but runs smoothly at speed.|引擎在紅燈前怠速時會抖動，跑起來就很順。|overtake;refuel
+Taxi drivers who [idle] all afternoon to keep the air conditioning on waste a lot of gas.|計程車司機整個下午怠速吹冷氣，很浪費汽油。|yield;walk
 
 @unit cost|n.|單位成本|2
 The [unit cost] drops when we make larger batches.|批量做大，單位成本就會下降。|bolt circle;title block
@@ -613,13 +619,16 @@ I lost the [manual] for the washing machine, so I looked it up online.|我把洗
 Read the [manual] to learn how to clean the filter in the air conditioner.|看說明書，學怎麼清洗冷氣的濾網。|lease;recipe
 The [manual] that came with the bed has only pictures and no words.|床附的組裝說明書只有圖，沒有文字。|receipt;mattress
 
-@manual#2|adj.|手動的；人工的|1|adj
+@manual#2|adj.|手動的；人工的|1|adj,car
 Switch the machine to [manual] mode before you adjust the tool.|調整刀具之前，先把機器切到手動模式。|skilled;rigid
 Some steps are still [manual] because they are hard to automate.|有些步驟仍是人工作業，因為很難自動化。|rigid;axial
 [Manual] welding takes longer but is good for small batches.|人工焊接比較花時間，但適合小批量。|rigid;axial
 We use a [manual] valve to drain the tank.|我們用一個手動閥來排放油箱。|skilled;axial
 [Manual] data entry often causes mistakes in the ERP.|人工輸入資料常造成 ERP 裡的錯誤。|rigid;skilled
 In [manual] mode, the robot moves only while you hold the button.|在手動模式下，機器人只有在你按住按鈕時才會動。|rigid;skilled
+It's hard to start a [manual] car on a hill without rolling back.|手排車在坡上起步，很難不往後滑。|automatic;self-driving
+Drivers of [manual] cars use three pedals: clutch, brake, and gas.|開手排車的人要用三個踏板：離合器、煞車和油門。|automatic;electric
+She took her driving test in a [manual], so she can shift gears without thinking.|她考駕照時開的是手排車，所以不用想就能換檔。|automatic;self-driving
 
 @feeder|n.|送料機；供料器|3|auto
 The bowl [feeder] sends screws to the robot one at a time.|振動送料機一次送一顆螺絲給機器人。|foreman;furnace
@@ -747,7 +756,7 @@ Measure the [workpiece] while it is still on the machine.|趁工件還在機台�
 The tool touched the [workpiece] at the wrong angle.|刀具以錯誤的角度碰到工件。|foreman;bottleneck
 Each [workpiece] is marked with its lot number.|每個工件都標有批號。|foreman;throughput
 
-@coolant|n.|切削液；冷卻液|2|chem,env
+@coolant|n.|切削液；冷卻液|2|chem,env,car
 Check the [coolant] level in the machine every morning.|每天早上檢查機台的切削液液位。|foreman;manpower
 The [coolant] smells bad, so it is time to change it.|切削液有臭味，該換了。|kanban;manpower
 Use plenty of [coolant] when drilling deep holes.|鑽深孔時要用充足的切削液。|manpower;rivet
@@ -757,6 +766,9 @@ Dry cutting without [coolant] shortens the tool life.|不用切削液的乾切�
 Old [coolant] must not go down the drain, because it pollutes the river.|舊切削液不能倒進排水溝，因為會污染河川。|electricity;sunlight
 We filter the [coolant] and use it twice as long, so there is less waste.|我們過濾切削液，使用時間延長一倍，廢液就變少了。|exhaust;rainfall
 Dry the chips first to get the [coolant] off before you sell the scrap.|賣廢料之前，先把切屑瀝乾，去除切削液。|exhaust;smoke
+The temperature warning came on because the [coolant] had leaked out of the radiator.|冷卻液從水箱漏光了，所以水溫警示燈亮起。|gasoline;brake fluid
+Never add cold [coolant] to a very hot engine, or the metal may crack.|引擎很燙的時候千萬不要加冷的冷卻液，不然金屬可能會裂。|gasoline;brake fluid
+Look for a green puddle under the front of the car, which is a sign of a [coolant] leak.|看看車頭下面有沒有一灘綠色的水，那是冷卻液外漏的跡象。|gasoline;air
 
 @chip#2|n.|切屑|2
 Long [chips] can wrap around the tool and scratch the part.|長條切屑可能會纏住刀具，刮傷工件。|feeder;kanban
@@ -1190,7 +1202,7 @@ Only aluminum and a few other metals can be [anodized].|只有鋁和少數幾種
 Hard [anodizing] adds about 25 microns to each surface.|硬陽處理在每個面增加大約 25 微米。|rivet;automate
 Mask the threads before the parts are [anodized].|零件做陽極處理之前，要先把螺紋遮蔽起來。|rivet;automate
 
-@paint|n./v.|油漆；塗裝|1|chem,home
+@paint|n./v.|油漆；塗裝|1|chem,home,car
 The machine is [painted] in the customer's company color.|機器漆成客戶公司的代表色。|idle;automate
 The [paint] on the frame is peeling because the surface was oily.|機架上的漆在剝落，因為表面有油。|coolant;adhesive
 [Paint] the inside of the tank with oil-resistant paint.|油箱內部要塗耐油漆。|idle;automate
@@ -1200,6 +1212,9 @@ The [paint] color code is written in the title block.|油漆色號寫在標題�
 We chose white [paint] for the ceiling and light green for the walls.|天花板我們選了白色油漆，牆壁選了淺綠色。|glue;light
 The [paint] on the wall isn't dry yet, and some of it got on my sleeve.|牆上的油漆還沒乾，有一些沾到我的袖子。|tile;mirror
 We [painted] the baby's room yellow last weekend.|我們上週末把寶寶的房間漆成黃色。|sweep;rent
+The scratch went through the [paint], and the metal underneath is starting to rust.|那道刮痕刮穿了烤漆，底下的金屬開始生鏽了。|gasoline;tire
+Bird droppings can damage the [paint] of your car, so wash them off quickly.|鳥糞會傷害車子的烤漆，所以要趕快洗掉。|horn;engine oil
+They [painted] the old van yellow, so it's easy to find in a parking lot.|他們把那輛舊廂型車漆成黃色，在停車場很好找。|refuel;tow
 
 @powder coating|n.|粉體塗裝|3
 [Powder coating] is thicker and harder than normal paint.|粉體塗裝比一般油漆更厚、更硬。|die casting;laser cutting
@@ -1353,7 +1368,7 @@ Greasing the robot joints once a year is part of the [preventive maintenance].|�
 The controller counts the operating hours and reminds you when [preventive maintenance] is due.|控制器會計算運轉時數，並在該做預防保養時提醒你。|thermal drift;machine vision
 During [preventive maintenance], we replace the battery of the encoder before it dies.|預防保養時，我們會在編碼器電池沒電之前更換它。|mass production;shipping
 
-@breakdown|n.|故障；停機|2|service
+@breakdown|n.|故障；停機|2|service,car
 A [breakdown] of the main pump stopped the line for a day.|主泵浦故障，讓產線停了一天。|subassembly;workbench
 We keep spare parts on site to deal with [breakdowns] quickly.|我們在現場備有備品，以便快速處理故障。|subassembly;workbench
 The machine had three [breakdowns] last month, all caused by overheating.|這台機器上個月故障三次，都是過熱造成的。|subassembly;workbench
@@ -1363,6 +1378,9 @@ After the [breakdown], the customer asked for a faster service response.|故障�
 A customer called at midnight to report a [breakdown] of the main press.|一位客戶半夜打來，通報主壓床故障。|warranty;toolbox
 We promise to send an engineer within 24 hours of a [breakdown].|我們承諾故障後 24 小時內派工程師到場。|lifespan;toolbox
 The same [breakdown] happened twice, so we changed the design of the valve.|同樣的故障發生了兩次，所以我們修改了閥的設計。|workbench;handover
+We had a [breakdown] on the way to Kenting and spent the night in a small town.|我們去墾丁的路上車子拋錨，在小鎮過了一夜。|shortcut;parking space
+Put the red triangle behind your car after a [breakdown] to warn other drivers.|車子拋錨後，要在車後放三角警示牌提醒其他駕駛。|test drive;car wash
+A [breakdown] in the left lane caused a long line of cars during rush hour.|尖峰時間內側車道有車拋錨，造成車子大排長龍。|speed limit;road sign
 
 @clean room|n.|無塵室|3
 Workers must wear special clothes in the [clean room].|作業員在無塵室裡必須穿特殊的衣服。|torque wrench;work order

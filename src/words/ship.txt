@@ -57,13 +57,16 @@ I can't follow the package because nobody gave me a [tracking number].|我沒辦
 Every parcel has its own [tracking number], usually printed under the barcode.|每件包裹都有自己的追蹤號碼，通常印在條碼下方。|address;storage
 The courier found the lost box in an hour by using the [tracking number].|快遞公司用追蹤號碼，一小時內就找到了遺失的箱子。|surcharge;lead time
 
-@truck|n.|卡車；貨車|1
+@truck|n.|卡車；貨車|1|car
 The [truck] will be at our gate at 8 a.m. for loading.|卡車早上八點會到我們廠門口裝貨。|port;address
 It takes a 15-ton [truck] to carry this press.|載這台壓床需要一台 15 噸的卡車。|warehouse;port
 The driver parked the [truck] next to the loading dock.|司機把卡車停在裝卸平台旁邊。|warehouse;pallet
 We send small orders by [truck] and large ones by train.|小訂單我們用卡車送，大訂單用火車送。|warehouse;carton
 The [truck] broke down on the highway, so the delivery was late.|卡車在高速公路上拋錨，所以送貨晚了。|carton;address
 Please tie down the machine so it doesn't move on the [truck].|請把機器綁牢，免得在卡車上移動。|route;arrival
+A [truck] needs much more distance to stop than a car because it is so heavy.|卡車很重，煞停需要的距離比汽車長得多。|scooter;bicycle
+Don't ride next to a big [truck] when it turns; the driver can't see you.|大卡車轉彎時不要騎在旁邊，司機看不到你。|bicycle;sidewalk
+The [truck] dropped sand all over the highway because its load wasn't covered.|那輛卡車沒蓋好貨物，沙子掉得整條高速公路都是。|motorcycle;sedan
 
 @typhoon|n.|颱風|1|env,weather
 The [typhoon] closed the port for two days, and our ship could not leave.|颱風讓港口關閉兩天，我們的船沒辦法開。|surcharge;label
@@ -210,7 +213,7 @@ With [door-to-door] shipping, the forwarder picks up and delivers the goods for 
 Sending the box [door-to-door] takes five days, but you don't have to do anything.|箱子門到門運送要五天，但你什麼都不用做。|in stock;on leave
 Is the quote only to the port, or is it [door-to-door]?|這個報價只到港口，還是送到府？|fragile;on hold
 
-@drop off|phr. v.|送到；放下（貨、人）|2|phv
+@drop off|phr. v.|送到；放下（貨、人）|2|phv,car
 You can [drop off] the samples at our front desk before 6 p.m.|你可以在晚上六點前把樣品送到我們櫃台。|hang up;fill in
 The driver [dropped off] two pallets and picked up the empty boxes.|司機送來兩個棧板的貨，再把空箱載走。|hang up;speak up
 I'll [drop off] the parcel at the post office on my way home.|我回家路上會順便把包裹拿到郵局寄。|fill in;sum up
@@ -220,6 +223,9 @@ The shuttle bus [dropped off] the visitors in front of the factory.|接駁車讓
 I [drop off] my daughter at school on my way to work.|我上班途中會先送女兒去學校。|run out of;fill up
 Can you [drop me off] at the station? I'll take a train home.|可以在車站放我下車嗎？我搭火車回家。|wear out;look up
 She [dropped off] her suit at the dry cleaner's this morning.|她今天早上把套裝送去乾洗店。|look up to;eat out
+[Drop me off] at the corner, and I'll walk the rest of the way.|在轉角讓我下車，剩下的路我自己走。|run over;fill up
+You can [drop off] the rental car in Kaohsiung even though you got it in Taipei.|就算在台北取車，也可以在高雄還車。|speed up;run over
+He [dropped off] his wife at the train station before he drove to work.|他先載太太到火車站下車，再開車去上班。|run over;fill up
 
 @sign for|phr. v.|簽收|2|phv
 Please [sign for] the package when the courier arrives.|快遞來的時候，請幫忙簽收包裹。|fill in;hang up
@@ -329,13 +335,16 @@ We need more space for [inbound] parts because three suppliers are delivering to
 [Inbound] shipments go to the receiving area for inspection first.|進貨要先送到收貨區檢驗。|outbound;upright
 The buyer tracks all [inbound] orders from our suppliers.|採購會追蹤供應商要送進來的所有訂單。|outbound;fragile
 
-@congestion|n.|壅塞；塞港|3
+@congestion|n.|壅塞；塞港|3|car
 Port [congestion] delayed our container by ten days.|塞港讓我們的貨櫃晚了十天。|moisture;signature
 There is heavy [congestion] at the port, and ships are waiting outside for a week.|港口嚴重壅塞，船在外面要等一個星期。|moisture;discount
 To avoid traffic [congestion], the trucks leave at 5 a.m.|為了避開塞車，卡車清晨五點就出發。|insurance;moisture
 The carrier added a [congestion] surcharge because ships wait too long in port.|因為船在港口等太久，船公司加收了塞港附加費。|moisture;signature
 Because of the [congestion], we sent the goods to a quieter port.|因為塞港，我們把貨改送到比較不擠的港口。|signature;discount
 The new road has reduced traffic [congestion] around the harbor.|新的道路減少了港區周邊的塞車。|signature;insurance
+The city charges cars that enter the center to reduce [congestion].|市府對進入市中心的車輛收費，以減少壅塞。|horsepower;visibility
+[Congestion] on Freeway 5 is worst on Sunday afternoons, when everyone drives home.|國道五號星期天下午最塞，因為大家都要開車回家。|roadside;visibility
+A new lane helped for a year, and then the [congestion] came back as more people drove.|新增的車道只改善了一年，之後開車的人變多，又開始壅塞。|guardrail;speed limit
 
 @transshipment|n.|轉運；轉船|3
 This route has one [transshipment] in Singapore, where the goods change ships.|這條航線會在新加坡轉運一次，貨物在那裡換船。|duty;signature
@@ -389,7 +398,7 @@ Don't put [tape] on the wall; it pulls the paint off.|不要在牆上貼膠帶�
 He used [tape] to hold the broken window glass together until morning.|他用膠帶把破掉的窗玻璃先黏住，撐到早上。|tissue;sandpaper
 Write "Kitchen" on the [tape] that closes each moving box.|在每個搬家紙箱的封箱膠帶上寫「廚房」。|glue;rope
 
-@return|v./n.|退回；歸還；退貨|1|shop
+@return|v./n.|退回；歸還；退貨|1|shop,car
 You can [return] the parts within 14 days if they don't fit.|零件如果裝不上，14 天內可以退貨。|arrive;sail
 Please [return] the damaged pump to us for inspection.|請把損壞的泵浦退回給我們檢驗。|arrive;exceed
 We accept [returns] only if the package has not been opened.|包裝沒有拆封，我們才接受退貨。|typhoon;border
@@ -399,6 +408,9 @@ Who pays for the shipping when we [return] the goods to the supplier?|我們把�
 I'd like to [return] this sweater, because it doesn't fit my husband.|我想退這件毛衣，因為我先生穿不下。|pack;insure
 You have seven days to [return] anything you buy online and get your money back.|網購的任何東西，你都有七天的時間可以退貨拿回錢。|load;wrap
 There was a long line at the [returns] counter, because many people got gifts in the wrong size.|退貨櫃檯大排長龍，因為很多人收到的禮物尺寸不對。|customs;pallet
+Please [return] the car by noon, or you'll pay for another day.|請在中午前還車，不然要多付一天的費用。|overtake;tow
+We [returned] the scooter with a new scratch, so we lost part of our deposit.|我們還機車時多了一道刮痕，所以被扣了部分押金。|repair;buy
+Can I pick up the car in Taipei and [return] it in Tainan?|我可以在台北取車、在台南還車嗎？|steal;inflate
 
 @count|v./n.|清點；計數；盤點|1
 Please [count] the boxes again; I think one is missing.|請再清點一次箱子，我覺得少了一箱。|sail;arrive

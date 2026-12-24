@@ -334,7 +334,7 @@ It took a week to install and [configure] the new server.|安裝和設定新伺�
 [Configure] the drive with the motor's rated current and speed.|用馬達的額定電流和轉速來設定驅動器。|encrypt;download
 The software can be [configured] to send a report every Monday.|這套軟體可以設定成每週一寄出報表。|encrypt;log out
 
-@driver|n.|驅動程式|3
+@driver#1|n.|驅動程式|3
 Install the printer [driver] before you connect the printer.|接上印表機之前，先安裝印表機驅動程式。|checkbox;keyword
 The graphics card needs a new [driver] to work with this CAD version.|顯示卡需要新的驅動程式，才能配合這版 CAD。|bandwidth;webcam
 Windows could not find a [driver] for this device.|Windows 找不到這個裝置的驅動程式。|shortcut;header
@@ -342,7 +342,7 @@ Download the latest [driver] from the manufacturer's website.|從製造商的網
 The mouse works on any computer without a special [driver].|這支滑鼠在任何電腦上都不需要特別的驅動程式。|webcam;username
 An old [driver] can cause a blue screen.|太舊的驅動程式可能會造成藍屏。|timestamp;syntax
 
-@exit|v./n.|退出；離開（程式）|2
+@exit#1|v./n.|退出；離開（程式）|2
 Click "File" and then "[Exit]" to close the program.|按「檔案」再按「結束」來關閉程式。|Wi-Fi;upload
 Press the Esc key to [exit] full-screen mode.|按 Esc 鍵離開全螢幕模式。|upload;reboot
 Do you want to save your changes before you [exit]?|離開之前要儲存變更嗎？|toggle;type
@@ -439,7 +439,7 @@ The new file does not appear until you [refresh] the folder.|要重新整理資�
 Do not [refresh] the page while the payment is being processed.|付款處理中，請勿重新整理頁面。|paste;right-click
 Right-click the pivot table and choose "[Refresh]" to update the numbers.|在樞紐分析表上按右鍵，選「重新整理」來更新數字。|log out;swipe
 
-@shortcut|n.|快速鍵；捷徑|2
+@shortcut#1|n.|快速鍵；捷徑|2
 Ctrl+S is the [shortcut] for saving a file.|Ctrl+S 是存檔的快速鍵。|folder;loop
 Learning keyboard [shortcuts] will save you a lot of time.|學會鍵盤快速鍵可以省下很多時間。|cookie;screen
 I put a [shortcut] to the shared folder on my desktop.|我在桌面放了一個共用資料夾的捷徑。|bandwidth;hotspot
@@ -915,7 +915,7 @@ Add a [timestamp] to the photo so we know when it was taken.|在照片加上時�
 We compared the [timestamps] to find out which event came first.|我們比對時間戳記，找出哪個事件先發生。|scanner;plugin
 The [timestamp] uses UTC, so add eight hours for Taiwan time.|時間戳記用的是 UTC，要加八小時才是台灣時間。|timeout;mouse
 
-@dashboard|n.|儀表板（資訊總覽畫面）|2
+@dashboard#1|n.|儀表板（資訊總覽畫面）|2
 The [dashboard] shows the output and the defect rate of every line.|儀表板會顯示每條產線的產量和不良率。|keyboard;username
 Managers check the [dashboard] every morning to see sales figures.|主管每天早上會看儀表板的銷售數字。|antivirus;keyboard
 We put a large screen with a live [dashboard] on the factory wall.|我們在工廠牆上裝了一個大螢幕，顯示即時儀表板。|toolbar;memory
@@ -947,7 +947,7 @@ The [header] tells you what each column means.|標題列會告訴你每一欄是
 Repeat the table [header] on every page when you print a long list.|列印長清單時，每一頁都要重複表格的標題列。|router;cursor
 The import failed because the file had no [header] row.|檔案沒有標題列，所以匯入失敗。|driver;hacker
 
-@merge|v.|合併|2
+@merge#1|v.|合併|2
 [Merge] the two lists into one and remove the duplicates.|把兩份清單合併成一份，並刪除重複的項目。|refresh;minimize
 Don't [merge] cells in this table, or you can't sort it.|這個表格不要合併儲存格，不然沒辦法排序。|save;minimize
 I [merged] three PDF files into one before sending them.|我把三個 PDF 合併成一個再寄出去。|delete;refresh
@@ -1317,7 +1317,7 @@ Send us the error [log] so we can find the cause.|請把錯誤紀錄檔寄給我
 The [log] file grew to 20 GB and filled up the disk.|紀錄檔長到 20 GB，把硬碟塞滿了。|bandwidth;plugin
 The controller [logs] the pressure once every second.|控制器每秒記錄一次壓力。|migrate;log out
 
-@patch|n./v.|修補程式；修補（漏洞）|3
+@patch#1|n./v.|修補程式；修補（漏洞）|3
 The company released a [patch] to fix the security problem.|那家公司發布了修補程式來解決資安問題。|username;bookmark
 Install the latest [patch] before the end of the week.|這週結束前，請安裝最新的修補程式。|syntax;password
 The IT team [patches] all the servers once a month.|IT 團隊每個月會修補所有伺服器一次。|right-click;double-click
@@ -1349,7 +1349,7 @@ The system locks the account if it sees [suspicious] activity.|系統如果發�
 A login from Russia at 3 a.m. is very [suspicious].|凌晨三點從俄羅斯登入，非常可疑。|user-friendly;blank
 Tell IT if you receive a [suspicious] message asking for your password.|如果收到可疑訊息要你提供密碼，請告訴 IT。|blank;user-friendly
 
-@block#2|v.|封鎖；阻擋|2|weather
+@block#2|v.|封鎖；阻擋|2|weather,car
 The company [blocks] social media sites during working hours.|公司在上班時間會封鎖社群網站。|refresh;right-click
 The firewall [blocked] the program from using the internet.|防火牆擋住了這個程式，不讓它上網。|download;log out
 I [blocked] his number because he kept calling me at night.|他一直半夜打來，所以我封鎖了他的號碼。|drag;log in
@@ -1359,6 +1359,9 @@ After five wrong passwords, the card is [blocked].|密碼錯五次，卡片就�
 Fallen trees [blocked] the road after the typhoon.|颱風過後，倒下的樹擋住了道路。|clear;repair
 Rocks and mud from the landslide [blocked] the tunnel, so no trains could pass.|山崩的土石堵住隧道，火車都無法通行。|widen;open
 Clear the leaves that [block] the drain, or the street will flood.|把堵住排水溝的落葉清掉，不然街道會淹水。|repair;clean
+A broken-down bus is [blocking] the left lane, so everyone must move right.|一輛拋錨的公車擋住左車道，所以大家都得往右切。|repair;paint
+You're [blocking] the driveway. Please move your car.|你擋到車道了，請把車移走。|repair;cross
+Fallen rocks [blocked] both lanes, and we had to turn around.|落石擋住兩個車道，我們只好掉頭。|cross;overtake
 
 # ── H. 程式開發與系統問題 ──
 @code|n.|程式碼；代碼|1
@@ -1707,7 +1710,7 @@ The website looks [outdated], as if it were made in 1999.|網站看起來很過�
 An [outdated] browser can be a security risk.|過時的瀏覽器可能有資安風險。|compatible;user-friendly
 The map in my car is [outdated], so it doesn't show the new highway.|我車上的地圖太舊，沒有顯示新的高速公路。|online;compatible
 
-@license|n.|授權；執照|2|rd
+@license|n.|授權；執照|2|rd,car
 We have only five [licenses], so the sixth person can't open the program.|我們只有五套授權，所以第六個人開不了程式。|icon;docking station
 The software [license] must be renewed every year.|軟體授權每年都要續約。|router;icon
 Using software at work without a [license] is illegal.|在工作上使用沒有授權的軟體是違法的。|docking station;keyword
@@ -1717,6 +1720,9 @@ You need a driver's [license] to rent a car.|租車需要駕照。|syntax;proces
 We don't make the product ourselves; we sell a [license] to use our patent.|我們自己不生產產品，而是賣我們專利的使用授權。|prototype;lawsuit
 Without a [license], using their patented method would be infringement.|沒有授權就使用他們的專利方法，會構成侵權。|hypothesis;setback
 The [license] covers Asia only, so we may not sell the machine in Europe.|這項授權只涵蓋亞洲，所以我們不能在歐洲銷售這台機器。|abstract;iteration
+The judge took away his [license] for a year after he was caught driving drunk.|他酒駕被抓，法官吊銷他的駕照一年。|speed limit;seat belt
+You need a special [license] to drive a bus or a heavy truck.|開公車或大卡車需要特別的駕照。|parking ticket;road sign
+She failed the road test twice before she finally got her [license].|她路考失敗兩次，才終於拿到駕照。|parking space;traffic light
 
 @subscription|n.|訂閱；訂閱制|2
 Our CAD [subscription] costs NT$80,000 per year for each user.|我們的 CAD 訂閱費每人每年八萬元。|bandwidth;timeout

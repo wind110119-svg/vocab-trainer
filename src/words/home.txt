@@ -43,7 +43,7 @@ I heard mice running above my bedroom, in the [attic].|我聽到老鼠在我臥�
 You have to bend down in the [attic] because the roof slopes on both sides.|閣樓兩側的屋頂是斜的，所以你得彎著腰。|garage;hallway
 They turned the [attic] into a bedroom, with a window in the roof.|他們把閣樓改成臥室，屋頂上還開了一扇窗。|basement;driveway
 
-@garage|n.|車庫|1
+@garage#1|n.|車庫|1
 He parked the car in the [garage] and closed the big door.|他把車停進車庫，關上大門。|attic;pantry
 Our [garage] is just wide enough for one car and two bicycles.|我們的車庫寬度剛好放得下一輛車和兩台腳踏車。|bedroom;pantry
 I left the [garage] door open, so someone could see our new car.|我忘了關車庫門，別人都看得到我們的新車。|closet;bathroom
@@ -134,13 +134,16 @@ Push the bed against the [wall] to make more space.|把床推到靠牆，空間�
 They knocked down the [wall] between the kitchen and the dining room.|他們把廚房和飯廳之間的牆打掉了。|carpet;roof
 My son drew on the [wall] with a red pen while I was cooking.|我在煮飯時，兒子用紅筆在牆上亂畫。|ceiling;lamp
 
-@window#2|n.|窗戶|1
+@window#2|n.|窗戶|1|car
 Open the [window] to let some fresh air in.|打開窗戶，讓新鮮空氣進來。|drawer;cupboard
 Please close the [window]; the rain is coming in.|請關上窗戶，雨打進來了。|drawer;oven
 She sat by the [window] and watched people walking in the street.|她坐在窗邊，看著街上的行人。|cupboard;closet
 A ball broke the glass in our kitchen [window].|有顆球打破了我們廚房窗戶的玻璃。|curtain;drawer
 We cleaned the outside of the [windows] before the new year.|過年前我們把窗戶外側擦乾淨了。|carpet;drawer
 My room has no [window], so I never know if it is raining.|我房間沒有窗戶，所以從來不知道外面有沒有下雨。|closet;carpet
+Roll down the [window] and ask that man for directions.|把車窗搖下來，跟那位先生問路。|hood;trunk
+A thief broke the car [window] and took the bag on the seat.|小偷打破車窗，把座位上的包包拿走了。|tire;brake
+Don't put your arm out of the [window] while the car is moving.|車子行駛時，不要把手伸出窗外。|hood;mirror
 
 @fence|n.|圍籬；柵欄|2
 The dog jumped over the [fence] and ran into the neighbor's garden.|狗跳過圍籬，跑進鄰居的花園。|ceiling;lawn
@@ -207,21 +210,27 @@ My hands were wet, and the round [doorknob] kept slipping.|我的手濕濕的，
 Wipe the [doorknob] often, because everyone puts a hand on it.|門把大家都會摸，要常常擦。|doormat;peephole
 The [doorknob] on the bathroom door turns, but the door won't open.|浴室門的門把會轉，但門就是打不開。|doorbell;doormat
 
-@lock|n./v.|鎖；上鎖|1
+@lock|n./v.|鎖；上鎖|1|car
 Don't forget to [lock] the door when you go out.|出門時別忘了鎖門。|knock;decorate
 The key won't turn in the [lock], so I can't get in.|鑰匙在鎖裡轉不動，所以我進不去。|doorbell;peephole
 We changed the [lock] after we lost one of the keys.|我們弄丟一把鑰匙之後，就把鎖換了。|mailbox;doorbell
 He always [locks] his bicycle to the fence so nobody can take it.|他總是把腳踏車鎖在圍籬上，免得被人牽走。|knock;fold
 The new [lock] opens with a fingerprint instead of a key.|新的鎖用指紋開，不用鑰匙。|curtain;drawer
 I'm sure I [locked] the door, but now it is wide open.|我確定我有鎖門，但現在門卻大開。|knock;paint
+He [locked] the car and checked the door handle before walking away.|他鎖好車，拉了一下車門把手確認，才走開。|refuel;wash
+Put a strong [lock] on the front wheel, because scooters are often stolen here.|前輪要加一個堅固的鎖，因為這裡常有機車失竊。|brake disc;fender
+The doors [lock] by themselves when the car goes faster than 20 km/h.|車速超過 20 公里時，車門會自動上鎖。|overheat;rust
 
-@key#2|n.|鑰匙|1
+@key#2|n.|鑰匙|1|car
 I left my [key] inside, so I can't open the front door.|我把鑰匙忘在屋裡，所以開不了大門。|doorbell;lamp
 Leave a spare [key] with a neighbor in case you get locked out.|放一把備用鑰匙在鄰居那裡，以免你被鎖在門外。|lock;doorknob
 The landlord gave me two [keys], one for the gate and one for the door.|房東給我兩把鑰匙，一把開大門，一把開房門。|lease;lamp
 Put the [key] in the lock and turn it to the right.|把鑰匙插進鎖孔，往右轉。|nail;doorbell
 Which [key] opens the mailbox? They all look the same to me.|哪一把鑰匙可以開信箱？我看起來都一樣。|lock;stamp
 He heard a [key] turn in the lock and knew his wife was home.|他聽到鑰匙在鎖裡轉動的聲音，知道太太回來了。|doorbell;hammer
+I locked the car with the [key] still inside, so I can't open the door.|我把鑰匙留在車上就鎖了門，現在車門打不開。|horn;pedal
+Leave the [key] with the garage so they can move your car.|把鑰匙留給修車廠，他們才能移動你的車。|license plate;mirror
+The [key] turns, but the engine makes no sound at all.|鑰匙轉得動，但引擎一點聲音都沒有。|tire;mirror
 
 @peephole|n.|（門上的）貓眼；窺視孔|3
 Look through the [peephole] before you open the door to a stranger.|幫陌生人開門之前，先從貓眼看一下。|doorknob;keyboard
@@ -1098,13 +1107,16 @@ A [plunger] has a wooden stick and a rubber cup on the end.|通馬桶的吸把�
 Keep a [plunger] next to the toilet in case it gets blocked.|馬桶旁放一支吸把，以防堵塞。|hair dryer;spatula
 The [plunger] didn't work, so we had to call a plumber.|用吸把通也沒用，所以我們只好叫水電工。|doorbell;mirror
 
-@mirror#2|n.|鏡子|1
+@mirror#2|n.|鏡子|1|car
 She looked at herself in the [mirror] and fixed her hair.|她照著鏡子整理頭髮。|curtain;closet
 The bathroom [mirror] is covered with steam, so I can't see my face.|浴室鏡子都是霧氣，我看不到自己的臉。|toilet;towel
 A large [mirror] on the wall makes a small room look bigger.|牆上掛一面大鏡子，會讓小房間看起來更寬敞。|lock;shelf
 The cat saw another cat in the [mirror] and jumped back.|貓在鏡子裡看到另一隻貓，嚇得往後跳。|pillow;drawer
 I need a [mirror] to put in my contact lenses.|我戴隱形眼鏡時需要鏡子。|broom;towel
 He shaves in front of the [mirror] every morning.|他每天早上在鏡子前刮鬍子。|stove;fridge
+Check your [mirrors] every few seconds to see what's behind you.|每隔幾秒看一下後照鏡，注意後方狀況。|pedal;headlight
+His scooter has only one [mirror], so he can't see cars coming up on the right.|他的機車只有一個後照鏡，看不到右後方來車。|horn;helmet
+The [mirror] was turned the wrong way, and all I could see was my own face.|後照鏡的角度轉錯了，我只看得到自己的臉。|headlight;horn
 
 # ── 修繕與 DIY ──
 @plumber|n.|水管工；水電工（修水管）|2
@@ -1282,13 +1294,16 @@ The study felt [cramped] after we put a second desk in it.|書房放進第二張
 With all these boxes, the hallway is too [cramped] for two people to pass.|走道堆了這些箱子，窄到兩個人沒辦法錯身。|spacious;drafty
 We moved to a bigger place because our old one was too [cramped] for a baby.|舊家太擠，沒空間養小孩，所以我們搬到大一點的地方。|spacious;cozy
 
-@vacant|adj.|空著的；沒人住的|2
+@vacant|adj.|空著的；沒人住的|2|car
 The apartment upstairs has been [vacant] since the family moved out.|那家人搬走後，樓上的公寓就一直空著。|crowded;noisy
 Is the room still [vacant], or has someone already rented it?|那個房間還空著嗎？還是已經有人租了？|taken;crooked
 Nobody lives in the [vacant] house, and the garden is full of weeds.|那棟空屋沒人住，花園長滿雜草。|cozy;crowded
 The landlord lost money because the flat was [vacant] for six months.|那間公寓空了六個月，所以房東虧了錢。|full;furnished
 There are two [vacant] rooms on this floor that you can move into today.|這層樓有兩間空房，你今天就能搬進去。|occupied;crowded
 The shop below us has been [vacant] for a year, with a "For Rent" sign on the door.|我們樓下的店面空了一年，門上貼著「出租」。|busy;noisy
+A green light above the space means it is [vacant] and you can park there.|車位上方亮綠燈，表示是空位，可以停車。|occupied;reserved
+We drove around three floors before we found a [vacant] parking space.|我們繞了三層樓，才找到一個空車位。|occupied;congested
+The word "[vacant]" on the taxi's window tells you that nobody is inside.|計程車窗上顯示「空車」，表示裡面沒有乘客。|occupied;congested
 
 @shabby|adj.|破舊的；簡陋的|3
 The hotel looked [shabby], with old carpets and paint falling off the walls.|那家旅館看起來很破舊，地毯老舊，牆上的油漆也剝落了。|brand-new;spotless
@@ -1470,13 +1485,16 @@ This [suburb] is thirty minutes from the city by bus.|這個郊區搭公車到�
 He grew up in a [suburb] of Taipei, just outside the city.|他在台北郊區長大，就在市區外圍。|staircase;continent
 Life in the [suburbs] is hard without a car, because everything is far from the city.|住郊區沒有車很不方便，因為離市區什麼都遠。|city center;downtown
 
-@parking space|n.|停車位|1
+@parking space|n.|停車位|1|car
 The apartment comes with one [parking space], so we can leave our car there.|這間公寓附一個停車位，所以我們可以把車停在那裡。|mailbox;balcony
 Someone left his car in my [parking space], so I couldn't put mine there.|有人把車停在我的停車位，害我沒地方停。|mailbox;bathtub
 A [parking space] in this building costs an extra two million.|這棟大樓的一個停車位要另外加兩百萬。|fire extinguisher;doorbell
 I drove around for twenty minutes looking for a [parking space] for my car.|我開車繞了二十分鐘，想找個停車位停車。|studio apartment;mailbox
 The [parking space] is too narrow for a big car.|這個停車位太窄，大車停不進去。|mailbox;cupboard
 We don't own a car, so we rent out our [parking space] to a neighbor.|我們沒有車，所以把停車位租給鄰居。|trash can;doorbell
+Don't take that [parking space]; the blue sign shows it's for disabled drivers.|不要停那個車位，藍色標誌表示那是身障專用。|speed bump;parking meter
+He got out and stood in the [parking space] to keep it for his wife's car.|他下車站在停車格裡，幫太太的車佔位子。|traffic light;fast lane
+The app shows how many [parking spaces] are free in each garage.|這個 App 會顯示每個停車場還有多少空車位。|road sign;speed bump
 
 @management fee|n.|管理費（大樓）|3
 We pay a [management fee] of NT$2,500 a month for the guards and cleaners.|我們每個月付 2,500 元管理費，用來請警衛和清潔人員。|down payment;tax refund

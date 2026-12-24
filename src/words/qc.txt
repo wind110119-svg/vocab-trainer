@@ -13,7 +13,7 @@ The jacket is cheap, but the [quality] is bad, and two buttons have already fall
 I'd rather own one coat of good [quality] than five that fall apart.|我寧願有一件品質好的大衣，也不要五件會解體的。|deviation;rework
 You can feel the [quality] of the leather when you touch the bag.|摸一下包包，就能感覺到皮革的品質。|quantity;audit
 
-@inspection|n.|檢驗；檢查|1|semi
+@inspection|n.|檢驗；檢查|1|semi,car
 All parts must pass [inspection] before they go to assembly.|所有零件都必須通過檢驗，才能送去組裝。|inspect;inspector
 The [inspection] found three parts with deep scratches.|檢驗發現有三個零件刮傷很深。|inspect;calibrate
 We do a quick visual [inspection] of the welds every morning.|我們每天早上都會快速目視檢查焊道。|inspect;inspector
@@ -25,6 +25,9 @@ Our [inspection] records are kept for ten years.|我們的檢驗紀錄保存十�
 Wafer [inspection] after lithography finds problems while they can still be reworked.|微影後的晶圓檢查，能在還可以重工時發現問題。|deposition;doping
 The optical [inspection] tool found 30 new particles on the wafer.|光學檢測機台在晶圓上發現 30 顆新的微粒。|oxidation;outsourcing
 We cannot send every wafer to [inspection], so we choose two from each lot.|我們無法每片晶圓都送檢，所以每批選兩片。|insurance;epitaxy
+Cars older than five years must pass a safety [inspection] every year.|車齡超過五年的車，每年都必須通過安全檢驗。|parking;detour
+My scooter failed the [inspection] because its exhaust was too dirty.|我的機車沒通過檢驗，因為排氣太髒。|toll;car wash
+Take the car for its [inspection] this week, because the deadline is Friday.|這星期要把車開去驗車，因為期限是星期五。|speed limit;traffic jam
 
 @inspect|v.|檢驗；檢查|1
 Please [inspect] the parts as soon as they arrive.|零件一到，請馬上檢驗。|inspection;inspector
@@ -358,7 +361,7 @@ The [lot number] on the package tells us which wafer the chip came from.|封裝�
 The laser printed the wrong [lot number] on 3,000 packages.|雷射在 3,000 顆封裝體上刻了錯的批號。|root cause;first article inspection
 Give me the [lot number], and I can find the test data for those chips.|給我批號，我就能查到那些晶片的測試資料。|dial indicator;acceptance criteria
 
-@pass|v.|通過（檢驗、測試）|1|pack
+@pass#1|v.|通過（檢驗、測試）|1|pack
 All 20 samples [passed] the pressure test without any leaks.|20 個樣品全部通過耐壓測試，沒有任何洩漏。|reject;scrap
 The machine [passed] the final inspection, so we can ship it tomorrow.|機器通過了最終檢驗，所以明天可以出貨。|fail;scrap
 If the part does not [pass], put it in the red box.|零件如果沒通過，就放進紅色箱子。|fail;inspect
@@ -619,13 +622,16 @@ A long curved [scratch] on the wafer usually comes from the polishing pad.|晶�
 The robot hand was bent and left a [scratch] on the back of every wafer.|機械手彎掉了，在每片晶圓的背面都留下刮痕。|dopant;wavelength
 Do not slide the wafer on the table, or you will [scratch] its surface.|不要讓晶圓在桌上滑動，否則會刮傷表面。|deposit;purify
 
-@dent|n./v.|凹痕；壓傷|2|ship
+@dent|n./v.|凹痕；壓傷|2|ship,car
 The box was dropped, and now the cover has a [dent].|箱子摔過，現在蓋板上有一個凹痕。|burr;porosity
 Handle the thin tubes carefully so that you don't [dent] them.|薄管要小心拿，才不會壓凹。|rust;sort
 A forklift hit the tank and left a big [dent].|堆高機撞到油箱，留下一個大凹痕。|burr;porosity
 The [dent] is only 0.2 mm deep, but it is on a sealing face.|凹痕只有 0.2 mm 深，但它在密封面上。|burr;discoloration
 The side panel was [dented] during shipping to the customer.|側板在運送給客戶的途中被撞凹了。|calibrate;sort
 Small [dents] can be repaired, but large ones must be replaced.|小凹痕可以修，大的就必須更換。|porosity;discoloration
+The shopping cart rolled into my car and left a [dent] in the door.|購物推車滑過來撞到我的車，車門上留下一個凹痕。|puncture;leak
+The hail left hundreds of small [dents] in the roof of the car.|冰雹在車頂上打出好幾百個小凹痕。|leak;rust
+He pushed the [dent] out from inside, and the metal is flat again.|他從裡面把凹痕推出來，鈑金又恢復平整了。|rust;scratch
 
 @porosity|n.|氣孔|3|mat
 The X-ray inspection showed [porosity] inside the root of the weld.|X 光檢測顯示焊道根部內有氣孔。|burr;dent
@@ -638,7 +644,7 @@ The [porosity] of the sintered part is 5 percent, so it is not fully dense.|這�
 Hot pressing the powder closes the pores and lowers the [porosity].|粉末熱壓能使孔洞閉合，降低孔隙率。|purity;strength
 More [porosity] means fewer solid paths, so the material is weaker.|孔隙越多，實心的承力路徑就越少，所以材料越弱。|purity;toughness
 
-@rust|n./v.|鏽；生鏽|1|ship,chem,mat,home
+@rust|n./v.|鏽；生鏽|1|ship,chem,mat,home,car
 Store the shafts in a dry place so that they do not [rust].|軸要放在乾燥的地方，才不會生鏽。|dent;scratch
 There is [rust] on the surface of the steel plates.|鋼板表面有鏽。|burr;dent
 Apply anti-[rust] oil before you pack the parts.|包裝零件前，先塗防鏽油。|dent;burr
@@ -651,6 +657,9 @@ Pure copper turns green or brown but never forms red [rust].|純銅會變綠或�
 The balcony railing is covered with [rust] after years of rain.|陽台欄杆淋了好幾年的雨，都生鏽了。|dust;wallpaper
 If you leave the scissors in the wet sink, they will [rust].|把剪刀放在濕濕的水槽裡會生鏽。|melt;shrink
 The metal lock has turned brown with [rust], and the key won't turn.|金屬鎖生鏽變成褐色，鑰匙轉不動。|bleach;detergent
+Salt on winter roads makes the bottom of the car [rust].|冬天路上撒的鹽，會讓車底生鏽。|inflate;overheat
+There's [rust] around the wheels of this used car, so look under it too.|這輛中古車的輪子周圍有鏽，所以車底也要看一下。|tread;gasoline
+The door had so much [rust] that you could push a finger through the metal.|車門鏽得太嚴重，手指都能戳穿鐵皮。|wax;paint
 
 @discoloration|n.|變色|3|plastic
 [Discoloration] near the weld shows that the area was overheated.|焊道附近的變色，表示那裡過熱了。|porosity;burr
