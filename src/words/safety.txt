@@ -9,13 +9,16 @@ This chemical is a [hazard] to both people and the environment.|這種化學品�
 A [hazard] is anything that could cause harm, such as a sharp edge or a hot pipe.|危害是任何可能造成傷害的東西，例如銳利的邊角或高溫管路。|precaution;bandage
 Moving the boxes out of the aisle removed the tripping [hazard].|把箱子從走道移開，就排除了絆倒的危險。|precaution;exposure
 
-@hazardous|adj.|有害的；危險的|2|chem
+@hazardous|adj.|有害的；危險的|2|chem,env
 Used oil from the machines is classified as [hazardous] waste.|機器的廢油被歸類為有害廢棄物。|slippery;dizzy
 Workers handling [hazardous] chemicals must wear gloves and goggles.|處理有害化學品的作業員必須戴手套和護目鏡。|slippery;dizzy
 The area behind the robot is [hazardous] when the machine is running.|機器運轉時，機器人後方的區域很危險。|toxic;flammable
 [Hazardous] materials must be stored in a locked cabinet.|危險物品必須存放在上鎖的櫃子裡。|slippery;dizzy
 Grinding dust can be [hazardous] if you breathe it in for years.|長年吸入研磨粉塵可能對健康有害。|slippery;flammable
 The label tells you why the substance is [hazardous] and how to handle it.|標籤會告訴你這種物質為什麼危險、該怎麼處理。|slippery;dizzy
+Used solvent that catches fire easily is classified as [hazardous] waste under Taiwan's rules.|依台灣的規定，易燃的廢溶劑屬於有害廢棄物。|renewable;edible
+Keep [hazardous] waste away from the river and off the bare ground.|有害廢棄物要遠離河川，也不能直接放在裸露的地面上。|renewable;eco-friendly
+Can we replace this [hazardous] cleaner with a water-based one?|我們可以把這種有害的清潔劑換成水性的嗎？|biodegradable;eco-friendly
 
 @danger|n.|危險|1
 The sign on the door says "[Danger]! High voltage. Keep out."|門上的標誌寫著「危險！高壓電，禁止進入。」|exposure;precaution
@@ -88,13 +91,16 @@ Never [expose] your skin to the cleaning acid.|絕對不要讓皮膚接觸清洗
 The cable was damaged and the copper wire was [exposed].|電線受損，銅線露出來了。|inhale;evacuate
 Night-shift workers are [exposed] to more fatigue risk.|夜班作業員面臨較高的疲勞風險。|protect;inhale
 
-@toxic|adj.|有毒的|2|adj,chem
+@toxic|adj.|有毒的|2|adj,chem,env
 Burning plastic gives off [toxic] gases, so never burn scrap parts.|燃燒塑膠會釋放有毒氣體，所以絕對不要焚燒廢料。|protective;slippery
 Keep [toxic] chemicals away from food and drinks.|把有毒化學品遠離食物和飲料。|protective;slippery
 The fumes are [toxic], so the room needs good ventilation.|這些煙霧有毒，所以房間需要良好通風。|protective;slippery
 Lead is [toxic] even in small amounts, so we avoid lead-based solder.|鉛即使少量也有毒，所以我們避免使用含鉛焊錫。|protective;slippery
 The [toxic] waste is collected by a licensed company.|有毒廢棄物由合格廠商收運。|slippery;protective
 Some cleaning products become [toxic] when mixed with bleach.|有些清潔用品跟漂白水混合後會產生毒性。|protective;slippery
+The sludge is [toxic], so it cannot be used as fertilizer.|這批污泥有毒，所以不能當肥料。|renewable;recyclable
+[Toxic] waste from the plating line must be stored in closed drums.|電鍍線的有毒廢棄物必須存放在密閉的桶子裡。|renewable;edible
+Burning plastic outdoors releases [toxic] smoke.|露天燃燒塑膠會釋放有毒的煙。|recyclable;reusable
 
 @flammable|adj.|易燃的|2|chem
 Keep [flammable] liquids away from the welding area.|讓易燃液體遠離焊接區。|unconscious;dizzy
@@ -136,13 +142,16 @@ The forklift's diesel [fumes] are not safe in a closed warehouse.|堆高機的�
 He felt dizzy after breathing in the solvent [fumes].|他吸入溶劑揮發的氣體後覺得頭暈。|bruise;earplugs
 Do not use this cleaner in a small room; the [fumes] are strong.|不要在小房間用這種清潔劑，氣味很濃。|bruise;earplugs
 
-@dust|n.|粉塵；灰塵|1
+@dust|n.|粉塵；灰塵|1|env
 Wear a mask because the grinding [dust] is very fine.|要戴口罩，因為研磨粉塵非常細。|posture;exposure
 [Dust] on the motor can cause it to overheat.|馬達上的灰塵會讓它過熱。|exposure;caution
 The dust collector removes [dust] from the cutting area.|集塵機把切割區的粉塵吸走。|ventilation;hygiene
 Wipe the [dust] off the sensor before you test it.|測試前先擦掉感測器上的灰塵。|posture;ventilation
 Wood [dust] can cause skin and eye problems.|木屑粉塵可能引起皮膚和眼睛問題。|ventilation;barricade
 Do not use compressed air to blow [dust] off your clothes.|不要用壓縮空氣吹衣服上的灰塵。|ventilation;near miss
+The city asked us to cover the sand pile to keep the [dust] down.|市政府要求我們把沙堆蓋起來，以免揚塵。|sewage;leachate
+Trucks are washed at the gate so they do not bring [dust] onto the road.|卡車在大門口清洗，以免把灰塵帶到馬路上。|refrigerant;groundwater
+A bag filter catches the [dust] before the air goes up the chimney.|空氣從煙囪排出前，袋式過濾器會先攔下粉塵。|wastewater;groundwater
 
 @pinch point|n.|夾點（容易夾傷的地方）|3|auto
 Keep your fingers away from the [pinch point] between the roller and the belt.|手指遠離滾輪和皮帶之間的夾點。|near miss;risk assessment
@@ -524,13 +533,16 @@ A [protective] film is left on the stainless steel sheet until assembly.|不鏽�
 Welders need [protective] masks with dark glass for their eyes.|焊工需要裝有深色鏡片的防護面罩來保護眼睛。|toxic;dizzy
 The parts are packed in [protective] foam to avoid scratches.|零件用保護泡棉包裝，避免刮傷。|toxic;fatal
 
-@protect|v.|保護；防護|1
+@protect|v.|保護；防護|1|env
 Safety glasses [protect] your eyes from flying chips.|安全眼鏡保護你的眼睛不被飛濺的切屑打到。|expose;inhale
 Earplugs help to [protect] your hearing in the press shop.|在沖壓廠，耳塞有助於保護你的聽力。|expose;ignite
 The fence [protects] people from the moving robot arm.|圍籬保護人員不被移動中的機械手臂碰到。|expose;inhale
 How can we [protect] the workers from the heat in summer?|夏天我們該怎麼保護作業員免受高溫影響？|expose;inhale
 The guard is there to [protect] you, so never remove it.|護罩是用來保護你的，所以絕對不要拆掉。|expose;crush
 A fuse [protects] the circuit from too much current.|保險絲保護電路不受過大電流損害。|expose;inhale
+The law was made to [protect] rivers and lakes from pollution.|制定這項法律是為了保護河川和湖泊免受污染。|contaminate;violate
+We chose a site far from the wetland to [protect] the birds.|我們選了遠離濕地的地點，以保護鳥類。|emit;violate
+Planting trees along the shore helps [protect] the village from floods.|沿岸種樹有助於保護村莊免受水災。|contaminate;generate
 
 @hard hat|n.|安全帽|1
 Wear a [hard hat] on the building site at all times.|在工地任何時候都要戴安全帽。|apron;earplugs
@@ -753,7 +765,7 @@ It is strictly [prohibited] to remove the machine guards.|嚴禁拆除機器護�
 The sign with a red circle and a line shows a [prohibited] action.|紅色圓圈加斜線的標誌表示禁止的行為。|protective;dizzy
 Open flames are [prohibited] within 15 meters of the paint store.|油漆倉庫 15 公尺內禁止明火。|protective;dizzy
 
-@permit|n.|許可證；作業許可|2|ship
+@permit|n.|許可證；作業許可|2|ship,env
 You need a hot work [permit] before you weld in the warehouse.|在倉庫焊接前需要取得動火作業許可。|padlock;bandage
 The [permit] must be signed by the safety officer.|作業許可必須由安全人員簽核。|padlock;bandage
 A confined space entry [permit] is valid for one shift only.|侷限空間進入許可只在一個班次內有效。|padlock;sling
@@ -762,6 +774,9 @@ The contractor started work without a [permit] and was stopped.|承攬商沒拿�
 Close the [permit] when the job is done and the area is safe.|工作完成、現場安全後，就結案這張作業許可。|bandage;walkway
 You need an export [permit] to send this material to some countries.|這種材料要寄到某些國家，需要出口許可證。|typhoon;vessel
 The truck needs a special [permit] because the load is too wide.|因為載的貨太寬，卡車需要特別許可證。|moisture;tariff
+The factory needs an air pollution [permit] before it can start the new furnace.|工廠必須先取得空污許可證，才能啟用新爐子。|refrigerant;sediment
+Our wastewater discharge [permit] must be renewed every five years.|我們的廢水排放許可證每五年必須展延一次。|membrane;sludge
+The [permit] limits how many tonnes of solvent we may use each year.|許可證限制我們每年可以使用多少公噸的溶劑。|odor;scrubber
 
 @hot work|n.|動火作業（焊接、切割、研磨等）|3
 Welding, cutting, and grinding are all [hot work].|焊接、切割和研磨都屬於動火作業。|first aid;near miss
@@ -870,7 +885,7 @@ The risk assessment looks at [manual handling] in the packing area.|風險評估
 Avoid [manual handling] when a hoist or trolley can do the job.|如果吊車或推車能做，就避免人工搬運。|hot work;stored energy
 Twisting your body during [manual handling] increases the risk of injury.|人工搬運時扭轉身體會增加受傷風險。|hot work;stored energy
 
-@stack|v./n.|堆疊；一疊|2|ship
+@stack#1|v./n.|堆疊；一疊|2|ship
 Do not [stack] the boxes higher than 1.5 meters.|箱子不要堆高超過 1.5 公尺。|collapse;inhale
 Put the heavy parts at the bottom of the [stack].|重的零件放在堆疊的最下面。|barricade;first aid
 The pallets were [stacked] badly and fell over.|棧板堆得不好，倒了下來。|collapse;inhale
@@ -1027,13 +1042,16 @@ The oil caught fire and the [flames] reached the ceiling.|油著火了，火焰�
 Always use a [flame]-resistant jacket when welding or cutting steel.|焊接或切割鋼材時一定要穿防焰外套。|bruise;posture
 He saw a small [flame] inside the control cabinet and cut the power.|他看到電箱內有小火苗，就切斷了電源。|bruise;earmuffs
 
-@smoke|n.|煙|1
+@smoke|n.|煙|1|env
 Thick black [smoke] came out of the motor.|馬達冒出濃濃的黑煙。|bandage;ladder
 If there is [smoke], stay low and cover your mouth.|如果有煙，就壓低身體並遮住口鼻。|bandage;posture
 The welding [smoke] is pulled out by the exhaust fan.|焊接的煙被排風扇抽走。|bandage;hygiene
 Most people who die in fires are killed by the [smoke], not the flames.|大多數死於火災的人是被濃煙害死的，而不是火焰。|bandage;first aid
 I smell [smoke] near the oven; is something burning?|我在烤箱附近聞到煙味，是不是有東西燒起來了？|bandage;posture
 The [smoke] set off the alarm in the warehouse.|煙觸發了倉庫的警報。|sling;posture
+Black [smoke] from the chimney means the fuel is not burning well.|煙囪冒黑煙，表示燃料燃燒不完全。|sewage;sludge
+The neighbors sent us a photo of the [smoke] coming out of our stack.|鄰居寄給我們一張照片，是我們煙囪冒出來的煙。|groundwater;sewage
+Burning trash outdoors is illegal because the [smoke] is harmful.|露天燃燒垃圾是違法的，因為產生的煙有害。|leachate;rainwater
 
 @put out|phr. v.|撲滅；熄滅|1|phv
 It took the firefighters two hours to [put out] the warehouse fire.|消防員花了兩個小時才撲滅倉庫的火。|tip over;watch out
@@ -1046,7 +1064,7 @@ Use a fire blanket to [put out] a fire in a small container.|用防火毯撲滅�
 The campers [put out] the fire with water before they left.|露營的人離開前用水把火澆熄。|look for;wake up
 He [put out] his cigarette when the children came in.|孩子們進來時，他把菸熄掉了。|turn into;fill in
 
-@spill|n./v.|溢出；溢漏；灑出|2|chem,food
+@spill|n./v.|溢出；溢漏；灑出|2|chem,food,env
 Clean up the oil [spill] right away so nobody slips.|立刻清理溢出的油，免得有人滑倒。|flame;smoke
 Use the spill kit to stop a chemical [spill] from spreading.|用溢漏處理包阻止化學品溢漏擴散。|flame;smoke
 Be careful not to [spill] the acid when you pour it.|倒酸液時小心不要灑出來。|ignite;inhale
@@ -1056,6 +1074,9 @@ Put a tray under the drum to catch any [spills].|在桶子下面放托盤，接�
 The waiter [spilled] soup on my trousers and brought me a wet towel.|服務生把湯灑在我褲子上，拿了條濕毛巾給我。|ignite;chew
 Fill the cup only halfway, so you don't [spill] your coffee while you walk.|杯子只裝半滿，走路時咖啡才不會灑出來。|inhale;swallow
 My son [spilled] his milk all over the table and started to cry.|我兒子把牛奶灑得滿桌都是，哭了起來。|digest;ignite
+A solvent [spill] near the drain could pollute the river within minutes.|排水孔附近的溶劑外洩，可能幾分鐘內就污染河川。|permit;footprint
+Report every chemical [spill] to the environmental officer, even a small one.|任何化學品洩漏都要通報環保人員，再小也一樣。|meter;permit
+Keep absorbent pads near the drums in case the oil [spills].|在油桶附近準備吸油棉，以防油品溢漏。|evaporate;recycle
 
 @ventilation|n.|通風|2|chem
 Good [ventilation] is needed when you use solvents.|使用溶劑時需要良好的通風。|exposure;bruise
@@ -1105,7 +1126,7 @@ Handle the gas cylinders with great [caution] and never drop them.|搬運鋼瓶�
 [Caution] is needed because the floor near the press is oily.|壓床附近地板有油，所以需要小心。|exposure;smoke
 The manual uses the word "[caution]" for risks that can cause minor injury.|手冊用「注意」這個字表示可能造成輕微傷害的風險。|posture;exposure
 
-@dispose of|phr. v.|處理掉；丟棄|2|chem,phv
+@dispose of|phr. v.|處理掉；丟棄|2|chem,phv,env
 [Dispose of] used oil through a licensed waste company.|廢油要透過合格的廢棄物處理公司處理。|watch out;put on
 Do not [dispose of] batteries in the normal trash.|不要把電池丟進一般垃圾。|watch out;tip over
 How should we [dispose of] the empty paint cans?|空油漆罐我們該怎麼處理？|watch out;tip over
@@ -1115,6 +1136,9 @@ We pay a company to [dispose of] our chemical waste safely.|我們付錢請一�
 Please [dispose of] your cup in the bin near the door.|請把杯子丟進門邊的垃圾桶。|look up to;put on
 It's hard to [dispose of] an old mattress in this city.|在這個城市，要丟掉舊床墊很麻煩。|eat out;wake up
 Take old medicine to a drugstore, and they will [dispose of] it safely.|把過期的藥拿到藥局，他們會安全地處理掉。|run into;come down with
+Only a licensed company may [dispose of] our hazardous waste.|只有領有許可的公司才能處理我們的有害廢棄物。|cut down on;run out of
+The questionnaire asks how we [dispose of] used batteries and solvents.|問卷詢問我們如何處理廢電池和廢溶劑。|run out of;look forward to
+It costs more to [dispose of] sludge than to dry and sell it.|處理污泥的費用，比乾燥後賣掉還高。|look forward to;keep up with
 
 @keep away from|phr.|遠離；不要靠近|1
 [Keep away from] the press while it is running.|壓床運轉時不要靠近。|put on;tip over
@@ -1183,7 +1207,7 @@ Keep a record of each worker's [safety training].|保存每位作業員的安全
 [Safety training] for forklift drivers includes a practical test.|堆高機駕駛的安全訓練包含實作測驗。|hot work;stored energy
 The accident showed that our [safety training] was not good enough.|那次事故顯示我們的安全訓練做得不夠好。|hot work;stored energy
 
-@violation|n.|違規；違反|2|hr
+@violation|n.|違規；違反|2|hr,env
 Not wearing a hard hat on site is a [violation] of the safety rules.|在工地不戴安全帽是違反安全規定的行為。|precaution;hygiene
 The inspector found three [violations] during the visit.|檢查員在訪查時發現三項違規。|precaution;ventilation
 Each [violation] is recorded in the worker's file.|每次違規都會記錄在員工資料中。|precaution;posture
@@ -1193,8 +1217,11 @@ A second [violation] will lead to a written warning.|第二次違規將收到書
 Coming to work drunk is a [violation] of company rules.|喝醉酒來上班是違反公司規定的行為。|precaution;benefit
 The company was fined for a [violation] of the law on working hours.|這家公司因為違反工時法規而被罰款。|benefit;reward
 HR found no [violation] of the rules and closed the case.|人資沒有發現任何違規情形，就結案了。|bonus;permit
+Pouring solvent into the sewer is a [violation] of the water pollution law.|把溶劑倒進下水道，違反了水污染法規。|meter;resource
+The inspector found two [violations] in the way we store waste.|稽查員在我們的廢棄物存放方式中發現兩項違規。|habitat;tonne
+The report must list any environmental [violations] and the fines we paid.|報告必須列出所有環保違規事項和我們繳納的罰款。|species;membrane
 
-@enforce|v.|執行；落實（規定）|3|rd
+@enforce|v.|執行；落實（規定）|3|rd,env
 Supervisors must [enforce] the hard hat rule every day.|主管必須每天落實戴安全帽的規定。|ignite;inhale
 Rules that are not [enforced] are soon ignored.|沒有落實執行的規定很快就會被忽視。|ignite;inhale
 The new manager [enforces] the no-phone rule strictly.|新主管嚴格執行禁用手機的規定。|ignite;inhale
@@ -1204,14 +1231,20 @@ We started to [enforce] lockout/tagout after the accident last year.|去年的�
 A patent has little value if you never [enforce] it against people who copy you.|如果從不對抄襲者行使權利，專利就沒什麼價值。|abandon;hide
 The company went to court to [enforce] its patent and stop the copies.|公司上法院行使專利權，以阻止仿製品。|abandon;revoke
 Small firms often lack the money to [enforce] their patents in other countries.|小公司往往沒有錢在其他國家行使專利權。|infringe;forget
+The city will [enforce] the ban on burning trash from next month.|市政府下個月起將嚴格執行禁止燃燒垃圾的規定。|pollute;recycle
+Pollution laws are useless if nobody [enforces] them.|如果沒有人執行，污染防治法就毫無用處。|emit;contaminate
+Inspectors [enforce] the water rules by testing rivers and fining polluters.|稽查人員檢測河川並對污染者開罰，以落實水污染規定。|emit;violate
 
-@mandatory|adj.|強制的；必須的|2|adj
+@mandatory|adj.|強制的；必須的|2|adj,env
 Safety glasses are [mandatory] in all machining areas.|所有加工區都必須戴安全眼鏡。|corrosive;unconscious
 The fire drill is [mandatory] for everyone, including managers.|消防演練所有人都必須參加，包括主管。|corrosive;unconscious
 A health check is [mandatory] for workers in noisy areas.|在吵雜區域工作的勞工必須做健康檢查。|corrosive;unconscious
 The blue round sign shows a [mandatory] action, such as wearing earplugs.|藍色圓形標誌表示必須執行的動作，例如戴耳塞。|corrosive;unconscious
 Training is [mandatory] before you drive the forklift.|開堆高機前必須先受訓。|corrosive;unconscious
 It is [mandatory] to report any lost-time injury to the safety officer.|任何失能傷害都必須通報安全人員。|corrosive;unconscious
+Carbon reporting is now [mandatory] for all listed companies.|碳排放申報現在對所有上市公司都是強制的。|renewable;biodegradable
+Sorting the trash is [mandatory] here; you will be fined if you don't.|這裡強制垃圾分類，不分類會被罰款。|voluntary;recyclable
+The customer made environmental training [mandatory] for all its suppliers.|客戶要求所有供應商都必須接受環境訓練。|toxic;biodegradable
 
 @preventive|adj.|預防性的|2
 [Preventive] maintenance helps stop accidents before they happen.|預防保養有助於在事故發生前加以防止。|corrosive;unconscious
@@ -1276,13 +1309,16 @@ The [contractor] will finish building our booth the night before the show.|承�
 We sent the booth drawings to the [contractor] and asked for a price.|我們把攤位圖面寄給承包商，請他們報價。|spotlight;raffle
 The [contractor] forgot the lights, so our booth was dark on the first morning.|承包商忘了裝燈，所以第一天早上我們的攤位很暗。|banquet;slogan
 
-@decibel|n.|分貝（dB）|2
+@decibel|n.|分貝（dB）|2|env
 Any noise level above 85 [decibels] requires hearing protection at work.|工作時噪音超過 85 分貝就需要聽力防護。|watt;amp
 The press makes about 95 [decibels] of noise.|這台壓床發出大約 95 分貝的噪音。|watt;amp
 We measured the noise in [decibels] at each workstation.|我們在每個工作站量測噪音的分貝值。|watt;amp
 Every increase of three [decibels] doubles the sound energy.|每增加三分貝，聲音能量就加倍。|watt;amp
 The new fan is ten [decibels] quieter than the old one.|新風扇比舊的安靜十分貝。|watt;amp
 A normal conversation between two people is about 60 [decibels].|兩個人正常交談大約是 60 分貝。|watt;amp
+The law limits factory noise at night to 55 [decibels] near homes.|法律規定，住宅附近的工廠夜間噪音不得超過 55 分貝。|tonne;liter
+After we added a cover to the pump, the noise fell by 10 [decibels].|替泵浦加裝罩子後，噪音降低了 10 分貝。|kilowatt-hour;degree
+The meter at the fence showed 72 [decibels], so the neighbors were right to complain.|圍牆邊的噪音計顯示 72 分貝，所以鄰居的抱怨有道理。|tonne;kilowatt-hour
 
 @alert|adj./v.|警覺的；提醒；示警|2
 Drivers must stay [alert] when they work on the night shift.|開夜班時，駕駛必須保持警覺。|mandatory;corrosive

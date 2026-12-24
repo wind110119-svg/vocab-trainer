@@ -966,7 +966,7 @@ The wafer slides on the robot's hand if the [acceleration] is too high.|如果�
 Doubling the [acceleration] of the stage saved 40 milliseconds per move.|載台的加速度加倍後，每次移動節省了 40 毫秒。|weight;footprint
 Lower the [acceleration] when the robot carries a full FOUP.|機器人搬運裝滿的 FOUP 時，要把加速度調低。|humidity;exposure
 
-@efficiency|n.|效率|2|mfg,hyd
+@efficiency|n.|效率|2|mfg,hyd,env
 The [efficiency] of this pump drops when the oil is too hot.|油溫太高時，這台泵浦的效率會下降。|inertia;backlash
 A worm gear has lower [efficiency] than a spur gear.|蝸桿蝸輪的效率比正齒輪低。|preload;resonance
 The new motor improved the energy [efficiency] by 10%.|新馬達讓能源效率提升了 10%。|pitch;backlash
@@ -976,6 +976,9 @@ High [efficiency] means less heat and lower power costs.|效率高代表發熱�
 Internal leakage lowers the [efficiency] of an old hydraulic pump.|內洩會降低老舊液壓泵浦的效率。|vibration;clearance
 Only 70% of the motor's power reaches the cylinder, so the [efficiency] is low.|馬達的動力只有 70% 傳到油壓缸，所以效率偏低。|hardness;diameter
 A piston pump has an [efficiency] of over 90%, while a gear pump has about 80%.|柱塞泵的效率超過 90%，齒輪泵大約是 80%。|displacement;clearance
+The boiler's [efficiency] rose to 92 percent after we cleaned the tubes.|清洗管子之後，鍋爐的效率提高到 92%。|pollution;emission
+Improving energy [efficiency] is the cheapest way to cut emissions.|提高能源效率是減少排放最便宜的方法。|pollution;combustion
+Motors with IE4 [efficiency] waste less electricity than IE2 motors.|IE4 效率等級的馬達比 IE2 馬達浪費更少電力。|combustion;leakage
 
 @ratio|n.|比；比率|2
 The gear [ratio] between the motor and the output is 3 to 1.|馬達到輸出端的齒輪比是 3 比 1。|torque;pitch
@@ -1388,7 +1391,7 @@ The gear sits against a [shoulder] on one side and a retaining ring on the other
 Turn a [shoulder] on the shaft to locate the pulley.|在軸上車一個軸肩來定位皮帶輪。|keyway;spline
 The shaft broke at the [shoulder] where the diameter changes.|軸在直徑變化的軸肩處斷了。|keyway;spline
 
-@material|n.|材料；材質|1|shop,mat
+@material#1|n.|材料；材質|1|shop,mat
 What [material] is this bracket made of, steel or aluminum?|這個支架是什麼材質，鋼還是鋁？|efficiency;inertia
 Aluminum is a good [material] for light parts.|鋁是製作輕量零件的好材料。|friction;inertia
 The [material] cost is 40% of the total cost.|材料成本佔總成本的 40%。|fatigue;resonance

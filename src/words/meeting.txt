@@ -1211,15 +1211,18 @@ At the start of each year, I set three [goals] with my manager.|每年年初，�
 Her career [goal] is to become a factory manager before she turns forty.|她的職涯目標是在四十歲前當上廠長。|weakness;salary
 If you don't reach your [goals], your bonus will be smaller.|如果沒有達成目標，你的獎金就會變少。|coworker;salary
 
-@target#1|n.|目標；指標|1
+@target#1|n.|目標；指標|1|env
 The [target] is to reduce scrap to 1%.|目標是把報廢率降到 1%。|attendee;handout
 We are on [target] to finish the project in May.|我們可望如期在五月完成專案。|majority;attendance
 Our sales [target] for this year is 50 machines.|我們今年的銷售目標是 50 台。|agenda;bottleneck
 We missed our cost [target] because steel prices went up.|因為鋼價上漲，我們沒達到成本目標。|bottleneck;attendee
 The [target] price for the new model is under one million.|新機型的目標售價是一百萬以下。|opinion;presenter
 Each line has a daily output [target] that is shown on the board.|每條產線都有每日產量目標，顯示在看板上。|presenter;objection
+Our 2030 [target] is to cut carbon emissions by 42 percent.|我們 2030 年的目標是減少 42% 的碳排放。|landfill;permit
+We missed our recycling [target] because the new bins arrived late.|因為新的回收桶太晚送到，我們沒達成回收目標。|landfill;chimney
+Each plant has a yearly [target] for saving water.|每座工廠都有年度節水目標。|sediment;chimney
 
-@scope|n.|範圍|3|rd
+@scope|n.|範圍|3|rd,env
 Installation is not within the [scope] of this contract.|安裝不在這份合約的範圍內。|attendance;opinion
 The customer keeps adding work, so the [scope] keeps growing.|客戶一直加工作，範圍就一直擴大。|projector;presenter
 Let's define the [scope] of the project clearly.|我們把專案的範圍定義清楚。|presenter;whiteboard
@@ -1229,6 +1232,9 @@ The [scope] of the audit includes all suppliers in Taiwan.|這次稽核的範圍
 Before the kickoff, agree on the [scope] of the project: what we will do and what we won't.|啟動之前，先議定專案的範圍：哪些要做、哪些不做。|weight;inventor
 A cooling system is outside the [scope] of this study, so we did not test it.|冷卻系統不在這項研究的範圍內，所以我們沒有測試。|abstract;speed
 The word "metal" makes the [scope] of the claim wider than the word "steel".|「金屬」這個詞讓請求項的範圍比「鋼」更廣。|price;royalty
+The rented warehouse is outside the [scope] of this year's carbon inventory.|租用的倉庫不在今年碳盤查的範圍內。|pledge;effluent
+The auditor asked us to define the [scope] of our environmental management system.|稽核員要求我們界定環境管理系統的適用範圍。|habitat;refrigerant
+The verification [scope] covers both plants and all purchased electricity.|查證範圍涵蓋兩座工廠和所有外購電力。|drought;pollutant
 
 @feasibility|n.|可行性|3|rd
 We need a [feasibility] study before we build the new line.|蓋新產線之前，我們需要做可行性研究。|consensus;projector
@@ -1342,13 +1348,16 @@ He asked for a transfer to a different [department] because he didn't like sales
 The HR [department] is hiring two people to handle training.|人資部正在招募兩個人來負責教育訓練。|payslip;holiday
 Our [department] is small: one manager, five engineers, and a secretary.|我們部門很小，只有一位經理、五位工程師和一位秘書。|résumé;salary
 
-@stakeholder|n.|利害關係人；相關人員|3
+@stakeholder|n.|利害關係人；相關人員|3|env
 All [stakeholders] should agree before we change the design.|改設計之前，所有相關人員都應該同意。|handout;milestone
 Customers, suppliers, and employees are all [stakeholders] in our company.|客戶、供應商和員工都是我們公司的利害關係人。|milestone;KPI
 Please invite the key [stakeholders] to the kick-off meeting.|請邀請主要的相關人員參加啟動會議。|agenda;KPI
 We need to keep the [stakeholders] informed about the delay.|延遲的事我們要讓相關人員知道。|agenda;target
 Who are the main [stakeholders] in this project?|這個專案的主要利害關係人是誰？|workload;venue
 The plan failed because one important [stakeholder] was not consulted.|計畫失敗是因為沒有諮詢一位重要的相關人員。|milestone;KPI
+We asked [stakeholders], such as customers and neighbors, which green topics matter most.|我們詢問客戶、鄰居等利害關係人，哪些環保議題最重要。|pollutant;species
+The sustainability report answers questions from investors and other [stakeholders].|永續報告書回應投資人和其他利害關係人的問題。|pollutant;competitor
+Local residents are important [stakeholders] when we plan a new wastewater plant.|規劃新的廢水處理廠時，當地居民是重要的利害關係人。|refrigerant;species
 
 @management|n.|管理階層；管理|2
 [Management] has approved the budget for the new machine.|管理階層已經核准新機器的預算。|feasibility;attendance

@@ -380,7 +380,7 @@ Keep the [humidity] in the assembly area above 40% to reduce static electricity.
 The parts sat for a week at 60% [humidity], so they must be baked.|零件在 60% 的濕度下放了一週，所以必須烘烤。|corrosion;polymer
 The reliability chamber runs at 85°C and 85% relative [humidity].|可靠度試驗箱在 85°C、相對濕度 85% 下運轉。|density;adhesion
 
-@absorb|v.|吸收；吸附|2|pack
+@absorb|v.|吸收；吸附|2|pack,env
 Put a cloth on the floor to [absorb] the spilled oil.|在地上放一塊布，把溢出來的油吸掉。|dissolve;condense
 Nylon [absorbs] water, so its size changes slightly.|尼龍會吸水，所以尺寸會稍微改變。|dissolve;evaporate
 Silica gel [absorbs] moisture inside the package and keeps the parts dry.|矽膠乾燥劑會吸收包裝裡的濕氣，讓零件保持乾燥。|evaporate;dilute
@@ -390,6 +390,9 @@ The rubber mount [absorbs] vibration from the motor.|橡膠墊會吸收馬達的
 Plastic packages [absorb] moisture from the air if the bag is left open.|袋子如果沒封好，塑膠封裝體會從空氣中吸收濕氣。|corrode;oxidize
 A soft layer of glue can [absorb] the stress between the chip and the copper.|柔軟的膠層能吸收晶片和銅之間的應力。|evaporate;boil
 The parts [absorbed] water for a week and then cracked in the oven.|零件吸了一週的水氣，然後在爐子裡裂開。|neutralize;boil
+Forests [absorb] carbon dioxide and store it for many years.|森林吸收二氧化碳，並儲存很多年。|emit;pollute
+Spread sand on the floor to [absorb] the oil before it reaches the drain.|在地上撒沙子吸收油，以免流到排水溝。|emit;contaminate
+The oceans [absorb] a large part of the extra heat trapped by greenhouse gases.|海洋吸收了溫室氣體留住的大部分多餘熱量。|generate;violate
 
 @solution#2|n.|溶液|1
 Dip the part in a weak acid [solution] for five minutes.|把工件浸在稀酸溶液裡五分鐘。|sediment;residue
@@ -399,7 +402,7 @@ Replace the plating [solution] when it becomes dirty.|電鍍液變髒時就要�
 Check the pH of the [solution] every morning.|每天早上檢查溶液的 pH 值。|beaker;catalyst
 Do not let the [solution] touch your skin.|不要讓溶液碰到皮膚。|beaker;thermometer
 
-@solvent|n.|溶劑|2|semi
+@solvent|n.|溶劑|2|semi,env
 Clean the oily parts with a [solvent] such as alcohol.|有油污的工件用酒精之類的溶劑清洗。|catalyst;sediment
 Water is the most common [solvent] in the world.|水是世界上最常見的溶劑。|catalyst;residue
 [Solvent]-based paint gives off strong vapor, so open the windows.|溶劑型油漆會揮發出很濃的氣味，所以要開窗。|catalyst;sediment
@@ -409,6 +412,9 @@ The used [solvent] must be collected as hazardous waste.|用過的溶劑必須�
 Photoresist contains a [solvent] that evaporates when the wafer is baked.|光阻含有溶劑，烘烤晶圓時會揮發掉。|dopant;pellicle
 Use a [solvent] to wash the resist off the edge of the wafer.|用溶劑洗掉晶圓邊緣的光阻。|reticle;ingot
 Keep the [solvent] exhaust and the acid exhaust in separate pipes.|溶劑排氣和酸排氣要走不同的管路。|wafer;nanometer
+Changing to water-based paint cut our [solvent] emissions by half.|改用水性漆之後，我們的溶劑排放減少了一半。|sediment;sludge
+Waste [solvent] is sent to a company that cleans it for reuse.|廢溶劑送到一家公司淨化後再利用。|sunlight;electricity
+The carbon filter catches the [solvent] vapor from the printing line.|活性碳濾網會攔截印刷線的溶劑蒸氣。|sludge;sediment
 
 @dissolve|v.|溶解|2
 Sugar [dissolves] more easily in hot water than in cold water.|糖在熱水裡比在冷水裡更容易溶解。|evaporate;condense
@@ -497,13 +503,16 @@ Polymer [residue] on the sidewall must be cleaned off after the etch.|蝕刻後�
 Resist [residue] at the bottom of the hole blocked the metal contact.|孔底的光阻殘留物擋住了金屬接觸。|orientation;bias
 After CMP, brushes remove the slurry [residue] from the wafer.|CMP 之後，用刷子清除晶圓上的研磨液殘留物。|humidity;nozzle
 
-@sediment|n.|沉澱物；沉積物|3
+@sediment|n.|沉澱物；沉積物|3|env
 There is a layer of [sediment] at the bottom of the oil tank.|油箱底部有一層沉積物。|vapor;steam
 Drain the [sediment] from the tank once a month.|每個月把槽底的沉澱物排掉一次。|vapor;steam
 Let the [sediment] settle before you take a sample.|取樣前先讓沉澱物沉下去。|vapor;steam
 The water looked clean, but there was [sediment] in the pipe.|水看起來很乾淨，但管子裡有沉積物。|additive;vapor
 Rust and dirt form a brown [sediment] in old water pipes.|鏽和污垢在老舊水管裡形成褐色的沉積物。|vapor;steam
 Shake the can so the [sediment] mixes back into the paint.|搖一搖罐子，讓沉澱物重新混進油漆裡。|vapor;steam
+The lab found heavy metals in the [sediment] at the bottom of the river.|實驗室在河底的沉積物中發現重金屬。|rainfall;exhaust
+Clean the [sediment] out of the settling tank once a month.|每個月清除一次沉澱池裡的沉積物。|smoke;effluent
+Too much [sediment] washed down by the rain made the reservoir shallow.|雨水沖下來的沉積物太多，使水庫變淺。|smog;exhaust
 
 @trace#2|n.|微量；少許|3
 The lab found [traces] of oil on the surface.|實驗室在表面上驗出微量的油。|additive;proportion
@@ -572,13 +581,16 @@ Use [pH] paper to test the rinse water.|用 pH 試紙檢測沖洗水。|density;
 If the [pH] drops below 8, add some concentrate.|pH 值如果降到 8 以下，就加一些濃縮液。|density;ppm
 The wastewater must have a [pH] between 6 and 9 before it is discharged.|廢水排放前的 pH 值必須在 6 到 9 之間。|density;humidity
 
-@neutralize|v.|中和|3
+@neutralize|v.|中和|3|env
 Use baking soda to [neutralize] the acid spill.|用小蘇打中和溢出來的酸。|condense;solidify
 The wastewater is [neutralized] before it goes into the drain.|廢水在排進水溝前會先經過中和。|condense;evaporate
 An acid can be [neutralized] with an alkaline solution.|酸可以用鹼性溶液來中和。|condense;solidify
 After you [neutralize] the battery acid, clean the area with water.|把電池酸液中和之後，再用水清洗那個區域。|condense;evaporate
 This powder [neutralizes] spilled acid and changes color when it is done.|這種粉末能中和溢出的酸，中和完成時會變色。|condense;solidify
 Check the pH to make sure the solution has been [neutralized].|檢查 pH 值，確認溶液已經被中和了。|condense;evaporate
+The treatment plant [neutralizes] the acid wastewater with lime.|處理廠用石灰中和酸性廢水。|emit;incinerate
+We [neutralize] the rinse water until its pH is between 6 and 9.|我們把清洗水中和到 pH 值介於 6 到 9。|evaporate;insulate
+The scrubber uses an alkaline liquid to [neutralize] acid gas in the exhaust.|洗滌塔使用鹼性液體來中和廢氣中的酸性氣體。|emit;ignite
 
 @electrolyte|n.|電解液；電解質|3
 The battery [electrolyte] is a mix of acid and water.|電池電解液是酸和水的混合液。|sediment;residue
@@ -777,7 +789,7 @@ Too much [catalyst] makes the resin cure too fast.|催化劑加太多，樹脂�
 Platinum is used as a [catalyst] in many chemical plants.|鉑在許多化工廠被當作催化劑使用。|solvent;residue
 The [catalyst] must be stored in a cool, dark place.|催化劑必須存放在陰涼避光的地方。|sediment;oxide
 
-@decompose|v.|分解|3|plastic
+@decompose|v.|分解|3|plastic,env
 This plastic [decomposes] when it is heated above 300°C.|這種塑膠加熱到 300°C 以上會分解。|condense;dilute
 The oil [decomposes] at high temperatures and forms sludge.|油在高溫下會分解並形成油泥。|condense;dilute
 Some chemicals [decompose] in sunlight, so keep them in dark bottles.|有些化學品照到陽光會分解，所以要裝在深色瓶子裡。|condense;stir
@@ -787,6 +799,9 @@ Hydrogen peroxide slowly [decomposes] into water and oxygen in the bottle.|過�
 PVC [decomposes] in an overheated barrel and gives off acid gas.|PVC 在過熱的料管裡會分解，放出酸性氣體。|solidify;freeze
 If the plastic smells sharp and turns brown, it has begun to [decompose].|如果塑膠發出刺鼻味又變成咖啡色，就是開始分解了。|condense;freeze
 Keep the melt below 220 degrees, because POM [decomposes] above that and releases gas.|熔膠要保持在 220 度以下，因為 POM 超過這個溫度就會分解並放出氣體。|freeze;condense
+Food waste [decomposes] in a few weeks, but plastic takes hundreds of years.|廚餘幾星期就會分解，塑膠則需要數百年。|emit;recycle
+Leaves [decompose] into soil and feed the new plants.|落葉分解成土壤，滋養新生的植物。|pollute;solidify
+Trash buried in a landfill [decomposes] slowly and gives off methane.|埋在掩埋場的垃圾會慢慢分解，釋放出甲烷。|recycle;conserve
 
 @inert|adj.|惰性的（不易起化學反應）|3
 Nitrogen is an [inert] gas, so it does not help things burn.|氮是惰性氣體，不會助燃。|flammable;toxic
@@ -812,13 +827,16 @@ Keep the oil temperature well below its [flash point].|油溫要保持在遠低�
 You can find the [flash point] in Section 9 of the safety data sheet.|閃火點可以在安全資料表的第 9 節找到。|beaker;adhesion
 Fire-resistant fluid has a much higher [flash point] than mineral oil.|耐燃液壓油的閃火點比礦物油高得多。|pH;ppm
 
-@combustion|n.|燃燒|3|safety
+@combustion|n.|燃燒|3|safety,env
 [Combustion] needs three things: fuel, oxygen and heat.|燃燒需要三樣東西：燃料、氧氣和熱。|adhesion;passivation
 Carbon dioxide is produced by the [combustion] of fuel.|燃料燃燒會產生二氧化碳。|adhesion;passivation
 Poor [combustion] in the burner produces black smoke.|燃燒器燃燒不良會冒黑煙。|adhesion;passivation
 The engine turns the energy from [combustion] into motion.|引擎把燃燒產生的能量轉換成運動。|adhesion;passivation
 Incomplete [combustion] in a heater produces carbon monoxide, which is deadly.|暖爐不完全燃燒會產生致命的一氧化碳。|adhesion;passivation
 The [combustion] chamber of the boiler must be cleaned every year.|鍋爐的燃燒室每年都要清潔。|adhesion;passivation
+The [combustion] of natural gas in our boiler releases carbon dioxide.|我們的鍋爐燃燒天然氣會排放二氧化碳。|filtration;condensation
+Poor [combustion] wastes fuel and fills the exhaust with black smoke.|燃燒不良會浪費燃料，並使廢氣充滿黑煙。|precipitation;condensation
+Emissions from fuel [combustion] belong to Scope 1.|燃料燃燒產生的排放屬於範疇一。|filtration;recycling
 
 @explosive|adj./n.|易爆的；爆炸物；炸藥|2|safety
 Hydrogen is highly [explosive] when it mixes with air.|氫氣和空氣混合時極易爆炸。|inert;transparent
@@ -828,13 +846,16 @@ Never use your phone near [explosive] gases at a gas station.|在加油站時，
 Spray cans can be [explosive] if they get too hot.|噴罐太熱的話可能會爆炸。|inert;sticky
 The quarry uses [explosives] to break the rock.|採石場用炸藥來炸開岩石。|inert;sticky
 
-@odor|n.|氣味；異味|2
+@odor|n.|氣味；異味|2|env
 The coolant has a bad [odor] because bacteria are growing in it.|切削液裡有細菌在繁殖，所以發出臭味。|humidity;density
 This cleaner has almost no [odor], so it is good for indoor use.|這款清潔劑幾乎沒有味道，很適合在室內使用。|humidity;density
 An [odor] is added to natural gas so that leaks are easy to notice.|天然氣裡會添加臭味，漏氣時才容易發現。|humidity;density
 A burning [odor] came from the motor, so we stopped the machine.|馬達傳出一股燒焦味，所以我們把機器停了。|humidity;density
 The strong [odor] of the solvent gave me a headache.|溶劑的濃烈氣味讓我頭痛。|humidity;density
 Report any unusual [odor] in the plant to the safety officer.|廠內有任何異味，都要通報安全管理人員。|humidity;density
+Neighbors complained about the [odor] from our painting line last summer.|去年夏天，鄰居抱怨我們塗裝線的異味。|decibel;permit
+The carbon filter removes the [odor] before the air leaves the building.|空氣排出廠房前，活性碳濾網會去除異味。|noise;membrane
+A bad [odor] near the drain may mean that sewage is leaking.|排水溝附近有臭味，可能表示污水外漏。|permit;meter
 
 @irritation|n.|刺激；（皮膚、眼睛）不適|3|safety,med
 This chemical can cause skin [irritation] if you do not wear gloves.|不戴手套的話，這種化學品可能造成皮膚刺激。|oxidation;adhesion
@@ -927,13 +948,16 @@ Use a food-grade [lubricant] on machines that process food.|處理食品的機�
 Too little [lubricant] makes the bearings run hot.|潤滑劑太少會讓軸承發熱。|sealant;electrolyte
 This [lubricant] does not attract dust, so it is good for open chains.|這種潤滑劑不會吸附灰塵，很適合用在外露的鏈條上。|sealant;electrolyte
 
-@cutting fluid|n.|切削液|3|mfg
+@cutting fluid|n.|切削液|3|mfg,env
 [Cutting fluid] cools the tool and washes away the chips.|切削液可以冷卻刀具並沖走切屑。|electrolyte;sealant
 The [cutting fluid] smells bad, so it needs to be changed.|切削液發臭了，需要更換。|electrolyte;sealant
 Check the concentration of the [cutting fluid] every day.|每天檢查切削液的濃度。|sealant;wax
 Skin contact with [cutting fluid] can cause irritation.|皮膚接觸切削液可能會引起刺激。|sealant;wax
 The machine sprays [cutting fluid] onto the drill.|機器會把切削液噴到鑽頭上。|sealant;wax
 Water-soluble [cutting fluid] is mixed with water before use.|水溶性切削液使用前要先加水調配。|sealant;wax
+Waste [cutting fluid] is collected in a tank and picked up by a licensed company.|廢切削液收集在桶槽中，由領有許可的公司清運。|natural gas;solar power
+Oil in the [cutting fluid] raises the COD of our wastewater.|切削液中的油會使我們廢水的 COD 升高。|solar power;natural gas
+Dry machining needs no [cutting fluid], so it creates less liquid waste.|乾式加工不需要切削液，所以產生的廢液較少。|natural gas;raw material
 
 @wax|n.|蠟|2
 Apply a thin layer of [wax] to protect the painted surface.|上一層薄蠟來保護漆面。|fiber;sulfur
@@ -1004,7 +1028,7 @@ Dry [nitrogen] blows the water off the wafer after the final rinse.|最後沖洗
 Fill the wafer box with [nitrogen], so that no oxide grows during storage.|在晶圓盒裡充滿氮氣，存放期間才不會長出氧化層。|steam;oxygen
 We let [nitrogen] into the vacuum chamber to bring it back to normal pressure.|我們把氮氣通入真空腔體，讓它回到常壓。|slurry;silane
 
-@hydrogen|n.|氫；氫氣|2|mat
+@hydrogen|n.|氫；氫氣|2|mat,env
 [Hydrogen] is the lightest gas, even lighter than helium.|氫是最輕的氣體，比氦還輕。|nitrogen;chlorine
 Charging batteries can release [hydrogen], which is explosive.|電池充電時可能會釋放出氫氣，有爆炸危險。|nitrogen;sulfur
 Every water molecule is made of [hydrogen] and oxygen.|每個水分子都是由氫和氧組成的。|nitrogen;carbon
@@ -1014,14 +1038,20 @@ A [hydrogen] leak is hard to notice because the gas has no smell.|氫氣外洩�
 [Hydrogen] atoms are so small that they move easily through steel.|氫原子非常小，很容易在鋼中移動。|lead;tungsten
 Damp welding rods bring [hydrogen] into the weld and cause cracks later.|受潮的焊條會把氫帶進焊道，之後造成裂縫。|gold;manganese
 Aluminum castings often have small holes made by [hydrogen] gas.|鋁鑄件常有氫氣造成的小孔。|helium;gold
+Green [hydrogen] is made by splitting water with wind or solar power.|綠氫是用風力或太陽能電力分解水製成的。|asbestos;methane
+The bus runs on [hydrogen] and gives off only water.|這輛公車以氫為燃料，只會排出水。|diesel;coal
+Some steel mills are testing [hydrogen] instead of coal to cut carbon.|有些鋼鐵廠正在測試以氫取代煤，以減少碳排。|sulfur;asbestos
 
-@carbon dioxide|n.|二氧化碳|2
+@carbon dioxide|n.|二氧化碳|2|env
 Plants take in [carbon dioxide] and give off oxygen.|植物吸收二氧化碳、釋放氧氣。|nitrogen;hydrogen
 This fire extinguisher uses [carbon dioxide], so it leaves no residue.|這具滅火器用的是二氧化碳，所以不會留下殘留物。|hydrogen;chlorine
 Burning coal, oil and gas produces [carbon dioxide].|燃燒煤、石油和天然氣會產生二氧化碳。|nitrogen;hydrogen
 [Carbon dioxide] is heavier than air, so it collects in low places.|二氧化碳比空氣重，所以會積在低處。|hydrogen;nitrogen
 The company plans to cut its [carbon dioxide] emissions by 30 percent.|公司計畫把二氧化碳排放量減少 30%。|chlorine;hydrogen
 [Carbon dioxide] is used as a shielding gas in welding.|二氧化碳在焊接中被用作保護氣體。|hydrogen;chlorine
+Our gas boiler released 300 tonnes of [carbon dioxide] last year.|我們的瓦斯鍋爐去年排放了 300 公噸二氧化碳。|rainwater;leachate
+Trees take in [carbon dioxide] and store the carbon in their wood.|樹木吸收二氧化碳，把碳儲存在木材中。|asbestos;refrigerant
+Burning one liter of diesel produces about 2.6 kilograms of [carbon dioxide].|燃燒一公升柴油約產生 2.6 公斤二氧化碳。|sewage;groundwater
 
 @chlorine|n.|氯|3
 [Chlorine] is added to the water to kill bacteria.|水裡加氯來殺菌。|nitrogen;carbon
@@ -1148,13 +1178,16 @@ Use a clean stick to [stir] the two-part glue.|用乾淨的棒子攪拌雙液型
 Put two spoons of sugar in the coffee and [stir] it well.|在咖啡裡加兩匙糖，攪拌均勻。|slice;peel
 Keep [stirring] the sauce with a wooden spoon until it gets thick.|用木匙不停攪拌醬汁，直到變濃稠。|wipe;chew
 
-@laboratory|n.|實驗室|1
+@laboratory|n.|實驗室|1|env
 The samples were sent to an outside [laboratory] for testing.|樣品已經送到外部實驗室檢測。|beaker;reagent
 Only trained staff may enter the [laboratory] without a guide.|只有受過訓練的人員可以不需陪同進入實驗室。|beaker;reagent
 The [laboratory] report shows the hardness of the material.|實驗室報告顯示了材料的硬度。|beaker;reagent
 Our [laboratory] can test the oil for water and particles.|我們的實驗室可以檢測油中的水分和顆粒。|beaker;reagent
 The [laboratory] that tests our samples is certified to ISO 17025.|幫我們檢測樣品的實驗室通過了 ISO 17025 認證。|beaker;reagent
 No food or drinks are allowed in the [laboratory].|實驗室裡禁止飲食。|beaker;reagent
+Send the wastewater sample to a certified [laboratory] for testing.|請把廢水樣本送到合格的實驗室檢測。|landfill;warehouse
+The [laboratory] reported that the soil contains three times the normal level of lead.|實驗室回報，土壤的含鉛量是正常值的三倍。|chimney;landfill
+Which [laboratory] tested your parts for restricted substances?|貴公司的零件是由哪家實驗室檢測限用物質的？|recycling bin;scrubber
 
 @reagent|n.|試劑|3
 Add three drops of the [reagent] to the water sample.|在水樣中滴入三滴試劑。|beaker;thermometer
@@ -1183,50 +1216,68 @@ Put the [thermometer] under your tongue and wait until it beeps.|把體溫計放
 The [thermometer] says 38.7, so you'd better stay in bed.|體溫計顯示 38.7 度，你最好待在床上休息。|stethoscope;prescription
 Do you have a [thermometer]? I think my daughter has a fever.|你有體溫計嗎？我女兒好像發燒了。|stethoscope;crutch
 
-@disposal|n.|處理；棄置|2
+@disposal|n.|處理；棄置|2|env
 The cost of waste [disposal] keeps going up.|廢棄物處理的費用一直在上漲。|additive;adhesion
 Used batteries need special [disposal], so do not throw them away.|廢電池需要特別處理，所以不要隨便丟掉。|additive;adhesion
 Follow the local rules for the [disposal] of chemical waste.|化學廢棄物的處理要遵守當地規定。|additive;adhesion
 Section 13 of the SDS explains safe [disposal].|安全資料表第 13 節說明安全的廢棄處理方式。|additive;adhesion
 We hired a licensed company for the [disposal] of used oil.|我們委託合格的廠商處理廢油。|additive;adhesion
 The price includes [disposal] of the old machine.|價格包含舊機器的處理費。|additive;adhesion
+The cost of waste [disposal] has doubled in five years.|廢棄物處理費五年內漲了一倍。|verification;emission
+Keep the [disposal] records for three years in case the inspector asks for them.|處理紀錄要保存三年，以備稽查人員查閱。|habitat;drought
+Illegal [disposal] of waste oil can lead to a very large fine.|違法棄置廢油可能被處以高額罰款。|consumption;verification
 
-@wastewater|n.|廢水|2
+@wastewater|n.|廢水|2|env
 The [wastewater] from the plating line must be treated first.|電鍍線排出的廢水必須先經過處理。|deionized water;distilled water
 We test the [wastewater] before it goes into the river.|廢水排入河川前，我們會先檢測。|distilled water;deionized water
 Oil in the [wastewater] is removed by a separator.|廢水中的油是用油水分離器去除的。|distilled water;deionized water
 The factory was fined for releasing untreated [wastewater].|這家工廠因為排放未經處理的廢水而被罰款。|distilled water;deionized water
 [Wastewater] treatment is a big cost for the paint shop.|廢水處理是塗裝廠的一大筆成本。|sediment;residue
 Rain water must not be mixed with [wastewater] from the factory.|雨水不可以和工廠的廢水混在一起。|distilled water;deionized water
+The plating shop's [wastewater] contains nickel, so it cannot go into the river.|電鍍廠的廢水含有鎳，所以不能排入河川。|exhaust;soot
+We treat 60 tonnes of [wastewater] a day and reuse half of it.|我們每天處理 60 公噸廢水，並回收利用其中一半。|smoke;electricity
+A [wastewater] sample is taken at the outlet every morning.|每天早上都會在排放口採集廢水樣本。|refrigerant;soot
 
-@emission|n.|排放；排放物|2
+@emission|n.|排放；排放物|2|env
 The new oven has lower [emissions] than the old one.|新烤爐的排放量比舊的低。|adhesion;oxidation
 [Emissions] from the paint line must be tested every year.|塗裝線的排放物每年都要檢測。|adhesion;oxidation
 The government wants factories to reduce their carbon [emissions].|政府希望工廠減少碳排放。|adhesion;disposal
 VOC [emissions] are controlled by a special filter.|VOC 的排放是用特殊的過濾設備控制的。|adhesion;disposal
 Our [emission] data is reported to the Ministry of Environment.|我們的排放數據會申報給環境部。|adhesion;proportion
 Diesel engines produce more particle [emissions] than gasoline engines.|柴油引擎的粒狀物排放比汽油引擎多。|adhesion;disposal
+Electricity use causes most of our carbon [emissions].|我們的碳排放大部分來自用電。|allowance;habitat
+The customer wants us to report our [emissions] in tonnes of CO2e.|客戶希望我們以公噸二氧化碳當量申報排放量。|penalty;wetland
+We cut [emissions] by 12 percent after changing from diesel to electric forklifts.|從柴油堆高機換成電動的之後，我們減少了 12% 的排放。|habitat;species
 
-@pollution|n.|污染|2
+@pollution|n.|污染|2|env
 Air [pollution] in the city is bad today.|今天市區的空氣污染很嚴重。|adhesion;disposal
 The factory must prevent [pollution] of the river.|工廠必須防止河川受到污染。|disposal;adhesion
 Used oil poured into the drain can cause serious water [pollution].|倒進排水溝的廢油可能造成嚴重的水污染。|disposal;adhesion
 Noise [pollution] from the compressor bothers the neighbors.|空壓機的噪音污染讓鄰居很困擾。|disposal;adhesion
 The company was fined for [pollution] after the river turned black.|河水變黑之後，這家公司因為造成污染而被罰款。|adhesion;combustion
 Electric cars produce less [pollution] in the city.|電動車在市區產生的污染比較少。|adhesion;disposal
+The new filter was installed to prevent air [pollution] from the paint line.|安裝新的過濾器，是為了防止塗裝線造成空氣污染。|ventilation;filtration
+Noise [pollution] from the factory keeps the neighbors awake at night.|工廠的噪音污染讓鄰居晚上睡不著。|disclosure;verification
+Water [pollution] in the river has dropped since the treatment plant opened.|處理廠啟用之後，河川的水污染已經減少。|ventilation;disclosure
 
-@RoHS|n.|RoHS（電子電機產品危害物質限用指令）|3|elec
+@RoHS|n.|RoHS（電子電機產品危害物質限用指令）|3|elec,env
 All electronic parts must meet the [RoHS] requirements.|所有電子零件都必須符合 RoHS 的要求。|beaker;humidity
 Please send a [RoHS] declaration with each new part.|每個新零件請附上 RoHS 符合性聲明。|ppm;pH
 [RoHS] limits the use of lead, mercury and cadmium.|RoHS 限制鉛、汞和鎘的使用。|ppm;pH
 The European customer asked if our machine is [RoHS] compliant.|歐洲客戶詢問我們的機器是否符合 RoHS。|ppm;pH
 Under [RoHS], hexavalent chromium plating is not allowed.|根據 RoHS，六價鉻電鍍是不允許的。|ppm;pH
 The old solder contains lead, so it is not [RoHS] compliant.|舊焊錫含鉛，所以不符合 RoHS。|ppm;pH
+The connectors must meet [RoHS], which limits lead and mercury in electronics.|連接器必須符合 RoHS，它限制電子產品中的鉛和汞。|CBAM;ESG
+Can you send a [RoHS] test report showing the lead and cadmium levels?|可以寄一份顯示鉛和鎘含量的 RoHS 測試報告嗎？|CBAM;ESG
+We changed to lead-free solder to follow [RoHS].|我們改用無鉛焊料，以符合 RoHS 的規定。|CBAM;VOC
 
-@restricted substance|n.|限用物質|3
+@restricted substance|n.|限用物質|3|env
 Lead is a [restricted substance] in electronic products.|鉛是電子產品中的限用物質。|cleaning agent;rust inhibitor
 The supplier must confirm that the part contains no [restricted substances].|供應商必須確認零件不含任何限用物質。|cleaning agent;distilled water
 Our customer sent us their list of [restricted substances].|客戶寄給我們他們的限用物質清單。|distilled water;deionized water
 Each part is tested for [restricted substances] such as cadmium.|每個零件都要檢測鎘之類的限用物質。|cleaning agent;distilled water
 The paint contained a [restricted substance], so the shipment was rejected.|油漆含有限用物質，所以那批貨被退回了。|rust inhibitor;cleaning agent
 The amount of each [restricted substance] must stay below the limit.|每種限用物質的含量都必須低於限值。|cleaning agent;distilled water
+Lead is a [restricted substance], so its level must be below 0.1 percent.|鉛是限用物質，所以含量必須低於 0.1%。|fossil fuel;natural resource
+The customer updates its list of [restricted substances] every six months.|客戶每六個月更新一次限用物質清單。|charging station;ecosystem
+Please confirm that the paint contains no [restricted substances], such as cadmium.|請確認油漆不含鎘等限用物質。|raw material;natural resource

@@ -113,15 +113,18 @@ Will the long holiday next week [affect] our delivery date?|下週的長假會�
 The strike did not [affect] our factory at all.|那次罷工完全沒有影響到我們工廠。|effect;access
 How does lack of sleep [affect] your work?|睡眠不足對你的工作有什麼影響？|effect;effort
 
-@reduce|v.|減少；降低|1
+@reduce|v.|減少；降低|1|env
 The new design [reduces] the weight by 20%.|新設計讓重量減少了 20%。|contain;rely
 We need to [reduce] the noise level below 75 dB.|我們需要把噪音降到 75 dB 以下。|undergo;gather
 Using standard parts can [reduce] cost and lead time.|使用標準件可以降低成本、縮短交期。|insist;undergo
 The customer asked us to [reduce] the price by 5%.|客戶要求我們降價 5%。|interfere;hesitate
 Speed must be [reduced] when the load is heavy.|負載重的時候必須降低速度。|apologize;fluctuate
 Regular cleaning [reduces] the risk of contamination.|定期清潔可以降低污染的風險。|increase;soar
+We plan to [reduce] our carbon emissions by 30 percent before 2030.|我們計畫在 2030 年前減少 30% 的碳排放。|violate;verify
+Thinner boxes [reduce] waste and make each shipment lighter.|較薄的箱子可以減少廢棄物，也讓每批貨更輕。|generate;worsen
+Covering the tank [reduces] the smell and the loss of solvent.|把槽子蓋起來，可以減少氣味和溶劑的流失。|worsen;violate
 
-@prevent|v.|防止；預防|1|safety,med
+@prevent|v.|防止；預防|1|safety,med,env
 This valve [prevents] oil from flowing back into the pump.|這顆閥可以防止油回流到泵浦。|avoid;require
 A cover is used to [prevent] dust from entering the gearbox.|用護蓋防止灰塵進入齒輪箱。|avoid;include
 Regular checks can [prevent] most breakdowns.|定期檢查可以預防大部分故障。|cause;plunge
@@ -133,6 +136,9 @@ To [prevent] rust, the parts are coated with oil before packing.|為了防止生
 Washing your hands helps [prevent] colds and the flu.|洗手有助於預防感冒和流感。|spread;cause
 Wear sunscreen to [prevent] sunburn when you visit the beach.|去海邊時擦防曬乳，可以預防曬傷。|cause;cure
 A vaccine can [prevent] the disease, but it can't cure it.|疫苗可以預防這種疾病，但不能治好它。|spread;catch
+A wall around the tank [prevents] oil from reaching the soil.|油槽周圍的牆可防止油接觸到土壤。|encourage;recycle
+Cover the drums to [prevent] rainwater from getting into the waste.|把桶子蓋好，防止雨水進入廢棄物。|allow;recycle
+It is cheaper to [prevent] pollution than to clean it up later.|預防污染比事後清理便宜。|generate;worsen
 
 @avoid|v.|避免；避開|1|food,med
 Please [avoid] using the machine during the power test.|電力測試期間請避免使用機器。|object;occur
@@ -212,7 +218,7 @@ The nurse will [remove] your stitches next Tuesday.|護理師下星期二會幫�
 The doctor [removed] a small piece of metal from his eye.|醫生從他的眼睛裡取出一小塊金屬。|swallow;treat
 She had surgery to [remove] a lump from her neck.|她動手術切除脖子上的腫塊。|grow;infect
 
-@replace|v.|更換；取代|1|service
+@replace|v.|更換；取代|1|service,env
 We need to [replace] the worn bearing as soon as possible.|我們必須盡快更換磨損的軸承。|imply;lag
 The new model will [replace] the old one next year.|新機型明年會取代舊機型。|digress;object
 This part was [replaced] free of charge under warranty.|這個零件在保固內免費更換。|undergo;imply
@@ -222,6 +228,9 @@ He [replaced] Mr. Lin as purchasing manager last month.|他上個月接替林先
 The technician [replaced] the leaking seal, and the cylinder works well again.|技術員換掉漏油的油封，油壓缸又正常了。|complain;escalate
 Under the warranty, we will repair or [replace] any faulty part.|在保固範圍內，任何故障零件我們都會維修或更換。|reassure;deteriorate
 [Replace] both bearings at the same time, even if only one is noisy.|兩顆軸承要同時更換，即使只有一顆有異音。|complain;expire
+We will [replace] the gas boiler with a heat pump to cut emissions.|我們會用熱泵取代瓦斯鍋爐以減少排放。|pollute;disclose
+Paper bags have [replaced] plastic ones in the company shop.|公司商店已經用紙袋取代塑膠袋。|emit;pollute
+[Replacing] 200 old motors saved more electricity than any other project.|更換 200 台舊馬達，比其他專案省下更多電。|pollute;violate
 
 @share#2|v.|分享；共用|1|food
 Thank you for [sharing] the test data with us.|謝謝你把測試數據分享給我們。|hesitate;apologize
@@ -454,7 +463,7 @@ If you [insist], we can send an engineer tomorrow.|如果您堅持的話，我�
 The auditor [insisted] that we update the procedure.|稽核員堅持要我們更新程序書。|contain;lag
 They [insisted] on using their own supplier for the motors.|他們堅持馬達要用他們自己的供應商。|contain;obtain
 
-@comply|v.|遵守；符合（comply with）|2|qc,safety
+@comply|v.|遵守；符合（comply with）|2|qc,safety,env
 All our machines [comply] with CE safety standards.|我們所有機器都符合 CE 安全標準。|contain;undergo
 Suppliers must [comply] with our quality requirements.|供應商必須遵守我們的品質要求。|include;object
 The design does not [comply] with the customer's specification.|這個設計不符合客戶的規格。|contain;include
@@ -463,6 +472,9 @@ We changed the paint to [comply] with the new environmental law.|我們換了塗
 The factory was inspected to check that it [complies] with fire safety rules.|工廠接受檢查，確認是否符合消防安全規定。|include;rely
 Does this cable material [comply] with RoHS for the European market?|這個電線材料符合歐洲市場的 RoHS 規定嗎？|compliance;certified
 Products that do not [comply] will be returned at the supplier's cost.|不符合規定的產品會退回，費用由供應商負擔。|compliance;certified
+The plant must [comply] with the new air pollution limits by July.|工廠必須在七月前符合新的空污限值。|pollute;emit
+Suppliers that do not [comply] with our environmental rules will lose orders.|不遵守我們環保規定的供應商將失去訂單。|recycle;pollute
+To [comply] with REACH, we asked for data on every chemical in the paint.|為了符合 REACH，我們索取了油漆中每種化學物質的資料。|absorb;emit
 
 @interfere|v.|干涉；干擾；妨礙（interfere with）|2
 The bracket [interferes] with the hose when the arm rotates.|手臂旋轉時，支架會跟油管干涉。|contain;obtain
@@ -496,13 +508,16 @@ The quick-change design [enables] faster mold changes.|快速換模設計讓換�
 This feature is [enabled] by default.|這個功能預設是啟用的。|lag;digress
 Good communication [enables] the team to solve problems quickly.|良好的溝通讓團隊能快速解決問題。|prevent;avoid
 
-@exceed|v.|超過|2
+@exceed|v.|超過|2|env
 The load must not [exceed] 500 kg.|負載不可超過 500 kg。|undergo;participate
 Sales this quarter [exceeded] our forecast by 15%.|這一季的銷售額超出預測 15%。|plunge;rebound
 Do not [exceed] the maximum operating pressure.|不要超過最高使用壓力。|rise;object
 The repair cost may [exceed] the value of the machine.|維修費可能比機器本身還貴。|neglect;prevent
 The temperature [exceeded] 80°C during the test.|測試期間溫度超過了 80°C。|rely;participate
 The final cost [exceeded] the budget by NT$200,000.|最後成本超出預算新台幣 20 萬元。|rely;depend
+If the wastewater [exceeds] the legal limit for nickel, stop the pump at once.|如果廢水的鎳含量超過法定限值，請立刻停止泵浦。|conserve;comply
+Factories whose emissions [exceed] 25,000 tonnes must pay the carbon fee.|排放量超過 25,000 公噸的工廠必須繳納碳費。|offset;disclose
+The noise at the fence must not [exceed] 60 decibels at night.|圍牆邊的噪音在夜間不得超過 60 分貝。|absorb;verify
 
 @define|v.|定義；界定；明確規定|2|rd
 The contract clearly [defines] the scope of supply.|合約明確界定了供貨範圍。|participate;insist
@@ -593,7 +608,7 @@ Every member [contributed] to the success of this project, so all of them get a 
 Both you and your employer [contribute] to your pension each month.|你和雇主每個月都會提撥你的退休金。|apply;object
 In the interview, she explained how she could [contribute] to our team.|面試時，她說明了自己能為我們團隊貢獻什麼。|object;lead
 
-@eliminate|v.|消除；省去；淘汰|2|qc
+@eliminate|v.|消除；省去；淘汰|2|qc,env
 The new design [eliminates] the need for a separate cooling fan.|新設計不再需要另外加裝冷卻風扇。|undergo;rely
 We want to [eliminate] waste in the assembly process.|我們想消除組裝流程中的浪費。|increase;depend
 Two suppliers were [eliminated] in the first round.|有兩家供應商在第一輪就被淘汰了。|insist;comply
@@ -602,6 +617,9 @@ Using one standard bolt size [eliminates] many assembly errors.|統一使用一�
 We can [eliminate] this step if the supplier deburrs the parts.|如果供應商把零件毛邊去掉，我們就可以省掉這個步驟。|apologize;fluctuate
 Mistake-proofing can [eliminate] this kind of human error.|防呆可以消除這類人為錯誤。|withstand;recur
 We [eliminated] the burrs by changing the cutting direction.|我們改變切削方向，消除了毛邊。|occur;recur
+Our goal is to [eliminate] single-use plastic from the canteen by next year.|我們的目標是明年以前讓員工餐廳完全不用一次性塑膠。|generate;contaminate
+The new process [eliminates] the use of toxic solvent completely.|新製程完全不再使用有毒溶劑。|emit;require
+We cannot [eliminate] all emissions, but we can cut them by half.|我們無法消除所有排放，但可以減少一半。|recycle;violate
 
 @encounter|v.|遇到（問題、困難）|2
 We [encountered] several problems during the first trial run.|第一次試車時我們遇到了好幾個問題。|soar;plunge
@@ -750,13 +768,16 @@ R&D finished the design in May, and we [launched] the product in September.|研�
 Check for patents in each country before you [launch] the new pump there.|在每個國家推出新泵浦之前，先查清當地的專利。|abandon;discontinue
 Two years after the first sketch, the company was ready to [launch] the robot.|從第一張草圖起過了兩年，公司準備好推出這款機器人。|infringe;forget
 
-@minimize#1|v.|降到最低；減到最少|2
+@minimize#1|v.|降到最低；減到最少|2|env
 We need to [minimize] downtime during the upgrade.|升級期間我們需要把停機時間降到最低。|increase;apologize
 The design [minimizes] the number of parts.|這個設計把零件數量減到最少。|fluctuate;soar
 To [minimize] the risk of damage, the machine is shipped in a wooden crate.|為了把損壞的風險降到最低，機器裝在木箱裡出貨。|maximize;increase
 Please [minimize] the use of the air conditioner after 6 p.m.|晚上六點後請盡量少開冷氣。|plunge;rebound
 Good planning can [minimize] material waste.|良好的規劃可以把材料浪費降到最低。|increase;rise
 The new layout [minimizes] the distance operators have to walk.|新配置讓操作員走動的距離減到最短。|maximize;lag
+Good nesting of the parts on the sheet helps [minimize] scrap steel.|零件在板材上排得好，有助於把廢鋼減到最少。|generate;pollute
+Close the lids to [minimize] the loss of solvent into the air.|把蓋子蓋好，把散失到空氣中的溶劑減到最少。|generate;disclose
+We chose a nearby supplier to [minimize] transport emissions.|我們選了附近的供應商，把運輸排放降到最低。|generate;violate
 
 @maximize|v.|使最大化；發揮到最大|2
 We want to [maximize] the use of the machine by running two shifts.|我們想開兩班，讓機器的使用率最大化。|minimize;digress
@@ -766,7 +787,7 @@ The blades are shaped to [maximize] airflow.|葉片的形狀是為了讓風量�
 To [maximize] battery life, turn off the screen when not in use.|為了讓電池使用時間最長，不用時請關閉螢幕。|minimize;rely
 We arranged the parts to [maximize] the number per sheet.|我們調整排版，讓每張板子能排最多的零件。|minimize;depend
 
-@monitor#1|v.|監控；監測；追蹤|2|med
+@monitor#1|v.|監控；監測；追蹤|2|med,env
 The system [monitors] oil temperature and pressure in real time.|系統即時監控油溫和壓力。|participate;insist
 We will [monitor] the machine for two weeks after the repair.|維修後我們會觀察這台機器兩週。|comply;interfere
 Please [monitor] the noise level and report any change.|請注意噪音大小，有任何變化就回報。|hesitate;apologize
@@ -776,6 +797,9 @@ We need someone to [monitor] the test overnight.|我們需要有人整晚看著�
 The nurses [monitor] his heart rate and breathing all night.|護理師整晚監測他的心率和呼吸。|cure;prescribe
 This watch [monitors] your sleep and shows how long you slept.|這支手錶會監測你的睡眠，並顯示你睡了多久。|swallow;disturb
 You should [monitor] your blood pressure at home and write it down every day.|你應該在家監測血壓，並且每天記錄下來。|diagnose;prescribe
+Sensors [monitor] the pH of the wastewater day and night.|感測器日夜監測廢水的 pH 值。|pollute;contaminate
+We [monitor] the power use of each machine to find where energy is wasted.|我們監測每台機器的用電，找出能源浪費在哪裡。|emit;recycle
+The city [monitors] air quality at ten stations and publishes the results every hour.|市政府在十個測站監測空氣品質，並每小時公布結果。|pollute;insulate
 
 @observe|v.|觀察；注意到；遵守|2|rd
 We [observed] a small crack near the weld.|我們觀察到焊道附近有一條小裂痕。|digress;object
@@ -810,15 +834,18 @@ The model [predicts] a life of 5,000 hours, and we will test this next month.|�
 A good theory can [predict] the result before you do the experiment.|好的理論可以在做實驗之前就預測結果。|forget;patent
 The simulation [predicted] a crack at the corner, and that is where it appeared.|模擬預測角落會出現裂痕，結果裂痕真的出現在那裡。|repair;prevent
 
-@preserve|v.|保存；保留；保持|2
+@preserve|v.|保存；保留；保持|2|env
 The parts are coated with oil to [preserve] them during shipping.|零件上油，以便在運送途中保護它們。|rise;lag
 We want to [preserve] the original design as much as possible.|我們想盡量保留原本的設計。|digress;object
 Old records are [preserved] in the archive for ten years.|舊紀錄在檔案室保存十年。|rely;depend
 Cooling the samples helps [preserve] their properties.|樣品冷藏有助於保持它們的特性。|occur;undergo
 It is important to [preserve] good relations with local suppliers.|跟本地供應商保持良好關係很重要。|participate;insist
 Please [preserve] the damaged part for the insurance company.|請保留損壞的零件給保險公司看。|interfere;comply
+The company agreed to [preserve] the old trees when it built the new plant.|公司同意在興建新廠時保留那些老樹。|pollute;emit
+National parks help [preserve] forests and the animals that live in them.|國家公園有助於保護森林和住在裡面的動物。|pollute;violate
+We left part of the land empty to [preserve] the frogs' home.|我們保留部分土地不開發，以保存青蛙的家園。|contaminate;discharge
 
-@recover|v.|恢復；回收（成本）；救回|2|it,med
+@recover|v.|恢復；回收（成本）；救回|2|it,med,env
 The pressure [recovered] quickly after the valve was opened.|閥打開後壓力很快就恢復了。|obtain;contain
 It will take two years to [recover] the cost of the new machine.|新機器的成本要兩年才能回收。|hesitate;apologize
 Demand has not [recovered] since the pandemic.|疫情之後需求一直沒有恢復。|obtain;contain
@@ -830,6 +857,9 @@ The program tries to [recover] unsaved drawings after a crash.|程式當掉之�
 It took him a month to [recover] from the operation.|他花了一個月才從手術中恢復。|suffer;prescribe
 She is [recovering] at home and will be back at work next week.|她在家休養恢復中，下星期就會回來上班。|collapse;worsen
 Drink water and rest if you want to [recover] quickly from a cold.|感冒想快點好，就要多喝水、多休息。|suffer;sneeze
+We [recover] heat from the compressor and use it to warm the water.|我們回收空壓機的熱來加熱用水。|pollute;emit
+The company [recovers] silver from old X-ray films.|這家公司從舊的 X 光片中回收銀。|emit;violate
+About 80 percent of the solvent is [recovered] and used again.|大約 80% 的溶劑會回收再利用。|contaminate;emit
 
 @resume|v.|恢復；重新開始；繼續|2
 Production will [resume] on Monday after the holiday.|連假過後，週一恢復生產。|obtain;include
@@ -910,7 +940,7 @@ The data is [acquired] by sensors every second.|數據每秒由感測器擷取�
 They [acquired] a smaller competitor to enter the Japanese market.|他們收購了一家較小的競爭對手，以打進日本市場。|rise;object
 It takes years to [acquire] this kind of experience.|這種經驗要好幾年才能累積。|exceed;imply
 
-@adapt|v.|改裝；調整（以配合）；適應（adapt to）|2|confuse
+@adapt|v.|改裝；調整（以配合）；適應（adapt to）|2|confuse,env
 We [adapted] the standard model to fit the customer's floor space.|我們修改了標準機型，讓它符合客戶的廠房空間。|depend;rely
 It took the operators a month to [adapt] to the new system.|操作員花了一個月才適應新系統。|adopt;rely
 The machine can easily be [adapted] for larger molds.|這台機器很容易改裝成適用更大的模具。|participate;insist
@@ -922,6 +952,8 @@ This bracket can be [adapted] to fit different motor sizes.|這個支架可以�
 Children often [adapt] to a new school faster than their parents think.|孩子適應新學校的速度，往往比父母想的還快。|adopt;adjustable
 We had to [adapt] the old fixture by adding two longer arms.|我們得改裝舊治具，加上兩支較長的臂。|adopt;admit
 Animals must [adapt] to changes in the climate.|動物必須適應氣候的變化。|adopt;admit
+Coastal factories must [adapt] to rising sea levels by building higher walls.|沿海工廠必須蓋更高的牆，以因應海平面上升。|emit;offset
+Some fish cannot [adapt] to warmer water and will die out.|有些魚無法適應變暖的海水，將會滅絕。|recycle;contaminate
 
 @adopt|v.|採用；採取；通過（政策）|2|confuse
 We have [adopted] the ISO 9001 quality system.|我們已經採用 ISO 9001 品質系統。|hesitate;apologize
@@ -1017,13 +1049,16 @@ We [lack] experienced welders at the moment.|我們目前缺乏有經驗的焊�
 What the project [lacks] is a clear schedule.|這個專案缺的是一份明確的時程表。|depend;participate
 The old machine [lacks] the safety features required today.|舊機器缺少現在規定的安全功能。|insist;comply
 
-@omit|v.|省略；遺漏；漏裝|2
+@omit|v.|省略；遺漏；漏裝|2|env
 Please do not [omit] any steps in the procedure.|請不要省略程序中的任何步驟。|interfere;hesitate
 The part number was [omitted] from the packing list.|裝箱單上漏列了料號。|apologize;fluctuate
 To save time, we [omitted] the painting step for the prototype.|為了節省時間，原型機我們省略了塗裝步驟。|include;soar
 The second page of the report was [omitted] by mistake.|報告的第二頁不小心漏掉了。|lag;digress
 If you [omit] the washer, the bolt may loosen.|如果少裝墊圈，螺栓可能會鬆掉。|include;plunge
 Some details were [omitted] to keep the drawing simple.|為了讓圖面簡單，省略了一些細節。|rely;undergo
+The inventory [omitted] the emergency generator, so we had to correct it.|盤查清冊漏列了緊急發電機，所以我們必須更正。|emit;pollute
+Do not [omit] any emission source, even if it is very small.|不要漏掉任何排放源，再小也不行。|recycle;generate
+The report [omits] the fines we paid last year, and that looks dishonest.|報告漏掉了我們去年繳的罰款，看起來不誠實。|recycle;generate
 
 @prohibit|v.|禁止|2
 Smoking is strictly [prohibited] in the factory.|工廠內嚴格禁止吸菸。|encourage;rebound
@@ -1033,7 +1068,7 @@ Local law [prohibits] the use of this chemical.|當地法律禁止使用這種�
 Entry is [prohibited] without safety shoes.|沒穿安全鞋禁止進入。|encourage;insist
 We [prohibit] operators from removing the guard.|我們禁止操作員拆下護罩。|allow;encourage
 
-@restore|v.|恢復；修復；還原|2|it,service
+@restore|v.|恢復；修復；還原|2|it,service,env
 Power was [restored] after two hours.|兩小時後恢復供電。|comply;interfere
 We [restored] the old machine and sold it to a small workshop.|我們把舊機器整修好，賣給一家小工廠。|hesitate;apologize
 Click "Reset" to [restore] the factory settings.|點「重置」恢復原廠設定。|fluctuate;soar
@@ -1046,6 +1081,9 @@ It took six hours to [restore] the database after the server failed.|伺服器�
 Our technician worked all night to [restore] production at the customer's plant.|我們的技術員徹夜工作，讓客戶工廠恢復生產。|complain;escalate
 After an overhaul, the press was [restored] to its original accuracy.|大修之後，壓床恢復了原本的精度。|complain;expire
 Cleaning the clogged valve [restored] normal pressure in the system.|清理堵塞的閥之後，系統恢復了正常壓力。|deteriorate;reassure
+The company paid to [restore] the wetland it had damaged.|這家公司出錢復原它所破壞的濕地。|pollute;violate
+After ten years of cleaning, life in the river was finally [restored].|經過十年整治，河川的生機終於恢復了。|emit;contaminate
+Volunteers planted 3,000 trees to [restore] the burned forest.|志工種了三千棵樹，以復育燒毀的森林。|pollute;deplete
 
 @restrict|v.|限制|2
 Access to the server room is [restricted] to IT staff.|機房只限 IT 人員進入。|undergo;neglect
@@ -1157,13 +1195,16 @@ The goal is to [streamline] communication between sales and engineering.|目標�
 To [streamline] assembly, we reduced the number of different screws.|為了簡化組裝，我們減少了螺絲的種類。|lubricate;idle
 We need to [streamline] the paperwork for outside processing.|我們需要精簡外包加工的文件作業。|lubricate;idle
 
-@mitigate|v.|減輕；緩解；降低（風險）|3
+@mitigate|v.|減輕；緩解；降低（風險）|3|env
 We added a second supplier to [mitigate] the risk of shortages.|我們加了第二家供應商，以降低缺料風險。|increase;plunge
 Rubber mounts are used to [mitigate] vibration.|用橡膠墊來減輕振動。|cause;rebound
 What can we do to [mitigate] the impact of the price increase?|我們能做什麼來減輕漲價的衝擊？|increase;rise
 The new guard [mitigates] the risk of hand injuries.|新護罩降低了手部受傷的風險。|increase;lag
 Steps have been taken to [mitigate] the delay.|已經採取措施來減輕延誤的影響。|cause;digress
 Good planning can [mitigate] many project risks.|良好的規劃可以降低許多專案風險。|increase;object
+Planting trees around the plant helps [mitigate] noise and dust.|在廠區周圍種樹，有助於減輕噪音和粉塵。|emit;violate
+We must [mitigate] climate change by burning less coal and oil.|我們必須少燒煤和石油，以減緩氣候變遷。|generate;violate
+The plan explains how to [mitigate] the damage if a chemical leaks into the river.|這項計畫說明化學品漏入河中時，如何減輕損害。|emit;generate
 
 @derive|v.|推導出；得出；源自（derive from）|3|rd
 The formula is [derived] from test data.|這個公式是從測試數據推導出來的。|neglect;imply

@@ -181,29 +181,38 @@ For food containers, only [virgin] plastic may be used, never scrap that was mel
 Clear parts turned yellow after we used regrind, so we went back to [virgin] material.|我們用了二次料後透明件變黃，所以又改回新料。|recycle;foam
 Recycled PET bottles are now almost as good as those made from [virgin] PET.|現在回收 PET 做的瓶子，幾乎和新料 PET 做的一樣好。|liquid;molten
 
-@recycle|v.|回收再利用|1
+@recycle|v.|回收再利用|1|env
 Please [recycle] your plastic bottles instead of throwing them in the trash.|請把塑膠瓶拿去回收，不要丟進垃圾桶。|waste;bury
 We grind and [recycle] the runners, so almost no material is wasted.|我們把流道料粉碎後回收再用，所以幾乎沒有浪費材料。|burn;scrap
 This bag is made from [recycled] plastic that used to be old fishing nets.|這個包包用回收塑膠製成，原料是舊漁網。|virgin;liquid
 Thermosets are hard to [recycle] because they cannot be melted again.|熱固性塑膠很難回收，因為無法再次熔化。|damage;scratch
 In Taiwan, people [recycle] paper, cans and plastic on the days the truck comes.|在台灣，回收車來的那幾天，民眾會把紙、罐子和塑膠拿去回收。|borrow;manufacture
 Our city [recycles] about half of its waste and burns the rest.|我們的城市大約回收一半的垃圾，其餘的燒掉。|spill;import
+We [recycle] all our cardboard boxes and steel scrap.|我們的紙箱和廢鋼全部回收。|emit;violate
+Please rinse the bottles before you [recycle] them.|瓶子請先沖洗再回收。|pollute;incinerate
+The cooling water is cleaned and [recycled] instead of going down the drain.|冷卻水淨化後回收再利用，而不是直接排掉。|contaminate;emit
 
-@recyclable|adj.|可回收的|2
+@recyclable|adj.|可回收的|2|env
 Rinse the [recyclable] bottles before you put them in the blue bin.|把可回收的瓶子沖一沖，再放進藍色回收桶。|poisonous;molten
 A cup made of paper and plastic together is not easily [recyclable].|紙和塑膠貼合在一起做成的杯子不容易回收。|explosive;magnetic
 If we use only one kind of plastic, the whole product becomes [recyclable].|如果只用一種塑膠，整個產品就能回收。|magnetic;poisonous
 The symbol with three arrows shows that the package is [recyclable].|三個箭頭的符號表示這個包裝可以回收。|fragile;flammable
 Greasy pizza boxes are not [recyclable], so put them in the normal trash.|油膩的披薩盒不能回收，所以請丟一般垃圾。|disposable;dirty
 The customer wants fully [recyclable] packaging, so we replaced the foam with cardboard.|客戶要求完全可回收的包裝，所以我們把泡棉換成紙板。|hazardous;leak
+All our packaging is now [recyclable], so please put it in the blue bin.|我們的包裝現在全都可以回收，所以請丟進藍色桶子。|hazardous;toxic
+Paper with food on it is not [recyclable], so throw it away with general waste.|沾到食物的紙不能回收，請和一般垃圾一起丟掉。|endangered;mandatory
+The customer asked us to replace foam with a [recyclable] material.|客戶要求我們把發泡材換成可回收的材料。|toxic;wasteful
 
-@biodegradable|adj.|可生物分解的|3
+@biodegradable|adj.|可生物分解的|3|env
 [Biodegradable] bags break down in the soil after several months.|可生物分解的袋子埋在土裡幾個月後就會分解。|waterproof;reinforced
 Normal plastic is not [biodegradable], so it stays in the ocean for hundreds of years.|一般塑膠不能生物分解，所以會在海洋裡留存數百年。|magnetic;harmful
 The forks are made from corn starch, so they are [biodegradable].|這些叉子用玉米澱粉製成，所以可以生物分解。|metallic;magnetic
 A [biodegradable] material is eaten by tiny living things in the soil.|可生物分解的材料會被土壤裡的微小生物吃掉。|toxic;heat-resistant
 Wood and paper are [biodegradable], while glass never breaks down in nature.|木頭和紙可以生物分解，而玻璃在自然界永遠不會分解。|transparent;digital
 We use [biodegradable] foam that breaks down quickly after it is buried in the ground.|我們使用可生物分解的泡棉，埋進土裡後很快就會分解。|fireproof;permanent
+This [biodegradable] hydraulic oil does less harm if it leaks into the river.|這款可生物分解的液壓油即使漏到河裡，傷害也比較小。|toxic;hazardous
+The bags are [biodegradable], so bacteria in the soil break them down.|這些袋子可生物分解，所以土壤中的細菌會把它們分解掉。|reusable;toxic
+Foam boxes are not [biodegradable] and stay in the sea for centuries.|保麗龍箱無法生物分解，會在海裡存在數百年。|hazardous;harmful
 
 @plasticizer|n.|塑化劑|3
 A [plasticizer] is added to make hard PVC soft and flexible.|添加塑化劑可以讓硬質 PVC 變得柔軟有彈性。|filler;flame retardant
@@ -830,13 +839,16 @@ The [tie bars] stretch slightly when the full clamping force is applied.|施加�
 Wipe the [tie bars] and add a thin layer of grease, because the platen slides on them.|擦乾淨大柱並塗上薄薄一層油脂，因為模板會在上面滑動。|cavity;runner
 Machines without [tie bars] leave more space for wide molds and robots.|沒有大柱的機台，能留更多空間給寬模具和機械手臂。|power cord;nozzle
 
-@chiller|n.|冰水機|3
+@chiller|n.|冰水機|3|env
 The [chiller] supplies 10-degree water to cool the mold.|冰水機供應 10 度的水來冷卻模具。|dryer;granulator
 On hot days the [chiller] cannot keep the water cold, and the cycle gets longer.|天氣熱時，冰水機沒辦法讓水維持低溫，週期就變長。|dryer;feeder
 The mold is too warm because the [chiller] stopped during the night.|模具太熱，因為冰水機在夜裡停了。|heater band;printer
 Connect the hoses from the [chiller] to the cooling channels of the mold.|把冰水機的水管接到模具的冷卻水路。|granulator;hopper
 We bought a bigger [chiller], because one unit must send cold water to six machines.|我們買了更大的冰水機，因為一台要供應冰水給六台機器。|feeder;oven
 Is the [chiller] running? The water going into the mold is 30 degrees.|冰水機有在運轉嗎？進模具的水有 30 度。|dryer;conveyor
+The old [chiller] uses more electricity than all the lights in the building.|那台舊冰水機的耗電量，比整棟大樓的燈還多。|solar panel;chimney
+Check the [chiller] for refrigerant leaks, because the gas warms the climate.|請檢查冰水機是否漏冷媒，因為這種氣體會使氣候變暖。|solar panel;landfill
+Set the [chiller] one degree higher to save about 3 percent of its power.|把冰水機的溫度調高一度，大約可省 3% 的用電。|chimney;dust collector
 
 @granulator|n.|粉碎機；造粒機|3
 The runners fall into the [granulator] and are cut into small pieces.|流道料掉進粉碎機，被切成小碎片。|dryer;chiller
@@ -1396,13 +1408,16 @@ If gas is [trapped] in the thick wall, bubbles will appear.|如果氣體被困�
 Check inside the robot fence before you lock it, so that nobody gets [trapped].|鎖上機器人圍籬前先檢查裡面，以免有人被困住。|hire;pay
 Three people were [trapped] in the elevator for an hour during the power outage.|停電時有三個人在電梯裡困了一個小時。|invite;invent
 
-@contaminate|v.|污染（使混入雜質）|2
+@contaminate|v.|污染（使混入雜質）|2|env
 A few PVC pellets can [contaminate] a whole bag of clean resin.|幾顆 PVC 塑膠粒就可能污染整袋乾淨的原料。|purify;measure
 Oil from the hose [contaminated] the parts, so the paint would not stick.|軟管漏出的油污染了零件，所以漆附著不上。|dry;weld
 Cover the regrind bin, or dust will [contaminate] the material.|二次料桶要蓋起來，不然灰塵會污染材料。|strengthen;filter
 The white parts are gray because old black resin [contaminated] the barrel.|白色零件變灰，因為舊的黑色塑膠污染了料管。|polish;insulate
 Use a separate scoop for each color so that you don't [contaminate] them.|每種顏色用各自的勺子，才不會互相污染。|recognize;inform
 Chemicals from the factory [contaminated] the river, and the fish died.|工廠的化學品污染了河川，魚都死了。|calibrate;cross
+Oil from the leaking tank [contaminated] the soil behind the workshop.|漏油的油槽污染了廠房後面的土壤。|conserve;insulate
+One dirty bottle can [contaminate] a whole bag of recyclable plastic.|一個髒瓶子就可能污染整袋可回收的塑膠。|conserve;decompose
+If the solvent reaches the well, it will [contaminate] the drinking water.|溶劑如果流到水井，就會污染飲用水。|conserve;filter
 
 # ── 產品與其他 ──
 @bottle|n.|瓶子|1
@@ -1513,29 +1528,38 @@ He bought his daughter a [toy] car for her birthday.|他買了一台玩具車給
 The [toy] broke on the first day, and the boy cried.|玩具第一天就壞了，小男孩哭了。|weather;meeting
 Pick up your [toys] and put them back in the box before dinner.|晚餐前把你的玩具收好，放回箱子裡。|shadow;weather
 
-@disposable|adj.|用完即丟的；拋棄式的|2
+@disposable|adj.|用完即丟的；拋棄式的|2|env
 [Disposable] gloves are used once and then thrown away.|拋棄式手套用一次就丟掉。|durable;reusable
 Bring your own cup, because we want to use fewer [disposable] ones.|請自備杯子，因為我們想減少使用免洗杯。|reusable;portable
 The nurse threw the [disposable] needle into the yellow box after one use.|護理師把拋棄式針頭用過一次後，丟進黃色盒子裡。|permanent;edible
 Plastic forks are [disposable], but metal ones can be washed and used for years.|塑膠叉子用完即丟，金屬叉子則可以洗了用好幾年。|durable;repairable
 This [disposable] razor costs ten dollars, so just buy a new one when it is dull.|這支拋棄式刮鬍刀十塊錢，鈍了就買新的。|mandatory;rechargeable
 The factory makes [disposable] lunch boxes that go into the trash after one meal.|這家工廠生產用過一餐就丟的免洗餐盒。|heavy-duty;reusable
+The office has banned [disposable] cups, so please bring your own.|辦公室已經禁用免洗杯，所以請自備杯子。|reusable;renewable
+[Disposable] gloves full of oil must go into the hazardous waste bin.|沾滿油的拋棄式手套必須丟進有害廢棄物桶。|renewable;sustainable
+Taiwan now limits the use of [disposable] tableware in restaurants to cut trash.|台灣現在限制餐廳使用免洗餐具，以減少垃圾。|reusable;endangered
 
-@reusable|adj.|可重複使用的|2
+@reusable|adj.|可重複使用的|2|env
 These plastic boxes are [reusable]; the customer sends them back to us when they are empty.|這些塑膠箱可重複使用，客戶用空之後會寄回給我們。|disposable;fragile
 A [reusable] bag can be washed and used hundreds of times.|可重複使用的袋子可以洗，能用上好幾百次。|disposable;broken
 Buy a [reusable] bottle and fill it again every morning.|買一個可重複使用的瓶子，每天早上再裝滿。|disposable;broken
 The straw is made of steel, so it is [reusable].|這支吸管是鋼做的，所以可以重複使用。|disposable;edible
 We changed from cardboard boxes to [reusable] plastic crates that last five years.|我們從紙箱改成可重複使用、能用五年的塑膠箱。|temporary;disposable
 The mold base is [reusable]: take out the old inserts and use it for the next project.|模座可重複使用：取出舊模仁，就能用在下一個案子。|molten;obsolete
+We ship parts to this customer in [reusable] plastic boxes that come back empty.|我們用可重複使用的塑膠箱出貨給這位客戶，空箱會再送回來。|hazardous;single-use
+Bring a [reusable] bag so that you do not need a new plastic one each time.|請自備可重複使用的袋子，就不必每次都拿新的塑膠袋。|toxic;hazardous
+The canteen gives a discount to people who bring [reusable] cups.|員工餐廳對自備環保杯的人提供折扣。|hazardous;single-use
 
-@landfill|n.|垃圾掩埋場|3
+@landfill|n.|垃圾掩埋場|3|env
 Trucks carry the city's trash to a [landfill], where it is covered with soil.|卡車把城市的垃圾載到掩埋場，再用土覆蓋。|lobby;warehouse
 Plastic buried in a [landfill] will still be there after 300 years.|埋在掩埋場裡的塑膠，三百年後都還會在。|showroom;booth
 The old [landfill] is full, and the city cannot bury any more trash there.|舊的掩埋場滿了，市府不能再把垃圾埋在那裡。|workshop;lobby
 We recycle all our scrap, so nothing goes to the [landfill].|我們回收所有廢料，所以沒有東西送去掩埋場。|laboratory;showroom
 The smell from the [landfill] is terrible when the wind blows from the east.|吹東風時，掩埋場傳來的味道很可怕。|library;calendar
 They closed the [landfill], covered it with soil, and built a park on top.|他們關閉掩埋場、用土覆蓋，再在上面蓋了公園。|vessel;refund
+Only 5 percent of our waste goes to the [landfill]; the rest is recycled or burned.|我們只有 5% 的廢棄物進掩埋場，其餘都回收或焚燒。|wetland;solar panel
+The city's [landfill] is almost full, so trash fees have gone up.|市府的掩埋場快滿了，所以垃圾處理費上漲。|chimney;habitat
+Methane from the old [landfill] is collected and burned to make electricity.|舊掩埋場產生的甲烷會收集起來燃燒發電。|solar panel;nature reserve
 
 @low-volume|adj.|少量（生產）的|3
 For [low-volume] production of 300 parts, an aluminum mold is good enough.|如果是 300 個零件的少量生產，鋁模就夠用了。|mass;automatic

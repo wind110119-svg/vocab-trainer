@@ -65,13 +65,16 @@ We send small orders by [truck] and large ones by train.|小訂單我們用卡�
 The [truck] broke down on the highway, so the delivery was late.|卡車在高速公路上拋錨，所以送貨晚了。|carton;address
 Please tie down the machine so it doesn't move on the [truck].|請把機器綁牢，免得在卡車上移動。|route;arrival
 
-@typhoon|n.|颱風|1
+@typhoon|n.|颱風|1|env
 The [typhoon] closed the port for two days, and our ship could not leave.|颱風讓港口關閉兩天，我們的船沒辦法開。|surcharge;label
 All flights were canceled because of the [typhoon].|因為颱風，所有航班都取消了。|signature;carton
 A strong [typhoon] is coming, so move the crates inside the warehouse.|強烈颱風要來了，把木箱搬進倉庫。|route;lead time
 The [typhoon] brought heavy rain, and water got into the warehouse.|颱風帶來大雨，倉庫進水了。|truck;surcharge
 Shipping in August is often delayed by [typhoons].|八月出貨常常因為颱風而延誤。|label;discount
 After the [typhoon] passed, the trucks were able to run again.|颱風過後，貨車又可以上路了。|warehouse;label
+The [typhoon] flooded the wastewater tanks and stopped the treatment plant.|颱風使廢水池淹水，處理廠因此停擺。|drought;heat wave
+Climate change may make each [typhoon] stronger and wetter.|氣候變遷可能使每個颱風更強、雨量更大。|drought;landfill
+Before a [typhoon] arrives, tie down the waste drums outside.|颱風來之前，要把室外的廢棄物桶綁好。|drought;pollutant
 
 @freight|n.|運費；貨運|2
 [Freight] from Keelung to Los Angeles has gone up by 30%.|基隆到洛杉磯的運費漲了 30%。|storage;signature
@@ -406,13 +409,16 @@ Fold the empty [cartons] flat and put them in the recycling bin.|把空紙箱折
 Use a stronger [carton], because this one can't hold 25 kg.|換堅固一點的紙箱，這個撐不住 25 公斤。|label;address
 The [carton] is marked "Fragile," so please put it on top.|這個紙箱上標示「易碎」，請放在最上面。|weight;border
 
-@packaging#1|n.|包裝（材料、方式）|2
+@packaging#1|n.|包裝（材料、方式）|2|env
 Better [packaging] would protect the surface from scratches.|包裝做好一點，就能避免表面刮傷。|address;weight
 Please keep the original [packaging] in case you need to return the product.|請保留原包裝，以免之後需要退貨。|destination;ETA
 The [packaging] is made from recycled paper, so it can be recycled again.|這個包裝是用再生紙做的，所以還能再回收。|tariff;weight
 We changed the [packaging] because too many parts were breaking on the way.|我們改了包裝，因為太多零件在途中損壞。|signature;border
 Remove all the [packaging] before you turn on the machine.|開機前，請先拆掉所有包裝材料。|address;weight
 [Packaging] adds about 3% to the total cost of each unit.|包裝讓每台的總成本增加約 3%。|border;signature
+The customer wants [packaging] made of recycled paper instead of foam.|客戶希望包裝用再生紙製成，不要用發泡材。|emission;electricity
+Lighter [packaging] cuts both waste and shipping emissions.|較輕的包裝能同時減少廢棄物和運輸排放。|sewage;pollution
+All plastic [packaging] sold in Germany must be registered there first.|在德國販售的所有塑膠包裝，都必須先在當地登記。|sediment;emission
 
 @packing list|n.|裝箱單|2
 The [packing list] shows what is inside each box.|裝箱單會列出每箱裡面有什麼。|tracking number;letter of credit
@@ -663,13 +669,16 @@ A mistake on the invoice delayed [customs clearance] for a week.|發票上的一
 After [customs clearance], the truck can take the container to our factory.|通關完成後，卡車就可以把貨櫃載到我們工廠。|net weight;tracking number
 Which documents do you need for [customs clearance] in Brazil?|在巴西通關需要哪些文件？|bubble wrap;typhoon
 
-@declaration|n.|申報（單）；聲明（書）|3
+@declaration|n.|申報（單）；聲明（書）|3|env
 The export [declaration] must be sent to customs before the ship leaves.|出口報單必須在開船前送交海關。|vessel;moisture
 The value on the customs [declaration] was lower than the real price.|報關單上的金額比實際價格低。|typhoon;border
 Please sign this [declaration] that the box contains no batteries.|請簽這份聲明書，聲明箱內沒有電池。|surcharge;depot
 A false [declaration] can lead to a large fine.|申報不實可能會被罰一大筆錢。|border;vessel
 The broker filled in the import [declaration] for our machine parts.|報關行幫我們的機器零件填了進口報單。|moisture;congestion
 Check the product code on the [declaration] before you submit it.|送出申報單之前，先核對上面的產品編號。|typhoon;vessel
+Please sign the [declaration] that your parts contain no conflict minerals.|請簽署聲明書，聲明貴公司的零件不含衝突礦產。|pollutant;landfill
+The [declaration] lists every restricted substance above 0.1 percent.|聲明書列出每一種含量超過 0.1% 的限用物質。|habitat;sediment
+Suppliers must renew their green [declaration] every year and attach test reports.|供應商每年必須更新環保聲明書，並附上測試報告。|landfill;pollutant
 
 @duty|n.|關稅|3
 You have to pay 5% [duty] on imported motors.|進口馬達要付 5% 的關稅。|weight;delivery

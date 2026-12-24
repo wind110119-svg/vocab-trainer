@@ -88,13 +88,16 @@ Please [invoice] us now for the first half of the order.|請先就前一半的�
 The amount on the [invoice] does not match the purchase order.|請款單上的金額和採購單不符。|catalog;sample
 Our accounting department pays all [invoices] on the 25th of each month.|我們會計部每月 25 號支付所有請款單。|quote;catalog
 
-@supplier|n.|供應商|1
+@supplier|n.|供應商|1|env
 We need to find a new [supplier] for hydraulic hoses.|我們需要找新的液壓軟管供應商。|invoice;sample
 Our main [supplier] in Taichung makes all our cylinders.|我們在台中的主要供應商生產所有的油壓缸。|budget;catalog
 The [supplier] raised prices by 8% because of higher steel costs.|因為鋼材成本上漲，供應商漲價 8%。|catalog;budget
 We compare at least three [suppliers] before buying.|購買前我們至少比較三家供應商。|deposit;deadline
 The [supplier] couldn't deliver on time, so we canceled the order.|供應商無法準時交貨，所以我們取消了訂單。|catalog;budget
 We visited the [supplier]'s factory to check their quality system.|我們去供應商的工廠查看他們的品質系統。|catalog;invoice
+We asked each [supplier] for the carbon footprint of its material.|我們向每家供應商索取其材料的碳足跡。|pollutant;regulator
+A [supplier] that breaks environmental laws may be removed from our list.|違反環保法規的供應商可能會從我們的名單中剔除。|permit;pollutant
+Our largest steel [supplier] now uses electric furnaces to cut emissions.|我們最大的鋼材供應商現在使用電爐來減少排放。|investor;inspector
 
 @negotiate|v.|談判；議價；協商|2|hr
 We need to [negotiate] a better price with the supplier.|我們需要跟供應商談出更好的價格。|approve;estimate
@@ -149,7 +152,7 @@ The R&D [budget] pays for prototypes, tests, and patent fees.|研發預算用來
 Half of the project [budget] was spent before the first experiment was finished.|第一個實驗還沒做完，專案預算就花掉一半了。|theory;patent
 Testing took longer than planned, so we asked for a bigger [budget].|測試花的時間比計畫久，所以我們要求增加預算。|abstract;hypothesis
 
-@estimate|n./v.|估計；估價|2|service
+@estimate|n./v.|估計；估價|2|service,env
 Can you give me a rough [estimate] of the cost?|可以給我一個大概的成本估計嗎？|deposit;receipt
 We [estimate] that the repair will take three days.|我們估計修理要三天。|approve;negotiate
 This is only an [estimate], not a final price.|這只是估價，不是最終價格。|invoice;inquiry
@@ -159,6 +162,9 @@ The engineer [estimated] the cost of the new mold at about NT$800,000.|工程師
 The technician gave me a repair [estimate] of NT$15,000 before he started.|技術員動工前先給我維修估價，一萬五千元。|symptom;toolbox
 We cannot [estimate] the repair cost until we open the gearbox.|打開齒輪箱之前，我們無法估算維修費用。|reassure;relocate
 The customer approved our [estimate], so we ordered the spare parts.|客戶同意了我們的估價，所以我們就訂了備品。|malfunction;vibration
+We had no meter, so we [estimated] the water use from the pump's running hours.|我們沒有水表，所以用泵浦的運轉時數估算用水量。|recycle;discharge
+This is only an [estimate]; the real emissions will be known after we get the bills.|這只是估計值，拿到帳單後才會知道實際排放量。|pollutant;permit
+Please [estimate] how many tonnes of CO2 the new boiler will save.|請估算新鍋爐可以減少多少公噸二氧化碳。|emit;insulate
 
 @approve|v.|核准；批准|1|verb
 The manager must [approve] all orders over $10,000.|超過一萬美元的訂單都需要主管核准。|estimate;deliver
@@ -379,13 +385,16 @@ Don't accept the first price; make a [counteroffer].|不要接受第一次報價
 The supplier accepted our [counteroffer] after two days.|供應商兩天後接受了我們的還價。|catalog;receipt
 After several [counteroffers], both sides agreed on $45 per piece.|來回還價幾次後，雙方同意每個 45 美元。|receipt;catalog
 
-@surcharge|n.|附加費|3|ship
+@surcharge|n.|附加費|3|ship,env
 There is a 3% [surcharge] for payment by credit card.|用信用卡付款要加收 3% 附加費。|deposit;subtotal
 The supplier added a fuel [surcharge] because oil prices went up.|油價上漲，所以供應商加了燃油附加費。|discount;deposit
 Orders below the MOQ have a [surcharge] of NT$500.|低於最小訂購量的訂單要加收新台幣 500 元。|subtotal;warehouse
 Is the steel [surcharge] included in this price?|這個價格有含鋼材附加費嗎？|discount;deposit
 We will remove the [surcharge] when the material price comes down.|原料價格降下來後，我們會取消附加費。|discount;deposit
 A [surcharge] of 20% applies to urgent orders.|急單要加收 20% 的附加費。|deadline;lead time
+The power company adds a [surcharge] in summer, when demand is high.|夏季用電需求高，電力公司會加收附加費。|landfill;pollutant
+The trucking company added a fuel [surcharge] because diesel prices went up.|因為柴油漲價，貨運公司加收了燃油附加費。|rebate;permit
+The steel mill now charges a green [surcharge] for low-carbon steel.|這家鋼廠現在對低碳鋼材加收綠色附加費。|pollutant;rebate
 
 @subtotal|n.|小計|2
 The [subtotal] is $4,800, and tax is $240.|小計 4,800 美元，稅金 240 美元。|lead time;discount
@@ -584,7 +593,7 @@ The customer's [cancellation] left us with 30 unfinished machines.|客戶取消�
 Please send written [cancellation] at least 30 days before the contract ends.|請在合約到期前至少 30 天以書面通知取消。|subtotal;catalog
 Due to [cancellations], we now have extra stock of this motor.|因為有訂單被取消，這款馬達現在多出一些庫存。|concession;signature
 
-@amend|v.|修改（文件、合約、訂單）|3|rd
+@amend|v.|修改（文件、合約、訂單）|3|rd,env
 Please [amend] the purchase order to show the new delivery date.|請修改採購單，改成新的交期。|acknowledge;authorize
 The contract was [amended] to include a price adjustment clause.|合約修改後納入了價格調整條款。|acknowledge;expedite
 We need to [amend] the quantity from 100 to 120.|我們需要把數量從 100 改成 120。|acknowledge;expedite
@@ -594,6 +603,9 @@ Any request to [amend] the specifications must be made in writing.|任何修改�
 We [amended] claim 1 by adding the word "flexible" to avoid the prior art.|我們在請求項 1 加上「可撓的」一詞來修正，以避開先前技術。|infringe;publish
 You may [amend] the application, but you may not add new technical content.|你可以修改申請案，但不能加入新的技術內容。|imitate;invent
 After the examiner's letter, the drawings were [amended] to show the missing part.|收到審查委員的信後，我們修改了圖式，補上漏掉的零件。|infringe;abandon
+The government [amended] the waste law to raise the fines for dumping.|政府修改了廢棄物法，提高傾倒的罰款。|pollute;recycle
+We [amended] the contract so that the supplier must report its emissions.|我們修改了合約，要求供應商必須申報排放量。|emit;contaminate
+Please [amend] the environmental policy to include our net zero target.|請修改環境政策，納入我們的淨零目標。|recycle;violate
 
 @blanket order|n.|長期總括訂單（分批交貨）|3
 We placed a [blanket order] for 10,000 screws, delivered 1,000 a month.|我們下了一萬支螺絲的總括訂單，每月交 1,000 支。|trial order;rush order
@@ -780,7 +792,7 @@ The [approved vendor list] is updated after every annual audit.|合格供應商�
 Two suppliers were removed from the [approved vendor list] because of late deliveries.|有兩家供應商因交貨延誤被移出合格名單。|price list;order confirmation
 Please check the [approved vendor list] before you send an RFQ.|發詢價單前請先查合格供應商名單。|order confirmation;subtotal
 
-@alternative|n./adj.|替代方案；替代的|2|adj,rd
+@alternative|n./adj.|替代方案；替代的|2|adj,rd,env
 If this valve is not available, please suggest an [alternative].|如果這個閥沒貨，請建議替代品。|concession;rebate
 We need an [alternative] supplier in case the main one fails.|我們需要一家替代供應商，以防主要那家出問題。|itemized;exclusive
 For this cover, aluminum is a lighter [alternative] to steel.|對這個蓋板來說，鋁是比鋼更輕的替代材料。|concession;clause
@@ -790,8 +802,11 @@ The [alternative] motor has a longer shaft, so we must change the coupling.|替�
 The adhesive is patented, so our engineers are testing an [alternative].|這種黏著劑有專利，所以我們的工程師正在測試替代品。|injunction;abstract
 We compared the main concept with two [alternatives] before the design freeze.|設計凍結之前，我們拿主要構想和兩個替代方案做比較。|inventor;lawsuit
 Licensing is an [alternative] to making and selling the product yourself.|授權是自己製造銷售產品之外的另一個選擇。|obstacle;equation
+Rail is a greener [alternative] to trucks for long distances.|長途運輸時，鐵路是比卡車更環保的替代方案。|pollutant;permit
+Is there an [alternative] to this toxic cleaner?|這種有毒的清潔劑有沒有替代品？|landfill;permit
+We use an [alternative] fuel made from wood waste instead of coal.|我們使用以廢木材製成的替代燃料來取代煤。|endangered;toxic
 
-@substitute|n./v.|替代品；替換|2|food,mat
+@substitute|n./v.|替代品；替換|2|food,mat,env
 Can we [substitute] this bearing with a cheaper one?|這個軸承可以換成比較便宜的嗎？|acknowledge;expedite
 Do not [substitute] any material without written approval.|沒有書面核准，不得替換任何材料。|acknowledge;bargain
 This seal is a good [substitute] for the original one.|這個油封是原廠件很好的替代品。|concession;signature
@@ -804,6 +819,9 @@ If you have no butter, you can [substitute] oil, but the taste will be different
 We [substituted] SUS316 for SUS304, because the machine will work near the sea.|因為機器會在海邊使用，我們用 SUS316 替換 SUS304。|sinter;quench
 Magnesium can be a [substitute] for aluminum when weight is critical.|重量很關鍵時，鎂可以作為鋁的替代品。|impurity;solvent
 Test the [substitute] steel first, because its hardenability may be different.|先測試替代的鋼材，因為它的硬化能可能不同。|liquid;rusty
+We are looking for a safe [substitute] for the banned refrigerant.|我們正在找一種安全的替代品，取代被禁用的冷媒。|pollutant;drought
+Biodiesel can [substitute] for normal diesel in these trucks.|這些卡車可以用生質柴油替代一般柴油。|comply;pollute
+Bamboo is a good [substitute] for plastic in spoons and straws.|用竹子替代塑膠來製作湯匙和吸管很不錯。|landfill;pollutant
 
 @equivalent|adj./n.|同等的；同等品|2|adj,mat,rd
 The drawing says to use an SKF 6205 bearing or [equivalent].|圖面上寫使用 SKF 6205 軸承或同等品。|exclusive;itemized
@@ -1210,13 +1228,16 @@ There is no [guarantee] that the parts will arrive before the holiday.|不保證
 The bank [guarantee] protects us if the supplier fails to deliver.|供應商交不出貨時，銀行擔保會保障我們。|rebate;surcharge
 We cannot [guarantee] the lead time during the typhoon season.|颱風季節期間，我們無法保證交期。|waive;deduct
 
-@commitment|n.|承諾；（採購）承諾量|2
+@commitment|n.|承諾；（採購）承諾量|2|env
 We need a firm [commitment] on the delivery date.|我們需要對交期的明確承諾。|rebate;warehouse
 The customer made a [commitment] to buy 1,000 units over two years.|客戶承諾兩年內購買 1,000 台。|rebate;surcharge
 Without a volume [commitment], we cannot give you this price.|沒有數量承諾，我們沒辦法給您這個價格。|SKU;surcharge
 Their [commitment] to quality is the reason we chose them.|他們對品質的堅持是我們選擇他們的原因。|SKU;subtotal
 We can't make any [commitments] until the budget is approved.|預算核准前，我們無法做任何承諾。|surcharge;SKU
 The supplier kept its [commitment] and delivered on time.|供應商信守承諾，準時交貨。|surcharge;catalog
+The president signed a [commitment] to reach net zero by 2050.|總經理簽署了承諾，要在 2050 年達到淨零。|landfill;pollutant
+Our environmental policy shows our [commitment] to preventing pollution.|我們的環境政策展現了我們對預防污染的承諾。|sediment;allergy
+A [commitment] to green power is easy to make but hard to keep.|承諾使用綠電很容易，要做到卻很難。|chimney;pollutant
 
 @stock#2|n.|庫存；存貨|1|ship
 We have 50 pumps in [stock] and can ship them tomorrow.|我們有 50 台泵浦庫存，明天就能出貨。|transaction;signature
@@ -1272,13 +1293,16 @@ Please buy enough spare parts before they [discontinue] the product.|在他們�
 We were not told that the valve was [discontinued] until we ordered it.|直到下單時，我們才知道那個閥停產了。|reconcile;waive
 The company [discontinued] its old pumps and launched a new series.|公司停產了舊款泵浦，推出了新系列。|reconcile;waive
 
-@replenish|v.|補充（庫存）|3
+@replenish|v.|補充（庫存）|3|env
 We [replenish] the screws on the assembly line every Monday.|我們每週一補充組裝線上的螺絲。|waive;terminate
 The supplier keeps stock at our site and [replenishes] it every week.|供應商在我們廠內放庫存，每週補貨。|waive;terminate
 It takes six weeks to [replenish] our stock of this valve.|這個閥的庫存要六週才補得回來。|waive;terminate
 Please [replenish] the safety stock before the holiday.|假期前請把安全庫存補足。|waive;terminate
 Stock is [replenished] automatically when it falls below 50.|庫存低於 50 時會自動補貨。|waive;terminate
 We couldn't [replenish] our stock because of the material shortage.|因為缺料，我們沒辦法補庫存。|waive;terminate
+Rain [replenishes] the groundwater that the town pumps out.|雨水會補充鎮上抽取的地下水。|insulate;emit
+We take fish faster than the ocean can [replenish] them.|我們捕魚的速度，比海洋補充的速度還快。|violate;emit
+The heavy rain in June [replenished] the reservoirs after the drought.|六月的大雨在乾旱之後補足了水庫的水量。|insulate;violate
 
 @shelf life|n.|保存期限；儲存壽命|2|chem,food
 This sealant has a [shelf life] of 12 months.|這種密封膠的保存期限是 12 個月。|lump sum;subtotal
@@ -1310,7 +1334,7 @@ Our distributor sells the machines on [consignment] and pays us after each sale.
 Every month, we report how many [consignment] parts we used.|我們每個月回報用了多少寄售零件。|remittance;transaction
 The [consignment] agreement says the parts belong to the supplier until we use them.|寄售協議規定零件在使用前都屬於供應商。|remittance;transaction
 
-@raw material|n.|原料；原物料|2|mfg,mat
+@raw material|n.|原料；原物料|2|mfg,mat,env
 [Raw material] prices went up by 15% this year.|今年原料價格上漲了 15%。|safety stock;lump sum
 We buy [raw materials] such as steel bars and plates.|我們採購鋼棒、鋼板等原料。|lump sum;credit note
 Delays in [raw material] supply have stopped our production.|原料供應延遲讓我們停產了。|lump sum;credit note
@@ -1320,6 +1344,9 @@ We test every batch of [raw material] before production.|生產前我們會測�
 Test the hardness of the [raw material] before you start rough machining.|粗加工開始前，先測試原料的硬度。|tensile test;case depth
 Iron ore, coke, and limestone are the [raw materials] for making steel.|鐵礦石、焦炭和石灰石是煉鋼的原料。|mechanical properties;trace element
 Keep the [raw material] sorted by heat number, so the steels do not get mixed up.|原料要按爐號分類存放，鋼材才不會混在一起。|surface finish;boiling point
+Using scrap as a [raw material] saves energy and reduces mining.|用廢料當原料可以節省能源並減少採礦。|greenhouse gas;power plant
+The carbon footprint starts with the [raw material], such as iron ore.|碳足跡從鐵礦等原料開始計算。|power plant;carbon credit
+We need to know which country each [raw material] comes from.|我們必須知道每種原料來自哪個國家。|greenhouse gas;carbon footprint
 
 @consumables|n.|耗材|3|service
 Filters, oil and grinding wheels are [consumables] that we buy every month.|濾芯、機油和砂輪是我們每個月都要買的耗材。|remittance;requisition
@@ -1475,7 +1502,7 @@ We looked for a [drop-in replacement] when the motor was discontinued.|馬達停
 A [drop-in replacement] saves us from redrawing the assembly.|直接替換品讓我們不用重畫組立圖。|credit note;lump sum
 This bearing is not a [drop-in replacement] because its width is 2 mm larger.|這個軸承寬度多了 2 mm，所以不能直接替換。|credit note;lump sum
 
-@end of life|n.|產品停產；生命週期結束（EOL）|3
+@end of life#1|n.|產品停產；生命週期結束（EOL）|3
 The PLC has reached [end of life], so we must choose a new model.|這款 PLC 已經停產，所以我們必須選新機型。|lump sum;price range
 The supplier sent an [end of life] notice for this servo motor.|供應商寄來這款伺服馬達的停產通知。|lump sum;price range
 After [end of life], spare parts will be available for only two more years.|停產後，備品只會再供應兩年。|lump sum;price range

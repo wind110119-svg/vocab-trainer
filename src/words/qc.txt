@@ -209,7 +209,7 @@ We [calibrate] the robot with a laser tracker after every crash.|每次碰撞之
 [Calibrate] the camera again if you change the lens or the height.|如果更換鏡頭或高度，就要重新校正相機。|lubricate;recycle
 The mass flow controller was not [calibrated], so the film came out too thick.|質量流量控制器沒有校正，所以薄膜變得太厚。|polish;pack
 
-@traceability|n.|可追溯性|3|mat
+@traceability|n.|可追溯性|3|mat,env
 Lot numbers give us full [traceability] from raw material to finished machine.|批號讓我們從原料到整台機器都能完整追溯。|repeatability;resolution
 Without [traceability], we cannot find which machines used the bad bolts.|沒有可追溯性，我們就找不到哪些機台用了那批不良螺栓。|repeatability;resolution
 The customer requires [traceability] for every pressure part.|客戶要求每個受壓件都要能追溯。|repeatability;resolution
@@ -219,6 +219,9 @@ Marking a serial number on each part improves [traceability].|在每個零件上
 Stamping the heat number on each cut piece keeps the [traceability] of the steel.|在每塊切下的料上打印爐號，能保持鋼材的可追溯性。|toughness;purity
 The bar has no heat number, so its [traceability] is lost, and we cannot use it.|這支棒材沒有爐號，失去了可追溯性，所以不能使用。|ductility;hardness
 For [traceability], record which billet each forging was made from.|為了可追溯性，要記錄每個鍛件是用哪塊胚料做的。|corrosion;elasticity
+Good [traceability] lets us prove which mine the metal came from.|良好的可追溯性讓我們能證明金屬來自哪座礦場。|pollution;combustion
+The EU wants full [traceability] of batteries, from the raw material to recycling.|歐盟要求電池從原料到回收都要能完整追溯。|contamination;emission
+Without [traceability], we cannot show that the wood was cut legally.|沒有可追溯性，我們就無法證明木材是合法砍伐的。|combustion;pollution
 
 @traceable|adj.|可追溯的|3
 Every part must be [traceable] to its material lot.|每個零件都必須能追溯到它的材料批次。|defective;acceptable
@@ -295,7 +298,7 @@ Without a [checklist], it is easy to forget a step.|沒有檢查表，很容易�
 The inspector signs the [checklist] when everything is OK.|全部沒問題時，檢驗員會在檢查表上簽名。|lot;sampling
 Please update the [checklist] after the design change.|設計變更後，請更新檢查表。|lot;sampling
 
-@sampling|n.|抽樣|2|pack
+@sampling|n.|抽樣|2|pack,env
 We use [sampling] instead of checking every part.|我們用抽樣，而不是每個零件都檢查。|checklist;rework
 [Sampling] saves time, but some defects may not be found.|抽樣可以省時間，但有些不良可能抓不到。|rework;checklist
 The [sampling] size depends on the lot size.|抽樣數量取決於批量大小。|rework;checklist
@@ -305,6 +308,9 @@ After three good lots, we can reduce [sampling] to five pieces.|連續三批良�
 Pulling a wire destroys it, so this check is done only by [sampling].|拉線會把線弄斷，所以這項檢查只能用抽樣進行。|100% inspection;calibration
 Our [sampling] is five units per lot for the shear test.|推力測試我們每批抽樣五顆。|yield;recurrence
 With [sampling], we may miss a problem that affects only a few chips.|用抽樣的話，我們可能會漏掉只影響少數晶片的問題。|100% inspection;traceability
+Water [sampling] is done at the outlet once a month by an outside lab.|外部實驗室每月在排放口進行一次水質採樣。|pollution;recycling
+Air [sampling] near the paint line showed that solvent levels were safe.|塗裝線附近的空氣採樣顯示，溶劑濃度在安全範圍內。|pollution;insulation
+Soil [sampling] at ten points found no oil under the old tank.|在十個點採集土壤樣本後，沒有在舊油槽下方發現油。|erosion;treatment
 
 @sampling plan|n.|抽樣計畫|3
 Our [sampling plan] for incoming parts follows ISO 2859-1.|我們進料的抽樣計畫依照 ISO 2859-1。|lot number;disposition
@@ -550,7 +556,7 @@ Please record the final [disposition] on the nonconformance report.|請把最後
 The engineer's [disposition] was to rework the holes.|工程師的處置是把孔重工。|AQL;checklist
 What is the [disposition] of the 50 rusty shafts?|那 50 根生鏽的軸要怎麼處置？|AQL;Cpk
 
-@sort#1|v.|挑選；分類|2|pack
+@sort#1|v.|挑選；分類|2|pack,env
 We need two people to [sort] 3,000 parts by tomorrow.|我們需要兩個人在明天之前挑完 3,000 件零件。|calibrate;fail
 The supplier sent a team to [sort] the parts at our warehouse.|供應商派了一組人到我們倉庫挑料。|calibrate;fail
 [Sort] out the parts with burrs and put them in this box.|把有毛邊的零件挑出來，放進這個箱子。|calibrate;fail
@@ -560,6 +566,9 @@ We [sorted] the bolts by length using a simple gauge.|我們用一個簡單的�
 The handler [sorts] the tested chips into five trays by speed.|分類機把測試後的晶片依速度分到五個托盤。|calibrate;audit
 [Sort] the good chips from the bad ones before you pack them.|包裝之前，先把良品晶片和不良品分開。|measure;conform
 We [sorted] 5,000 units by hand, because the marking machine had mixed two lots.|我們用人工挑選了 5,000 顆，因為刻印機把兩批混在一起了。|calibrate;conform
+Please [sort] the trash into paper, plastic, and metal before you throw it away.|丟垃圾前，請先分成紙類、塑膠和金屬。|pollute;emit
+Machines at the recycling plant [sort] bottles by color and material.|回收廠的機器依顏色和材質將瓶子分類。|contaminate;emit
+If the scrap is not [sorted], the recycler will pay us less.|如果廢料沒有分類，回收商付給我們的錢會比較少。|pollute;violate
 
 @use-as-is|adj.|照原樣使用（特採）|3
 The customer approved a [use-as-is] decision for the 20 parts with small scratches.|客戶核准這 20 個有小刮傷的零件照原樣使用。|traceable;nonconforming
@@ -1016,13 +1025,16 @@ The [ISO] audit is scheduled for next month.|ISO 稽核排在下個月。|CMM;bu
 We need to update our procedures for the new [ISO] version.|我們需要因應新版 ISO 更新程序文件。|AQL;dent
 Keeping our [ISO] certificate takes a lot of paperwork.|要維持 ISO 證書，需要做很多文書工作。|CMM;outlier
 
-@audit|n./v.|稽核|2
+@audit|n./v.|稽核|2|env
 The customer will [audit] our factory next week.|客戶下週會來稽核我們工廠。|auditor;inspector
 The customer's [audit] found three minor nonconformities in our warehouse.|客戶的稽核在我們倉庫發現三項輕微不符合事項。|calibrate;checklist
 We [audit] each key supplier once a year.|我們每年稽核每家主要供應商一次。|auditor;inspector
 Prepare all the records before the [audit] starts.|稽核開始前，把所有紀錄準備好。|calibrate;sort
 The [audit] lasted two days and covered every department.|稽核進行了兩天，涵蓋了每個部門。|auditor;checklist
 We passed the [audit] with no major findings.|我們通過了稽核，沒有重大缺失。|auditor;checklist
+The customer will [audit] our environmental management system next month.|客戶下個月會稽核我們的環境管理系統。|pollute;recycle
+During the ISO 14001 [audit], they looked at how we store waste oil.|ISO 14001 稽核期間，他們查看了我們如何存放廢油。|drought;emission
+The [audit] found that two waste drums had no labels.|稽核發現有兩個廢棄物桶沒有標籤。|permit;sediment
 
 @auditor|n.|稽核員|2
 The [auditor] asked to see our calibration records.|稽核員要求看我們的校正紀錄。|caliper;checklist
@@ -1059,7 +1071,7 @@ Every theory begins with an [observation], such as an apple falling from a tree.
 Careful [observation] of the first test showed that the leak starts at the corner.|仔細觀察第一次測試後，發現洩漏是從角落開始的。|litigation;ownership
 Write down each [observation] at once, before you try to explain it.|每個觀察都要立刻寫下來，之後再試著解釋。|patent;competitor
 
-@evidence|n.|證據；佐證|2|rd
+@evidence|n.|證據；佐證|2|rd,env
 Please show [evidence] that the operator has been trained.|請出示操作員已經受訓的證據。|disposition;calibration
 The auditor needs objective [evidence], not just your word.|稽核員需要的是客觀證據，而不只是你的說法。|disposition;containment
 We have no [evidence] that the parts were inspected.|我們沒有證據顯示這些零件有被檢驗過。|containment;outlier
@@ -1069,6 +1081,9 @@ Keep the broken part as [evidence] for the claim.|把壞掉的零件留下來，
 The email from 2016 is strong [evidence] that they knew about our patent.|2016 年的這封電子郵件是有力的證據，證明他們知道我們的專利。|damage;royalty
 There is no [evidence] that the new coating works better; the two groups gave equal results.|沒有證據顯示新塗層比較好，兩組的結果一樣。|doubt;funding
 A scientist changes her mind when the [evidence] shows that she was wrong.|當證據顯示自己錯了，科學家就會改變想法。|copyright;invention
+Please provide [evidence], such as bills and photos, for each environmental claim.|每項環保宣稱都請提供佐證，例如帳單和照片。|pollution;refrigerant
+There is strong [evidence] that human activity is warming the planet.|有強力的證據顯示，人類活動正在使地球暖化。|legislation;combustion
+The inspector took photos as [evidence] that waste had been buried there.|稽查員拍照作為該處曾掩埋廢棄物的證據。|disposal;resource
 
 @procedure|n.|程序；作業程序|2
 Follow the [procedure] when you find a nonconforming part.|發現不合格品時，要照程序處理。|evidence;finding
@@ -1111,7 +1126,7 @@ The [management review] decided to buy a new CMM.|管理審查決定購買一台
 Keep the minutes of the [management review] as a record.|把管理審查的會議記錄留存下來。|outlier;dent
 Quality objectives are set and reviewed at the [management review].|品質目標是在管理審查中訂定和檢討的。|containment;outlier
 
-@certificate|n.|證書；證明書|2|mat,hr
+@certificate|n.|證書；證明書|2|mat,hr,env
 Please send the material [certificate] with each shipment.|每批出貨請附上材質證明。|certified;finding
 The calibration [certificate] shows the date and the results.|校正證書上有日期和校正結果。|certified;finding
 Our ISO [certificate] is valid until next June.|我們的 ISO 證書有效期到明年六月。|certified;finding
@@ -1124,8 +1139,11 @@ A type 3.1 [certificate] is signed by the inspection department of the mill.|3.1
 You need a first aid [certificate] before you can be the safety leader of your shift.|要擔任班次的安全負責人，你必須先有急救證書。|résumé;salary
 Everyone who finishes the training course gets a [certificate] with their name on it.|完成訓練課程的每個人，都會拿到一張印有姓名的證書。|warning;payslip
 Please bring your degree [certificate] and ID card on your first day.|第一天上班時，請攜帶畢業證書和身分證。|badge;résumé
+Please attach your ISO 14001 [certificate] to the environmental questionnaire.|請在環境問卷中附上貴公司的 ISO 14001 證書。|landfill;pollutant
+The [certificate] proves that 1,000 kilowatt-hours came from solar power.|這張憑證證明有 1,000 度電來自太陽能。|landfill;sediment
+The waste company sends us a [certificate] after our solvent has been destroyed.|廢溶劑銷毀後，廢棄物處理公司會寄給我們一份證明書。|pollutant;scrubber
 
-@certification|n.|認證|2|hr
+@certification|n.|認證|2|hr,env
 We got ISO 9001 [certification] in 2015 after a long audit.|我們在 2015 年經過一場漫長的稽核，取得 ISO 9001 認證。|certified;certificate
 [Certification] by a third party takes about six months.|由第三方進行的認證大約要花六個月。|certified;certificate
 The product needs CE [certification] before it can be sold in Europe.|產品必須取得 CE 認證，才能在歐洲銷售。|certified;outlier
@@ -1135,22 +1153,31 @@ We lost our [certification] because of repeated major findings.|因為一再出�
 A welding [certification] can raise your salary by several thousand dollars a month.|有焊接認證，每個月的薪水可以多好幾千元。|violation;absence
 The company pays the exam fee if you get a professional [certification].|如果你考取專業認證，公司會補助報名費。|complaint;violation
 This job requires a [certification] in accounting, so please attach a copy.|這份工作要求會計認證，所以請附上影本。|mistake;promotion
+We received ISO 14001 [certification] for our environmental management system.|我們的環境管理系統取得了 ISO 14001 認證。|pollution;combustion
+The customer prefers paper with FSC [certification], which protects forests.|客戶偏好有 FSC 認證的紙張，這項認證有助於保護森林。|erosion;emission
+Without energy management [certification], we may lose points in the customer's ESG review.|沒有能源管理認證，我們在客戶的 ESG 評核中可能會被扣分。|pollution;contamination
 
-@certified|adj.|經認證的；合格的|2
+@certified|adj.|經認證的；合格的|2|env
 Only [certified] welders can work on pressure parts.|只有通過認證的焊工可以焊受壓件。|certificate;certification
 Our testing lab is [certified] to ISO 17025 for pressure tests.|我們的測試實驗室在耐壓測試項目上通過 ISO 17025 認證。|certificate;certification
 The parts must come from a [certified] supplier.|零件必須來自通過認證的供應商。|certificate;certification
 He became a [certified] auditor last year after a five-day course.|他去年上完五天的課程，成為合格的稽核員。|certificate;certification
 All our gauges are calibrated by a [certified] lab.|我們所有的量具都由通過認證的實驗室校正。|certificate;certification
 These bolts are [certified] to grade 10.9 by the maker.|這批螺栓經製造商認證為 10.9 級。|certificate;certification
+The wood comes from a [certified] forest that replaces every tree it cuts.|木材來自經認證的森林，每砍一棵樹就會補種一棵。|wasteful;hazardous
+Only a [certified] lab may test our wastewater for the government report.|只有合格的實驗室才能為政府申報檢測我們的廢水。|disposable;recyclable
+Is your steel supplier [certified] to ISO 14001?|貴公司的鋼材供應商有取得 ISO 14001 認證嗎？|recyclable;toxic
 
-@compliance|n.|符合；遵循|3
+@compliance|n.|符合；遵循|3|env
 The customer asked for proof of RoHS [compliance].|客戶要求提供符合 RoHS 的證明。|comply;conform
 We check [compliance] with the safety standard before shipment.|出貨前，我們會檢查是否符合安全標準。|comply;conform
 The audit checks our [compliance] with ISO 9001.|稽核會檢查我們是否符合 ISO 9001。|comply;conform
 [Compliance] with the drawing is the minimum requirement.|符合圖面是最基本的要求。|comply;conform
 Each part comes with a certificate of [compliance].|每個零件都附有符合性證明。|comply;conform
 The new law makes [compliance] more expensive for small companies.|新法規讓小公司要合規的成本變得更高。|comply;conform
+The environmental team checks our [compliance] with air and water laws every month.|環保團隊每個月檢查我們是否遵守空氣和水的法規。|comply;pollute
+Please sign the REACH [compliance] statement and send it back with the test report.|請簽署 REACH 符合性聲明，並連同測試報告寄回。|pollution;filtration
+The new filter brought our emissions into [compliance] with the legal limit.|新的過濾器讓我們的排放符合法定限值。|ventilation;combustion
 
 @conform|v.|符合（規定）|3|mat
 All parts must [conform] to the latest revision of the drawing.|所有零件都必須符合最新版的圖面。|compliance;certified
@@ -1194,7 +1221,7 @@ List the customer's [requirements] first, and then start to sketch concepts.|先
 Being new is only the first [requirement] for a patent.|新穎只是取得專利的第一項要求。|setback;inventor
 The concept meets every [requirement] except cost, so we need cheaper parts.|這個構想符合成本以外的所有要求，所以我們需要更便宜的零件。|inventor;setback
 
-@record#2|n./v.|紀錄；記錄|1|it,rd
+@record#2|n./v.|紀錄；記錄|1|it,rd,env
 Keep a [record] of every measurement you take on this part.|這個零件你量的每一筆數值都要留下紀錄。|evidence;finding
 Please [record] the results on the inspection sheet.|請把結果記錄在檢驗表上。|evidence;finding
 Calibration [records] must be kept for five years.|校正紀錄必須保存五年。|finding;outlier
@@ -1207,6 +1234,9 @@ The system does not let you delete a [record] after it is approved.|紀錄核准
 [Record] the date and the result of every experiment in your notebook.|把每次實驗的日期和結果都記錄在筆記本裡。|infringe;invent
 Our test [records] helped us show when the invention was made.|我們的測試紀錄幫助我們證明發明是何時完成的。|competitor;setback
 We [recorded] the temperature every minute and drew a curve from the data.|我們每分鐘記錄一次溫度，再用數據畫出曲線。|abandon;patent
+Keep a [record] of how much refrigerant you add to each chiller.|請記錄每台冰水機添加了多少冷媒。|landfill;chimney
+The waste [records] show that 12 tonnes of sludge left the plant in May.|廢棄物紀錄顯示，五月有 12 公噸污泥運出廠區。|chimney;scrubber
+Write the meter reading in the [record] on the first day of each month.|每月第一天請把電表讀數寫在紀錄上。|pollutant;sewer
 
 @control plan|n.|管制計畫|3
 The [control plan] lists what to check, how often, and with which gauge.|管制計畫列出要檢查什麼、多久檢查一次，以及用哪個量具。|fishbone diagram;Pareto chart

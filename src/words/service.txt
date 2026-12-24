@@ -480,15 +480,18 @@ It is cheaper to [overhaul] this pump than to buy a new one.|大修這台泵浦�
 During the annual [overhaul], all worn parts are replaced.|年度大修時，所有磨損的零件都會更換。|exclusion;foundation
 The tax system is old and needs a major [overhaul].|稅制很老舊，需要大幅翻修。|toolbox;interval
 
-@refurbish|v.|整修翻新|3
+@refurbish|v.|整修翻新|3|env
 We buy used machines, [refurbish] them, and sell them with a one-year warranty.|我們收購二手機器，整修翻新後附一年保固出售。|misuse;reassure
 The hotel was [refurbished] last year, so all the rooms look new.|飯店去年整修過，所以每個房間看起來都很新。|complain;diagnose
 A [refurbished] laptop costs half the price of a new one and works just as well.|整新筆電價格只要新機的一半，而且一樣好用。|torn;void
 The old lathe was cleaned, painted, and fully [refurbished] before the sale.|舊車床在出售前經過清潔、上漆和全面整修。|recall;deteriorate
 It will take a month to [refurbish] the 20-year-old injection machine.|整修翻新這台 20 年的射出機要花一個月。|reassure;reproduce
 They [refurbished] the office with new lights, carpets, and desks.|他們翻修了辦公室，換上新的燈、地毯和辦公桌。|reproduce;trace
+We [refurbish] old computers and give them to schools instead of throwing them away.|我們把舊電腦整修翻新後送給學校，而不是丟掉。|incinerate;pollute
+Buying a [refurbished] machine creates less carbon than making a new one.|購買整新機的碳排放比製造新機少。|contaminate;incinerate
+The old factory was [refurbished] with better insulation and LED lights.|舊廠房翻新，加了更好的隔熱和 LED 燈。|discharge;emit
 
-@retrofit|v./n.|（在舊設備上）加裝；改造升級|3|mech,auto
+@retrofit|v./n.|（在舊設備上）加裝；改造升級|3|mech,auto,env
 We [retrofitted] the old press with a modern safety light curtain.|我們在舊壓床上加裝了新型的安全光柵。|diagnose;compensate
 Instead of buying a new machine, the customer chose to [retrofit] a new controller.|客戶沒有買新機器，而是選擇加裝新的控制器。|reproduce;reassure
 The [retrofit] gave the 15-year-old machine a touch screen and lower energy use.|改造之後，這台 15 年的機器有了觸控螢幕，也更省電。|fault;malfunction
@@ -498,6 +501,9 @@ The building was [retrofitted] with steel braces after the earthquake.|地震之
 We [retrofitted] the old conveyor with a camera and a robot.|我們在舊輸送機上加裝了相機和機器人。|scrap;grease
 The control [retrofit] replaced a 20-year-old PLC but kept the mechanical parts.|這次控制系統改造換掉了用了 20 年的 PLC，但保留機械部分。|warranty;leak
 It is cheaper to [retrofit] the tool with a new vacuum pump than to buy a new one.|替機台換裝新的真空泵浦，比買新機台便宜。|contaminate;overload
+We [retrofitted] the old boiler with a new burner that uses less gas.|我們替舊鍋爐加裝了用氣較少的新燃燒器。|pollute;contaminate
+It costs less to [retrofit] the building with insulation than to build a new one.|替建築物加裝隔熱，比重新蓋一棟便宜。|pollute;dispose of
+The old lights were [retrofitted] with sensors to save electricity.|舊燈具加裝了感測器以節省電力。|contaminate;emit
 
 @swap|v./n.|對調；更換|2
 [Swap] the two sensors; if the fault moves, the sensor is bad, not the cable.|把兩個感測器對調，如果故障跟著跑，就是感測器壞了，不是線。|prolong;reassure
@@ -798,13 +804,16 @@ Tell the customers about the planned [shutdown] two weeks in advance.|提前兩�
 An emergency [shutdown] stops all the motors within one second.|緊急停機會在一秒內停下所有馬達。|training;handover
 
 # ── E. 安裝與試車 ──
-@on-site|adj./adv.|現場的；到現場|2|adj
+@on-site|adj./adv.|現場的；到現場|2|adj,env
 We offer [on-site] repair, so you don't have to send the machine back to us.|我們提供到場維修，您不用把機器寄回來。|void;dissatisfied
 The engineer will be [on-site] by noon to look at the leak.|工程師中午前會到現場查看漏油。|genuine;torn
 [On-site] training for your operators is included in the price.|價格包含到廠為作業員做教育訓練。|faulty;burnt
 The part was too big to move, so we welded it [on-site].|那個零件大到無法搬動，所以我們在現場焊接。|overseas;online
 Phone support is free, but [on-site] service costs US$100 an hour.|電話支援免費，但到場服務每小時 100 美元。|rusty;torn
 The factory has an [on-site] restaurant, so workers don't need to go out for lunch.|工廠裡就有餐廳，所以員工不用外出吃午餐。|intermittent;overseas
+The verifier made an [on-site] visit to check our boilers and meters.|查證員到現場訪視，檢查我們的鍋爐和電表。|disposable;endangered
+We treat the wastewater [on-site], so no trucks are needed to carry it away.|我們在廠內現場處理廢水，所以不需要卡車載走。|overseas;online
+The [on-site] solar system supplies a quarter of the electricity we use.|廠內的太陽能系統供應我們四分之一的用電。|faulty;endangered
 
 @service engineer|n.|維修工程師；服務工程師|2
 Our [service engineer] will visit your factory on Tuesday to check the pump.|我們的維修工程師星期二會到貴廠檢查泵浦。|repair kit;service contract

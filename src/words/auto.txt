@@ -387,7 +387,7 @@ The yellow light on the [signal tower] tells the operator that parts are running
 The customer wants a buzzer on top of the [signal tower], besides the three colors.|除了三種顏色，客戶還要在三色警示燈頂端加裝蜂鳴器。|foreline;ball screw
 Mount the [signal tower] on the highest point of the machine so everyone notices it.|把三色警示燈裝在機器的最高處，讓大家都注意得到。|drip pan;anchor bolt
 
-@footprint|n.|（設備的）佔地面積|2|mfg,semi
+@footprint#1|n.|（設備的）佔地面積|2|mfg,semi
 Cleanroom space is expensive, so customers want machines with a small [footprint].|無塵室空間很貴，所以客戶想要佔地面積小的機台。|torque;payload
 The new model has the same output but takes up a 20 percent smaller [footprint].|新機型產出相同，佔地面積卻小了 20%。|voltage;cycle time
 We put the cabinet on top of the machine to reduce its [footprint].|我們把電控箱放在機器上方，以縮小佔地面積。|height;resolution
@@ -985,13 +985,16 @@ Change the photo to [grayscale] before you print it on a black-and-white printer
 Red and green can look the same in [grayscale], so the camera may mix up the two wires.|紅色和綠色在灰階下可能看起來一樣，所以相機可能會把兩條電線搞混。|full screen;color
 The software converts the color picture to [grayscale] to make the calculation faster.|軟體把彩色圖片轉成灰階，讓運算更快。|audio;metric
 
-@threshold|n.|門檻值；臨界值|2|qc,elec
+@threshold|n.|門檻值；臨界值|2|qc,elec,env
 Any pixel darker than the [threshold] is counted as part of a defect.|任何比門檻值暗的像素，都算是缺陷的一部分。|lens;keyboard
 If the vibration goes above the [threshold], the machine sends an alarm.|如果振動超過門檻值，機器就會發出警報。|warranty;gearbox
 Set the [threshold] a little lower, because the sensor is missing some small parts.|把門檻值設低一點，因為感測器漏掉了一些小零件。|network;gearbox
 The [threshold] is too strict, so many good parts are rejected.|門檻值太嚴格，所以很多良品被剔除。|lighting;gearbox
 Orders above the [threshold] of NT$100,000 need the manager's approval.|超過新台幣十萬元門檻的訂單需要經理核准。|refund;deadline
 When the pressure falls below the [threshold], the pump starts again.|壓力低於門檻值時，泵浦會再次啟動。|outlet;pipe
+Companies above the 25,000-tonne [threshold] must report their emissions to the government.|排放量超過 25,000 公噸門檻的公司，必須向政府申報排放。|habitat;chimney
+The change was below the 3 percent [threshold], so we kept the old base year.|變動低於 3% 的門檻，所以我們維持原來的基準年。|landfill;pollutant
+A substance above the 0.1 percent [threshold] must be declared under REACH.|物質含量超過 0.1% 的門檻，就必須依 REACH 規定申報。|landfill;subsidy
 
 @edge detection|n.|邊緣偵測（找出影像中明暗交界的線）|3
 [Edge detection] finds the lines where the image changes from dark to bright.|邊緣偵測會找出影像由暗變亮的那些線。|leak test;data entry

@@ -1,11 +1,14 @@
 # 電子電機
-@electricity|n.|電；電力|1
+@electricity|n.|電；電力|1|env
 The machine uses a lot of [electricity] when the heaters are on.|加熱器開著時，這台機器很耗電。|resistance;polarity
 Never touch a damaged cable, because [electricity] can still flow through it.|不要碰損壞的電線，電還是可能從裡面流過。|insulation;frequency
 The factory pays more for [electricity] during peak hours in summer.|夏季尖峰時段，工廠的用電費率比較高。|resistance;insulation
 Static [electricity] can damage the chips on the control board.|靜電可能損壞控制板上的晶片。|frequency;insulation
 The typhoon cut off [electricity] to the whole industrial park for six hours.|颱風讓整個工業區停電六個小時。|insulation;resistance
 Our new solar panels produce enough [electricity] for all the office lights.|我們新裝的太陽能板發的電，足夠供應辦公室所有照明。|resistance;polarity
+All the [electricity] used in our office now comes from wind farms.|我們辦公室現在使用的電力全部來自風場。|refrigerant;exhaust
+Purchased [electricity] is the main source of our Scope 2 emissions.|外購電力是我們範疇二排放的主要來源。|wastewater;diesel
+Record the [electricity] use of each building in kilowatt-hours every month.|每個月以度數記錄每棟建築的用電量。|sewage;sludge
 
 @electrical|adj.|電的；電氣的|1|confuse
 Our [electrical] engineer will check the wiring diagram tomorrow morning.|我們的電控工程師明天早上會檢查配線圖。|waterproof;rechargeable
@@ -113,7 +116,7 @@ The size of the [conductor] depends on the current it carries.|導線的粗細�
 Metal is a [conductor], but plastic and rubber are not.|金屬是導體，塑膠和橡膠不是。|capacitor;transistor
 The bare [conductor] was touching the metal frame.|裸露的導線碰到了金屬機架。|capacitor;diode
 
-@insulation|n.|絕緣；絕緣層|2
+@insulation#1|n.|絕緣；絕緣層|2
 The cable [insulation] near the heater was cracked by the heat.|電纜的絕緣層被高溫弄裂了。|polarity;frequency
 Check the [insulation] resistance of the motor once a year.|每年檢查一次馬達的絕緣電阻。|frequency;setpoint
 Rats chewed through the [insulation] on the power cable.|老鼠把電源線的絕緣層咬破了。|polarity;resistance
@@ -467,13 +470,16 @@ Can the HMI [display] the cycle time in seconds?|人機介面能以秒為單位�
 The counter [displays] the number of parts produced today.|計數器顯示今天生產的零件數量。|dissipate;fluctuate
 The app [displays] prices in NT dollars by default.|這個 app 預設用新台幣顯示價格。|log in;encrypt
 
-@electric vehicle|n.|電動車|2
+@electric vehicle|n.|電動車|2|env
 An [electric vehicle] has fewer moving parts than a gasoline car.|電動車的運動零件比汽油車少。|power strip;light bulb
 We installed charging stations for [electric vehicles] in the employee parking lot.|我們在員工停車場裝了電動車充電站。|power strip;light bulb
 The battery is the most expensive part of an [electric vehicle].|電池是電動車最貴的零件。|solar panel;terminal block
 More customers are using our presses to make [electric vehicle] parts.|越來越多客戶用我們的壓床生產電動車零件。|power strip;light bulb
 It takes about eight hours to fully charge the [electric vehicle] at home.|在家把電動車充飽大約要八小時。|light bulb;cable tray
 Demand for [electric vehicles] is pushing up the price of copper.|電動車的需求正推高銅價。|power outage;light bulb
+[Electric vehicles] have no exhaust pipe, so they keep city air cleaner.|電動車沒有排氣管，所以能讓都市的空氣更乾淨。|power plant;solar panel
+We replaced ten company cars with [electric vehicles] to lower our Scope 1 emissions.|我們把十輛公司車換成電動車，以降低範疇一排放。|solar panel;fossil fuel
+The carbon footprint of an [electric vehicle] depends on how its electricity is made.|電動車的碳足跡取決於它所用的電力是如何生產的。|landfill;wind turbine
 
 @terminal#2|n.|端子；接線端|2
 Tighten every [terminal] in the panel after the machine has run for a month.|機器運轉一個月後，把配電盤裡每個端子都鎖緊一遍。|LED;magnet
@@ -724,7 +730,7 @@ The contacts of the old relay [spark] every time it switches.|那顆舊繼電器
 Grinding steel makes a lot of [sparks], so keep the oil away.|研磨鋼材會產生很多火花，所以油要遠離。|magnet;copper
 The [spark] from the motor brushes is normal for this type of motor.|這種馬達的碳刷產生火花是正常的。|fuse;magnet
 
-@noise|n.|雜訊；噪音|1|safety
+@noise|n.|雜訊；噪音|1|safety,env
 Electrical [noise] from the welder caused errors in the PLC.|電焊機的電氣雜訊讓 PLC 出現錯誤。|polarity;continuity
 The motor makes a strange [noise] when it slows down.|馬達減速時會發出奇怪的聲音。|continuity;setpoint
 A [noise] filter on the power line solved the problem.|在電源線上加裝雜訊濾波器解決了問題。|polarity;continuity
@@ -733,6 +739,9 @@ Customers complained about the high [noise] level of the pump.|客戶抱怨泵�
 The [noise] on the encoder signal disappeared after we fixed the ground.|我們把接地處理好之後，編碼器訊號上的雜訊就消失了。|polarity;continuity
 Long exposure to loud [noise] in the press shop can damage your hearing.|長時間暴露在沖壓廠的大噪音下會傷害聽力。|posture;ventilation
 We put the compressor in a separate room to reduce [noise] in the workshop.|我們把空壓機放在獨立房間，以降低工廠的噪音。|posture;ventilation
+The city measured the [noise] at our fence after the neighbors complained.|鄰居抱怨後，市政府在我們的圍牆邊量測噪音。|sewage;permit
+We built a wall around the cooling tower to block the [noise].|我們在冷卻水塔周圍築牆來阻隔噪音。|refrigerant;permit
+Night work was stopped because the [noise] kept people awake.|因為噪音讓人睡不著，夜間施工被叫停。|wastewater;drought
 
 @shield|n./v.|屏蔽；隔離層|2
 Connect the cable [shield] to ground at one end only.|電纜的屏蔽層只在一端接地。|coil;buzzer
@@ -863,13 +872,16 @@ All the lights on our Christmas tree [burned out] at once.|我們聖誕樹上的
 My hair dryer [burned out], so I have to buy a new one.|我的吹風機燒壞了，所以得買一台新的。|get along;check in
 The bulb in the fridge [burned out], and now it's dark inside.|冰箱裡的燈泡燒壞了，現在裡面黑漆漆的。|log in;grow up
 
-@power outage|n.|停電|1
+@power outage|n.|停電|1|env
 The [power outage] lasted three hours and stopped all production.|停電持續了三個小時，所有生產都停了。|light bulb;solar panel
 After a [power outage], check that every machine restarts safely.|停電之後，檢查每台機器都能安全地重新啟動。|power strip;solar panel
 The power company announced a planned [power outage] for Sunday morning.|電力公司公告週日上午計畫性停電。|light curtain;power strip
 The UPS keeps the server running during a short [power outage].|短暫停電時，UPS 能讓伺服器繼續運作。|power strip;solar panel
 We lost all the unsaved data because of the [power outage].|因為停電，所有沒存檔的資料都不見了。|cable tray;power strip
 The earthquake caused a [power outage] across the whole of central Taiwan.|地震造成整個中台灣停電。|power strip;solar panel
+The [power outage] stopped the wastewater pumps, and the tank nearly overflowed.|停電使廢水泵浦停擺，水槽差點滿出來。|carbon footprint;recycling bin
+Too much demand on a hot day can cause a [power outage].|炎熱的日子用電需求過高，可能會造成停電。|carbon credit;acid rain
+Our batteries can run the office for two hours during a [power outage].|停電時，我們的電池可供辦公室運作兩小時。|acid rain;carbon footprint
 
 @switch|n./v.|開關；切換|1
 The main [switch] is on the left side of the cabinet.|總開關在電控箱的左側。|resistor;buzzer
@@ -948,13 +960,16 @@ The program waits for user [input] before it continues.|程式會等使用者輸
 Check the user's [input] so nobody can enter letters in a number field.|要檢查使用者的輸入，才不會有人在數字欄位輸入字母。|browser;fuse
 If the [input] is wrong, the result will be wrong too.|輸入錯了，結果也會是錯的。|fuse;cursor
 
-@inverter|n.|變頻器|2
+@inverter|n.|變頻器|2|env
 The [inverter] controls the speed of the conveyor motor.|變頻器控制輸送帶馬達的轉速。|rectifier;thermostat
 Installing an [inverter] on the pump saved 30 percent of the energy.|泵浦加裝變頻器後，省了三成的能源。|rectifier;thermostat
 The [inverter] tripped with an overvoltage alarm when the motor stopped quickly.|馬達急停時，變頻器出現過電壓警報而跳脫。|rectifier;thermostat
 Set the acceleration time of the [inverter] to 3 seconds.|把變頻器的加速時間設成 3 秒。|rectifier;thermostat
 The [inverter] makes a high-pitched noise at low speed.|變頻器在低速時會發出高頻的聲音。|rectifier;thermostat
 Use a shielded motor cable between the [inverter] and the motor.|變頻器和馬達之間要用有屏蔽的馬達線。|rectifier;thermostat
+An [inverter] slows the fan motor when less cooling is needed, so it uses less power.|需要的冷卻較少時，變頻器會降低風扇馬達的轉速，因此比較省電。|membrane;scrubber
+Adding an [inverter] to the pump motor cut its energy use by 30 percent.|在泵浦馬達加裝變頻器後，能耗降低了三成。|chimney;landfill
+The government pays part of the cost if you add [inverters] to old motors.|在舊馬達加裝變頻器，政府會補助部分費用。|landfill;dust collector
 
 @servo motor|n.|伺服馬達|2|auto
 A [servo motor] moves the table to an exact position.|伺服馬達把工作台移動到精確的位置。|solar panel;terminal block
@@ -1270,21 +1285,27 @@ Metal walls block [wireless] signals in the factory.|工廠的金屬牆會擋住
 Use a cable instead of a [wireless] connection for the safety signals.|安全訊號要用有線連接，不要用無線連接。|three-phase;rechargeable
 Most new phones now support [wireless] charging on a small pad.|現在大部分新手機都支援放在小充電板上無線充電。|three-phase;analog
 
-@solar panel|n.|太陽能板|2
+@solar panel|n.|太陽能板|2|env
 We installed [solar panels] on the roof of the new warehouse.|我們在新倉庫的屋頂上裝了太陽能板。|power outage;terminal block
 Dust on the [solar panels] reduces their output.|太陽能板上的灰塵會降低發電量。|heat sink;power outage
 Each [solar panel] produces about 400 watts in full sun.|每片太陽能板在全日照下大約發電 400 瓦。|heat sink;terminal block
 The typhoon blew two [solar panels] off the roof.|颱風把兩片太陽能板吹離屋頂。|terminal block;circuit board
 The [solar panels] cover about 20 percent of our daytime electricity use.|太陽能板供應我們白天大約兩成的用電。|heat sink;terminal block
 Clean the [solar panels] with water, not with a hard brush.|太陽能板要用水清洗，不要用硬刷子。|heat sink;terminal block
+The [solar panels] on our roof supply 20 percent of the plant's electricity.|我們屋頂上的太陽能板供應廠區 20% 的電力。|scrubber;chimney
+Wash the [solar panels] twice a year, because dust blocks the sunlight.|太陽能板每年要清洗兩次，因為灰塵會擋住陽光。|boiler;motion sensor
+We rent our roof to a company that installs [solar panels] and sells green power.|我們把屋頂租給一家安裝太陽能板並販售綠電的公司。|sewer;heat pump
 
-@electricity bill|n.|電費單；電費|1
+@electricity bill|n.|電費單；電費|1|env
 Our [electricity bill] went up 15 percent after the rate increase.|電價調漲後，我們的電費多了 15%。|power factor;power outage
 The new compressor cut the monthly [electricity bill] by NT$30,000.|新空壓機讓每月電費少了三萬元。|power factor;power outage
 The [electricity bill] is highest in July and August.|七、八月的電費最高。|power factor;power outage
 Please send a copy of the [electricity bill] to accounting.|請把電費單影本寄給會計部。|power factor;power outage
 Running the heaters at night lowers the [electricity bill].|晚上開加熱器可以降低電費。|power factor;power outage
 The [electricity bill] shows both the energy used and the peak demand.|電費單上同時列出用電量和最高需量。|power factor;power outage
+Solar panels cut our [electricity bill] by NT$80,000 a month.|太陽能板讓我們每個月的電費減少八萬元。|carbon footprint;water shortage
+Attach the [electricity bills] for all twelve months to the carbon report.|請把十二個月的電費單全部附在碳報告後面。|power plant;ozone layer
+The [electricity bill] shows how many kilowatt-hours we used at peak times.|電費單上會顯示我們在尖峰時段用了多少度電。|ozone layer;water shortage
 
 @dissipate|v.|散（熱）；消散|3|pack
 The heat sink helps [dissipate] heat from the transistor.|散熱片幫助電晶體散熱。|energize;trigger

@@ -109,21 +109,27 @@ The new order should [boost] sales by about 10% next year.|這筆新訂單應該
 Rate cuts are expected to [boost] the housing market.|降息預計會提振房市。|sluggish;momentum
 The stock got a [boost] after a top analyst raised her target price.|一位知名分析師調高目標價後，這檔股票獲得提振。|percentage point;uncertainty
 
-@impact|n./v.|衝擊；影響|2
+@impact|n./v.|衝擊；影響|2|env
 Economists are studying the [impact] of the new tariffs on prices.|經濟學家正在研究新關稅對物價的影響。|momentum;billion
 The strong dollar had a negative [impact] on the company's overseas sales.|強勢美元對公司的海外銷售造成負面衝擊。|trend;billion
 Higher interest rates have [impacted] small businesses the most.|升息對小型企業衝擊最大。|offset;sluggish
 The [impact] of the earthquake on chip production was smaller than feared.|地震對晶片生產的衝擊比原本擔心的小。|percentage point;robust
 The company said the strike would have little [impact] on its profits.|公司表示，罷工對獲利的影響不大。|momentum;trillion
 Analysts say the rate cut will have a limited [impact] on the economy.|分析師說，降息對經濟的影響有限。|billion;sluggish
+We measured the [impact] of our packaging on the environment.|我們評估了我們的包裝對環境的影響。|permit;meter
+Switching to rail had a big [impact] on our transport emissions.|改用鐵路運輸，對我們的運輸排放有很大的影響。|permit;landfill
+The new plant will have little [impact] on the wetland nearby.|新工廠對附近的濕地影響不大。|quota;permit
 
-@uncertainty|n.|不確定性|2
+@uncertainty|n.|不確定性|2|env
 [Uncertainty] about trade policy is making companies delay investment.|貿易政策的不確定性讓企業延後投資。|momentum;trillion
 Investors dislike [uncertainty], so markets often fall before big elections.|投資人不喜歡不確定性，所以重大選舉前市場常會下跌。|robust;trillion
 The war has created a lot of [uncertainty] for exporters.|戰爭給出口商帶來很多不確定性。|billion;modest
 Because of the [uncertainty], the company did not give a forecast for next year.|由於不確定性太高，公司沒有提供明年的預測。|trillion;sluggish
 There is still great [uncertainty] about when the central bank will cut rates.|央行何時降息仍有很大的不確定性。|momentum;percentage point
 Gold prices tend to rise in times of [uncertainty].|在充滿不確定性的時期，金價往往會上漲。|sluggish;billion
+The report explains the [uncertainty] in the emissions data, about plus or minus 5 percent.|報告說明了排放數據的不確定性，約為正負 5%。|subsidy;landfill
+Using old meters increases the [uncertainty] of the final result.|使用老舊儀表會增加最終結果的不確定性。|drainage;compliance
+There is some [uncertainty] about when the new carbon rules will start.|新的碳規定何時開始實施，仍有些不確定。|consumption;pollution
 
 @sharp#1|adj.|急劇的；大幅的|2
 The company reported a [sharp] drop in profit last quarter.|公司公布上一季獲利大幅下滑。|robust;trillion
@@ -165,13 +171,16 @@ The strong dollar is expected to [weigh on] exports this year.|強勢美元預�
 Rising costs have [weighed on] profit margins at most airlines.|成本上升壓縮了多數航空公司的利潤率。|sluggish;trillion
 Political uncertainty at home is [weighing on] investor confidence.|國內的政治不確定性正打擊投資人信心。|momentum;robust
 
-@offset#2|v.|抵銷；彌補|3|verb
+@offset#2|v.|抵銷；彌補|3|verb,env
 Strong overseas sales [offset] weaker demand at home.|海外銷售強勁，抵銷了國內需求的疲弱。|sluggish;trillion
 Higher prices helped [offset] the rise in raw material costs.|調漲售價幫助抵銷原物料成本的上升。|robust;momentum
 Cost cuts could not fully [offset] the drop in sales.|削減成本無法完全抵銷銷售的下滑。|modest;billion
 The gains in tech stocks were [offset] by losses in banks.|科技股的漲幅被銀行股的跌幅抵銷。|sluggish;trend
 The tax cut will partly [offset] the impact of higher energy bills.|減稅可以部分抵銷能源費用上漲的衝擊。|robust;uncertainty
 Exporters use currency hedges to [offset] losses from a stronger local currency.|出口商利用匯率避險，來抵銷本國貨幣升值造成的損失。|momentum;sluggish
+The airline plants trees to [offset] the carbon from its flights.|這家航空公司種樹來抵銷航班的碳排放。|emit;pollute
+We bought carbon credits to [offset] the emissions we could not avoid.|我們購買碳權，以抵銷無法避免的排放。|violate;discharge
+Solar power [offset] only part of the extra electricity used by the new line.|太陽能發電只抵銷了新產線部分的額外用電。|pollute;litter
 
 @ease#1|v.|緩和；放緩；放寬|3
 Inflation [eased] to 2.1% in October, close to the central bank's target.|10 月通膨緩和至 2.1%，接近央行的目標。|robust;momentum
@@ -401,7 +410,7 @@ The dot-com [bubble] of 2000 is a lesson for today's investors.|2000 年的網�
 Many people lost their savings when the [bubble] burst.|泡沫破滅時，許多人失去了積蓄。|benchmark;stimulus
 Regulators are trying to stop a [bubble] from forming in the stock market.|主管機關正努力防止股市形成泡沫。|broker;benchmark
 
-@benchmark|n.|基準；指標|3|rd
+@benchmark|n.|基準；指標|3|rd,env
 The [benchmark] stock index rose 0.8% on Tuesday afternoon.|指標股價指數週二下午上漲 0.8%。|broker;bubble
 The central bank kept its [benchmark] interest rate at 2%.|央行把基準利率維持在 2%。|broker;portfolio
 The fund beat its [benchmark] for the fifth year in a row.|這檔基金連續第五年打敗它的比較基準。|bubble;sentiment
@@ -411,6 +420,9 @@ The company's new chip sets a new [benchmark] for performance.|公司的新晶�
 We used the market leader's machine as the [benchmark] for our new design.|我們以市場領導者的機器作為新設計的比較基準。|trademark;defendant
 The new pump beat the [benchmark] in noise and power, but not in price.|新泵浦在噪音和功率上勝過基準機種，但價格沒有。|plaintiff;patent
 Set a [benchmark] first, so everyone knows how good the new version must be.|先設定一個基準，讓大家知道新版必須做到多好。|patent;injunction
+We use the industry average as a [benchmark] for our energy use.|我們以產業平均作為能源用量的比較基準。|chimney;pollutant
+Compared with the [benchmark], our plant uses 20 percent less water per ton.|和基準相比，我們工廠每公噸產品的用水量少了 20%。|landfill;subsidy
+The best factory in the group is the [benchmark] for all the others on recycling.|集團內表現最好的工廠，是其他工廠在回收方面的標竿。|pollutant;landfill
 
 @portfolio#1|n.|投資組合|3
 Experts say you should spread your [portfolio] across stocks and bonds.|專家說投資組合應該分散在股票和債券上。|broker;benchmark
@@ -530,13 +542,16 @@ Profit fell for the second [quarter] in a row.|獲利連續第二季下滑。|an
 Economists expect growth to pick up in the first [quarter] of next year.|經濟學家預期明年第一季成長會加快。|analyst;dividend
 Sales usually peak in the last [quarter] because of holiday shopping.|由於假期購物，銷售通常在最後一季達到高峰。|analyst;inventory
 
-@annual|adj.|年度的；每年的|1|adj
+@annual|adj.|年度的；每年的|1|adj,env
 The company's [annual] revenue reached $10 billion last year.|公司去年年營收達到 100 億美元。|sluggish;profitable
 Inflation slowed to an [annual] rate of 2.4% in October.|10 月通膨的年增率放緩至 2.4%。|profitable;liability
 Shareholders will vote on the plan at the [annual] meeting in June.|股東將在 6 月的年度股東會上表決這項計畫。|profitable;sluggish
 The company publishes an [annual] report on its environmental impact.|公司每年發布一份環境影響報告。|profitable;sluggish
 Workers expect an [annual] pay rise of at least 3%.|勞工期待每年至少 3% 的加薪。|profitable;sluggish
 The company's [annual] sales target is NT$50 billion.|公司的年度銷售目標是 500 億台幣。|profitable;sluggish
+Our [annual] emissions are about 3,000 tonnes of CO2e.|我們每年的排放量約為 3,000 公噸二氧化碳當量。|biodegradable;recyclable
+The [annual] sustainability report is published every June.|年度永續報告書在每年六月發布。|toxic;disposable
+An [annual] check of the wastewater system is required by law.|法律規定廢水系統每年都要檢查一次。|renewable;endangered
 
 @forecast|n./v.|預測|1
 The central bank raised its growth [forecast] for this year to 3.5%.|央行把今年的經濟成長預測上調至 3.5%。|analyst;dividend
@@ -580,13 +595,16 @@ Revenue rose 40% [year-on-year] thanks to strong AI demand.|由於 AI 需求強�
 On a [year-on-year] basis, consumer prices rose 2.6% last month.|上個月消費者物價年增 2.6%。|profitable;quarter
 [Year-on-year] growth in orders has turned positive for the first time in a year.|訂單年增率一年來首度轉正。|profitable;liability
 
-@fiscal year|n.|會計年度；財政年度|2
+@fiscal year|n.|會計年度；財政年度|2|env
 The company's [fiscal year] ends in March, so results come out in May.|公司的會計年度在 3 月結束，所以業績在 5 月公布。|dividend;liability
 The government's budget for the next [fiscal year] includes more defense spending.|政府下個年度的預算增加了國防支出。|dividend;shareholder
 Sales for the [fiscal year] that ended in June rose 9%.|截至 6 月的會計年度銷售額成長 9%。|shareholder;inventory
 The company expects to return to profit in the next [fiscal year].|公司預期在下一個會計年度轉虧為盈。|dividend;analyst
 In Japan, many companies use a [fiscal year] that starts in April.|在日本，許多公司的會計年度從 4 月開始。|dividend;inventory
 The results for [fiscal year] 2026 will be released in February.|2026 會計年度的業績將在 2 月公布。|shareholder;inventory
+Our energy use in the last [fiscal year] was lower than in the year before.|我們上個會計年度的能源用量比前一年低。|power plant;ozone layer
+The company reports emissions by [fiscal year], from April to March.|這家公司依會計年度申報排放量，從四月到隔年三月。|supply chain;market share
+Next [fiscal year], we will spend NT$5 million on saving energy.|下個會計年度，我們會花五百萬元在節能上。|life cycle;power plant
 
 @outlook|n.|展望；前景|2
 The company gave a weak [outlook] for the next quarter.|公司對下一季給出疲弱的展望。|inventory;shareholder
@@ -668,7 +686,7 @@ The airline expects to become [profitable] again next year.|那家航空公司�
 Selling directly online is more [profitable] than selling through stores.|直接在網路上販售比透過實體店面更賺錢。|annual;year-on-year
 Only the most [profitable] factories will stay open after the restructuring.|重整後，只有最賺錢的工廠會繼續營運。|annual;sluggish
 
-@inventory|n.|庫存；存貨|2|ship
+@inventory#1|n.|庫存；存貨|2|ship
 Chipmakers are cutting [inventory] after a year of weak demand.|經過一年需求疲弱後，晶片廠正在去化庫存。|dividend;analyst
 High [inventory] forced the retailer to offer big discounts.|庫存過高迫使那家零售商大打折扣。|analyst;dividend
 Customers built up [inventory] ahead of the new tariffs.|客戶在新關稅上路前囤積庫存。|analyst;dividend
@@ -815,13 +833,16 @@ The [chipmaker] is building two new fabs in southern Taiwan.|這家晶片製造�
 TSMC is a large [chipmaker] that uses EUV for its most advanced nodes.|台積電是大型晶片製造商，在最先進的製程節點使用極紫外光。|retailer;photoresist
 We supply vacuum valves to a [chipmaker] that makes memory chips.|我們供應真空閥給一家生產記憶體晶片的製造商。|dopant;consumer
 
-@penalty|n.|罰款；處罰|2
+@penalty|n.|罰款；處罰|2|env
 The bank paid a [penalty] of $100 million for breaking money laundering rules.|那家銀行因違反洗錢防制規定而支付 1 億美元罰款。|valuation;layoff
 Companies that pay late face a [penalty] of 5% per month.|延遲付款的公司每月須繳 5% 的罰款。|stake;subsidiary
 Regulators can impose heavy [penalties] on firms that mislead investors.|主管機關可以對誤導投資人的公司處以重罰。|pension;subsidiary
 The carmaker agreed to pay a [penalty] to settle the emissions case.|那家車廠同意支付罰款，以和解排放案。|pension;valuation
 The court ordered the company to pay [penalties] and damages.|法院命令公司支付罰款和賠償金。|subsidiary;valuation
 Tax [penalties] for late filing can be higher than the tax itself.|延遲申報的稅務罰款可能比稅本身還高。|valuation;stake
+The [penalty] for illegal dumping includes a fine and up to five years in prison.|違法傾倒的處罰包括罰款和最高五年徒刑。|subsidy;rebate
+Taipower charges a [penalty] when our power use exceeds the contract capacity.|用電超過契約容量時，台電會收取罰款。|subsidy;dividend
+We paid a [penalty] for sending the waste report two months late.|我們因為晚了兩個月才提交廢棄物申報而繳了罰款。|dividend;grant
 
 @authorities|n.|當局；主管機關|2
 Chinese [authorities] ordered the company to stop selling the product.|中國當局下令該公司停止銷售該產品。|penalty;valuation
@@ -831,7 +852,7 @@ Local [authorities] approved the new factory after a long review.|經過長時�
 Financial [authorities] warned investors about risky crypto products.|金融主管機關警告投資人留意高風險的加密貨幣商品。|pension;stake
 The company said it is cooperating fully with the [authorities].|公司表示正全力配合主管機關調查。|valuation;penalty
 
-@regulation|n.|法規；監管|2|safety
+@regulation|n.|法規；監管|2|safety,env
 New [regulations] require banks to hold more capital.|新法規要求銀行持有更多資本。|valuation;stake
 Stricter [regulation] of the crypto industry is expected next year.|預計明年對加密貨幣產業的監管會更嚴格。|valuation;pension
 The company says environmental [regulations] have raised its costs.|公司表示環保法規提高了它的成本。|valuation;stake
@@ -840,6 +861,9 @@ The bank broke [regulations] on lending to related companies.|那家銀行違反
 Tech companies are lobbying against new [regulations] on artificial intelligence.|科技公司正在遊說反對新的人工智慧法規。|valuation;mortgage
 Fire safety [regulations] require two exits on every floor.|消防安全法規規定每層樓要有兩個出口。|posture;bandage
 Our new press was designed to meet Taiwan's safety [regulations].|我們的新壓床是依照台灣的安全法規設計的。|posture;bandage
+New [regulations] require factories to report their greenhouse gas emissions.|新法規要求工廠申報溫室氣體排放量。|pollutant;habitat
+The plant was fined because it broke a waste disposal [regulation].|這座工廠因違反廢棄物處理法規而被罰款。|landfill;chimney
+Check the local [regulations] on wastewater before you build the plating line.|興建電鍍線之前，要先查清楚當地的廢水法規。|sediment;habitat
 
 @restructuring|n.|重整；組織改造|3|hr
 The company announced a [restructuring] that will close three factories.|公司宣布一項將關閉三座工廠的重整計畫。|expansion;valuation
@@ -946,21 +970,27 @@ The government guarantees [deposits] of up to NT$3 million per person.|政府保
 Time [deposits] are popular with older savers because they are safe.|定存很受年長的儲蓄者歡迎，因為很安全。|penalty;mortgage
 The bank uses customer [deposits] to make loans to businesses.|銀行用客戶的存款來放款給企業。|mortgage;penalty
 
-@regulator#2|n.|監管機關；主管機關|3
+@regulator#2|n.|監管機關；主管機關|3|env
 Financial [regulators] fined the bank for weak controls on money laundering.|金融監管機關因洗錢防制不足而對那家銀行開罰。|subsidiary;lawsuit
 The [regulator] blocked the merger to protect competition.|監管機關為了保護競爭而否決了合併案。|subsidiary;pension
 [Regulators] are looking into the sharp rise in the stock price.|主管機關正在調查股價的急劇上漲。|pension;lawsuit
 The company must get approval from the [regulator] before it can sell the drug.|公司必須取得主管機關核准，才能販售這種藥物。|subsidiary;pension
 Banking [regulators] want lenders to hold more capital.|銀行監理機關希望放款機構持有更多資本。|lawsuit;mortgage
 The energy [regulator] approved a 10% rise in electricity prices.|能源主管機關核准電價調漲 10%。|subsidiary;lawsuit
+The [regulator] checks the air pollution data from our chimney every day.|主管機關每天查看我們煙囪的空污數據。|pollutant;supplier
+We must tell the [regulator] within one hour if chemicals leak into the river.|如果化學品漏入河川，我們必須在一小時內通報主管機關。|competitor;pollutant
+The environmental [regulator] gave the factory 30 days to fix the problem.|環保主管機關給工廠三十天改善問題。|distributor;pollutant
 
-@fine#2|n./v.|罰款；處以罰款|2
+@fine#2|n./v.|罰款；處以罰款|2|env
 The company paid a [fine] of $5 million for polluting the river.|公司因污染河川而繳了 500 萬美元罰款。|stake;valuation
 The bank was [fined] NT$10 million for selling risky products to elderly customers.|那家銀行因向年長客戶銷售高風險商品而被罰 1,000 萬元。|lawsuit;mortgage
 Regulators can [fine] companies up to 10% of their global sales.|主管機關最高可以處以企業全球營收 10% 的罰款。|lawsuit;subsidiary
 The airline received a record [fine] for delaying refunds to passengers.|那家航空公司因延遲退款給乘客而被處以創紀錄的罰款。|stake;mortgage
 The [fines] were small compared with the company's profits.|這些罰款與公司的獲利相比微不足道。|mortgage;subsidiary
 Companies that miss the deadline will face daily [fines].|錯過期限的公司將被按日處以罰款。|mortgage;stake
+The factory was [fined] NT$2 million for releasing dirty water into the river.|這家工廠因為把髒水排入河川，被罰款兩百萬元。|recycle;certify
+You may have to pay a [fine] if you do not report your emissions on time.|如果沒有準時申報排放量，可能要繳罰款。|subsidy;dividend
+The [fine] for burying waste illegally is much higher than the cost of treating it.|違法掩埋廢棄物的罰款，遠高於處理它的費用。|subsidy;sample
 
 @economy|n.|經濟；經濟體|1
 Taiwan's [economy] grew 4.5% last year, led by strong exports.|台灣經濟去年在出口強勁帶動下成長 4.5%。|economic;unemployment
@@ -1130,7 +1160,7 @@ Running a [deficit] means the government spends more than it collects in taxes.|
 The pension fund faces a [deficit] because it pays out more than it receives.|退休基金因為支出多於收入而面臨赤字。|surplus;boom
 Investors fear that large budget [deficits] will push up bond yields.|投資人擔心龐大的預算赤字會推升公債殖利率。|surplus;recovery
 
-@surplus|n.|盈餘；順差|2
+@surplus#1|n.|盈餘；順差|2
 Taiwan's trade [surplus] hit a record because of strong chip exports.|由於晶片出口強勁，台灣的貿易順差創新高。|deficit;stimulus
 The government had a budget [surplus] because tax revenue was higher than expected.|由於稅收高於預期，政府出現預算盈餘。|deficit;recession
 The country exports more than it imports, so it has a trade [surplus].|該國出口多於進口，因此有貿易順差。|deficit;stimulus
@@ -1164,7 +1194,7 @@ The company [supplies] chips to most of the world's phone makers.|公司供應�
 Housing [supply] has not kept up with population growth.|住宅供給跟不上人口成長。|subsidy;tariff
 Producers plan to cut [supply] to support prices.|生產者計畫減少供給以撐住價格。|demand;tariff
 
-@supply chain|n.|供應鏈|2|ship,semi
+@supply chain|n.|供應鏈|2|ship,semi,env
 The pandemic exposed weaknesses in global [supply chains].|疫情暴露了全球供應鏈的弱點。|subsidy;cost of living
 Many companies are moving their [supply chains] out of China.|許多公司正把供應鏈移出中國。|benchmark;tariff
 Taiwan plays a key role in the global chip [supply chain].|台灣在全球晶片供應鏈中扮演關鍵角色。|subsidy;cost of living
@@ -1176,6 +1206,9 @@ Closer suppliers make our [supply chain] shorter and safer.|供應商離得近�
 The chip [supply chain] includes design houses, foundries, packaging plants, and equipment makers.|晶片供應鏈包括設計公司、代工廠、封裝廠和設備商。|process window;wafer map
 Our valves are part of the [supply chain] for semiconductor equipment.|我們的閥是半導體設備供應鏈的一部分。|exchange rate;light source
 One photoresist factory stopped, and the whole chip [supply chain] was affected.|一家光阻工廠停產，整個晶片供應鏈都受到影響。|scribe line;customs clearance
+Most of our emissions come from the [supply chain], not from our own plant.|我們大部分的排放來自供應鏈，而不是自己的工廠。|ozone layer;life cycle
+The brand checks its whole [supply chain] for child labor and pollution.|這個品牌檢查整條供應鏈有沒有童工和污染問題。|water shortage;ozone layer
+Floods in Thailand cut our [supply chain], and parts arrived six weeks late.|泰國水災使我們的供應鏈中斷，零件晚了六星期才到。|fossil fuel;ozone layer
 
 @shortage|n.|短缺；不足|2
 A [shortage] of chips forced carmakers to stop production lines.|晶片短缺迫使車廠停下生產線。|surplus;subsidy
@@ -1239,7 +1272,7 @@ The [tax] cut will leave families with more money to spend.|減稅會讓家庭�
 The new [tax] on carbon emissions will start next year.|新的碳排放稅將於明年開始實施。|subsidy;wage
 Many rich people move to countries with lower [taxes].|許多有錢人搬到稅比較低的國家。|momentum;subsidy
 
-@subsidy|n.|補貼；補助|3|semi,rd
+@subsidy|n.|補貼；補助|3|semi,rd,env
 The government offers [subsidies] to people who buy electric cars.|政府補貼購買電動車的民眾。|tariff;sanction
 Farmers depend on government [subsidies] to stay in business.|農民仰賴政府補貼來維持生計。|tariff;sanction
 The chipmaker received a $6 billion [subsidy] to build a plant in the US.|那家晶片製造商獲得 60 億美元補貼，在美國建廠。|tariff;sanction
@@ -1252,6 +1285,9 @@ Several countries offer [subsidies] to bring chip production back home.|好幾�
 The [subsidy] covers 40 percent of our research costs, and we pay the rest.|補助款支付我們 40% 的研究成本，其餘由我們自己負擔。|penalty;patent
 Small firms can apply for a [subsidy] when they develop energy-saving machines.|小公司開發節能機器時，可以申請補助。|injunction;penalty
 Without the government [subsidy], we would not have started such a risky project.|如果沒有政府補助，我們不會展開這麼有風險的專案。|penalty;lawsuit
+The government offers a [subsidy] to factories that replace old boilers.|政府對更換舊鍋爐的工廠提供補助。|penalty;lawsuit
+With the [subsidy], the solar panels will pay for themselves in five years.|有了補助，太陽能板五年就能回本。|lawsuit;pollutant
+We applied for a [subsidy] to buy energy-saving motors.|我們申請了補助來購買節能馬達。|penalty;deficit
 
 @spending|n.|支出；消費|2
 Consumer [spending] rose 0.5% in October, helped by holiday sales.|受假期促銷帶動，10 月消費支出增加 0.5%。|sanction;tariff

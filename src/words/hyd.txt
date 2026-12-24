@@ -72,7 +72,7 @@ We use Viton [seals] for high-temperature oil.|高溫油我們用 Viton 材質�
 A damaged [seal] causes internal leakage.|損壞的油封會造成內洩。|sight glass;breather
 Put a little oil on the rubber [seal] before you push it into the groove.|把橡膠油封壓進溝槽前，先塗一點油。|elbow;spool
 
-@leak|n./v.|洩漏；漏（油、氣）|1|auto
+@leak|n./v.|洩漏；漏（油、氣）|1|auto,env
 There is an oil [leak] under the machine.|機器底下有漏油。|stroke;thrust
 Air is [leaking] from the fitting.|空氣從接頭漏出來。|seal;retract
 Check all connections for [leaks].|檢查所有接頭是否有洩漏。|thrust;cushioning
@@ -82,6 +82,9 @@ We found the air [leak] by spraying soapy water on the joints.|我們在接頭�
 A tiny [leak] in the chamber door let in enough air to spoil the film.|腔體門上的微小洩漏讓夠多的空氣進入，毀了薄膜。|label;light
 Spray helium on each joint to find the [leak].|在每個接合處噴氦氣，以找出洩漏處。|voltage;recipe
 The pressure rises when the pump is off, so the chamber must be [leaking].|關掉泵浦後壓力會上升，所以腔體一定在漏氣。|shrink;rotate
+The refrigerant [leaked] out of the air conditioner and added to our emissions.|冷媒從冷氣機漏出來，增加了我們的排放量。|recycle;dissolve
+A water [leak] under the floor wasted 300 tonnes before anyone noticed.|地板下漏水，浪費了 300 公噸的水才有人發現。|audit;permit
+Walk through the plant at night and listen for air [leaks] to save power.|晚上在廠內巡一圈，聽聽有沒有漏氣，可以省電。|meter;permit
 
 @hose|n.|軟管|1
 The [hose] burst because the pressure was too high.|壓力太高，軟管爆了。|suction;fluid
@@ -185,13 +188,16 @@ Clean the [rod] before you push it back in.|推回去之前先把活塞桿擦乾
 The [rod] end has an M20 thread.|活塞桿端是 M20 螺紋。|seal;viscosity
 As the cylinder extends, the [rod] comes out through the front cover.|油壓缸伸出時，活塞桿會從前蓋伸出來。|piston;manifold
 
-@compressor|n.|空壓機；壓縮機|2
+@compressor|n.|空壓機；壓縮機|2|env
 The air [compressor] supplies 7 bar to the whole factory.|空壓機供應 7 bar 給全廠。|silencer;gripper
 Drain the water from the [compressor] tank every day.|每天排放空壓機儲氣桶的水。|silencer;piston
 The [compressor] runs all the time; there must be an air leak.|空壓機一直在運轉，一定是哪裡漏氣。|air tank;gauge
 A screw [compressor] is quieter than a piston type.|螺旋式空壓機比活塞式安靜。|silencer;regulator
 The [compressor] is too small for all these machines.|空壓機太小，供應不了這麼多機器。|gauge;gripper
 The [compressor] takes in air from the room and pushes it into the tank.|空壓機從室內吸入空氣，再壓進儲氣桶。|regulator;suction cup
+Fix the air leaks first, so the [compressor] does not have to run all night.|先修好漏氣處，空壓機就不必整晚運轉。|solar panel;incinerator
+The new [compressor] slows down when we need less air, so it saves power.|新的空壓機在用氣量少時會降低轉速，所以很省電。|solar panel;landfill
+Heat from the air [compressor] is used to warm water for the showers.|空壓機產生的熱用來加熱淋浴用水。|meter;membrane
 
 @regulator#1|n.|調壓閥；調節器|2
 Set the air [regulator] to 5 bar.|把空氣調壓閥設定在 5 bar。|silencer;filter
@@ -714,7 +720,7 @@ We use [compressed air] to blow chips off the finished parts.|我們用壓縮空
 The compressor makes [compressed air] at 7 bar for the packing line.|空壓機為包裝線製造 7 bar 的壓縮空氣。|mineral oil;vacuum
 Dry the part with [compressed air] after you wash it.|零件洗完後，用壓縮空氣吹乾。|mineral oil;condensate
 
-@exhaust|n./v.|排氣；排出（廢氣）|2|auto
+@exhaust|n./v.|排氣；排出（廢氣）|2|auto,env
 The used air leaves the valve through the [exhaust] port.|用過的空氣從排氣口離開閥。|inlet;suction
 Do not block the [exhaust], or the cylinder will not move.|不要堵住排氣口，否則氣缸不會動。|stroke;setting
 The noise comes from the [exhaust] when the air leaves the valve.|空氣離開閥時，噪音是從排氣口來的。|inlet;vacuum
@@ -724,6 +730,9 @@ We lead the [exhaust] outside through a pipe, so the cleanroom stays clean.|我�
 The [exhaust] of the dry pump goes to a scrubber, because the gas is toxic.|乾式泵浦的排氣會送到廢氣洗滌塔，因為氣體有毒。|footprint;payload
 If the [exhaust] pipe is blocked, the vacuum pump gets hot and stops.|如果排氣管堵住，真空泵浦會過熱而停機。|firmware;alarm
 The tool has its own [exhaust] to carry heat and gas out of the cleanroom.|機台有自己的排氣管路，把熱和氣體排出無塵室。|barcode;lighting
+The [exhaust] gas from the oven passes through a carbon filter before release.|烘箱的廢氣排放前會先經過活性碳過濾器。|raw material;groundwater
+We measure the solvent level in the [exhaust] air four times a year.|我們每年量測四次排氣中的溶劑濃度。|sludge;groundwater
+Hot [exhaust] from the furnace is used to heat water for the washing line.|爐子的高溫排氣用來加熱清洗線用水。|refrigerant;sewage
 
 @condensate|n.|冷凝水|3
 Drain the [condensate] from the air tank every morning.|每天早上把儲氣桶裡的冷凝水排掉。|dew point;thrust
@@ -866,13 +875,16 @@ Return the regulator to its original [setting] after the test.|測試後，把�
 The correct [setting] for each valve is listed in the manual.|每個閥的正確設定值都列在手冊裡。|leakage;condensate
 A low [setting] is fine for thin plates, but thick plates need more pressure.|薄板用低設定就好，但厚板需要更大的壓力。|leakage;sludge
 
-@consumption|n.|消耗量；耗用|2
+@consumption|n.|消耗量；耗用|2|env
 The air [consumption] of this machine is 200 liters per minute.|這台機器的空氣消耗量是每分鐘 200 公升。|contamination;viscosity
 Fixing the leaks reduced our power [consumption] by 15%.|修好漏氣後，我們的耗電量減少了 15%。|contamination;stroke
 Add up the air [consumption] of all the tools before choosing a compressor.|選空壓機之前，先把所有工具的空氣消耗量加總。|exhaust;viscosity
 The new pump cuts energy [consumption] because it stops when no oil is needed.|新泵浦不需要供油時會停止，因此能降低耗能。|filtration;leakage
 Oil [consumption] went up, so there must be a leak somewhere.|油的消耗量增加，一定是哪裡在漏。|viscosity;filtration
 Our monthly report compares the electricity [consumption] of each production line.|我們的月報比較每條產線的用電量。|displacement;contamination
+Water [consumption] fell by a third after we began to reuse the rinse water.|開始重複利用清洗水後，用水量減少了三分之一。|certification;verification
+The questionnaire asks for the yearly energy [consumption] of each site.|問卷要求填寫每個廠區的年度能源耗用量。|pollution;ventilation
+Paper [consumption] dropped when we started sending invoices by email.|改用電子郵件寄發票之後，用紙量下降了。|contamination;disclosure
 
 # 油品
 @fluid|n.|流體；油液|1
@@ -883,7 +895,7 @@ If the [fluid] looks dark and smells burnt, change it.|如果油液顏色變深�
 A [fluid] can be a liquid or a gas, such as oil or air.|流體可以是液體或氣體，例如油或空氣。|sludge;orifice
 Near the furnace, we use a fire-resistant [fluid] instead of mineral oil.|在爐子附近，我們使用抗燃油液，而不用礦物油。|pressure;vacuum
 
-@sludge|n.|油泥|3
+@sludge#1|n.|油泥|3
 Thick black [sludge] covered the bottom of the old oil tank.|舊油箱底部覆蓋著一層又黑又稠的油泥。|vacuum;exhaust
 Old oil and water can form [sludge], which blocks the filter.|老化的油和水會形成油泥，堵住濾網。|suction;velocity
 We had to scrape the [sludge] out of the tank with a plastic shovel.|我們得用塑膠鏟把油泥從油箱裡刮出來。|pressure;pulsation
@@ -1008,13 +1020,16 @@ Put a cloth under the fitting to stop oil from [dripping] on the motor.|在接�
 One [drip] per second adds up to many liters of oil a year.|每秒一滴，一年累積下來就是好幾公升的油。|stroke;hose
 Condensate [drips] from the cold pipe onto the electrical box.|冷凝水從冰冷的管子滴到電箱上。|burst;extend
 
-@leakage|n.|洩漏；洩漏量|2
+@leakage|n.|洩漏；洩漏量|2|env
 Internal [leakage] makes the cylinder move slowly even though no oil is seen outside.|內洩會讓油壓缸動作變慢，但外面看不到油。|filtration;cushioning
 The [leakage] of this valve must be less than 0.5 mL per minute.|這個閥的洩漏量必須小於每分鐘 0.5 mL。|setting;bore
 Worn seals increase the [leakage] past the piston.|磨損的油封會讓活塞處的洩漏量增加。|filtration;thrust
 We tested the cylinder for ten minutes and found no [leakage].|我們把油壓缸測試了十分鐘，沒有發現洩漏。|stroke;displacement
 The customer complained about oil [leakage] at the rod seal.|客戶抱怨活塞桿油封處漏油。|displacement;filtration
 A small amount of [leakage] through the spool is normal.|閥芯有少量洩漏是正常的。|thrust;setting
+Refrigerant [leakage] must be included in the greenhouse gas inventory.|冷媒洩漏量必須納入溫室氣體盤查清冊。|voltage;recycling
+The low wall around the tank keeps any [leakage] away from the soil.|油槽周圍的矮牆可防止任何洩漏物接觸土壤。|sunlight;insulation
+We test the underground pipes every year for [leakage] into the groundwater.|我們每年檢測地下管線，看有沒有洩漏到地下水。|insulation;recycling
 
 @clog|v.|堵塞；塞住|2
 Dirt [clogged] the filter, and the oil could not pass through.|髒東西堵住濾網，油過不去。|lubricate;flush

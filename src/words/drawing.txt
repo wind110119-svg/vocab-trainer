@@ -352,7 +352,7 @@ Adding this length would over-define the part, so show it as a [reference dimens
 The [reference dimension] helps the operator but is not a requirement.|參考尺寸對操作員有幫助，但不是規格要求。|hatching;title block
 (35) is a [reference dimension], so no tolerance applies.|(35) 是參考尺寸，所以不適用公差。|hatching;title block
 
-@limit|n.|極限；上下限；限制|2|med
+@limit|n.|極限；上下限；限制|2|med,env
 The upper [limit] of the bore is 30.021 mm.|內孔的上限是 30.021 mm。|offset;fillet
 Any part outside the [limits] must be scrapped.|超出上下限的零件都必須報廢。|fillet;arc
 The lower [limit] of this dimension is 49.95 mm.|這個尺寸的下限是 49.95 mm。|fillet;arc
@@ -362,6 +362,9 @@ The measured value is close to the [limit], so check the tool wear.|量測值接
 The doctor put a [limit] on how much salt I can eat each day.|醫生限制了我每天可以吃多少鹽。|cure;supplement
 There is no [limit] on how many times you can visit this clinic.|這家診所沒有看診次數的限制。|remedy;treatment
 My insurance has a [limit]: it pays no more than $10,000 a year.|我的保險有上限，一年最多給付一萬美元。|premium;cure
+The dust level in our exhaust is far below the legal [limit].|我們廢氣中的粉塵濃度遠低於法定限值。|landfill;permit
+The wastewater was over the [limit] for copper, so we could not release it.|廢水的銅含量超過限值，所以不能排放。|chimney;sample
+The city sets a [limit] on factory noise after 10 p.m.|市政府對晚上十點後的工廠噪音設有限制。|sample;chimney
 
 @deviation|n.|偏差；（與規定的）差異|2|qc
 The upper [deviation] for this hole is +0.021 mm.|這個孔的上偏差是 +0.021 mm。|fillet;arc
@@ -1010,7 +1013,7 @@ The camera gives the X and Y [coordinates] of the part to the robot.|相機把�
 The wafer map saves the [coordinates] of every bad chip.|晶圓圖會儲存每顆不良晶片的座標。|wavelength;password
 Both robots use the same zero point, so their [coordinates] match.|兩台機器人使用同一個零點，所以它們的座標一致。|payload;invoice
 
-@grid|n.|格線；網格|2
+@grid#1|n.|格線；網格|2
 Turn on the [grid] to help you draw straight lines.|打開格線，幫助你畫直線。|origin;parameter
 The [grid] spacing is set to 10 mm.|格線間距設為 10 mm。|origin;parameter
 The holes are arranged in a 5 × 5 [grid].|這些孔排成 5 × 5 的網格。|origin;parameter
@@ -1247,7 +1250,7 @@ The doctor has to [sign off] before you can go home from the hospital.|醫生簽
 Both parents must [sign off] on the school trip.|爸媽兩人都必須簽字同意學校旅行。|break down;fall apart
 The bank [signed off] on our house loan yesterday.|銀行昨天核准了我們的房貸。|sell out;grow up
 
-@standard|n./adj.|標準；標準的|1|adj,mat
+@standard|n./adj.|標準；標準的|1|adj,mat,env
 Use [standard] bolts whenever possible to reduce cost.|盡量使用標準螺栓，以降低成本。|custom;obsolete
 Our drawings follow the ISO [standard] for symbols and line types.|我們的圖面在符號和線型上遵循 ISO 標準。|custom;obsolete
 The [standard] lead time for this cylinder is four weeks.|這支油壓缸的標準交期是四週。|tangent;concentric
@@ -1257,6 +1260,9 @@ The new pump does not meet our quality [standard].|新泵浦沒有達到我們�
 The tensile specimen must follow the size given in the [standard], JIS Z 2241.|拉伸試片的尺寸必須依照標準 JIS Z 2241 的規定。|furnace;fracture
 JIS, ASTM, and EN each have their own [standard] for carbon steel.|JIS、ASTM 和 EN 對碳鋼各有自己的標準。|specimen;crucible
 The [standard] allows no more than 0.03 percent sulfur in this steel.|標準規定這種鋼的含硫量不得超過 0.03%。|microscope;lattice
+The effluent meets the national [standard], so we may release it.|放流水符合國家標準，所以可以排放。|drought;pollutant
+ISO 14001 is the best-known [standard] for environmental management.|ISO 14001 是最知名的環境管理標準。|landfill;pollutant
+Our report follows the GRI [standards], which most companies use.|我們的報告依循大部分公司採用的 GRI 準則。|chimney;landfill
 
 @custom|adj.|客製的；訂製的|2|buy,confuse,adj
 The customer wants a [custom] cylinder with a 1,200 mm stroke.|客戶要一支行程 1,200 mm 的客製油壓缸。|obsolete;tangent

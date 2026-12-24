@@ -46,7 +46,7 @@ Each [operation] has a standard time on the work order.|每道工序在工單上
 The last [operation] is painting, done by an outside supplier.|最後一道工序是噴漆，交給外面的供應商做。|bracket;hinge
 Removing one [operation] saved us three minutes per part.|拿掉一道工序，讓我們每個零件省了三分鐘。|bearing;washer
 
-@plant|n.|工廠；廠區|1
+@plant#1|n.|工廠；廠區|1
 Our main [plant] is in Taichung, near the industrial park.|我們的主要工廠在台中，靠近工業區。|bearing;gasket
 The new [plant] will start production next spring.|新廠將在明年春天開始生產。|gasket;flange
 The customer wants to visit our [plant] next week.|客戶下週想參觀我們的工廠。|flange;bearing
@@ -276,7 +276,7 @@ Every hour of [downtime] on this tool costs the fab 5,000 dollars.|這台機台�
 Sensors on the pump warn us early, so there is less sudden [downtime].|泵浦上的感測器會提早警告我們，所以突然停機的情況變少了。|payload;throughput
 We made the robot easy to swap, which cut the [downtime] from six hours to one.|我們讓機器人容易更換，把停機時間從六小時縮短到一小時。|resolution;stiffness
 
-@idle|adj./v.|閒置的；空轉|2|confuse,adj
+@idle|adj./v.|閒置的；空轉|2|confuse,adj,env
 The lathe was [idle] for three days because there was no material.|因為沒料，車床閒置了三天。|rigid;axial
 Do not let the engine [idle] for a long time.|不要讓引擎長時間空轉。|mount;align
 [Idle] machines still cost money for space and maintenance.|閒置的機器還是要花空間和保養費用。|rigid;axial
@@ -286,6 +286,9 @@ We moved the [idle] welder to help with assembly.|我們把閒著的焊工調去
 The machine has been [idle] since the operator quit.|操作員離職後，這台機器就一直閒置。|ideal;idea
 Turn off the pump if it will be [idle] for more than an hour.|如果泵浦會閒置超過一小時，就把它關掉。|ideal;idea
 Ten workers sat [idle] because the parts didn't arrive.|因為零件沒到，十個工人閒坐著沒事做。|ideal;idea
+An [idle] machine still uses power, so switch it off at lunch.|閒置的機器仍會耗電，所以午休時要關機。|renewable;biodegradable
+Two machines stood [idle] all week and still used power, because nobody switched them off.|兩台機器閒置了一整週卻仍在耗電，因為沒有人關機。|recyclable;reusable
+The energy audit found that [idle] equipment used 15 percent of our electricity.|能源診斷發現，閒置設備用掉了我們 15% 的電力。|recyclable;endangered
 
 @unit cost|n.|單位成本|2
 The [unit cost] drops when we make larger batches.|批量做大，單位成本就會下降。|bolt circle;title block
@@ -503,15 +506,18 @@ Our customer asks for [just-in-time] delivery twice a week.|我們的客戶要�
 [Just-in-time] does not work well when lead times are long and uncertain.|交期長又不確定的時候，及時生產就不太行得通。|semi-finished;in-house
 Many car makers changed their [just-in-time] strategy after the chip shortage.|晶片短缺之後，許多車廠調整了及時生產的策略。|semi-finished;skilled
 
-@waste#1|n./v.|浪費|2
+@waste#1|n./v.|浪費|2|env
 Waiting for material is a [waste] of time.|等料是在浪費時間。|bottleneck;foreman
 Lean thinking sees extra movement as a form of [waste].|精實思維把多餘的動作視為一種浪費。|bottleneck;throughput
 Don't [waste] expensive material on test cuts; use scrap pieces.|不要拿昂貴的材料試切，用廢料就好。|standardize;lubricate
 We [wasted] a whole day because the drawing was wrong.|因為圖面錯誤，我們白白浪費了一整天。|standardize;lubricate
 Too much inventory on the shop floor is a hidden [waste].|現場庫存太多是一種隱藏的浪費。|bottleneck;foreman
 Walking across the factory to get tools is a [waste] of the operator's time.|走過整個工廠去拿工具，是在浪費作業員的時間。|bottleneck;throughput
+Leaving the air conditioning on in an empty room is a [waste] of energy.|在沒人的房間開著冷氣是浪費能源。|reduction;disposal
+Don't [waste] water; turn off the tap while you wash the parts with soap.|不要浪費水，用清潔劑刷洗零件時請關掉水龍頭。|recycle;treat
+Air leaks [waste] more electricity than most people think.|漏氣所浪費的電力，比大多數人想像的還多。|conserve;restore
 
-@waste#2|n.|廢料；廢棄物|2|safety,chem
+@waste#2|n.|廢料；廢棄物|2|safety,chem,env
 Used coolant must be handled as industrial [waste].|用過的切削液必須當作事業廢棄物處理。|throughput;foreman
 Put oily rags in the [waste] bin with the red label.|沾油的抹布要丟進貼紅色標籤的廢棄物桶。|throughput;bottleneck
 A licensed company collects our [waste] oil every month.|一家合格的公司每個月來收我們的廢油。|throughput;foreman
@@ -520,6 +526,9 @@ The paint line produces a lot of chemical [waste].|噴漆線會產生大量化�
 Reducing [waste] in the paint shop also reduces our disposal costs.|減少噴漆廠的廢棄物，也能降低處理費用。|throughput;bottleneck
 Hazardous [waste] must be stored in a locked area until it is collected.|有害廢棄物在收運前必須存放在上鎖的區域。|posture;bandage
 Oily [waste] can catch fire if it is left in a pile.|沾油的廢棄物堆在一起可能會起火。|posture;bandage
+We sort our [waste] into metal, plastic, paper, and general trash.|我們把廢棄物分成金屬、塑膠、紙類和一般垃圾。|emission;electricity
+The report shows how many tonnes of [waste] were burned, buried, or recycled.|報告列出多少公噸的廢棄物被焚燒、掩埋或回收。|electricity;habitat
+Our goal is to send zero [waste] to landfill by 2030.|我們的目標是在 2030 年前達到零廢棄物掩埋。|refrigerant;allowance
 
 @foolproof|adj.|防呆的|3
 The fixture is [foolproof]: the part only fits in the correct direction.|這個治具有防呆：零件只能以正確方向放入。|semi-finished;skilled
@@ -735,13 +744,16 @@ Measure the [workpiece] while it is still on the machine.|趁工件還在機台�
 The tool touched the [workpiece] at the wrong angle.|刀具以錯誤的角度碰到工件。|foreman;bottleneck
 Each [workpiece] is marked with its lot number.|每個工件都標有批號。|foreman;throughput
 
-@coolant|n.|切削液；冷卻液|2|chem
+@coolant|n.|切削液；冷卻液|2|chem,env
 Check the [coolant] level in the machine every morning.|每天早上檢查機台的切削液液位。|foreman;manpower
 The [coolant] smells bad, so it is time to change it.|切削液有臭味，該換了。|kanban;manpower
 Use plenty of [coolant] when drilling deep holes.|鑽深孔時要用充足的切削液。|manpower;rivet
 [Coolant] keeps the tool cool and washes away the chips.|切削液讓刀具保持低溫，並把切屑沖走。|kanban;manpower
 Engine [coolant] keeps the water from freezing in winter.|引擎冷卻液能防止水在冬天結凍。|kaizen;manpower
 Dry cutting without [coolant] shortens the tool life.|不用切削液的乾切會縮短刀具壽命。|kaizen;pallet
+Old [coolant] must not go down the drain, because it pollutes the river.|舊切削液不能倒進排水溝，因為會污染河川。|electricity;sunlight
+We filter the [coolant] and use it twice as long, so there is less waste.|我們過濾切削液，使用時間延長一倍，廢液就變少了。|exhaust;rainfall
+Dry the chips first to get the [coolant] off before you sell the scrap.|賣廢料之前，先把切屑瀝乾，去除切削液。|exhaust;smoke
 
 @chip#2|n.|切屑|2
 Long [chips] can wrap around the tool and scratch the part.|長條切屑可能會纏住刀具，刮傷工件。|feeder;kanban
