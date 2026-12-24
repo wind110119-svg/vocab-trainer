@@ -361,7 +361,7 @@ The [lot number] on the package tells us which wafer the chip came from.|封裝�
 The laser printed the wrong [lot number] on 3,000 packages.|雷射在 3,000 顆封裝體上刻了錯的批號。|root cause;first article inspection
 Give me the [lot number], and I can find the test data for those chips.|給我批號，我就能查到那些晶片的測試資料。|dial indicator;acceptance criteria
 
-@pass#1|v.|通過（檢驗、測試）|1|pack
+@pass#1|v.|通過（檢驗、測試）|1|pack,campus
 All 20 samples [passed] the pressure test without any leaks.|20 個樣品全部通過耐壓測試，沒有任何洩漏。|reject;scrap
 The machine [passed] the final inspection, so we can ship it tomorrow.|機器通過了最終檢驗，所以明天可以出貨。|fail;scrap
 If the part does not [pass], put it in the red box.|零件如果沒通過，就放進紅色箱子。|fail;inspect
@@ -373,8 +373,11 @@ Three out of ten parts did not [pass] the hardness check.|十件裡有三件硬�
 Only the chips that [pass] at both hot and cold are shipped to car makers.|只有高溫和低溫都通過測試的晶片，才會出貨給汽車廠。|fail;reject
 The unit [passed] on the second try, so the first failure was only bad contact.|這顆第二次就通過了，所以第一次不合格只是接觸不良。|fail;recur
 All 77 samples must [pass] the test, and even one bad unit is not allowed.|77 顆樣品都必須通過測試，連一顆不良都不允許。|fail;scrap
+She [passed] all her exams, so she can graduate in June.|她所有考試都及格，所以六月可以畢業。|fail;skip
+If you don't [pass] this course, you will have to take it again next year.|這門課沒過的話，明年就得重修。|flunk;drop
+He studied hard for the entrance exam and [passed] it on his first try.|他努力準備入學考試，第一次就考上了。|flunk;miss
 
-@fail|v.|不合格；沒通過；故障|1|pack
+@fail|v.|不合格；沒通過；故障|1|pack,campus
 The pump [failed] after only 200 hours of running.|泵浦只運轉了 200 小時就故障了。|pass;inspect
 Two samples [failed] the salt spray test, so the coating must be improved.|有兩個樣品鹽霧測試沒過，所以塗層必須改善。|pass;inspect
 If the lot [fails] inspection, the supplier must sort it at its own cost.|如果這批檢驗不合格，供應商必須自費挑選。|pass;scrap
@@ -386,6 +389,9 @@ The weld [failed] the X-ray test because of porosity.|焊道因為有氣孔，X 
 Chips that [fail] the first test are cleaned and tested one more time.|第一次測試不合格的晶片，會清潔後再測一次。|audit;calibrate
 The memory chip [failed] at 125°C, although it worked at room temperature.|這顆記憶體晶片在 125°C 時不合格，雖然它在室溫下能運作。|pass;conform
 Three units [failed] after 500 temperature cycles, because their wires had broken.|有三顆在 500 次溫度循環後失效，因為線斷了。|pass;audit
+I [failed] math in my first year and had to take the course again.|我大一數學被當，必須重修。|pass;graduate
+If you [fail] more than half of your credits, you may have to leave the university.|如果超過一半的學分不及格，可能會被退學。|earn;pass
+Only three students [failed] the exam; the other thirty-seven passed.|只有三個學生考試不及格，其他三十七個都過了。|pass;teach
 
 @failure|n.|故障；失效|2|rd
 Most hydraulic [failures] are caused by dirty oil.|大多數液壓故障都是油不乾淨造成的。|inspection;quality
@@ -1310,7 +1316,7 @@ A worker made a [complaint] to HR about his manager's rude language.|有位員�
 HR keeps every [complaint] secret, so don't be afraid to speak up.|人資會對每件申訴保密，所以別怕說出來。|payday;uniform
 The most common [complaint] from our staff is that the cafeteria food is cold.|員工最常抱怨的，是員工餐廳的飯菜不夠熱。|salary;compliment
 
-@test|n./v.|測試；試驗|1|it,rd
+@test|n./v.|測試；試驗|1|it,rd,campus
 Every machine runs a two-hour [test] before shipment.|每台機器出貨前都要做兩小時的測試。|outlier;finding
 We [tested] the valve at 1.5 times the working pressure.|我們用工作壓力的 1.5 倍測試這個閥。|retain;recur
 The samples did not pass the [test], so we cannot place an order.|樣品沒有通過測試，所以我們不能下單。|outlier;finding
@@ -1323,6 +1329,9 @@ Ten users helped us [test] the system for two weeks.|十位使用者幫我們測
 Change only one thing between [tests], or you won't know what made the difference.|每次測試之間只改變一項，否則你不會知道是什麼造成差異。|lawsuit;applicant
 We [tested] three concepts in the lab and dropped the two weaker ones.|我們在實驗室測試了三個構想，淘汰了較弱的兩個。|infringe;import
 The first [test] of the prototype lasted only ten minutes before the belt broke.|樣機的第一次測試只撐了十分鐘，皮帶就斷了。|patent;theory
+We have a vocabulary [test] tomorrow, so I'm reviewing fifty words tonight.|我們明天有單字考試，所以我今晚在複習五十個字。|diploma;semester
+The teacher [tested] us on the first three chapters this morning.|老師今天早上考我們前三章。|graduate;enroll
+Nobody got full marks on the math [test] because the last question was too hard.|數學考試沒有人滿分，因為最後一題太難。|homeroom;scholarship
 
 @leak test|n.|洩漏測試|2
 Every cylinder gets a [leak test] at 250 bar.|每支油壓缸都要做 250 bar 的洩漏測試。|salt spray test;histogram

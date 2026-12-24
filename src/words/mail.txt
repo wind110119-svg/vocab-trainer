@@ -102,13 +102,16 @@ If you can't find our quotation in your [inbox], please check the spam folder.|�
 Her [inbox] is full, so my email bounced back.|她的收件匣滿了，所以我的信被退回來。|recipient;typo
 Important messages from customers are often lost in a busy [inbox].|客戶的重要訊息常常淹沒在塞滿的收件匣裡。|recipient;sender
 
-@draft|n./v.|草稿；草擬|1
+@draft|n./v.|草稿；草擬|1|campus
 I've written a [draft] of the reply. Could you check it before I send it?|我寫好回信的草稿了，寄出前你可以幫我看一下嗎？|recipient;inbox
 Please [draft] an email to the customer explaining the delay.|請草擬一封信給客戶，說明延誤的原因。|scan;bcc
 The email is still in my [drafts] folder; I haven't sent it yet.|那封信還在我的草稿匣，我還沒寄出。|inbox;spam
 This is only a [draft]; the final contract will be sent next week.|這只是草稿，正式合約下週才會寄出。|typo;recipient
 She [drafted] the proposal, and her manager made a few changes.|她擬好了提案，主管再做了一些修改。|cc;inquire
 Can you send me the first [draft] of the manual by Monday?|你可以在週一前把手冊的初稿寄給我嗎？|recipient;inbox
+My advisor read the first [draft] of my thesis and marked almost every page.|指導教授看了我論文的初稿，幾乎每頁都有註記。|diploma;exam
+This is only a [draft]; I will correct the grammar before I hand in the final essay.|這只是草稿，交出正式文章前我會修正文法。|diploma;report card
+She wrote three [drafts] of her personal statement before she was happy with it.|她的自傳寫了三次草稿才滿意。|grade;interview
 
 @spam|n.|垃圾郵件|1
 Your email went to my [spam] folder, so I didn't see it until today.|你的信被丟到我的垃圾郵件匣，所以我今天才看到。|draft;inbox
@@ -772,7 +775,7 @@ Can you explain the problem in more [detail]?|可以更詳細地說明問題嗎�
 Our bank [details] are shown at the bottom of the invoice.|我們的銀行資料列在請款單最下方。|inconvenience;apology
 He checks every small [detail] before he signs a drawing.|他簽圖之前會檢查每一個小細節。|patience;inconvenience
 
-@summary|n.|摘要；總結|2|meeting
+@summary|n.|摘要；總結|2|meeting,campus
 Here is a short [summary] of today's meeting.|以下是今天會議的簡短摘要。|apology;inconvenience
 Please write a one-page [summary] of the test results for the customer.|請為客戶寫一頁的測試結果摘要。|patience;inbox
 The report has a [summary] on the first page for busy managers.|報告第一頁有給忙碌主管看的摘要。|apology;inconvenience
@@ -781,6 +784,9 @@ The [summary] at the top says the machine passed all tests.|最上面的摘要�
 Below is a [summary] of the changes in Revision C.|以下是 C 版變更內容的摘要。|inbox;attention
 At the end of the meeting, the chair gave a short [summary] of the decisions.|會議最後，主席簡短總結了決議事項。|quorum;bottleneck
 I'll send a [summary] of today's discussion to everyone who was absent.|我會把今天討論的摘要寄給沒出席的人。|quorum;venue
+Write a one-page [summary] of the book, and don't copy sentences from it.|寫一頁這本書的摘要，不要照抄句子。|dictionary;grade
+At the end of the lecture, the professor gave a short [summary] of the main ideas.|課堂最後，教授簡短總結了重點。|diploma;semester
+There is a [summary] at the end of each chapter, so you can review the main points quickly.|每章最後都有摘要，可以快速複習重點。|classroom;scholarship
 
 @recap|n./v.|重點回顧|3|meeting
 Let me [recap] what we agreed: delivery in May, payment in 30 days.|我來回顧一下我們談定的：五月交貨，30 天付款。|hesitate;inquire
@@ -897,7 +903,7 @@ Could you do me a [favor] and pick up my kids from kindergarten today?|可以幫
 My neighbor asked me for a [favor]: to feed her cat while she visits her mother.|鄰居請我幫個忙：她去看媽媽時幫忙餵貓。|secret;gift
 We do small [favors] for each other all the time; that's what friends are for.|我們常互相幫些小忙，朋友就是這樣嘛。|quarrel;vow
 
-@permission|n.|許可|2|it
+@permission|n.|許可|2|it,campus
 Do we have [permission] to use your logo in our brochure?|我們可以在型錄上使用貴公司的商標嗎？|patience;attention
 Please ask for [permission] before you share the drawings with a third party.|把圖面給第三方之前，請先取得許可。|attention;priority
 Visitors need [permission] to take photos in the workshop.|訪客要經過許可才能在現場拍照。|patience;priority
@@ -906,8 +912,11 @@ We got [permission] from the customer to delay the shipment by one week.|我們�
 You don't have [permission] to open this folder.|你沒有開啟這個資料夾的權限。|priority;sender
 Ask the administrator to give you [permission] to edit the drawings.|請系統管理員給你編輯圖面的權限。|priority;patience
 The app asked for [permission] to use my location.|這個 app 要求取得我的位置權限。|priority;attention
+You need your teacher's [permission] to leave the classroom during the exam.|考試中離開教室需要老師的許可。|homework;attendance
+Students must get [permission] from their parents before they go on the school trip.|學生參加學校旅行前，必須取得家長同意。|punishment;detention
+He asked for [permission] to use the lab at night to finish his thesis.|為了完成論文，他申請晚上使用實驗室的許可。|homework;knowledge
 
-@feedback#1|n.|意見；回饋|1|meeting,hr
+@feedback#1|n.|意見；回饋|1|meeting,hr,campus
 Thank you for your [feedback] on our new manual.|謝謝您對我們新手冊提供意見。|priority;signature
 We would welcome any [feedback] from your operators.|我們很歡迎貴公司操作員提供任何意見。|patience;inconvenience
 The customer's [feedback] helped us improve the safety cover.|客戶的意見幫助我們改善了安全護蓋。|inconvenience;signature
@@ -919,6 +928,9 @@ We collected [feedback] from all departments at the review meeting.|我們在檢
 I asked HR for [feedback] after the interview, because I wanted to know why I wasn't chosen.|面試後我向人資請教意見，因為我想知道自己為什麼沒被錄取。|salary;permission
 New managers often find it hard to give honest [feedback] to their staff.|新手主管常覺得，很難給部屬誠實的回饋。|holiday;overtime
 Regular [feedback] helps people improve, so don't wait until the yearly review.|定期給意見能幫助大家進步，所以不要等到年度考核才說。|gossip;overtime
+The teacher wrote [feedback] on my essay and told me how to make it better.|老師在我的文章上寫了意見，告訴我怎麼改得更好。|attendance;tuition
+At the end of the course, students give [feedback] about the teacher and the textbook.|課程結束時，學生會對老師和教科書提出意見。|homework;permission
+Her advisor's [feedback] on the first draft was three pages long.|指導教授對初稿給的意見有三頁長。|scholarship;enrollment
 
 @comment|n./v.|意見；評論|1|meeting
 Please send me your [comments] on the drawing by Friday.|請在週五前把你對圖面的意見寄給我。|apology;inconvenience

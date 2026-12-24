@@ -448,13 +448,16 @@ She's not a [serious] person; she makes a joke out of everything.|她不是個�
 Don't laugh! I'm [serious]: I really want to marry her.|別笑！我是認真的，我真的想娶她。|funny;bored
 He's too [serious] and never relaxes, not even at parties.|他太嚴肅了，從不放鬆，連在派對上也一樣。|easygoing;playful
 
-@course#1|n.|課程；過程；路線|1
+@course#1|n.|課程；過程；路線|1|campus
 I'm taking an English [course] every Tuesday night.|我每週二晚上在上英文課。|coarse;cause
 The welding [course] lasts three days and includes a test.|焊接課程為期三天，還有考試。|coarse;cause
 Of [course], we will cover the cost of the repair.|當然，維修費用由我們負擔。|coarse;cause
 In the [course] of the project, we changed the design five times.|在專案過程中，我們改了五次設計。|coarse;cause
 The company offers free training [courses] for new engineers.|公司為新進工程師提供免費的訓練課程。|coarse;cause
 The ship changed [course] to avoid the storm.|船改變航線以避開暴風雨。|coarse;cause
+The [course] in machine design is hard, but the professor is excellent.|機械設計這門課很難，但教授非常優秀。|cause;coach
+I signed up for a history [course] because I needed two more credits.|我還差兩個學分，所以選了一門歷史課。|cause;corpse
+Which [courses] are you taking this semester, and who teaches them?|你這學期修哪些課？老師是誰？|cause;curse
 
 @coarse|adj.|粗的；粗糙的|3
 Use [coarse] sandpaper first, and then use fine sandpaper.|先用粗砂紙，再用細砂紙。|course;cause
@@ -832,13 +835,16 @@ Let's discuss this [further] at the next meeting.|我們下次開會再進一步
 Because of the storm, the factory is closed until [further] notice.|因為暴風雨，工廠暫停營運，直到另行通知。|farther;former
 We have no [further] questions, so you can start production.|我們沒有其他問題了，你們可以開始生產。|farther;former
 
-@late#1|adj./adv.|遲到的；晚的；晚地|1|adj
+@late#1|adj./adv.|遲到的；晚的；晚地|1|adj,campus
 The truck arrived [late] again, so we missed the deadline.|卡車又遲到了，所以我們錯過了期限。|lately;latter
 Sorry I'm [late]. The traffic was terrible this morning.|抱歉我遲到了，今天早上交通很糟。|lately;latter
 We worked [late] last night to finish the report.|我們昨晚加班到很晚，把報告完成。|lately;latter
 A [late] payment may delay your next shipment.|延遲付款可能會耽誤您的下一批貨。|lately;latter
 Don't stay up too [late]; we have an early flight.|別太晚睡，我們要搭早班飛機。|lately;later
 It's never too [late] to learn a new language.|學新語言永遠不嫌晚。|lately;later
+He was [late] for class because he missed the bus, and the door was already closed.|他因為沒趕上公車而上課遲到，門已經關了。|early;overdue
+Homework handed in [late] will lose ten points for each day after the deadline.|作業遲交的話，超過期限每天扣十分。|early;lately
+The teacher asked why I was [late], and I said that I had overslept.|老師問我為什麼遲到，我說睡過頭了。|early;correct
 
 @former|adj./n.|前任的；以前的；前者|2|adj
 The [former] manager left last year, and Ms. Lee took over.|前任經理去年離開，由李小姐接手。|latter;later
@@ -1017,7 +1023,7 @@ My father-in-law [lent] us the money for our first house, and we're still paying
 Never [lend] money to relatives if you can't afford to lose it.|如果損失不起，就別借錢給親戚。|borrow;inherit
 Could you [lend] me your crib for a few months? Your daughter doesn't need it now.|可以把你的嬰兒床借我幾個月嗎？你女兒現在用不到了。|borrow;adopt
 
-@borrow|v.|（向別人）借；借入|1|home,family
+@borrow|v.|（向別人）借；借入|1|home,family,campus
 Can I [borrow] your pen? I forgot mine.|我可以跟你借筆嗎？我忘了帶。|lend;owe
 We [borrowed] a crane from the factory next door.|我們向隔壁工廠借了一台吊車。|lend;owe
 The company [borrowed] money from the bank to buy new machines.|公司向銀行借錢買新機器。|lend;owe
@@ -1032,6 +1038,7 @@ My roommate always [borrows] my hair dryer without asking.|我室友老是沒問
 My brother [borrowed] my car for his wedding and returned it covered in flowers.|我弟為了婚禮跟我借車，還車時上面全是花。|lend;inherit
 Can I [borrow] some baby clothes from you? Our son was born early, and we have nothing ready.|我可以跟你借一些嬰兒服嗎？我們的兒子提早出生，什麼都還沒準備。|lend;wrap
 My sister always [borrows] my dresses and forgets to give them back.|我妹老是借我的洋裝，然後忘了還。|lend;resemble
+You need a student ID to [borrow] books from the university library.|向大學圖書館借書需要學生證。|lend;burrow
 
 @bring|v.|帶來；拿來（往說話者這邊）|1
 Please [bring] your laptop when you come to my office.|來我辦公室時，請帶你的筆電過來。|take;go
@@ -1260,7 +1267,7 @@ The [search] for a new manager took six months.|尋找新經理花了六個月�
 The [search] found nothing because I typed the part number wrong.|我打錯料號，所以搜尋不到任何結果。|keyboard;password
 Press Ctrl+F to [search] for a word on this page.|按 Ctrl+F 可以搜尋這一頁裡的字。|encrypt;upload
 
-@research|n./v.|研究；調查|1|rd
+@research|n./v.|研究；調查|1|rd,campus
 Our [research] shows that customers want quieter machines.|我們的研究顯示客戶想要更安靜的機器。|search;reach
 She works in the [research] and development department.|她在研發部門工作。|search;reach
 Scientists are doing [research] on a new kind of battery.|科學家正在研究一種新型電池。|search;reach
@@ -1270,6 +1277,9 @@ The company spends 8% of its revenue on [research].|這家公司把營收的 8% 
 Our [research] found that a softer seal leaks less at low temperature.|我們的研究發現，較軟的密封件在低溫時漏得較少。|patent;trademark
 Ten years of [research] went into this battery before the first one was sold.|這款電池在賣出第一顆之前，投入了十年的研究。|infringement;purchase
 Before you design a new gripper, [research] what other companies have already tried.|設計新夾爪之前，先研究其他公司已經試過哪些做法。|infringe;amend
+She is doing [research] on battery materials for her PhD.|她為了博士學位在做電池材料的研究。|resource;homework
+My professor's [research] on friction is paid for by a car company.|我教授的摩擦研究由一家汽車公司出錢。|tuition;resource
+Before you write the paper, do some [research] in the library to find good sources.|寫報告之前，先到圖書館做點研究，找出好的資料來源。|exercise;resource
 
 @discover|v.|發現（原本就存在的事物）|2|rd
 We [discovered] a leak behind the tank during the inspection.|檢查時，我們在油箱後面發現一處洩漏。|invent;recover

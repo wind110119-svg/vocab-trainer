@@ -1,5 +1,5 @@
 # 報價與採購
-@quote|n./v.|報價（單）；報價|1
+@quote#1|n./v.|報價（單）；報價|1
 Could you give us a [quote] for 50 units? We are comparing suppliers.|可以給我們 50 台的報價嗎？我們在比較供應商。|receipt;deadline
 The [quote] is valid for 30 days, so please place your order before May 1.|這份報價 30 天內有效，所以請在 5 月 1 日前下單。|invoice;sample
 We received three [quotes], and yours is the lowest.|我們收到三份報價，你們的最低。|deposit;catalog
@@ -138,7 +138,7 @@ It's raining, so let's order [delivery] and eat pizza at home.|下雨了，我�
 The [delivery] man left our noodles at the door and sent me a photo.|外送員把我們的麵放在門口，還傳了照片給我。|receipt;recipe
 [Delivery] is free if your food order is over 300 dollars.|餐點滿 300 元免外送費。|budget;appetite
 
-@deadline|n.|截止期限|1
+@deadline|n.|截止期限|1|campus
 The [deadline] for the proposal is Friday at 5 p.m.|提案的截止期限是星期五下午五點。|budget;catalog
 We missed the [deadline] by two days because the parts arrived late.|零件晚到，我們錯過期限兩天。|budget;discount
 Can we extend the [deadline]? We need one more week.|可以延長期限嗎？我們需要再一週。|budget;discount
@@ -147,6 +147,9 @@ Please reply before the [deadline], or we will choose another supplier.|請在�
 The [deadline] for submitting quotes is June 15.|報價截止日是 6 月 15 日。|budget;deposit
 If the supplier misses the [deadline] again, we will find another one.|如果供應商又錯過期限，我們就換一家。|budget;discount
 We set a [deadline] of two weeks for the redesign.|我們給重新設計訂了兩週的期限。|budget;discount
+The [deadline] for the assignment is midnight on Sunday, so submit it before then.|作業的截止期限是星期日半夜，請在那之前繳交。|semester;grade
+He sent his scholarship application one day after the [deadline], so it was not accepted.|他在截止期限後一天才寄出獎學金申請，所以沒被受理。|interview;exam
+Ask the professor before the [deadline] if you need more time for your paper.|如果報告需要更多時間，請在截止期限前告訴教授。|graduation;diploma
 
 @budget|n.|預算|1|rd,world
 This machine is over our [budget], so we need a cheaper model.|這台機器超出我們的預算，所以我們需要便宜一點的機型。|deadline;deposit
@@ -910,21 +913,27 @@ The last [payment] of 10% is due after installation and training.|最後 10% 的
 The supplier stopped shipping because of late [payment].|因為付款延遲，供應商停止出貨。|concession;subtotal
 Please send proof of [payment] so we can release the goods.|請寄付款證明，我們才能放貨。|concession;budget
 
-@due|adj.|到期的；應付的；預定的|2|adj
+@due|adj.|到期的；應付的；預定的|2|adj,campus
 The invoice is [due] on March 31, so please pay before then.|這張請款單 3 月 31 日到期，所以請在那之前付款。|exclusive;itemized
 According to the contract, payment is [due] 30 days after delivery.|依照合約，交貨後 30 天付款。|itemized;equivalent
 The next shipment from Japan is [due] next Monday.|下一批日本來的貨預定下週一到。|itemized;exclusive
 How much is [due] to our suppliers this month?|這個月要付給供應商多少錢？|exclusive;equivalent
 The deposit is paid now, and the balance is [due] before shipping.|訂金現在付，尾款在出貨前支付。|exclusive;equivalent
 The rent was [due] yesterday, but we haven't paid it.|房租昨天就該付了，但我們還沒付。|itemized;exclusive
+The term paper is [due] on December 20, so you still have two weeks to finish it.|期末報告十二月二十日要交，所以你還有兩週可以完成。|late;absent
+These library books are [due] tomorrow; I have to take them back today.|這些圖書館的書明天到期，我今天得拿去還。|absent;free
+When is the homework [due]? Do we have to hand it in this Friday or next Monday?|作業什麼時候要交？這週五還是下週一？|late;absent
 
-@overdue|adj.|逾期的；過期未付的|2|adj,ship
+@overdue|adj.|逾期的；過期未付的|2|adj,ship,campus
 This invoice is 45 days [overdue], and we have sent two reminders.|這張請款單已經逾期 45 天，我們已經寄了兩次提醒。|exclusive;itemized
 Please pay the [overdue] amount immediately, or we will stop shipping.|請立即支付逾期金額，否則我們會停止出貨。|exclusive;affordable
 We will stop deliveries until the [overdue] invoices are paid.|在逾期的請款單付清之前，我們會暫停出貨。|exclusive;affordable
 The shipment is two weeks [overdue]; where is it?|這批貨已經晚了兩週，到底在哪裡？|exclusive;itemized
 [Overdue] payments are charged 1.5% interest per month.|逾期付款每月加收 1.5% 利息。|exclusive;affordable
 The maintenance on this machine is [overdue] by two months.|這台機器已經超過保養時間兩個月了。|exclusive;affordable
+This library book is two weeks [overdue], so you must pay a fine.|這本圖書館的書逾期兩週，所以你得付罰款。|early;available
+You can't check out more books until you return the [overdue] ones.|逾期的書還了之後，才能再借書。|absent;free
+The library asked me to pay a fine because three of my books were [overdue].|圖書館要我付罰款，因為我有三本書逾期未還。|available;early
 
 @outstanding#1|adj.|未付清的；未解決的|3
 There is still $3,200 [outstanding] on this order.|這張訂單還有 3,200 美元未付。|exclusive;affordable
