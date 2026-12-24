@@ -169,29 +169,38 @@ The meeting lasted [nearly] four hours, so everyone was tired.|會議開了將�
 The job is [nearly] done, but we still have to test the system.|工作差不多完成了，但還要測試系統。|fully;completely
 I [nearly] missed the flight because of the heavy traffic.|因為嚴重塞車，我差點趕不上班機。|safely;highly
 
-@approximately|adv.|大約；近似地|2
+@approximately|adv.|大約；近似地|2|math
 The machine weighs [approximately] 3.5 tons, without the oil.|機器不含油重約 3.5 噸。|heavily;slightly
 The trip from the airport to our factory takes [approximately] 40 minutes.|從機場到我們工廠大約要 40 分鐘。|quickly;largely
 We expect to ship the order in [approximately] six weeks.|我們預計大約六週後出貨。|shortly;somewhat
 The cost will be [approximately] NT$500,000, but the final price depends on the options.|費用大約新台幣 50 萬元，但最終價格要看選配。|exactly;precisely
 [Approximately] 30% of our parts are made by outside suppliers.|我們大約 30% 的零件由外部供應商製造。|mostly;highly
 The oil temperature rose to [approximately] 60°C after one hour.|一小時後油溫升到大約 60°C。|sharply;gradually
+One inch is [approximately] 2.5 cm; the exact value is 2.54.|一英吋大約是 2.5 公分，精確值是 2.54。|exactly;inversely
+The square root of 10 is [approximately] 3.16.|10 的平方根大約是 3.16。|exactly;frequently
+The bar will expand by [approximately] 0.1 mm, but I haven't worked it out exactly.|這根棒子大約會膨脹 0.1 mm，但我還沒精確算過。|exactly;immediately
 
-@roughly|adv.|大約；粗略地|2
+@roughly|adv.|大約；粗略地|2|math
 The new building is [roughly] the size of two basketball courts.|新廠房大約是兩個籃球場大。|slightly;sufficiently
 We spend [roughly] half of our budget on raw materials.|我們大約一半的預算花在原物料上。|heavily;widely
 [Roughly] speaking, the new design is 20% cheaper than the old one.|粗略來說，新設計比舊的便宜約 20%。|slightly;closely
 It will take [roughly] two days, maybe a little more.|大概要兩天，可能會再多一點。|exactly;precisely
 The price of copper has [roughly] doubled since 2020.|銅價自 2020 年以來大約翻了一倍。|slightly;tightly
 Sketch the layout [roughly] first; we can add the details later.|先粗略畫出配置，細節之後再加。|thoroughly;precisely
+49 times 2 is 98, which is [roughly] 100.|49 乘以 2 是 98，大約是 100。|exactly;suddenly
+The Earth is [roughly] a sphere, but not a perfect one.|地球大致是球體，但不是完美的球體。|exactly;inversely
+A meter is [roughly] three feet; it is really 3.28.|一公尺大約是三英尺，其實是 3.28 英尺。|exactly;hardly
 
-@exactly|adv.|正好；確切地|1
+@exactly|adv.|正好；確切地|1|math
 The meeting starts at [exactly] 9:00, so please don't be late.|會議九點整開始，請不要遲到。|roughly;approximately
 That's [exactly] what I wanted to say in the meeting yesterday.|那正是我昨天開會時想說的。|slightly;highly
 The new part must be [exactly] the same as the old one, or it won't fit.|新零件必須跟舊的一模一樣，否則會裝不上。|roughly;somewhat
 I don't know [exactly] when the shipment will arrive.|我不確定貨確切什麼時候會到。|tightly;mostly
 The centers of the two holes must be [exactly] 100 mm apart.|兩個孔的中心距必須剛好 100 mm。|sufficiently;slightly
 What [exactly] is the problem with the machine?|機器到底是什麼問題？|recently;fully
+There are [exactly] 1,000 meters in a kilometer.|一公里正好是 1,000 公尺。|roughly;gradually
+A right angle is [exactly] 90 degrees.|直角正好是 90 度。|roughly;hardly
+12 divided by 4 is [exactly] 3, with nothing left over.|12 除以 4 正好是 3，沒有餘數。|roughly;approximately
 
 @precisely|adv.|精確地；正是|2
 The robot can position the part [precisely], within 0.02 mm.|機械手臂可以精確定位零件，誤差在 0.02 mm 以內。|roughly;loosely
@@ -539,7 +548,7 @@ This round rubber seal is [commonly] called an O-ring.|這種圓形橡膠密封�
 It is [commonly] believed that hydraulic machines are dirty, but ours are clean.|一般人普遍認為油壓機很髒，但我們的很乾淨。|closely;rarely
 Delays are [commonly] caused by missing documents at customs.|延誤常是海關文件不齊所造成的。|deliberately;remotely
 
-@even|adv.|甚至；連|1
+@even#1|adv.|甚至；連|1
 The machine runs well [even] at very low temperatures.|即使在非常低溫下，機器也運轉良好。|almost;fairly
 He works on weekends, and [even] on holidays.|他週末也工作，甚至連假日也是。|almost;nearly
 The new model is [even] quieter than we expected.|新機型比我們預期的還要安靜。|extremely;very
@@ -1310,7 +1319,7 @@ If you don't go to the meeting, I won't go [either].|如果你不去開會，我
 The pump isn't the problem, and the valve isn't [either].|問題不在泵浦，也不在閥。|too;ever
 This model isn't cheap, but it isn't very expensive [either].|這個機型不便宜，但也不算很貴。|too;already
 
-@respectively|adv.|分別地；各自|3|rd
+@respectively|adv.|分別地；各自|3|rd,math
 The two cylinders have strokes of 200 mm and 300 mm [respectively].|兩支油壓缸的行程分別是 200 mm 和 300 mm。|separately;equally
 Tom and Lisa are responsible for sales and service, [respectively].|Tom 和 Lisa 分別負責業務和服務。|mutually;exactly
 The first and second samples weighed 1.2 kg and 1.5 kg, [respectively].|第一和第二個樣品分別重 1.2 kg 和 1.5 kg。|equally;mutually
@@ -1320,3 +1329,6 @@ The red and blue wires go to terminals 1 and 2, [respectively].|紅線和藍線�
 Samples A and B broke after 200 and 350 hours, [respectively].|樣品 A 和 B 分別在 200 和 350 小時後斷裂。|hardly;barely
 In FIG. 4, numbers 11 and 12 point to the base and the arm, [respectively].|在圖 4 中，編號 11 和 12 分別指底座和手臂。|frequently;suddenly
 Claims 1 and 8 cover the device and the method, [respectively].|請求項 1 和 8 分別涵蓋裝置和方法。|rarely;approximately
+The squares of 3 and 4 are 9 and 16, [respectively].|3 和 4 的平方分別是 9 和 16。|approximately;inversely
+The angles A, B, and C are 30, 60, and 90 degrees, [respectively].|A、B、C 三個角分別是 30、60、90 度。|inversely;gradually
+Force and pressure are measured in newtons and pascals, [respectively].|力和壓力的單位分別是牛頓和帕。|approximately;gradually

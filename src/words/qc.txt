@@ -62,7 +62,7 @@ Safety [measures] must be in place before the test starts.|測試開始前，安
 The new [measures] reduced the defect rate by half.|新措施讓不良率減少一半。|burr;dent
 These [measures] are only effective if everyone follows them.|這些措施要大家都遵守才會有效。|dent;caliper
 
-@measurement|n.|量測；量測值|2|rd
+@measurement|n.|量測；量測值|2|rd,math
 The [measurement] shows that the hole is 0.03 mm too big.|量測結果顯示孔大了 0.03 mm。|measure;calibrate
 Take three [measurements] at different points and use the average.|在不同位置量三次，取平均值。|measure;inspect
 [Measurement] results must be recorded on the inspection sheet.|量測結果必須記錄在檢驗表上。|measure;calibrate
@@ -74,6 +74,9 @@ The [measurement] error of this caliper is about 0.02 mm.|這把卡尺的量測�
 Compare each [measurement] with the value that the theory predicts.|把每個量測值和理論預測的值做比較。|patent;inventor
 Repeat the [measurement] five times to see how much the numbers change.|重複量測五次，看看數字會有多少變化。|lawsuit;invention
 A single [measurement] proves little, because the sensor itself may be wrong.|單一量測值證明不了什麼，因為感測器本身可能就有誤差。|royalty;embodiment
+Take five [measurements] and calculate the average.|量測五次，再計算平均值。|equation;axis
+Every [measurement] has some error, so write 50.0 ± 0.1 mm.|每次量測都有一點誤差，所以要寫成 50.0 ± 0.1 mm。|integer;triangle
+The calculated length is 100 mm, but the [measurement] gives 99.8.|計算出來的長度是 100 mm，但量測結果是 99.8。|symmetry;unit
 
 @instrument|n.|儀器；量具|2
 Every measuring [instrument] must have a valid calibration label.|每一件量測儀器都必須貼有有效的校正標籤。|inspector;inspection
@@ -956,21 +959,27 @@ The [Cpk] is low because the process is not centered.|Cpk 偏低，是因為製�
 Please calculate the [Cpk] from the 30 measurements.|請用這 30 筆量測值計算 Cpk。|FMEA;PDCA
 A high Cp but a low [Cpk] means the process has shifted to one side.|Cp 高但 Cpk 低，表示製程偏向一邊。|FMEA;SPC
 
-@average|n./adj.|平均；平均值；平均的|1|adj
+@average|n./adj.|平均；平均值；平均的|1|adj,math
 The [average] diameter of the 30 parts is 25.012 mm.|30 個零件的平均直徑是 25.012 mm。|variation;tolerance
 The [average] is close to the nominal size, but the variation is large.|平均值接近公稱尺寸，但變異很大。|variation;tolerance
 Measure the diameter three times and take the [average].|直徑量三次，取平均值。|variation;tolerance
 On [average], we receive two complaints a month.|我們平均每個月收到兩件客訴。|variation;tolerance
 The [average] defect rate last year was 1.2%.|去年的平均不良率是 1.2%。|variation;tolerance
 Each point on the chart is the [average] of five parts.|圖上的每一點是五個零件的平均值。|variation;tolerance
+The [average] of 4, 8, and 12 is 8.|4、8、12 的平均值是 8。|sum;maximum
+We drove 180 km in 3 hours, so our [average] speed was 60 km/h.|我們 3 小時開了 180 公里，所以平均時速是 60 公里。|maximum;total
+If one value is much too high, it pulls the [average] up.|如果有一個數值特別高，就會把平均值拉高。|minimum;exponent
 
-@standard deviation|n.|標準差|3
+@standard deviation|n.|標準差|3|math
 The [standard deviation] shows how spread out the measurements are.|標準差顯示量測值分散的程度。|average;tolerance
 A smaller [standard deviation] means a more stable process.|標準差越小，代表製程越穩定。|average;Cpk
 The [standard deviation] of the bore diameter is 0.004 mm.|內孔直徑的標準差是 0.004 mm。|Cpk;AQL
 Most parts fall within three [standard deviations] of the mean.|大部分零件落在平均值正負三個標準差之內。|average;tolerance
 We calculated the [standard deviation] from 50 samples.|我們用 50 個樣品算出標準差。|tolerance;AQL
 Spreadsheet software can calculate the [standard deviation] for you.|試算表軟體可以幫你算出標準差。|tolerance;AQL
+If every value is the same, the [standard deviation] is zero.|如果每個數值都相同，標準差就是零。|moving average;weighted average
+Two groups can have the same mean but a different [standard deviation].|兩組數據可以平均值相同，但標準差不同。|simple average;prime number
+The variance is 16, so the [standard deviation] is 4.|變異數是 16，所以標準差是 4。|moving average;normal distribution
 
 @upper limit|n.|上限|2
 The pressure must not go above the [upper limit] of 210 bar.|壓力不可以超過 210 bar 的上限。|lower limit;average
@@ -988,21 +997,27 @@ The [lower limit] of the hardness is HRC 55.|硬度下限是 HRC 55。|Cpk;burr
 The thickness measured 1.98 mm, which is under the [lower limit] of 2.00 mm.|厚度量到 1.98 mm，低於 2.00 mm 的下限。|Cpk;AQL
 Shafts below the [lower limit] cannot be reworked, so they are scrapped.|低於下限的軸無法重工，所以報廢。|upper limit;Cpk
 
-@outlier|n.|離群值；異常值|3
+@outlier|n.|離群值；異常值|3|math
 One reading is an [outlier]; it is much higher than the others.|有一個讀值是離群值，比其他的高很多。|average;tolerance
 Check whether the [outlier] was caused by a measuring error.|確認那個離群值是不是量測錯誤造成的。|average;Cpk
 Do not delete an [outlier] without finding out why it happened.|沒查出原因之前，不要刪掉離群值。|average;Cpk
 The [outlier] turned out to be a part from a different lot.|那個異常值後來發現是不同批的零件。|average;Cpk
 One [outlier] can make the average look much worse.|一個離群值就可能讓平均值看起來差很多。|average;AQL
 The graph shows one clear [outlier] at the top right.|圖的右上角有一個明顯的離群值。|average;AQL
+In 10, 11, 9, and 52, the number 52 is an [outlier].|在 10、11、9、52 裡，52 是離群值。|average;median
+With the [outlier] removed, the average fell from 20.5 to 10.|拿掉離群值後，平均值從 20.5 降到 10。|median;unit
+The points follow a line, except for one [outlier] far above it.|這些點都沿著一條線，只有一個離群值遠高於它。|axis;slope
 
-@histogram|n.|直方圖|3
+@histogram|n.|直方圖|3|math
 The [histogram] shows that most parts are near the nominal size.|直方圖顯示大部分零件都接近公稱尺寸。|fishbone diagram;Pareto chart
 A [histogram] with two peaks may mean the parts came from two machines.|直方圖出現兩個峰，可能代表零件來自兩台機器。|fishbone diagram;Pareto chart
 Please make a [histogram] of the 100 measurements from this lot.|請把這批的 100 筆量測值做成直方圖。|fishbone diagram;Pareto chart
 The [histogram] has shifted to the right, so the process is running high.|直方圖往右偏，所以製程偏大。|fishbone diagram;Pareto chart
 Each bar of the [histogram] shows how many parts fall in that size range.|直方圖的每一根長條，代表落在那個尺寸區間的零件數量。|fishbone diagram;Pareto chart
 From the [histogram], we can see the shape of the distribution.|從直方圖可以看出分布的形狀。|fishbone diagram;Pareto chart
+The [histogram] looks like a bell, so the data is close to a normal distribution.|直方圖的形狀像一座鐘，所以數據接近常態分布。|equation;percentage
+Divide the range into ten groups to draw the [histogram].|把全距分成十組，就能畫出直方圖。|equation;angle
+In the [histogram], the tallest bar is between 20 and 22 mm.|在直方圖裡，最高的長條在 20 到 22 mm 之間。|formula;average
 
 @consistent|adj.|一致的；穩定的|2|adj
 The supplier's quality is not [consistent]; some lots are good and some are bad.|供應商的品質不穩定，有的批次好，有的批次差。|traceable;oversize

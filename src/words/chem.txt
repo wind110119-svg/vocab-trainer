@@ -141,15 +141,18 @@ A tiny amount of metal [impurity] in the silicon can ruin the transistor.|矽裡
 Boron is an [impurity] that we add to silicon on purpose.|硼是我們刻意加進矽裡的雜質。|catalyst;solvent
 The gas filter removes any [impurity] before the gas enters the chamber.|氣體進入腔體之前，氣體過濾器會去除所有雜質。|wavelength;electrode
 
-@liquid|n./adj.|液體；液態的|1
+@liquid|n./adj.|液體；液態的|1|math
 At room temperature, water is a [liquid], not a gas.|在室溫下，水是液體，不是氣體。|gas;powder
 Pour the [liquid] slowly into the container so that it does not splash.|把液體慢慢倒進容器，才不會濺出來。|gas;crystal
 Wax turns into a [liquid] when it is heated.|蠟加熱後會變成液體。|powder;crystal
 Oil is a [liquid], so it can leak through very small gaps.|油是液體，所以會從很小的縫隙漏出去。|powder;crystal
 Under high pressure, this gas becomes a [liquid].|在高壓下，這種氣體會變成液體。|powder;molecule
 Store [liquid] chemicals on the lowest shelf in case they leak.|液態化學品要放在最下層的架子上，以防洩漏。|porous;brittle
+A [liquid] takes the shape of its container but keeps its volume.|液體會隨容器改變形狀，但體積不變。|gas;solid
+At 120°C and normal pressure, water is no longer a [liquid]; it is steam.|在 120°C 和一般壓力下，水不再是液體，而是蒸汽。|gas;metal
+The pressure in a [liquid] increases with depth.|液體中的壓力隨深度增加。|vacuum;magnet
 
-@gas|n.|氣體；瓦斯|1|home
+@gas|n.|氣體；瓦斯|1|home,math
 Nitrogen is a [gas] that does not burn.|氮是一種不會燃燒的氣體。|liquid;powder
 The acid gives off a [gas] when it touches the metal.|酸碰到金屬時會放出氣體。|liquid;crystal
 Carbon dioxide is a [gas] that is heavier than air.|二氧化碳是比空氣重的氣體。|liquid;powder
@@ -159,6 +162,9 @@ There is a strong smell of [gas] in the kitchen.|廚房裡有很濃的瓦斯味�
 Turn off the [gas] before you go to bed.|睡覺前要關瓦斯。|refrigerator;oxygen
 We have no hot water because the [gas] ran out while I was in the shower.|我洗澡洗到一半瓦斯用完，所以沒有熱水。|shampoo;soap
 A man delivers a new bottle of [gas] for our stove every two months.|每兩個月就有人送新的桶裝瓦斯來給我們的爐子用。|dish soap;oxygen
+A [gas] spreads out to fill the whole container, whatever its size.|氣體會擴散並充滿整個容器，不管容器多大。|solid;liquid
+Press a [gas] into half the space at the same temperature, and its pressure doubles.|溫度不變時，把氣體壓到一半的空間，壓力就變成兩倍。|liquid;solid
+Steam is water in the form of a [gas].|蒸汽就是氣態的水。|solid;liquid
 
 @powder|n.|粉末|1|mat
 The white [powder] on the part is dried coolant.|工件上的白色粉末是乾掉的切削液。|vapor;liquid
@@ -229,13 +235,16 @@ Do not let the cleaning tank [boil] dry.|別讓清洗槽燒乾了。|condense;di
 Add the noodles only after the water starts to [boil].|水滾了之後才能下麵。|condense;melt
 I just want some [boiled] vegetables without any oil.|我只想吃水煮青菜，不要加油。|fry;condense
 
-@evaporate|v.|蒸發；揮發|2
+@evaporate|v.|蒸發；揮發|2|math
 The solvent [evaporates] quickly, so close the can after use.|溶劑揮發得很快，用完要把罐子蓋好。|condense;solidify
 Water in the coolant tank [evaporates] slowly in summer.|夏天時，切削液槽裡的水會慢慢蒸發。|solidify;neutralize
 Let the alcohol [evaporate] before you apply the glue.|先讓酒精揮發掉，再上膠。|condense;solidify
 When the water [evaporated], salt was left on the surface.|水蒸發後，表面留下了鹽。|condense;dilute
 Some of the thinner [evaporates] while the paint dries.|油漆乾燥的過程中，部分稀釋劑會揮發掉。|solidify;condense
 Liquids [evaporate] faster at higher temperatures and in dry, windy weather.|溫度越高、天氣越乾燥多風，液體蒸發得越快。|solidify;condense
+When water [evaporates], it takes heat away from the surface.|水蒸發時，會從表面帶走熱。|freeze;contract
+Wet clothes dry because the water in them [evaporates].|濕衣服會乾，是因為裡面的水蒸發了。|freeze;expand
+The water on the hot plate [evaporated], and now it is in the air as a gas.|熱板上的水蒸發了，現在以氣體的形式在空氣中。|freeze;sink
 
 @condense|v.|凝結；冷凝|3
 Water vapor [condenses] on the cold pipe and drips onto the floor.|水蒸氣在冷管上凝結，滴到地上。|evaporate;dissolve
@@ -270,7 +279,7 @@ The [curing] time is shown on the data sheet.|技術資料表上有寫固化時�
 The underfill has not [cured] yet, so do not move the board.|底部填充膠還沒固化，所以不要移動電路板。|boil;corrode
 If the glue does not fully [cure], the chip will shift during molding.|如果膠沒有完全固化，壓模時晶片會移位。|evaporate;corrode
 
-@melting point|n.|熔點|2|mat,pack
+@melting point|n.|熔點|2|mat,pack,math
 Tin has a low [melting point], so it is used in solder.|錫的熔點低，所以被拿來做焊錫。|flash point;purity
 The [melting point] of this plastic is about 160°C.|這種塑膠的熔點大約是 160°C。|boiling point;density
 Steel has a much higher [melting point] than aluminum.|鋼的熔點比鋁高得多。|humidity;flash point
@@ -283,16 +292,22 @@ Steel gets soft and weak long before it reaches its [melting point] in a fire.|�
 The first solder must have a higher [melting point], or it will melt again in the next step.|第一道銲錫的熔點必須較高，否則下一步時又會熔化。|flash point;humidity
 Low-temperature solder has a [melting point] of about 138°C, so it bends the board less.|低溫銲錫的熔點約為 138°C，所以電路板彎曲較小。|density;purity
 Set the peak of the oven 20 to 30 degrees above the [melting point] of the solder.|把爐子的峰值溫度設在比銲錫熔點高 20 到 30 度。|humidity;concentration
+The [melting point] of ice is 32°F.|冰的熔點是 32°F。|boiling point;room temperature
+Salt lowers the [melting point] of ice, so the ice on the road melts.|鹽會降低冰的熔點，所以路上的冰會融化。|boiling point;surface area
+At the [melting point], the temperature stays the same until all the solid is liquid.|到了熔點，溫度會維持不變，直到固體全部變成液體。|boiling point;specific gravity
 
-@boiling point|n.|沸點|2
+@boiling point|n.|沸點|2|math
 Water has a [boiling point] of 100°C at sea level.|在海平面，水的沸點是 100°C。|melting point;flash point
 Adding salt raises the [boiling point] of water slightly.|加鹽會讓水的沸點稍微升高。|melting point;flash point
 Solvents with a low [boiling point] evaporate quickly.|沸點低的溶劑揮發得快。|melting point;density
 Brake fluid needs a high [boiling point] so it does not boil when the brakes get hot.|煞車油需要高沸點，煞車發熱時才不會沸騰。|melting point;purity
 Under higher pressure, the [boiling point] of water goes up.|壓力越高，水的沸點越高。|purity;humidity
 The [boiling point] of this coolant is 120°C under pressure.|這種冷卻液加壓後的沸點是 120°C。|purity;humidity
+At its [boiling point], a liquid stays at the same temperature until it has all turned to gas.|到了沸點，液體的溫度會維持不變，直到全部變成氣體。|specific heat;center of gravity
+At sea level, the [boiling point] of water is 212°F.|在海平面，水的沸點是 212°F。|melting point;room temperature
+High in the mountains, at 3,000 m, the [boiling point] of water falls to about 90°C.|在海拔 3,000 公尺的高山上，水的沸點降到大約 90°C。|melting point;specific gravity
 
-@density|n.|密度|2|plastic,mat
+@density|n.|密度|2|plastic,mat,math
 Aluminum has a much lower [density] than steel.|鋁的密度比鋼低很多。|humidity;viscosity
 Oil floats on water because its [density] is lower.|油會浮在水面上，因為它的密度比較低。|viscosity;purity
 The [density] of water is about 1 gram per cubic centimeter.|水的密度大約是每立方公分 1 公克。|viscosity;humidity
@@ -305,6 +320,9 @@ We use the [density] to turn the part volume into the part weight.|我們用密�
 Measure the [density] of the sintered part by weighing it in air and in water.|分別在空氣中和水中秤重，就能量測燒結零件的密度。|hardness;conductivity
 Tungsten has a [density] of 19.3, so a small piece is surprisingly heavy.|鎢的密度是 19.3，所以小小一塊就重得驚人。|melting point;hardness
 The part reached 98 percent of its full [density] after sintering.|這個零件燒結後達到理論密度的 98%。|corrosion;price
+A 500 g block has a volume of 200 cm³, so its [density] is 2.5 g/cm³.|500 公克的物塊體積是 200 立方公分，所以密度是 2.5 g/cm³。|weight;area
+If you cut a block in half, its mass changes, but its [density] does not.|把物塊切成一半，質量會變，但密度不變。|weight;volume
+Warm air rises because it has a lower [density] than cold air.|暖空氣會上升，因為密度比冷空氣低。|temperature;speed
 
 @crystal|n.|晶體；結晶|2|mat
 White salt [crystals] formed on the tank as the water dried.|水乾掉之後，槽子上形成了白色鹽結晶。|vapor;fumes
@@ -386,7 +404,7 @@ Keep the [humidity] in the assembly area above 40% to reduce static electricity.
 The parts sat for a week at 60% [humidity], so they must be baked.|零件在 60% 的濕度下放了一週，所以必須烘烤。|corrosion;polymer
 The reliability chamber runs at 85°C and 85% relative [humidity].|可靠度試驗箱在 85°C、相對濕度 85% 下運轉。|density;adhesion
 
-@absorb|v.|吸收；吸附|2|pack,env
+@absorb|v.|吸收；吸附|2|pack,env,math
 Put a cloth on the floor to [absorb] the spilled oil.|在地上放一塊布，把溢出來的油吸掉。|dissolve;condense
 Nylon [absorbs] water, so its size changes slightly.|尼龍會吸水，所以尺寸會稍微改變。|dissolve;evaporate
 Silica gel [absorbs] moisture inside the package and keeps the parts dry.|矽膠乾燥劑會吸收包裝裡的濕氣，讓零件保持乾燥。|evaporate;dilute
@@ -399,6 +417,9 @@ The parts [absorbed] water for a week and then cracked in the oven.|零件吸了
 Forests [absorb] carbon dioxide and store it for many years.|森林吸收二氧化碳，並儲存很多年。|emit;pollute
 Spread sand on the floor to [absorb] the oil before it reaches the drain.|在地上撒沙子吸收油，以免流到排水溝。|emit;contaminate
 The oceans [absorb] a large part of the extra heat trapped by greenhouse gases.|海洋吸收了溫室氣體留住的大部分多餘熱量。|generate;violate
+Dark surfaces [absorb] more heat from the sun than white ones.|深色表面從太陽吸收的熱比白色表面多。|repel;reflect
+The rubber pad [absorbs] the energy of the impact, so less of it reaches the floor.|橡膠墊會吸收衝擊的能量，所以傳到地板的比較少。|multiply;propel
+Soft walls [absorb] sound, so less of it bounces back.|柔軟的牆面會吸收聲音，所以反彈回來的比較少。|reflect;propel
 
 @solution#2|n.|溶液|1
 Dip the part in a weak acid [solution] for five minutes.|把工件浸在稀酸溶液裡五分鐘。|sediment;residue
@@ -473,13 +494,16 @@ Replace the filter when it becomes [saturated] with water.|濾芯吸飽水的時
 A [saturated] salt solution is used for this test.|這項測試使用飽和鹽水。|brittle;porous
 The soil around the tank was [saturated] with leaked fuel.|油槽周圍的土壤被漏出來的燃油浸透了。|transparent;brittle
 
-@proportion|n.|比例|2
+@proportion|n.|比例|2|math
 Mix the two parts in the correct [proportion].|兩劑要按照正確比例混合。|density;purity
 A large [proportion] of our waste is used oil.|我們的廢棄物有很大的比例是廢油。|density;purity
 The [proportion] of water in the coolant is too high.|切削液裡水的比例太高了。|humidity;viscosity
 Keep the resin and hardener in a [proportion] of 2 to 1.|樹脂和硬化劑的比例維持 2 比 1。|density;humidity
 Only a small [proportion] of the parts showed corrosion.|只有一小部分零件出現腐蝕。|density;humidity
 If you change the [proportion], the glue may not cure.|比例一改，膠可能就不會固化。|density;humidity
+The model has the right [proportions]: every part is exactly one tenth of its real size.|這個模型的比例正確：每個部分都正好是實物的十分之一。|temperature;density
+A [proportion] of 1 in 5 means 20 percent of the total.|五分之一的比例，就是總數的百分之二十。|difference;sum
+The [proportion] of failed parts fell from 4% to 1% after the change.|改善後，失效零件的比例從 4% 降到 1%。|density;angle
 
 @additive|n.|添加劑|2|hyd,plastic
 The oil contains an [additive] that prevents rust.|這種油含有一種防鏽添加劑。|residue;beaker

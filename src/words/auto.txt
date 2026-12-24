@@ -103,13 +103,16 @@ Baking the chamber walls overnight gave us a much lower [base pressure].|把腔�
 Record the [base pressure] every morning before any process gas goes in.|每天早上在通入任何製程氣體之前，先記錄底壓。|cutting speed;melting point
 With the new turbo pump, the [base pressure] dropped to one tenth of the old value.|換上新的渦輪分子泵浦後，底壓降到原來的十分之一。|screw speed;floor life
 
-@atmospheric pressure|n.|大氣壓力|2|semi
+@atmospheric pressure|n.|大氣壓力|2|semi,math
 Bring the chamber back to [atmospheric pressure] before you open the door.|開門之前，先讓腔體回到大氣壓力。|base pressure;high vacuum
 At sea level, [atmospheric pressure] is about 101,000 pascals.|在海平面，大氣壓力約為 101,000 帕。|base pressure;leak rate
 When you drink through a straw, [atmospheric pressure] pushes the juice up into your mouth.|用吸管喝飲料時，是大氣壓力把果汁推進你的嘴裡。|thermal expansion;voltage drop
 [Atmospheric pressure] is lower on a high mountain, so water boils below 100°C.|高山上的大氣壓力比較低，所以水不到 100°C 就會沸騰。|clamping force;surface finish
 A turbo pump must not be started at [atmospheric pressure], or it will overheat.|渦輪分子泵浦不可以在大氣壓力下啟動，否則會過熱。|high vacuum;base pressure
 The suction cup holds the glass because [atmospheric pressure] pushes on it from outside.|吸盤能吸住玻璃，是因為大氣壓力從外側壓著它。|residual stress;static electricity
+[Atmospheric pressure] is about 1 bar, like 10 tons on every square meter.|大氣壓力大約是 1 bar，就像每平方公尺壓著 10 噸。|surface tension;specific gravity
+At normal [atmospheric pressure], water boils at 100°C.|在正常的大氣壓力下，水在 100°C 沸騰。|free fall;terminal velocity
+The gauge reads zero at [atmospheric pressure], so add about 1 bar to get the absolute pressure.|壓力錶在大氣壓力下讀數是零，所以要加大約 1 bar 才是絕對壓力。|melting point;free fall
 
 @high vacuum|n.|高真空|2|semi
 A roughing pump cannot reach [high vacuum], so we add a turbo pump.|粗抽泵浦抽不到高真空，所以我們加上渦輪分子泵浦。|atmospheric pressure;room temperature
@@ -135,13 +138,16 @@ The old vacuum gauge reads in [torr], while the new one shows pascals.|舊的真
 The [torr] is named after Torricelli, the scientist who made the first barometer.|托這個單位以托里切利命名，他是做出第一支氣壓計的科學家。|vacuum pump;nanometer
 Once the pressure falls below 0.1 [torr], the turbo pump is allowed to start.|壓力降到 0.1 托以下後，渦輪分子泵浦才可以啟動。|watt;degree
 
-@pascal|n.|帕（壓力單位，Pa）|3|semi
+@pascal|n.|帕（壓力單位，Pa）|3|semi,math
 One [pascal] is a force of one newton spread over one square meter.|一帕等於一牛頓的力分布在一平方公尺上。|ohm;watt
 Normal air pressure is about 101,000 [pascals].|一般大氣壓力約為 101,000 帕。|volt;amp
 One bar equals 100,000 [pascals], so vacuum levels are easier to give in this smaller unit.|1 bar 等於 100,000 帕，所以用這個較小的單位來表示真空度比較方便。|liter;watt
 The pressure in the chamber rose from 2 to 5 [pascals] when the gas valve opened.|氣體閥打開時，腔體壓力從 2 帕升到 5 帕。|ohm;meter
 A thousand [pascals] make one kilopascal, which is written as 1 kPa.|一千個帕等於一個千帕，寫作 1 kPa。|kilo;amp
 The cleanroom is kept 15 [pascals] above the corridor, so dirty air cannot enter.|無塵室的壓力保持比走廊高 15 帕，讓髒空氣進不來。|volt;liter
+The SI unit of pressure is the [pascal].|壓力的國際單位是帕。|joule;hertz
+One million [pascals] is 1 MPa, which is 10 bar.|一百萬帕是 1 MPa，也就是 10 bar。|newton;watt
+A force of 10 N on 2 square meters gives a pressure of 5 [pascals].|10 N 的力作用在 2 平方公尺上，壓力是 5 帕。|joule;kilogram
 
 @vacuum gauge|n.|真空計|2|semi
 The [vacuum gauge] shows how low the pressure in the chamber is.|真空計顯示腔體裡的壓力有多低。|vacuum pump;viewport
@@ -588,21 +594,27 @@ The elevator started with a [jerk], and everyone nearly fell.|電梯猛然一動
 If you [jerk] the cable, the connector may come loose.|如果你猛拉電纜，接頭可能會鬆掉。|label;paint
 Smooth acceleration keeps the [jerk] low and protects the wafer from slipping.|平順的加速能讓加加速度維持在低值，避免晶圓滑動。|grip;fee
 
-@trajectory|n.|軌跡；運動路徑|2|mech
+@trajectory|n.|軌跡；運動路徑|2|mech,math
 The controller plans a smooth [trajectory] from the start point to the end point.|控制器會規劃一條從起點到終點的平滑軌跡。|inventory;tolerance
 The robot's [trajectory] passes too close to the post, so move one point higher.|機器人的軌跡離柱子太近，所以把其中一個點移高一些。|torque;budget
 A thrown ball follows a curved [trajectory] through the air.|丟出去的球在空中沿著彎曲的軌跡飛行。|circuit;gravity
 We changed the [trajectory] so the arm goes around the machine door.|我們更改了軌跡，讓手臂繞過機器的門。|password;payload
 The software shows the [trajectory] of the tool as a blue line.|軟體用藍線顯示刀具的運動軌跡。|invoice;password
 A shorter [trajectory] saves time, but the arm must not hit anything.|軌跡越短越省時間，但手臂不能撞到東西。|warranty;chain
+The [trajectory] of a thrown ball depends on its starting speed and angle.|拋出的球的軌跡，取決於初速和角度。|mass;density
+Without gravity or air, the [trajectory] of the ball would be a straight line.|如果沒有重力和空氣，球的軌跡會是一條直線。|mass;temperature
+We calculated the [trajectory] of the water jet to see where it would land.|我們計算水柱的軌跡，看它會落在哪裡。|volume;density
 
-@interpolation|n.|插補；內插（在兩點之間算出中間點）|3|mech
+@interpolation|n.|插補；內插（在兩點之間算出中間點）|3|mech,math
 In linear [interpolation], two axes move together to make a straight line.|在直線插補中，兩軸一起移動，走出一條直線。|calibration;lubrication
 Circular [interpolation] lets the X and Y axes cut a perfect circle.|圓弧插補讓 X 軸和 Y 軸能切出完美的圓。|insulation;inspection
 Without [interpolation], each axis would run alone, and the tool path would not be straight.|如果沒有插補，每個軸會各自移動，刀具路徑就不會是直的。|insulation;corrosion
 The table only lists 20°C and 30°C, so I found the value at 25°C by [interpolation].|表上只列出 20°C 和 30°C，所以我用內插法求出 25°C 的數值。|evaporation;installation
 The encoder uses [interpolation] to divide each line into 1,000 smaller steps.|編碼器用內插把每一條刻線再細分成 1,000 個小步。|vibration;ventilation
 The controller calculates new points by [interpolation] a thousand times per second.|控制器每秒用插補計算出上千次的新點位。|corrosion;ventilation
+The flow is 20 at 10 bar and 30 at 20 bar, so [interpolation] gives 25 at 15 bar.|流量在 10 bar 是 20，在 20 bar 是 30，所以用內插法得到 15 bar 時是 25。|subtraction;rotation
+[Interpolation] finds a value between two known points.|內插法可以求出兩個已知點之間的數值。|rotation;multiplication
+Don't use [interpolation] outside the table; it works only between the points.|不要在表格範圍外用內插法，它只適用於點和點之間。|subtraction;addition
 
 @homing|n.|歸零；原點復歸|2|elec,mech
 After power-on, the machine does [homing] to find its zero position.|開機後，機器會做原點復歸，找出零點位置。|packaging;plating
@@ -808,13 +820,16 @@ Tilt the tool by five degrees to keep the arm away from the [singularity].|把�
 A stretched-out arm is in a [singularity]: it cannot reach any farther.|完全伸直的手臂處於奇異點，已經無法再往前伸了。|gearbox;warranty
 The simulation showed a [singularity] on the path, so we added another waypoint.|模擬顯示路徑上有奇異點，所以我們多加了一個路徑點。|discount;footprint
 
-@collision|n.|碰撞；相撞|2|safety
+@collision|n.|碰撞；相撞|2|safety,math
 The simulation shows a [collision] between the gripper and the machine door.|模擬顯示夾爪和機器的門會發生碰撞。|gearbox;permit
 After the [collision], the robot was no longer accurate and had to be calibrated again.|碰撞之後，機器人不再精準，必須重新校正。|warranty;breakfast
 A sensor in the wrist feels a [collision] and stops the arm in milliseconds.|手腕裡的感測器會感覺到碰撞，在幾毫秒內停住手臂。|discount;smell
 Two AGVs had a [collision] at the corner because neither one slowed down.|兩台 AGV 在轉角相撞，因為兩台都沒有減速。|inspection;agreement
 Run the new program at 10 percent speed to avoid a [collision].|以 10% 的速度執行新程式，以避免碰撞。|receipt;calibration
 Nobody was hurt in the [collision] between the two cars.|兩車相撞的事故中沒有人受傷。|contract;queue
+In a [collision] with no outside force, the total momentum stays the same.|沒有外力的碰撞中，總動量維持不變。|friction;evaporation
+After the [collision], the two balls moved in opposite directions.|碰撞之後，兩顆球往相反的方向移動。|evaporation;equilibrium
+A soft bumper makes the [collision] last longer, so the force is smaller.|柔軟的保險桿讓碰撞的時間變長，所以力比較小。|orbit;equation
 
 @force sensor|n.|力感測器|2|elec
 The [force sensor] in the wrist tells the robot how hard it is pushing.|手腕上的力感測器告訴機器人自己推得多用力。|barcode;light source

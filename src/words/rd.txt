@@ -561,39 +561,51 @@ This software lets you choose a [solver] for stress, heat, or vibration problems
 Large models need a [solver] that can use many computer cores at once.|大型模型需要能同時使用多個電腦核心的求解器。|trademark;licensee
 Let the [solver] run overnight, and look at the results tomorrow morning.|讓求解器跑一整晚，明天早上再看結果。|defendant;royalty
 
-@iteration|n.|（反覆修改的）一輪；迭代|2|it
+@iteration|n.|（反覆修改的）一輪；迭代|2|it,math
 Each [iteration] of the design was a little lighter than the one before.|每一輪的設計都比前一輪輕一點。|infringement;plaintiff
 After six [iterations], the shape was finally good enough for production.|經過六輪修改，形狀終於好到可以生產。|lawsuit;royalty
 Fast prototyping lets us finish one [iteration] in a day instead of a month.|快速打樣讓我們一天就能完成一輪修改，而不是一個月。|warranty;royalty
 In every [iteration], we build, test, learn, and then change the design again.|每一輪迭代中，我們都會製作、測試、學習，然後再修改設計。|receipt;copyright
 The solver repeats the calculation, and with each [iteration] the error becomes smaller.|求解器重複計算，每迭代一次，誤差就變得更小。|license;complaint
 The first [iteration] leaked, the second broke, and the third one worked.|第一輪的漏了，第二輪的斷了，第三輪的成功了。|hypothesis;lawsuit
+After each [iteration], the answer gets closer to the true value, 1.4142.|每次迭代後，答案都更接近真正的值 1.4142。|axis;unit
+The first [iteration] gives 1.5, and the second gives 1.417.|第一次迭代得到 1.5，第二次得到 1.417。|axis;angle
+The error falls below 0.001 after five [iterations], so the program stops.|迭代五次後誤差低於 0.001，所以程式停止。|angle;equation
 
-@hypothesis|n.|假說；假設（待驗證的推測）|2
+@hypothesis|n.|假說；假設（待驗證的推測）|2|math
 Our [hypothesis] is that heat causes the leak, and this test will show if we are right.|我們的假設是洩漏由熱造成，這次測試會顯示我們對不對。|budget;prototype
 The data did not support the [hypothesis], so we had to think of another explanation.|數據不支持這個假設，所以我們得想別的解釋。|equipment;royalty
 A good [hypothesis] can be tested and shown to be wrong.|好的假說是可以檢驗、可以被證明是錯的。|trademark;component
 She formed a [hypothesis] about the cause and then designed an experiment to test it.|她對原因提出一個假設，然後設計實驗來驗證。|patent;delivery
 It is still only a [hypothesis]; nobody has proved it yet.|這仍然只是假說，還沒有人證明過。|fact;product
 The test confirmed our [hypothesis]: dirty oil was wearing out the seals.|測試證實了我們的假設：是髒油磨損了密封件。|invoice;invention
+Our [hypothesis] is that a heavier ball falls at the same speed as a light one.|我們的假說是：比較重的球落下的速度和輕的球一樣。|diameter;unit
+The test data does not support the [hypothesis], so we need a new idea.|測試數據不支持這個假說，所以我們需要新的想法。|digit;midpoint
+State your [hypothesis] before the experiment, not after you see the results.|要在實驗前提出假說，不是看到結果後才說。|remainder;average
 
-@theory|n.|理論|1
+@theory|n.|理論|1|math
 In [theory], the pump should last ten years, but in practice it lasts six.|理論上這台泵浦可以用十年，但實際上只用六年。|advance;patent
 Einstein's [theory] changed the way we understand time and space.|愛因斯坦的理論改變了我們對時間和空間的理解。|royalty;lawsuit
 The test results agree with the [theory], so the formula seems to be correct.|測試結果和理論相符，所以公式看來是對的。|royalty;trademark
 She has a [theory] about why the seals fail only in winter.|對於密封件為何只在冬天失效，她有一個理論。|warranty;trademark
 Students learn the [theory] in class and then try it in the lab.|學生在課堂上學理論，然後到實驗室實際操作。|copyright;grant
 Beam [theory] tells us how much a long, thin part will bend.|樑的理論告訴我們細長零件會彎曲多少。|patent;funding
+The [theory] of relativity says that nothing can move faster than light.|相對論說，沒有東西能跑得比光快。|graph;unit
+The [theory] predicts 5.0 m/s, and we measured 4.9.|理論預測是 5.0 m/s，我們量到 4.9。|distance;unit
+A good [theory] must agree with the experiment.|好的理論必須和實驗相符。|unit;axis
 
-@theoretical|adj.|理論上的|2
+@theoretical|adj.|理論上的|2|math
 The [theoretical] limit is 100 percent, but no real motor can reach it.|理論極限是 100%，但沒有真正的馬達能達到。|patented;practical
 Our measured value was 5 percent below the [theoretical] one from the formula.|我們的量測值比公式算出的理論值低 5%。|confidential;patented
 His work is purely [theoretical]; he never does any experiments.|他的工作純屬理論，從來不做實驗。|experimental;practical
 The [theoretical] speed is 200 parts an hour, but the machine makes only 160.|理論速度是每小時 200 件，但機器只做得出 160 件。|actual;legal
 We have enough [theoretical] knowledge; now we need practice in the workshop.|我們的理論知識夠了，現在需要的是在工廠裡實作。|practical;confidential
 The danger is only [theoretical], because this has never happened in real life.|這個危險只是理論上的，因為現實中從未發生過。|frequent;patented
+The [theoretical] value is 9.81, but the actual value we measured is 9.7.|理論值是 9.81，但我們實際量到的是 9.7。|random;negative
+The [theoretical] force ignores friction, so the real force is a little lower.|理論上的力忽略了摩擦，所以實際的力會低一點。|actual;practical
+The [theoretical] height is 5 m, but air resistance made the real height 4.6 m.|理論高度是 5 公尺，但因為空氣阻力，實際高度只有 4.6 公尺。|actual;random
 
-@assumption|n.|假設（先當成成立的前提）|2|meeting,env
+@assumption|n.|假設（先當成成立的前提）|2|meeting,env,math
 The calculation is based on the [assumption] that the load never exceeds 500 kg.|這項計算的前提，是假設負載絕不超過 500 公斤。|trademark;patent
 One wrong [assumption] at the start made the whole analysis useless.|一開始的一個錯誤假設，讓整個分析變得毫無用處。|royalty;grant
 We made the [assumption] that the temperature stays constant, but it does not.|我們假設溫度維持不變，但實際上並非如此。|lawsuit;profit
@@ -603,46 +615,64 @@ Is that a fact or just an [assumption]? Please check it with the supplier.|那�
 We made the [assumption] that each truck drives 50 kilometers a day.|我們假設每輛卡車每天行駛 50 公里。|permit;landfill
 List every [assumption] in the footprint study, such as a ten-year product life.|請列出碳足跡研究中的每項假設，例如產品壽命為十年。|pollutant;emission
 If the [assumption] about recycling is wrong, the footprint will be much larger.|如果關於回收的假設有誤，碳足跡會大很多。|landfill;permit
+The formula is based on the [assumption] that the beam is perfectly straight.|這個公式是以樑完全筆直的假設為基礎。|percentage;remainder
+Under the [assumption] of zero friction, the total energy stays the same.|在沒有摩擦的假設下，總能量維持不變。|rotation;conversion
+Our [assumption] that the data is normal was wrong, so the result is wrong too.|我們假設數據是常態分布，但這是錯的，所以結果也不對。|variable;coordinate
 
-@approximate|adj.|大約的；近似的|2|adj
+@approximate|adj.|大約的；近似的|2|adj,math
 Give me an [approximate] weight; I don't need the exact number yet.|給我大約的重量就好，我現在還不需要確切數字。|exact;patented
 These dimensions are only [approximate], so do not use them for machining.|這些尺寸只是大約值，所以不要拿來加工。|final;accurate
 The [approximate] cost is $20,000, but the final price may be a little different.|大約的費用是兩萬美元，但最後價格可能略有不同。|final;exclusive
 An [approximate] answer in five minutes is more useful than a perfect one next week.|五分鐘內的概略答案，比下週的完美答案更有用。|obsolete;overdue
 We used an [approximate] formula, so the result may be off by 10 percent.|我們用的是近似公式，所以結果可能會有 10% 的誤差。|exact;perfect
 The photo shows only the [approximate] position of the hole; measure it to be sure.|照片只顯示孔的大概位置，要量測才能確定。|precise;patented
+Pi has an [approximate] value of 3.14.|圓周率的近似值是 3.14。|exact;negative
+The [approximate] weight is 2 tons, but the exact value is 1,964 kg.|大約的重量是 2 噸，但精確的數值是 1,964 公斤。|exact;minimum
+Use [approximate] numbers first: 49 × 21 is close to 50 × 20, or 1,000.|先用近似的數字：49 × 21 接近 50 × 20，也就是 1,000。|exact;negative
 
-@equation|n.|方程式；算式|2
+@equation|n.|方程式；算式|2|math
 The [equation] has two unknown values, so we need one more measurement to solve it.|這個方程式有兩個未知數，所以我們還需要一個量測值才能解。|trademark;inventor
 Put the pressure and the area into the [equation] to find the force.|把壓力和面積代入方程式，就能求出力。|warehouse;inventor
 Einstein's most famous [equation] is E = mc².|愛因斯坦最有名的方程式是 E = mc²。|prototype;lawsuit
 The computer solves thousands of [equations] at the same time.|電腦同時解數千個方程式。|lawsuit;royalty
 There is a mistake in the [equation]: you should divide by 2, not multiply.|這個算式有錯：應該除以 2，而不是乘以 2。|sample;trademark
 A straight line can be written as a simple [equation] with two numbers.|一條直線可以寫成只有兩個數字的簡單方程式。|trademark;warranty
+Solve the [equation] 2x + 6 = 10, and you get x = 2.|解方程式 2x + 6 = 10，就得到 x = 2。|inequality;graph
+Both sides of an [equation] must have the same value.|方程式兩邊的值必須相等。|graph;integer
+The [equation] of this line is y = 3x − 4.|這條直線的方程式是 y = 3x − 4。|radius;unit
 
-@proportional|adj.|成比例的；成正比的|3
+@proportional|adj.|成比例的；成正比的|3|math
 The stretch of a spring is [proportional] to the load: twice the load, twice the stretch.|彈簧的伸長量和負載成正比：負載兩倍，伸長量也兩倍。|harmful;adjacent
 Heat loss is [proportional] to the area, so a bigger wall loses more heat.|熱損失和面積成正比，所以牆越大散失的熱越多。|accustomed;harmful
 In a circle, the length around the edge is directly [proportional] to the diameter.|圓的周長和直徑成正比。|allergic;legal
 Cost is not always [proportional] to size; the small model is actually more expensive.|成本不一定和尺寸成比例，小型機種其實更貴。|allergic;patented
 If the output is [proportional] to the input, the graph is a straight line through zero.|如果輸出和輸入成正比，圖形就是一條通過零點的直線。|unrelated;adjacent
 The royalty is [proportional] to sales: the more you sell, the more you pay.|權利金和銷售額成正比：賣得越多，付得越多。|unrelated;compatible
+Weight is [proportional] to mass: twice the mass, twice the weight.|重量和質量成正比：質量兩倍，重量就兩倍。|perpendicular;opposite
+In the same pipe, the flow speed is directly [proportional] to the flow rate.|在同一根管子裡，流速和流量成正比。|parallel;opposite
+In a simple resistor, the current is [proportional] to the voltage: double one, and the other doubles.|在簡單的電阻裡，電流和電壓成正比：一個變兩倍，另一個也變兩倍。|perpendicular;tangent
 
-@nonlinear|adj.|非線性的|3
+@nonlinear|adj.|非線性的|3|math
 Rubber is [nonlinear]: twice the force does not give twice the stretch.|橡膠是非線性的：力量兩倍，伸長量不會是兩倍。|identical;proportional
 The graph is a curve, not a straight line, so the relation is [nonlinear].|圖形是曲線而不是直線，所以兩者的關係是非線性的。|linear;proportional
 A [nonlinear] analysis takes longer, because the computer must solve it step by step.|非線性分析比較花時間，因為電腦必須一步一步求解。|patented;legal
 The spring becomes stiffer as it is pressed, so its behavior is [nonlinear].|彈簧越壓越硬，所以它的行為是非線性的。|linear;constant
 Large bending makes the problem [nonlinear], and simple formulas no longer work.|大幅彎曲會使問題變成非線性，簡單的公式就不再適用。|patented;linear
 You cannot draw a straight line through these points; the data is clearly [nonlinear].|這些點無法連成一條直線，數據明顯是非線性的。|confidential;proportional
+y = x² is a [nonlinear] function, because its graph is not a straight line.|y = x² 是非線性函數，因為圖形不是直線。|linear;horizontal
+The flow meter is [nonlinear] at low flow, so the points curve away from the line.|流量計在低流量時是非線性的，所以數據點會彎離直線。|linear;constant
+Doubling the speed makes the drag four times larger, so the relation is [nonlinear].|速度變兩倍，阻力就變四倍，所以這是非線性關係。|linear;negative
 
-@curve|n.|曲線|1|mat
+@curve|n.|曲線|1|mat,math
 The [curve] rises quickly at first and then becomes almost flat.|曲線一開始上升很快，之後幾乎變平。|inventor;budget
 Plot the test points on the graph and draw a smooth [curve] through them.|把測試點畫在圖上，再畫一條平滑曲線通過它們。|claim;prototype
 The pump [curve] shows how the pressure falls as the flow increases.|泵浦曲線顯示流量增加時壓力如何下降。|royalty;license
 Where the two [curves] cross, both designs have the same cost.|兩條曲線相交的地方，兩種設計的成本相同。|applicant;hypothesis
 The area under the [curve] tells us how much energy was used.|曲線下的面積告訴我們用掉多少能量。|trademark;experiment
 The red [curve] is the simulation, and the blue one is the real test.|紅色曲線是模擬，藍色曲線是實際測試。|budget;examiner
+The graph of y = x² is a [curve], not a straight line.|y = x² 的圖形是曲線，不是直線。|square;triangle
+The [curve] is steep at first and then becomes flat at the top.|這條曲線一開始很陡，到頂端就變平。|cube;unit
+The bell-shaped [curve] is highest at the average.|這條鐘形曲線在平均值處最高。|cube;triangle
 
 @plateau|n./v.|停滯期；（曲線的）平坦段；停止上升|3
 Sales grew for five years and then hit a [plateau], staying at the same level ever since.|銷售成長了五年後進入停滯期，從此維持在同一水準。|breakthrough;peak
@@ -652,13 +682,16 @@ After months of quick progress, our efficiency reached a [plateau], and nothing 
 Learning a language often [plateaus]: you improve fast, and then you stop for a while.|學語言常會遇到停滯期：先是進步很快，然後停頓一陣子。|evaporate;infringe
 To get past this [plateau], we need a new idea, not more of the same.|要突破這個停滯期，我們需要新構想，而不是重複同樣的做法。|breakthrough;royalty
 
-@order of magnitude|n.|數量級（約十倍的差距）|3
+@order of magnitude|n.|數量級（約十倍的差距）|3|math
 The new sensor is an [order of magnitude] better: 0.1 micron instead of 1 micron.|新感測器好了一個數量級：從 1 微米變成 0.1 微米。|margin of error;sample size
 The answer is wrong by an [order of magnitude]; it should be 50, not 500.|答案差了一個數量級，應該是 50，不是 500。|sample size;scope of protection
 Costs fell by an [order of magnitude], from $1,000 to about $100 a unit.|成本降了一個數量級，從每台 1,000 美元降到大約 100 美元。|time to market;control group
 Two [orders of magnitude] means a hundred times.|兩個數量級就是一百倍。|life cycle;sample size
 I don't need the exact number; just tell me the [order of magnitude], like 10 or 100.|我不需要確切數字，只要告訴我數量級，例如 10 還是 100。|proof of concept;serial number
 Our test ran for 1,000 hours, but real use is an [order of magnitude] longer, about 10,000.|我們的測試跑了 1,000 小時，但實際使用時間多一個數量級，大約 10,000 小時。|margin of error;life cycle
+10,000 is three [orders of magnitude] larger than 10.|10,000 比 10 大三個數量級。|significant figure;percentage point
+From 2 to 2,000 is a jump of three [orders of magnitude].|從 2 到 2,000 是三個數量級的跳躍。|percentage point;decimal point
+Check the [order of magnitude] first: should the force be about 10 N or 10,000 N?|先確認數量級：這個力應該是大約 10 N，還是 10,000 N？|center of gravity;moving average
 
 @quantify|v.|量化|3|qc,env
 It is hard to [quantify] comfort, because you cannot measure it in numbers.|舒適度很難量化，因為無法用數字衡量。|enjoy;insure
@@ -695,13 +728,16 @@ A heavier part has a lower [natural frequency] if the stiffness stays the same.|
 The simulation gives the first [natural frequency] as 85 Hz, so keep the motor below that.|模擬算出第一自然頻率是 85 Hz，所以馬達要保持在這個頻率以下。|serial number;boiling point
 Every guitar string has a [natural frequency] that depends on its length and tension.|每根吉他弦都有自然頻率，取決於它的長度和張力。|filing date;exchange rate
 
-@margin of error|n.|誤差範圍|3|qc
+@margin of error|n.|誤差範圍|3|qc,math
 The result is 50 mm with a [margin of error] of plus or minus 1 mm.|結果是 50 mm，誤差範圍為正負 1 mm。|sample size;life cycle
 The survey has a [margin of error] of 3 percent, so 51 to 49 is too close to call.|這項調查的誤差範圍是 3%，所以 51 比 49 差距太小，難以判定。|order of magnitude;pain point
 A difference of 0.2 percent is within the [margin of error], so it means nothing.|0.2% 的差異落在誤差範圍內，所以沒有意義。|time to market;scope of protection
 Test more samples if you want a smaller [margin of error].|想要更小的誤差範圍，就要測試更多樣品。|order of magnitude;trade secret
 Given the [margin of error], we cannot say that one pump is really better.|考慮到誤差範圍，我們不能說哪一台泵浦真的比較好。|filing date;life cycle
 The [margin of error] is large because we measured only five parts.|誤差範圍很大，因為我們只量了五個零件。|melting point;filing date
+A result of 50 plus or minus 2 has a [margin of error] of 2.|50 正負 2 的結果，誤差範圍就是 2。|square root;moving average
+Test four times as many samples, and the [margin of error] is cut in half.|測試四倍的樣本數，誤差範圍就會減半。|sample size;square root
+The two averages differ by 1, but the [margin of error] is 3, so they may really be the same.|兩個平均值差 1，但誤差範圍是 3，所以它們其實可能一樣。|prime number;decimal point
 
 @optimization|n.|最佳化|2|mfg,it
 Shape [optimization] removed material where the stress was low and saved 3 kg.|形狀最佳化去除了應力低處的材料，省下 3 公斤。|infringement;litigation
@@ -720,13 +756,16 @@ The computer calculated the [optimal] route, so the truck drives 40 km less each
 Working with too few people is not [optimal], but we have no other choice.|人手太少並不理想，但我們別無選擇。|identical;proportional
 
 # ── 實驗與驗證 ──
-@experiment|n./v.|實驗；做實驗|1|chem
+@experiment|n./v.|實驗；做實驗|1|chem,math
 We did an [experiment] to see how heat changes the strength of the glue.|我們做了實驗，看熱如何改變膠的強度。|invention;appointment
 In this [experiment], we change only the temperature and keep everything else the same.|在這個實驗中，我們只改變溫度，其他條件都保持不變。|lawsuit;warranty
 The [experiment] failed, but we learned why the material cracks.|實驗失敗了，但我們了解了這種材料為什麼會裂。|equation;copyright
 She is [experimenting] with different oils to find the quietest one.|她正在用不同的油做實驗，找出最安靜的一種。|infringe;complain
 Repeat the [experiment] three times to make sure that the result is not an accident.|實驗要重複三次，以確定結果不是偶然。|abstract;royalty
 The school lets children [experiment] with water, magnets, and light.|學校讓孩子們用水、磁鐵和光做實驗。|disagree;negotiate
+In the [experiment], we dropped two balls and measured the time.|在這個實驗裡，我們讓兩顆球落下並測量時間。|equation;unit
+Our [experiment] gave a value of 9.7 m/s² for the acceleration of gravity.|我們的實驗得到重力加速度是 9.7 m/s²。|axis;color
+Repeat the [experiment] with a longer pendulum and compare the periods.|用比較長的擺重做一次實驗，再比較週期。|exponent;fraction
 
 @experimental|adj.|實驗性的；實驗的|2
 This engine is still [experimental], so it is not for sale yet.|這款引擎還在實驗階段，所以還沒有販售。|popular;obsolete
@@ -760,7 +799,7 @@ We left ten samples uncoated as a [control group].|我們留了十個不塗層�
 Both groups improved equally, even the [control group], so the treatment had no effect.|兩組的改善一樣多，連對照組也是，所以這種處理沒有效果。|patent office;law firm
 Treat the [control group] in exactly the same way, except for the one thing you are testing.|除了你要測試的那一項，對照組的處理方式必須完全相同。|patent claim;supply chain
 
-@factor|n.|因素|1|verb
+@factor#1|n.|因素|1|verb
 Temperature is the most important [factor] in the life of this seal.|溫度是影響這種密封件壽命最重要的因素。|inventor;copyright
 Many [factors] affect the result, such as speed, load, and the type of oil.|很多因素會影響結果，例如速度、負載和油的種類。|employee;trademark
 Change one [factor] at a time: first the speed, then the load, then the oil.|一次只改變一個因素：先改轉速，再改負載，然後改油。|supplier;lawyer
@@ -776,21 +815,27 @@ It is safe to [interpolate] here, because the unknown point lies between two kno
 The controller [interpolates] the positions between the start and end points of the move.|控制器會內插出移動起點和終點之間的位置。|disclose;abandon
 Since 25 is not in the chart, I [interpolated] between the values for 20 and 30.|因為圖表裡沒有 25，我就用 20 和 30 的數值做內插。|hesitate;negotiate
 
-@extrapolate|v.|外推（推估已知範圍以外的值）|3
+@extrapolate|v.|外推（推估已知範圍以外的值）|3|math
 We tested up to 100 bar and [extrapolated] the curve to guess the wear at 200 bar.|我們測試到 100 bar，再把曲線外推，推測 200 bar 時的磨耗。|interpolate;patent
 It is risky to [extrapolate] far beyond your data, because new effects may appear.|外推到遠超出數據的範圍有風險，因為可能會出現新的效應。|interpolate;publish
 From two years of sales, she [extrapolated] what the market would look like in 2035.|她從兩年的銷售，外推 2035 年的市場會是什麼樣子。|remember;interpolate
 You can't [extrapolate] from one lucky test to a hundred years of use.|你不能從一次僥倖的測試，外推到一百年的使用情況。|return;commute
 The curve was [extrapolated] past the last point, shown here as a dotted line.|曲線外推到最後一點之後，在這裡以虛線表示。|interpolate;patent
 If we [extrapolate] the trend outside the test range, the seal would fail after about 9,000 hours.|如果把趨勢外推到測試範圍之外，密封件大約會在 9,000 小時後失效。|interpolate;prohibit
+The data stops at 80°C, so we must [extrapolate] to guess the value at 100°C.|數據只到 80°C，所以必須外推才能估計 100°C 的數值。|round;divide
+If you [extrapolate] the straight line past the last point, it reaches 50 at x = 10.|如果把直線外推到最後一點以外，它在 x = 10 時會到 50。|bisect;divide
+Don't [extrapolate] too far: the curve may change beyond the data.|不要外推太遠，數據範圍以外的曲線可能會改變。|weigh;subtract
 
-@regression|n.|迴歸（分析）|3
+@regression|n.|迴歸（分析）|3|math
 A [regression] on the data gave us a formula that links pressure and leakage.|對數據做迴歸後，得到一個連結壓力和洩漏的公式。|royalty;lawsuit
 We used linear [regression] to find the line that best fits the points.|我們用線性迴歸找出最符合這些點的直線。|motion;infringement
 The [regression] shows that each extra degree shortens the life by 50 hours.|迴歸分析顯示，溫度每多一度，壽命就縮短 50 小時。|trademark;inventor
 You need more than three data points for a useful [regression].|要做有用的迴歸，需要超過三個數據點。|license;royalty
 In the [regression], speed had a strong effect, but color had none.|在迴歸分析中，速度影響很大，顏色則沒有影響。|copyright;interview
 Excel can run a simple [regression] and draw the best line for you.|Excel 可以做簡單的迴歸，並幫你畫出最佳直線。|injunction;machine
+The [regression] gives the line y = 1.8x + 32.|迴歸分析得到的直線是 y = 1.8x + 32。|multiplication;remainder
+We used [regression] on 40 points to find the best slope and intercept.|我們用 40 個點做迴歸，找出最佳的斜率和截距。|rotation;subtraction
+Linear [regression] finds the straight line that lies closest to all the points.|線性迴歸會找出最接近所有點的直線。|addition;conversion
 
 @sample size|n.|樣本數|2|qc
 A [sample size] of three is too small to prove anything.|樣本數只有三個太少了，什麼都證明不了。|filing date;grant
@@ -931,13 +976,16 @@ The professor said our method was not [rigorous], since we had no control group.
 We are famous for our [rigorous] quality control: every part is checked twice.|我們以嚴格的品管聞名：每個零件都檢查兩次。|careless;random
 Only a [rigorous] review will find small errors that others have missed.|只有嚴謹的審查，才能找出別人漏掉的小錯誤。|quick;casual
 
-@proof|n.|證明；證據|2|verb
+@proof|n.|證明；證據|2|verb,math
 We have no [proof] that they copied our design, only a feeling.|我們沒有證據證明他們抄襲我們的設計，只是有這種感覺。|doubt;trademark
 The dated notebook is [proof] that she had the idea in 2018.|寫有日期的筆記本證明她在 2018 年就有這個構想。|doubt;funding
 Show me [proof] of the improvement, such as before-and-after test data.|請拿出改善的證明給我看，例如前後的測試數據。|absence;infringement
 Keep the receipt as [proof] of purchase, or the shop will not repair it for free.|請保留收據作為購買證明，否則店家不會免費維修。|refund;risk
 The leak test is [proof] that the new seal works.|洩漏測試證明新的密封件有效。|hypothesis;doubt
 He says the machine is safe, but he has offered no [proof] so far.|他說機器很安全，但到目前為止沒有提出任何證明。|danger;royalty
+The [proof] shows that the theorem is true for every triangle.|這個證明顯示，定理對每個三角形都成立。|percentage;unit
+One example is not a [proof]; it must work for every number.|一個例子不算證明，必須對每個數都成立才行。|variable;digit
+The teacher wrote a short [proof] that the three angles add up to 180 degrees.|老師寫了一個簡短的證明，說明三個角加起來是 180 度。|unit;ratio
 
 # ── 專利申請 ──
 @patent|n./v.|專利；申請專利|1|news

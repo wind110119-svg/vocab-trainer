@@ -341,7 +341,7 @@ The bathroom sink is [porcelain], so a falling hammer will chip it.|浴室的洗
 Yingge is a town in Taiwan that is famous for its [porcelain] and pottery.|鶯歌是台灣以瓷器和陶器聞名的城鎮。|grease;steel
 
 # ── 複合材料、粉末、薄膜 ──
-@matrix|n.|基材（複合材料中包住補強材的材料）|3
+@matrix#1|n.|基材（複合材料中包住補強材的材料）|3
 In a composite, the [matrix] holds the fibers together and protects them.|在複合材料中，基材把纖維黏結在一起並保護它們。|specimen;crucible
 Epoxy is the most common [matrix] for carbon fiber parts.|環氧樹脂是碳纖維零件最常用的基材。|crack;furnace
 The fibers carry the load, and the [matrix] passes the load from one fiber to the next.|纖維承受負荷，基材則把負荷從一根纖維傳到另一根。|void;slag
@@ -815,13 +815,16 @@ Repeated rolling loads start cracks under the surface, and [spalling] follows.|�
 Once [spalling] begins, metal chips get into the grease and the damage grows fast.|一旦開始剝落，金屬碎屑會進入潤滑脂，損壞會迅速擴大。|polish;lubrication
 The hammer face showed [spalling] at the edge, so we threw it away before chips flew off.|鎚頭邊緣出現崩落，所以我們在碎片飛出之前就把它丟了。|plating;lubrication
 
-@damping|n.|阻尼；減振能力|3
+@damping|n.|阻尼；減振能力|3|math
 Cast iron has good [damping], so machine tools made of it vibrate less.|鑄鐵的阻尼性好，所以用它做的工具機振動較少。|ductility;conductivity
 Steel rings like a bell for a long time because its [damping] is low.|鋼敲起來像鐘一樣響很久，因為它的阻尼低。|hardness;density
 Rubber pads add [damping], so the shaking dies away quickly.|橡膠墊能增加阻尼，讓晃動很快消失。|hardness;stiffness
 Without [damping], the spring would keep bouncing up and down.|沒有阻尼的話，彈簧會一直上下彈跳。|corrosion;hardness
 We filled the hollow frame with sand to increase its [damping] and cut the noise.|我們在中空機架裡填砂，以增加阻尼並降低噪音。|purity;conductivity
 The granite base has high [damping], which keeps the measuring head still.|花崗岩底座的阻尼高，能讓量測頭保持穩定不動。|corrosion;conductivity
+With no [damping], a pendulum would swing forever.|如果沒有阻尼，擺會一直擺動下去。|gravity;mass
+More [damping] makes the vibration stop sooner.|阻尼越大，振動就越快停止。|momentum;symmetry
+The oil in the shock absorber supplies the [damping], so the car stops bouncing.|避震器裡的油提供阻尼，讓車子不再彈跳。|gravity;inertia
 
 @resilience|n.|回彈力；回復力；韌性（應變能力）|3|env
 The [resilience] of the rubber lets it bounce back after each hit.|橡膠的回彈力讓它每次受到撞擊後都能彈回來。|density;brittleness
@@ -861,7 +864,7 @@ The [thermal conductivity] of copper is high, so a copper lead frame cools the c
 Epoxy with silver flakes has better [thermal conductivity] than plain epoxy.|含銀片的環氧樹脂，導熱性比一般環氧樹脂好。|elongation;hardness test
 We need a paste with higher [thermal conductivity] to remove heat from this chip.|我們需要熱傳導率更高的膠，才能把這顆晶片的熱帶走。|room temperature;fatigue limit
 
-@thermal expansion|n.|熱膨脹|3|pack
+@thermal expansion|n.|熱膨脹|3|pack,math
 Leave a gap between the rails to allow for [thermal expansion] in summer.|軌道之間要留間隙，以容許夏天的熱膨脹。|fatigue life;corrosion
 Because of [thermal expansion], the hot shaft became 0.05 mm longer.|由於熱膨脹，受熱的軸變長了 0.05 mm。|stress relief;corrosion resistance
 Aluminum has about twice the [thermal expansion] of steel, so the gap changes with temperature.|鋁的熱膨脹約為鋼的兩倍，所以間隙會隨溫度改變。|hardness;elastic modulus
@@ -871,8 +874,11 @@ Glass and metal with different [thermal expansion] will crack apart when they co
 Silicon and plastic have different rates of [thermal expansion], so the package bends when it cools.|矽和塑膠的熱膨脹率不同，所以封裝體冷卻時會彎曲。|grain growth;tensile test
 The filler in the compound lowers its [thermal expansion] and brings it closer to that of silicon.|膠材裡的填料會降低它的熱膨脹，使它更接近矽。|cold working;heat number
 Underfill protects the bumps from the stress caused by [thermal expansion].|底部填充膠保護凸塊，避免受到熱膨脹造成的應力。|powder metallurgy;mill certificate
+[Thermal expansion] makes a 10 m steel pipe about 6 mm longer when it heats up by 50 degrees.|10 公尺的鋼管升溫 50 度，熱膨脹會讓它大約伸長 6 mm。|static friction;surface tension
+The liquid in an old thermometer rises because of [thermal expansion].|舊式溫度計裡的液體會上升，是因為熱膨脹。|static electricity;free fall
+To find the [thermal expansion], multiply the length, the coefficient, and the temperature change.|要算熱膨脹量，就把長度、係數和溫度變化相乘。|kinetic energy;center of gravity
 
-@coefficient|n.|係數|2|pack
+@coefficient|n.|係數|2|pack,math
 The friction [coefficient] between oiled steel surfaces is about 0.1.|上了油的鋼面之間，摩擦係數大約是 0.1。|specimen;certificate
 Steel has a thermal expansion [coefficient] of about 12 millionths per degree.|鋼的熱膨脹係數大約是每度百萬分之十二。|supplier;furnace
 Look up the [coefficient] in the table and put it into the formula.|在表格裡查出係數，再代入公式。|microscope;invoice
@@ -882,6 +888,9 @@ The thermal expansion [coefficient] of the mold steel must be known to calculate
 The [coefficient] of thermal expansion of the substrate is five times that of silicon.|基板的熱膨脹係數是矽的五倍。|specimen;ingot
 Choose an underfill whose expansion [coefficient] is close to that of the solder.|選擇膨脹係數接近銲錫的底部填充膠。|atmosphere;crucible
 The expansion [coefficient] of the plastic jumps when it gets hotter than 150°C.|塑膠超過 150°C 後，膨脹係數會突然變大。|microscope;ore
+In 5x² + 3x, the [coefficient] of x is 3.|在 5x² + 3x 裡，x 的係數是 3。|exponent;graph
+A drag [coefficient] of about 0.3 is common for a modern car.|現代汽車的阻力係數大約是 0.3。|slope;exponent
+Multiply the normal force by the friction [coefficient] to get the friction force.|把正向力乘以摩擦係數，就得到摩擦力。|exponent;angle
 
 @thermal shock|n.|熱衝擊|3|pack
 Pouring cold water on hot glass causes [thermal shock], and the glass cracks.|把冷水倒在熱玻璃上會造成熱衝擊，使玻璃破裂。|corrosion;abrasion

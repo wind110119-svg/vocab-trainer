@@ -384,7 +384,7 @@ Despite the price increase, demand has [remained] strong.|雖然漲價，需求�
 The cause of the failure [remains] unclear.|故障原因仍不清楚。|maintain;contain
 The old machine will [remain] in use until the new one is installed.|新機器裝好之前，舊機器會繼續使用。|maintain;include
 
-@prove|v.|證明；結果是|1|rd
+@prove|v.|證明；結果是|1|rd,math
 The test [proved] that the new seal lasts twice as long.|測試證明新油封的壽命是原來的兩倍。|prevent;lag
 Can you [prove] that the damage happened during shipping?|你能證明損壞是在運送途中發生的嗎？|digress;occur
 The cheaper material [proved] to be a bad choice.|便宜的材料後來證明是個錯誤的選擇。|rely;undergo
@@ -394,6 +394,9 @@ The customer asked us to [prove] the machine meets CE requirements.|客戶要求
 The notebook [proves] that we had the idea before they did.|這本筆記本證明我們比他們先有這個構想。|invent;prevent
 You must [prove] infringement in court, not just feel that they copied you.|你必須在法庭上證明侵權，而不是只覺得他們抄襲你。|patent;imitate
 One experiment cannot [prove] a theory, but it can show that the theory is wrong.|一次實驗無法證明理論，但可以顯示理論是錯的。|patent;purchase
+Can you [prove] that the two triangles have the same area?|你能證明這兩個三角形的面積相同嗎？|multiply;weigh
+You can [prove] this theorem with simple algebra.|用簡單的代數就能證明這個定理。|weigh;round
+One example that fails is enough to [prove] that the rule is false.|只要有一個不成立的例子，就足以證明這條規則是錯的。|ignore;multiply
 
 @realize|v.|意識到；發現；了解|1
 I didn't [realize] the meeting had been moved to 3 p.m.|我不知道會議改到下午三點了。|comply;achieve
@@ -511,7 +514,7 @@ The quick-change design [enables] faster mold changes.|快速換模設計讓換�
 This feature is [enabled] by default.|這個功能預設是啟用的。|lag;digress
 Good communication [enables] the team to solve problems quickly.|良好的溝通讓團隊能快速解決問題。|prevent;avoid
 
-@exceed|v.|超過|2|env
+@exceed|v.|超過|2|env,math
 The load must not [exceed] 500 kg.|負載不可超過 500 kg。|undergo;participate
 Sales this quarter [exceeded] our forecast by 15%.|這一季的銷售額超出預測 15%。|plunge;rebound
 Do not [exceed] the maximum operating pressure.|不要超過最高使用壓力。|rise;object
@@ -521,6 +524,9 @@ The final cost [exceeded] the budget by NT$200,000.|最後成本超出預算新�
 If the wastewater [exceeds] the legal limit for nickel, stop the pump at once.|如果廢水的鎳含量超過法定限值，請立刻停止泵浦。|conserve;comply
 Factories whose emissions [exceed] 25,000 tonnes must pay the carbon fee.|排放量超過 25,000 公噸的工廠必須繳納碳費。|offset;disclose
 The noise at the fence must not [exceed] 60 decibels at night.|圍牆邊的噪音在夜間不得超過 60 分貝。|absorb;verify
+The sum of two sides of a triangle must [exceed] the third side.|三角形兩邊的和必須大於第三邊。|bisect;overlap
+If the push [exceeds] the maximum static friction, the block starts to move.|如果推力超過最大靜摩擦力，物塊就會開始移動。|bisect;substitute
+The value must not [exceed] 50, so we write x ≤ 50.|這個數值不能超過 50，所以寫成 x ≤ 50。|overlap;intersect
 
 @define|v.|定義；界定；明確規定|2|rd
 The contract clearly [defines] the scope of supply.|合約明確界定了供貨範圍。|participate;insist
@@ -668,13 +674,16 @@ The computer [executes] the commands one by one, from top to bottom.|電腦會�
 Windows blocked the file and would not let me [execute] it.|Windows 擋住這個檔案，不讓我執行。|log in;scroll
 The script [executes] every night at midnight and sends a report.|腳本每天半夜執行，並寄出一份報告。|paste;undo
 
-@expand|v.|擴大；擴展；膨脹|2
+@expand|v.|擴大；擴展；膨脹|2|math
 We plan to [expand] our factory next year.|我們計畫明年擴廠。|plunge;rebound
 Steel [expands] when it is heated.|鋼受熱會膨脹。|contain;rise
 The company is [expanding] into the Southeast Asian market.|公司正在拓展東南亞市場。|rely;exceed
 We [expanded] the product line to include smaller presses.|我們擴充產品線，加入了較小型的壓機。|object;occur
 The warehouse will be [expanded] to store more raw materials.|倉庫會擴建，以存放更多原料。|undergo;imply
 Leave a small gap so the pipe can [expand] freely.|留一點間隙，讓管子可以自由膨脹。|contain;undergo
+Most materials [expand] when their temperature goes up.|大部分材料在溫度升高時會膨脹。|contract;freeze
+At the same temperature, the gas [expands] to twice its volume when the pressure falls by half.|溫度不變時，壓力降為一半，氣體就膨脹成兩倍的體積。|contract;repel
+The balloon [expands] as you blow air into it.|你把空氣吹進去時，氣球會膨脹。|shrink;contract
 
 @generate|v.|產生；創造|2|it
 The motor [generates] a lot of heat at full load.|馬達滿載時會產生大量的熱。|depend;participate
@@ -774,7 +783,7 @@ R&D finished the design in May, and we [launched] the product in September.|研�
 Check for patents in each country before you [launch] the new pump there.|在每個國家推出新泵浦之前，先查清當地的專利。|abandon;discontinue
 Two years after the first sketch, the company was ready to [launch] the robot.|從第一張草圖起過了兩年，公司準備好推出這款機器人。|infringe;forget
 
-@minimize#1|v.|降到最低；減到最少|2|env
+@minimize#1|v.|降到最低；減到最少|2|env,math
 We need to [minimize] downtime during the upgrade.|升級期間我們需要把停機時間降到最低。|increase;apologize
 The design [minimizes] the number of parts.|這個設計把零件數量減到最少。|fluctuate;soar
 To [minimize] the risk of damage, the machine is shipped in a wooden crate.|為了把損壞的風險降到最低，機器裝在木箱裡出貨。|maximize;increase
@@ -784,14 +793,20 @@ The new layout [minimizes] the distance operators have to walk.|新配置讓操�
 Good nesting of the parts on the sheet helps [minimize] scrap steel.|零件在板材上排得好，有助於把廢鋼減到最少。|generate;pollute
 Close the lids to [minimize] the loss of solvent into the air.|把蓋子蓋好，把散失到空氣中的溶劑減到最少。|generate;disclose
 We chose a nearby supplier to [minimize] transport emissions.|我們選了附近的供應商，把運輸排放降到最低。|generate;violate
+For a given volume, a sphere [minimizes] the surface area.|體積固定時，球體的表面積最小。|maximize;multiply
+The best line [minimizes] the total error between the line and the points.|最佳的直線會讓線和點之間的總誤差最小。|maximize;bisect
+Take more readings to [minimize] the random error.|多取幾次讀值，把隨機誤差減到最少。|maximize;exceed
 
-@maximize|v.|使最大化；發揮到最大|2
+@maximize|v.|使最大化；發揮到最大|2|math
 We want to [maximize] the use of the machine by running two shifts.|我們想開兩班，讓機器的使用率最大化。|minimize;digress
 The goal is to [maximize] profit, not just sales.|目標是讓利潤最大化，不只是衝業績。|minimize;object
 How can we [maximize] storage space in the warehouse?|我們要怎麼讓倉庫的儲存空間發揮到最大？|minimize;occur
 The blades are shaped to [maximize] airflow.|葉片的形狀是為了讓風量最大。|minimize;undergo
 To [maximize] battery life, turn off the screen when not in use.|為了讓電池使用時間最長，不用時請關閉螢幕。|minimize;rely
 We arranged the parts to [maximize] the number per sheet.|我們調整排版，讓每張板子能排最多的零件。|minimize;depend
+Of all rectangles with the same perimeter, the square [maximizes] the area.|周長相同的長方形中，正方形的面積最大。|minimize;bisect
+Without air, throw the ball at 45 degrees to [maximize] the distance over flat ground.|沒有空氣時，在平地上以 45 度丟球，距離最遠。|minimize;bisect
+To [maximize] the torque, push at a right angle to the wrench.|要得到最大的扭矩，就要和扳手成直角施力。|minimize;round
 
 @monitor#1|v.|監控；監測；追蹤|2|med,env
 The system [monitors] oil temperature and pressure in real time.|系統即時監控油溫和壓力。|participate;insist
@@ -883,13 +898,16 @@ A closer look [revealed] that the wrong seal had been installed.|仔細一看，
 We cannot [reveal] the price we offered to another customer.|我們不能透露給另一位客戶的報價。|hesitate;apologize
 The survey [revealed] that most users never read the manual.|調查顯示大多數使用者從來不看說明書。|fluctuate;soar
 
-@satisfy|v.|滿足；使滿意；符合|2
+@satisfy|v.|滿足；使滿意；符合|2|math
 The new design [satisfies] all the customer's requirements.|新設計符合客戶所有的要求。|plunge;rebound
 We were not [satisfied] with the quality of the first samples.|我們對第一批樣品的品質不滿意。|rise;lag
 It is hard to [satisfy] every customer.|要讓每位客戶都滿意很難。|digress;object
 The supplier must [satisfy] our safety standards before we can place an order.|供應商必須符合我們的安全標準，我們才能下單。|occur;neglect
 Are you [satisfied] with our after-sales service?|您對我們的售後服務滿意嗎？|rely;depend
 The material [satisfies] the strength requirement but is too heavy.|這種材料符合強度要求，但太重了。|participate;insist
+x = 2 [satisfies] the equation x + 3 = 5.|x = 2 滿足方程式 x + 3 = 5。|exceed;bisect
+Which value of x [satisfies] both equations?|哪個 x 值同時滿足兩個方程式？|weigh;rotate
+The point (1, 4) [satisfies] y = 3x + 1, so it is on the line.|點 (1, 4) 滿足 y = 3x + 1，所以在這條直線上。|exceed;substitute
 
 @secure#1|v.|取得；爭取到（訂單、預算）|2
 We [secured] a large order from a German customer.|我們拿到一張德國客戶的大訂單。|comply;interfere
@@ -1108,7 +1126,7 @@ If the problem continues, [seek] help from our service team.|如果問題持續�
 The customer is [seeking] compensation for the delay.|客戶正在要求延誤的賠償。|object;occur
 We [sought] a second opinion on the design.|我們針對這個設計另外徵詢了意見。|imply;rely
 
-@simplify|v.|簡化|2|rd
+@simplify|v.|簡化|2|rd,math
 We [simplified] the design to reduce assembly time.|我們簡化了設計，以縮短組裝時間。|depend;participate
 Can we [simplify] this procedure?|這個程序可以簡化嗎？|insist;imply
 The new form [simplifies] the ordering process.|新表單簡化了下單流程。|interfere;hesitate
@@ -1118,6 +1136,9 @@ Let me [simplify] the explanation for the new operators.|我把說明簡化一�
 We [simplified] the model by leaving out the small holes, so it runs in ten minutes.|我們省略小孔來簡化模型，所以十分鐘就能跑完。|complicate;patent
 The second version is [simplified]: it has three moving parts instead of nine.|第二版經過簡化：活動零件從九個減為三個。|enlarge;infringe
 Let's [simplify] the experiment and test only one factor this week.|我們把實驗簡化，這週只測試一個因素。|complicate;infringe
+You can [simplify] 8/12 to 2/3.|8/12 可以約分成 2/3。|multiply;double
+[Simplify] the equation first: 2x + 3x is just 5x.|先化簡方程式：2x + 3x 就是 5x。|rotate;exceed
+The units cancel out, which [simplifies] the answer to a plain number.|單位互相抵消，所以答案簡化成一個單純的數字。|exceed;propel
 
 @suspend|v.|暫停；停用|2
 Production was [suspended] for two days because of the typhoon.|因為颱風，停工了兩天。|resume;rebound
@@ -1213,7 +1234,7 @@ Planting trees around the plant helps [mitigate] noise and dust.|在廠區周圍
 We must [mitigate] climate change by burning less coal and oil.|我們必須少燒煤和石油，以減緩氣候變遷。|generate;violate
 The plan explains how to [mitigate] the damage if a chemical leaks into the river.|這項計畫說明化學品漏入河中時，如何減輕損害。|emit;generate
 
-@derive|v.|推導出；得出；源自（derive from）|3|rd
+@derive|v.|推導出；得出；源自（derive from）|3|rd,math
 The formula is [derived] from test data.|這個公式是從測試數據推導出來的。|neglect;imply
 About 60% of our revenue is [derived] from exports.|我們大約六成的營收來自外銷。|depend;rely
 How did you [derive] this value?|這個數值你是怎麼算出來的？|participate;insist
@@ -1223,6 +1244,9 @@ The benefits [derived] from automation are clear.|自動化帶來的好處很明
 We [derived] the equation from the test data by using regression.|我們利用迴歸，從測試數據推導出這個方程式。|infringe;protect
 The formula in chapter 2 is [derived] step by step from two basic laws.|第二章的公式，是從兩個基本定律一步步推導出來的。|separate;protect
 How much of this value was measured, and how much was [derived] from a model?|這個數值有多少是量測的，有多少是從模型推導出來的？|hide;steal
+We can [derive] the area formula by cutting the circle into thin rings.|把圓切成許多細環，就能推導出面積公式。|bisect;weigh
+The unit of pressure is [derived] from the units of force and area.|壓力的單位是從力和面積的單位推導出來的。|subtract;exceed
+From v = at, you can [derive] the distance formula with simple calculus.|從 v = at 出發，用簡單的微積分就能推導出距離公式。|weigh;subtract
 
 @retrieve|v.|調出（資料）；取回；救回|3
 You can [retrieve] old drawings from the PDM system.|你可以從 PDM 系統調出舊圖面。|hesitate;apologize

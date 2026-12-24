@@ -920,13 +920,16 @@ If the program [freezes] again, press Ctrl+Alt+Delete and restart it.|如果程�
 His picture [froze], but we could still hear him.|他的畫面卡住了，但我們還聽得到他的聲音。|mute;dial
 The app [froze] in the middle of the payment.|付款到一半時，應用程式卡住了。|echo;mute
 
-@freeze#2|v.|結冰；冷凍|1
+@freeze#2|v.|結冰；冷凍|1|math
 Water in the pipes can [freeze] in winter.|冬天水管裡的水可能會結冰。|lag;ring
 We [freeze] the samples before sending them to the lab.|我們先把樣品冷凍再送到實驗室。|lag;repeat
 Keep the oil warm so it doesn't [freeze] during shipping.|油要保溫，運送途中才不會凍住。|lag;echo
 It was so cold that the lake [froze] over last night.|天氣冷到湖面昨晚結冰了。|echo;hang up
 Don't [freeze] the cake. It tastes better fresh.|蛋糕不要冷凍，新鮮的比較好吃。|echo;interrupt
 Will this hose crack if it [freezes]?|這條軟管結冰會裂嗎？|lag;spell
+Water [freezes] at 0°C, or 32°F.|水在 0°C，也就是 32°F 結冰。|boil;evaporate
+When water [freezes], it takes up about 9 percent more space.|水結冰時，體積大約會增加 9%。|melt;evaporate
+Salt water [freezes] at a lower temperature than pure water.|鹽水的結冰溫度比純水低。|boil;collide
 
 @freeze#3|v./n.|凍結（價格、人事、資金）|3|news,buy
 The company [froze] hiring until next year.|公司凍結招聘到明年。|lag;echo
@@ -1100,7 +1103,7 @@ The alarm [volume] must be loud enough to hear in the workshop.|警報的音量�
 I lowered the [volume] so I wouldn't wake the baby.|我把音量調低，以免吵醒寶寶。|passcode;webinar
 Check the [volume] on your speaker before the call.|通話前先檢查你喇叭的音量。|area code;bandwidth
 
-@volume#2|n.|體積；容積|2|mech,hyd,ship
+@volume#2|n.|體積；容積|2|mech,hyd,ship,math
 The tank has a [volume] of 200 liters.|油箱容積是 200 公升。|bandwidth;extension
 Calculate the [volume] of the cylinder from the bore and stroke.|用缸徑和行程算出油壓缸的容積。|bandwidth;signal
 The box is light, but it has a large [volume].|這個箱子很輕，但體積很大。|bandwidth;signal
@@ -1109,6 +1112,9 @@ The oil [volume] increases when it gets hot.|油變熱時體積會增加。|band
 Measure the [volume] of water in the tank.|量一下水箱裡水的體積。|bandwidth;signal
 The carrier charges by [volume] when the box is big but light.|箱子大但重量輕時，貨運公司會依體積計費。|signature;moisture
 The total [volume] of the shipment is 12 cubic meters.|這批貨的總體積是 12 立方公尺。|duty;ETA
+The [volume] of a 2 m by 3 m by 4 m box is 24 cubic meters.|2 公尺乘 3 公尺乘 4 公尺的箱子，體積是 24 立方公尺。|area;perimeter
+When you compress a gas, its [volume] becomes smaller.|壓縮氣體時，它的體積會變小。|mass;weight
+Divide the mass by the density to get the [volume].|把質量除以密度，就得到體積。|area;speed
 
 @volume#3|n.|（交易、生產、銷售）量|2|buy,news
 Our sales [volume] in Southeast Asia grew 15% this year.|我們在東南亞的銷售量今年成長了 15%。|bandwidth;signal

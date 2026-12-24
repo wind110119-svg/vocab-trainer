@@ -1021,13 +1021,16 @@ The clinic will call you when your test [results] are ready.|檢查結果出來�
 My blood test [results] were good, except for my cholesterol.|我的驗血結果都不錯，只有膽固醇除外。|needle;nurse
 He was too nervous to open the letter with the [results] of his cancer test.|他太緊張了，不敢打開寫著癌症檢驗結果的信。|germ;cure
 
-@solve|v.|解決|1|verb
+@solve|v.|解決|1|verb,math
 We need to [solve] this problem before the customer arrives.|我們得在客戶到之前解決這個問題。|apologize;adjourn
 The new bracket completely [solved] the vibration problem on the conveyor.|新支架完全解決了輸送帶的振動問題。|adjourn;digress
 It took us two weeks to [solve] the leak.|我們花了兩週才解決漏油問題。|digress;invite
 Can this software really [solve] our production scheduling problems?|這套軟體真的能解決我們生產排程的問題嗎？|invite;respond
 The problem was [solved] by changing the oil.|換了油之後問題就解決了。|attend;adjourn
 Talking won't [solve] anything; we need to test it.|光說解決不了什麼，我們得測試。|adjourn;digress
+[Solve] the equation to find the value of x.|解這個方程式，求出 x 的值。|exceed;weigh
+We have two unknowns, so we need two equations to [solve] the problem.|我們有兩個未知數，所以需要兩個方程式才能解題。|weigh;cause
+Can you [solve] 3x = 21? The answer is 7.|你會解 3x = 21 嗎？答案是 7。|exceed;bisect
 
 @purpose|n.|目的；用途|1|confuse
 The [purpose] of this meeting is to choose a supplier.|這次會議的目的是選出供應商。|attendance;consensus
@@ -1459,13 +1462,16 @@ Enter the [data] carefully, because one wrong number changes the result.|請仔�
 The phone lost all its [data] when it fell into the water.|手機掉進水裡，所有資料都沒了。|attendee;shortcut
 Personal [data] must be stored safely and deleted after two years.|個人資料必須安全保存，並在兩年後刪除。|keyboard;consensus
 
-@figure#1|n.|數字；數據|2
+@figure#1|n.|數字；數據|2|math
 The sales [figures] for March were better than expected.|三月的銷售數字比預期好。|calendar;agenda
 Can you check these [figures] again? They look too high.|你可以再核對一下這些數字嗎？看起來太高了。|milestone;venue
 The final [figure] was about two million dollars.|最後的數字大約是兩百萬美元。|handout;agenda
 I don't have the exact [figures] with me right now.|我現在手邊沒有確切的數字。|deadline;consensus
 According to the latest [figures], scrap has dropped by 30%.|根據最新數字，報廢減少了 30%。|agenda;venue
 Please update the [figures] in the table before the meeting.|開會前請更新表格裡的數字。|attendance;majority
+If you round the [figures] before you add them up, the total may be slightly wrong.|如果先把數字四捨五入再相加，總和可能會有一點誤差。|axis;graph
+The [figure] in the last row should be 1,250, not 1,520.|最後一列的數字應該是 1,250，不是 1,520。|equation;graph
+These [figures] don't make 100: 40, 35, and 20 add up to only 95.|這些數字加起來不是 100：40、35、20 只有 95。|axis;unit
 
 @chart|n.|圖表|1|it
 This [chart] shows our monthly output for the past year.|這張圖表顯示我們過去一年每個月的產量。|manpower;attendance
@@ -1513,21 +1519,27 @@ This app [compares] prices at five supermarkets and shows the lowest one.|這個
 The lawyer [compared] our product with every word of the patent claim.|律師拿我們的產品和專利請求項逐字比對。|manufacture;confuse
 To see the effect of the coating, [compare] coated samples with uncoated ones.|要看塗層的效果，就拿有塗層的樣品和沒塗層的做比較。|publish;abandon
 
-@increase|v./n.|增加；增長|1|verb
+@increase|v./n.|增加；增長|1|verb,math
 We need to [increase] output by 20% next year.|我們明年需要把產量提高 20%。|achieve;assess
 There was a big [increase] in orders after the trade show.|展覽後訂單大幅增加。|agenda;majority
 The price of steel has [increased] again this month.|鋼價這個月又上漲了。|attend;achieve
 A small [increase] in pressure can cause a leak.|壓力稍微升高就可能造成漏油。|majority;objection
 To [increase] speed, we changed to a bigger pump.|為了提高速度，我們換了更大的泵浦。|assess;attend
 Costs [increased] because we had to pay overtime.|因為必須付加班費，成本增加了。|achieve;assess
+If x [increases] from 2 to 4, x² goes up from 4 to 16.|x 從 2 增加到 4，x² 就從 4 上升到 16。|decrease;round
+A 10% [increase] on 200 gives 220.|200 增加 10% 就是 220。|decrease;remainder
+When a gas gets hotter, the average speed of its molecules [increases].|氣體變熱時，分子的平均速度會增加。|decrease;freeze
 
-@decrease|v./n.|減少；下降|1
+@decrease|v./n.|減少；下降|1|math
 We want to [decrease] the noise level of the machine.|我們想降低機器的噪音。|reply;object
 Sales [decreased] by 10% in the third quarter.|第三季業績減少了 10%。|achieve;assess
 There was a sharp [decrease] in defects after the training.|訓練之後，不良品大幅減少。|majority;objection
 The new design will [decrease] the weight by two kilograms.|新設計會把重量減輕兩公斤。|achieve;assess
 A [decrease] in oil pressure means there may be a leak.|油壓下降表示可能有漏油。|majority;handout
 Our scrap rate [decreased] after we changed the mold.|換模具之後，我們的報廢率下降了。|achieve;assess
+The pressure [decreased] from 100 to 80 bar, a drop of 20 percent.|壓力從 100 bar 減少到 80 bar，降了 20%。|increase;double
+At the same voltage, the current [decreases] as the resistance goes up.|電壓不變時，電阻越大，電流就越小。|increase;accelerate
+A 25% [decrease] from 80 leaves 60.|80 減少 25% 就剩 60。|increase;sum
 
 @improve|v.|改善；提升|1|verb
 Customers are complaining, so we need to [improve] our delivery time.|客戶在抱怨，所以我們需要改善交期。|apologize;object

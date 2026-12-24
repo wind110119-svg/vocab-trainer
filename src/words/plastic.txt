@@ -462,7 +462,7 @@ A plasticizer is used to [soften] PVC for hoses and rain boots.|製作軟管和�
 Leave the butter on the table for an hour to [soften] before you bake.|烘焙前先把奶油放在桌上一小時讓它變軟。|boil;solidify
 The old glue will [soften] when you warm it, and then you can peel it off.|把舊膠加熱後它會變軟，就能撕下來了。|toughen;shatter
 
-@deform|v.|變形；使變形|2|mat
+@deform|v.|變形；使變形|2|mat,math
 If you open the mold too early, the hot part will [deform] when it is pushed out.|如果太早開模，還熱的零件在頂出時會變形。|evaporate;dissolve
 Too much ejection force [deformed] the thin wall around the pin.|頂出力太大，使頂針周圍的薄壁變形。|polish;recycle
 Do not stack hot parts, because the weight will [deform] the ones at the bottom.|不要堆疊還很熱的零件，因為重量會把最下面的壓變形。|recycle;reinforce
@@ -472,6 +472,9 @@ The plastic cup [deformed] when I poured boiling water into it.|我把滾水倒�
 Metals [deform] when the dislocations inside them start to move.|金屬內部的差排開始移動時，金屬就會變形。|evaporate;dissolve
 The bar [deformed] permanently, because the stress was above the yield strength.|這支棒材永久變形了，因為應力超過降伏強度。|evaporate;corrode
 Ceramics do not [deform] much before they break.|陶瓷在斷裂之前幾乎不會變形。|conduct;corrode
+Below the yield point, the bar does not [deform] permanently.|低於降伏點時，棒子不會永久變形。|rotate;weigh
+Under a small load, the spring [deforms] by 2 mm and then returns.|在小負載下，彈簧會變形 2 mm 再回復。|weigh;repel
+A perfectly rigid body does not [deform], but real materials always do a little.|完全剛性的物體不會變形，但真實的材料總會變形一點點。|exist;freeze
 
 @stretch|v.|拉長；伸展|2|med
 You can [stretch] this rubber band to three times its length.|你可以把這條橡皮筋拉到三倍長。|shrink;pour
@@ -511,13 +514,16 @@ Glass fiber improves [dimensional stability], so the holes stay in the right pos
 We measured the parts again after a month to check their [dimensional stability].|一個月後我們再量一次零件，確認尺寸安定性。|specific gravity;melting point
 The size changed by 0.3 mm in the hot room, so its [dimensional stability] is not good enough.|零件在高溫房裡尺寸變了 0.3 mm，所以尺寸安定性不夠好。|transparency;humidity
 
-@specific gravity|n.|比重|3
+@specific gravity|n.|比重|3|math
 Water has a [specific gravity] of 1, and anything below that will float.|水的比重是 1，低於 1 的東西都會浮起來。|boiling point;shrinkage
 Because PP has a [specific gravity] of 0.9, it floats on water.|因為 PP 的比重是 0.9，所以會浮在水面上。|pressure;melt temperature
 You can tell PVC from PE by [specific gravity]: PVC sinks, but PE floats.|可以用比重分辨 PVC 和 PE：PVC 會沉，PE 會浮。|viscosity;hardness
 Multiply the part volume by the [specific gravity] to find the weight.|把零件體積乘上比重，就能算出重量。|cycle time;melting point
 Adding glass fiber raises the [specific gravity] of nylon from 1.14 to 1.37, so parts are heavier.|加入玻纖後，尼龍的比重從 1.14 升到 1.37，所以零件變重。|elongation;moisture
 Steel has a [specific gravity] of about 7.8, so it is much heavier than plastic.|鋼的比重約 7.8，所以比塑膠重得多。|gross weight;roughness
+A [specific gravity] of 0.85 means the oil weighs 85 percent as much as the same volume of water.|比重 0.85，表示油的重量是同體積水的 85%。|boiling point;surface area
+[Specific gravity] has no unit, because it compares one density with that of water.|比重沒有單位，因為它是拿某個密度和水的密度相比。|surface area;melting point
+A solid block with a [specific gravity] above 1 sinks in water.|比重大於 1 的實心塊會在水裡下沉。|terminal velocity;boiling point
 
 @abrasive|adj./n.|會磨損的；磨料|3|mat
 Glass fiber is [abrasive], so it wears away the screw and the mold.|玻璃纖維具有磨損性，會把螺桿和模具磨掉。|slippery;transparent

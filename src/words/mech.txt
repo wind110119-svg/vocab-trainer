@@ -54,13 +54,16 @@ A planetary [reducer] is compact and has very low backlash.|行星減速機體�
 Oil is leaking from the [reducer] output seal.|減速機輸出端的油封在漏油。|bracket;chain
 Servo motors are often paired with a precision [reducer].|伺服馬達常搭配精密減速機。|washer;bracket
 
-@pulley|n.|皮帶輪；滑輪|2
+@pulley|n.|皮帶輪；滑輪|2|math
 The flat belt runs between two [pulleys] on parallel shafts.|平皮帶在兩根平行軸上的兩個皮帶輪之間運轉。|bearing;bracket
 A larger [pulley] on the driven shaft reduces the speed.|從動軸上用較大的皮帶輪，可以降低轉速。|bracket;bushing
 The [pulley] is locked to the shaft with a taper bushing.|皮帶輪用錐形襯套鎖在軸上。|knob;bracket
 Make sure the two [pulleys] are in line before you fit the belt.|裝皮帶之前，確認兩個皮帶輪在同一直線上。|gear;bracket
 The crane lifts the load with a steel rope and a [pulley].|吊車用鋼索和滑輪吊起重物。|bearing;bracket
 The groove on the [pulley] is worn, so the belt slips.|皮帶輪的溝槽磨損了，所以皮帶打滑。|bearing;gear
+A single fixed [pulley] changes the direction of the pull but not its size.|單一的定滑輪可以改變拉力的方向，但不會改變大小。|pendulum;fulcrum
+With one moving [pulley], you need only half the force but pull twice as much rope.|用一個動滑輪，只要一半的力，但要拉兩倍長的繩子。|pendulum;flywheel
+The rope runs over the [pulley], so pulling down lifts the load.|繩子繞過滑輪，所以往下拉就能把負載吊起來。|fulcrum;projectile
 
 @belt#1|n.|皮帶；輸送帶|1
 The [belt] is too loose and slips on the pulley.|皮帶太鬆，在皮帶輪上打滑。|chain;spring
@@ -391,13 +394,16 @@ Each [caster] is rated for 100 kg, so four can carry 400 kg.|每個腳輪額定�
 Replace the broken [caster] on the tool cart.|更換工具車上壞掉的腳輪。|gasket;spline
 We chose larger [casters] so the cart can roll over cables.|我們選了較大的腳輪，讓推車能滾過電線。|hinge;washer
 
-@lever|n.|槓桿；拉桿；撥桿|2
+@lever|n.|槓桿；拉桿；撥桿|2|math
 Pull the [lever] down to clamp the part.|把拉桿往下拉，就能夾緊工件。|hinge;belt
 A longer [lever] needs less force to lift the load.|槓桿越長，舉起負載所需的力越小。|spring;hinge
 The [lever] returns to its original position by a spring.|拉桿靠彈簧回到原位。|bearing;belt
 Move the [lever] to the left to change the speed.|把撥桿往左推來切換速度。|gasket;frame
 The release [lever] is on the right side of the machine.|釋放拉桿在機器右側。|belt;washer
 With a [lever] and a pivot, a small force can lift a heavy load.|利用槓桿和支點，小小的力就能舉起重物。|gasket;washer
+With a long [lever], you can move a heavy rock with little force.|用一根長槓桿，不用很大的力就能移動大石頭。|pendulum;orbit
+The law of the [lever] says that force times distance is equal on both sides.|槓桿定律說，兩邊的力乘以距離相等。|pendulum;magnet
+A pair of scissors is really two [levers] joined at a pivot.|剪刀其實就是兩根用樞軸連在一起的槓桿。|pulley;flywheel
 
 @hinge|n.|鉸鏈；合頁|2|home
 The door is attached to the frame with two [hinges].|門用兩個鉸鏈裝在框架上。|bearing;chain
@@ -680,7 +686,7 @@ A good [pitch] at the booth starts with a question about the visitor's needs.|�
 She gave the same two-minute [pitch] more than fifty times that day.|她那天把同一段兩分鐘的推銷說詞講了五十幾次。|badge;venue
 Stop your [pitch] if the visitor looks bored, and show him the machine instead.|如果參觀者看起來很無聊，就別再推銷，改帶他看機器。|raffle;poster
 
-@force|n.|力|1|hyd
+@force|n.|力|1|hyd,math
 The cylinder pushes with a [force] of 5 kN.|油壓缸以 5 kN 的力推動。|torque;stiffness
 More [force] is needed to press the bearing into the housing.|要把軸承壓入殼體，需要更大的力。|torque;stiffness
 The clamping [force] must be high enough to hold the part during cutting.|夾持力必須夠大，才能在切削時夾住工件。|stiffness;hardness
@@ -692,6 +698,9 @@ The cutting [force] depends on the depth of cut and the feed rate.|切削力取�
 At 100 bar, an 80 mm cylinder pushes with a [force] of about 50 kN.|在 100 bar 時，80 mm 的油壓缸推出的力大約是 50 kN。|stroke;flow rate
 The pulling [force] is smaller because the rod takes up part of the piston area.|因為活塞桿占去部分活塞面積，所以拉力比較小。|leakage;diameter
 Raise the oil pressure if the press needs more [force] to bend the plate.|如果壓床需要更大的力才能折彎鋼板，就提高油壓。|clearance;viscosity
+A net [force] of 20 N acts on the block, so it speeds up.|物塊受到 20 N 的合力，所以會加速。|mass;density
+Hang a 1 kg weight on the hook, and it pulls down with a [force] of 9.8 N.|在鉤子上掛 1 公斤的重物，它會以 9.8 N 的力往下拉。|speed;pressure
+Every [force] has an equal and opposite one: push the wall, and it pushes back.|每個力都有一個大小相等、方向相反的反作用力：你推牆，牆也會推你。|mass;volume
 
 @load#1|n./v.|負載；負荷；裝載|1|ship,hyd,auto
 The bearing can carry a [load] of 10 kN.|這顆軸承能承受 10 kN 的負載。|torque;ratio
@@ -710,7 +719,7 @@ The pressure rises when the [load] on the lifting cylinder gets heavier.|舉升�
 With the gripper and the part, the total [load] on the robot is 8 kg.|加上夾爪和零件，機器人的總負載是 8 kg。|resolution;trajectory
 The robot [loads] the wafer into the chamber and closes the door.|機器人把晶圓裝進腔體，然後關上門。|measure;paint
 
-@torque|n.|扭力；扭矩|2|auto
+@torque|n.|扭力；扭矩|2|auto,math
 The motor produces a [torque] of 20 N·m.|馬達產生 20 N·m 的扭力。|force;friction
 Tighten the wheel bolts to the correct [torque] in the manual.|依手冊把輪圈螺栓鎖到正確的扭力。|pitch;hardness
 The gearbox increases the [torque] and reduces the speed.|齒輪箱增加扭力、降低轉速。|stiffness;inertia
@@ -722,8 +731,11 @@ The shaft broke because the [torque] was too high for its diameter.|就這個軸
 The robot tightens each screw to the right [torque] and saves the value.|機器人把每顆螺絲鎖到正確的扭矩，並儲存數值。|resolution;exposure
 The drive limits the motor [torque], so the axis stops gently if it hits something.|驅動器限制馬達扭矩，所以軸撞到東西時會輕輕停下。|color;humidity
 A cobot stops when a joint feels more [torque] than expected.|協作型機器人的關節感受到超出預期的扭矩時，就會停下來。|contrast;latency
+A 50 N force at the end of a 0.4 m wrench gives a [torque] of 20 N·m.|50 N 的力作用在 0.4 公尺扳手的末端，扭矩是 20 N·m。|speed;pressure
+Power equals [torque] times angular speed.|功率等於扭矩乘以角速度。|volume;density
+To get more [torque] with the same force, use a longer arm.|要用同樣的力得到更大的扭矩，就用更長的力臂。|gravity;density
 
-@stress#1|n.|應力|2|mat,pack
+@stress#1|n.|應力|2|mat,pack,math
 [Stress] is the force divided by the area.|應力等於力除以面積。|strain;torque
 The sharp corner causes high [stress] in the part.|尖角會讓零件產生高應力。|ratio;efficiency
 The [stress] in the bolt must stay below its yield strength.|螺栓內的應力必須低於降伏強度。|inertia;efficiency
@@ -736,6 +748,9 @@ Shot peening leaves a compressive [stress] in the surface layer.|珠擊會在表
 The largest [stress] is at the corner bumps, far from the center of the chip.|最大的應力在角落的凸塊，也就是離晶片中心最遠的地方。|torque;lubrication
 A softer die attach glue reduces the [stress] on a large chip.|較軟的黏晶膠能降低大晶片上的應力。|efficiency;backlash
 When the package cools, the plastic shrinks and puts [stress] on the chip.|封裝體冷卻時，塑膠會收縮，對晶片產生應力。|grease;diameter
+A 5,000 N pull on a 50 mm² bar gives a [stress] of 100 MPa.|5,000 N 的拉力作用在 50 mm² 的棒子上，應力是 100 MPa。|torque;momentum
+If the area is cut in half, the [stress] doubles under the same force.|力不變時，面積減半，應力就變成兩倍。|mass;volume
+[Stress] has the same unit as pressure, N/m².|應力和壓力的單位相同，都是 N/m²。|torque;speed
 
 @stress#2|n.|（心理）壓力|1|hr,med,mood
 The tight deadline is causing a lot of [stress] for the team.|緊迫的期限讓團隊壓力很大。|torque;stiffness
@@ -754,7 +769,7 @@ You can see the [stress] on his face; he hasn't laughed in weeks.|從他臉上�
 Too much [stress] made her short-tempered, and she yelled at her kids.|壓力太大讓她變得易怒，對孩子大吼。|humor;relaxation
 Playing with my dog takes away all my [stress] after a bad day.|過了糟糕的一天，跟我的狗玩能帶走我所有的壓力。|happiness;friendship
 
-@strain#1|n.|應變|3|mat,rd
+@strain#1|n.|應變|3|mat,rd,math
 [Strain] is the change in length divided by the original length.|應變是長度變化量除以原來的長度。|stress;fatigue
 A [strain] gauge measures how much the part stretches.|應變計量測零件被拉伸了多少。|stress;torque
 [Strain] has no unit because it is a ratio of two lengths.|應變沒有單位，因為它是兩個長度的比值。|stress;torque
@@ -767,8 +782,11 @@ An extension of 1 mm over a length of 1,000 mm is a [strain] of 0.1 percent.|在
 The simulation gives a [strain] of 0.1 percent at the edge of the hole.|模擬算出孔邊的應變為 0.1%。|royalty;iteration
 We compared the [strain] from the gauge with the value from the computer model.|我們拿應變計量到的應變，和電腦模型的數值做比較。|patent;inventor
 Rubber can reach a [strain] of 300 percent before it breaks, so a linear model does not work.|橡膠斷裂前的應變可達 300%，所以線性模型不適用。|royalty;novelty
+A 2 m bar stretches by 1 mm, so the [strain] is 0.0005.|2 公尺的棒子伸長 1 mm，所以應變是 0.0005。|force;torque
+Within the elastic range, twice the stress gives twice the [strain].|在彈性範圍內，應力變兩倍，應變也變兩倍。|mass;temperature
+A [strain] of 1 percent means that a 100 mm bar is now 101 mm long.|1% 的應變，表示 100 mm 的棒子現在長 101 mm。|torque;temperature
 
-@deflection|n.|撓度；變形量|3|rd
+@deflection|n.|撓度；變形量|3|rd,math
 The [deflection] of the beam is 0.5 mm under full load.|滿載時樑的撓度是 0.5 mm。|torque;hardness
 Too much [deflection] in the arm reduces positioning accuracy.|擺臂撓度太大會降低定位精度。|torque;efficiency
 Use a thicker plate to limit the [deflection].|用厚一點的板子來限制撓度。|torque;efficiency
@@ -778,6 +796,9 @@ A stiffer shaft has less [deflection] under the same load.|在同樣負載下，
 The simulated [deflection] was 0.40 mm, and the real beam bent by 0.42 mm.|模擬的變形量是 0.40 mm，實際的樑彎曲了 0.42 mm。|royalty;friction
 A quick formula tells us the [deflection] of the new arm before we run a simulation.|跑模擬之前，用簡單的公式就能知道新手臂的變形量。|inventor;novelty
 We redesigned the frame with ribs, and the [deflection] fell by half.|我們重新設計機架並加上肋條，變形量減少了一半。|copyright;stiffness
+In the elastic range, the [deflection] of a beam is proportional to the load.|在彈性範圍內，樑的撓度和負載成正比。|density;mass
+If the arm is twice as long, its [deflection] under the same end load is eight times larger.|手臂長度變成兩倍時，同樣的末端負載會讓撓度變成八倍。|density;temperature
+The [deflection] is zero at the two supports and largest in the middle.|撓度在兩個支撐處是零，在中間最大。|weight;density
 
 @deformation|n.|變形|2|qc
 Heat can cause [deformation] of thin plastic parts.|熱可能讓薄的塑膠件變形。|efficiency;inertia
@@ -787,7 +808,7 @@ Check the frame for [deformation] after the crash.|撞擊之後，檢查機架�
 The [deformation] is too small to see, but a dial gauge can measure it.|變形量小到看不出來，但量錶量得到。|ratio;efficiency
 Welding heat caused [deformation] of the long frame.|焊接的熱讓長機架變形了。|pitch;efficiency
 
-@stiffness|n.|剛性；勁度|3|mat,auto
+@stiffness|n.|剛性；勁度|3|mat,auto,math
 Adding ribs increases the [stiffness] of the plate.|加肋可以提高板子的剛性。|efficiency;pitch
 The [stiffness] of this spring is 10 N per millimeter.|這支彈簧的剛性是每毫米 10 N。|efficiency;pitch
 Low [stiffness] in the machine causes chatter during cutting.|機台剛性不足會在切削時造成震刀。|ratio;pitch
@@ -800,14 +821,20 @@ A material with a high elastic modulus has high [stiffness].|彈性模數高的�
 The low [stiffness] of the long arm makes the wafer shake when the robot stops.|長手臂剛性低，所以機器人停止時晶圓會晃動。|brightness;footprint
 A machine with high [stiffness] settles faster and can take pictures sooner.|剛性高的機器穩定得比較快，可以更早拍照。|humidity;downtime
 Air bearings need higher air pressure if you want more [stiffness] under a heavy load.|如果想在重負載下有更高的剛性，空氣軸承就需要更高的氣壓。|contrast;transparency
+[Stiffness] is the force divided by the deflection.|剛性是力除以變形量。|density;momentum
+A force of 200 N bends the bar by 0.5 mm, so its [stiffness] is 400 N/mm.|200 N 的力讓桿子彎曲 0.5 mm，所以剛性是 400 N/mm。|density;pressure
+Two equal springs side by side have twice the [stiffness] of one.|兩根相同的彈簧並排，剛性是一根的兩倍。|temperature;density
 
-@rigid|adj.|剛性的；堅固不易變形的；死板的|2|adj
+@rigid|adj.|剛性的；堅固不易變形的；死板的|2|adj,math
 The base must be [rigid] to keep the machine accurate.|底座必須夠剛，機器才能維持精度。|elastic;loose
 A [rigid] coupling cannot absorb any misalignment between the shafts.|剛性聯軸器無法吸收兩軸之間的任何偏差。|elastic;loose
 The plastic cover is not [rigid] enough and bends easily.|塑膠護蓋不夠剛，很容易彎。|loose;compact
 Use a [rigid] frame to reduce vibration and keep accuracy.|用剛性好的機架來減少振動、維持精度。|loose;elastic
 The rules are too [rigid] for a small company like ours.|這些規定對我們這種小公司來說太死板了。|compact;durable
 A short, thick shaft is more [rigid] than a long, thin one.|短而粗的軸比長而細的軸更剛。|elastic;loose
+A perfectly [rigid] body does not change its shape under any force.|完全剛性的物體受到任何力都不會改變形狀。|elastic;liquid
+We treat the arm as [rigid], so every point on it turns through the same angle.|我們把手臂當成剛體，所以上面每一點轉過的角度都相同。|flexible;liquid
+If the rod were perfectly [rigid], its deflection would be zero.|如果這根桿子是完全剛性的，撓度就會是零。|elastic;hollow
 
 @strength#1|n.|強度|1|mat
 Steel has much higher [strength] than plastic of the same size.|同樣大小，鋼的強度比塑膠高很多。|backlash;inertia
@@ -837,7 +864,7 @@ Each time the board heats up, the joint bends a little, and [fatigue] slowly bui
 Underfill protects the bumps and greatly increases their [fatigue] life.|底部填充膠能保護凸塊，大幅延長它們的疲勞壽命。|torque;thread
 [Fatigue] that lasts for months, even when you sleep well, may be a sign of illness.|就算睡得好，疲勞仍持續好幾個月，可能是生病的徵兆。|appetite;recovery
 
-@friction|n.|摩擦；摩擦力|2|hyd
+@friction|n.|摩擦；摩擦力|2|hyd,math
 Grease reduces [friction] between the moving parts of the slide.|潤滑脂減少滑台運動件之間的摩擦。|torque;stiffness
 [Friction] turns some of the energy into heat and noise.|摩擦會把部分能量轉成熱和噪音。|torque;stiffness
 A ball bearing has much less [friction] than a bushing.|滾珠軸承的摩擦比襯套小很多。|torque;stiffness
@@ -849,6 +876,9 @@ Rubber has high [friction], so the parts do not slide on the belt.|橡膠摩擦�
 Seal [friction] makes the cylinder jump when it starts to move slowly.|油封的摩擦力會讓油壓缸在慢速起動時跳動。|diameter;capacity
 Oil gets hot because of the [friction] between the oil and the wall of a long pipe.|油和長管管壁之間的摩擦會讓油溫升高。|diameter;clearance
 Low-[friction] seals let the air cylinder start at only 0.2 bar.|低摩擦的油封讓氣缸只要 0.2 bar 就能起動。|thread;diameter
+On ice, [friction] is so low that you can slip easily.|冰上的摩擦力很小，所以很容易滑倒。|gravity;density
+On a flat floor, the block slides at a constant speed, so the push equals the [friction].|物塊在平地上等速滑動，所以推力等於摩擦力。|density;momentum
+[Friction] acts against the direction of sliding.|摩擦力的方向和滑動方向相反。|temperature;mass
 
 @wear#1|n./v.|磨耗；磨損|2|hyd,service,mat
 Check the guide rails for [wear] every six months.|每半年檢查一次導軌的磨耗。|inertia;efficiency
@@ -895,7 +925,7 @@ The cooling fan caused a small [vibration] that blurred the camera image.|冷卻
 We slowed the robot's start and stop to reduce [vibration] at the end of the arm.|我們放慢機器人的起步和停止，以減少手臂末端的振動。|resolution;insulation
 The dry pump is connected by a bellows, so its [vibration] does not reach the chamber.|乾式泵浦用波紋管連接，所以振動不會傳到腔體。|recipe;voltage
 
-@resonance|n.|共振|3|auto,rd
+@resonance|n.|共振|3|auto,rd,math
 At 1,200 rpm the frame shakes badly because of [resonance].|在 1,200 rpm 時，機架因共振而劇烈搖晃。|friction;efficiency
 Avoid running the motor near the [resonance] frequency.|避免讓馬達在共振頻率附近運轉。|friction;efficiency
 Making the frame stiffer moves the [resonance] to a higher speed.|把機架做得更剛，可以把共振點移到更高的轉速。|friction;efficiency
@@ -908,6 +938,9 @@ The gain cannot go higher, because the machine starts to shake from [resonance].
 The simulation warned us that the arm would reach [resonance] at 900 rpm.|模擬警告我們，手臂在 900 rpm 時會達到共振。|consensus;novelty
 In the experiment, we raised the speed slowly until [resonance] made the glass break.|在實驗中，我們慢慢提高速度，直到共振使玻璃破裂。|novelty;ownership
 The paper explains how [resonance] in the blade creates the loud noise at one speed.|這篇論文解釋葉片的共振如何在某個轉速產生巨大噪音。|litigation;ownership
+Push a swing at its natural frequency, and [resonance] makes it go higher and higher.|用鞦韆的自然頻率去推它，共振會讓它越盪越高。|friction;gravity
+[Resonance] happens when the driving frequency matches the natural frequency.|驅動頻率和自然頻率相同時，就會發生共振。|evaporation;friction
+Near [resonance], the amplitude becomes very large.|接近共振時，振幅會變得非常大。|equilibrium;evaporation
 
 @backlash|n.|背隙；齒隙|3|auto
 Too much [backlash] makes the table position inaccurate.|背隙太大會讓工作台定位不準。|torque;efficiency
@@ -944,7 +977,7 @@ Magnets give the air bearing its [preload], so the gap stays the same.|磁鐵提
 A linear guide with heavy [preload] is stiffer but harder to move.|預壓大的線性滑軌剛性較高，但比較難推動。|contrast;resolution
 The ball screw lost its [preload] after five years, and the axis is no longer accurate.|滾珠螺桿用了五年後失去預壓，軸也不再精準。|password;coolant
 
-@tension|n.|張力；拉力；緊張（氣氛）|2|mood
+@tension|n.|張力；拉力；緊張（氣氛）|2|mood,math
 Check the belt [tension] after the first 24 hours.|運轉頭 24 小時後檢查皮帶張力。|compression;inertia
 The cable is under [tension] when the load is lifted.|吊起負載時，鋼索處於受拉狀態。|inertia;backlash
 Too much belt [tension] will damage the motor bearings.|皮帶張力太大會損壞馬達軸承。|hardness;efficiency
@@ -954,16 +987,22 @@ There was some [tension] in the meeting when the delay was discussed.|討論延�
 You could feel the [tension] in the room when his angry ex-wife walked in.|他生氣的前妻走進來時，屋裡的緊張氣氛人人都感覺得到。|joy;friendship
 There was [tension] between the two sisters after they argued about money.|兩姊妹為錢爭吵後，彼此關係變得緊張。|trust;kindness
 A silly joke broke the [tension], and everyone started to laugh.|一個無厘頭的笑話打破了緊張氣氛，大家都笑了出來。|promise;friendship
+A 5 kg lamp hangs from a cable, so the [tension] in the cable is about 49 N.|5 公斤的燈掛在纜線上，所以纜線的張力大約是 49 N。|compression;density
+The rope is in [tension] because both teams pull on it.|兩隊都在拉，所以繩子受到張力。|compression;orbit
+Two equal cables share the load, so the [tension] in each one is half.|兩條相同的纜線分擔負載，所以每條的張力是一半。|temperature;length
 
-@compression|n.|壓縮；受壓|3
+@compression|n.|壓縮；受壓|3|math
 A [compression] spring pushes back when you squeeze it.|壓縮彈簧被擠壓時會往回推。|tension;friction
 The column is under [compression] from the weight above.|立柱承受上方重量造成的壓縮。|tension;friction
 Concrete is strong in [compression] but weak in tension.|混凝土抗壓強，但抗拉弱。|friction;inertia
 Rubber mounts work in [compression], not in tension.|橡膠避震腳是在受壓狀態下工作，不是受拉。|friction;torque
 The air temperature rises during [compression] in the compressor.|空氣在空壓機裡壓縮時溫度會上升。|tension;inertia
 Check the O-ring [compression] after assembly to make sure it seals.|組裝後檢查 O 型環的壓縮量，確保能密封。|tension;ratio
+When you stand on a spring, the spring is in [compression].|你站在彈簧上時，彈簧受到壓縮。|tension;orbit
+At the same temperature, the [compression] of a gas to half its volume doubles its pressure.|溫度不變時，把氣體壓縮到一半的體積，壓力就變成兩倍。|expansion;evaporation
+A 10 N push causes a [compression] of 2 mm in this spring.|10 N 的推力讓這根彈簧壓縮 2 mm。|tension;evaporation
 
-@elastic|adj.|有彈性的；彈性的|3|mat
+@elastic|adj.|有彈性的；彈性的|3|mat,math
 Steel is [elastic] up to its yield point.|鋼在降伏點以前都具有彈性。|loose;radial
 This rubber is very [elastic], so it returns to its shape after you press it.|這種橡膠很有彈性，壓下去之後會回復原狀。|rigid;loose
 The coupling uses [elastic] rubber to absorb shock.|聯軸器用彈性橡膠來吸收衝擊。|rigid;compact
@@ -973,8 +1012,11 @@ Plastic is more [elastic] than glass, so it does not break as easily.|塑膠比�
 In the [elastic] range, stress and strain rise together in a straight line.|在彈性範圍內，應力和應變呈直線一起上升。|molten;plastic
 The deformation is [elastic], so the bar goes back to its original length.|這個變形是彈性的，所以試棒會恢復原來的長度。|permanent;plastic
 Springs must stay in the [elastic] region, or they will not return fully.|彈簧必須保持在彈性範圍內，否則無法完全恢復。|molten;brittle
+A spring is [elastic]: remove the force, and it returns to its original length.|彈簧有彈性：把力拿掉，它就回到原來的長度。|rigid;liquid
+In a perfectly [elastic] collision, no kinetic energy is lost.|在完全彈性碰撞中，動能不會損失。|static;thermal
+Stretch the spring past its [elastic] limit, and it will not return to its original length.|把彈簧拉超過彈性極限，它就不會回到原來的長度。|magnetic;thermal
 
-@inertia|n.|慣性；慣量|3|auto
+@inertia|n.|慣性；慣量|3|auto,math
 A heavy flywheel has high [inertia] and is hard to stop.|重的飛輪慣性大，很難停下來。|efficiency;backlash
 The motor must overcome the [inertia] of the table to start moving.|馬達必須克服工作台的慣性才能開始移動。|efficiency;backlash
 Match the load [inertia] to the motor when you size a servo.|選伺服馬達時，負載慣量要和馬達匹配。|efficiency;backlash
@@ -984,8 +1026,11 @@ The company is slow to change because of [inertia].|這家公司因為慣性而�
 The table is so heavy that its [inertia] pushes it past the target when the motor stops.|工作台很重，馬達停止時慣性會把它帶過目標位置。|voltage;contrast
 Tell the servo drive the [inertia] of the load, and it can choose the right gain.|告訴伺服驅動器負載的慣量，它就能選出正確的增益。|color;warranty
 Moving the motors to the base reduced the [inertia] of the robot arm.|把馬達移到底座後，機械手臂的慣量降低了。|exposure;humidity
+When the bus stops suddenly, [inertia] makes the passengers move forward.|公車突然停下時，慣性會讓乘客往前傾。|buoyancy;radiation
+The more mass an object has, the greater its [inertia].|物體的質量越大，慣性就越大。|viscosity;temperature
+Because of [inertia], a puck keeps sliding on the ice after you hit it.|因為慣性，冰球被打出去後會在冰上一直滑。|buoyancy;friction
 
-@acceleration|n.|加速度；加速|2|auto
+@acceleration|n.|加速度；加速|2|auto,math
 The axis reaches full speed in 0.2 seconds, so the [acceleration] is high.|軸在 0.2 秒內就達到全速，所以加速度很大。|inertia;friction
 High [acceleration] needs a motor with more torque.|加速度高就需要扭力更大的馬達。|efficiency;backlash
 [Acceleration] is measured in meters per second squared.|加速度的單位是公尺每平方秒。|ratio;backlash
@@ -995,8 +1040,11 @@ Newton's law says force equals mass times [acceleration].|牛頓定律說，力�
 The wafer slides on the robot's hand if the [acceleration] is too high.|如果加速度太高，晶圓會在機器人的手上滑動。|resolution;contrast
 Doubling the [acceleration] of the stage saved 40 milliseconds per move.|載台的加速度加倍後，每次移動節省了 40 毫秒。|weight;footprint
 Lower the [acceleration] when the robot carries a full FOUP.|機器人搬運裝滿的 FOUP 時，要把加速度調低。|humidity;exposure
+If the velocity does not change, the [acceleration] is zero.|如果速度沒有改變，加速度就是零。|mass;displacement
+The [acceleration] of a falling object is about 9.8 m/s² without air.|沒有空氣時，落下物體的加速度大約是 9.8 m/s²。|density;weight
+A 10 N force on a 2 kg block gives an [acceleration] of 5 m/s².|10 N 的力作用在 2 公斤的物塊上，加速度是 5 m/s²。|momentum;torque
 
-@efficiency|n.|效率|2|mfg,hyd,env
+@efficiency|n.|效率|2|mfg,hyd,env,math
 The [efficiency] of this pump drops when the oil is too hot.|油溫太高時，這台泵浦的效率會下降。|inertia;backlash
 A worm gear has lower [efficiency] than a spur gear.|蝸桿蝸輪的效率比正齒輪低。|preload;resonance
 The new motor improved the energy [efficiency] by 10%.|新馬達讓能源效率提升了 10%。|pitch;backlash
@@ -1009,14 +1057,20 @@ A piston pump has an [efficiency] of over 90%, while a gear pump has about 80%.|
 The boiler's [efficiency] rose to 92 percent after we cleaned the tubes.|清洗管子之後，鍋爐的效率提高到 92%。|pollution;emission
 Improving energy [efficiency] is the cheapest way to cut emissions.|提高能源效率是減少排放最便宜的方法。|pollution;combustion
 Motors with IE4 [efficiency] waste less electricity than IE2 motors.|IE4 效率等級的馬達比 IE2 馬達浪費更少電力。|combustion;leakage
+The motor takes 1,000 W and gives out 900 W, so its [efficiency] is 90%.|馬達輸入 1,000 W、輸出 900 W，所以效率是 90%。|torque;frequency
+[Efficiency] is the useful output divided by the input.|效率就是有用的輸出除以輸入。|density;acceleration
+Because of friction, no real machine has an [efficiency] of 100%.|因為有摩擦，沒有任何真實的機器效率是 100%。|humidity;slope
 
-@ratio|n.|比；比率|2
+@ratio|n.|比；比率|2|math
 The gear [ratio] between the motor and the output is 3 to 1.|馬達到輸出端的齒輪比是 3 比 1。|torque;pitch
 A higher reduction [ratio] gives more torque but less speed.|減速比越高，扭力越大，但轉速越低。|pitch;inertia
 Mix the two parts of the glue in a [ratio] of 1 to 1.|把兩劑膠以 1 比 1 的比例混合。|pitch;thickness
 The [ratio] of length to diameter should be less than 10.|長度與直徑的比值應小於 10。|pitch;torque
 The defect [ratio] dropped from 3% to 1%.|不良率從 3% 降到 1%。|fatigue;torque
 Change the pulley size to get the right speed [ratio].|改變皮帶輪的大小，以得到正確的速比。|pitch;torque
+The [ratio] of 20 to 5 is the same as 4 to 1.|20 比 5 和 4 比 1 是相同的比。|sum;difference
+The screen has a width-to-height [ratio] of 16 to 9.|這個螢幕的寬高比是 16 比 9。|sum;average
+A circle's circumference and diameter always have the same [ratio], about 3.14.|圓周長和直徑的比永遠相同，大約是 3.14。|sum;product
 
 @capacity|n.|容量；能力；產能|2|mfg,semi
 The crane has a lifting [capacity] of 5 tons.|這台吊車的吊重能力是 5 噸。|efficiency;pitch
@@ -1048,7 +1102,7 @@ The relief valve opens to protect the system from [overload].|釋壓閥會打開
 If you [overload] the lifting table, the cylinder cannot raise it.|如果升降台超載，油壓缸就舉不起來。|lubricate;drain
 An [overload] of 30% bent the cylinder rod.|超載 30% 讓油壓缸的活塞桿彎掉了。|viscosity;clearance
 
-@safety factor|n.|安全係數|3|rd
+@safety factor|n.|安全係數|3|rd,math
 We use a [safety factor] of 3 for the lifting hook.|吊鉤我們用 3 倍的安全係數。|pitch;efficiency
 A higher [safety factor] makes the part heavier and more expensive.|安全係數越高，零件就越重越貴。|pitch;efficiency
 The [safety factor] is the failure load divided by the working load.|安全係數是破壞負載除以工作負載。|fatigue;pitch
@@ -1058,6 +1112,9 @@ Shock loads need a larger [safety factor] than steady loads.|衝擊負載需要�
 Our simulation shows a [safety factor] of 1.8, but the rules require at least 2.|我們的模擬顯示安全係數為 1.8，但規定至少要 2。|sample size;filing date
 Because our load data is only an estimate, the concept uses a higher [safety factor].|因為負載數據只是估計值，這個構想採用較高的安全係數。|filing date;natural frequency
 After fifty tests, we knew the material better and lowered the [safety factor] from 4 to 3.|做了五十次測試後，我們更了解材料，就把安全係數從 4 降到 3。|melting point;serial number
+The part breaks at 900 N and works at 300 N, so the [safety factor] is 3.|這個零件在 900 N 斷裂，在 300 N 下工作，所以安全係數是 3。|percentage point;standard deviation
+If the [safety factor] is exactly 1, the part is right at its limit.|如果安全係數正好是 1，零件就剛好在極限上。|specific heat;percentage point
+Divide the strength by the working stress to get the [safety factor].|把強度除以工作應力，就得到安全係數。|surface area;center of gravity
 
 @axial|adj.|軸向的|3
 Thrust bearings carry [axial] loads along the shaft.|止推軸承承受沿著軸方向的軸向負載。|radial;rigid
@@ -1075,7 +1132,7 @@ The holes are arranged in a [radial] pattern around the center.|孔以中心為�
 Move the shaft up and down to check the [radial] play.|上下搖動軸來檢查徑向間隙。|axial;compact
 A [radial] fan blows the air out at 90 degrees to the shaft.|離心式風扇把空氣以與軸成 90 度的方向吹出。|axial;compact
 
-@axis|n.|軸線；（運動）軸|2|auto
+@axis|n.|軸線；（運動）軸|2|auto,math
 The wheel rotates around its own [axis] at a steady speed.|輪子以穩定的速度繞著自己的軸線轉動。|flange;spline
 This machine has three [axes]: X, Y, and Z.|這台機器有 X、Y、Z 三個軸。|hub;lever
 The Z-[axis] moves the spindle up and down.|Z 軸讓主軸上下移動。|hub;flange
@@ -1085,22 +1142,31 @@ The robot has six [axes] and can reach any point in the cell.|這台機器人有
 Each [axis] of the stage has its own motor and encoder.|載台的每個軸都有自己的馬達和編碼器。|recipe;pixel
 Move the Z [axis] up first, or the camera will hit the part.|先把 Z 軸往上移，不然相機會撞到零件。|alarm;voltage
 The controller stops all six [axes] if one of them has a fault.|只要其中一軸有故障，控制器就會停止全部六個軸。|pixel;recipe
+On this graph, the vertical [axis] shows the pressure in bar.|在這張圖上，縱軸表示壓力，單位是 bar。|origin;slope
+The Earth turns around its own [axis] once a day.|地球每天繞著自己的軸轉一圈。|orbit;slope
+The point (0, 5) lies on the y-[axis].|點 (0, 5) 在 y 軸上。|slope;angle
 
-@rotate|v.|旋轉；轉動|1
+@rotate|v.|旋轉；轉動|1|math
 The table [rotates] 90 degrees after each cycle.|每個循環結束後，工作台旋轉 90 度。|lubricate;tighten
 The motor shaft should [rotate] freely by hand.|馬達軸用手轉應該要很順。|lubricate;mount
 [Rotate] the knob clockwise to increase the speed.|順時針轉動旋鈕來提高速度。|lubricate;mount
 The wheel did not [rotate] because the brake was on.|煞車沒放開，所以輪子不轉。|lubricate;align
 The cooling fan [rotates] at 1,400 rpm when the motor runs.|馬達運轉時，散熱風扇以每分鐘 1,400 轉旋轉。|lubricate;mount
 [Rotate] the part so the hole faces up.|把零件轉一下，讓孔朝上。|lubricate;seize
+The Earth [rotates] once every 24 hours.|地球每 24 小時自轉一圈。|bounce;expand
+[Rotate] the triangle by 180 degrees, and it points down.|把三角形旋轉 180 度，它就會朝下。|multiply;expand
+The wheel [rotates] at 5 turns per second.|輪子以每秒 5 圈的速度旋轉。|expand;weigh
 
-@linear|adj.|直線的；線性的|2
+@linear|adj.|直線的；線性的|2|math
 A ball screw converts rotary motion into [linear] motion.|滾珠螺桿把旋轉運動轉成直線運動。|elastic;compact
 The [linear] guide must be clean and well lubricated.|線性滑軌必須保持乾淨、潤滑良好。|rotary;elastic
 A [linear] motor moves the stage directly, without a ball screw.|線性馬達不需要滾珠螺桿就能直接移動平台。|elastic;compact
 The sensor output is [linear] from 0 to 10 mm.|感測器輸出在 0 到 10 mm 之間呈線性。|rotary;durable
 The [linear] speed of the belt is 30 meters per minute.|皮帶的線速度是每分鐘 30 公尺。|rotary;elastic
 Stress and strain have a [linear] relationship in the elastic range.|在彈性範圍內，應力與應變呈線性關係。|rotary;compact
+The graph is a straight line, so the relation is [linear].|圖形是一條直線，所以這是線性關係。|exponential;circular
+Within this range, the spring is [linear]: each extra 10 N adds 1 mm.|在這個範圍內，彈簧是線性的：每多 10 N 就多伸長 1 mm。|exponential;rotational
+In a [linear] equation, such as y = 2x + 1, x has no square or cube.|在 y = 2x + 1 這種線性方程式裡，x 沒有平方或立方。|cubic;circular
 
 @rotary|adj.|旋轉的；迴轉的|2|hyd
 A [rotary] table turns the part to the next position.|旋轉台把工件轉到下一個位置。|linear;elastic
@@ -1308,7 +1374,7 @@ The patent protects the folding [mechanism], not the shape of the chair.|這項�
 We still don't understand the [mechanism] behind this kind of wear.|我們還不了解這種磨耗背後的機制。|inventor;royalty
 Three concepts use the same locking [mechanism], but the materials are different.|三個構想採用相同的鎖定機構，但材料不同。|competitor;applicant
 
-@component|n.|元件；零組件|1|mfg,auto
+@component#1|n.|元件；零組件|1|mfg,auto
 Each [component] in the machine has its own part number.|機器裡的每個元件都有自己的料號。|friction;ratio
 The motor is the most expensive [component] in the machine.|馬達是這台機器裡最貴的元件。|friction;fatigue
 We buy standard [components] and make the special parts ourselves.|標準元件我們用買的，特殊零件自己做。|inertia;ratio
@@ -1353,21 +1419,27 @@ I like the [layout] of this apartment: the kitchen opens onto the living room.|�
 We changed the [layout] of the bedroom and put the bed by the window.|我們改變了臥室的擺設，把床放到窗邊。|deposit;address
 The two flats have the same [layout], with the bathroom next to the front door.|這兩戶的格局一樣，浴室都在大門旁邊。|tenant;landlord
 
-@diameter|n.|直徑|1|drawing
+@diameter|n.|直徑|1|drawing,math
 The shaft [diameter] is 30 mm at the bearing seat.|軸承座位置的軸徑是 30 mm。|ratio;torque
 Measure the inside [diameter] of the pipe with a caliper.|用卡尺量測管子的內徑。|thickness;torque
 The [diameter] of a circle is twice its radius.|圓的直徑是半徑的兩倍。|thickness;stiffness
 A larger [diameter] pulley on the output turns more slowly.|輸出端用直徑較大的皮帶輪，轉得較慢。|thickness;torque
 Drill a hole with a [diameter] of 8.5 mm.|鑽一個直徑 8.5 mm 的孔。|thickness;torque
 The outer [diameter] of the bearing is 52 mm.|軸承外徑是 52 mm。|thickness;torque
+A circle with a radius of 15 mm has a [diameter] of 30 mm.|半徑 15 mm 的圓，直徑是 30 mm。|circumference;area
+The [diameter] is the longest straight line across a circle.|直徑是穿過圓的最長直線。|radius;circumference
+If you double the [diameter] of a pipe, its cross-sectional area becomes four times larger.|管子的直徑變成兩倍，截面積就變成四倍。|length;weight
 
-@radius|n.|半徑；圓角半徑|2|drawing
+@radius|n.|半徑；圓角半徑|2|drawing,math
 The [radius] of a circle is half of its diameter.|圓的半徑是直徑的一半。|thickness;pitch
 Add a 2 mm [radius] to the inside corner.|在內角加一個 R2 的圓角。|thickness;pitch
 The turning [radius] of the forklift is 2 meters.|堆高機的迴轉半徑是 2 公尺。|thickness;torque
 A small [radius] at the corner causes high stress.|轉角的圓角太小會造成高應力。|thickness;pitch
 The bend [radius] of this sheet must be at least 3 mm.|這片鈑金的折彎半徑至少要 3 mm。|pitch;torque
 The robot can reach any point within a [radius] of 1.5 meters.|機器人可以到達 1.5 公尺半徑範圍內的任何一點。|hardness;pitch
+The area of a circle with a [radius] of 10 cm is about 314 cm².|半徑 10 公分的圓，面積大約是 314 平方公分。|diameter;circumference
+A circle 80 mm in diameter has a [radius] of 40 mm.|直徑 80 mm 的圓，半徑是 40 mm。|circumference;area
+At the same speed, a curve with a smaller [radius] needs a larger centripetal force.|速度相同時，半徑越小的彎道，需要的向心力越大。|temperature;volume
 
 @thickness|n.|厚度|1|drawing,plastic,mat,pack
 The plate [thickness] is 12 mm, so use longer bolts.|板厚是 12 mm，所以要用長一點的螺栓。|torque;ratio

@@ -32,7 +32,7 @@ He bought an [electric] car to save money on gas.|他買了電動車來節省油
 A 15 kW [electric] motor drives the hydraulic pump.|一顆 15 kW 的電動馬達帶動液壓泵浦。|electrician;electricity
 I use an [electric] toothbrush every morning and every night.|我每天早晚都用電動牙刷。|electrician;electronics
 
-@voltage|n.|電壓|1
+@voltage|n.|電壓|1|math
 The supply [voltage] in our factory is 380 V, three-phase.|我們工廠的供電電壓是三相 380 V。|frequency;resistance
 Check that the [voltage] at the terminals is 380 V before you connect the motor.|接馬達之前，先確認端子上的電壓是 380 V。|polarity;resistance
 Most control circuits use a low [voltage] of 24 V DC.|大部分控制迴路使用 24 V 直流低電壓。|frequency;insulation
@@ -41,8 +41,11 @@ The [voltage] dropped to 190 V when the big compressor started.|大型空壓機�
 This power supply converts 220 V AC into a [voltage] of 24 V DC.|這個電源供應器把 220 V 交流電轉成 24 V 直流電壓。|polarity;resistance
 A multimeter shows the [voltage] between two points in a circuit.|三用電錶可以顯示電路中兩點之間的電壓。|polarity;frequency
 Customers in Japan need a different [voltage] and plug type.|日本客戶需要不同的電壓和插頭規格。|insulation;resistance
+By Ohm's law, the [voltage] is 2 A times 6 Ω, or 12 V.|根據歐姆定律，電壓是 2 A 乘以 6 Ω，也就是 12 V。|power;temperature
+If the resistance stays the same, doubling the [voltage] doubles the current.|電阻不變時，電壓變成兩倍，電流就變成兩倍。|temperature;weight
+Two 1.5 V batteries in series give a total [voltage] of 3 V.|兩個 1.5 V 的電池串聯，總電壓是 3 V。|resistance;current
 
-@current#1|n.|電流|1
+@current#1|n.|電流|1|math
 The motor draws a [current] of 12 A at full load.|馬達在滿載時的電流是 12 A。|voltage;frequency
 Too much [current] will make the fuse blow.|電流太大，保險絲就會燒斷。|frequency;insulation
 Use a clamp meter to measure the [current] in amps without cutting the wire.|用鉤錶就能量出幾安培的電流，不必把電線剪開。|voltage;polarity
@@ -51,6 +54,9 @@ Electric [current] flows from the positive terminal to the negative terminal.|�
 The relay contacts can carry a [current] of up to 10 A.|這個繼電器接點最多可承受 10 A 的電流。|voltage;frequency
 If the [current] keeps rising, the motor is probably overloaded.|如果電流一直上升，馬達大概是過載了。|resistance;insulation
 A thin wire cannot carry a large [current] safely.|細的電線無法安全地承載大電流。|polarity;frequency
+A 12 V battery and a 4 Ω resistor give a [current] of 3 A.|12 V 的電池接 4 Ω 的電阻，電流是 3 A。|voltage;power
+In a series circuit, the [current] is the same everywhere.|在串聯電路裡，每個地方的電流都相同。|voltage;weight
+Power is voltage times [current].|功率是電壓乘以電流。|temperature;resistance
 
 @power#1|n.|電源；電力；功率|1
 Turn off the [power] before you open the control box.|打開控制箱之前，先把電源關掉。|frequency;insulation
@@ -75,7 +81,7 @@ Oil in this [circuit] flows from the pump through the valve to the cylinder and 
 Add a check valve to the hydraulic [circuit] so that the load cannot fall.|在油壓迴路裡加一個單向閥，負載才不會掉下來。|viscosity;voltage
 The clamp has its own [circuit], so its pressure stays constant when the main cylinder moves.|夾具有自己的迴路，所以主油壓缸動作時，夾具的壓力仍保持不變。|leakage;stroke
 
-@resistance#1|n.|電阻|2|pack
+@resistance#1|n.|電阻|2|pack,math
 The [resistance] of this heater should be about 32 ohms.|這個加熱器的電阻應該大約是 32 歐姆。|voltage;current
 A long, thin wire has a higher [resistance] than a short, thick one.|又細又長的電線，電阻比又粗又短的高。|polarity;frequency
 Always measure the [resistance] of a part with the power off.|量零件的電阻時，一定要先斷電。|voltage;current
@@ -85,6 +91,9 @@ The motor winding showed an unusually high [resistance] between two phases.|馬�
 A crack in the solder joint makes its [resistance] go up.|銲點裡的裂痕會讓電阻上升。|frequency;polarity
 We measure the [resistance] of a chain of bumps to see if any one is broken.|我們量測一整串凸塊的電阻，看有沒有哪一顆斷了。|humidity;polarity
 A thicker copper wire has less [resistance], so it wastes less power.|較粗的銅線電阻較小，所以浪費的電力較少。|polarity;insulation
+By Ohm's law, the [resistance] is 12 V divided by 2 A, or 6 Ω.|根據歐姆定律，電阻是 12 V 除以 2 A，也就是 6 Ω。|current;power
+Two 10 Ω resistors in series have a total [resistance] of 20 Ω.|兩個 10 Ω 的電阻串聯，總電阻是 20 Ω。|voltage;current
+Of two copper wires with the same thickness, the longer one has a higher [resistance].|兩條一樣粗的銅線，比較長的那條電阻比較大。|density;frequency
 
 @short circuit|n.|短路|2|pack
 A [short circuit] in the cable made the breaker trip.|電纜短路，讓斷路器跳脫了。|power outage;voltage drop
@@ -148,13 +157,16 @@ In [direct current], the electricity always flows in one direction.|直流電的
 Solar panels produce [direct current] that must be converted for the grid.|太陽能板產生的直流電必須轉換後才能併入電網。|alternating current;leakage current
 This small fan runs on 12 V [direct current] from the power supply.|這個小風扇用電源供應器提供的 12 V 直流電。|alternating current;leakage current
 
-@frequency|n.|頻率|2
+@frequency|n.|頻率|2|math
 The power [frequency] is 60 Hz in Taiwan and 50 Hz in China.|台灣的電源頻率是 60 Hz，中國是 50 Hz。|voltage;polarity
 The inverter changes the [frequency] to control the motor speed.|變頻器改變頻率來控制馬達轉速。|polarity;resistance
 At a higher [frequency], the motor turns faster.|頻率越高，馬達轉得越快。|insulation;resistance
 Set the output [frequency] to 45 Hz for a lower conveyor speed.|把輸出頻率設在 45 Hz，讓輸送帶速度慢一點。|polarity;resistance
 The sensor sends pulses at a [frequency] of 1 kHz.|感測器以 1 kHz 的頻率發送脈波。|resistance;magnet
 Machines exported to Europe must run at a [frequency] of 50 Hz.|外銷歐洲的機器必須能在 50 Hz 的頻率下運轉。|polarity;resistance
+If one full swing takes 2 seconds, the [frequency] is 0.5 Hz.|如果擺動一次要 2 秒，頻率就是 0.5 Hz。|period;amplitude
+The higher the [frequency] of a sound, the higher the note you hear.|聲音的頻率越高，聽到的音就越高。|amplitude;period
+[Frequency] is the number of cycles per second.|頻率就是每秒的週期數。|amplitude;wavelength
 
 @phase#1|n.|相（電源的相）|2
 One [phase] of the power supply was missing, so the motor overheated.|電源缺了一相，所以馬達過熱。|pulse;circuit
@@ -180,13 +192,16 @@ The fuse blew because the current went over 5 [amps].|電流超過 5 安培，�
 A current of 2 [amps] is enough to run the small pump.|2 安培的電流就足以讓小泵浦運轉。|ohm;watt
 The clamp meter shows 8.6 [amps] on phase L2.|鉤錶顯示 L2 相電流是 8.6 安培。|ohm;watt
 
-@watt|n.|瓦特（功率單位）|2
+@watt|n.|瓦特（功率單位）|2|math
 This LED lamp uses only 10 [watts] but is very bright.|這盞 LED 燈只耗電 10 瓦，但非常亮。|amp;ohm
 A 2,000-[watt] heater will trip a small breaker.|兩千瓦的加熱器會讓小的斷路器跳掉。|ohm;amp
 The power supply can deliver up to 150 [watts].|這個電源供應器最多可輸出 150 瓦。|ohm;amp
 How many [watts] does the whole machine use in standby mode?|整台機器待機時耗電多少瓦？|ohm;amp
 Remember that one kilowatt is equal to one thousand [watts].|記得一千瓦等於一千瓦特。|ohm;amp
 The soldering iron is rated at 60 [watts].|這支烙鐵的額定功率是 60 瓦。|ohm;amp
+One [watt] is one joule per second.|一瓦特就是每秒一焦耳。|newton;hertz
+Volts times amps gives the power in [watts].|伏特乘以安培，就得到以瓦特表示的功率。|newton;hertz
+A machine that does 500 joules of work in 5 seconds has a power of 100 [watts].|5 秒做了 500 焦耳功的機器，功率是 100 瓦。|newton;pascal
 
 @ohm|n.|歐姆（電阻單位）|3
 The resistor has a value of 470 [ohms].|這個電阻的值是 470 歐姆。|watt;amp
@@ -226,7 +241,7 @@ Water inside the package raised the [leakage current] between the pins.|封裝�
 Chips with too much [leakage current] are placed in the reject bin.|漏電流太大的晶片，會放到不良品的類別。|wire harness;light bulb
 A static shock damaged the input, and its [leakage current] became 100 times higher.|靜電放電損壞了輸入端，使漏電流變成原來的 100 倍。|circuit breaker;push button
 
-@fluctuate|v.|波動；上下變動|3|buy,hyd
+@fluctuate|v.|波動；上下變動|3|buy,hyd,math
 The voltage [fluctuates] when the welding machines are running.|電焊機在運轉時，電壓會波動。|dissipate;discharge
 The motor speed [fluctuated] between 1,450 and 1,500 rpm.|馬達轉速在 1,450 到 1,500 rpm 之間波動。|dissipate;isolate
 The sensor reading keeps [fluctuating], so check the shield of the cable.|感測器讀值一直跳動，檢查一下電纜的屏蔽。|isolate;dissipate
@@ -238,14 +253,20 @@ Lead times [fluctuate] depending on how busy the supplier is.|交期會依供應
 The pressure [fluctuates] between 90 and 110 bar because air is trapped in the oil.|油裡困住了空氣，所以壓力在 90 到 110 bar 之間波動。|retract;drain
 If the air supply [fluctuates], the gripper may lose its hold.|如果供氣壓力不穩，夾爪可能會夾不住。|tighten;extend
 The gauge needle [fluctuated] so much that we could not read the pressure.|壓力錶的指針晃動得太厲害，我們讀不出壓力。|evaporate;leak
+The reading [fluctuates] by plus or minus 0.2, so we take the average.|讀值上下變動正負 0.2，所以我們取平均值。|bisect;intersect
+Even with no load, the value [fluctuates] a little because of noise.|即使沒有負載，數值還是會因為雜訊而微微波動。|intersect;bisect
+The speed did not [fluctuate]; it stayed at exactly 60 rpm.|轉速沒有波動，一直維持在 60 rpm。|exist;collide
 
-@energy|n.|能源；能量|1
+@energy|n.|能源；能量|1|math
 Inverters can save a lot of [energy] on pumps and fans.|變頻器可以讓泵浦和風扇省下很多能源。|polarity;resistance
 The company wants to cut its [energy] costs by ten percent this year.|公司今年想把能源成本降低一成。|polarity;insulation
 Solar [energy] provides about 20 percent of the factory's electricity.|太陽能供應工廠大約兩成的電力。|frequency;copper
 A capacitor stores electrical [energy] for a short time.|電容會短時間儲存電能。|frequency;polarity
 Turning off idle machines is the easiest way to save [energy].|關掉閒置的機器是最簡單的節能方法。|resistance;ferrule
 The heat from the compressor is wasted [energy] that we could reuse.|空壓機產生的熱是浪費掉的能量，我們可以回收利用。|polarity;frequency
+When a ball falls without air, its total [energy] stays the same.|球在沒有空氣的情況下落下時，總能量不變。|height;speed
+A 2 kW heater uses 2 kWh of [energy] in one hour.|2 kW 的電熱器一小時用掉 2 度電的能量。|force;torque
+Lifting a box gives it more potential [energy].|把箱子抬高，會增加它的位能。|friction;volume
 
 @resistor|n.|電阻器|2
 Add a 1 k-ohm [resistor] in series with the LED.|在 LED 上串聯一個 1 千歐姆的電阻。|transformer;relay
@@ -377,7 +398,7 @@ We test the emergency [generator] once a month.|我們每個月測試一次緊�
 A portable [generator] powered our booth at the outdoor show.|戶外展覽時，我們的攤位靠一台移動式發電機供電。|rectifier;resistor
 The [generator] did not start because its battery was flat.|發電機沒有啟動，因為它的電瓶沒電了。|rectifier;resistor
 
-@magnet|n.|磁鐵|2|mat
+@magnet|n.|磁鐵|2|mat,math
 A strong [magnet] holds the drawings on the steel cabinet door.|強力磁鐵把圖面吸在鐵製櫃門上。|fuse;diode
 The magnetic sensor detects the [magnet] inside the cylinder piston.|磁簧感測器偵測氣缸活塞裡的磁鐵。|fuse;resistor
 Use a [magnet] to pick up the steel chips from the floor.|用磁鐵把地上的鐵屑吸起來。|resistor;relay
@@ -387,6 +408,9 @@ The [magnet] lost its strength after it was heated to 300°C.|這塊磁鐵加熱
 The strongest [magnets] are made by sintering neodymium, iron, and boron powder.|最強的磁鐵是由釹、鐵和硼的粉末燒結而成。|alumina;bearing
 Hold a [magnet] against the plate; if it does not stick, the steel may be SUS304.|把磁鐵靠在鋼板上，如果吸不住，可能就是 SUS304。|coating;crucible
 Use a [magnet] to quickly tell mild steel from aluminum.|用磁鐵可以快速分辨軟鋼和鋁。|solvent;crucible
+The north pole of one [magnet] attracts the south pole of another.|一個磁鐵的北極會吸引另一個磁鐵的南極。|orbit;pendulum
+Moving a [magnet] inside a coil makes an electric current.|在線圈裡移動磁鐵會產生電流。|pendulum;fulcrum
+If you cut a [magnet] in half, each piece still has two poles.|把磁鐵切成兩半，每一半還是有兩個磁極。|pulley;circle
 
 @magnetic field|n.|磁場|3
 A current in a wire creates a [magnetic field] around it.|電線中的電流會在周圍產生磁場。|power factor;voltage drop
@@ -1364,7 +1388,7 @@ Our [electricity bill] doubles in August because the air conditioner is always o
 Changing to LED lights cut our [electricity bill] by 300 a month.|換成 LED 燈之後，我們的電費每個月少了 300 元。|water bill;phone bill
 My roommate never turns off the lights, but we share the [electricity bill].|我室友從不關燈，電費卻是我們一起分攤。|water bill;phone bill
 
-@dissipate|v.|散（熱）；消散|3|pack
+@dissipate|v.|散（熱）；消散|3|pack,math
 The heat sink helps [dissipate] heat from the transistor.|散熱片幫助電晶體散熱。|energize;trigger
 The cabinet is too small to [dissipate] the heat from the inverters.|電控箱太小，散不掉變頻器的熱。|energize;trigger
 The brake resistor [dissipates] the energy when the motor slows down.|馬達減速時，煞車電阻會把能量消耗掉。|energize;trigger
@@ -1374,6 +1398,9 @@ The smell from the burned cable took two days to [dissipate].|燒焦電纜的氣
 A copper pad under the package helps [dissipate] heat into the board.|封裝體底部的銅墊，有助於把熱散到電路板。|store;detect
 Stacked chips cannot [dissipate] heat easily, because the middle ones are covered.|堆疊的晶片不容易散熱，因為中間的晶片被蓋住了。|insulate;detect
 This package can [dissipate] 5 watts without a fan.|這種封裝不用風扇就能散掉 5 瓦的熱。|crimp;reset
+Friction [dissipates] the energy of the sliding block as heat.|摩擦把滑動物塊的能量變成熱散掉。|weigh;freeze
+The brakes [dissipate] the car's kinetic energy as heat.|煞車把車子的動能變成熱散掉。|freeze;attract
+The heat slowly [dissipates] into the air, and the part cools down.|熱慢慢散到空氣中，零件就冷卻了。|freeze;rotate
 
 @cable gland|n.|電纜固定頭；格蘭頭|3
 Use a [cable gland] where the cable enters the cabinet.|電纜進入電控箱的地方要用電纜固定頭。|heat sink;light bulb

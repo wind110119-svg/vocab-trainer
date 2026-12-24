@@ -375,7 +375,7 @@ I [right-clicked] the cell and chose "Insert comment."|我在儲存格上按右�
 To print one page, [right-click] it and select "Print."|要印單頁時，在那頁上按右鍵選「列印」。|calculate;sync
 On a Mac, you can [right-click] by pressing the trackpad with two fingers.|在 Mac 上，用兩指按觸控板就等於按右鍵。|log out;upload
 
-@drag|v.|拖曳；拖動|2
+@drag#1|v.|拖曳；拖動|2
 [Drag] the file into the folder with your mouse.|用滑鼠把檔案拖進資料夾。|calculate;click
 You can [drag] the edge of the window to make it bigger.|你可以拖曳視窗邊緣把它拉大。|download;sync
 Hold the left button and [drag] the box around the parts.|按住左鍵，拖曳出方框把零件框起來。|type;click
@@ -831,7 +831,7 @@ Open the [spreadsheet] and type the test results in column C.|打開試算表，
 A [spreadsheet] is good for small lists, but large ones need a database.|小清單用試算表就好，但大量資料就需要資料庫。|shortcut;tablet
 He made a [spreadsheet] to calculate the cylinder force at each pressure.|他做了一張試算表，計算每個壓力下的油缸出力。|router;timeout
 
-@formula#2|n.|公式（試算表、數學）|2|rd
+@formula#2|n.|公式（試算表、數學）|2|rd,math
 The [formula] in this cell adds the numbers in column B.|這個儲存格裡的公式會加總 B 欄的數字。|checkbox;plugin
 Force equals pressure times area; that is the basic [formula].|力等於壓力乘以面積，這是基本公式。|memory;hacker
 The total is wrong because the [formula] is missing one row.|公式漏掉一列，所以總數不對。|webcam;hacker
@@ -841,6 +841,9 @@ Someone typed a number over the [formula], so it no longer updates.|有人把數
 This [formula] gives the force if you know the pressure and the area.|只要知道壓力和面積，這個公式就能算出力量。|patent;prototype
 We checked the [formula] against fifty measurements, and the error was below 2 percent.|我們用五十個量測值檢查這個公式，誤差低於 2%。|lawsuit;inventor
 The [formula] works only for thin walls; for thick ones, use a simulation.|這個公式只適用於薄壁，厚壁則要用模擬。|trademark;examiner
+The [formula] for the area of a circle is πr².|圓面積的公式是 πr²。|diameter;unit
+Use the [formula] v = d / t to find the speed.|用公式 v = d / t 算出速度。|graph;unit
+I forgot the [formula] for the volume of a cone, so I looked it up.|我忘了圓錐體積的公式，所以去查了一下。|temperature;axis
 
 @format|n./v.|格式；設定格式|1
 Write the date in this [format]: year, month, day.|日期請用這個格式寫：年、月、日。|plugin;username
@@ -960,13 +963,16 @@ Fill in the [blanks] with your name and department.|在空格填上你的姓名�
 The screen went [blank], and then the computer restarted.|螢幕突然一片空白，接著電腦就重開機了。|user-friendly;duplicate
 The material column is [blank], so I don't know what to order.|材質欄是空白的，所以我不知道要訂什麼。|user-friendly;online
 
-@digit|n.|位數；數字（0–9）|2
+@digit|n.|位數；數字（0–9）|2|math
 The code we sent to your phone has six [digits].|我們傳到你手機的驗證碼有六位數。|bookmark;folder
 Our part numbers have ten [digits], starting with a 3.|我們的料號有十位數，開頭是 3。|folder;antivirus
 The last [digit] shows the revision of the drawing.|最後一位數字代表圖面版次。|driver;hotspot
 You typed one [digit] too many in the phone number.|你電話號碼多打了一個數字。|webcam;folder
 What are the last four [digits] of your phone number?|你電話號碼的末四碼是多少？|shortcut;hacker
 A two-[digit] year such as "26" can be confusing.|像「26」這種兩位數的年份容易讓人搞混。|browser;router
+The number 4,075 has four [digits].|4,075 是四位數。|exponent;fraction
+In 3.14, the first [digit] after the decimal point is 1.|在 3.14 裡，小數點後的第一位數字是 1。|exponent;unit
+Add the [digits] of 123, and you get 6.|把 123 的各位數字相加，就是 6。|angle;multiple
 
 @pivot table|n.|樞紐分析表|3
 A [pivot table] can add up sales by month and by customer.|樞紐分析表可以依月份和客戶加總銷售額。|hard drive;mandatory field
@@ -984,7 +990,7 @@ A [primary key] can never be empty or repeated.|主鍵永遠不能是空的，�
 We use the order number as the [primary key] of this table.|我們用訂單編號當這張資料表的主鍵。|web page;docking station
 The database rejected the record because its [primary key] already exists.|主鍵已經存在，所以資料庫拒絕了這筆紀錄。|web page;docking station
 
-@calculate|v.|計算|1|env
+@calculate|v.|計算|1|env,math
 The spreadsheet [calculates] the weight from the length and diameter.|試算表會用長度和直徑計算重量。|print;minimize
 [Calculate] the total price of the order, including 5% tax.|計算這張訂單含 5% 稅的總價。|log in;scroll
 The software can [calculate] the stress in the frame.|這套軟體可以計算機架的應力。|right-click;download
@@ -994,6 +1000,9 @@ The system [calculates] each employee's overtime at the end of the month.|系統
 To [calculate] emissions, multiply the fuel used by the emission factor.|計算排放量時，要把燃料用量乘以排放係數。|insulate;recycle
 We [calculated] the carbon footprint of one pump from its steel and power use.|我們根據鋼材和用電量，計算出一台泵浦的碳足跡。|pollute;violate
 The software [calculates] our monthly CO2 from the electricity bill.|這套軟體會根據電費單計算我們每月的二氧化碳排放。|absorb;recycle
+[Calculate] the average of 8, 10, and 12.|計算 8、10、12 的平均值。|exceed;weigh
+If you know the voltage and the resistance, you can [calculate] the current.|知道電壓和電阻，就能計算電流。|weigh;repel
+How did you [calculate] this angle? I get 35 degrees, not 53.|你是怎麼算出這個角度的？我算出來是 35 度，不是 53 度。|weigh;add
 
 @filter#2|n./v.|篩選（資料）|2
 [Filter] the list to show only the parts that are out of stock.|篩選清單，只顯示缺貨的零件。|encrypt;calculate
@@ -1380,7 +1389,7 @@ He is [debugging] the script because it gives the wrong answer.|腳本算出來�
 Writing the program took one hour; [debugging] it took three.|寫程式花一小時，除錯花了三小時。|click;paste
 You can't [debug] a problem that you can't repeat.|無法重現的問題，就沒辦法除錯。|toggle;upload
 
-@error|n.|錯誤|1
+@error#1|n.|錯誤|1
 The system shows an [error] when I click "Save."|我按「儲存」時，系統顯示錯誤。|scanner;mouse
 There is an [error] in line 25 of the program.|程式第 25 行有一個錯誤。|hotspot;printer
 I made an [error] when I typed the part number.|我輸入料號時打錯了。|monitor;header
@@ -1474,7 +1483,7 @@ The [API] allows only 100 requests per minute.|這個 API 每分鐘只允許一�
 Read the [API] documents before you write any code.|寫程式碼之前，先看 API 文件。|pop-up;digit
 The weather app stopped working because the [API] changed.|因為 API 改了，天氣 app 就不能用了。|latency;loop
 
-@function|n.|功能；函式|2
+@function#1|n.|功能；函式|2
 This [function] adds up all the numbers in a list.|這個函式會把清單裡的數字全部加起來。|header;hacker
 The search [function] doesn't work on my phone.|搜尋功能在我的手機上不能用。|hotspot;digit
 Which [function] do you use most in Excel?|你在 Excel 裡最常用哪個功能？|hacker;timestamp
@@ -1482,7 +1491,7 @@ The new version has a [function] for comparing two drawings.|新版有一個比�
 Write one [function] for each task to keep the code clean.|每個工作寫成一個函式，程式碼才會乾淨。|keyword;cookie
 The [function] returns zero if the file does not exist.|檔案不存在的話，這個函式會回傳零。|timeout;barcode
 
-@variable#1|n.|變數|3|rd
+@variable#1|n.|變數|3|rd,math
 Store the pressure in a [variable] called "P1."|把壓力存到名為「P1」的變數裡。|hacker;plugin
 Give each [variable] a clear name, not just "a" or "b."|每個變數都要取清楚的名字，不要只用「a」或「b」。|pop-up;docking station
 The program failed because the [variable] had no value.|因為變數沒有值，所以程式執行失敗。|browser;router
@@ -1492,6 +1501,9 @@ In our test, temperature was the only [variable]; everything else stayed the sam
 In this experiment, the temperature is the only [variable]; everything else stays the same.|在這個實驗中，溫度是唯一的變數，其他條件都不變。|constant;inventor
 Too many [variables] changed at once, so the test told us nothing.|太多變數同時改變，所以這次測試什麼也看不出來。|patent;competitor
 The equation shows how the force depends on two [variables]: speed and angle.|這個方程式顯示力量如何取決於兩個變數：速度和角度。|inventor;royalty
+In y = 5x + 2, x is a [variable], and 5 and 2 are fixed numbers.|在 y = 5x + 2 裡，x 是變數，5 和 2 是固定的數字。|unit;graph
+There are two [variables], x and y, so we need two equations.|有 x 和 y 兩個變數，所以我們需要兩個方程式。|triangle;digit
+The letter t is the [variable] for time in this formula.|在這個公式裡，字母 t 是代表時間的變數。|unit;axis
 
 @syntax|n.|語法（程式語言）|3
 The program won't run because of a [syntax] error in line 10.|第 10 行有語法錯誤，所以程式無法執行。|driver;keyboard

@@ -58,7 +58,7 @@ Hidden lines are not needed because the [section view] shows the internal holes.
 A half [section view] shows the inside and the outside at the same time.|半剖視圖可以同時呈現內部和外部。|centerline;undercut
 Without a [section view], the depth of the groove is hard to read.|沒有剖視圖的話，溝槽深度很難看懂。|title block;leader line
 
-@cross section|n.|截面；斷面|2|semi,pack
+@cross section|n.|截面；斷面|2|semi,pack,math
 The beam has a rectangular [cross section] of 100 × 50 mm.|這根樑的截面是 100 × 50 mm 的矩形。|centerline;title block
 A larger [cross section] makes the bracket stiffer.|截面越大，支架就越硬。|centerline;arrow
 The [cross section] of the O-ring groove must match the seal size.|O 型環溝槽的截面必須配合油封尺寸。|arrow;drafter
@@ -71,6 +71,9 @@ A [cross section] under the electron microscope showed that the via was not full
 We polish a [cross section] of the package to see the inside of the solder ball.|我們研磨出封裝體的截面，以觀察錫球內部。|title block;leader line
 The [cross section] shows a crack between the copper pad and the solder.|截面顯示銅墊和銲錫之間有一條裂痕。|part number;file format
 To make a [cross section], cut the package, set it in resin, and grind it slowly.|要製作截面，先切開封裝體，用樹脂固定，再慢慢研磨。|bolt circle;general tolerance
+Any flat [cross section] of a ball is a circle.|球的任何平面截面都是圓形。|volume;midpoint
+If you cut a cone parallel to its base, the [cross section] is a circle.|把圓錐平行底面切開，截面就是圓形。|height;vertex
+The flow equals the speed times the area of the pipe's [cross section].|流量等於流速乘以管子截面的面積。|midpoint;vertex
 
 @front view|n.|前視圖；正視圖|1
 The [front view] should show the most important shape of the part.|前視圖應該呈現零件最主要的形狀。|hidden line;quantity
@@ -184,13 +187,16 @@ The dimension style is wrong because you used an old [template].|尺寸樣式不
 Please save this layout as a [template] for future projects.|請把這個版面存成範本，給以後的專案用。|fillet;taper
 Each of our customers has a different drawing [template].|我們每個客戶的圖面範本都不一樣。|fillet;taper
 
-@scale#1|n.|比例|1
+@scale#1|n.|比例|1|math
 The drawing [scale] is 1:2, so the real part is twice the size shown.|圖面比例是 1:2，所以實際零件是圖上的兩倍大。|edge;depth
 Never measure the paper to get a dimension; the print may not be to [scale].|不要量圖紙來取尺寸，印出來的不一定照比例。|depth;edge
 Change the [scale] of the detail view to 5:1.|把局部放大圖的比例改成 5:1。|depth;edge
 The [scale] is shown in the title block.|比例標示在標題欄裡。|edge;fillet
 The section view uses a larger [scale] than the front view.|剖視圖用的比例比前視圖大。|fillet;edge
 If the [scale] is too small, the dimensions will crowd together.|比例太小的話，尺寸會擠在一起。|edge;fillet
+At a [scale] of 1:50, a wall 10 m long is 20 cm on paper.|用 1:50 的比例，10 公尺長的牆在紙上是 20 公分。|distance;slope
+The map [scale] is 1:100,000, so 1 cm means 1 km.|地圖的比例是 1:100,000，所以 1 公分代表 1 公里。|slope;angle
+Change the [scale] from 1:10 to 1:5, and every line becomes twice as long.|把比例從 1:10 改成 1:5，每條線都會變成兩倍長。|angle;origin
 
 @scale#2|n.|規模|2|news
 The company plans to expand the [scale] of production next year.|公司計畫明年擴大生產規模。|offset;angle
@@ -235,13 +241,16 @@ I cut the [label] out of my shirt because it was scratching my neck.|我把襯�
 Read the [label] on the bottle to see how often to take the medicine.|看一下瓶子上的標籤，就知道多久吃一次藥。|symptom;tablet
 The [label] says to keep the eye drops in the fridge.|標籤上寫這瓶眼藥水要放冰箱。|symptom;syringe
 
-@symbol|n.|符號|1
+@symbol|n.|符號|1|math
 The [symbol] for diameter is a circle with a line through it.|直徑的符號是一個圓中間畫一條斜線。|label;arrow
 The weld [symbol] calls for a 6 mm fillet weld on both sides.|這個焊接符號要求兩側做 6 mm 的角焊。|sheet;scale
 Check the projection [symbol] in the title block.|確認標題欄裡的投影法符號。|sheet;edge
 This [symbol] on the drawing means the part must be welded all around.|圖面上這個符號表示零件要全周焊接。|sheet;edge
 Not everyone understands this [symbol], so add a note as well.|不是每個人都看得懂這個符號，所以也加一條註記。|edge;scale
 The GD&T [symbol] for flatness is a parallelogram.|GD&T 的平面度符號是一個平行四邊形。|sheet;edge
+The [symbol] π stands for a number of about 3.14.|π 這個符號代表一個大約是 3.14 的數。|unit;angle
+The [symbol] ≥ means "greater than or equal to."|≥ 這個符號的意思是「大於或等於」。|digit;unit
+In physics, the [symbol] F usually means force.|在物理學裡，F 這個符號通常代表力。|digit;axis
 
 @balloon|n.|零件號球（組立圖的項次圈）；氣球|2
 Each [balloon] on the assembly drawing has an item number inside.|組立圖上每個零件號球裡面都有一個項次號碼。|arc;fillet
@@ -366,13 +375,16 @@ The dust level in our exhaust is far below the legal [limit].|我們廢氣中的
 The wastewater was over the [limit] for copper, so we could not release it.|廢水的銅含量超過限值，所以不能排放。|chimney;sample
 The city sets a [limit] on factory noise after 10 p.m.|市政府對晚上十點後的工廠噪音設有限制。|sample;chimney
 
-@deviation|n.|偏差；（與規定的）差異|2|qc
+@deviation|n.|偏差；（與規定的）差異|2|qc,math
 The upper [deviation] for this hole is +0.021 mm.|這個孔的上偏差是 +0.021 mm。|fillet;arc
 The measured [deviation] from the drawing is within tolerance.|跟圖面相比的量測偏差在公差範圍內。|fillet;arc
 Any [deviation] from the drawing must be approved by engineering.|任何跟圖面不符的差異都必須經過工程部核准。|fillet;knurl
 A small [deviation] in the bore can cause a leak.|內孔一點小偏差就可能造成洩漏。|fillet;knurl
 Record the [deviation] of each part in the inspection report.|在檢驗報告中記錄每個零件的偏差。|fillet;knurl
 The supplier asked for a [deviation] because the specified material was out of stock.|供應商因為指定材料缺貨，申請了偏差許可（特採）。|fillet;knurl
+The average is 20 and this value is 23, so the [deviation] is 3.|平均值是 20，這個數值是 23，所以偏差是 3。|sum;ratio
+If all the values are the same, the [deviation] from the average is zero.|如果所有數值都相同，和平均值的偏差就是零。|sum;distribution
+The measured curve shows a small [deviation] from the theoretical line.|量測出來的曲線和理論線有一點偏差。|multiplication;conversion
 
 @fit#1|n.|配合（孔與軸）|2
 An H7/g6 [fit] gives a small clearance for a sliding shaft.|H7/g6 配合會給滑動軸留一點小間隙。|offset;knurl
@@ -551,23 +563,29 @@ A semiconductor stage needs far higher [precision] than a normal machine tool.|�
 The arm moves with great [precision], so it never touches the edge of the slot.|手臂移動的精度很高，所以從不碰到槽的邊緣。|vibration;noise
 Temperature control is the key to [precision], because metal grows when it gets warm.|溫度控制是精度的關鍵，因為金屬變熱會膨脹。|delivery;automation
 
-@length|n.|長度|1
+@length|n.|長度|1|math
 The total [length] of the shaft is 450 mm.|這根軸的總長是 450 mm。|angle;roughness
 Cut the tube to a [length] of 1.2 m.|把管子切成 1.2 m 長。|angle;roughness
 The stroke [length] of the cylinder is 200 mm.|油壓缸的行程長度是 200 mm。|angle;roughness
 The bolts are too short; we need a [length] of 40 mm.|螺栓太短了，我們需要 40 mm 長的。|angle;roughness
 Measure the [length] of the slot with a caliper.|用游標卡尺量長槽孔的長度。|angle;roughness
 The thread [length] is not shown on the drawing.|圖面上沒有標螺紋長度。|width;diagonal
+If you double the [length] of a bar, it stretches twice as much under the same pull.|棒子的長度變兩倍，在同樣的拉力下就會多伸長一倍。|diameter;density
+The [length] of a pendulum decides how long each swing takes.|擺的長度決定每次擺動要多久。|color;weight
+Speed is the [length] of the path divided by the time.|速率是路徑的長度除以時間。|width;weight
 
-@width|n.|寬度|1
+@width|n.|寬度|1|math
 The [width] of the keyway is 8 mm.|鍵槽寬度是 8 mm。|angle;roughness
 The belt [width] must match the groove of the pulley.|皮帶寬度必須配合皮帶輪的溝槽。|roughness;quantity
 The door [width] is only 900 mm, so the machine must be taken apart.|門寬只有 900 mm，所以機器必須拆開才能搬進去。|angle;roughness
 Increase the [width] of the slot so the bolt can slide.|加大長槽孔的寬度，讓螺栓能滑動。|angle;roughness
 The plate is 300 mm in [width] and 10 mm thick.|這塊板寬 300 mm、厚 10 mm。|angle;roughness
 Measure the [width] of the groove before ordering the seal.|訂油封之前，先量溝槽寬度。|quantity;offset
+The area is 60 cm² and the length is 12 cm, so the [width] is 5 cm.|面積是 60 平方公分，長 12 公分，所以寬是 5 公分。|perimeter;volume
+If you keep the length and double the [width] of a rectangle, its area doubles.|長方形的長不變、寬變成兩倍，面積就變成兩倍。|angle;weight
+The road is 8 meters in [width], enough for two trucks side by side.|這條路寬 8 公尺，夠兩輛卡車並排。|depth;height
 
-@height|n.|高度|1|med
+@height|n.|高度|1|med,math
 The overall [height] of the unit is 1,850 mm.|這台機組的總高是 1,850 mm。|angle;roughness
 Adjust the [height] of the table to the worker's waist.|把工作台的高度調到作業員腰部的位置。|roughness;depth
 The center [height] of the pump must match the motor.|泵浦的中心高必須跟馬達一致。|angle;roughness
@@ -577,22 +595,31 @@ Use shims to adjust the [height] of the motor.|用調整墊片調整馬達的高
 The nurse measured my son's [height] and said he had grown four centimeters.|護理師量了我兒子的身高，說他長高了四公分。|weight;temperature
 At the health check, they wrote down my [height] and weight.|健檢時，他們記錄了我的身高和體重。|vacation;hobby
 Take off your shoes so I can measure your [height] against the wall.|請脫鞋靠著牆，我幫您量身高。|pulse;eyesight
+The [height] of the triangle is measured straight up from its base.|三角形的高是從底邊垂直往上量。|circumference;perimeter
+A ball dropped from a [height] of 5 m hits the ground in about one second.|從 5 公尺高落下的球，大約一秒就會著地。|width;weight
+Multiply the base area by the [height] to get the volume of the cylinder.|把底面積乘以高，就得到圓柱的體積。|diameter;angle
 
-@depth|n.|深度|1
+@depth|n.|深度|1|math
 The hole [depth] is 20 mm, not including the drill point.|孔深 20 mm，不含鑽尖。|width;roughness
 The thread [depth] must be at least 1.5 times the diameter.|螺紋深度至少要是直徑的 1.5 倍。|width;roughness
 The groove for the retaining ring is 2 mm in [depth].|扣環的溝槽深 2 mm。|angle;roughness
 The cutter cannot reach that [depth] in one pass.|刀具一次切削到不了那個深度。|width;roughness
 A [depth] of 5 mm is enough for this counterbore.|這個沉頭孔深 5 mm 就夠了。|roughness;angle
 The blind hole has a flat bottom at a [depth] of 30 mm.|這個盲孔在 30 mm 深的地方是平底。|roughness;angle
+The water pressure rises by about 1 bar for every 10 meters of [depth].|水深每增加 10 公尺，水壓大約增加 1 bar。|width;length
+The pool has a [depth] of 2 meters, so I can't stand on the bottom.|這個泳池深 2 公尺，所以我踩不到底。|width;length
+A diver at a [depth] of 20 m feels about three times the pressure at the surface.|潛水員在 20 公尺深的地方，承受的壓力大約是水面的三倍。|width;temperature
 
-@angle|n.|角度|1
+@angle|n.|角度|1|math
 The chamfer [angle] on the end of the shaft is 45 degrees.|軸端的倒角角度是 45 度。|depth;width
 Bend the plate to an [angle] of 90°.|把板子彎成 90°。|offset;edge
 The [angle] between the two faces must be checked with a protractor.|兩個面之間的角度要用量角器檢查。|depth;width
 At this [angle], the bolt cannot be reached with a wrench.|在這個角度下，扳手搆不到螺栓。|roughness;quantity
 The drawing shows the [angle] as 30° ± 0.5°.|圖面標示角度為 30° ± 0.5°。|depth;width
 The cylinder pushes the arm at a 30° [angle].|油壓缸以 30° 的角度推動手臂。|depth;width
+The two smaller [angles] of a right triangle add up to 90 degrees.|直角三角形裡兩個較小的角加起來是 90 度。|diameter;area
+When the [angle] of the slope is large enough, the box starts to slide.|斜坡的角度夠大時，箱子就會開始滑動。|midpoint;center
+Each [angle] of an equal-sided triangle is 60 degrees.|正三角形的每個角都是 60 度。|length;area
 
 @outer diameter|n.|外徑（OD）|2
 The [outer diameter] of the pipe is 60.5 mm.|這支管子的外徑是 60.5 mm。|center distance;centerline
@@ -640,13 +667,16 @@ The [bolt circle] is drawn as a thin centerline circle.|螺栓孔節圓用細的
 The motor has a different [bolt circle], so we need an adapter plate.|馬達的螺栓孔節圓不一樣，所以需要一塊轉接板。|leader line;drafter
 Measure the [bolt circle] before ordering the new flange.|訂新法蘭之前，先量螺栓孔節圓。|title block;leader line
 
-@metric|adj.|公制的|2
+@metric|adj.|公制的|2|math
 All our drawings use [metric] units, even for US customers.|我們所有的圖面都用公制單位，給美國客戶的也一樣。|confidential;tangent
 The US customer asked for [metric] bolts instead of inch bolts.|美國客戶要求用公制螺栓，而不是英制螺栓。|tangent;concentric
 Convert the drawing from inches to [metric] before sending it.|寄出前，先把圖面從英制轉成公制。|tangent;concentric
 [Metric] threads are written as M10 × 1.5.|公制螺紋寫成 M10 × 1.5。|tangent;concentric
 We have no [metric] wrenches in this toolbox.|這個工具箱裡沒有公制扳手。|tangent;concentric
 The old machine uses inch parts, but the new one is fully [metric].|舊機器用英制零件，但新機器全部是公制。|tangent;concentric
+The [metric] system uses units such as meters and kilograms.|公制使用公尺和公斤這類單位。|imperial;circular
+One [metric] ton is exactly 1,000 kg.|一公噸正好是 1,000 公斤。|imperial;cubic
+Most countries use [metric] units, but the US still uses feet and pounds.|大部分國家使用公制單位，但美國仍然用英尺和磅。|imperial;angular
 
 # ── D. 幾何形狀與加工特徵 ──
 
@@ -720,13 +750,16 @@ The bottom [edge] of the cover is bent.|蓋板的下緣彎掉了。|arc;taper
 In the model, select the [edge] and add a 1 mm chamfer.|在模型中選取這條邊，然後加 1 mm 的倒角。|depth;knurl
 Keep holes at least twice the plate thickness away from the [edge].|孔距邊緣至少要有板厚的兩倍。|arc;taper
 
-@surface|n.|表面；面|1
+@surface|n.|表面；面|1|math
 The sealing [surface] must be free of scratches.|密封面不能有刮痕。|angle;offset
 Paint all [surfaces] of the frame except the machined ones.|除了加工面以外，機架所有表面都要上漆。|angle;offset
 The [surface] of the casting is too rough for painting.|鑄件表面太粗糙，不適合上漆。|angle;offset
 Clamp the part on its flat bottom [surface].|用零件平整的底面來夾持。|angle;offset
 Rust appeared on the [surface] after one week in storage.|在倉庫放了一週，表面就生鏽了。|angle;offset
 The bearing [surface] of the shaft must be hardened.|軸的軸承配合面必須淬硬。|angle;offset
+A cube has six flat [surfaces].|立方體有六個平面。|edge;vertex
+The oil spreads over the [surface] of the water and does not sink.|油在水的表面散開，不會沉下去。|depth;volume
+The [surface] area of a cube with 1 cm sides is 6 cm².|邊長 1 公分的立方體，表面積是 6 平方公分。|volume;height
 
 @rib#1|n.|肋；加強肋|2|plastic
 Add a [rib] to make the bracket stiffer.|加一條肋讓支架更硬。|knurl;taper
@@ -774,61 +807,82 @@ In CAD, cut a [pocket] by extruding a sketch into the part.|在 CAD 中，把草
 Coolant collected in the [pocket] and caused rust.|切削液積在凹槽裡造成生鏽。|rib;taper
 The magnet is glued into a round [pocket] in the base.|磁鐵黏在底座上的一個圓形凹槽裡。|rib;taper
 
-@arc|n.|圓弧；弧|2
+@arc|n.|圓弧；弧|2|math
 In the sketch, draw an [arc] through three points.|在草圖中，通過三點畫一段圓弧。|offset;angle
 The slot ends are [arcs] with a radius of 6 mm.|長槽孔兩端是半徑 6 mm 的圓弧。|angle;offset
 The [arc] length of the guide is 250 mm.|導板的弧長是 250 mm。|angle;offset
 The cam profile is made of [arcs] and straight lines.|凸輪輪廓由圓弧和直線組成。|offset;angle
 Dimension the [arc] by its radius, not its diameter.|圓弧要標半徑，而不是直徑。|angle;offset
 The tool moves in an [arc] from one point to the next.|刀具以圓弧路徑從一點移動到下一點。|angle;offset
+A quarter of a circle is an [arc] of 90 degrees.|四分之一圓是 90 度的圓弧。|chord;cube
+The ball followed an [arc] through the air, up and then down.|球在空中劃出一道弧線，先上升再落下。|diameter;edge
+In the same circle, a longer [arc] has a larger angle at the center.|在同一個圓裡，弧越長，圓心角就越大。|radius;diameter
 
-@perpendicular|adj.|垂直的（互成直角）|2
+@perpendicular|adj.|垂直的（互成直角）|2|math
 The bore must be [perpendicular] to the mounting face.|內孔必須垂直於安裝面。|tangent;metric
 Draw a line [perpendicular] to the edge at the center of the hole.|在孔中心畫一條垂直於這條邊的線。|metric;concentric
 The two shafts are [perpendicular], so we use bevel gears.|兩根軸互相垂直，所以用傘齒輪。|parallel;metric
 The column is not [perpendicular] to the base; it leans by 0.1 mm.|立柱沒有垂直於底座，傾斜了 0.1 mm。|parallel;tangent
 Use a constraint to keep the sketch line [perpendicular].|用拘束讓這條草圖線保持垂直。|metric;obsolete
 The cylinder must push [perpendicular] to the plate, or it will bend the rod.|油壓缸必須垂直推動板子，否則會把活塞桿推彎。|metric;concentric
+The x-axis and the y-axis are [perpendicular], so they meet at 90 degrees.|x 軸和 y 軸互相垂直，所以相交成 90 度。|parallel;concentric
+The normal force is [perpendicular] to the surface, and friction acts along it.|正向力垂直於表面，摩擦力則沿著表面作用。|parallel;equal
+The shortest path from a point to a line is [perpendicular] to that line.|從一點到一條直線的最短路徑，會垂直於那條直線。|parallel;tangent
 
-@parallel|adj.|平行的|2
+@parallel|adj.|平行的|2|math
 The two guide rails must be [parallel] within 0.02 mm.|兩條導軌必須平行，誤差在 0.02 mm 以內。|perpendicular;concentric
 Draw a line [parallel] to the bottom edge.|畫一條跟底邊平行的線。|metric;concentric
 The top face is not [parallel] to the base, so the cover sits at a slight angle.|頂面跟底面不平行，所以蓋子裝上去有點歪。|metric;concentric
 The motor and pump shafts are [parallel] and joined by a belt.|馬達軸和泵浦軸互相平行，用皮帶連接。|perpendicular;metric
 Two [parallel] lines never meet, no matter how long they are.|兩條平行線不論多長，都永遠不會相交。|perpendicular;tangent
 Keep the belt pulleys [parallel] to avoid side wear.|讓皮帶輪保持平行，避免側面磨耗。|metric;tangent
+The lines y = 2x and y = 2x + 3 have the same slope, so they are [parallel].|直線 y = 2x 和 y = 2x + 3 的斜率相同，所以互相平行。|perpendicular;concentric
+The opposite sides of a rectangle are [parallel].|長方形的對邊互相平行。|perpendicular;concentric
+Friction acts [parallel] to the surface, against the sliding.|摩擦力平行於表面作用，阻止滑動。|perpendicular;proportional
 
-@horizontal|adj.|水平的|1
+@horizontal|adj.|水平的|1|math
 Mount the pump in a [horizontal] position next to the tank.|泵浦要水平安裝在油箱旁邊。|confidential;metric
 The [horizontal] distance between the holes is 150 mm.|孔之間的水平距離是 150 mm。|confidential;obsolete
 Use a level to make sure the base is [horizontal].|用水平儀確認底座是水平的。|confidential;metric
 The robot arm swings in a [horizontal] plane above the table.|機械手臂在工作台上方的水平面內擺動。|confidential;metric
 The cylinder is [horizontal], so the rod needs extra support.|油壓缸是水平放置的，所以活塞桿需要額外支撐。|metric;confidential
 The conveyor is not [horizontal]; it rises 5° toward the end.|輸送帶不是水平的，往末端上升 5°。|metric;confidential
+The line y = 4 is [horizontal], because y never changes.|直線 y = 4 是水平的，因為 y 永遠不變。|vertical;steep
+The water in a still glass always has a [horizontal] surface.|靜止的杯子裡，水面永遠是水平的。|vertical;inclined
+With no air, the [horizontal] speed of a thrown ball stays the same.|沒有空氣時，拋出的球水平速度不變。|vertical;angular
 
-@vertical|adj.|垂直的；直立的|1
+@vertical|adj.|垂直的；直立的|1|math
 The column must be [vertical] within 0.05 mm per meter.|立柱的垂直度要在每公尺 0.05 mm 以內。|metric;confidential
 A [vertical] cylinder needs a counterbalance valve to hold the load.|垂直安裝的油壓缸需要平衡閥來撐住負載。|metric;obsolete
 Draw a [vertical] line from the center of the hole.|從孔中心畫一條垂直線。|metric;confidential
 The [vertical] distance from the floor to the table is 900 mm.|地面到工作台的垂直距離是 900 mm。|metric;confidential
 This machining center has a [vertical] spindle and a moving table.|這台加工中心是立式主軸，配移動式工作台。|metric;obsolete
 Keep the hose [vertical] so the air can escape.|軟管保持直立，讓空氣排得出去。|metric;confidential
+The line x = 2 is [vertical], so it goes straight up.|直線 x = 2 是垂直的，所以直直往上。|horizontal;inclined
+Gravity pulls in the [vertical] direction, straight down.|重力往垂直方向拉，直直向下。|horizontal;diagonal
+On the graph, the [vertical] axis runs from the bottom to the top.|在圖上，縱軸是從下往上。|horizontal;circular
 
-@concentric|adj.|同心的|3
+@concentric|adj.|同心的|3|math
 The two bores must be [concentric] within 0.01 mm.|兩個內孔必須同心，誤差在 0.01 mm 以內。|tangent;horizontal
 Add a [concentric] constraint between the hole and the shaft.|在孔和軸之間加一個同心拘束。|horizontal;metric
 The circles are [concentric], so they share the same center.|這些圓是同心的，所以圓心相同。|tangent;horizontal
 The seal will leak if the shaft is not [concentric] with the bore.|軸跟內孔不同心的話，油封會漏。|tangent;horizontal
 Turn both diameters in one setup to keep them [concentric].|在同一次夾持中車出兩個外徑，讓它們保持同心。|tangent;horizontal
 The rings on the company logo are [concentric] circles.|公司標誌上的圓環是同心圓。|horizontal;metric
+The waves spread out from the stone in [concentric] circles.|波浪以石頭為中心，一圈一圈往外擴散成同心圓。|perpendicular;eccentric
+Two circles with the same center are [concentric].|圓心相同的兩個圓是同心圓。|eccentric;tangent
+The target has five [concentric] rings, all around the same middle point.|這個靶有五個同心環，都圍繞著同一個中心點。|eccentric;linear
 
-@tangent|adj./n.|相切的；切線|3
+@tangent|adj./n.|相切的；切線|3|math
 The line is [tangent] to the circle at one point.|這條線和圓在一個點上相切。|concentric;metric
 Add a [tangent] constraint so the arc and the line join smoothly.|加一個相切拘束，讓圓弧和直線平順相接。|concentric;metric
 The belt leaves the pulley along a [tangent].|皮帶沿著切線離開皮帶輪。|metric;horizontal
 The slot is made of two arcs and two [tangent] lines.|長槽孔由兩段圓弧和兩條相切的直線組成。|concentric;metric
 No line is shown where the fillet meets the face, because they are [tangent].|圓角和面的交接處不顯示線條，因為它們是相切的。|concentric;metric
 Make the two arcs [tangent] so there is no sharp corner.|讓兩段圓弧相切，就不會有尖角。|concentric;metric
+The wheel touches the flat road at one point, so the road is [tangent] to the wheel.|輪子和平坦的路面只接觸一點，所以路面和輪子相切。|perpendicular;concentric
+The slope of the [tangent] shows how fast the curve is rising at that point.|切線的斜率表示曲線在那一點上升得多快。|circumference;center
+Where a line touches a circle, the radius and the [tangent] are perpendicular.|直線和圓接觸的地方，半徑和切線互相垂直。|diameter;center
 
 @symmetric|adj.|對稱的|2
 The bracket is [symmetric] about the vertical centerline.|這個支架以垂直中心線左右對稱。|tangent;metric
@@ -838,13 +892,16 @@ Use the [symmetric] option to extrude in both directions.|用對稱選項往兩�
 The load is shared equally only when the frame is [symmetric].|只有機架對稱時，負載才會平均分擔。|tangent;metric
 Make the sketch [symmetric] about the Y axis.|讓草圖以 Y 軸對稱。|tangent;metric
 
-@diagonal|n./adj.|對角線；斜的|2
+@diagonal|n./adj.|對角線；斜的|2|math
 Measure both [diagonals] to check if the frame is square.|量兩條對角線，檢查機架是否方正。|tangent;arc
 Add a [diagonal] brace to stop the frame from swaying.|加一根斜撐防止機架晃動。|tangent;metric
 The [diagonal] of the 400 × 300 plate is 500 mm.|400 × 300 板子的對角線是 500 mm。|tangent;arc
 After the load test, a [diagonal] crack appeared across the weld.|負載測試後，焊道上出現一條斜向的裂痕。|tangent;metric
 The two [diagonals] differ by 3 mm, so the frame is twisted.|兩條對角線差了 3 mm，所以機架歪了。|tangent;arc
 Cut the plate along the [diagonal] to make two triangles.|沿著對角線切開板子，做成兩個三角形。|tangent;centerline
+The [diagonal] of a 3 m by 4 m floor is 5 m.|3 公尺乘 4 公尺的地板，對角線是 5 公尺。|perimeter;area
+A square has two [diagonals], and they cross at 90 degrees.|正方形有兩條對角線，相交成 90 度。|vertex;circumference
+The [diagonal] of a square is about 1.41 times its side.|正方形的對角線大約是邊長的 1.41 倍。|perimeter;circumference
 
 @weldment|n.|焊接件|3
 The frame is a [weldment] made of square tubes.|這個機架是用方管做成的焊接件。|BOM;drafter
@@ -937,13 +994,16 @@ Do not [mirror] a part with threads, or the threads will become left-handed.|有
 The right-hand guard is a [mirror] of the left-hand one.|右側護罩是左側護罩的鏡像。|zoom;grid
 [Mirror] the holes across the centerline to the other side.|把孔沿中心線鏡射到另一側。|zoom;export
 
-@plane#1|n.|平面|2
+@plane#1|n.|平面|2|math
 Start the first sketch of the part on the XY [plane].|零件的第一張草圖從 XY 平面開始畫。|layer;zoom
 Create a work [plane] 50 mm above the base.|在底座上方 50 mm 處建一個工作平面。|zoom;attribute
 The cutting [plane] for section A-A passes through the center of the valve.|剖面 A-A 的剖切面通過閥的中心。|layer;zoom
 The two faces lie in the same [plane].|這兩個面在同一個平面上。|zoom;grid
 Flatness means every point on the surface lies between two parallel [planes].|平面度表示表面上每一點都落在兩個平行平面之間。|grid;zoom
 Mirror the left half of the part about the middle [plane].|把零件的左半部以中間平面為對稱面鏡射。|zoom;attribute
+Any three points that are not in a line lie in just one [plane].|任何不在同一直線上的三個點，只會落在一個平面上。|angle;radius
+The box slides down the inclined [plane] because of its weight.|箱子因為自己的重量而沿著斜面滑下去。|sphere;radius
+The x-y [plane] is flat and has no thickness.|x-y 平面是平的，沒有厚度。|sphere;cube
 
 @plane#2|n.|飛機|1|travel
 Our [plane] to Frankfurt leaves at 11:30 p.m.|我們飛法蘭克福的飛機晚上 11:30 起飛。|grid;layer
@@ -953,13 +1013,16 @@ The spare parts were sent by [plane] to save time.|為了節省時間，備品�
 We had to change [planes] in Hong Kong.|我們得在香港轉機。|grid;origin
 The engineer took the first [plane] out to fix the machine.|工程師搭第一班飛機趕去修機器。|grid;layer
 
-@origin#1|n.|原點|2
+@origin#1|n.|原點|2|math
 Place the center of the shaft at the [origin].|把軸的中心放在原點。|grid;layer
 All hole positions are measured from the [origin] at the lower left corner.|所有孔位都從左下角的原點量起。|grid;layer
 Fix the first sketch to the [origin] so it cannot move.|把第一張草圖固定在原點，讓它不能移動。|grid;layer
 The machine sets its [origin] when it returns to home position.|機台回到原位時會設定它的原點。|grid;layer
 The X and Y axes cross at the [origin].|X 軸和 Y 軸在原點相交。|grid;layer
 Model symmetric parts around the [origin] to make mirroring easier.|對稱零件要以原點為中心建模，鏡射比較方便。|grid;layer
+The point (0, 0) is called the [origin].|點 (0, 0) 叫做原點。|slope;axis
+The line y = 2x passes through the [origin].|直線 y = 2x 通過原點。|slope;radius
+The point (3, 4) is 5 units away from the [origin].|點 (3, 4) 離原點 5 個單位。|slope;sum
 
 @origin#2|n.|來源；產地；起源|2|ship
 The country of [origin] must be shown on the invoice.|發票上必須標示原產國。|revision;quantity
@@ -1002,7 +1065,7 @@ If you forget the part number, search the vault by the "Description" [attribute]
 Copy the [attributes] from the model to the drawing.|把模型的屬性複製到圖面。|grid;origin
 Reliability is the most important [attribute] of an industrial pump.|可靠度是工業泵浦最重要的特質。|grid;origin
 
-@coordinate#1|n.|座標|2|auto
+@coordinate#1|n.|座標|2|auto,math
 Enter the [coordinates] of the hole center as X50, Y30.|把孔中心的座標輸入成 X50、Y30。|grid;layer
 The CMM measures the [coordinates] of each point.|三次元量測每個點的座標。|grid;layer
 Use [coordinate] dimensioning for parts with many holes.|孔很多的零件，用座標式尺寸標註。|grid;layer
@@ -1012,6 +1075,9 @@ All [coordinates] are measured from the origin at the corner.|所有座標都從
 The camera gives the X and Y [coordinates] of the part to the robot.|相機把零件的 X、Y 座標傳給機器人。|voltage;recipe
 The wafer map saves the [coordinates] of every bad chip.|晶圓圖會儲存每顆不良晶片的座標。|wavelength;password
 Both robots use the same zero point, so their [coordinates] match.|兩台機器人使用同一個零點，所以它們的座標一致。|payload;invoice
+The [coordinates] of the point are (3, 4).|這個點的座標是 (3, 4)。|angle;exponent
+Two [coordinates], x and y, are enough to fix a point on a flat surface.|在平面上，只要 x 和 y 兩個座標就能決定一個點。|slope;unit
+If the x [coordinate] is zero, the point lies on the y-axis.|如果 x 座標是零，這個點就在 y 軸上。|slope;angle
 
 @grid#1|n.|格線；網格|2
 Turn on the [grid] to help you draw straight lines.|打開格線，幫助你畫直線。|origin;parameter
@@ -1069,7 +1135,7 @@ Can you [export] the model in an older Inventor format?|你可以把模型匯出
 [Export] the customer list from the ERP as a CSV file.|把客戶名單從 ERP 匯出成 CSV 檔。|scroll;log in
 You can [export] the report to PDF or print it directly.|你可以把報表匯出成 PDF，或直接列印。|scroll;type
 
-@convert|v.|轉換|2|verb,it
+@convert|v.|轉換|2|verb,it,math
 [Convert] the inch dimensions on the old drawing to millimeters.|把舊圖面上的英制尺寸轉換成公釐。|mirror;zoom
 We [converted] the old 2D drawings into 3D models.|我們把舊的 2D 圖面轉成 3D 模型。|zoom;mirror
 Use a free tool to [convert] the DWG file to PDF.|用免費工具把 DWG 檔轉成 PDF。|zoom;mirror
@@ -1077,6 +1143,9 @@ The pump [converts] mechanical energy into hydraulic energy.|泵浦把機械能�
 Some details were lost when the file was [converted].|檔案轉換時遺失了一些細節。|zoom;deburr
 [Convert] these sketch lines to construction lines so they are not extruded.|把這些草圖線轉換成建構線，它們就不會被擠出。|zoom;deburr
 This website can [convert] a PDF into a Word file in seconds.|這個網站幾秒就能把 PDF 轉成 Word 檔。|zoom;log in
+To [convert] Celsius to Fahrenheit, multiply by 1.8 and add 32.|要把攝氏轉換成華氏，就乘以 1.8 再加 32。|subtract;exceed
+[Convert] the speed from km/h to m/s by dividing it by 3.6.|把速度從 km/h 換算成 m/s，就除以 3.6。|accelerate;add
+[Convert] all the lengths to meters before you put them in the formula.|把長度代入公式之前，先全部換成公尺。|exceed;multiply
 
 @file format|n.|檔案格式|2|it
 The supplier cannot open our [file format], so send a STEP file.|供應商打不開我們的檔案格式，所以改寄 STEP 檔。|bolt circle;title block

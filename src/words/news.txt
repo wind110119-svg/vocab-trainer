@@ -82,13 +82,16 @@ Investors took profits after a week of big [gains].|經過一週大漲之後，�
 Wage [gains] have slowed as the job market cools.|隨著就業市場降溫，薪資漲幅已經放緩。|offset;robust
 The shares [gained] 3% in early trading but closed lower.|股價在早盤上漲 3%，但收盤走低。|modest;momentum
 
-@peak|n./v.|高峰；高點；達到高峰|2
+@peak|n./v.|高峰；高點；達到高峰|2|math
 Inflation hit its [peak] in mid-2022 and has eased since then.|通膨在 2022 年年中達到高點，之後就逐漸緩和。|trillion;sluggish
 The stock is now 30% below its [peak] last year.|股價現在比去年的高點低了 30%。|momentum;uncertainty
 Economists expect interest rates to [peak] early next year.|經濟學家預期利率會在明年初觸頂。|robust;billion
 Home prices [peaked] in 2021 and then fell for two years.|房價在 2021 年達到高峰，之後下跌了兩年。|modest;trend
 Electricity demand usually reaches its [peak] on hot summer afternoons.|用電需求通常在炎熱的夏日午後達到高峰。|offset;sluggish
 Sales are still well below their pre-pandemic [peak].|銷售額仍遠低於疫情前的高點。|robust;trillion
+The [peak] of the curve is at x = 3, and it falls on both sides.|曲線的最高點在 x = 3，兩邊都往下降。|origin;slope
+The wave has a [peak] every 2 seconds, so its frequency is 0.5 Hz.|這個波每 2 秒出現一個波峰，所以頻率是 0.5 Hz。|slope;radius
+In a 110 V AC supply, the voltage reaches a [peak] of about 155 V.|110 V 的交流電，電壓的峰值大約是 155 V。|average;minimum
 
 @trend|n.|趨勢|2|rd
 The [trend] toward electric vehicles is changing the auto parts industry.|電動車的趨勢正在改變汽車零件產業。|billion;robust
@@ -120,7 +123,7 @@ We measured the [impact] of our packaging on the environment.|我們評估了我
 Switching to rail had a big [impact] on our transport emissions.|改用鐵路運輸，對我們的運輸排放有很大的影響。|permit;landfill
 The new plant will have little [impact] on the wetland nearby.|新工廠對附近的濕地影響不大。|quota;permit
 
-@uncertainty|n.|不確定性|2|env
+@uncertainty|n.|不確定性|2|env,math
 [Uncertainty] about trade policy is making companies delay investment.|貿易政策的不確定性讓企業延後投資。|momentum;trillion
 Investors dislike [uncertainty], so markets often fall before big elections.|投資人不喜歡不確定性，所以重大選舉前市場常會下跌。|robust;trillion
 The war has created a lot of [uncertainty] for exporters.|戰爭給出口商帶來很多不確定性。|billion;modest
@@ -130,6 +133,9 @@ Gold prices tend to rise in times of [uncertainty].|在充滿不確定性的時�
 The report explains the [uncertainty] in the emissions data, about plus or minus 5 percent.|報告說明了排放數據的不確定性，約為正負 5%。|subsidy;landfill
 Using old meters increases the [uncertainty] of the final result.|使用老舊儀表會增加最終結果的不確定性。|drainage;compliance
 There is some [uncertainty] about when the new carbon rules will start.|新的碳規定何時開始實施，仍有些不確定。|consumption;pollution
+We write the length as 25.0 ± 0.1 mm, where 0.1 mm is the [uncertainty].|我們把長度寫成 25.0 ± 0.1 mm，其中 0.1 mm 是不確定度。|average;remainder
+The [uncertainty] of a measurement shows how sure we are of the value.|量測的不確定度表示我們對數值有多大把握。|angle;unit
+Repeat the measurement ten times and take the average to lower the [uncertainty].|重複量測十次再取平均，可以降低不確定度。|angle;volume
 
 @sharp#1|adj.|急劇的；大幅的|2
 The company reported a [sharp] drop in profit last quarter.|公司公布上一季獲利大幅下滑。|robust;trillion
@@ -155,7 +161,7 @@ Some analysts worry that the [rally] has gone too far, too fast.|一些分析師
 Bank shares led a broad market [rally] on Friday.|週五銀行股領軍，帶動大盤全面上漲。|percentage point;sluggish
 The bond market [rallied] as investors bet on rate cuts.|投資人押注降息，債市大漲。|robust;trend
 
-@momentum|n.|動能；氣勢|3
+@momentum#1|n.|動能；氣勢|3
 The economy is losing [momentum] as exports slow.|隨著出口放緩，經濟成長動能正在減弱。|trillion;robust
 The stock has strong [momentum] after five weeks of gains.|連漲五週後，這檔股票動能強勁。|billion;sluggish
 Sales gained [momentum] in the second half of the year.|下半年銷售動能增強。|sluggish;trillion
@@ -214,29 +220,38 @@ The company raised prices by a [modest] amount to keep customers happy.|為了�
 House prices fell by a [modest] 1% last year, not the crash some had feared.|房價去年小跌 1%，並不是部分人擔心的崩盤。|sharp;billion
 Analysts were disappointed by the [modest] increase in orders.|訂單只小幅增加，讓分析師感到失望。|robust;trillion
 
-@billion|n.|十億|1
+@billion|n.|十億|1|math
 The company reported revenue of $12 [billion] for the quarter.|公司公布這一季營收為 120 億美元。|percentage point;peak
 The government plans to spend NT$50 [billion] on new power plants.|政府計畫花 500 億台幣興建新的電廠。|momentum;percentage point
 The deal is worth about 3 [billion] euros, including debt.|這筆交易含債務在內，價值約 30 億歐元。|trend;peak
 The world's population is now a little over 8 [billion].|世界人口現在略多於 80 億。|trillion;percentage point
 Several [billion] dollars have flowed out of emerging markets this month.|這個月已有數十億美元從新興市場流出。|momentum;trend
 The chipmaker will invest US$40 [billion] in a new factory in Arizona.|那家晶片製造商將投資 400 億美元在亞利桑那州建新廠。|uncertainty;peak
+Ten to the ninth power is one [billion].|十的九次方是十億。|million;trillion
+One [billion] is a thousand million.|一千個百萬就是十億。|million;trillion
+A [billion] seconds is about 32 years.|十億秒大約是 32 年。|million;thousand
 
-@trillion|n.|兆|2
+@trillion|n.|兆|2|math
 The country's GDP is about 2.3 [trillion] US dollars.|那個國家的 GDP 約 2.3 兆美元。|peak;momentum
 The company became one of the few to reach a market value of $4 [trillion].|那家公司成為少數市值達到 4 兆美元的企業之一。|percentage point;trend
 Global debt has reached more than 300 [trillion] dollars.|全球債務已經超過 300 兆美元。|momentum;peak
 In English, one [trillion] is equal to one thousand billion.|在英文裡，一兆等於一千個十億。|billion;percentage point
 Taiwan's stock market is now worth more than NT$50 [trillion].|台灣股市的總市值現在超過 50 兆台幣。|uncertainty;trend
 Investors pulled about $1 [trillion] out of the stock market during the panic.|恐慌期間，投資人從股市撤出約 1 兆美元。|momentum;peak
+Ten to the twelfth power is one [trillion].|十的十二次方是一兆。|million;billion
+Light travels about 9.5 [trillion] kilometers in a year.|光一年大約行進 9.5 兆公里。|million;thousand
+A million million is one [trillion].|一百萬個一百萬就是一兆。|billion;thousand
 
-@percentage point|n.|百分點|3
+@percentage point|n.|百分點|3|math
 The central bank cut its key rate by half a [percentage point].|央行把關鍵利率調降半個百分點。|billion;trend
 The unemployment rate rose 0.3 [percentage points] to 4.1% last month.|上個月失業率上升 0.3 個百分點，來到 4.1%。|momentum;trillion
 The company's gross margin improved by two [percentage points].|公司的毛利率改善了兩個百分點。|peak;trend
 Rates have risen by five [percentage points] in less than two years.|利率在不到兩年內上升了五個百分點。|billion;trend
 Inflation fell by one [percentage point] in just three months.|通膨在短短三個月內下降了一個百分點。|peak;momentum
 A rise from 2% to 3% is one [percentage point], not one percent.|從 2% 升到 3% 是一個百分點，而不是百分之一。|trillion;trend
+From 10% to 15% is a rise of five [percentage points], or 50 percent.|從 10% 到 15%，是增加五個百分點，也就是成長 50%。|decimal place;percent
+The yield went up from 96% to 98%, a gain of two [percentage points].|良率從 96% 上升到 98%，增加了兩個百分點。|decimal place;order of magnitude
+Going from 4% to 5% is only one [percentage point], but it is a 25 percent increase.|從 4% 到 5% 只差一個百分點，但增幅是 25%。|decimal place;significant figure
 
 @record#1|adj./n.|創紀錄的；歷史新高|2
 The company posted [record] profits for the third year in a row.|公司連續第三年繳出創紀錄的獲利。|momentum;billion
@@ -537,7 +552,7 @@ How much does it [cost] to ship this box to Japan?|把這個箱子寄到日本�
 The concert tickets [cost] us fifty dollars each last night.|昨晚的演唱會門票每張花了我們五十美元。|price;worth
 A new mold will [cost] about three million dollars.|一副新模具大約要花三百萬元。|price;worth
 
-@quarter|n.|季；季度|1
+@quarter#1|n.|季；季度|1
 The company's revenue rose 12% in the third [quarter].|公司第三季營收成長 12%。|stimulus;dividend
 The company will report its fourth-[quarter] results next week.|公司下週將公布第四季業績。|analyst;shareholder
 It was the best [quarter] in the company's history.|這是公司史上最好的一季。|analyst;liability
@@ -806,7 +821,7 @@ The [board of directors] meets once a quarter to review the company's performanc
 Two members of the [board of directors] resigned over the deal.|兩名董事因這筆交易而辭職。|pension;subsidiary
 At the annual meeting, shareholders vote to choose the [board of directors].|股東在年度股東會上投票選出董事會。|penalty;valuation
 
-@expansion|n.|擴張；擴產；擴建|2
+@expansion#1|n.|擴張；擴產；擴建|2
 The company plans a major [expansion] of its factory in Arizona.|公司計畫大幅擴建亞利桑那州的工廠。|bankruptcy;layoff
 The airline's rapid [expansion] left it with too much debt.|那家航空公司的快速擴張讓它背負過多債務。|penalty;valuation
 Economic [expansion] usually brings more jobs and higher wages.|經濟擴張通常帶來更多工作和更高的薪資。|bankruptcy;layoff

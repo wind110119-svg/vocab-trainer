@@ -993,13 +993,16 @@ We send the DXF file to the [laser cutting] supplier.|我們把 DXF 檔寄給雷
 The small holes were too close to the edge for [laser cutting].|小孔離邊緣太近，不適合雷射切割。|due date;work order
 The [laser cutting] machine runs all night without an operator.|雷射切割機整夜無人運轉。|work order;labor cost
 
-@shear|v./n.|剪切；剪床|3
+@shear|v./n.|剪切；剪床|3|math
 We [shear] the steel sheet into strips before stamping.|沖壓前，我們先把鋼板剪成條狀。|idle;automate
 The [shear] can cut plates up to 6 mm thick.|這台剪床能剪最厚 6 mm 的板子。|feeder;rivet
 The bolt failed because the load tried to [shear] it.|螺栓斷了，因為負載的作用把它剪斷。|idle;automate
 A sharp [shear] blade gives a straight edge.|鋒利的剪床刀片能剪出平直的邊。|feeder;kanban
 The pin is designed to [shear] off if the load is too high.|這根銷的設計是在負載過大時會被剪斷。|idle;automate
 The plate was [sheared] to size and then sent to bending.|板子先剪成所需尺寸，再送去折彎。|idle;automate
+[Shear] stress acts along the surface, not at right angles to it.|剪應力沿著表面作用，不是和表面垂直。|tensile;compressive
+The force tries to slide one layer over the next, so this is [shear], not tension.|這個力想讓一層滑過另一層，所以這是剪切，不是拉伸。|compression;evaporation
+The pin has an area of 20 mm² and a load of 2,000 N across it, so the [shear] stress is 100 MPa.|銷的面積是 20 mm²，橫向負載是 2,000 N，所以剪應力是 100 MPa。|thermal;tensile
 
 @forging|n.|鍛造；鍛件|3|mat
 [Forging] makes the metal stronger than casting does.|鍛造讓金屬比鑄造更強韌。|kaizen;overtime

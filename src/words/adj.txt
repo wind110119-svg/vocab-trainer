@@ -230,13 +230,16 @@ Put the box on a [flat] surface so it does not tip over.|把箱子放在平坦�
 The land here is so [flat] that you can see for miles.|這裡的地勢很平坦，可以看到好幾哩遠。|narrow;deep
 The furniture is shipped in a [flat] box and put together at home.|這家具用扁平的箱子運送，在家自己組裝。|flatness;wet
 
-@solid|adj.|實心的；堅固的；固體的|2
+@solid|adj.|實心的；堅固的；固體的|2|math
 The shaft is [solid], not hollow, so it is quite heavy.|這支軸是實心的，不是中空的，所以相當重。|empty;light
 Water becomes [solid] when the temperature drops below zero.|溫度降到零度以下時，水會變成固體。|hollow;wet
 The house was built on [solid] rock, so the earthquake did not damage it.|房子蓋在堅固的岩盤上，所以地震沒造成損壞。|hollow;loose
 The table is made of [solid] wood, not cheap board.|這張桌子是實木做的，不是便宜的板材。|hollow;wet
 We need [solid] evidence before we blame the supplier.|我們需要確鑿的證據，才能怪罪供應商。|hollow;vague
 Bolt the machine to a [solid] concrete floor to reduce vibration.|把機器鎖在堅固的水泥地上，以減少震動。|unstable;loose
+The three common states of matter are [solid], liquid, and gas.|物質常見的三種狀態是固體、液體和氣體。|hollow;flat
+Ice is the [solid] form of water.|冰是水的固態。|liquid;hollow
+In a [solid] metal, the atoms stay in fixed places and only vibrate.|在固態金屬裡，原子待在固定的位置，只會振動。|liquid;empty
 
 @hollow|adj.|中空的|3|plastic
 The rod is [hollow], so the oil can flow through the middle.|這支桿是中空的，所以油可以從中間流過。|solid;flat
@@ -379,7 +382,7 @@ His instructions were so [precise] that nobody made a mistake.|他的指示非�
 Watchmakers need [precise] hands because the parts are tiny.|鐘錶師傅需要精準的雙手，因為零件非常小。|careless;precisely
 The contract is [precise] about the dates but vague about the price.|合約對日期寫得很明確，對價格卻很含糊。|unclear;precisely
 
-@exact|adj.|確切的；完全一樣的|1
+@exact|adj.|確切的；完全一樣的|1|math
 I don't remember the [exact] date, but it was in early May.|我不記得確切日期，不過是五月初。|exactly;rough
 What is the [exact] size of the hole? "About 10 mm" is not enough.|這個孔的確切尺寸是多少？「大約 10 mm」是不夠的。|rough;average
 The [exact] cause of the fire is still unknown; police are investigating.|火災的確切原因仍不明，警方正在調查。|exactly;average
@@ -388,6 +391,9 @@ Please pay the [exact] amount, because the driver has no change.|請付剛好的
 Two people gave me the [exact] same answer.|有兩個人給了我完全一樣的答案。|similar;exactly
 We need the [exact] model number to find the right spare part.|我們需要確切的型號，才能找到正確的備品。|rough;exactly
 Those were his [exact] words; I wrote them down.|這就是他的原話，我有寫下來。|exactly;rough
+The [exact] value of 1/4 is 0.25.|1/4 的精確值是 0.25。|approximate;average
+You can't write the [exact] value of pi as a short decimal; 3.14 is only close.|圓周率的精確值沒辦法用簡短的小數寫出來，3.14 只是接近。|approximate;positive
+The [exact] answer is 1/3, and 0.33 is only an approximation.|精確的答案是 1/3，0.33 只是近似值。|approximate;negative
 @flexible|adj.|有彈性的；可彎曲的；靈活的|2|plastic,hr,mood
 My working hours are [flexible]; I can start any time between eight and ten.|我的上班時間有彈性，八點到十點之間都可以開始。|rigid;fixed
 Use a [flexible] hose here, because the arm moves up and down.|這裡要用軟管，因為手臂會上下移動。|rigid;solid
@@ -835,13 +841,16 @@ One broken sensor can stop the [entire] production line.|一個壞掉的感測�
 He ate the [entire] pizza by himself, and now his stomach hurts.|他一個人吃掉整個披薩，現在肚子痛。|entirely;all
 She has spent her [entire] career at the same company.|她整個職業生涯都在同一家公司。|entirely;all
 
-@total|adj.|總共的；全部的；完全的|1
+@total|adj.|總共的；全部的；完全的|1|math
 The [total] cost, including tax and shipping, is $1,250.|含稅和運費，總費用是一千兩百五十美元。|partial;net price
 The [total] weight of the machine and its base is 12 tons.|機器加底座的總重量是十二噸。|partial;entirely
 What is the [total] number of parts in this assembly?|這個組件總共有幾個零件？|average;entirely
 The party was a [total] disaster: the food was cold and nobody came.|這場派對是場徹底的災難，菜是冷的，也沒有人來。|partial;entirely
 After the power went out, we sat in [total] darkness.|停電後，我們坐在一片漆黑之中。|average;entirely
 Add the three subtotals to get the [total] price.|把三個小計加起來，就是總價。|partial;entirely
+The three boxes weigh 12, 15, and 23 kg, so the [total] weight is 50 kg.|三個箱子重 12、15、23 公斤，所以總重是 50 公斤。|average;negative
+The three pipes are 2 m, 3 m, and 5 m long, so their [total] length is 10 m.|三根管子長 2、3、5 公尺，所以總長是 10 公尺。|average;minimum
+The [total] distance there and back is 40 km, 20 km each way.|來回總距離是 40 公里，單程 20 公里。|average;initial
 
 @partial|adj.|部分的；不完全的|3
 We received only a [partial] shipment: 60 of the 100 pieces.|我們只收到部分貨品，一百件來了六十件。|complete;total
@@ -851,7 +860,7 @@ The test was a [partial] success; two of the four goals were reached.|這次測�
 A [partial] list of members is below; the full list is on the website.|下面是部分會員名單，完整名單在網站上。|complete;partially
 The roof gives only [partial] shade, so half the tables are in the sun.|屋頂只能遮住一部分陽光，所以有一半的桌子在太陽下。|total;partially
 
-@equal|adj.|相等的；平等的|2|hr
+@equal|adj.|相等的；平等的|2|hr,math
 Cut the bar into four [equal] pieces, each 25 cm long.|把棒材切成四等分，每段 25 公分長。|partial;equally
 Men and women should receive [equal] pay for the same work.|男女同工應該同酬。|equally;partial
 One inch is [equal] to 25.4 millimeters.|一英寸等於 25.4 公釐。|same;equally
@@ -861,6 +870,9 @@ The pressure on both sides must be [equal], or the piston will move.|兩側壓�
 Everyone gets an [equal] chance of promotion, whether they are men or women.|不分男女，每個人都有平等的升遷機會。|unfair;excessive
 The two managers have [equal] power, so neither of them can give the other orders.|兩位經理的權力相等，所以誰也不能命令誰。|private;excessive
 The bonus was split into [equal] parts, and each of the five members got $200.|獎金平均分成幾份，五位成員每人拿到 200 美元。|different;uneven
+If two angles are [equal] and their sum is 90 degrees, each is 45.|如果兩個角相等，而且和是 90 度，每個角就是 45 度。|negative;random
+1/2 and 0.5 are [equal].|1/2 和 0.5 相等。|odd;opposite
+The three sides of the triangle are [equal], so each angle is 60 degrees.|這個三角形的三個邊相等，所以每個角都是 60 度。|parallel;vertical
 
 @basic|adj.|基本的；基礎的|1
 You only need a [basic] knowledge of English for this course; it's for beginners.|這門課只需要基礎英文，是給初學者上的。|advanced;basically
@@ -1068,7 +1080,7 @@ We work from home, with [occasional] visits to the office.|我們在家工作，
 I'm only an [occasional] user of this software, so I forget the commands.|我只是偶爾用這套軟體，所以會忘記指令。|frequent;daily
 Apart from the [occasional] letter at Christmas, we never hear from him.|除了聖誕節偶爾來封信，我們都沒有他的消息。|constant;occasionally
 
-@constant|adj.|不變的；持續不斷的|2
+@constant|adj.|不變的；持續不斷的|2|math
 Keep the temperature [constant] at 25 degrees during the test.|測試期間，溫度要維持在二十五度不變。|variable;constantly
 The [constant] noise from the compressor gives me a headache every day.|空壓機持續不斷的噪音讓我每天頭痛。|occasional;constantly
 The pump keeps a [constant] pressure of 140 bar, even when the load changes.|即使負載改變，泵浦仍維持 140 bar 的固定壓力。|variable;constantly
@@ -1077,6 +1089,9 @@ We are under [constant] pressure to cut costs; it never stops.|我們一直承�
 The car moved at a [constant] speed of 60 km/h for the whole test.|整個測試過程中，車子以時速六十公里等速行駛。|random;constantly
 He has been in [constant] pain since the accident, day and night.|自從意外後，他日日夜夜都在痛。|occasional;constantly
 The value of g is almost [constant] everywhere on Earth: about 9.8.|地球各處的 g 值幾乎固定不變，約為 9.8。|variable;different
+At a [constant] speed in a straight line, the acceleration is zero.|以固定速度直線前進時，加速度是零。|random;negative
+The temperature was [constant], so its line on the graph was flat.|溫度固定不變，所以圖上的線是平的。|random;exponential
+If the mass is [constant], twice the force gives twice the acceleration.|質量不變時，力變兩倍，加速度就變兩倍。|random;infinite
 
 @gradual|adj.|逐漸的；漸進的|3
 The improvement was [gradual]; it took three years to see a real difference.|進步是漸進的，花了三年才看到真正的差別。|sudden;rapid
@@ -1134,13 +1149,16 @@ The [upcoming] version will fix this bug; it comes out in June.|即將推出的�
 Everyone is talking about the [upcoming] election: who will win?|大家都在談論即將到來的選舉，誰會贏？|former;recent
 Because of the [upcoming] holiday, we must ship everything by Thursday.|因為假期將至，我們必須在星期四前全部出貨。|previous;last
 
-@initial|adj.|最初的；初期的|2
+@initial|adj.|最初的；初期的|2|math
 Our [initial] cost was high, but it fell quickly after the first year.|我們的初期成本很高，但第一年過後很快就降下來了。|final;initially
 Our [initial] design had one motor, but the final version has two.|我們最初的設計只有一顆馬達，但最終版有兩顆。|final;initially
 After some [initial] problems, the line has been running well ever since.|剛開始出了些問題之後，產線就一直運轉順利。|initially;upcoming
 My [initial] reaction was "no," but then I changed my mind.|我最初的反應是「不要」，後來又改變了主意。|final;initially
 The [initial] letters of "Bill of Materials" are B, O, and M.|「Bill of Materials」的首字母是 B、O、M。|final;last
 Set the [initial] pressure to 20 bar, and then raise it step by step.|把初始壓力設為 20 bar，然後逐步升高。|final;initially
+The [initial] speed is zero, because the car starts from rest.|初速是零，因為車子是從靜止開始的。|final;average
+The [initial] length was 100 mm, and after the pull it was 102 mm.|最初的長度是 100 mm，拉伸之後是 102 mm。|final;maximum
+With an [initial] height of 20 m, a dropped ball reaches the ground after about 2 seconds.|初始高度 20 公尺時，落下的球大約 2 秒後著地。|final;negative
 
 @final|adj.|最後的；最終的|1
 This is the [final] version of the drawing; there will be no more changes.|這是圖面的最終版，不會再改了。|initial;first
@@ -1644,7 +1662,7 @@ One end of the beam is [fixed], and the other end can move.|樑的一端是固�
 We have no [fixed] plan; we'll decide when we get there.|我們沒有固定的計畫，到了再決定。|broken;frequent
 A [fixed] pump always gives the same flow, unlike a variable one.|定量泵浦的流量永遠相同，和變量泵浦不同。|variable;adjustable
 
-@positive|adj.|正面的；正極的；陽性的|2|med
+@positive|adj.|正面的；正極的；陽性的|2|med,math
 The customer's feedback was [positive]; he loves the new design.|客戶的反饋很正面，他很喜歡新設計。|negative;poor
 Connect the red wire to the [positive] terminal and the black one to the negative.|紅線接正極端子，黑線接負極。|negative;private
 Try to stay [positive]; things will get better soon.|盡量保持正面的心態，事情很快就會好轉。|negative;pessimistic
@@ -1654,8 +1672,11 @@ Any number greater than zero is [positive].|任何大於零的數都是正數。
 Her pregnancy test was [positive], so she and her husband called their parents with the news.|她的驗孕結果是陽性，她和先生馬上打電話跟爸媽分享這個消息。|negative;contagious
 I tested [positive] for the flu, so I canceled my flight.|我的流感檢測呈陽性，所以取消了班機。|negative;immune
 A [positive] result means that the virus is in your body.|陽性結果代表病毒在你體內。|negative;blurry
+Multiply minus 2 by minus 5, and the answer is [positive], 10.|負 2 乘以負 5，答案是正的 10。|negative;random
+A line that goes up from left to right has a [positive] slope.|從左往右上升的直線，斜率是正的。|negative;equal
+The square of any real number except zero is [positive].|除了零以外，任何實數的平方都是正的。|negative;odd
 
-@negative|adj.|負面的；負極的；陰性的|2|med
+@negative|adj.|負面的；負極的；陰性的|2|med,math
 The reviews were [negative]: most people said the app was slow.|評價很負面，大部分人說這個 app 很慢。|positive;excellent
 Minus five is a [negative] number, because it is below zero.|負五是負數，因為它小於零。|positive;partial
 The test was [negative], so he doesn't have the disease.|檢測結果是陰性，所以他沒有得這種病。|positive;fatal
@@ -1665,6 +1686,9 @@ Connect the black cable to the [negative] side of the battery.|把黑色電纜�
 My flu test came back [negative], so it's just a cold.|我的流感檢測結果是陰性，所以只是一般感冒。|positive;contagious
 You can leave the room after two [negative] tests show the virus is gone.|兩次檢測都呈陰性、確認沒有病毒後，你就可以離開房間。|positive;painful
 The result was [negative], which means they found no cancer cells.|結果是陰性，也就是說沒有發現癌細胞。|positive;fatal
+Minus 3 times 4 gives a [negative] number, minus 12.|負 3 乘以 4 會得到負數，負 12。|positive;equal
+A line that goes down from left to right has a [negative] slope.|從左往右下降的直線，斜率是負的。|positive;infinite
+A length can be zero or more, but it can't be [negative].|長度可以是零或更大，但不可能是負的。|positive;finite
 
 @official|adj.|官方的；正式的|2
 The [official] language of Brazil is Portuguese.|巴西的官方語言是葡萄牙語。|private;officially

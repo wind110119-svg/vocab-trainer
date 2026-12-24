@@ -16,7 +16,7 @@ The air leak in the [pneumatic] line makes a hissing sound.|氣壓管路漏氣�
 A [pneumatic] cylinder moves fast, but the air inside it compresses, so it is hard to stop precisely.|氣壓缸動作快，但裡面的空氣會被壓縮，所以很難精準停住。|hydraulic;brittle
 We use [pneumatic] cylinders on the food line because leaking oil could spoil the products.|食品產線我們用氣壓缸，因為漏油可能會污染產品。|hydraulic;viscous
 
-@cylinder|n.|油壓缸；氣缸；缸|1
+@cylinder#1|n.|油壓缸；氣缸；缸|1
 The [cylinder] pushes the mold closed.|油壓缸推動模具合模。|filter;sight glass
 Oil is leaking from the [cylinder] rod.|油從油壓缸的活塞桿漏出來。|hose;reservoir
 We need a [cylinder] with a 100 mm bore.|我們需要缸徑 100 mm 的油壓缸。|gauge;air dryer
@@ -48,21 +48,27 @@ Turn on the [pump] and wait for the pressure to rise.|啟動泵浦，等待壓�
 The motor drives the [pump] at 1,500 rpm.|馬達以 1,500 rpm 驅動泵浦。|reservoir;valve
 Never run the [pump] dry, because the oil also lubricates its moving parts.|絕對不要讓泵浦無油空轉，因為油也負責潤滑裡面的運動零件。|hose;sight glass
 
-@pressure|n.|壓力|1
+@pressure|n.|壓力|1|math
 The system [pressure] is 210 bar.|系統壓力是 210 bar。|viscosity;stroke
 Release the [pressure] before opening the valve.|打開閥之前先釋放壓力。|displacement;stroke
 High [pressure] can make the hose burst.|高壓可能讓軟管爆裂。|leakage;micron
 The [pressure] gauge shows zero.|壓力錶顯示為零。|piston;sludge
 Set the relief valve 10% above the working [pressure].|將釋壓閥設定在比工作壓力高 10%。|stroke;fluid
 If the [pressure] is too low, the clamp cannot hold the workpiece.|如果壓力太低，夾具就夾不住工件。|leakage;contamination
+Force divided by area gives the [pressure].|力除以面積就是壓力。|volume;energy
+A force of 1,000 N on 10 cm² gives a [pressure] of 10 bar.|1,000 N 的力作用在 10 平方公分上，壓力是 10 bar。|torque;density
+In a closed tank, the [pressure] of a gas rises when you heat it.|在密閉的桶子裡，氣體加熱後壓力會上升。|mass;weight
 
-@flow rate|n.|流量|1
+@flow rate|n.|流量|1|math
 The pump has a [flow rate] of 40 liters per minute.|這台泵浦的流量是每分鐘 40 公升。|pressure;viscosity
 A higher [flow rate] makes the cylinder move faster.|流量越大，油壓缸動作越快。|viscosity;leakage
 We reduced the [flow rate] to slow down the press.|我們降低流量來讓壓床變慢。|stroke;contamination
 Measure the [flow rate] in L/min.|用 L/min 量測流量。|pressure;stroke
 A dirty filter reduces the [flow rate].|髒的濾網會降低流量。|bore;viscosity
 The cylinder needs a [flow rate] of 60 L/min to reach that speed.|油壓缸需要每分鐘 60 公升的流量才能達到那個速度。|back pressure;bore
+The [flow rate] equals the speed times the pipe's cross-sectional area.|流量等於流速乘以管子的截面積。|specific heat;boiling point
+A 60-liter tank fills in 2 minutes, so the [flow rate] is 30 L/min.|60 公升的桶子 2 分鐘裝滿，所以流量是每分鐘 30 公升。|specific gravity;pressure drop
+If the [flow rate] stays the same, a narrower pipe means a higher speed.|流量不變時，管子越細，流速就越快。|melting point;surface tension
 
 @seal#1|n./v.|油封；密封|1
 Replace the [seal] if you see oil leaking.|如果看到漏油，就更換油封。|silencer;gauge
@@ -221,7 +227,7 @@ Check the oil level [gauge] on the tank.|檢查油箱上的油位計。|port;pis
 This [gauge] is not accurate; please calibrate it.|這個錶不準，請校正。|hose;fluid
 The [gauge] still shows 50 bar, so there is pressure left in the line.|錶上仍顯示 50 bar，表示管路裡還有壓力。|reservoir;breather
 
-@viscosity|n.|黏度|3|chem,plastic
+@viscosity|n.|黏度|3|chem,plastic,math
 Oil [viscosity] decreases when the temperature rises.|溫度上升時油的黏度會下降。|contamination;leakage
 We use ISO VG 46, a medium-[viscosity] oil.|我們用 ISO VG 46，一種中黏度的油。|leakage;stroke
 Oil with high [viscosity] is too thick in winter.|高黏度的油在冬天太稠。|contamination;pressure
@@ -231,6 +237,9 @@ In cold weather, use oil with a lower [viscosity] so that the pump can start eas
 Hot plastic has a lower [viscosity], so it fills thin walls more easily.|高溫塑膠的黏度較低，所以比較容易充填薄壁。|filtration;clearance
 The melt is as thick as honey because its [viscosity] is high.|熔膠像蜂蜜一樣濃稠，因為它的黏度高。|velocity;thrust
 Faster injection lowers the [viscosity] of the melt, so it flows more like water.|射出越快，熔膠黏度越低，流動起來就越像水。|filtration;stroke
+Honey has a much higher [viscosity] than water, so it flows slowly.|蜂蜜的黏度比水高很多，所以流得很慢。|speed;temperature
+The steel ball sinks slowly in the oil because of the oil's high [viscosity].|鋼球在油裡沉得很慢，因為油的黏度很高。|temperature;speed
+The higher the [viscosity], the lower the Reynolds number.|黏度越高，雷諾數就越低。|velocity;diameter
 
 @contamination|n.|污染（油品）|3|chem,semi,auto
 Most hydraulic failures are caused by oil [contamination].|大多數液壓故障是油污染造成的。|viscosity;filtration
@@ -408,7 +417,7 @@ One worn piston made the [piston pump] shake and lose flow.|一支磨損的柱�
 We use a variable [piston pump], which sends less oil when the machine is waiting.|我們使用可變排量的柱塞泵，機器待機時送出的油會比較少。|reservoir;check valve
 The [piston pump] costs three times as much because each piston must be ground precisely.|柱塞泵貴三倍，因為每支柱塞都要精密研磨。|vane pump;breather
 
-@displacement|n.|排量|3
+@displacement#1|n.|排量|3
 The pump has a [displacement] of 28 cc per revolution.|這台泵浦的排量是每轉 28 cc。|pressure;viscosity
 The flow of a pump equals its [displacement] multiplied by its speed.|泵浦的流量等於排量乘以轉速。|contamination;pressure
 A motor with a larger [displacement] turns more slowly but gives more torque.|排量較大的馬達轉得較慢，但扭力較大。|leak;contamination
@@ -836,21 +845,27 @@ If you raise the [working pressure] from 100 to 200 bar, the force doubles.|如�
 The maximum [working pressure], 250 bar, is printed on the hose.|最高使用壓力 250 bar 印在軟管上。|leakage;displacement
 The cylinder was damaged because the [working pressure] was 80 bar over the limit.|因為工作壓力超過上限 80 bar，油壓缸損壞了。|flow rate;dew point
 
-@thrust|n.|推力|3
+@thrust|n.|推力|3|math
 The cylinder produces a [thrust] of 50 kN when it pushes.|油壓缸推出時產生 50 kN 的推力。|stroke;flow rate
 To calculate the [thrust], multiply the pressure by the piston area.|把壓力乘以活塞面積，就能算出推力。|stroke;viscosity
 The pushing [thrust] is larger than the pulling force because of the rod.|因為有活塞桿，推力比拉力大。|clearance;leakage
 We need more [thrust] to push the heavy block up the slope.|我們需要更大的推力，才能把沉重的物塊推上斜坡。|leakage;viscosity
 At only 5 bar, the air cylinder does not have enough [thrust] to press the pin in.|只有 5 bar 時，氣缸的推力不夠把銷子壓進去。|stroke;exhaust
 A bigger bore increases the [thrust] at the same pressure.|缸徑越大，同樣壓力下的推力就越大。|viscosity;velocity
+The [thrust] of the rocket must be greater than its weight, or it cannot lift off.|火箭的推力必須大於重量，不然無法升空。|drag;density
+The propeller pushes water back, and the [thrust] moves the boat forward.|螺旋槳把水往後推，推力就讓船前進。|gravity;friction
+In level flight, the plane speeds up when the [thrust] is greater than the drag.|平飛時，推力大於阻力，飛機就會加速。|mass;density
 
-@velocity|n.|速度；流速|3
+@velocity|n.|速度；流速|3|math
 The oil [velocity] in the suction pipe should be below 1 meter per second.|吸油管內的油流速應該低於每秒 1 公尺。|viscosity;pressure
 A narrow pipe increases the [velocity] of the oil and makes more noise.|管子越細，油的流速越快，噪音也越大。|viscosity;filtration
 The [velocity] of the piston depends on the flow and the piston area.|活塞的速度取決於流量和活塞面積。|viscosity;contamination
 The sensor shows a [velocity] of 0.3 m/s as the cylinder moves out.|油壓缸伸出時，感測器顯示速度是 0.3 m/s。|displacement;pressure
 Reduce the [velocity] near the end so the load does not hit the stop.|在接近終點時降低速度，負載才不會撞上止擋。|clearance;contamination
 We doubled the flow, and the rod's [velocity] also doubled.|我們把流量加倍，活塞桿的速度也跟著加倍。|stroke;viscosity
+[Velocity] has a direction, but speed does not.|速度有方向，但速率沒有。|mass;temperature
+The car's [velocity] changed from 10 to 20 m/s in 5 seconds, so its acceleration was 2 m/s².|車子的速度在 5 秒內從 10 變成 20 m/s，所以加速度是 2 m/s²。|weight;density
+A ball thrown straight up has zero [velocity] at its highest point.|垂直往上丟的球，在最高點的速度是零。|weight;mass
 
 @pulsation|n.|脈動|3
 Every piston in the pump causes a small pressure [pulsation].|泵浦裡的每支柱塞都會造成微小的壓力脈動。|consumption;setting
@@ -961,7 +976,7 @@ UV light [degrades] the epoxy matrix, so paint the composite for outdoor use.|�
 The magnet [degrades] if it stays above 150°C for a long time.|磁鐵如果長時間超過 150°C，性能就會劣化。|solidify;improve
 Moisture slowly [degrades] the bond between the glass fiber and the resin.|濕氣會慢慢使玻璃纖維和樹脂之間的結合劣化。|reinforce;measure
 
-@micron|n.|微米|2|pack
+@micron|n.|微米|2|pack,math
 This filter stops particles larger than 10 [microns].|這個濾網能攔住大於 10 微米的顆粒。|liter;volt
 One [micron] is one thousandth of a millimeter.|一微米是千分之一公釐。|liter;bubble
 The gap between the spool and the body is only 5 [microns] wide.|閥芯和閥體之間的間隙只有 5 微米寬。|liter;horsepower
@@ -971,6 +986,9 @@ The chrome layer on the rod is 25 [microns] thick.|活塞桿上的鍍鉻層厚 2
 The gold wire is 20 [microns] thick, so you can hardly see it.|金線粗 20 微米，所以你幾乎看不到它。|bore;viscosity
 After grinding, the wafer is only 50 [microns] thick, thinner than paper.|研磨後，晶圓只有 50 微米厚，比紙還薄。|stroke;valve
 The bonder places each wire within one or two [microns] of its target.|打線機打每條線的位置，和目標相差在一兩微米以內。|pump;hose
+A [micron] is a millionth of a meter.|一微米是百萬分之一公尺。|millimeter;centimeter
+0.005 mm is the same as 5 [microns].|0.005 mm 就是 5 微米。|centimeter;inch
+A 1 m steel bar grows by about 12 [microns] when it becomes one degree warmer.|1 公尺的鋼棒升高一度，大約會伸長 12 微米。|meter;inch
 
 @filtration|n.|過濾|3
 Better [filtration] keeps the oil clean and doubles the life of the pump.|更好的過濾能保持油的清潔，讓泵浦壽命加倍。|cavitation;leakage
