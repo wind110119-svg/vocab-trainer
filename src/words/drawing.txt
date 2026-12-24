@@ -58,13 +58,16 @@ Hidden lines are not needed because the [section view] shows the internal holes.
 A half [section view] shows the inside and the outside at the same time.|半剖視圖可以同時呈現內部和外部。|centerline;undercut
 Without a [section view], the depth of the groove is hard to read.|沒有剖視圖的話，溝槽深度很難看懂。|title block;leader line
 
-@cross section|n.|截面；斷面|2
+@cross section|n.|截面；斷面|2|semi
 The beam has a rectangular [cross section] of 100 × 50 mm.|這根樑的截面是 100 × 50 mm 的矩形。|centerline;title block
 A larger [cross section] makes the bracket stiffer.|截面越大，支架就越硬。|centerline;arrow
 The [cross section] of the O-ring groove must match the seal size.|O 型環溝槽的截面必須配合油封尺寸。|arrow;drafter
 We cut the casting in half to check its [cross section] for porosity.|我們把鑄件切成兩半，檢查斷面有沒有氣孔。|title block;leader line
 The hose has a circular [cross section], so it bends easily in any direction.|這條軟管的截面是圓形，所以往哪個方向都容易彎。|leader line;fillet
 Reducing the [cross section] at the notch increases the stress there.|缺口處截面變小，那裡的應力就會增加。|title block;arrow
+The [cross section] of the wafer shows all the layers, like a slice of cake.|晶圓的截面顯示出所有的層，就像一片切開的蛋糕。|queue time;light source
+We broke the wafer to look at the [cross section] of the trench.|我們把晶圓折斷，觀察溝槽的截面。|cycle time;yellow light
+A [cross section] under the electron microscope showed that the via was not full.|在電子顯微鏡下，截面顯示導通孔沒有填滿。|work order;carrier gas
 
 @front view|n.|前視圖；正視圖|1
 The [front view] should show the most important shape of the part.|前視圖應該呈現零件最主要的形狀。|hidden line;quantity
@@ -723,7 +726,7 @@ A straight [knurl] can also be used to make a press fit tighter.|直紋滾花也
 The operator's gloves slip because the [knurl] is too fine.|滾花太細，操作員戴手套會滑。|taper;rib
 We [knurled] the end of the pin before pressing it into the plastic part.|我們先在銷的末端滾花，再把它壓進塑膠件。|mirror;zoom
 
-@undercut|n.|退刀槽；倒勾（成型）|3|plastic
+@undercut#1|n.|退刀槽；倒勾（成型）|3|plastic
 Add an [undercut] at the end of the thread so the nut can screw all the way.|在螺紋末端加退刀槽，讓螺帽可以鎖到底。|offset;outline
 The grinding wheel needs an [undercut] at the shoulder.|研磨砂輪在軸肩處需要退刀槽。|offset;outline
 The [undercut] at the shoulder lets the bearing sit flat against it.|軸肩的退刀槽讓軸承可以平貼上去。|offset;outline
@@ -982,13 +985,16 @@ I [zoomed] in on the PDF to read the tolerance.|我把 PDF 放大來看公差。
 The camera can [zoom] in on the part during the video call.|視訊會議時，鏡頭可以拉近拍零件。|mirror;extrude
 [Zoom] to fit the screen first, then rotate the view.|先縮放到符合螢幕，再旋轉視角。|mirror;revolve
 
-@layer|n.|圖層；層|2
+@layer|n.|圖層；層|2|semi
 Put all centerlines on a separate [layer] so you can hide them.|所有中心線都放在單獨的圖層，才能把它們隱藏起來。|grid;origin
 Turn off the dimension [layer] before printing the layout.|列印配置圖前，先關掉尺寸圖層。|grid;origin
 Each [layer] has its own color and line type.|每個圖層都有自己的顏色和線型。|grid;origin
 The anti-rust coating is applied in three thin [layers].|防鏽塗層分三道薄層施作。|grid;origin
 The imported DXF file has too many [layers].|匯入的 DXF 檔圖層太多了。|origin;parameter
 A thin [layer] of oil protects the surface from rust.|一層薄油保護表面不生鏽。|grid;origin
+Each [layer] of the chip must line up with the one below it.|晶片的每一層都必須和下面那一層對準。|dose;wavelength
+We deposit a [layer] of oxide, print the pattern, and then etch it.|我們沉積一層氧化物，印上圖形，然後蝕刻。|drop;notch
+This chip has twelve metal [layers] above the transistors.|這顆晶片在電晶體上方有十二層金屬。|recipe;cassette
 
 @interference#1|n.|干涉|2
 Run an [interference] check before releasing the assembly.|發行組立圖前，先做干涉檢查。|legend;attribute

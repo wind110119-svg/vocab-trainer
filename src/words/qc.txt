@@ -13,7 +13,7 @@ The jacket is cheap, but the [quality] is bad, and two buttons have already fall
 I'd rather own one coat of good [quality] than five that fall apart.|我寧願有一件品質好的大衣，也不要五件會解體的。|deviation;rework
 You can feel the [quality] of the leather when you touch the bag.|摸一下包包，就能感覺到皮革的品質。|quantity;audit
 
-@inspection|n.|檢驗；檢查|1
+@inspection|n.|檢驗；檢查|1|semi
 All parts must pass [inspection] before they go to assembly.|所有零件都必須通過檢驗，才能送去組裝。|inspect;inspector
 The [inspection] found three parts with deep scratches.|檢驗發現有三個零件刮傷很深。|inspect;calibrate
 We do a quick visual [inspection] of the welds every morning.|我們每天早上都會快速目視檢查焊道。|inspect;inspector
@@ -22,6 +22,9 @@ The machine is down for its yearly safety [inspection].|機器停機做年度安
 [Inspection] alone cannot make a bad process produce good parts.|光靠檢驗，沒辦法讓不好的製程做出好零件。|inspect;caliper
 The parts are waiting for [inspection] in the incoming area.|零件正在進料區等待檢驗。|inspect;inspector
 Our [inspection] records are kept for ten years.|我們的檢驗紀錄保存十年。|inspect;calibrate
+Wafer [inspection] after lithography finds problems while they can still be reworked.|微影後的晶圓檢查，能在還可以重工時發現問題。|deposition;doping
+The optical [inspection] tool found 30 new particles on the wafer.|光學檢測機台在晶圓上發現 30 顆新的微粒。|oxidation;outsourcing
+We cannot send every wafer to [inspection], so we choose two from each lot.|我們無法每片晶圓都送檢，所以每批選兩片。|insurance;epitaxy
 
 @inspect|v.|檢驗；檢查|1
 Please [inspect] the parts as soon as they arrive.|零件一到，請馬上檢驗。|inspection;inspector
@@ -157,13 +160,16 @@ A [repeatability] study is needed before we use the new gauge.|新量具使用�
 The [repeatability] of this sensor is ±0.002 mm.|這顆感測器的重複精度是 ±0.002 mm。|traceability;inspection
 Clamping the part the same way every time improves [repeatability].|每次都用同樣的方式夾持零件，可以提高重複性。|inspector;severity
 
-@resolution#2|n.|解析度；最小刻度|3
+@resolution#2|n.|解析度；最小刻度|3|semi
 This caliper has a [resolution] of 0.01 mm.|這把卡尺的解析度是 0.01 mm。|inspector;waiver
 A gauge with a [resolution] of 0.01 mm cannot check a tolerance of ±0.005 mm.|解析度 0.01 mm 的量具，沒辦法檢驗 ±0.005 mm 的公差。|traceability;inspector
 The digital indicator has a higher [resolution] than the old dial type.|數位量錶的解析度比舊的指針式高。|traceability;inspector
 The display [resolution] is 0.001 mm, but the accuracy is only 0.005 mm.|顯示解析度是 0.001 mm，但準確度只有 0.005 mm。|repeatability;lot number
 Choose a gauge whose [resolution] is about one tenth of the tolerance.|選用解析度大約是公差十分之一的量具。|traceability;inspector
 The camera's [resolution] is too low to see such small scratches.|相機的解析度太低，看不到這麼小的刮痕。|inspector;severity
+The [resolution] of the scanner decides the smallest line that it can print.|掃描機的解析度決定它能印出的最細線條。|backside;chamber
+A shorter wavelength of light gives better [resolution] in lithography.|在微影中，光的波長越短，解析度就越好。|adhesion;slurry
+An electron microscope has a much higher [resolution] than an optical one.|電子顯微鏡的解析度比光學顯微鏡高得多。|purity;warranty
 
 @calibration|n.|校正|2
 The [calibration] of this gauge expired last month.|這個量具的校正上個月就到期了。|calibrate;inspector
@@ -292,7 +298,7 @@ Find the [AQL] in the sampling table to get the accept number.|在抽樣表裡�
 With an [AQL] of 2.5, we can accept up to three defects in this lot.|AQL 是 2.5 時，這批最多可以接受三件不良。|CMM;lot number
 Cosmetic defects usually have a higher [AQL] than safety defects.|外觀缺點的 AQL 通常比安全缺點高。|CMM;lot number
 
-@lot|n.|批；批次|2|mfg
+@lot|n.|批；批次|2|mfg,semi
 This [lot] contains 500 pieces, so we will check 50 samples.|這批有 500 件，所以我們會抽 50 件。|CMM;auditor
 The whole [lot] was rejected because of rust.|整批因為生鏽被判退。|AQL;CMM
 Do not mix parts from different [lots] in the same box.|不同批的零件不要混在同一箱。|CMM;waiver
@@ -301,6 +307,9 @@ Each [lot] must come with its own material certificate.|每一批都必須附上
 Only one [lot] was affected by the wrong heat treatment.|只有一批受到熱處理錯誤的影響。|AQL;checklist
 Please write the [lot] number on the inspection report.|請在檢驗報告上寫上批號。|hinge;flange
 We can trace every part back to its material [lot].|我們可以把每個零件追溯到它的材料批號。|hinge;flywheel
+A [lot] usually has 25 wafers that travel through the fab together.|一批通常有 25 片晶圓，一起在晶圓廠裡流動。|reticle;scrubber
+Hold this [lot], because the film is too thick on three wafers.|把這批扣住，因為有三片晶圓的膜太厚。|wavelength;notch
+We split the [lot] and ran half of it with the new recipe.|我們把這一批分開，一半用新配方跑。|chamber;stepper
 
 @lot number|n.|批號|2
 Write the [lot number] on every box before it goes to the warehouse.|每一箱入庫前都要寫上批號。|CMM;burr
@@ -386,7 +395,7 @@ The [nonconforming] parts were scrapped because they could not be reworked.|這�
 Our procedure explains how to control [nonconforming] products.|我們的程序說明了如何管制不合格品。|acceptable;traceable
 The lot was [nonconforming] because the hardness was too low.|這批因為硬度太低，判定為不合格。|acceptable;traceable
 
-@defect|n.|缺陷；不良|1|mat
+@defect|n.|缺陷；不良|1|mat,semi
 We found a [defect] in the weld during the X-ray test.|X 光檢測時，我們在焊道上發現一個缺陷。|defective;inspect
 The most common [defect] on this part is a burr on the edge.|這個零件最常見的不良，是邊緣有毛邊。|defective;quality
 Please send photos of the [defects] to the supplier.|請把不良的照片寄給供應商。|defective;inspect
@@ -398,6 +407,9 @@ Every [defect] found at final inspection is recorded.|最終檢驗發現的每�
 An empty place in the crystal lattice is a [defect] called a vacancy.|晶格中空著的位置是一種稱為空位的缺陷。|specimen;alloy
 A single [defect] in the ceramic can start a crack under load.|陶瓷中的一個缺陷，在負荷下就可能引發裂縫。|certificate;coating
 Ultrasonic waves bounce back from a [defect] inside the forging.|超音波遇到鍛件內部的缺陷會反射回來。|solvent;specification
+A particle under the film causes a [defect] that covers several lines.|薄膜底下的微粒造成一個跨越好幾條線的缺陷。|wavelength;dopant
+The inspection tool compares neighboring chips to find each [defect].|檢測機台比對相鄰的晶片，找出每個缺陷。|foundry;recipe
+Not every [defect] kills a chip, because some of them land on empty areas.|不是每個缺陷都會毀掉晶片，因為有些落在空白區域。|uptime;solvent
 
 @defective|adj.|有缺陷的；不良的|2|adj,service,shop
 Please return the [defective] parts and we will replace them.|請把不良品退回，我們會換新的給你們。|defect;inspect
@@ -423,7 +435,7 @@ Please report the weekly [defect rate] at Monday's meeting.|請在週一的會�
 A high [defect rate] usually means the process is not under control.|不良率高，通常表示製程沒有受控。|lot number;checklist
 We calculate the [defect rate] by dividing the number of bad parts by the total.|不良率是用不良數除以總數算出來的。|lot number;checklist
 
-@yield#2|n.|良率|2|mfg
+@yield#2|n.|良率|2|mfg,semi
 The [yield] of this process is only 85%.|這個製程的良率只有 85%。|lot number;checklist
 Better fixtures raised the [yield] from 90% to 98%.|更好的治具把良率從 90% 提高到 98%。|lot number;defect rate
 Low [yield] means we waste material and time.|良率低代表浪費材料和時間。|defect rate;lot number
@@ -432,8 +444,11 @@ We must improve the [yield] before we can lower the price.|我們必須先提升
 The [yield] dropped sharply when the humidity was high.|濕度高的時候，良率大幅下降。|lot number;checklist
 We improved the [yield] by adjusting the welding parameters.|我們調整焊接參數，提高了良率。|torque;backlash
 Our target is a [yield] of 98% on the new line.|新產線的目標良率是 98%。|backlash;torque
+The [yield] of this wafer is 90 percent, so 540 of the 600 chips work.|這片晶圓的良率是 90%，所以 600 顆晶片中有 540 顆正常。|wavelength;dose
+Fewer particles in the chamber mean a higher [yield].|腔體裡的微粒越少，良率就越高。|humidity;bandgap
+The [yield] of the new node was only 50 percent at first.|新製程節點的良率一開始只有 50%。|line width;melting point
 
-@scrap|v./n.|報廢；廢料|2|mfg,plastic,mat
+@scrap|v./n.|報廢；廢料|2|mfg,plastic,mat,semi
 These parts cannot be repaired, so we have to [scrap] them.|這些零件沒辦法修，只能報廢。|rework;inspect
 We put the [scrap] in the metal bin behind the factory.|我們把廢料放到工廠後面的金屬回收桶。|rework;sampling
 The whole lot was [scrapped] because of the wrong material.|整批因為用錯材料而報廢。|inspect;calibrate
@@ -448,8 +463,9 @@ Thermoset [scrap] cannot be melted again, so we pay someone to take it away.|熱
 The electric furnace melts steel [scrap] instead of iron ore.|電爐熔煉的是廢鋼，而不是鐵礦石。|slag;cement
 Keep the stainless [scrap] apart from the carbon steel, because it sells for more.|不鏽鋼廢料要和碳鋼分開放，因為它的賣價較高。|vapor;coolant
 Copper in the [scrap] cannot be removed and makes the new steel crack.|廢鋼裡的銅無法去除，會使新鋼材開裂。|solder;nitrogen
+We had to [scrap] ten wafers, because they were etched with the wrong recipe.|我們不得不報廢十片晶圓，因為它們用錯配方蝕刻了。|align;celebrate
 
-@rework|v./n.|重工；返工|2|mfg
+@rework|v./n.|重工；返工|2|mfg,semi
 The holes are too small, so we will [rework] them with a reamer.|孔太小，所以我們會用鉸刀重工。|scrap;inspect
 [Rework] takes time and must be checked again by QC.|重工很花時間，而且必須再由品管檢查一次。|scrap;sampling
 All [reworked] parts must be inspected again before they are used.|所有重工過的零件，使用前都必須重新檢驗。|scrap;calibrate
@@ -458,6 +474,9 @@ We spent three days on [rework] because of a drawing error.|因為圖面錯誤�
 Can these parts be [reworked], or must they be scrapped?|這些零件可以重工嗎？還是一定要報廢？|calibrate;inspect
 Record every [rework] job so we can find the root cause.|每一筆重工都要記錄，才能找出根本原因。|backlash;inertia
 The welds were [reworked] after the customer found cracks.|客戶發現裂痕之後，焊道都重工過了。|lubricate;align
+If the overlay is bad, we can strip the resist and [rework] the wafer.|如果疊對不好，我們可以去除光阻，把晶圓重工。|ship;forget
+Lithography can be [reworked], but a wafer that has been etched cannot.|微影可以重工，但蝕刻過的晶圓就不行了。|inhale;eat
+The [rework] rate rose to 5 percent, because the scanner was out of focus.|重工率上升到 5%，因為掃描機失焦了。|exchange;birth
 
 @quarantine|v./n.|隔離（待判定）|3
 [Quarantine] all parts from this lot until we know the cause.|在查出原因之前，這批的零件全部隔離。|rework;scrap
@@ -517,7 +536,7 @@ The new cutting tool leaves fewer [burrs] on the edges.|新刀具在邊緣留下
 Drilling always leaves a [burr] on the exit side of the hole.|鑽孔一定會在孔的出口側留下毛邊。|kanban;feeder
 [Burrs] on the threads can make the nut hard to turn.|螺紋上的毛邊會讓螺帽很難轉動。|kanban;feeder
 
-@scratch|n./v.|刮痕；刮傷|1|ship,hyd,plastic
+@scratch|n./v.|刮痕；刮傷|1|ship,hyd,plastic,semi
 There is a deep [scratch] on the sealing surface.|密封面上有一道很深的刮痕。|burr;porosity
 Be careful not to [scratch] the chrome rod.|小心不要刮傷鍍鉻活塞桿。|rust;sort
 Light [scratches] on the cover are a cosmetic defect.|蓋板上的輕微刮痕屬於外觀缺陷。|porosity;rework
@@ -530,6 +549,9 @@ Protect the rod with a cover so that metal chips do not [scratch] it.|用護套�
 The parts [scratch] each other when they fall into the box, so use a soft conveyor.|零件掉進箱子時會互相刮傷，所以要用軟質輸送帶。|inspect;certify
 Vertical [scratches] on the wall show that the draft angle is too small.|壁面的垂直刮痕表示拔模角太小。|audit;sample
 Never clean the mold with a steel tool, because it will [scratch] the polished cavity.|絕對不要用鋼製工具清潔模具，因為會刮傷拋光的模穴。|calibrate;approve
+A long curved [scratch] on the wafer usually comes from the polishing pad.|晶圓上又長又彎的刮痕，通常來自研磨墊。|photon;recipe
+The robot hand was bent and left a [scratch] on the back of every wafer.|機械手彎掉了，在每片晶圓的背面都留下刮痕。|dopant;wavelength
+Do not slide the wafer on the table, or you will [scratch] its surface.|不要讓晶圓在桌上滑動，否則會刮傷表面。|deposit;purify
 
 @dent|n./v.|凹痕；壓傷|2|ship
 The box was dropped, and now the cover has a [dent].|箱子摔過，現在蓋板上有一個凹痕。|burr;porosity
@@ -818,13 +840,16 @@ Some [variation] is normal in every process, even a good one.|每個製程都有
 The new fixture reduced the [variation] in flatness.|新治具減少了平面度的變異。|accuracy;inspector
 Different material lots can cause [variation] in hardness.|不同的材料批次可能造成硬度上的差異。|accuracy;sampling
 
-@SPC|n.|統計製程管制|3
+@SPC|n.|統計製程管制|3|semi
 We use [SPC] to monitor the critical dimensions in real time.|我們用 SPC 即時監控關鍵尺寸。|AQL;FMEA
 [SPC] tells us when a process starts to drift, before parts go out of tolerance.|SPC 能在零件超出公差之前，就告訴我們製程開始偏移了。|FMEA;8D report
 The customer requires [SPC] data for the bore diameter.|客戶要求提供內孔直徑的 SPC 數據。|FMEA;burr
 The operators were trained to read [SPC] charts.|操作員都受過看懂 SPC 圖表的訓練。|AQL;dent
 The [SPC] software collects the data directly from the gauges.|SPC 軟體直接從量具收集數據。|FMEA;lot
 With [SPC] in place, we can reduce final inspection.|導入 SPC 之後，我們就可以減少最終檢驗。|AQL;FMEA
+The [SPC] chart shows seven points in a row above the average, so check the tool.|SPC 管制圖顯示連續七點高於平均值，所以要檢查機台。|EUV;ERP
+[SPC] stopped the tool because the film thickness was outside the control limits.|因為膜厚超出管制界限，SPC 把機台停了下來。|DRAM;FOB
+We put the daily etch rate into the [SPC] system to watch for drift.|我們把每天的蝕刻速率輸入 SPC 系統，監看是否有漂移。|FOUP;CIF
 
 @control chart|n.|管制圖|3
 A point outside the limits on the [control chart] means something has changed.|管制圖上有點超出管制界限，表示有什麼地方變了。|Pareto chart;fishbone diagram

@@ -69,7 +69,7 @@ The safety officer reviews each [risk assessment] once a year.|安全人員每�
 According to the [risk assessment], operators must wear face shields here.|根據風險評估，作業員在這裡必須戴面罩。|pinch point;moving parts
 We used a simple table for the [risk assessment]: likelihood times severity.|我們用一張簡單的表做風險評估：可能性乘以嚴重度。|pinch point;moving parts
 
-@exposure|n.|暴露；接觸|2|chem
+@exposure#1|n.|暴露；接觸|2|chem
 [Exposure] to welding fumes should be kept as low as possible.|接觸焊接煙霧的程度應盡量降低。|precaution;hazard
 Limit your [exposure] to noise by wearing earplugs.|戴耳塞來減少噪音的暴露。|precaution;hygiene
 Long-term [exposure] to dust can damage the lungs.|長期接觸粉塵可能傷肺。|precaution;ventilation
@@ -77,7 +77,7 @@ The workers' [exposure] to the solvent was measured during the shift.|在班內�
 Short [exposure] to the sun is fine, but bring water on hot days.|短時間曬太陽沒關係，但熱天要帶水。|precaution;posture
 Skin [exposure] to this liquid can cause a burn.|皮膚接觸這種液體可能造成灼傷。|precaution;ladder
 
-@expose|v.|使暴露；使接觸|2
+@expose#1|v.|使暴露；使接觸|2
 Do not [expose] the batteries to high temperatures.|不要讓電池暴露在高溫下。|protect;inhale
 Workers in the paint room are [exposed] to strong fumes.|噴漆房的作業員暴露在濃烈的煙霧中。|protect;inhale
 If the cover is removed, live parts are [exposed].|如果拿掉蓋子，帶電部分就會露出來。|inhale;crush
@@ -385,13 +385,16 @@ Even a small burn from chemicals may need [medical attention].|即使是小小�
 He refused [medical attention] and said he was fine.|他拒絕就醫，說自己沒事。|fire drill;ventilation
 The SDS tells you when to get [medical attention] after exposure.|安全資料表會告訴你接觸後什麼情況要就醫。|fire drill;ventilation
 
-@rinse|v.|沖洗；清洗|2|chem
+@rinse|v.|沖洗；清洗|2|chem,semi
 [Rinse] your eyes with clean water for 15 minutes.|用清水沖洗眼睛 15 分鐘。|inhale;ignite
 If the chemical touches your skin, [rinse] it off at once.|化學品碰到皮膚，要馬上沖掉。|inhale;ignite
 [Rinse] the parts with water after cleaning them in acid.|零件用酸洗過後要用水沖洗。|inhale;ignite
 He [rinsed] the cut under the tap before putting on a bandage.|他先在水龍頭下沖洗傷口，再貼上 OK 繃。|inhale;ignite
 Do not [rinse] the solvent down the drain.|不要把溶劑沖進排水孔。|inhale;ignite
 [Rinse] your gloves before you take them off.|脫手套前先把手套沖洗乾淨。|inhale;ignite
+[Rinse] the wafer in pure water right after the acid bath.|酸洗之後，馬上用純水沖洗晶圓。|expose;bake
+We [rinse] the developer off the wafer to stop the reaction.|我們把晶圓上的顯影液沖掉，讓反應停止。|dope;align
+The wafers are [rinsed] for five minutes and then spun dry.|晶圓沖洗五分鐘，然後旋轉甩乾。|dope;align
 
 @eyewash station|n.|洗眼器|3
 The [eyewash station] must be within ten seconds' walk of the acid tank.|洗眼器必須設在離酸槽步行十秒內的地方。|assembly point;smoke detector
@@ -539,7 +542,7 @@ A [face shield] should be worn over safety glasses, not instead of them.|防護�
 The plastic [face shield] is scratched and hard to see through.|那個塑膠防護面罩刮花了，很難看清楚。|earplugs;apron
 When pouring hot oil, use a [face shield] and long gloves.|倒熱油時要使用防護面罩和長手套。|padlock;earplugs
 
-@mask|n.|口罩；面罩|1
+@mask#1|n.|口罩；面罩|1
 Wear a dust [mask] when you sweep the grinding area.|清掃研磨區時要戴防塵口罩。|padlock;guardrail
 The welding [mask] darkens automatically when the arc starts.|電弧一產生，焊接面罩就會自動變暗。|padlock;guardrail
 Many workers wear a [mask] in the paint room.|很多作業員在噴漆房裡戴口罩。|padlock;bandage

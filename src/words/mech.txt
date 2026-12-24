@@ -619,13 +619,16 @@ Put a new [gasket] under the tank cover so that oil does not leak out.|油箱蓋
 The [gasket] between the valve and the manifold was torn, and oil ran down the side.|閥和油路板之間的墊片破了，油沿著側面流下來。|viscosity;knob
 Scrape off the old paper [gasket] before you close the pump housing.|裝回泵浦外殼之前，先把舊的紙墊片刮乾淨。|coil;lever
 
-@pitch#1|n.|螺距；節距；間距|3|drawing
+@pitch#1|n.|螺距；節距；間距|3|drawing,semi
 An M10 coarse thread has a [pitch] of 1.5 mm.|M10 粗牙的螺距是 1.5 mm。|diameter;thickness
 The [pitch] of this roller chain is 12.7 mm.|這條滾子鏈的節距是 12.7 mm。|torque;friction
 The holes are drilled at a [pitch] of 50 mm along the plate.|孔沿著板子以 50 mm 的間距鑽出。|torque;friction
 A finer [pitch] gives better adjustment but less strength.|螺距越細，調整越精細，但強度越低。|torque;friction
 Two gears with different [pitches] cannot mesh with each other.|節距不同的兩個齒輪無法互相嚙合。|friction;torque
 Measure the [pitch] by counting the threads in 10 mm.|數 10 mm 內有幾牙，就能算出螺距。|torque;friction
+The [pitch] is the width of one line plus the space next to it.|間距是一條線的寬度加上旁邊空隙的寬度。|dose;orientation
+The metal lines have a [pitch] of 40 nm, so each line is about 20 nm wide.|金屬線的間距是 40 奈米，所以每條線大約 20 奈米寬。|resistance;etch rate
+When the [pitch] gets too small, one exposure cannot separate the lines.|間距太小時，一次曝光無法把線條分開。|warranty;concentration
 
 @pitch#2|n.|推銷說詞；提案簡報|3|expo
 He gave a short sales [pitch] about the new machine.|他針對新機器做了一段簡短的推銷說明。|deposit;invoice
@@ -806,7 +809,7 @@ What are you going to [wear] to your cousin's wedding, the blue dress or the red
 I bought these shoes two years ago and have never [worn] them.|這雙鞋我兩年前買的，從來沒穿過。|measure;grind
 She [wears] a size 38, but in this brand, she needs a 39.|她穿 38 號，但這個牌子要穿 39 號。|tighten;weigh
 
-@vibration|n.|振動|2|hyd
+@vibration|n.|振動|2|hyd,semi
 The machine has strong [vibration] when the spindle runs at 8,000 rpm.|主軸轉到 8,000 rpm 時，機器振動很大。|pitch;stiffness
 An unbalanced fan causes [vibration] and noise at high speed.|不平衡的風扇在高速時會造成振動和噪音。|efficiency;stiffness
 Rubber mounts reduce the [vibration] that reaches the floor.|橡膠避震腳減少傳到地面的振動。|hardness;efficiency
@@ -816,6 +819,9 @@ High [vibration] is often the first sign of bearing failure.|振動變大常常�
 Air in the pump causes strong [vibration] and a loud noise.|泵浦裡有空氣會造成強烈的振動和很大的噪音。|lubrication;hardness
 A flexible hose keeps the pump's [vibration] from reaching the pipes.|軟管可以避免泵浦的振動傳到管路。|diameter;capacity
 The [vibration] was so strong that two pipe fittings came loose.|振動太強，導致兩個管接頭鬆脫。|clearance;hardness
+Even a passing truck can cause enough [vibration] to blur the image on the wafer.|就連路過的卡車，也可能造成足以讓晶圓上影像模糊的振動。|humidity;exposure
+The scanner stands on air springs that block [vibration] from the floor.|掃描機放在空氣彈簧上，隔絕來自地板的振動。|purity;resolution
+Vacuum pumps are placed on the floor below the cleanroom to keep [vibration] away.|真空泵浦放在無塵室的下一層，讓振動遠離無塵室。|alignment;purity
 
 @resonance|n.|共振|3
 At 1,200 rpm the frame shakes badly because of [resonance].|在 1,200 rpm 時，機架因共振而劇烈搖晃。|friction;efficiency
@@ -916,13 +922,16 @@ The [ratio] of length to diameter should be less than 10.|長度與直徑的比�
 The defect [ratio] dropped from 3% to 1%.|不良率從 3% 降到 1%。|fatigue;torque
 Change the pulley size to get the right speed [ratio].|改變皮帶輪的大小，以得到正確的速比。|pitch;torque
 
-@capacity|n.|容量；能力；產能|2|mfg
+@capacity|n.|容量；能力；產能|2|mfg,semi
 The crane has a lifting [capacity] of 5 tons.|這台吊車的吊重能力是 5 噸。|efficiency;pitch
 The tank has a [capacity] of 200 liters.|油箱容量是 200 公升。|friction;inertia
 Our production [capacity] is 50 machines per month.|我們的產能是每個月 50 台。|inertia;backlash
 The bearing's load [capacity] must be higher than the actual load.|軸承的負荷能力必須高於實際負載。|inertia;backlash
 The factory is running at full [capacity] this month.|工廠這個月滿載生產。|friction;backlash
 Choose a battery with enough [capacity] for an eight-hour shift.|選一顆容量足夠撐一整個八小時班的電池。|inertia;backlash
+The new fab has a [capacity] of 50,000 wafers per month.|新晶圓廠的產能是每月 50,000 片晶圓。|wavelength;purity
+Foundry [capacity] is tight, so customers must book it months in advance.|晶圓代工產能吃緊，所以客戶必須提前幾個月預訂。|humidity;thickness
+We added ten etchers to raise the [capacity] of the etch area.|我們增加了十台蝕刻機，以提高蝕刻區的產能。|orientation;resistance
 
 @rated|adj.|額定的|3|elec
 The motor's [rated] power on the name plate is 2.2 kW.|馬達銘牌上的額定功率是 2.2 kW。|loose;compact
@@ -1252,7 +1261,7 @@ The T-[slot] table lets you clamp parts anywhere.|T 型槽工作台讓你在任�
 Make the [slot] 1 mm wider than the bolt.|長孔要比螺栓寬 1 mm。|flange;hub
 A screwdriver [slot] is cut in the head of the screw.|螺絲頭上開了一字起子槽。|flange;hub
 
-@notch|n.|缺口；凹口|3|drawing,mat
+@notch|n.|缺口；凹口|3|drawing,mat,semi
 A small [notch] on the edge shows the correct direction.|邊緣的小缺口標示正確的方向。|flange;hub
 The [notch] in the plate causes high stress at that point.|板上的缺口會讓那一點的應力很高。|flange;hub
 Cut a [notch] so the bracket can fit around the pipe.|切一個缺口，讓支架能避開管子裝上去。|spring;hub
@@ -1262,6 +1271,9 @@ Turn the knob until the [notch] lines up with the mark.|轉動旋鈕，直到缺
 Machine a 2 mm deep V-shaped [notch] in the Charpy specimen.|在夏比試片上加工一個 2 mm 深的 V 形缺口。|coating;grain
 A deep [notch] makes even ductile steel break in a brittle way.|深的缺口會使延性的鋼也以脆性方式斷裂。|lubricant;oxide
 The hammer hits the side opposite the [notch] and breaks the bar.|擺錘打在缺口的對側，把試棒打斷。|melt;furnace
+The aligner finds the [notch] and turns the wafer to the right direction.|對準器找到缺口，把晶圓轉到正確的方向。|dopant;plasma
+Every 300 mm wafer has a small [notch] at the edge to mark its direction.|每片 300 mm 晶圓的邊緣都有一個小缺口，用來標示方向。|gate;photoresist
+All the wafers in the cassette face the same way, with the [notch] at the bottom.|晶圓匣裡的晶圓都朝同一方向，缺口在下方。|solvent;foundry
 
 @shoulder|n.|軸肩|3|drawing
 The bearing is pushed against the [shoulder] of the shaft.|軸承被推到貼住軸肩。|keyway;spline

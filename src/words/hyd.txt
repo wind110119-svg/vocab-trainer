@@ -211,13 +211,16 @@ Hot plastic has a lower [viscosity], so it fills thin walls more easily.|高溫�
 The melt is as thick as honey because its [viscosity] is high.|熔膠像蜂蜜一樣濃稠，因為它的黏度高。|velocity;thrust
 Faster injection lowers the [viscosity] of the melt, so it flows more like water.|射出越快，熔膠黏度越低，流動起來就越像水。|filtration;stroke
 
-@contamination|n.|污染（油品）|3|chem
+@contamination|n.|污染（油品）|3|chem,semi
 Most hydraulic failures are caused by oil [contamination].|大多數液壓故障是油污染造成的。|viscosity;filtration
 Water [contamination] makes the oil look milky.|進水污染會讓油看起來像牛奶般混濁。|pressure;suction
 Use a clean funnel to avoid [contamination].|用乾淨的漏斗避免污染。|viscosity;consumption
 The lab found metal particles; the [contamination] level is high.|實驗室發現金屬顆粒，污染程度很高。|filtration;setting
 Keep the tank closed to prevent [contamination].|油箱保持封閉以防污染。|flow rate;filtration
 After the pump broke, metal [contamination] spread through the whole system.|泵浦損壞後，金屬污染物擴散到整個系統。|filtration;thrust
+Metal [contamination] on the wafer can make the transistors leak current.|晶圓上的金屬污染可能讓電晶體漏電。|calibration;planarization
+Never touch the wafer with bare hands, because skin oil causes [contamination].|絕對不要徒手碰晶圓，因為皮膚的油脂會造成污染。|metrology;vibration
+Copper tools are kept in a separate area to avoid [contamination] of other wafers.|銅製程機台放在獨立的區域，以免污染其他晶圓。|inspection;alignment
 
 @port#1|n.|油口；接口|2
 Connect the pressure line to [port] P.|把壓力管接到 P 口。|rod;stroke
@@ -591,13 +594,16 @@ The [barrel] must be thick enough to hold 300 bar.|缸筒壁厚必須足以承�
 The outside of the [barrel] is painted gray, but the inside is polished.|缸筒外面漆成灰色，內部則經過拋光。|O-ring;viscosity
 Something heavy fell on the cylinder and dented the [barrel].|有重物掉在油壓缸上，把缸筒砸凹了。|suction;flow rate
 
-@chamber|n.|腔室；油室|2
+@chamber|n.|腔室；油室|2|semi
 Oil fills the rear [chamber] and pushes the piston forward.|油充滿後側腔室，把活塞往前推。|wiper;stroke
 The piston separates the two [chambers] of the cylinder.|活塞把油壓缸的兩個腔室隔開。|stroke;port
 Air is trapped in the upper [chamber], so the movement is not smooth.|空氣困在上方腔室裡，所以動作不順。|rod;tie rod
 The bladder divides the accumulator into a gas side and an oil [chamber].|氣囊把蓄壓器分成氣體側和油室。|gauge;spool
 When the rod-side [chamber] is full, the cylinder is fully retracted.|有桿側腔室充滿油時，油壓缸就完全縮回。|bearing;viscosity
 We measured the pressure in both [chambers] to check for internal leakage.|我們量測兩個腔室的壓力，檢查有沒有內洩。|stroke;wiper
+The etch gas flows into the [chamber], and the plasma starts.|蝕刻氣體流進腔體，然後電漿點燃。|reticle;notch
+We open the [chamber] every month to clean the walls and change worn parts.|我們每個月打開腔體，清潔腔壁並更換磨損的零件。|wavelength;ingot
+The wafer is moved from one [chamber] to the next without leaving the vacuum.|晶圓從一個腔體移到下一個，過程中不會離開真空。|electron;nanometer
 
 @seal kit|n.|油封包；密封件組|2
 The [seal kit] contains all the O-rings and seals for one cylinder.|油封包裡有一支油壓缸所需的全部 O 型環和油封。|power unit;drip pan
@@ -616,13 +622,16 @@ The clamp needs higher pressure than the pump can give, so we added an [intensif
 With a ratio of 10 to 1, the [intensifier] makes 60 bar from 6 bar.|增壓比 10 比 1 時，增壓器可以把 6 bar 變成 60 bar。|filter;silencer
 
 # 氣壓
-@vacuum|n.|真空；負壓|2
+@vacuum|n.|真空；負壓|2|semi
 The pump removes the air from the box to create a [vacuum].|幫浦把箱子裡的空氣抽掉，形成真空。|leak;sludge
 If there is a small leak, the [vacuum] disappears and the part falls.|只要有一點漏氣，真空就會消失，零件也會掉下來。|fluid;stroke
 The robot uses [vacuum] to pick up glass sheets.|機器人利用真空吸取玻璃板。|contamination;sludge
 A blocked breather creates a [vacuum] in the tank as the oil goes out.|通氣器堵塞時，油流出去後油箱內會形成真空。|pinhole;stroke
 Check that the [vacuum] reaches minus 80 kPa before lifting the panel.|吊起面板之前，先確認真空度達到負 80 kPa。|viscosity;dew point
 Air rushed in and broke the [vacuum] when we opened the valve.|我們一打開閥，空氣就衝進去，破壞了真空。|gripper;contamination
+Metal evaporation needs a high [vacuum], so that metal atoms can fly to the wafer without hitting air.|金屬蒸鍍需要高真空，這樣金屬原子飛向晶圓時才不會撞到空氣。|humidity;dose
+The wafer moves between chambers under [vacuum] and never touches the air.|晶圓在真空下於腔體之間移動，不會接觸到空氣。|sunlight;yellow light
+A small leak spoils the [vacuum] and lets oxygen into the film.|小小的洩漏就會破壞真空，讓氧氣進入薄膜。|wavelength;precursor
 
 @suction cup|n.|吸盤|2
 The rubber [suction cup] sticks to the flat glass and lifts it.|橡膠吸盤吸住平整的玻璃，把它吊起來。|air tank;silencer
@@ -1073,7 +1082,7 @@ Use a high flow rate to [flush] the dirt out of the pipes.|用大流量把管子
 Do not use water to [flush] a hydraulic system, because it causes rust.|不要用水沖洗液壓系統，因為會生鏽。|actuate;clog
 The filter turned black while we were [flushing] the lines.|我們沖洗管路時，濾網都變黑了。|extend;clog
 
-@drain|v./n.|排放；排掉；排放口|2
+@drain#1|v./n.|排放；排掉；排放口|2
 [Drain] the old oil into a bucket before you change the filter.|換濾網之前，先把舊油排到桶子裡。|refill;tighten
 Open the valve to [drain] the water from the air tank.|打開閥，把儲氣桶裡的水排掉。|pressurize;refill
 It takes an hour to [drain] 500 liters of oil from the tank.|把油箱裡的 500 公升油排完要一個小時。|lubricate;synchronize

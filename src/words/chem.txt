@@ -113,7 +113,7 @@ A spectrometer tells us the [composition] of the alloy in a few seconds.|光譜�
 The two bars have the same [composition], but their heat treatment was different.|這兩支棒材成分相同，但熱處理不同。|hardness;microstructure
 Copper and tin in a [composition] of 90 to 10 make a common bronze.|銅和錫以 90 比 10 的成分組成常見的青銅。|viscosity;ductility
 
-@purity|n.|純度|2|mat
+@purity|n.|純度|2|mat,semi
 The [purity] of this copper is 99.9 percent.|這批銅的純度是 99.9%。|impurity;humidity
 High-[purity] nitrogen is used to fill the accumulator.|蓄壓器是用高純度的氮氣來充填。|impurity;humidity
 The certificate shows the [purity] of each batch of solvent.|證明書列出每一批溶劑的純度。|impurity;humidity
@@ -123,8 +123,11 @@ Water [purity] is critical for the final rinse.|最後一道沖洗對水的純�
 Silicon for chips needs a [purity] of 99.9999999 percent.|晶片用的矽需要 99.9999999% 的純度。|density;ductility
 The [purity] of the gold is stamped inside the ring: 999.|黃金的純度刻在戒指內側：999。|hardness;melting point
 Copper with a higher [purity] conducts electricity better.|純度較高的銅導電性更好。|corrosion;roughness
+The [purity] of the process gas must be 99.999 percent or higher.|製程氣體的純度必須在 99.999% 以上。|wavelength;humidity
+Low chemical [purity] leaves metal on the wafer and lowers the yield.|化學品純度太低，會在晶圓上留下金屬，降低良率。|selectivity;alignment
+Suppliers of photoresist must prove the [purity] of every bottle.|光阻供應商必須證明每一瓶的純度。|wavelength;orientation
 
-@impurity|n.|雜質|2|mat
+@impurity|n.|雜質|2|mat,semi
 [Impurities] in the steel can cause cracks during welding.|鋼裡的雜質可能在焊接時造成裂紋。|purity;ingredient
 The filter removes [impurities] from the water before it goes into the tank.|水進入水槽前，過濾器會先濾掉其中的雜質。|purity;ingredient
 Even small amounts of [impurities] can change the color of the plastic.|即使只有少量雜質，也可能改變塑膠的顏色。|purity;humidity
@@ -134,6 +137,9 @@ The black spots on the part were caused by [impurities] in the raw material.|工
 Phosphorus is an [impurity] that makes steel brittle at low temperature.|磷是一種會使鋼在低溫變脆的雜質。|specimen;crystal
 Refining removes the [impurities] from copper, so it conducts better.|精煉能去除銅中的雜質，所以導電性更好。|property;atom
 The ceramic turned yellow because of an iron [impurity] in the powder.|陶瓷變黃，因為粉末裡有鐵雜質。|lattice;gauge
+A tiny amount of metal [impurity] in the silicon can ruin the transistor.|矽裡只要有微量的金屬雜質，就可能毀掉電晶體。|channel;dose
+Boron is an [impurity] that we add to silicon on purpose.|硼是我們刻意加進矽裡的雜質。|catalyst;solvent
+The gas filter removes any [impurity] before the gas enters the chamber.|氣體進入腔體之前，氣體過濾器會去除所有雜質。|wavelength;electrode
 
 @liquid|n./adj.|液體；液態的|1
 At room temperature, water is a [liquid], not a gas.|在室溫下，水是液體，不是氣體。|gas;powder
@@ -162,7 +168,7 @@ The metal [powder] is pressed at 600 MPa and then sintered.|金屬粉末在 600 
 Fine [powder] sinters faster than coarse powder at the same temperature.|在相同溫度下，細粉末燒結得比粗粉末快。|slab;slag
 Round grains of titanium [powder] flow easily in the 3D printer.|球形的鈦粉在 3D 列印機裡流動順暢。|foil;ore
 
-@particle|n.|微粒；顆粒|2|hyd
+@particle|n.|微粒；顆粒|2|hyd,semi
 Tiny metal [particles] in the oil can damage the pump.|油裡的細小金屬微粒會損壞泵浦。|vapor;humidity
 The filter catches [particles] larger than 10 microns.|過濾器會攔截大於 10 微米的顆粒。|vapor;steam
 Wear a mask to avoid breathing in fine [particles].|戴上口罩，避免吸入細微粒子。|humidity;density
@@ -172,6 +178,9 @@ We counted the [particles] in the oil sample to check how clean it was.|我們�
 A hard [particle] stuck between the spool and the body stopped the valve.|一顆硬顆粒卡在閥芯和閥體之間，讓閥動不了。|vapor;odor
 The oil report shows 2,000 [particles] larger than 4 microns in each milliliter.|油品報告顯示，每毫升有 2,000 顆大於 4 微米的顆粒。|beaker;vapor
 Fine metal [particles] act like sandpaper on the pump and the seals.|細小的金屬顆粒就像砂紙一樣磨損泵浦和油封。|vapor;solvent
+A [particle] on the wafer can block the light and leave a hole in the pattern.|晶圓上的微粒可能擋住光，讓圖形缺一塊。|wavelength;recipe
+A 50 nm [particle] is big enough to kill a chip with 20 nm lines.|50 奈米的微粒就足以毀掉線寬 20 奈米的晶片。|foundry;bias
+Skin and hair give off [particles], so everyone wears a full suit in the cleanroom.|皮膚和頭髮會產生微粒，所以在無塵室裡每個人都穿全身無塵衣。|photon;electron
 
 @vapor|n.|蒸氣；揮發氣體|2
 Solvent [vapor] is heavier than air and collects near the floor.|溶劑蒸氣比空氣重，會積在靠近地面的地方。|powder;crystal
@@ -375,13 +384,16 @@ Replace the plating [solution] when it becomes dirty.|電鍍液變髒時就要�
 Check the pH of the [solution] every morning.|每天早上檢查溶液的 pH 值。|beaker;catalyst
 Do not let the [solution] touch your skin.|不要讓溶液碰到皮膚。|beaker;thermometer
 
-@solvent|n.|溶劑|2
+@solvent|n.|溶劑|2|semi
 Clean the oily parts with a [solvent] such as alcohol.|有油污的工件用酒精之類的溶劑清洗。|catalyst;sediment
 Water is the most common [solvent] in the world.|水是世界上最常見的溶劑。|catalyst;residue
 [Solvent]-based paint gives off strong vapor, so open the windows.|溶劑型油漆會揮發出很濃的氣味，所以要開窗。|catalyst;sediment
 Do not clean the rubber seals with a strong [solvent].|橡膠油封不要用強溶劑清洗。|sediment;adhesion
 Acetone is a [solvent] that dries very quickly.|丙酮是一種乾得很快的溶劑。|catalyst;crystal
 The used [solvent] must be collected as hazardous waste.|用過的溶劑必須當作有害廢棄物回收。|catalyst;beaker
+Photoresist contains a [solvent] that evaporates when the wafer is baked.|光阻含有溶劑，烘烤晶圓時會揮發掉。|dopant;pellicle
+Use a [solvent] to wash the resist off the edge of the wafer.|用溶劑洗掉晶圓邊緣的光阻。|reticle;ingot
+Keep the [solvent] exhaust and the acid exhaust in separate pipes.|溶劑排氣和酸排氣要走不同的管路。|wafer;nanometer
 
 @dissolve|v.|溶解|2
 Sugar [dissolves] more easily in hot water than in cold water.|糖在熱水裡比在冷水裡更容易溶解。|evaporate;condense
@@ -399,13 +411,16 @@ Salt is very [soluble], but sand is not.|鹽很容易溶解，沙子則不會。
 This film is [soluble] in alcohol and can be wiped off.|這層膜可溶於酒精，可以擦掉。|brittle;porous
 Some paints are only [soluble] in strong solvents.|有些油漆只溶於強溶劑。|brittle;porous
 
-@concentration#2|n.|濃度|2
+@concentration#2|n.|濃度|2|semi
 The [concentration] of the coolant should be about 5 percent.|切削液的濃度應該在 5% 左右。|density;purity
 Check the acid [concentration] before you start plating.|開始電鍍前，先檢查酸的濃度。|humidity;flash point
 If the [concentration] is too high, the cleaner may damage the paint.|濃度太高的話，清潔劑可能會傷到油漆。|humidity;density
 The [concentration] of oxygen in the tank is too low to enter safely.|槽內的氧氣濃度太低，不能安全進入。|density;viscosity
 Dust [concentration] in the air is measured twice a year.|空氣中的粉塵濃度每年量測兩次。|purity;viscosity
 A refractometer is used to measure the [concentration] of the coolant.|折射計用來量測切削液的濃度。|humidity;purity
+After diffusion from the surface, the dopant [concentration] is highest at the top and falls with depth.|從表面擴散進去之後，摻質濃度在最上面最高，並隨深度下降。|wavelength;roughness
+As the acid [concentration] drops, the etch rate of the bath slows down.|隨著酸的濃度下降，槽液的蝕刻速率會變慢。|orientation;resolution
+A sensor measures the [concentration] of the developer, which should be 2.38 percent.|感測器量測顯影液的濃度，應該是 2.38%。|wavelength;hardness
 
 @concentrated|adj.|濃縮的；高濃度的|2
 [Concentrated] acid must be handled with great care.|高濃度的酸必須非常小心處理。|porous;brittle
@@ -453,7 +468,7 @@ An [additive] in the plastic protects it from sunlight.|塑膠裡的一種添加
 Mix 1% of this [additive] into the resin to help the parts slide out of the mold.|在樹脂中混入 1% 這種添加劑，幫助零件滑出模具。|wastewater;rust
 Which [additive] should we use to reduce static on the plastic trays?|我們該用哪種添加劑來減少塑膠托盤上的靜電？|pollution;thermometer
 
-@residue|n.|殘留物|2|plastic
+@residue|n.|殘留物|2|plastic,semi
 Wipe off any oil [residue] before you apply the label.|貼標籤前，先把殘留的油擦乾淨。|additive;ingredient
 The cleaner leaves no [residue] on the surface.|這款清潔劑不會在表面留下殘留物。|additive;ingredient
 A white [residue] remained after the water dried.|水乾了之後留下一層白色殘留物。|additive;ingredient
@@ -463,6 +478,9 @@ Rinse the parts well so no acid [residue] is left.|工件要沖乾淨，不要�
 Burnt [residue] on the screw breaks off and causes black dots in the parts.|螺桿上燒焦的殘留物剝落後，會在零件上造成黑點。|vapor;oxygen
 Gas from the plastic leaves a sticky [residue] on the mold surface.|塑膠產生的氣體會在模面留下黏黏的殘留物。|beaker;temperature
 Clean the vents every week, because [residue] slowly fills them.|排氣槽每週要清潔，因為殘留物會慢慢把它堵住。|purity;oxygen
+Polymer [residue] on the sidewall must be cleaned off after the etch.|蝕刻後，側壁上的聚合物殘留物必須清除乾淨。|wavelength;precursor
+Resist [residue] at the bottom of the hole blocked the metal contact.|孔底的光阻殘留物擋住了金屬接觸。|orientation;bias
+After CMP, brushes remove the slurry [residue] from the wafer.|CMP 之後，用刷子清除晶圓上的研磨液殘留物。|humidity;nozzle
 
 @sediment|n.|沉澱物；沉積物|3
 There is a layer of [sediment] at the bottom of the oil tank.|油箱底部有一層沉積物。|vapor;steam
@@ -496,13 +514,16 @@ The steam iron works best with [distilled water].|蒸汽熨斗用蒸餾水效果
 Rinse the test tube with [distilled water] before each test.|每次測試前都要用蒸餾水沖洗試管。|wastewater;wax
 The cooling system is filled with a mix of antifreeze and [distilled water].|冷卻系統裡加的是防凍劑和蒸餾水的混合液。|wastewater;sediment
 
-@deionized water|n.|去離子水|3
+@deionized water|n.|去離子水|3|semi
 [Deionized water] is used for the final rinse before painting.|上漆前的最後一道沖洗用的是去離子水。|wastewater;sediment
 The plating line needs a lot of [deionized water].|電鍍線需要大量的去離子水。|residue;humidity
 This machine turns tap water into [deionized water] for the lab.|這台設備把自來水變成實驗室用的去離子水。|sediment;residue
 Use only [deionized water] in the laser cooling unit.|雷射的冷卻機只能加去離子水。|wastewater;sediment
 [Deionized water] leaves no spots when it dries.|去離子水乾了不會留下水痕。|wastewater;glue
 The quality of [deionized water] is checked with a conductivity meter.|去離子水的品質是用導電度計檢查的。|sediment;residue
+Rinse the wafer with [deionized water] to wash the acid away.|用去離子水沖洗晶圓，把酸洗掉。|slurry;photoresist
+[Deionized water] contains almost no salt or metal ions, so it leaves no stains on the wafer.|去離子水幾乎不含鹽類或金屬離子，所以不會在晶圓上留下痕跡。|wastewater;etchant
+Spray [deionized water] on the wafer while it spins, and then dry it with nitrogen.|晶圓旋轉時噴去離子水，然後用氮氣吹乾。|sand;plasma
 
 @acid|n.|酸|1
 [Acid] can burn your skin, so wear gloves.|酸會灼傷皮膚，所以要戴手套。|adhesion;wax
@@ -560,7 +581,7 @@ The battery terminals were [corroded] and covered with green powder.|電池端�
 Acid vapor from the plating tank can [corrode] the electrical contacts.|電鍍槽冒出的酸氣會腐蝕電氣接點。|dilute;condense
 The pipe [corroded] from the inside and started to leak.|管子從內部腐蝕，開始漏水了。|evaporate;dilute
 
-@oxidation|n.|氧化|2|mat
+@oxidation|n.|氧化|2|mat,semi
 [Oxidation] makes copper turn dark when it is left in the air.|銅放在空氣中，會因為氧化而變暗。|purity;density
 High temperatures speed up the [oxidation] of oil.|高溫會加速油的氧化。|purity;density
 Rust is a type of [oxidation] that happens to iron and steel.|生鏽是發生在鐵和鋼上的一種氧化。|purity;humidity
@@ -570,6 +591,9 @@ Nitrogen gas is used to prevent [oxidation] during soldering.|焊接時用氮氣
 Vacuum heat treatment prevents [oxidation], so the parts come out bright.|真空熱處理能防止氧化，所以零件出爐時表面光亮。|hardening;diffusion
 Above 500°C in air, [oxidation] forms a thick scale on the steel.|在空氣中超過 500°C 時，氧化會在鋼表面形成厚厚的氧化皮。|passivation;reinforcement
 Chromium slows the [oxidation] of steel at high temperature.|鉻能減緩鋼在高溫下的氧化。|toughness;ductility
+Thermal [oxidation] turns the surface of the silicon into silicon dioxide.|熱氧化把矽的表面變成二氧化矽。|insulation;conductivity
+Steam makes the [oxidation] of silicon much faster than dry oxygen does.|用水蒸氣讓矽氧化，比用乾氧快得多。|alignment;planarization
+[Oxidation] uses up some of the silicon, because the oxide grows into the wafer too.|氧化會消耗一部分的矽，因為氧化層也會往晶圓內部生長。|metrology;lithography
 
 @oxidize|v.|氧化|3
 Iron [oxidizes] when it is exposed to moist air.|鐵暴露在潮濕的空氣中會氧化。|evaporate;dilute
@@ -579,7 +603,7 @@ The surface had [oxidized], so the solder would not stick.|表面已經氧化，
 Freshly cut aluminum [oxidizes] almost at once when it touches the air.|剛切開的鋁一接觸空氣，幾乎馬上就會氧化。|dilute;condense
 Keep the contacts clean and dry so they do not [oxidize].|接點要保持清潔乾燥，才不會氧化。|dilute;condense
 
-@oxide|n.|氧化物；氧化層|3|mat
+@oxide|n.|氧化物；氧化層|3|mat,semi
 Aluminum forms a thin [oxide] layer that protects it from corrosion.|鋁會形成一層薄薄的氧化層，保護它不被腐蝕。|additive;solvent
 Remove the [oxide] film with a brush before you weld the aluminum.|焊接鋁之前，先用刷子去除氧化膜。|solvent;additive
 Rust is iron [oxide], which forms when iron reacts with oxygen.|鏽就是氧化鐵，是鐵和氧起反應形成的。|solvent;additive
@@ -589,6 +613,9 @@ Heat leaves a colored [oxide] layer on stainless steel.|加熱會在不鏽鋼表
 Alumina is an [oxide] of aluminum, and it is very hard.|氧化鋁是鋁的氧化物，非常硬。|alloy;polymer
 The black [oxide] on hot-rolled steel is called mill scale.|熱軋鋼上的黑色氧化物稱為軋鋼鏽皮。|resin;solvent
 A thin [oxide] film on silicon works as an insulator in the chip.|矽上面薄薄的氧化膜，在晶片中當作絕緣體。|copper;slag
+We grow the [oxide] by heating silicon wafers in pure oxygen.|我們在純氧中加熱矽晶圓，長出氧化層。|photoresist;copper
+The color of the [oxide] changes with its thickness, so an uneven film shows rings.|氧化層的顏色會隨厚度改變，所以不均勻的膜會出現一圈圈色環。|solvent;argon
+CMP removes the extra [oxide] and leaves it only in the trenches.|CMP 去除多餘的氧化物，只留下溝槽裡的部分。|argon;wavelength
 
 @rust inhibitor|n.|防鏽劑|3
 Spray [rust inhibitor] on the machined surfaces before shipping.|出貨前在加工面噴上防鏽劑。|sediment;electrolyte
@@ -617,13 +644,16 @@ Let the [primer] dry for one hour before painting.|底漆要乾一個小時才�
 Use a zinc-rich [primer] on parts that go outdoors.|戶外用的零件要用富鋅底漆。|catalyst;electrolyte
 The gray [primer] shows through where the top coat is thin.|面漆比較薄的地方會透出灰色的底漆。|catalyst;sediment
 
-@electroplating|n.|電鍍|3|mfg
+@electroplating|n.|電鍍|3|mfg,semi
 [Electroplating] puts a thin layer of metal on the part.|電鍍是在工件上鍍一層薄薄的金屬。|oxidation;combustion
 Nickel [electroplating] gives the part a bright finish.|鍍鎳讓工件表面變得光亮。|oxidation;combustion
 [Electroplating] uses electric current to move metal ions onto the part.|電鍍是利用電流把金屬離子移到工件上。|combustion;oxidation
 Parts must be very clean before [electroplating], or the plating will peel.|電鍍前工件必須非常乾淨，否則鍍層會剝落。|combustion;sediment
 The [electroplating] plant needs a permit to discharge wastewater.|電鍍廠排放廢水需要許可證。|sediment;catalyst
 Hydrogen from [electroplating] can make high-strength bolts brittle.|電鍍時產生的氫會讓高強度螺栓變脆（氫脆）。|combustion;catalyst
+[Electroplating] fills the trenches with copper from the bottom up.|電鍍由下往上把銅填滿溝槽。|lithography;ashing
+Copper [electroplating] on wafers needs a thin seed layer to carry the current.|晶圓上的銅電鍍需要薄薄的晶種層來傳導電流。|exposure;evaporation
+We use [electroplating], not sputtering, because it fills narrow holes with copper better.|我們用電鍍而不是濺鍍，因為它能更好地把銅填進窄孔。|lithography;ion implantation
 
 @galvanized|adj.|鍍鋅的|2|mfg,mat
 [Galvanized] steel is coated with zinc to prevent rust.|鍍鋅鋼表面有一層鋅可以防鏽。|porous;brittle
@@ -666,7 +696,7 @@ The [pickling] tank contains hydrochloric acid, so wear a face shield.|酸洗槽
 [Pickling] gives the steel a clean surface before galvanizing.|酸洗讓鋼材在鍍鋅前有乾淨的表面。|combustion;density
 Too much [pickling] can make the steel brittle.|酸洗過度可能會讓鋼變脆。|sediment;humidity
 
-@adhesion|n.|附著力|3|mat
+@adhesion|n.|附著力|3|mat,semi
 Poor [adhesion] caused the paint to peel off after a month.|附著力不佳，油漆一個月後就剝落了。|density;purity
 Sand the surface lightly to improve [adhesion] before you paint.|上漆前把表面輕輕打磨，提高附著力。|density;purity
 Oil on the surface reduces the [adhesion] of the glue.|表面有油會降低膠的附著力。|ppm;density
@@ -676,6 +706,9 @@ Plastic parts often need a special primer for good [adhesion].|塑膠件常常�
 A thin chromium layer improves the [adhesion] of the gold film to the glass.|薄薄一層鉻能改善金薄膜對玻璃的附著力。|melting point;purity
 The hard coating flaked off because its [adhesion] to the steel was weak.|硬質鍍膜剝落了，因為它對鋼的附著力差。|hardness;density
 Press a diamond into the coating to test its [adhesion] to the tool.|用鑽石壓入鍍膜，測試它對刀具的附著力。|conductivity;purity
+HMDS vapor improves the [adhesion] of the photoresist to the wafer.|HMDS 蒸氣能改善光阻對晶圓的附著力。|wavelength;humidity
+A thin titanium layer gives the metal better [adhesion] to the oxide.|薄薄的鈦層讓金屬對氧化層有更好的附著力。|resolution;humidity
+The film peeled off during CMP, because its [adhesion] was too weak.|薄膜在 CMP 時剝落，因為附著力太弱。|orientation;wavelength
 
 @peel#1|v.|剝落；撕下|2
 The paint started to [peel] after one winter.|才過了一個冬天，油漆就開始剝落了。|stir;rinse
@@ -918,7 +951,7 @@ The air we breathe contains about 21 percent [oxygen].|我們呼吸的空氣含�
 Welders use [oxygen] and acetylene to cut steel.|焊工用氧氣和乙炔來切割鋼材。|nitrogen;chlorine
 Fish die when there is not enough [oxygen] in the water.|水中的氧氣不夠，魚就會死。|nitrogen;sulfur
 
-@nitrogen|n.|氮；氮氣|2|hyd,mat
+@nitrogen|n.|氮；氮氣|2|hyd,mat,semi
 The accumulator is charged with [nitrogen], never with oxygen.|蓄壓器充填的是氮氣，絕對不能充氧氣。|chlorine;sulfur
 About 78 percent of the air is [nitrogen].|空氣中大約 78% 是氮氣。|oxygen;hydrogen
 [Nitrogen] is used in food packaging to keep the food fresh.|食品包裝裡會充氮氣來保持新鮮。|chlorine;hydrogen
@@ -931,6 +964,9 @@ Use only dry [nitrogen] to fill the bladder, because oxygen and oil can explode.
 In nitriding, [nitrogen] from ammonia gas goes into the steel surface.|氮化時，氨氣中的氮會進入鋼的表面。|helium;chromium
 [Nitrogen] in the furnace keeps air away from the hot parts, so they stay bright.|爐內的氮氣把空氣和高溫零件隔開，所以零件保持光亮。|oxygen;sulfur
 Cool the steel bar in liquid [nitrogen] and hit it to see if it is brittle.|把鋼棒放進液態氮冷卻，再敲打它，看是否變脆。|zinc;solder
+Dry [nitrogen] blows the water off the wafer after the final rinse.|最後沖洗之後，用乾燥的氮氣把晶圓上的水吹乾。|photoresist;slurry
+Fill the wafer box with [nitrogen], so that no oxide grows during storage.|在晶圓盒裡充滿氮氣，存放期間才不會長出氧化層。|steam;oxygen
+We let [nitrogen] into the vacuum chamber to bring it back to normal pressure.|我們把氮氣通入真空腔體，讓它回到常壓。|slurry;silane
 
 @hydrogen|n.|氫；氫氣|2|mat
 [Hydrogen] is the lightest gas, even lighter than helium.|氫是最輕的氣體，比氦還輕。|nitrogen;chlorine

@@ -163,7 +163,7 @@ The [trainee] made a mistake because the work instruction was unclear.|新人出
 After six months, the [trainees] can set up the lathe by themselves.|六個月後，學員就能自己架設車床。|flange;gasket
 Give the [trainee] a simple part to practice on first.|先給新人一個簡單的零件練習。|bracket;flange
 
-@cycle time|n.|週期時間；循環時間|2|plastic
+@cycle time|n.|週期時間；循環時間|2|plastic,semi
 The [cycle time] for this part is 90 seconds.|這個零件的週期時間是 90 秒。|bolt circle;title block
 A new fixture cut the [cycle time] by 20%.|新治具讓週期時間縮短了 20%。|bolt circle;leader line
 We measured the [cycle time] at each workstation with a stopwatch.|我們用碼錶量測每個工站的週期時間。|title block;leader line
@@ -173,6 +173,9 @@ Please include the loading and unloading time in the [cycle time].|請把上下�
 Cooling takes 60% of the [cycle time], so start there if you want faster production.|冷卻占週期時間的 60%，所以想加快生產就從那裡著手。|labor;lead time
 With a robot taking out the parts, the [cycle time] dropped from 35 to 28 seconds.|改由機器人取件後，週期時間從 35 秒降到 28 秒。|tool life;overtime
 The [cycle time] runs from one mold closing to the next.|週期時間是指從這一次合模到下一次合模的時間。|shift;tool life
+The [cycle time] of a wafer, from start to finish, is about three months.|一片晶圓從開始到完成的生產週期大約是三個月。|line width;market share
+Each extra mask layer adds one or two days to the [cycle time].|每多一層光罩，生產週期就會增加一到兩天。|wavelength;aspect ratio
+Less waiting between steps shortens the [cycle time] of the whole fab.|減少步驟之間的等待，可以縮短整座晶圓廠的生產週期。|flash point;line width
 
 @takt time|n.|節拍時間|3
 With 480 minutes and 96 machines a day, the [takt time] is five minutes.|一天 480 分鐘要做 96 台，節拍時間就是五分鐘。|bolt circle;title block
@@ -182,21 +185,27 @@ When orders increase, the [takt time] gets shorter.|訂單增加時，節拍時�
 We balanced the line so that no station goes over the [takt time].|我們做了產線平衡，讓每個工站都不超過節拍時間。|bolt circle;title block
 The [takt time] for the small press line is 45 minutes.|小型壓床線的節拍時間是 45 分鐘。|leader line;bolt circle
 
-@throughput|n.|產出量；處理量|3
+@throughput|n.|產出量；處理量|3|semi
 The new robot increased the line's [throughput] by 30%.|新機器人讓產線的產出量提高了 30%。|backlash;clearance
 The paint booth limits the [throughput] of the whole factory.|噴漆房限制了整個工廠的產出量。|backlash;inertia
 On this line, [throughput] is measured in parts per hour.|這條線的產出量是以每小時件數計算。|backlash;clearance
 To increase [throughput], we first need to fix the bottleneck.|要提高產出量，我們得先解決瓶頸。|clearance;inertia
 Adding another operator did not improve [throughput] at all.|多加一個作業員，產出量完全沒有提升。|backlash;inertia
 The heat treatment furnace has a [throughput] of two tons per day.|熱處理爐每天的處理量是兩噸。|clearance;backlash
+The [throughput] of this scanner is 200 wafers per hour.|這台掃描機的產出量是每小時 200 片晶圓。|wavelength;overlay
+A single-wafer tool with four chambers has a higher [throughput] than one with two.|有四個腔體的單片式機台，產出量比兩個腔體的高。|warranty;purity
+Shorter exposure of each field raises the [throughput] of the scanner.|縮短每個區域的曝光時間，可以提高掃描機的產出量。|humidity;concentration
 
-@utilization|n.|稼動率；使用率|3
+@utilization|n.|稼動率；使用率|3|semi
 The machine [utilization] is only 60% because of long setups.|因為架機時間長，機台稼動率只有 60%。|stiffness;friction
 High [utilization] of the five-axis machine makes the investment worthwhile.|五軸機稼動率高，這筆投資才划算。|friction;stiffness
 We track the [utilization] of each machine every week.|我們每週追蹤每台機器的稼動率。|stiffness;resonance
 Better scheduling raised the [utilization] of the laser cutter.|排程改善後，雷射切割機的稼動率提高了。|friction;resonance
 Capacity [utilization] above 95% leaves no room for rush orders.|產能使用率超過 95%，就沒有空間接急單了。|stiffness;friction
 The low [utilization] of the old lathe shows we can sell it.|舊車床的使用率很低，表示我們可以把它賣掉。|resonance;stiffness
+The foundry's [utilization] fell to 70 percent, because phone makers ordered fewer chips.|這家代工廠的稼動率降到 70%，因為手機廠訂的晶片變少了。|threshold voltage;thickness
+A scanner is so expensive that its [utilization] must stay above 90 percent.|掃描式曝光機非常昂貴，所以稼動率必須維持在 90% 以上。|wavelength;warranty
+Low fab [utilization] raises the cost of each wafer.|晶圓廠稼動率低，會提高每片晶圓的成本。|alignment;purity
 
 @OEE|n.|設備綜合效率|3
 [OEE] combines availability, performance, and quality into one number.|設備綜合效率把可用率、效能和品質合成一個數字。|BOM;PLC
@@ -214,7 +223,7 @@ We record [uptime] and downtime for every machine.|我們記錄每台機器的�
 Spare parts on site help us keep [uptime] high.|現場備有備品，有助於維持高運轉時間。|inertia;backlash
 The new controller increased [uptime] by reducing false alarms.|新控制器減少了誤報警，提高了運轉時間。|clearance;backlash
 
-@downtime|n.|停機時間|2|service
+@downtime|n.|停機時間|2|service,semi
 Every hour of [downtime] costs the customer about 3,000 US dollars.|每停機一小時，客戶大約損失 3,000 美元。|clearance;backlash
 We plan maintenance during the holiday to avoid [downtime].|我們把保養排在假期，以免造成停機。|backlash;inertia
 Most of our [downtime] comes from waiting for material.|我們大部分的停機時間都是在等料。|clearance;inertia
@@ -224,6 +233,9 @@ Please record the reason for every [downtime] longer than ten minutes.|超過十
 Our engineer brought the part by train to keep the customer's [downtime] short.|我們工程師搭火車把零件送過去，讓客戶的停機時間縮短。|warranty;throughput
 The customer asked us to pay for two days of [downtime] after the pump failed.|泵浦故障後，客戶要求我們賠償兩天的停機損失。|satisfaction;lifespan
 Remote diagnosis reduces [downtime], because we can find the fault without traveling.|遠端診斷可以減少停機時間，因為我們不用出差就能找出故障。|uptime;utilization
+One hour of scanner [downtime] can delay hundreds of wafers.|掃描機停機一小時，可能會延誤數百片晶圓。|throughput;overlay
+The pump failed, and the etch tool had 12 hours of [downtime].|泵浦故障，讓蝕刻機台停機了 12 小時。|etch rate;yield
+We keep a spare robot arm in the fab to shorten [downtime].|我們在廠內備有一支備用機械手臂，以縮短停機時間。|line width;purity
 
 @idle|adj./v.|閒置的；空轉|2|confuse,adj
 The lathe was [idle] for three days because there was no material.|因為沒料，車床閒置了三天。|rigid;axial
@@ -252,7 +264,7 @@ We moved simple assembly work to a country with lower [labor costs].|我們把�
 Overtime pushed our [labor cost] far above the budget.|加班讓人工成本遠遠超出預算。|bolt circle;title block
 To estimate [labor cost], multiply the hours by the hourly rate.|估算人工成本時，用工時乘以時薪。|bolt circle;leader line
 
-@batch|n.|批；批次|1|mat
+@batch|n.|批；批次|1|mat,semi
 We machine these shafts in a [batch] of 50 pieces.|這些軸我們一批做 50 支。|hinge;flange
 Every [batch] of steel comes with a material certificate.|每一批鋼材都附有材質證明。|hinge;flywheel
 The first [batch] of parts will be ready on Friday.|第一批零件週五會好。|flange;hinge
@@ -262,14 +274,20 @@ Mark the [batch] number clearly on the side of every box.|每一箱的側面都�
 Each [batch] of powder is tested for particle size before sintering.|每批粉末在燒結前都要測試粒徑。|grain;crucible
 This [batch] of steel has more carbon than the last one, so lower the quench temperature.|這批鋼的含碳量比上一批高，所以要降低淬火溫度。|specimen;gauge
 The furnace can treat a [batch] of 500 kg at a time.|這座爐子一次可以處理 500 公斤的一批料。|slurry;atom
+A wet bench cleans a [batch] of 50 wafers at a time.|濕式清洗機台一次清洗一批 50 片晶圓。|micron;pellicle
+The furnace waits until it has a full [batch] of 100 wafers.|爐管會等到湊滿一批 100 片晶圓才開始。|node;bubble
+In a [batch] tool, one mistake can ruin 100 wafers at once.|在批次式機台裡，一個錯誤就可能一次毀掉 100 片晶圓。|yellow;monolayer
 
-@mass production|n.|量產|2
+@mass production|n.|量產|2|semi
 The new model will go into [mass production] in June.|新機型六月要進入量產。|bolt circle;title block
 Before [mass production], we build three pilot units.|量產前，我們會先做三台試產機。|title block;leader line
 This design is good for a prototype but too expensive for [mass production].|這個設計適合做樣機，但量產太貴。|bolt circle;leader line
 [Mass production] of the motor housing starts after the customer approves the samples.|馬達外殼要等客戶認可樣品後才開始量產。|bolt circle;title block
 Castings are cheaper than machined parts in [mass production].|量產時，鑄件比機加工件便宜。|title block;bolt circle
 We are not ready for [mass production] until the yield is stable.|良率穩定之前，我們還不能量產。|leader line;title block
+The new process will enter [mass production] after the yield is high enough.|新製程在良率夠高之後就會進入量產。|market share;customs clearance
+Two years passed between the first test chip and [mass production].|從第一顆測試晶片到量產，經過了兩年。|ultrapure water;air shower
+The recipe was frozen before [mass production], so no one can change it now.|配方在量產前就已經凍結，所以現在誰也不能更改。|yellow light;gate oxide
 
 @pilot run|n.|試產|3
 The [pilot run] showed that the fixture was hard to load.|試產時發現治具很難上料。|bolt circle;title block
@@ -279,7 +297,7 @@ Problems found in the [pilot run] must be solved before we start mass production
 The second [pilot run] went smoothly with a yield of 97%.|第二次試產很順利，良率 97%。|leader line;bolt circle
 Operators learn the new process during the [pilot run].|作業員在試產期間學習新製程。|bolt circle;title block
 
-@ramp up|v.|拉高產量；逐步提升|3|phv
+@ramp up|v.|拉高產量；逐步提升|3|phv,semi
 We will [ramp up] production to 100 units a month by summer.|我們會在夏天前把產量拉高到每月 100 台。|hang up;speak up
 The new plant is still [ramping up] and has not reached full capacity.|新廠還在提升產能階段，尚未滿載。|hang up;speak up
 It took six months to [ramp up] the new line.|新產線花了六個月才把產量拉上來。|hang up;step out
@@ -289,6 +307,9 @@ Production was [ramped up] after the customer approved the samples.|客戶認可
 The bakery [ramps up] its cake production before Mother's Day.|母親節前，那家麵包店會提高蛋糕的產量。|look up to;hand out
 I'm [ramping up] my training because the marathon is next month.|馬拉松就在下個月，所以我正在加強訓練。|sign for;run into
 The city is [ramping up] bus service for the New Year's Eve party.|市政府為了跨年晚會正在增加公車班次。|put away;try on
+The foundry is [ramping up] its new node and doubling its wafer output every quarter.|這家代工廠正在拉高新製程節點的產量，每季的晶圓產出都加倍。|throw away;call off
+Yield is good now, so we can [ramp up] to 30,000 wafers a month.|現在良率很好，所以我們可以把產量拉高到每月 30,000 片。|run out of;calm down
+It took the fab a year to [ramp up] from the first wafer to full capacity.|這座晶圓廠花了一年，才從第一片晶圓逐步提升到滿載產能。|sign up;fall apart
 
 @first article|n.|首件|3|qc
 Measure the [first article] before you run the whole batch.|整批生產前，先量測首件。|bolt circle;title block
@@ -776,7 +797,7 @@ Wear a mask during [grinding] because of the fine dust.|研磨時會有細粉塵
 We send the long rods out for [grinding] because our machine is too short.|長桿要送外面研磨，因為我們的機器長度不夠。|kanban;kaizen
 Too much heat during [grinding] can cause small cracks.|研磨時溫度太高，可能會產生細微裂紋。|kaizen;throughput
 
-@polish|v./n.|拋光|2|plastic,mat
+@polish|v./n.|拋光|2|plastic,mat,semi
 [Polish] the piston rod until it shines like a mirror.|把活塞桿拋光到像鏡面一樣亮。|idle;automate
 The mold surface was [polished] by hand for two days.|模具表面花了兩天手工拋光。|idle;automate
 We [polish] the sealing surface to stop small leaks.|我們拋光密封面，防止微小的洩漏。|idle;automate
@@ -789,6 +810,9 @@ Deep tool marks in the mold must be removed before the final [polish].|模具上
 [Polish] the specimen with diamond paste before you etch it.|腐蝕試片之前，先用鑽石膏拋光。|melt;forge
 Any scratches left after you [polish] the sample can look like cracks.|試片拋光後如果留有刮痕，看起來可能像裂縫。|quench;weigh
 We [polished] the test bar along its length, because cross scratches start fatigue cracks.|我們沿著長度方向拋光試棒，因為橫向刮痕會引發疲勞裂縫。|smelt;galvanize
+We [polish] the wafer with slurry until the copper on top of the oxide is gone.|我們用研磨液拋光晶圓，直到氧化層上面的銅完全去除。|expose;package
+If you [polish] the wafer too long, the metal lines become too thin.|如果拋光晶圓太久，金屬線會變得太薄。|label;tilt
+The silicon wafer is [polished] on one side until it is as smooth as a mirror.|矽晶圓單面拋光，直到像鏡子一樣光滑。|dope;stack
 
 @EDM|n.|放電加工|3|plastic
 Sharp inside corners can only be made by [EDM].|尖銳的內角只能用放電加工做出來。|OEE;ERP
@@ -820,7 +844,7 @@ The [jig] was damaged and now the parts do not line up.|治具壞了，現在零
 A simple [jig] can save a lot of measuring time.|一個簡單的治具可以省下大量量測時間。|kanban;coolant
 Each [jig] has a label with the part number it is used for.|每個治具都貼有標籤，寫著它適用的料號。|coolant;foreman
 
-@die|n.|模具（沖壓、壓鑄）|2
+@die#1|n.|模具（沖壓、壓鑄）|2
 The stamping [die] needs to be sharpened every 50,000 hits.|沖壓模每沖 5 萬次就要研磨一次。|coolant;overtime
 Making a new [die] takes about eight weeks.|做一套新模具大約要八週。|coolant;foreman
 Change the [die] carefully with the crane and two people.|用天車並由兩個人小心地更換模具。|kanban;coolant
@@ -974,7 +998,7 @@ Skipping the [tempering] step can cause the part to crack later.|省略回火步
 After quenching, one hour of [tempering] at 180°C keeps the bearing steel hard but less brittle.|淬火後在 180°C 回火一小時，能讓軸承鋼保持硬度，但沒那麼脆。|machining;carburize
 The higher the [tempering] temperature, the lower the final hardness of the steel.|回火溫度越高，鋼的最終硬度就越低。|galvanize;solder
 
-@anneal|v.|退火|3|plastic,mat
+@anneal|v.|退火|3|plastic,mat,semi
 We [anneal] the welded frame to remove stress before machining.|加工前，我們把焊接機架退火來消除應力。|rivet;fabricate
 [Annealed] steel is soft and easy to machine.|退火後的鋼材很軟，容易加工。|rivet;fabricate
 Copper tubes are [annealed] so they can be bent easily.|銅管經過退火，所以很容易彎曲。|rivet;fabricate
@@ -987,6 +1011,9 @@ After the parts are [annealed] in the oven, their size changes slightly but stay
 [Anneal] the cold-rolled sheet to let new, soft grains form.|把冷軋板退火，讓新的軟晶粒形成。|quench;scratch
 We [annealed] the tool steel before machining, because it was too hard to cut.|工具鋼太硬不好切削，所以我們在加工前先退火。|quench;carburize
 The wire is [annealed] between draws, or it will become brittle and break.|線材在每次抽拉之間都要退火，否則會變脆斷掉。|quench;scratch
+We [anneal] the wafer after implantation to repair the damaged crystal.|離子佈植後，我們把晶圓退火，修復受損的晶體。|expose;slice
+Lamps [anneal] the wafer at about 1,000°C for only a few seconds.|燈管以大約 1,000°C 把晶圓退火，只花幾秒鐘。|chill;rinse
+The dopant is not active until the wafer has been [annealed].|晶圓退火之後，摻質才會活化。|scratch;label
 
 @harden|v.|硬化；淬硬|2
 The guide rails are [hardened] to resist wear.|導軌經過硬化處理以耐磨耗。|rivet;fabricate
@@ -1096,7 +1123,7 @@ Oil the parts after [black oxide] to improve rust resistance.|發黑處理後上
 [Black oxide] adds almost no thickness to the surface.|發黑處理幾乎不會增加表面厚度。|die casting;laser cutting
 The customer asked for [black oxide] instead of zinc plating.|客戶要求用發黑處理，而不要鍍鋅。|die casting;laser cutting
 
-@furnace|n.|爐（熱處理爐）|2|mat
+@furnace|n.|爐（熱處理爐）|2|mat,semi
 The parts stay in the [furnace] for four hours at 600°C.|零件在 600°C 的爐裡待四個小時。|pallet;workbench
 Our heat treatment [furnace] can hold parts up to two meters long.|我們的熱處理爐能放長達兩公尺的零件。|feeder;foreman
 Wear heat-resistant gloves when you open the [furnace].|打開爐子時要戴耐熱手套。|feeder;kanban
@@ -1106,6 +1133,9 @@ The [furnace] takes three hours to heat up from room temperature.|爐子從室�
 Put the pressed powder in the [furnace] and sinter it at 1,600°C.|把壓好的粉末放進爐子，在 1,600°C 燒結。|microscope;crane
 Fill the [furnace] with argon so that the titanium does not react with air.|在爐內充入氬氣，讓鈦不會和空氣反應。|specimen;billet
 An electric arc [furnace] melts 100 tons of steel scrap in an hour.|一座電弧爐一小時能熔煉 100 噸廢鋼。|caliper;crane
+The [furnace] heats 100 wafers at once in a long quartz tube.|爐管在長長的石英管裡一次加熱 100 片晶圓。|stepper;cassette
+Oxide grows slowly in the [furnace], so each batch takes several hours.|氧化層在爐管裡長得很慢，所以每一批要好幾個小時。|reticle;air shower
+Load the wafers into the [furnace] slowly, or the sudden heat will bend them.|把晶圓慢慢送進爐管，否則突然的高溫會讓它們彎曲。|metrology;reticle
 
 @assemble|v.|組裝|1
 It takes two days to [assemble] one press.|組裝一台壓床要兩天。|anodize;quench
@@ -1201,7 +1231,7 @@ The new layout cut [material handling] distance by half.|新的布置讓物料�
 Cranes, forklifts, and conveyors are all [material handling] equipment.|天車、堆高機和輸送帶都是物料搬運設備。|torque wrench;due date
 Poor [material handling] caused scratches on the polished rods.|物料搬運不當，造成拋光桿表面刮傷。|torque wrench;unit cost
 
-@preventive maintenance|n.|預防保養|2|service
+@preventive maintenance|n.|預防保養|2|service,semi
 [Preventive maintenance] is done on every machine on Saturday morning.|每台機器的預防保養都在週六上午進行。|material handling;work order
 The [preventive maintenance] schedule is based on running hours.|預防保養的時程是依運轉時數來排定。|material handling;work order
 Good [preventive maintenance] reduces sudden breakdowns and expensive repairs.|做好預防保養可以減少突發故障和昂貴的維修。|due date;torque wrench
@@ -1211,6 +1241,9 @@ The [preventive maintenance] checklist for this press has 25 items.|這台壓床
 Our service contract includes [preventive maintenance] every six months.|我們的維修合約包含每六個月一次的預防保養。|user error;mass production
 During [preventive maintenance], the technician found a seal that was about to fail.|做預防保養時，技術員發現一個快要壞掉的油封。|proof of purchase;mass production
 Without [preventive maintenance], small problems grow into expensive repairs.|沒有預防保養，小問題會變成昂貴的維修。|wear and tear;user error
+After [preventive maintenance], we run dummy wafers before the tool goes back to production.|預防保養之後，我們先跑擋片，機台才回到生產。|mass production;customs clearance
+[Preventive maintenance] of the etch chamber is due every 3,000 wafers.|蝕刻腔體每跑 3,000 片晶圓就要做一次預防保養。|tape-out;export control
+We skipped the [preventive maintenance], and particles began to fall from the chamber walls.|我們省略了預防保養，結果微粒開始從腔壁掉下來。|yellow light;free shipping
 
 @breakdown|n.|故障；停機|2|service
 A [breakdown] of the main pump stopped the line for a day.|主泵浦故障，讓產線停了一天。|subassembly;workbench

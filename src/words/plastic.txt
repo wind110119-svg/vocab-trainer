@@ -827,13 +827,16 @@ The mold is cold because no one connected the [mold temperature controller].|模
 Connect one [mold temperature controller] to each mold half to set two different temperatures.|兩半模各接一台模溫機，就能設定兩種不同的溫度。|dryer;hopper
 Limescale in the hoses stops the [mold temperature controller] from heating the mold quickly.|管子裡的水垢，讓模溫機無法快速加熱模具。|conveyor;granulator
 
-@process window|n.|製程條件範圍；製程窗|3
+@process window|n.|製程條件範圍；製程窗|3|semi
 A wide [process window] means that good parts can be made over a large range of settings.|製程窗寬，表示在很大的條件範圍內都能做出良品。|tie bar;parting line
 If the temperature moves only 5 degrees and parts go bad, the [process window] is too narrow.|如果溫度只變 5 度就做出不良品，表示製程窗太窄。|shot size;warranty
 We tested high and low settings to find the [process window] for the new mold.|我們測試高低不同的設定，找出新模具的製程條件範圍。|mold release;parting line
 This resin burns easily, so its [process window] is small: 190 to 205 degrees only.|這種塑膠容易燒焦，所以製程窗很小：只有 190 到 205 度。|wall thickness;specific gravity
 Set the pressure in the middle of the [process window], not near its edge.|壓力要設在製程窗的中間，不要靠近邊緣。|parting line;gate
 Outside the [process window], we get either flash or short shots.|超出製程條件範圍，不是出現毛邊就是短射。|warehouse;platen
+The etch has a narrow [process window], so a tiny change in pressure ruins the wafer.|這道蝕刻的製程窗口很窄，所以壓力稍有改變就會毀掉晶圓。|bunny suit;scribe line
+We tested many doses and focus settings to find the [process window] for this layer.|我們測試了許多劑量和焦點設定，找出這一層的製程窗口。|load port;carrier gas
+A smaller line usually has a smaller [process window], so it is harder to print well.|線越細，製程窗口通常越小，所以越難印好。|clean air;wet bench
 
 @startup|n.|開機；啟動|2
 The first parts after [startup] are always scrapped, because the machine is still warming up.|開機後的頭幾個零件一律報廢，因為機台還在升溫。|shutdown;delivery
@@ -1242,7 +1245,7 @@ A tiny [black speck] is easy to see on a white part but not on a gray one.|微�
 Dirty regrind contains dust, which shows up as [black specks] in white parts.|不乾淨的二次料含有灰塵，在白色零件上會變成黑點。|weld line;flash
 Under the microscope, the [black speck] turned out to be a piece of burnt resin.|在顯微鏡下，那個黑點原來是一小塊燒焦的塑膠。|gate vestige;draft angle
 
-@void#2|n.|（內部）氣孔；真空泡|3|mat
+@void#2|n.|（內部）氣孔；真空泡|3|mat,semi
 A [void] is an empty space inside a thick plastic part.|氣孔是厚塑膠件內部的空洞。|flash;rib
 We cut the thick handle in half and found a [void] in the center.|我們把厚把手切成兩半，發現中心有氣孔。|scratch;gate
 The outside hardens first, and the inside shrinks away, leaving a [void].|外層先變硬，內部再收縮拉開，留下氣孔。|flash;texture
@@ -1252,6 +1255,9 @@ Raise the holding pressure to pack in more plastic and close the [voids] inside.
 Hot pressing squeezes the last [voids] out of the ceramic.|熱壓能把陶瓷中最後的孔隙擠掉。|atom;crystal
 The composite has a [void] where the resin did not fill the space between fibers.|這塊複合材料有一個空孔，是樹脂沒有填滿纖維間隙造成的。|binder;coating
 A ductile fracture begins when tiny [voids] open up and join together.|延性斷裂是從微小空孔張開並相連開始的。|lubricant;billet
+The copper did not fill the trench completely and left a [void] inside.|銅沒有完全填滿溝槽，在裡面留下空洞。|dopant;reticle
+A [void] in the via raises its resistance and may break the circuit later.|導通孔裡的空洞會讓電阻升高，之後可能造成斷路。|wavelength;solvent
+The top of the hole closed too early, so a [void] was trapped in the tungsten.|孔的頂部太早封住，所以鎢裡面包了一個空洞。|photon;notch
 
 @delamination|n.|分層；剝層|3|mat
 The surface peels off in thin layers like an onion, which is called [delamination].|表面像洋蔥一樣一層層剝落，這稱為分層。|shrinkage;creep

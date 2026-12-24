@@ -64,7 +64,7 @@ Replace the ink in the [printer] when the colors look light.|顏色變淡時，�
 Someone left a confidential drawing on the [printer] last night.|昨晚有人把機密圖面留在印表機上。|password;software
 The 3D [printer] can make a plastic sample overnight.|這台 3D 列印機一個晚上就能做出塑膠樣品。|bookmark;server
 
-@scanner|n.|掃描器；掃描機|2
+@scanner#1|n.|掃描器；掃描機|2
 Put the paper face down on the [scanner] and press the green button.|把紙正面朝下放在掃描器上，按綠色按鈕。|bookmark;monitor
 The warehouse uses a barcode [scanner] to record every box.|倉庫用條碼掃描器記錄每一箱。|printer;icon
 Use the [scanner] to turn these old paper drawings into PDF files.|用掃描器把這些舊紙本圖轉成 PDF 檔。|monitor;router
@@ -1409,7 +1409,7 @@ Anyone can read the [source code] of this free project.|任何人都能看這個
 He lost the [source code], so he had to write the program again.|他弄丟了原始碼，只好把程式重寫一遍。|search engine;data entry
 The contract says that we own the [source code].|合約上寫明原始碼歸我們所有。|search engine;data entry
 
-@developer|n.|開發人員；開發者|2
+@developer#1|n.|開發人員；開發者|2
 The [developer] will add a new button to the screen.|開發人員會在畫面上加一個新按鈕。|webcam;spreadsheet
 We hired a [developer] to build our online store.|我們請了一位開發人員來架設線上商店。|cache;bandwidth
 Tell the [developer] exactly which steps cause the error.|把造成錯誤的確切步驟告訴開發人員。|cursor;spreadsheet
@@ -1556,13 +1556,16 @@ The [loop] ends when the count reaches 100.|計數到 100 時，迴圈就會結�
 I forgot to add one inside the [loop], so it ran forever.|我忘了在迴圈裡加一，所以它一直跑不停。|checkbox;driver
 A [loop] saves you from writing the same line again and again.|有了迴圈，就不用一再重寫同一行。|bookmark;virus
 
-@logic|n.|邏輯|2
+@logic|n.|邏輯|2|semi
 The [logic] of the program is simple: if the door is open, stop.|程式邏輯很簡單：門開著就停止。|toolbar;memory
 There is a mistake in the control [logic], so both valves open together.|控制邏輯有錯，所以兩顆閥會同時打開。|cursor;username
 Draw a chart to explain the [logic] before you write the code.|寫程式碼之前，先畫圖說明邏輯。|hotspot;digit
 I can't follow the [logic] of your formula.|我看不懂你這個公式的邏輯。|hotspot;timeout
 The PLC [logic] was changed after the accident.|事故之後，PLC 的邏輯改過了。|cursor;hacker
 Keep the [logic] separate from the screen design.|程式邏輯要和畫面設計分開。|latency;virus
+[Logic] chips do calculations, while memory chips store data.|邏輯晶片負責運算，記憶體晶片則儲存資料。|power;chocolate
+The foundry makes [logic] chips for phones and computers at its newest fab.|這家代工廠在最新的晶圓廠生產手機和電腦用的邏輯晶片。|potato;wood
+A processor is a [logic] chip that contains billions of tiny switches.|處理器是一種邏輯晶片，含有數十億個微小的開關。|blank;broken
 
 @compile|v.|編譯（程式）|3
 [Compile] the program again after you change the code.|改完程式碼後，要重新編譯程式。|calculate;scroll

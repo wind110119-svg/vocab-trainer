@@ -200,13 +200,16 @@ We measured a [voltage drop] of 12 V across the old terminal.|我們在舊端子
 A sudden [voltage drop] can reset the PLC.|突然的電壓下降可能讓 PLC 重新啟動。|power factor;leakage current
 The [voltage drop] in the cable should be less than 3 percent.|電纜的電壓降應該小於 3%。|power factor;leakage current
 
-@leakage current|n.|漏電流|3
+@leakage current|n.|漏電流|3|semi
 High [leakage current] means the insulation may be damaged.|漏電流偏高，表示絕緣可能受損了。|power factor;voltage drop
 The earth leakage breaker trips when the [leakage current] exceeds 30 mA.|漏電流超過 30 mA，漏電斷路器就會跳脫。|power factor;power consumption
 Moisture in the motor increased the [leakage current].|馬達受潮使漏電流增加。|power factor;power consumption
 Medical devices must have a very low [leakage current].|醫療設備的漏電流必須非常低。|power factor;voltage drop
 We measured the [leakage current] to the frame during the safety test.|安全測試時，我們量了流到機殼的漏電流。|power factor;power consumption
 Long inverter cables can create [leakage current] that trips the breaker.|過長的變頻器電纜可能產生漏電流，讓斷路器跳脫。|power factor;power consumption
+As the gate oxide gets thinner, the [leakage current] through it goes up.|閘極氧化層越薄，穿過它的漏電流就越大。|aspect ratio;queue time
+A high [leakage current] drains the phone battery even when the chip is idle.|漏電流太高，即使晶片閒置也會耗掉手機電池的電。|light source;etch rate
+FinFETs reduce the [leakage current], because the gate controls the channel better.|FinFET 能降低漏電流，因為閘極更能控制通道。|numerical aperture;market share
 
 @fluctuate|v.|波動；上下變動|3|buy,hyd
 The voltage [fluctuates] when the welding machines are running.|電焊機在運轉時，電壓會波動。|dissipate;discharge
@@ -237,13 +240,16 @@ A brake [resistor] absorbs energy when the inverter slows the motor down.|變頻
 We replaced the broken [resistor] with one of the same value.|我們換上一顆同阻值的電阻取代壞掉的那顆。|generator;transformer
 The termination [resistor] at the end of the network cable is missing.|網路線末端的終端電阻不見了。|generator;charger
 
-@capacitor|n.|電容|2
+@capacitor|n.|電容|2|semi
 The [capacitor] on the power board swelled and leaked.|電源板上的電容膨脹漏液了。|switch;conduit
 A single-phase motor needs a start [capacitor] to begin turning.|單相馬達需要啟動電容才能開始轉動。|fuse;plug
 Wait five minutes after power-off; the [capacitors] in the inverter are still charged.|斷電後等五分鐘，變頻器裡的電容還帶著電。|switch;plug
 The [capacitor] stores energy and releases it very quickly.|電容儲存能量，並能非常快速地釋放。|fuse;switch
 Old electrolytic [capacitors] often cause power supply failures.|老化的電解電容常是電源供應器故障的原因。|plug;magnet
 Check the value printed on the [capacitor] before you order a new one.|訂新品之前，先確認電容上印的規格值。|plug;fuse
+Each bit in DRAM is stored in a tiny [capacitor] next to a transistor.|DRAM 的每個位元都存在電晶體旁的微小電容裡。|cassette;pellicle
+A DRAM [capacitor] is tall and narrow, so that it holds enough charge in a small area.|DRAM 的電容又高又窄，才能在小面積裡儲存足夠的電荷。|insulator;reticle
+A film with a high dielectric constant lets the [capacitor] store more charge.|高介電常數的薄膜能讓電容儲存更多電荷。|pellicle;furnace
 
 @coil|n.|線圈|2|hyd
 The relay clicks when its [coil] is energized.|繼電器線圈一通電就會發出喀噠聲。|plug;insulation
@@ -264,13 +270,16 @@ A bridge rectifier is simply four [diodes] connected in a ring.|橋式整流器�
 Check the [diode] with the multimeter set to diode mode.|把三用電錶切到二極體檔來檢查這顆二極體。|magnet;generator
 An LED is a [diode] that gives off light.|LED 是一種會發光的二極體。|magnet;capacitor
 
-@transistor|n.|電晶體|3
+@transistor|n.|電晶體|3|semi
 The PLC output uses a [transistor], so it switches much faster than a relay.|這個 PLC 輸出點用電晶體，所以切換比繼電器快很多。|magnet;transformer
 A small [transistor] can switch a large current.|一顆小電晶體可以控制很大的電流。|magnet;generator
 A single modern chip can contain billions of tiny [transistors].|一顆現代晶片裡可以有數十億顆微小的電晶體。|magnet;generator
 The power [transistor] needs a heat sink because it gets hot.|功率電晶體會發熱，所以需要散熱片。|magnet;buzzer
 We use [transistor] outputs for the servo pulse signals.|伺服的脈波訊號我們用電晶體輸出。|magnet;generator
 A shorted [transistor] kept the valve on all the time.|一顆短路的電晶體讓電磁閥一直處於開啟狀態。|magnet;generator
+Each new node makes the [transistor] smaller, faster, and less power-hungry.|每個新製程節點都讓電晶體更小、更快、更省電。|cassette;furnace
+The [transistors] are built in the silicon first, and the metal wires come later.|電晶體先做在矽裡，之後才做金屬導線。|reticle;polishing pad
+A [transistor] works like a tiny switch with a gate that opens and closes it.|電晶體就像一個微小的開關，由閘極控制開和關。|wafer;dopant
 
 @circuit board|n.|電路板|1
 The [circuit board] inside the controller is covered with dust.|控制器裡面的電路板布滿灰塵。|electric shock;voltage drop
@@ -280,13 +289,16 @@ The supplier solders all the chips onto the [circuit board] by machine.|供應�
 A burn mark on the [circuit board] showed where the short circuit was.|電路板上的燒痕顯示短路發生的位置。|power strip;extension cord
 Every [circuit board] is tested before it is installed in the machine.|每片電路板在裝進機器之前都要測試。|power outage;magnetic field
 
-@chip#1|n.|晶片|1
+@chip#1|n.|晶片|1|semi
 The factory that makes these [chips] needs extremely clean rooms.|製造這些晶片的工廠需要極度潔淨的無塵室。|magnet;fuse
 The main [chip] on the board controls all the inputs and outputs.|板子上的主晶片控制所有輸入輸出。|magnet;fuse
 Taiwan makes most of the world's advanced [chips].|全世界大部分的先進晶片是台灣製造的。|magnet;electrician
 Static electricity can destroy a [chip] in an instant.|靜電可以瞬間毀掉一顆晶片。|magnet;conduit
 The memory [chip] stores the machine parameters even when the power is off.|記憶體晶片在斷電時也能保存機台參數。|magnet;plug
 This sensor has a small [chip] that processes the signal.|這顆感測器內有一顆小晶片處理訊號。|magnet;plug
+Hundreds of [chips] are made on one wafer at the same time.|一片晶圓上會同時做出數百顆晶片。|foundry;furnace
+A modern [chip] is built layer by layer in more than a thousand steps.|現代的晶片要經過一千多個步驟，一層一層做出來。|cleanroom;solvent
+This [chip] failed the test because of a short between two metal lines.|這顆晶片沒有通過測試，因為兩條金屬線之間短路。|etchant;foundry
 
 @LED|n.|發光二極體；LED|1
 A green [LED] shows that the sensor detects the target.|綠色 LED 亮代表感測器偵測到目標物。|plug;magnet
@@ -638,7 +650,7 @@ The [electrical tape] on the old joint was dry and falling off.|舊接頭上的�
 Bring a roll of [electrical tape] and some cable ties to the site.|帶一捲電火布和一些束線帶到現場。|heat sink;cooling fan
 Heat shrink tubing looks neater than [electrical tape].|熱縮套管看起來比電火布整齊。|solar panel;light bulb
 
-@copper|n.|銅|2|mat
+@copper|n.|銅|2|mat,semi
 Most power cables are made of [copper] because it conducts well.|大部分電源電纜用銅做，因為導電性好。|rubber;steel
 The price of [copper] went up 20 percent this year.|今年銅價漲了兩成。|insulation;frequency
 Thieves stole the [copper] cables from the construction site.|小偷偷走了工地的銅電纜。|polarity;insulation
@@ -648,6 +660,9 @@ The ground bar in the panel is a strip of solid [copper].|電控箱裡的接地�
 Pure [copper] is soft and ductile, so it can be drawn into fine wire.|純銅又軟又有延展性，所以可以抽成細線。|glass;tungsten
 Cold working makes [copper] harder but lowers its conductivity slightly.|冷加工使銅變硬，但會稍微降低導電率。|rubber;ceramic
 Add tin to [copper], and you get bronze.|在銅裡加入錫，就得到青銅。|iron;zinc
+Most chips use [copper] for the wires because its resistance is lower than aluminum's.|大多數晶片用銅做導線，因為它的電阻比鋁低。|photoresist;quartz
+[Copper] is hard to etch with plasma, so we polish it instead.|銅很難用電漿蝕刻，所以我們改用研磨。|photoresist;polysilicon
+A barrier layer keeps the [copper] wires from spreading into the oxide.|阻障層防止銅導線擴散到氧化層裡。|argon;quartz
 
 @grounding|n.|接地|2|safety
 Proper [grounding] of the machine protects people from electric shock.|機器確實接地，可以保護人員不會觸電。|polarity;voltage drop
@@ -1270,13 +1285,16 @@ Clean the [float switch] so the sludge does not stop it from moving.|清潔浮�
 The coolant tank has two [float switches], one for high and one for low level.|切削液槽有兩個浮球開關，一個測高液位，一個測低液位。|heat sink;cable gland
 The cable of the [float switch] was too short to reach the bottom.|浮球開關的線太短，到不了底部。|cable gland;power outage
 
-@integrated circuit|n.|積體電路（IC）|3
+@integrated circuit|n.|積體電路（IC）|3|semi
 An [integrated circuit] contains many transistors on one small chip.|一顆積體電路在一小片晶片上包含許多電晶體。|power factor;solar panel
 The [integrated circuit] on the board got too hot and failed.|板子上的積體電路過熱壞掉了。|power factor;cable gland
 Taiwan is one of the biggest [integrated circuit] producers in the world.|台灣是全世界最大的積體電路生產地之一。|power factor;solar panel
 Handle the [integrated circuit] carefully to avoid bending its pins.|小心拿積體電路，避免把接腳弄彎。|power factor;light bulb
 This [integrated circuit] controls the speed of the small DC motor.|這顆積體電路控制小型直流馬達的速度。|power factor;solar panel
 The engineer replaced the [integrated circuit] and the board worked again.|工程師換掉那顆積體電路，板子又能用了。|power factor;conduit
+The first [integrated circuit] in 1958 had only a few parts on one piece of germanium.|1958 年的第一顆積體電路，在一片鍺上只有幾個元件。|wet bench;light source
+An [integrated circuit] is made by adding, printing, and etching many thin layers.|積體電路是經過沉積、印製圖形和蝕刻許多薄層做成的。|carrier gas;polishing pad
+Before this [integrated circuit], we needed fifty separate transistors to do the same job.|在這顆積體電路出現之前，我們需要五十顆獨立的電晶體才能做同樣的事。|air shower;scribe line
 
 @firmware|n.|韌體|3|it,service
 Update the [firmware] of the inverter before connecting it to the network.|變頻器連上網路前，先更新它的韌體。|insulation;magnet
