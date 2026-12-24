@@ -11,11 +11,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 
 def parse(wdir):
-    tags, words, gloss, errs, seen = [], [], {}, [], {}
+    tags, words, gloss, errs, seen, group = [], [], {}, [], {}, ''
     for line in open(os.path.join(wdir, '_tags.txt'), encoding='utf-8'):
         line = line.strip()
-        if line and not line.startswith('#'):
-            k, n = line.split('|'); tags.append({'k': k, 'n': n})
+        if line.startswith('='):
+            group = line[1:].strip()
+        elif line and not line.startswith('#'):
+            k, n = line.split('|'); tags.append({'k': k, 'n': n, 'g': group})
     keys = {t['k'] for t in tags}
     for f in os.listdir(wdir):
         if f.endswith('.txt') and not f.startswith('_') and f != 'README.txt' and f[:-4] not in keys:

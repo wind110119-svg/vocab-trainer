@@ -5,7 +5,7 @@
 ## 背景
 - 這是使用者自己用的 iOS PWA，用來增加英文詞彙量。使用者是台灣液壓精密機械公司研發部的機械設計工程師，詞彙量不大。例句盡量貼近製造業、機械、商務往來的實際情境（生活類主題除外，見下方主題表）。
 - 題型：畫面顯示一句英文，答案處是空格，下方三個單字選項。中文翻譯在答對後才顯示，所以「只看英文」時答案必須唯一。
-- 格式與建置規則：`src/words/README.txt`（格式）、`src/build.py`（建置與檢查）、`src/words/_tags.txt`（主題代號）。開始前先讀這幾個檔案，並看 `src/words/link.txt`、`buy.txt`、`hyd.txt` 當範例。
+- 格式與建置規則：`src/words/README.txt`（格式）、`src/build.py`（建置與檢查）、`src/words/_tags.txt`（主題代號與首頁分類）。開始前先讀這幾個檔案，並看 `src/words/link.txt`、`buy.txt`、`hyd.txt` 當範例。
 - 這個主題的檔案是 `src/words/＜代號＞.txt`。
 
 ## 數量
@@ -41,7 +41,7 @@
    - 重新建置時如果出現「已經在 ○○ 定義過」，表示其他對話剛加了同一個字：刪掉自己這張卡，改在對方那張卡的第 5 欄加上自己的主題代號，並從自己的句子挑 3–4 句補到對方那張卡的最後面，總數不超過 15 句。
    - 你在其他主題檔補句子時，可能有另一個對話正在改同一個檔案的干擾項。衝突時，原有的句子保留對方的版本，再把你的代號和新句子加回去。
    - `_gloss.txt` 衝突時，兩邊新增的行都保留，刪掉重複的行。
-5. 不要修改 `src/template.html`、`src/sw.template.js`、`src/build.py`、這份說明。需要改的話，告訴使用者原因就好。
+5. 不要修改 `src/template.html`、`src/sw.template.js`、`src/build.py`、`src/words/_tags.txt`、這份說明。需要改的話，告訴使用者原因就好。
 6. 如果對話快滿了還沒做完：先把已完成、通過 build.py 檢查的部分推送，再告訴使用者做到哪張卡、下一個對話要從哪裡繼續。
 
 ## 完成後回報
@@ -79,4 +79,9 @@
 | prep | 介係詞 | 介係詞與介係詞片語（in, on, at, by, within, during, throughout, according to, instead of…）。三選一很適合，多利用介係詞之間的差異出題。常用的可能不到 150，以實際數量為準。 |
 | phv | 片語動詞 | 工作與日常常用片語動詞（set up, carry out, figure out, look into, follow up, put off, run out of…）。答案是整個片語，干擾項也用片語動詞。 |
 | idiom | 慣用片語 | 商務與日常常用的固定說法（in terms of, as a result of, on behalf of, in charge of, ahead of schedule, so far…）。和 link、prep 重複的不要再收。 |
+| mat | 材料 | 金屬與其他工程材料、材料性質、熱處理、材質證明（carbon steel, alloy, yield strength, ductile, brittle, fatigue, microstructure, specimen…），也收先進材料（ceramic, silicon carbide, thin film, composite…）。塑膠成型用字已在 plastic。 |
+| rd | 研發與專利 | 產品研發、概念設計、模擬、測試驗證、專利與智慧財產（concept, feasibility, simulation, prototype, hypothesis, validate, patent, claim, infringement…）。 |
+| semi | 半導體製程 | 晶圓廠前段製程與產業用語（wafer, foundry, fab, node, lithography, photoresist, etching, deposition, doping, cleanroom, yield…）。mask（光罩）、recipe（製程配方）、chip（晶片）這類字在其他主題是別的意思，要拆卡。 |
+| pack | 封裝測試 | 半導體後段：切割、黏晶、打線、覆晶、壓模、植球、測試與可靠度（dicing, die attach, wire bonding, flip chip, underfill, molding compound, warpage, burn-in, probe card…）。前段製程用字放 semi。 |
+| auto | 精密設備與自動化 | 半導體與精密設備的構造、真空、運動控制、機器人、機器視覺、設備性能（vacuum pump, load lock, servo, linear motor, end effector, machine vision, repeatability, uptime, footprint…）。已在 mech、elec、hyd、mfg 的字不要重複定義。 |
 | confuse | 易混淆字 | 拼字或意思容易混淆的字組（affect/effect, ensure/insure, loose/lose, advice/advise, principal/principle, lie/lay…）。干擾項優先用同一組的混淆字，這是這個主題的重點。常用的可能不到 150，以實際數量為準。 |
