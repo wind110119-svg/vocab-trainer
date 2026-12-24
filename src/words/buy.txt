@@ -84,7 +84,7 @@ The rental company holds a [deposit] on your credit card until you bring back th
 You get the full [deposit] back if there are no new scratches on the car.|如果車子沒有新刮痕，押金會全額退還。|license plate;fare
 I paid a small [deposit] so the dealer would hold the car for me until Monday.|我付了一點訂金，請車商幫我把車保留到星期一。|toll;parking fee
 
-@invoice|n./v.|發票；請款單|1
+@invoice|n./v.|發票；請款單|1|news
 We will send the [invoice] by email after the goods are shipped.|貨出了之後，我們會用 email 寄請款單。|quote;inquiry
 Please pay the [invoice] within 30 days to avoid a late fee.|請在 30 天內支付這張請款單，以免產生滯納金。|quote;sample
 Accounting needs the original [invoice] for tax purposes.|會計因報稅需要發票正本。|catalog;sample
@@ -93,6 +93,9 @@ The [invoice] number must appear on your payment.|付款時請註明請款單號
 Please [invoice] us now for the first half of the order.|請先就前一半的訂單向我們請款。|deliver;negotiate
 The amount on the [invoice] does not match the purchase order.|請款單上的金額和採購單不符。|catalog;sample
 Our accounting department pays all [invoices] on the 25th of each month.|我們會計部每月 25 號支付所有請款單。|quote;catalog
+Book each [invoice] in the month when the goods arrive, not when we pay it.|每張發票要在貨到的那個月入帳，而不是付款的時候。|dividend;salary
+The tax office found that the company had used fake [invoices] to hide its profit.|國稅局發現這家公司用假發票來隱藏獲利。|quota;shareholder
+Accounting cannot close the month, because three supplier [invoices] are still missing.|會計無法結帳，因為還缺三張供應商發票。|dividend;asset
 
 @supplier|n.|供應商|1|env
 We need to find a new [supplier] for hydraulic hoses.|我們需要找新的液壓軟管供應商。|invoice;sample
@@ -1048,13 +1051,16 @@ Please check the [statement] and confirm the balance.|請核對對帳單並確�
 The bank [statement] shows the money arrived on May 5.|銀行對帳單顯示款項 5 月 5 日入帳。|requisition;SKU
 The amounts on our [statement] and yours don't match.|我們和你們對帳單上的金額不一致。|requisition;concession
 
-@reconcile#1|v.|對帳；核對使一致|3
+@reconcile#1|v.|對帳；核對使一致|3|news
 We [reconcile] our accounts with each supplier every month.|我們每個月跟每家供應商對帳。|outsource;expedite
 Accounting is [reconciling] the bank statement with the invoices.|會計正在把銀行對帳單和請款單對帳。|outsource;expedite
 We couldn't [reconcile] the two lists because one invoice was missing.|少了一張請款單，所以兩份清單對不起來。|outsource;expedite
 Please [reconcile] the differences before the end of the year.|請在年底前把差額對清楚。|outsource;expedite
 It took two days to [reconcile] the inventory with the system.|花了兩天才把實際庫存和系統對清楚。|outsource;expedite
 The accounts must be [reconciled] before we close the books.|結帳前帳目必須對清楚。|outsource;expedite
+At month end, the accountant [reconciles] the ledger with the bank statement.|月底時，會計會把帳簿和銀行對帳單核對。|invest;borrow
+The auditor could not [reconcile] the cash count with the amount in the books.|會計師點完現金，和帳上的金額怎麼也對不起來。|invest;donate
+We found the $90 error when we [reconciled] the two reports line by line.|我們把兩份報表逐行核對時，找到了那 90 美元的錯誤。|borrow;deposit
 
 @settle#1|v.|結清（帳款）；解決（爭議）|2
 Please [settle] the invoice by the end of the month.|請在月底前結清這張請款單。|outsource;expedite
@@ -1064,21 +1070,27 @@ All bills must be [settled] before we sign the new contract.|簽新合約前所�
 They [settled] the claim by sending us new parts.|他們寄新零件給我們，了結了這次索賠。|outsource;expedite
 How would you like to [settle] the balance, by check or wire transfer?|尾款您想怎麼結，支票還是電匯？|outsource;evaluate
 
-@accounts payable|n.|應付帳款|3
+@accounts payable|n.|應付帳款|3|news
 Please send your invoice to [accounts payable], not to the buyer.|請款單請寄到應付帳款部門，不要寄給採購。|accounts receivable;approved vendor list
 Our [accounts payable] went up because we bought more steel.|因為多買了鋼材，我們的應付帳款增加了。|accounts receivable;approved vendor list
 [Accounts payable] pays suppliers every Friday after the invoices are checked.|應付帳款部門在核對請款單後，每週五付款給供應商。|accounts receivable;approved vendor list
 We have NT$2 million in [accounts payable] due this month.|我們這個月有新台幣 200 萬元的應付帳款到期。|approved vendor list;cost breakdown
 Please ask [accounts payable] when our payment will be made.|請問一下貴公司應付帳款部門，我們的款項什麼時候會付。|approved vendor list;order confirmation
 The [accounts payable] team checks each invoice against the PO.|應付帳款組會把每張請款單和採購單核對。|approved vendor list;cost breakdown
+The month's supplier bills are recorded as [accounts payable] until we pay them.|這個月的供應商帳單在付款之前，都記為應付帳款。|accounts receivable;fixed asset
+By paying suppliers later, the retailer let its [accounts payable] grow to $2 billion.|這家零售商延後付款給供應商，應付帳款增加到 20 億美元。|gross margin;accounts receivable
+[Accounts payable] is a liability, because it is money we owe.|應付帳款是負債，因為那是我們欠別人的錢。|accounts receivable;net profit
 
-@accounts receivable|n.|應收帳款|3
+@accounts receivable|n.|應收帳款|3|news
 Our [accounts receivable] are too high; many customers pay late.|我們的應收帳款太高了，很多客戶付款延遲。|accounts payable;approved vendor list
 [Accounts receivable] sends reminders to customers with overdue invoices.|應收帳款部門會提醒有逾期請款單的客戶。|accounts payable;approved vendor list
 We collected 90% of our [accounts receivable] by the end of the year.|年底前我們收回了 90% 的應收帳款。|accounts payable;cost breakdown
 The bank looks at our [accounts receivable] before giving us a loan.|銀行在放款前會看我們的應收帳款。|approved vendor list;cost breakdown
 A large customer owes us NT$5 million, which is half of our [accounts receivable].|一位大客戶欠我們 500 萬元，佔我們應收帳款的一半。|accounts payable;cost breakdown
 Please contact [accounts receivable] if you have questions about our invoice.|對我們的請款單有疑問，請聯絡我們的應收帳款部門。|accounts payable;approved vendor list
+[Accounts receivable] is an asset, because it is money that customers owe us.|應收帳款是資產，因為那是客戶欠我們的錢。|accounts payable;income tax
+Sales look strong, but [accounts receivable] grew even faster, so many customers have not paid yet.|銷售看起來很強，但應收帳款增加得更快，表示很多客戶還沒付款。|accounts payable;gross margin
+The company sold its [accounts receivable] to a bank to get the customers' money early.|該公司把應收帳款賣給銀行，提早拿到客戶的貨款。|accounts payable;income tax
 
 @cash on delivery|n.|貨到付款（COD）|2
 For small orders, we ask for [cash on delivery].|小額訂單我們要求貨到付款。|volume discount;cost breakdown
@@ -1104,7 +1116,7 @@ Is the [handling fee] included in the quote?|報價有含手續費嗎？|order c
 The courier added a [handling fee] for the oversize box.|快遞公司因為箱子超大加收手續費。|volume discount;order confirmation
 Returns are accepted, but a 10% [handling fee] will be charged.|可以退貨，但會收取 10% 的手續費。|volume discount;cost breakdown
 
-@deduct|v.|扣除|3|hr
+@deduct|v.|扣除|3|hr,news
 Please [deduct] the deposit from the final invoice.|請從最後一張請款單中扣除訂金。|outsource;acknowledge
 We [deducted] 5% because the delivery was late.|因為交貨延遲，我們扣了 5%。|outsource;acknowledge
 The bank charges were [deducted] from our payment.|銀行手續費從我們的款項中扣掉了。|outsource;acknowledge
@@ -1114,6 +1126,9 @@ After we [deduct] the discount, the total is $4,560.|扣掉折扣後，總額是
 The company [deducts] the insurance fee from my salary every month.|公司每個月會從我的薪水扣掉保險費。|receive;add
 If you take unpaid leave, a day's pay will be [deducted].|如果你請無薪假，會被扣一天的薪水。|donate;add
 Is it legal to [deduct] money from my pay because I was five minutes late?|因為我遲到五分鐘就扣薪水，這樣合法嗎？|borrow;earn
+You can [deduct] the cost of training from your profit before tax is calculated.|計算稅額之前，可以先把訓練費用從獲利中扣除。|donate;borrow
+After [deducting] interest and tax, the company earned just $3 million.|扣除利息和稅金後，該公司只賺了三百萬美元。|include;predict
+Donations to schools can be [deducted], so you pay less income tax.|捐款給學校可以列舉扣除，這樣繳的所得稅就比較少。|exceed;delay
 
 @waive|v.|免除；放棄（權利、費用）|3
 The supplier agreed to [waive] the setup fee.|供應商同意免收開機費。|outsource;expedite
