@@ -16,7 +16,7 @@
 
 ## 建置
 ```
-pip install wordfreq   # 選用，用來計算通用頻率
+pip install wordfreq   # 必要：難度分階和新字順序用的使用頻率（環境不允許時加 --break-system-packages）
 python3 src/build.py
 ```
 

@@ -5,10 +5,18 @@ import json, re, sys, os, datetime
 from collections import Counter
 try:
     from wordfreq import zipf_frequency
-except ImportError:
-    zipf_frequency = lambda w, l: 0
+except ImportError:  # 沒有頻率資料，難度分階和新字順序都會錯，所以不能建置
+    sys.exit('缺少 wordfreq，請先執行：pip install --break-system-packages wordfreq')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
+
+# app 顯示的難度分四階：1 頻繁、2 常用、3 中階、4 少見。題庫檔的難度（1 常見、2 中等、3 較少見）是人工判斷：
+# 3 直接是少見；1 和 2 合起來，依「使用頻率＋人工難度」重新分成三階。
+# 片語的頻率是用單字推算的、多義字的第二個以後意思查不到各自的頻率，都會偏高，所以扣分。
+def score(w):
+    return round(zipf_frequency(w['w'], 'en') + (w['lv'] == 1) - .8 * bool(re.search('[ -]', w['w'])) - .8 * (w['sn'] > 1), 2)
+def tier(w):
+    return 4 if w['lv'] == 3 else 1 if w['f'] >= 4.8 else 2 if w['f'] >= 3.9 else 3
 
 def parse(wdir):
     tags, words, gloss, errs, seen, group = [], [], {}, [], {}, ''
@@ -80,7 +88,7 @@ def parse(wdir):
             for d in s['d']:
                 if d not in gloss:
                     errs.append(f"{w['id']}: 干擾項 '{d}' 沒有中文（在 _gloss.txt 用 ! 行補上）")
-        w['f'] = round(zipf_frequency(w['w'], 'en'), 2)
+        w['f'] = score(w); w['lv'] = tier(w)
     return tags, words, gloss, errs
 
 # 同一個干擾項在一個主題檔裡最多佔幾成（功能詞本來字就少，放寬）；看太多次，不懂答案也能用刪去法猜
@@ -106,4 +114,5 @@ sw = open(os.path.join(SRC, 'sw.template.js'), encoding='utf-8').read().replace(
 open(os.path.join(ROOT, 'sw.js'), 'w', encoding='utf-8').write(sw)
 print('build', build, '|', len(words), '張卡', sum(len(w['s']) for w in words), '句',
       dict(Counter(t for w in words for t in w['t'])))
+print('難度', '、'.join(f"{n} {sum(w['lv'] == i for w in words)}" for i, n in enumerate(('頻繁', '常用', '中階', '少見'), 1)))
 print('\n'.join(overused(words)))

@@ -212,7 +212,7 @@ const GL = D.gloss;
 const WORDS = D.words;
 const BYID = Object.fromEntries(WORDS.map(w => [w.id, w]));
 const TAGN = Object.fromEntries(D.tags.map(t => [t.k, t.n]));
-const LV = {1:'常見',2:'中等',3:'較少見'};
+const LV = {1:'頻繁',2:'常用',3:'中階',4:'少見'};
 const DAY = 864e5, KEY = 'vocab-v1';
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -221,8 +221,10 @@ const H4 = 4 * 36e5;
 const today0 = () => { const d = new Date(Date.now() - H4); d.setHours(0,0,0,0); return d.getTime() + H4; };
 const dstr = () => { const d = new Date(Date.now() - H4); return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(); };
 
-let S = {p:{}, cfg:{tags:['link','buy','hyd'], lv:[1,2], per:20, nw:10, voice:'', rate:0.9, auto:true}, day:{d:'',n:0,x:0}, flags:[], t:0};
-try { const j = JSON.parse(localStorage.getItem(KEY) || 'null'); if (j && j.p) S = {...S, ...j, cfg:{...S.cfg, ...j.cfg}}; } catch (e) {}
+// 難度從三階改成四階：舊的「常見」→頻繁＋常用、「中等」→常用＋中階、「較少見」→少見
+const lv4 = c => !c || c.lv4 || !c.lv ? c : {...c, lv4:1, lv:[1,2,3,4].filter(x => c.lv.some(o => [[1,2],[2,3],[4]][o-1].includes(x)))};
+let S = {p:{}, cfg:{tags:['link','buy','hyd'], lv:[1,2], lv4:1, per:20, nw:10, voice:'', rate:0.9, auto:true}, day:{d:'',n:0,x:0}, flags:[], t:0};
+try { const j = JSON.parse(localStorage.getItem(KEY) || 'null'); if (j && j.p) S = {...S, ...j, cfg:{...S.cfg, ...lv4(j.cfg)}}; } catch (e) {}
 // 今日計數：n 新學字數、x 額外新字額度、r 練習輪數、q 作答題數（一天從凌晨 4 點起算）
 function fixDay(){ if (S.day.d !== dstr()) S.day = {d:dstr(), n:0, x:0, r:0, q:0}; }
 fixDay();
@@ -332,7 +334,7 @@ function renderHome(){
       : `<span class="chip soon">${esc(t.n)}<small>製作中</small></span>`; };
   $('tags').innerHTML = GROUPS.map(g => { const ts = D.tags.filter(t => t.g === g), on = ts.filter(t => S.cfg.tags.includes(t.k)).length, op = openGroups().includes(g);
     return `<div class="grp"><button class="gh" data-g="${esc(g)}" aria-expanded="${op}">${esc(g)}<small${on ? ' class="on"' : ''}>${on ? `已選 ${on}／${ts.length}` : `${ts.length} 個主題`}</small><i aria-hidden="true">${op ? '－' : '＋'}</i></button>${op ? `<div class="chips">${ts.map(chip).join('')}</div>` : ''}</div>`; }).join('');
-  $('lvs').innerHTML = [1,2,3].map(l => `<button class="chip" data-l="${l}" aria-pressed="${S.cfg.lv.includes(l)}">${LV[l]}</button>`).join('');
+  $('lvs').innerHTML = [1,2,3,4].map(l => `<button class="chip" data-l="${l}" aria-pressed="${S.cfg.lv.includes(l)}">${LV[l]}</button>`).join('');
   $('per').value = S.cfg.per; $('nw').value = S.cfg.nw; $('rate').value = S.cfg.rate; $('rateV').textContent = S.cfg.rate + '×'; $('auto').checked = S.cfg.auto;
   $('fcount').textContent = S.flags.length ? `（${S.flags.length}）` : '';
   if (typeof setSync === 'function') setSync();
@@ -373,7 +375,7 @@ $('rs').onclick = () => {
     for (const id in j.p) if (BYID[id] && (!S.p[id] || (j.p[id].t||0) > (S.p[id].t||0))) { S.p[id] = j.p[id]; n++; }
     if (j.hist) { const m = {}; for (const h of readJ(HISTKEY).concat(j.hist)) m[h.sid] = h; writeJ(HISTKEY, Object.values(m)); }
     if (j.day && j.day.d === dstr()) S.day = {...j.day, n:Math.max(j.day.n, S.day.n)};
-    if (j.flags) S.flags = migrateFlags(j.flags); if (j.cfg) S.cfg = {...S.cfg, ...j.cfg}; putCfg(); loadVoices(); renderHome(); toast(`已還原 ${n} 個字的紀錄`);
+    if (j.flags) S.flags = migrateFlags(j.flags); if (j.cfg) S.cfg = {...S.cfg, ...lv4(j.cfg)}; putCfg(); loadVoices(); renderHome(); toast(`已還原 ${n} 個字的紀錄`);
   } catch (e) { toast('備份內容格式不對'); }
 };
 
