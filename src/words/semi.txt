@@ -851,7 +851,7 @@ The signal changes from layer 1 to layer 4 through a [via].|訊號經由導通�
 Place several [vias] under the hot chip to carry the heat to the back of the board.|在發熱的晶片底下放幾個導通孔，把熱導到板子背面。|fuse;silkscreen
 Do not put an open [via] in a pad, because the solder will run down into the hole.|不要在銲墊上放沒塞孔的導通孔，因為錫會往孔裡流。|jumper;fiducial
 
-@bias|n.|偏壓|3
+@bias#1|n.|偏壓|3
 A higher [bias] pulls the ions toward the wafer with more force.|偏壓越高，就會用更大的力量把離子拉向晶圓。|humidity;wavelength
 We lowered the [bias] power to reduce plasma damage on the wafer.|我們降低偏壓功率，以減少晶圓上的電漿損傷。|solar panel;labor
 With no [bias] on the wafer, the ions hit it with little energy.|晶圓上沒有偏壓時，離子撞擊的能量很小。|scratch;photoresist
