@@ -1,0 +1,127 @@
+機械通用（mech）｜目前 236 張｜建議加入後 362 張
+新增|engineer|n.|工程師|1|A|
+新增|rotation|n.|旋轉|1|A|
+新增|hex nut|n.|六角螺帽|1|A|
+新增|socket head cap screw|n.|內六角承窩頭螺絲|1|A|
+新增|lock nut|n.|防鬆螺帽|1|A|
+新增|snap ring|n.|扣環；C 型扣環|2|A|
+新增|dowel pin|n.|定位銷|2|A|
+新增|ball bearing|n.|滾珠軸承|2|A|
+新增|roller bearing|n.|滾子軸承|2|A|
+新增|spur gear|n.|正齒輪|2|A|
+新增|gear ratio|n.|齒輪比；減速比|2|A|
+新增|gear tooth|n.|輪齒|2|A|
+新增|linkage|n.|連桿機構|2|A|
+新增|bolted joint|n.|螺栓接合|2|A|
+新增|stopper|n.|擋塊；止動件|2|A|
+新增|torsion|n.|扭轉|2|A|
+新增|bending moment|n.|彎矩|2|A|
+新增|actuation|n.|致動；作動|2|A|
+新增|machine element|n.|機械元件；機件|1|B|
+新增|rubber pad|n.|橡膠墊|1|B|
+新增|thrust bearing|n.|止推軸承|2|B|
+新增|bearing seat|n.|軸承座；軸承安裝面|2|B|
+新增|helical gear|n.|螺旋齒輪|2|B|
+新增|bevel gear|n.|傘齒輪|2|B|
+新增|planetary gear|n.|行星齒輪|2|B|
+新增|eccentric shaft|n.|偏心軸|2|B|
+新增|crank|n.|曲柄；曲軸把手|2|B|
+新增|stud|n.|雙頭螺栓；螺樁|2|B|
+新增|lock washer|n.|彈簧墊圈；防鬆墊圈|2|B|
+新增|threadlocker|n.|螺絲防鬆膠|2|B|
+新增|gusset|n.|補強角板|2|B|
+新增|wear plate|n.|耐磨板|2|B|
+新增|universal joint|n.|萬向接頭|2|B|
+新增|rack and pinion|n.|齒條與小齒輪（機構）|2|B|
+新增|torsion spring|n.|扭力彈簧|2|B|
+新增|disc spring|n.|碟形彈簧|2|B|
+新增|yoke|n.|軛；叉形接頭|2|B|
+新增|ratchet|n.|棘輪|2|B|
+新增|oil seal|n.|油封|2|B|
+新增|grease fitting|n.|黃油嘴|2|B|
+掛代號|cylinder|n.|油壓缸；氣缸；缸|1|A|原在 hyd.txt（@cylinder#1）
+掛代號|piston|n.|活塞|2|A|原在 hyd.txt
+掛代號|pump|n.|泵浦；幫浦|1|A|原在 hyd.txt
+掛代號|valve|n.|閥|1|A|原在 hyd.txt
+掛代號|seal|n./v.|油封；密封|1|A|原在 hyd.txt（@seal#1）
+掛代號|O-ring|n.|O 型環|1|A|原在 hyd.txt
+掛代號|actuator|n.|致動器；執行元件|2|A|原在 hyd.txt
+掛代號|stroke|n.|行程|2|A|原在 hyd.txt（@stroke#1）
+掛代號|displacement|n.|位移|3|A|原在 math.txt（@displacement#2）
+掛代號|mass|n.|質量|2|A|原在 math.txt（@mass#1）
+掛代號|gravity|n.|重力|1|A|原在 math.txt
+掛代號|weight|n.|重量；體重|1|A|原在 confuse.txt
+掛代號|balance|n./v.|平衡|2|A|原在 math.txt（@balance#2）
+掛代號|speed|n.|速度；速率|1|A|原在 math.txt
+掛代號|rpm|n.|每分鐘轉數（轉速單位）|2|A|原在 math.txt
+掛代號|power|n.|電源；電力；功率|1|A|原在 elec.txt（@power#1）
+掛代號|length|n.|長度|1|A|原在 drawing.txt
+掛代號|width|n.|寬度|1|A|原在 drawing.txt
+掛代號|height|n.|高度|1|A|原在 drawing.txt
+掛代號|depth|n.|深度|1|A|原在 drawing.txt
+掛代號|angle|n.|角度|1|A|原在 drawing.txt
+掛代號|hole|n.|孔|1|A|原在 drawing.txt
+掛代號|runout|n.|偏擺；跳動|3|A|原在 drawing.txt
+掛代號|perpendicular|adj.|垂直的（互成直角）|2|A|原在 drawing.txt
+掛代號|parallel|adj.|平行的|2|A|原在 drawing.txt
+掛代號|surface finish|n.|表面粗糙度；表面加工品質|2|A|原在 drawing.txt
+掛代號|interference fit|n.|干涉配合；緊配合|3|A|原在 drawing.txt
+掛代號|clearance fit|n.|間隙配合；鬆配合|3|A|原在 drawing.txt
+掛代號|bending|n.|彎曲；折彎|2|A|原在 math.txt
+掛代號|shear|v./n.|剪切；剪床|3|A|原在 mfg.txt
+掛代號|metal|n.|金屬|1|A|原在 mat.txt
+掛代號|plastic|n./adj.|塑膠；塑膠的|1|A|原在 plastic.txt
+掛代號|rubber|n.|橡膠|1|A|原在 chem.txt
+掛代號|yield strength|n.|降伏強度|3|A|原在 mat.txt
+掛代號|overheat|v.|過熱|2|A|原在 elec.txt
+掛代號|noise|n.|雜訊；噪音|1|A|原在 elec.txt
+掛代號|leak|n./v.|洩漏；漏（油、氣）|1|A|原在 hyd.txt
+掛代號|rust|n./v.|鏽；生鏽|1|A|原在 qc.txt
+掛代號|drawing|n.|圖面；工程圖|1|A|原在 drawing.txt
+掛代號|rivet|n./v.|鉚釘；鉚接|2|A|原在 mfg.txt
+掛代號|engine|n.|引擎；發動機|1|A|原在 car.txt
+掛代號|reinforce|v.|補強；強化|2|A|原在 mat.txt
+掛代號|hydraulic|adj.|液壓的；油壓的|1|B|原在 hyd.txt
+掛代號|pneumatic|adj.|氣壓的；氣動的|1|B|原在 hyd.txt
+掛代號|thrust|n.|推力|3|B|原在 hyd.txt
+掛代號|momentum|n.|動量|3|B|原在 math.txt（@momentum#2）
+掛代號|equilibrium|n.|平衡（狀態）|3|B|原在 math.txt
+掛代號|rotational|adj.|旋轉的；轉動的|3|B|原在 math.txt
+掛代號|angular|adj.|角度的；角的|3|B|原在 math.txt
+掛代號|velocity|n.|速度；流速|3|B|原在 hyd.txt
+掛代號|revolution|n.|（旋轉的）一圈；一轉|2|B|原在 math.txt（@revolution#1）
+掛代號|horsepower|n.|馬力|2|B|原在 math.txt
+掛代號|blind hole|n.|盲孔；不貫穿孔|3|B|原在 drawing.txt
+掛代號|through hole|n.|貫穿孔|2|B|原在 drawing.txt（@through hole#1）
+掛代號|tapped hole|n.|螺紋孔；攻牙孔|2|B|原在 drawing.txt
+掛代號|concentric|adj.|同心的|3|B|原在 drawing.txt
+掛代號|eccentric|adj.|偏心的|3|B|原在 math.txt（@eccentric#1）
+掛代號|roughness|n.|粗糙度|2|B|原在 drawing.txt
+掛代號|stack-up|n.|公差累積（tolerance stack-up）|3|B|原在 drawing.txt
+掛代號|tensile|adj.|拉伸的；抗拉的|3|B|原在 math.txt
+掛代號|iron|n.|鐵|1|B|原在 mat.txt（@iron#1）
+掛代號|copper|n.|銅|2|B|原在 elec.txt
+掛代號|tensile strength|n.|抗拉強度|3|B|原在 plastic.txt
+掛代號|elongation|n.|伸長率|3|B|原在 plastic.txt
+掛代號|buckling|n.|挫曲；壓彎|3|B|原在 mat.txt
+掛代號|contamination|n.|污染（油品）|3|B|原在 hyd.txt
+掛代號|bend|v./n.|折彎；彎曲|1|B|原在 mfg.txt
+掛代號|heat|n./v.|熱；熱量；加熱|1|B|原在 math.txt
+掛代號|expansion|n.|膨脹|2|B|原在 math.txt（@expansion#2）
+掛代號|thermal expansion|n.|熱膨脹|3|B|原在 mat.txt
+掛代號|sketch|n./v.|草圖；畫草圖|1|B|原在 drawing.txt
+掛代號|standard|n./adj.|標準；標準的|1|B|原在 drawing.txt
+掛代號|specification|n.|規格；規範|1|B|原在 qc.txt
+掛代號|lightweight|adj.|輕量的|2|B|原在 adj.txt
+掛代號|heavy-duty|adj.|重型的；耐操的|3|B|原在 adj.txt
+掛代號|jack|n.|千斤頂|2|B|原在 car.txt
+掛代號|hoist|n./v.|吊車；吊起|2|B|原在 mfg.txt
+掛代號|adhesive|n.|黏著劑；膠|2|B|原在 mfg.txt
+掛代號|axle|n.|車軸；輪軸|3|B|原在 car.txt
+掛代號|tie rod|n.|繫桿；拉桿|3|B|原在 hyd.txt
+掛代號|end cap|n.|端蓋|2|B|原在 hyd.txt
+掛代號|sandblast|v.|噴砂|3|B|原在 mfg.txt
+掛代號|black oxide|n.|發黑處理|3|B|原在 mfg.txt
+掛代號|hollow|adj.|中空的|3|B|原在 adj.txt
+掛代號|3D printing|n.|3D 列印|1|B|原在 plastic.txt
+拆卡|yield|v.|降伏（材料開始永久變形）|2|A|已有：yield#2 良率（qc.txt）、yield#3 禮讓；讓路（car.txt）、yield#1 殖利率；收益率（news.txt）
