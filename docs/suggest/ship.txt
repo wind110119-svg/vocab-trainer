@@ -1,0 +1,95 @@
+出貨與物流（ship）｜目前 162 張｜建議加入後 256 張
+新增|transport|v./n.|運輸；運送|1|A|
+新增|transportation|n.|運輸；交通運輸|1|A|
+新增|delivery date|n.|交貨日期；送達日期|1|A|
+新增|box|n.|箱子；盒子|1|A|
+新增|postage|n.|郵資|1|A|
+新增|post office|n.|郵局|1|A|
+新增|shipping cost|n.|運費|1|A|
+新增|expected|adj.|預計的|1|A|
+新增|aboard|adv./prep.|在（船、飛機、車）上|1|A|
+新增|wooden crate|n.|木箱|2|A|
+新增|exporter|n.|出口商|2|A|
+新增|importer|n.|進口商|2|A|
+新增|in transit|phr.|運送途中|2|A|
+新增|delivery address|n.|送貨地址|2|A|
+新增|customs duty|n.|關稅|2|A|
+新增|shipping company|n.|船公司；貨運公司|2|A|
+新增|shipping label|n.|出貨標籤；運單標籤|1|B|
+新增|stretch wrap|n.|（棧板用）伸縮膜|2|B|
+新增|packing material|n.|包裝材料|2|B|
+新增|handling instructions|n.|搬運注意事項|2|B|
+新增|port of loading|n.|裝貨港|2|B|
+新增|port of discharge|n.|卸貨港|2|B|
+新增|damaged in transit|phr.|運送途中受損|2|B|
+新增|stackable|adj.|可堆疊的|2|B|
+新增|barge|n.|駁船|2|B|
+新增|trucking|n.|卡車貨運|2|B|
+新增|last mile|n.|最後一哩（配送）|2|B|
+新增|cold chain|n.|冷鏈|2|B|
+新增|shock indicator|n.|震動指示標籤|2|B|
+新增|tail lift|n.|（卡車）尾門升降機|2|B|
+新增|roll-on/roll-off|adj.|（車輛）駛上駛下式的|2|B|
+新增|transit time|n.|運送時間|2|B|
+新增|short-shipped|adj.|短裝的；少出貨的|2|B|
+新增|drop shipment|n.|（由供應商）直接出貨|2|B|
+新增|export license|n.|出口許可證|2|B|
+新增|tare weight|n.|空重；皮重|2|B|
+新增|quay|n.|碼頭（岸壁）|2|B|
+掛代號|van|n.|廂型車|1|A|原在 car.txt
+掛代號|invoice|n./v.|發票；請款單|1|A|原在 buy.txt
+掛代號|quantity|n.|數量|1|A|原在 drawing.txt
+掛代號|purchase order|n.|採購單；訂單（PO）|1|A|原在 buy.txt
+掛代號|lost|adj.|迷路的；遺失的|1|A|原在 travel.txt
+掛代號|urgent|adj.|緊急的|1|A|原在 buy.txt
+掛代號|waterproof|adj.|防水的|2|A|原在 elec.txt
+掛代號|dimension|n.|尺寸|2|A|原在 mech.txt
+掛代號|length|n.|長度|1|A|原在 drawing.txt
+掛代號|width|n.|寬度|1|A|原在 drawing.txt
+掛代號|height|n.|高度|1|A|原在 drawing.txt
+掛代號|vehicle|n.|車輛；交通工具|2|A|原在 car.txt
+掛代號|vacuum|n.|真空；負壓|2|A|原在 hyd.txt
+掛代號|inspection|n.|檢驗；檢查|1|A|原在 qc.txt
+掛代號|accept|v.|接受|1|A|原在 mail.txt
+掛代號|forward|v.|轉寄|1|A|原在 mail.txt
+掛代號|airline|n.|航空公司|1|A|原在 travel.txt
+掛代號|airport|n.|機場|1|A|這次新增在 travel.txt
+掛代號|trailer|n.|拖車（被拉的車廂）|2|A|原在 car.txt（@trailer#1）
+掛代號|supplier|n.|供應商|1|A|原在 buy.txt
+掛代號|customer|n.|顧客；客人|1|A|原在 shop.txt
+掛代號|content|n.|含量；內容|2|A|原在 mat.txt
+掛代號|empty|adj.|空的|1|A|原在 adj.txt
+掛代號|full|adj.|滿的；完整的|1|A|原在 adj.txt（@full#1）
+掛代號|damaged|adj.|受損的；損壞的|1|A|原在 adj.txt
+掛代號|loss|n.|虧損；損失|1|A|原在 news.txt
+掛代號|plane|n.|飛機|1|B|原在 drawing.txt（@plane#2）
+掛代號|train|n.|火車；列車|1|B|原在 car.txt（@train#1）
+掛代號|hold up|phr. v.|耽擱；使延誤|2|B|原在 phv.txt
+掛代號|pallet jack|n.|棧板車；油壓拖板車|2|B|原在 site.txt
+掛代號|dolly|n.|（搬重物的）平台小車；滾輪台車|3|B|原在 site.txt
+掛代號|tarp|n.|防水布；帆布|2|B|原在 site.txt
+掛代號|wood|n.|木頭；木材|1|B|原在 mat.txt
+掛代號|highway|n.|高速公路；公路|1|B|原在 car.txt
+掛代號|distance|n.|距離|1|B|原在 car.txt
+掛代號|shock absorber|n.|緩衝器；避震器|2|B|原在 hyd.txt
+掛代號|sort|v.|挑選；分類|2|B|原在 qc.txt（@sort#1）
+掛代號|reject|v.|拒收；拒絕；退件|2|B|原在 buy.txt
+掛代號|confirm|v.|確認|1|B|原在 mail.txt
+掛代號|winch|n.|絞盤；捲揚機|3|B|原在 site.txt
+掛代號|loading dock|n.|卸貨平台；裝卸貨碼頭|2|B|原在 site.txt
+掛代號|humidity|n.|濕度|2|B|原在 chem.txt
+掛代號|rush order|n.|急單|2|B|原在 buy.txt
+掛代號|minimum order quantity|n.|最小訂購量（MOQ）|2|B|原在 buy.txt
+掛代號|purchase|v./n.|購買；採購（品）|1|B|原在 buy.txt
+掛代號|domestic|adj.|國內的|2|B|原在 travel.txt
+掛代號|exempt|adj./v.|豁免的；免除|3|B|原在 env.txt
+掛代號|flight|n.|班機；航班；飛行|1|B|原在 travel.txt
+掛代號|rope|n.|繩子；繩索|1|B|原在 sport.txt
+掛代號|hoist|n./v.|吊車；吊起|2|B|原在 mfg.txt
+掛代號|cross-functional|adj.|跨部門的；跨職能的|3|B|原在 meeting.txt
+掛代號|sanction|n./v.|制裁|3|B|原在 news.txt
+掛代號|export control|n.|出口管制|2|B|原在 semi.txt
+掛代號|restriction|n.|限制；管制|2|B|原在 world.txt
+掛代號|ownership|n.|所有權|2|B|原在 rd.txt
+拆卡|load|v.|裝（貨）|1|A|已有：load#1 負載；負荷；裝載（mech.txt）、load#2 載入；讀取（程式、頁面、檔案）（it.txt）
+拆卡|detention|n.|（貨櫃）延滯費；留置|2|B|已有：detention （放學後）留校察看；留校（campus.txt）
