@@ -1,0 +1,67 @@
+精密設備與自動化（auto）｜目前 330 張｜建議加入後 396 張
+新增|industrial robot|n.|工業機器人|1|A|
+新增|control system|n.|控制系統|1|A|
+新增|vision system|n.|視覺系統|2|A|
+新增|safety door|n.|安全門|2|A|
+新增|automatic mode|n.|自動模式|2|A|
+新增|manual mode|n.|手動模式|2|A|
+新增|machine builder|n.|設備製造商|1|B|
+新增|motion controller|n.|運動控制器|2|B|
+新增|rotary table|n.|旋轉平台|2|B|
+新增|linear stage|n.|線性平台；直線滑台|2|B|
+新增|pallet changer|n.|自動棧板交換裝置|2|B|
+新增|barcode reader|n.|條碼讀取器|2|B|
+新增|safety fence|n.|安全圍籬|2|B|
+新增|start button|n.|啟動按鈕|2|B|
+新增|absolute accuracy|n.|絕對精度|2|B|
+新增|force control|n.|力控制|2|B|
+新增|collision detection|n.|碰撞偵測|2|B|
+新增|offline programming|n.|離線編程|2|B|
+新增|error compensation|n.|誤差補償|2|B|
+新增|humanoid robot|n.|人形機器人|2|B|
+新增|pneumatic gripper|n.|氣動夾爪|2|B|
+新增|harmonic drive|n.|諧波減速機|2|B|
+新增|crossed roller bearing|n.|交叉滾子軸承|2|B|
+新增|abbe error|n.|阿貝誤差|2|B|
+新增|bakeout|n.|（真空）烘烤除氣|2|B|
+新增|fault tolerance|n.|容錯能力|2|B|
+掛代號|gear|n.|齒輪|1|A|原在 mech.txt（@gear#1）
+掛代號|belt|n.|皮帶；輸送帶|1|A|原在 mech.txt（@belt#1）
+掛代號|coupling|n.|聯軸器|2|A|原在 mech.txt
+掛代號|bearing|n.|軸承|1|A|原在 mech.txt
+掛代號|reducer|n.|減速機|2|A|原在 mech.txt
+掛代號|screw|n./v.|螺絲；鎖（螺絲、蓋子）|1|A|原在 mech.txt（@screw#1）
+掛代號|cylinder|n.|油壓缸；氣缸；缸|1|A|原在 hyd.txt（@cylinder#1）
+掛代號|pneumatic|adj.|氣壓的；氣動的|1|A|原在 hyd.txt
+掛代號|compressed air|n.|壓縮空氣|1|A|原在 hyd.txt
+掛代號|valve|n.|閥|1|A|原在 hyd.txt
+掛代號|pressure|n.|壓力|1|A|原在 hyd.txt
+掛代號|flow rate|n.|流量|1|A|原在 hyd.txt
+掛代號|hose|n.|軟管|1|A|原在 hyd.txt
+掛代號|wiring|n.|配線；線路|1|A|原在 elec.txt
+掛代號|power supply|n.|電源供應器；電源|1|A|原在 elec.txt
+掛代號|control panel|n.|控制盤；操作面板|1|A|原在 elec.txt
+掛代號|push button|n.|按鈕|1|A|原在 elec.txt
+掛代號|touch screen|n.|觸控螢幕|1|A|原在 elec.txt
+掛代號|network|n.|網路（系統）|1|A|原在 it.txt
+掛代號|program|n.|程式|1|A|原在 it.txt
+掛代號|software|n.|軟體|1|A|原在 it.txt
+掛代號|trial run|n.|試運轉；試跑|2|A|原在 service.txt
+掛代號|install|v.|安裝|1|A|原在 mech.txt
+掛代號|installation|n.|安裝|1|A|原在 service.txt
+掛代號|spare parts|n.|備品；備用零件|1|A|原在 service.txt
+掛代號|breakdown|n.|故障；停機|2|A|原在 mfg.txt
+掛代號|troubleshoot|v.|排除故障；找出問題並解決|2|A|原在 it.txt
+掛代號|operator|n.|操作員；作業員|1|A|原在 call.txt（@operator#2）
+掛代號|guard|n.|護罩；防護罩|2|A|原在 mech.txt
+掛代號|noise|n.|雜訊；噪音|1|A|原在 elec.txt
+掛代號|temperature|n.|溫度|1|A|原在 math.txt
+掛代號|thermal expansion|n.|熱膨脹|3|A|原在 mat.txt
+掛代號|natural frequency|n.|自然頻率|3|A|原在 rd.txt
+掛代號|damping|n.|阻尼；減振能力|3|A|原在 mat.txt
+掛代號|foundation|n.|地基；基礎|2|A|原在 service.txt
+掛代號|speed|n.|速度；速率|1|A|原在 math.txt
+掛代號|serial number|n.|序號|1|A|原在 service.txt
+掛代號|artificial intelligence|n.|人工智慧|1|A|原在 it.txt
+掛代號|dew point|n.|露點|3|A|原在 hyd.txt
+掛代號|helium|n.|氦|2|B|這次新增在 chem.txt
