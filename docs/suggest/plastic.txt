@@ -1,0 +1,81 @@
+塑膠與射出成型（plastic）｜目前 225 張｜建議加入後 305 張
+新增|injection molding machine|n.|射出成型機|1|A|
+新增|mold temperature|n.|模溫|1|A|
+新增|melt temperature|n.|熔膠溫度；料溫|1|A|
+新增|injection pressure|n.|射出壓力|1|A|
+新增|plastic bag|n.|塑膠袋|1|A|
+新增|mold change|n.|換模|2|A|
+新增|mold flow analysis|n.|模流分析|2|A|
+新增|engineering plastic|n.|工程塑膠|2|A|
+新增|venting|n.|排氣（模具）|2|A|
+新增|injection speed|n.|射出速度|1|B|
+新增|plastic part|n.|塑膠件|1|B|
+新增|mold maintenance|n.|模具保養|2|B|
+新增|drying time|n.|烘料時間；乾燥時間|2|B|
+新增|shrinkage rate|n.|縮水率；收縮率|2|B|
+新增|mold steel|n.|模具鋼|2|B|
+新增|mold half|n.|（公、母）模仁側；半邊模具|2|B|
+新增|ABS|n.|ABS 塑膠|2|B|
+新增|polystyrene|n.|聚苯乙烯（PS）|2|B|
+新增|PET|n.|聚酯（寶特瓶材質）|2|B|
+新增|gas-assisted injection|n.|氣體輔助射出|2|B|
+新增|plastic welding|n.|塑膠熔接|2|B|
+新增|hot stamping|n.|燙金；熱壓印|2|B|
+新增|pad printing|n.|移印|2|B|
+新增|liquid silicone rubber|n.|液態矽膠|2|B|
+新增|family mold|n.|（一模多件的）家族模具|2|B|
+新增|sprue bushing|n.|澆口襯套；豎澆道襯套|2|B|
+新增|unscrewing mold|n.|脫牙模|2|B|
+掛代號|tolerance|n.|公差；容許誤差|2|A|原在 mech.txt
+掛代號|dimension|n.|尺寸|2|A|原在 mech.txt
+掛代號|surface finish|n.|表面粗糙度；表面加工品質|2|A|原在 drawing.txt
+掛代號|color|n.|顏色|1|A|這次新增在 shop.txt
+掛代號|assembly|n.|組裝；組件；總成|2|A|原在 mech.txt
+掛代號|clamp|n./v.|夾鉗；夾具；夾緊|2|A|原在 mech.txt
+掛代號|temperature|n.|溫度|1|A|原在 math.txt
+掛代號|pressure|n.|壓力|1|A|原在 hyd.txt
+掛代號|cool down|phr. v.|冷卻；降溫；涼下來|1|A|原在 phv.txt
+掛代號|weight|n.|重量；體重|1|A|原在 confuse.txt
+掛代號|thick|adj.|厚的；濃稠的|1|A|原在 adj.txt
+掛代號|thin|adj.|薄的；瘦的；稀的|1|A|原在 adj.txt
+掛代號|sample|n.|樣品|1|A|原在 buy.txt（@sample#1）
+掛代號|inspection|n.|檢驗；檢查|1|A|原在 qc.txt
+掛代號|defect|n.|缺陷；不良|1|A|原在 qc.txt
+掛代號|burr|n.|毛邊；毛刺|2|A|原在 qc.txt
+掛代號|yield|n.|良率|2|A|原在 qc.txt（@yield#2）
+掛代號|robotic arm|n.|機械手臂|2|A|原在 mfg.txt
+掛代號|packaging|n.|包裝（材料、方式）|2|A|原在 ship.txt（@packaging#1）
+掛代號|melting point|n.|熔點|2|A|原在 chem.txt
+掛代號|sustainable|adj.|永續的|2|A|原在 env.txt
+掛代號|mass production|n.|量產|2|A|原在 mfg.txt
+掛代號|wear|n./v.|磨耗；磨損|2|A|原在 mech.txt（@wear#1）
+掛代號|corrosion|n.|腐蝕；鏽蝕|3|A|原在 mech.txt
+掛代號|drawing|n.|圖面；工程圖|1|A|原在 drawing.txt
+掛代號|design|n./v.|設計|1|A|這次新增在 rd.txt
+掛代號|screw|n./v.|螺絲；鎖（螺絲、蓋子）|1|B|原在 mech.txt（@screw#1）
+掛代號|spring|n.|彈簧|1|B|原在 mech.txt（@spring#1）
+掛代號|heat|n./v.|熱；熱量；加熱|1|B|原在 math.txt
+掛代號|strength|n.|強度|1|B|原在 mech.txt（@strength#1）
+掛代號|soft|adj.|軟的；柔軟的|1|B|原在 mat.txt
+掛代號|gripper|n.|夾爪|2|B|原在 hyd.txt
+掛代號|automation|n.|自動化|2|B|原在 mfg.txt
+掛代號|first article|n.|首件|3|B|原在 mfg.txt
+掛代號|trial run|n.|試運轉；試跑|2|B|原在 service.txt
+掛代號|rework|v./n.|重工；返工|2|B|原在 qc.txt
+掛代號|label|n./v.|標籤；標示；貼標籤|1|B|原在 drawing.txt（@label#1）
+掛代號|foam|n.|泡棉；發泡材|2|B|原在 ship.txt（@foam#1）
+掛代號|environment|n.|環境|1|B|原在 env.txt
+掛代號|microplastics|n.|塑膠微粒|3|B|原在 env.txt
+掛代號|cost|n./v.|成本；花費|1|B|原在 news.txt
+掛代號|conveyor|n.|輸送機；輸送帶|2|B|原在 mech.txt
+掛代號|sealant|n.|密封膠；止洩膠|2|B|原在 chem.txt
+掛代號|glue|n./v.|膠水；黏貼|1|B|原在 chem.txt
+掛代號|rust|n./v.|鏽；生鏽|1|B|原在 qc.txt
+掛代號|lubricate|v.|潤滑；上油|2|B|原在 mech.txt
+掛代號|shape|n.|形狀|1|B|這次新增在 drawing.txt
+掛代號|CAD|n.|電腦輔助設計（CAD）|1|B|原在 drawing.txt
+掛代號|circular economy|n.|循環經濟|2|B|原在 env.txt
+掛代號|compost|n./v.|堆肥；做成堆肥|3|B|原在 env.txt
+掛代號|UV curing|n.|紫外線固化|3|B|原在 optic.txt
+掛代號|laser marking|n.|雷射刻印；雷射打標|2|B|原在 pack.txt
+拆卡|cushion|n.|（射出機的）殘料量；緩衝墊料|2|B|已有：cushion#1 緩衝；緩衝墊（ship.txt）、cushion#2 （沙發、椅子的）靠墊；坐墊（home.txt）
