@@ -1,0 +1,187 @@
+旅行（travel）｜目前 162 張｜建議加入後 348 張
+新增|airport|n.|機場|1|A|
+新增|hotel|n.|飯店；旅館|1|A|
+新增|fly|v.|飛；搭飛機|1|A|
+新增|traveler|n.|旅客|1|A|
+新增|passport control|n.|護照查驗；海關護照檢查處|1|A|
+新增|single room|n.|單人房|1|A|
+新增|double room|n.|雙人房|1|A|
+新增|non-smoking room|n.|禁菸房|1|A|
+新增|breakfast included|phr.|含早餐|1|A|
+新增|window seat|n.|靠窗座位|1|A|
+新增|aisle seat|n.|走道座位|1|A|
+新增|round-trip ticket|n.|來回票|1|A|
+新增|lost luggage|n.|行李遺失|1|A|
+新增|train station|n.|火車站|1|A|
+新增|north|n./adj.|北方（的）|1|A|
+新增|south|n./adj.|南方（的）|1|A|
+新增|east|n./adj.|東方（的）|1|A|
+新增|west|n./adj.|西方（的）|1|A|
+新增|turn left|phr.|左轉|1|A|
+新增|turn right|phr.|右轉|1|A|
+新增|go straight|phr.|直走|1|A|
+新增|mountain|n.|山|1|A|
+新增|early|adj./adv.|早的；提早|1|A|
+新增|city|n.|城市|1|A|
+新增|town|n.|城鎮|1|A|
+新增|foreigner|n.|外國人|1|A|
+新增|boarding gate|n.|登機門|2|A|
+新增|boarding time|n.|登機時間|2|A|
+新增|hand luggage|n.|手提行李|2|A|
+新增|checked baggage|n.|託運行李|2|A|
+新增|check-in counter|n.|報到櫃檯|2|A|
+新增|hostel|n.|青年旅舍|2|A|
+新增|travel insurance|n.|旅遊保險|2|A|
+新增|aircraft|n.|飛機；航空器|2|A|
+新增|pickpocket|n.|扒手|2|A|
+新增|cruise|n./v.|郵輪旅行；巡航|2|A|
+新增|power bank|n.|行動電源|2|A|
+新增|nonrefundable|adj.|不可退款的|2|A|
+新增|twin room|n.|雙床房|1|B|
+新增|exit row|n.|（飛機）逃生口座位排|1|B|
+新增|tour bus|n.|遊覽車|1|B|
+新增|village|n.|村莊|1|B|
+新增|final call|n.|（登機）最後廣播|2|B|
+新增|luggage tag|n.|行李吊牌|2|B|
+新增|self-check-in kiosk|n.|自助報到機|2|B|
+新增|tray table|n.|（飛機）小桌板|2|B|
+新增|emergency landing|n.|緊急降落|2|B|
+新增|red-eye flight|n.|紅眼班機（深夜航班）|2|B|
+新增|in-flight meal|n.|飛機餐|2|B|
+新增|guesthouse|n.|民宿；小旅館|2|B|
+新增|currency exchange|n.|外幣兌換（處）|2|B|
+新增|frequent flyer|n.|飛行常客|2|B|
+新增|late checkout|n.|延後退房|2|B|
+新增|no vacancy|phr.|客滿；沒有空房|2|B|
+新增|off the beaten path|phr.|人少的；非熱門路線的|2|B|
+新增|harbor|n.|港口；港灣|2|B|
+新增|bay|n.|海灣|2|B|
+新增|castle|n.|城堡|2|B|
+新增|palace|n.|宮殿|2|B|
+新增|local time|n.|當地時間|2|B|
+新增|customs declaration form|n.|海關申報單|2|B|
+新增|stopover|n.|中途停留（通常較長）|2|B|
+新增|backpacker|n.|背包客|2|B|
+新增|concierge|n.|（飯店）禮賓人員|2|B|
+新增|bellboy|n.|行李員|2|B|
+掛代號|country|n.|國家|1|A|這次新增在 world.txt
+掛代號|bus|n.|公車；巴士|1|A|原在 car.txt
+掛代號|train|n.|火車；列車|1|A|原在 car.txt（@train#1）
+掛代號|car|n.|汽車；轎車|1|A|原在 car.txt
+掛代號|high-speed rail|n.|高鐵；高速鐵路|1|A|原在 car.txt
+掛代號|bus stop|n.|公車站牌|1|A|原在 car.txt
+掛代號|map|n.|地圖|1|A|原在 car.txt
+掛代號|distance|n.|距離|1|A|原在 car.txt
+掛代號|traffic jam|n.|塞車|1|A|原在 car.txt
+掛代號|drop off|phr. v.|送到；放下（貨、人）|2|A|原在 ship.txt
+掛代號|wake up|phr. v.|醒來；叫醒|1|A|原在 phv.txt
+掛代號|set off|phr. v.|出發；啟程|2|A|原在 phv.txt
+掛代號|get on|phr. v.|上（車、船、飛機）|1|A|原在 phv.txt
+掛代號|get off|phr. v.|下（車、船、飛機）|1|A|原在 phv.txt（@get off#1）
+掛代號|get lost|phr.|迷路；走失|1|A|原在 idiom.txt
+掛代號|wait|v.|等待|1|A|原在 confuse.txt
+掛代號|camera|n.|鏡頭；攝影機|1|A|原在 call.txt
+掛代號|photo|n.|照片|1|A|這次新增在 optic.txt
+掛代號|travel|v./n.|旅行；出差；移動|1|A|原在 confuse.txt
+掛代號|day trip|n.|一日遊|2|A|原在 sport.txt
+掛代號|island|n.|島；島嶼|1|A|原在 weather.txt
+掛代號|ocean|n.|海洋；大洋|1|A|原在 weather.txt
+掛代號|coast|n.|海岸；沿海地區|2|A|原在 weather.txt
+掛代號|river|n.|河；河流|1|A|原在 weather.txt
+掛代號|waterfall|n.|瀑布|2|A|原在 sport.txt
+掛代號|view|n.|景色；視野|1|A|原在 sport.txt（@view#2）
+掛代號|museum|n.|博物館；美術館|1|A|原在 sport.txt
+掛代號|temple|n.|寺廟|2|A|原在 family.txt
+掛代號|theme park|n.|主題樂園|2|A|原在 sport.txt
+掛代號|hot spring|n.|溫泉|2|A|原在 sport.txt
+掛代號|festival|n.|節慶；慶典|2|A|原在 family.txt
+掛代號|culture|n.|文化|1|A|原在 expo.txt
+掛代號|custom|n.|習俗|2|A|原在 family.txt（@custom#2）
+掛代號|breakfast|n.|早餐|1|A|這次新增在 food.txt
+掛代號|restaurant|n.|餐廳|1|A|原在 food.txt
+掛代號|coin|n.|硬幣|1|A|原在 shop.txt
+掛代號|bill|n.|紙鈔；鈔票|2|A|原在 shop.txt（@bill#2）
+掛代號|credit card|n.|信用卡|1|A|原在 shop.txt
+掛代號|ATM|n.|自動提款機|1|A|原在 shop.txt
+掛代號|tip|n./v.|小費；給小費|1|A|原在 food.txt
+掛代號|shampoo|n.|洗髮精|1|A|原在 shop.txt
+掛代號|toothbrush|n.|牙刷|1|A|原在 home.txt
+掛代號|hair dryer|n.|吹風機|1|A|原在 home.txt
+掛代號|power outlet|n.|電源插座|2|A|原在 expo.txt
+掛代號|charger|n.|充電器|1|A|原在 elec.txt
+掛代號|locked out|phr.|被鎖在門外|2|A|原在 home.txt
+掛代號|noisy|adj.|吵雜的|1|A|原在 adj.txt
+掛代號|comfortable|adj.|舒服的；舒適的|1|A|原在 shop.txt
+掛代號|medicine|n.|藥；藥物|1|A|原在 med.txt
+掛代號|motion sickness|n.|暈車；暈船；動暈症|3|A|原在 med.txt
+掛代號|sunscreen|n.|防曬乳|2|A|原在 med.txt
+掛代號|hospital|n.|醫院|1|A|原在 med.txt
+掛代號|police|n.|警方；警察|1|A|原在 world.txt
+掛代號|weather|n.|天氣|1|A|原在 confuse.txt
+掛代號|umbrella|n.|雨傘|1|A|原在 shop.txt
+掛代號|jacket|n.|外套；夾克|1|A|原在 shop.txt
+掛代號|emergency exit|n.|緊急出口；安全門|1|A|原在 safety.txt
+掛代號|life jacket|n.|救生衣|2|A|原在 sport.txt
+掛代號|border|n.|邊境；國界|2|A|原在 ship.txt
+掛代號|foreign|adj.|外國的；對外的|1|A|原在 world.txt
+掛代號|expensive|adj.|昂貴的|1|A|原在 adj.txt
+掛代號|cheap|adj.|便宜的|1|A|原在 adj.txt
+掛代號|discount|n./v.|折扣|1|A|原在 buy.txt
+掛代號|restroom|n.|洗手間；廁所|1|A|原在 site.txt
+掛代號|exit|n.|出口；（高速公路）出口|1|A|原在 car.txt（@exit#2）
+掛代號|website|n.|網站|1|A|原在 it.txt
+掛代號|app|n.|（手機）應用程式；app|1|A|原在 it.txt
+掛代號|online|adj./adv.|線上的；在線上|1|A|原在 it.txt
+掛代號|backpack|n.|後背包|1|A|原在 shop.txt
+掛代號|van|n.|廂型車|1|B|原在 car.txt
+掛代號|bicycle|n.|腳踏車；自行車|1|B|原在 car.txt
+掛代號|rental|n./adj.|租賃（的）；租來的車|2|B|原在 car.txt
+掛代號|driver's license|n.|駕照|1|B|原在 car.txt
+掛代號|international driving permit|n.|國際駕照|3|B|原在 car.txt
+掛代號|highway|n.|高速公路；公路|1|B|原在 car.txt
+掛代號|tunnel|n.|隧道|1|B|原在 car.txt
+掛代號|bridge|n.|橋；橋梁|1|B|原在 car.txt
+掛代號|late|adj./adv.|遲到的；晚的；晚地|1|B|原在 confuse.txt（@late#1）
+掛代號|see off|phr. v.|送行；（到機場等）送別|2|B|原在 expo.txt
+掛代號|photography|n.|攝影|2|B|原在 sport.txt
+掛代號|language barrier|n.|語言障礙|2|B|原在 expo.txt
+掛代號|translate|v.|翻譯|1|B|原在 expo.txt
+掛代號|interpreter|n.|口譯員|2|B|原在 expo.txt
+掛代號|accent|n.|口音；腔調|2|B|原在 expo.txt
+掛代號|pronounce|v.|發音；唸|2|B|原在 campus.txt
+掛代號|buffet|n.|自助餐；吃到飽|1|B|原在 food.txt
+掛代號|change|n.|零錢；找的錢|1|B|原在 shop.txt
+掛代號|bargain|n./v.|划算的交易；討價還價|2|B|原在 buy.txt
+掛代號|department store|n.|百貨公司|1|B|原在 shop.txt
+掛代號|pillow|n.|枕頭|1|B|原在 home.txt
+掛代號|blanket|n.|毯子|1|B|原在 home.txt
+掛代號|bathtub|n.|浴缸|1|B|原在 home.txt
+掛代號|clean|adj.|乾淨的|1|B|原在 adj.txt
+掛代號|dirty|adj.|髒的|1|B|原在 adj.txt
+掛代號|diarrhea|n.|腹瀉；拉肚子|2|B|原在 med.txt
+掛代號|theft|n.|竊盜；偷竊|2|B|原在 world.txt
+掛代號|thief|n.|小偷；竊賊|1|B|原在 world.txt
+掛代號|scam|n.|詐騙；騙局|2|B|原在 it.txt
+掛代號|typhoon|n.|颱風|1|B|原在 ship.txt
+掛代號|raincoat|n.|雨衣|2|B|原在 shop.txt
+掛代號|evacuation|n.|疏散；撤離|2|B|原在 weather.txt
+掛代號|free|adj.|免費的|1|B|原在 adj.txt（@free#1）
+掛代號|sold out|adj.|售完的；賣光的|1|B|原在 shop.txt
+掛代號|stairs|n.|樓梯；階梯|1|B|原在 site.txt
+掛代號|confirm|v.|確認|1|B|原在 mail.txt
+掛代號|refund|n./v.|退款；退還|2|B|原在 buy.txt
+掛代號|campsite|n.|露營地|2|B|原在 sport.txt
+掛代號|tent|n.|帳篷|1|B|原在 sport.txt
+掛代號|hike|v./n.|健行；登山|1|B|原在 sport.txt
+掛代號|scuba diving|n.|水肺潛水|3|B|原在 sport.txt
+掛代號|snorkeling|n.|浮潛|3|B|原在 sport.txt
+掛代號|homesick|adj.|想家的|3|B|原在 mood.txt
+掛代號|wallet|n.|皮夾；錢包|1|B|原在 shop.txt
+掛代號|road trip|n.|公路旅行；開車旅行|2|B|原在 car.txt
+掛代號|etiquette|n.|禮儀；禮節|3|B|原在 expo.txt
+掛代號|allergic|adj.|過敏的|2|B|原在 food.txt
+掛代號|vegetarian|n./adj.|素食者；素食的|2|B|原在 expo.txt
+掛代號|spicy|adj.|辣的|1|B|原在 food.txt
+掛代號|business card|n.|名片|1|B|原在 expo.txt
+拆卡|sign|n.|標誌；告示牌|1|A|另有這次新增的「簽名；簽署」（buy.txt）
+拆卡|safe|n.|保險箱|2|A|已有：safe 安全的（adj.txt）
