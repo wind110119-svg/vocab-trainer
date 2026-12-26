@@ -1,0 +1,132 @@
+液壓與氣壓（hyd）｜目前 178 張｜建議加入後 309 張
+新增|oil|n.|油|1|A|
+新增|hydraulic oil|n.|液壓油|1|A|
+新增|oil tank|n.|油箱|1|A|
+新增|oil level|n.|油位；油面高度|1|A|
+新增|oil leak|n.|漏油|1|A|
+新增|oil temperature|n.|油溫|1|A|
+新增|high pressure|n.|高壓|1|A|
+新增|low pressure|n.|低壓|1|A|
+新增|pressure gauge|n.|壓力錶|1|A|
+新增|pressure test|n.|耐壓測試|1|A|
+新增|piston rod|n.|活塞桿|1|A|
+新增|hydraulic cylinder|n.|液壓缸；油壓缸|1|A|
+新增|push|v.|推|1|A|
+新增|pull|v.|拉|1|A|
+新增|air hose|n.|空氣管；風管|1|A|
+新增|rod seal|n.|桿封；活塞桿油封|2|A|
+新增|piston seal|n.|活塞封|2|A|
+新增|wear ring|n.|耐磨環；導向環|2|A|
+新增|filter element|n.|濾芯|2|A|
+新增|hydraulic hose|n.|高壓軟管；油壓管|2|A|
+新增|hydraulic circuit|n.|液壓迴路|2|A|
+新增|pilot-operated|adj.|引導操作的；先導式的|2|A|
+新增|pressure-reducing valve|n.|減壓閥|2|A|
+新增|hydraulic motor|n.|液壓馬達|2|A|
+新增|internal leakage|n.|內漏；內部洩漏|2|A|
+新增|external leakage|n.|外漏；外部洩漏|2|A|
+新增|oil cooler|n.|油冷卻器|2|A|
+新增|flow meter|n.|流量計|2|A|
+新增|hydraulic press|n.|油壓機；液壓壓床|1|B|
+新增|air cylinder|n.|氣壓缸|1|B|
+新增|suction line|n.|吸油管路|2|B|
+新增|pressure line|n.|壓力管路|2|B|
+新增|three-position valve|n.|三位閥|2|B|
+新增|two-way valve|n.|二通閥|2|B|
+新增|needle valve|n.|針閥|2|B|
+新增|shuttle valve|n.|梭動閥|2|B|
+新增|sequence valve|n.|順序閥|2|B|
+新增|axial piston pump|n.|軸向柱塞泵|2|B|
+新增|full stroke|n.|全行程|2|B|
+新增|end of stroke|n.|行程末端|2|B|
+新增|spring return|n.|彈簧回位|2|B|
+新增|rod end|n.|桿端（接頭）|2|B|
+新增|cap end|n.|缸底端；無桿側|2|B|
+新增|trapped air|n.|（管路裡）殘留的空氣|2|B|
+新增|water hammer|n.|水錘（壓力突波現象）|2|B|
+新增|oil film|n.|油膜|2|B|
+新增|fire-resistant|adj.|耐火的；抗燃的|2|B|
+新增|air consumption|n.|空氣消耗量|2|B|
+新增|pressure relief|n.|洩壓|2|B|
+新增|hold pressure|phr.|保壓；維持壓力|2|B|
+新增|swivel joint|n.|旋轉接頭|2|B|
+新增|banjo fitting|n.|鉸接式接頭|2|B|
+新增|flare fitting|n.|喇叭口接頭|2|B|
+新增|bleed screw|n.|排氣螺絲|2|B|
+新增|load-sensing|adj.|負載感應的|2|B|
+新增|telescopic cylinder|n.|多節式油壓缸|2|B|
+新增|air knife|n.|氣刀|2|B|
+新增|water-glycol|n.|水－乙二醇（抗燃液壓油）|2|B|
+新增|quick exhaust valve|n.|快速排氣閥|2|B|
+掛代號|air|n.|空氣|1|A|這次新增在 weather.txt
+掛代號|purge|v./n.|（用氣體）吹淨；沖吹|2|A|原在 auto.txt（@purge#2）
+掛代號|tighten|v.|鎖緊；拉緊；收緊|1|A|原在 mech.txt
+掛代號|loosen|v.|鬆開；使鬆動|2|A|原在 mech.txt
+掛代號|install|v.|安裝|1|A|原在 mech.txt
+掛代號|replace|v.|更換；取代|1|A|原在 verb.txt
+掛代號|inspect|v.|檢驗；檢查|1|A|原在 qc.txt
+掛代號|maintenance|n.|保養；維護|2|A|原在 mech.txt
+掛代號|corrosion|n.|腐蝕；鏽蝕|3|A|原在 mech.txt
+掛代號|rust|n./v.|鏽；生鏽|1|A|原在 qc.txt
+掛代號|lubricate|v.|潤滑；上油|2|A|原在 mech.txt
+掛代號|steel|n.|鋼；鋼材|1|A|原在 mech.txt
+掛代號|rubber|n.|橡膠|1|A|原在 chem.txt
+掛代號|surface finish|n.|表面粗糙度；表面加工品質|2|A|原在 drawing.txt
+掛代號|tolerance|n.|公差；容許誤差|2|A|原在 mech.txt
+掛代號|diameter|n.|直徑|1|A|原在 mech.txt
+掛代號|inner diameter|n.|內徑（ID）|2|A|原在 drawing.txt
+掛代號|outer diameter|n.|外徑（OD）|2|A|原在 drawing.txt
+掛代號|spring|n.|彈簧|1|A|原在 mech.txt（@spring#1）
+掛代號|screw|n./v.|螺絲；鎖（螺絲、蓋子）|1|A|原在 mech.txt（@screw#1）
+掛代號|bolt|n./v.|螺栓；用螺栓鎖固|1|A|原在 mech.txt
+掛代號|mount|v./n.|安裝；固定；固定座|2|A|原在 mech.txt
+掛代號|align|v.|對齊；對心；使一致|2|A|原在 mech.txt
+掛代號|misalignment|n.|不對心；偏差；未對齊|3|A|原在 mech.txt
+掛代號|temperature|n.|溫度|1|A|原在 math.txt
+掛代號|heat|n./v.|熱；熱量；加熱|1|A|原在 math.txt
+掛代號|area|n.|面積|1|A|原在 math.txt（@area#1）
+掛代號|calculate|v.|計算|1|A|原在 it.txt
+掛代號|power|n.|電源；電力；功率|1|A|原在 elec.txt（@power#1）
+掛代號|motor|n.|馬達；電動機|1|A|原在 mech.txt
+掛代號|sensor|n.|感測器|2|A|原在 mech.txt
+掛代號|noise|n.|雜訊；噪音|1|A|原在 elec.txt
+掛代號|alarm|n.|警報|1|A|原在 elec.txt
+掛代號|weld|v./n.|焊接；焊道|2|A|原在 mech.txt
+掛代號|dirty|adj.|髒的|1|A|原在 adj.txt
+掛代號|clean|adj.|乾淨的|1|A|原在 adj.txt
+掛代號|excavator|n.|挖土機；怪手|2|A|原在 site.txt
+掛代號|grease|n./v.|潤滑脂；黃油；上潤滑脂|2|B|原在 mech.txt
+掛代號|stainless steel|n.|不鏽鋼|2|B|原在 mech.txt
+掛代號|flexible|adj.|有彈性的；可彎曲的；靈活的|2|B|原在 adj.txt
+掛代號|rigid|adj.|剛性的；堅固不易變形的；死板的|2|B|原在 mech.txt
+掛代號|metal|n.|金屬|1|B|原在 mat.txt
+掛代號|coating|n.|塗層；鍍層；被覆|1|B|原在 chem.txt
+掛代號|chamfer|n./v.|倒角；去角|3|B|原在 mech.txt
+掛代號|roughness|n.|粗糙度|2|B|原在 drawing.txt
+掛代號|length|n.|長度|1|B|原在 drawing.txt
+掛代號|thickness|n.|厚度|1|B|原在 mech.txt
+掛代號|preload|n./v.|預壓；預負荷|3|B|原在 mech.txt
+掛代號|bracket|n.|支架；托架|2|B|原在 mech.txt
+掛代號|buckling|n.|挫曲；壓彎|3|B|原在 mat.txt
+掛代號|fracture|n./v.|斷裂；斷口|3|B|原在 mech.txt（@fracture#1）
+掛代號|burr|n.|毛邊；毛刺|2|B|原在 qc.txt
+掛代號|chip|n.|切屑|2|B|原在 mfg.txt（@chip#2）
+掛代號|degrease|v.|脫脂；去油|2|B|原在 chem.txt
+掛代號|cool down|phr. v.|冷卻；降溫；涼下來|1|B|原在 phv.txt
+掛代號|density|n.|密度|2|B|原在 chem.txt
+掛代號|turbulent|adj.|紊流的；亂流的；洶湧的|3|B|原在 math.txt
+掛代號|laminar|adj.|層流的（流動平順分層）|3|B|原在 math.txt
+掛代號|kinetic energy|n.|動能（運動物體的能量）|3|B|原在 math.txt
+掛代號|formula|n.|公式（試算表、數學）|2|B|原在 it.txt（@formula#2）
+掛代號|coupling|n.|聯軸器|2|B|原在 mech.txt
+掛代號|electric|adj.|電動的；用電的|1|B|原在 elec.txt
+掛代號|PLC|n.|可程式控制器（PLC）|2|B|原在 elec.txt
+掛代號|stable|adj.|穩定的|2|B|原在 qc.txt
+掛代號|trip|v./n.|跳脫（斷路器、保護裝置）|2|B|原在 elec.txt（@trip#1）
+掛代號|press fit|n.|壓入配合；緊配|3|B|原在 mech.txt
+掛代號|set screw|n.|止付螺絲；固定螺絲|3|B|原在 mech.txt
+掛代號|reset|v./n.|重置；復歸|1|B|原在 elec.txt
+掛代號|forklift|n.|堆高機|1|B|原在 mfg.txt
+掛代號|lift|v./n.|抬起；搬起；吊起|1|B|原在 safety.txt（@lift#1）
+掛代號|crane|n.|吊車；天車|1|B|原在 safety.txt
+掛代號|shelf life|n.|保存期限；儲存壽命|2|B|原在 buy.txt
