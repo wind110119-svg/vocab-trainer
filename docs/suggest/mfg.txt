@@ -1,0 +1,114 @@
+生產製造（mfg）｜目前 236 張｜建議加入後 349 張
+新增|worker|n.|工人；作業員|1|A|
+新增|production line|n.|生產線|1|A|
+新增|assembly line|n.|組裝線|1|A|
+新增|production plan|n.|生產計畫|1|A|
+新增|machine shop|n.|機械加工廠|1|A|
+新增|drill press|n.|鑽床|1|A|
+新增|grind|v.|研磨；磨削|1|A|
+新增|production schedule|n.|生產排程|2|A|
+新增|production capacity|n.|產能|2|A|
+新增|station|n.|（產線的）工作站；站別|2|A|
+新增|milling machine|n.|銑床|2|A|
+新增|end mill|n.|端銑刀|2|A|
+新增|threading|n.|車牙；螺紋加工|2|A|
+新增|tapping|n.|攻牙|2|A|
+新增|clamping|n.|夾持；鎖模|2|A|
+新增|tool holder|n.|刀把；刀桿|2|A|
+新增|wire cutting|n.|線切割|2|A|
+新增|honing|n.|搪磨|2|A|
+新增|daily output|n.|日產量|1|B|
+新增|hand tool|n.|手工具|1|B|
+新增|electric screwdriver|n.|電動起子|1|B|
+新增|non-stop|adj./adv.|不停的；連續不斷|2|B|
+新增|surface grinder|n.|平面磨床|2|B|
+新增|milling cutter|n.|銑刀|2|B|
+新增|tool change|n.|換刀|2|B|
+新增|magnetic chuck|n.|磁性夾頭；磁力吸盤|2|B|
+新增|zero point|n.|零點；原點|2|B|
+新增|dimensional check|n.|尺寸檢查|2|B|
+新增|waterjet cutting|n.|水刀切割|2|B|
+新增|spot welding|n.|點焊|2|B|
+新增|arc welding|n.|電弧焊|2|B|
+新增|investment casting|n.|脫蠟鑄造；精密鑄造|2|B|
+新增|lapping|n.|研磨（精密拋光面）|2|B|
+新增|value stream|n.|價值流|2|B|
+新增|line balancing|n.|產線平衡|2|B|
+新增|line stoppage|n.|停線|2|B|
+新增|kitting|n.|備料；配料成套|2|B|
+新增|make-to-order|adj.|接單生產的|2|B|
+新增|make-to-stock|adj.|計畫性（存貨）生產的|2|B|
+掛代號|quality|n.|品質|1|A|原在 qc.txt
+掛代號|inspection|n.|檢驗；檢查|1|A|原在 qc.txt
+掛代號|defect|n.|缺陷；不良|1|A|原在 qc.txt
+掛代號|control plan|n.|管制計畫|3|A|原在 qc.txt
+掛代號|traceability|n.|可追溯性|3|A|原在 qc.txt
+掛代號|clean|adj.|乾淨的|1|A|原在 adj.txt
+掛代號|bolt|n./v.|螺栓；用螺栓鎖固|1|A|原在 mech.txt
+掛代號|wrench|n.|扳手|2|A|原在 mech.txt
+掛代號|hammer|n.|鐵鎚；榔頭|1|A|原在 home.txt
+掛代號|thread|n.|螺紋；牙|2|A|原在 mech.txt（@thread#1）
+掛代號|hole|n.|孔|1|A|原在 drawing.txt
+掛代號|tolerance|n.|公差；容許誤差|2|A|原在 mech.txt
+掛代號|surface finish|n.|表面粗糙度；表面加工品質|2|A|原在 drawing.txt
+掛代號|chamfer|n./v.|倒角；去角|3|A|原在 mech.txt
+掛代號|trim|v.|修剪；修邊|2|A|原在 plastic.txt
+掛代號|material|n.|材料；材質|1|A|原在 mech.txt（@material#1）
+掛代號|steel|n.|鋼；鋼材|1|A|原在 mech.txt
+掛代號|aluminum|n.|鋁|1|A|原在 mech.txt
+掛代號|plastic|n./adj.|塑膠；塑膠的|1|A|原在 plastic.txt
+掛代號|injection molding|n.|射出成型|1|A|原在 plastic.txt
+掛代號|mold|n./v.|模具；成型|1|A|原在 plastic.txt（@mold#1）
+掛代號|extrusion|n.|押出成型；擠出|2|A|原在 plastic.txt
+掛代號|sheet metal|n.|鈑金|2|A|原在 mech.txt
+掛代號|inventory|n.|庫存；存貨|2|A|原在 news.txt（@inventory#1）
+掛代號|backlog|n.|未出貨訂單量；積壓的工作|3|A|原在 buy.txt
+掛代號|schedule|n./v.|時程；安排時間|1|A|原在 mail.txt
+掛代號|shipment|n.|（一批）貨；出貨|1|A|原在 ship.txt
+掛代號|barcode|n.|條碼|2|A|原在 it.txt
+掛代號|cost|n./v.|成本；花費|1|A|原在 news.txt
+掛代號|efficient|adj.|有效率的；效率高的|2|A|原在 confuse.txt
+掛代號|reduce|v.|減少；降低|1|A|原在 verb.txt
+掛代號|improve|v.|改善；提升|1|A|原在 meeting.txt
+掛代號|operate|v.|操作；運轉；經營|1|A|原在 verb.txt
+掛代號|monitor|v.|監控；監測；追蹤|2|A|原在 verb.txt（@monitor#1）
+掛代號|safety shoes|n.|安全鞋|1|A|原在 safety.txt
+掛代號|noise|n.|雜訊；噪音|1|A|原在 elec.txt
+掛代號|output|n.|產出；產量|2|A|原在 news.txt（@output#1）
+掛代號|demand|n./v.|需求；要求|1|A|原在 news.txt
+掛代號|delay|n./v.|延誤；延遲|1|A|原在 travel.txt
+掛代號|sensor|n.|感測器|2|A|原在 mech.txt
+掛代號|repair|v./n.|修理；維修|1|A|原在 service.txt
+掛代號|crane|n.|吊車；天車|1|A|原在 safety.txt
+掛代號|wear|n./v.|磨耗；磨損|2|A|原在 mech.txt（@wear#1）
+掛代號|defect rate|n.|不良率|2|B|原在 qc.txt
+掛代號|first article inspection|n.|首件檢驗|3|B|原在 qc.txt
+掛代號|screw|n./v.|螺絲；鎖（螺絲、蓋子）|1|B|原在 mech.txt（@screw#1）
+掛代號|dimension|n.|尺寸|2|B|原在 mech.txt
+掛代號|roughness|n.|粗糙度|2|B|原在 drawing.txt
+掛代號|3D printing|n.|3D 列印|1|B|原在 plastic.txt
+掛代號|packaging|n.|包裝（材料、方式）|2|B|原在 ship.txt（@packaging#1）
+掛代號|label|n./v.|標籤；標示；貼標籤|1|B|原在 drawing.txt（@label#1）
+掛代號|increase|v./n.|增加；增長|1|B|原在 meeting.txt
+掛代號|gloves|n.|手套|1|B|原在 safety.txt
+掛代號|goggles|n.|護目鏡（密合式）|2|B|原在 safety.txt（@goggles#1）
+掛代號|dust|n.|粉塵；灰塵|1|B|原在 safety.txt
+掛代號|shortage|n.|短缺；不足|2|B|原在 news.txt
+掛代號|priority|n.|優先事項；優先順序|2|B|原在 mail.txt
+掛代號|expedite|v.|加急；催趕（交期）|3|B|原在 buy.txt
+掛代號|automatic|adj.|自動的|2|B|原在 adj.txt
+掛代號|alarm|n.|警報|1|B|原在 elec.txt
+掛代號|adjust|v.|調整|1|B|原在 verb.txt
+掛代號|replace|v.|更換；取代|1|B|原在 verb.txt
+掛代號|quantity|n.|數量|1|B|原在 drawing.txt
+掛代號|count|v./n.|清點；計數；盤點|1|B|原在 ship.txt
+掛代號|rough|adj.|粗糙的；不平的|2|B|原在 adj.txt（@rough#1）
+掛代號|clamp|n./v.|夾鉗；夾具；夾緊|2|B|原在 mech.txt
+掛代號|supply chain|n.|供應鏈|2|B|原在 news.txt
+掛代號|chiller|n.|冰水機|3|B|原在 plastic.txt
+掛代號|compressed air|n.|壓縮空氣|1|B|原在 hyd.txt
+掛代號|vibration|n.|振動|2|B|原在 mech.txt
+掛代號|oil change|n.|換油|1|B|原在 service.txt
+掛代號|chatter|n./v.|（機器）震顫；抖動|2|B|這次新增在 service.txt
+拆卡|file|n./v.|銼刀；銼|1|A|已有：file#2 提出（申請、訴訟）；遞件（rd.txt）、file#1 檔案（it.txt）
+拆卡|boring|n.|搪孔|2|A|已有：boring （事物）無聊的；乏味的（confuse.txt）
