@@ -1,0 +1,170 @@
+工程圖面（drawing）｜目前 177 張｜建議加入後 346 張
+新增|draw|v.|畫；繪製|1|A|
+新增|dimension line|n.|尺寸線|1|A|
+新增|extension line|n.|尺寸界線；延伸線|1|A|
+新增|bottom view|n.|仰視圖；下視圖|1|A|
+新增|drawing number|n.|圖號|1|A|
+新增|part name|n.|零件名稱|1|A|
+新增|file name|n.|檔名|1|A|
+新增|mark|n./v.|記號；標記|1|A|
+新增|thread size|n.|螺紋規格|1|A|
+新增|shape|n.|形狀|1|A|
+新增|spacing|n.|間距；間隔|1|A|
+新增|curved|adj.|彎曲的；弧形的|1|A|
+新增|sharp edge|n.|銳邊；尖角|1|A|
+新增|overall length|n.|總長|1|A|
+新增|cutting plane line|n.|割面線；剖切線|2|A|
+新增|enlarged view|n.|放大圖|2|A|
+新增|revision history|n.|版次紀錄；改版紀錄|2|A|
+新增|general notes|n.|一般註記；通用說明|2|A|
+新增|welding symbol|n.|焊接符號|2|A|
+新增|position tolerance|n.|位置度公差|2|A|
+新增|bilateral tolerance|n.|雙向公差|2|A|
+新增|profile tolerance|n.|輪廓度公差|2|A|
+新增|coarse thread|n.|粗牙|2|A|
+新增|fine thread|n.|細牙|2|A|
+新增|thread depth|n.|螺紋深度|2|A|
+新增|slotted hole|n.|長孔；腰形孔|2|A|
+新增|corner radius|n.|轉角圓角半徑|2|A|
+新增|flat pattern|n.|（鈑金）展開圖|2|A|
+新增|interference check|n.|干涉檢查|2|A|
+新增|not to scale|phr.|未按比例繪製|2|A|
+新增|drawn by|phr.|繪圖者|1|B|
+新增|checked by|phr.|審圖者|1|B|
+新增|approved by|phr.|核准者|1|B|
+新增|all around|phr.|全周；四周|1|B|
+新增|break line|n.|斷裂線|2|B|
+新增|phantom line|n.|假想線（兩點鏈線）|2|B|
+新增|broken-out section|n.|局部剖視圖|2|B|
+新增|half section|n.|半剖視圖|2|B|
+新增|first-angle projection|n.|第一角法（投影）|2|B|
+新增|oblique view|n.|斜視圖|2|B|
+新增|partial view|n.|局部視圖|2|B|
+新增|drawing border|n.|圖框|2|B|
+新增|revision cloud|n.|雲形標記（圈出改版處）|2|B|
+新增|surface texture|n.|表面紋理；表面織構|2|B|
+新增|hole callout|n.|孔標註|2|B|
+新增|hole table|n.|孔位表|2|B|
+新增|chain dimensioning|n.|連續尺寸標註|2|B|
+新增|baseline dimensioning|n.|基準線尺寸標註|2|B|
+新增|unilateral tolerance|n.|單向公差|2|B|
+新增|fit tolerance|n.|配合公差|2|B|
+新增|least material condition|n.|最小實體狀態|2|B|
+新增|minimum wall thickness|n.|最小壁厚|2|B|
+新增|drill depth|n.|鑽孔深度|2|B|
+新增|bend line|n.|折彎線|2|B|
+新增|parametric|adj.|參數化的；參數式的|2|B|
+新增|assembly constraint|n.|組合條件；裝配限制|2|B|
+新增|exploded|adj.|分解的；爆炸圖的|2|B|
+新增|subassembly drawing|n.|次組立圖|2|B|
+新增|wireframe|n.|線框（模型）|2|B|
+新增|rendering|n.|彩現；擬真算圖|2|B|
+新增|approval drawing|n.|承認圖|2|B|
+新增|layout drawing|n.|配置圖|2|B|
+新增|drawing release|n.|圖面發行|2|B|
+新增|line weight|n.|線條粗細|2|B|
+新增|spotface|n.|魚眼孔；（螺栓座面的）刮平面|2|B|
+新增|keyseat|n.|鍵座|2|B|
+新增|loft|v.|疊層拉伸（CAD 功能）|2|B|
+新增|shell|v.|薄殼（CAD 功能）|2|B|
+新增|circularity|n.|真圓度|2|B|
+新增|total runout|n.|總偏轉度|2|B|
+掛代號|engineer|n.|工程師|1|A|這次新增在 mech.txt
+掛代號|design review|n.|設計審查|2|A|原在 meeting.txt
+掛代號|approve|v.|核准；批准|1|A|原在 buy.txt
+掛代號|approval|n.|核准；批准|2|A|原在 mail.txt
+掛代號|inspection|n.|檢驗；檢查|1|A|原在 qc.txt
+掛代號|thread|n.|螺紋；牙|2|A|原在 mech.txt（@thread#1）
+掛代號|bolt|n./v.|螺栓；用螺栓鎖固|1|A|原在 mech.txt
+掛代號|nut|n.|螺帽|1|A|原在 mech.txt（@nut#1）
+掛代號|screw|n./v.|螺絲；鎖（螺絲、蓋子）|1|A|原在 mech.txt（@screw#1）
+掛代號|shaft|n.|軸；轉軸|1|A|原在 mech.txt
+掛代號|keyway|n.|鍵槽|3|A|原在 mech.txt
+掛代號|bearing|n.|軸承|1|A|原在 mech.txt
+掛代號|plate|n.|板；板材|1|A|原在 mech.txt（@plate#1）
+掛代號|material|n.|材料；材質|1|A|原在 mech.txt（@material#1）
+掛代號|steel|n.|鋼；鋼材|1|A|原在 mech.txt
+掛代號|heat treatment|n.|熱處理|3|A|原在 mech.txt
+掛代號|hardness|n.|硬度|2|A|原在 mech.txt
+掛代號|surface treatment|n.|表面處理|2|A|原在 mfg.txt
+掛代號|coating|n.|塗層；鍍層；被覆|1|A|原在 chem.txt
+掛代號|anodizing|n.|陽極處理|3|A|原在 chem.txt
+掛代號|weld|v./n.|焊接；焊道|2|A|原在 mech.txt
+掛代號|burr|n.|毛邊；毛刺|2|A|原在 qc.txt
+掛代號|measure|v.|量測；測量|1|A|原在 qc.txt（@measure#1）
+掛代號|circle|n.|圓；圓形|1|A|原在 math.txt
+掛代號|hexagon|n.|六角形；六邊形|3|A|原在 math.txt
+掛代號|curvature|n.|曲率；彎曲程度|3|A|原在 math.txt
+掛代號|unit|n.|單位|1|A|原在 math.txt（@unit#1）
+掛代號|millimeter|n.|公釐；毫米|1|A|原在 math.txt
+掛代號|inch|n.|英吋|1|A|原在 math.txt
+掛代號|maximum|n./adj.|最大值；最大的|1|A|原在 math.txt
+掛代號|minimum|n./adj.|最小值；最小的；最低的|1|A|原在 math.txt
+掛代號|center|n.|中心；圓心|1|A|原在 math.txt（@center#1）
+掛代號|diagram|n.|圖；示意圖|1|A|原在 math.txt
+掛代號|schematic|n.|電路圖；示意圖|3|A|原在 elec.txt
+掛代號|specification|n.|規格；規範|1|A|原在 qc.txt
+掛代號|inclined|adj.|傾斜的|2|A|原在 math.txt
+掛代號|symmetry|n.|對稱|3|A|原在 math.txt
+掛代號|prototype|n.|原型；樣機|2|A|原在 mech.txt
+掛代號|hollow|adj.|中空的|3|A|原在 adj.txt
+掛代號|solid|adj.|實心的；堅固的；固體的|2|A|原在 adj.txt
+掛代號|flat|adj.|平的；平坦的；（輪胎）沒氣的|1|A|原在 adj.txt
+掛代號|upper limit|n.|上限|2|A|原在 qc.txt
+掛代號|lower limit|n.|下限|2|A|原在 qc.txt
+掛代號|layout|n.|配置；布置；版面|2|A|原在 mech.txt
+掛代號|clearance|n.|間隙；淨空|2|A|原在 mech.txt
+掛代號|sheet metal|n.|鈑金|2|A|原在 mech.txt
+掛代號|press fit|n.|壓入配合；緊配|3|A|原在 mech.txt
+掛代號|R&D|n.|研發（研究與開發）|1|B|原在 rd.txt
+掛代號|reject|v.|拒收；拒絕；退件|2|B|原在 buy.txt
+掛代號|clarify|v.|釐清；說明清楚|2|B|原在 mail.txt
+掛代號|confirm|v.|確認|1|B|原在 mail.txt
+掛代號|copy|v./n.|複製；副本|1|B|原在 it.txt
+掛代號|print|v.|列印|1|B|原在 it.txt
+掛代號|folder|n.|資料夾|1|B|原在 it.txt
+掛代號|archive|n./v.|封存；歸檔；檔案庫|3|B|原在 it.txt
+掛代號|access|n./v.|使用權；進出；存取|2|B|原在 confuse.txt
+掛代號|permission|n.|許可|2|B|原在 mail.txt
+掛代號|flange|n.|法蘭；凸緣|2|B|原在 mech.txt
+掛代號|bracket|n.|支架；托架|2|B|原在 mech.txt
+掛代號|aluminum|n.|鋁|1|B|原在 mech.txt
+掛代號|stainless steel|n.|不鏽鋼|2|B|原在 mech.txt
+掛代號|thread gauge|n.|螺紋規|3|B|原在 qc.txt
+掛代號|calculate|v.|計算|1|B|原在 it.txt
+掛代號|triangle|n.|三角形|1|B|原在 math.txt
+掛代號|rectangle|n.|長方形|1|B|原在 math.txt
+掛代號|rectangular|adj.|長方形的|2|B|原在 math.txt
+掛代號|circular|adj.|圓形的；環狀的|2|B|原在 math.txt
+掛代號|cylinder|n.|圓柱體|2|B|原在 math.txt（@cylinder#2）
+掛代號|cone|n.|圓錐|2|B|原在 math.txt
+掛代號|sphere|n.|球體|2|B|原在 math.txt
+掛代號|spiral|n./adj.|螺旋；螺旋形的|3|B|原在 math.txt
+掛代號|area|n.|面積|1|B|原在 math.txt（@area#1）
+掛代號|imperial|adj.|英制的|3|B|原在 math.txt
+掛代號|midpoint|n.|中點|2|B|原在 math.txt
+掛代號|vertex|n.|頂點|3|B|原在 math.txt
+掛代號|intersection|n.|交點；相交處|3|B|原在 math.txt（@intersection#2）
+掛代號|eccentric|adj.|偏心的|3|B|原在 math.txt（@eccentric#1）
+掛代號|symmetrical|adj.|對稱的|3|B|原在 math.txt
+掛代號|simplify|v.|簡化|2|B|原在 verb.txt
+掛代號|simulation|n.|模擬|1|B|原在 rd.txt
+掛代號|mock-up|n.|實體模型（展示外形用）|2|B|原在 rd.txt
+掛代號|3D printing|n.|3D 列印|1|B|原在 plastic.txt
+掛代號|recess|n.|凹槽；凹部|3|B|原在 rd.txt（@recess#1）
+掛代號|conform|v.|符合（規定）|3|B|原在 qc.txt
+掛代號|mesh|n./v.|網格；劃分網格（模擬用）|2|B|原在 rd.txt
+掛代號|collision|n.|碰撞；相撞|2|B|原在 auto.txt
+掛代號|import|v./n.|匯入（資料、檔案）|2|B|原在 it.txt（@import#2）
+掛代號|delete|v.|刪除|1|B|原在 it.txt
+掛代號|undo|v.|復原（上一步）|2|B|原在 it.txt
+掛代號|mechanism|n.|機構；機制|2|B|原在 mech.txt
+掛代號|backlash|n.|背隙；齒隙|3|B|原在 mech.txt（@backlash#1）
+掛代號|sealant|n.|密封膠；止洩膠|2|B|原在 chem.txt
+掛代號|primer|n.|底漆|2|B|原在 chem.txt
+掛代號|paint|n./v.|油漆；塗裝|1|B|原在 mfg.txt
+掛代號|wiring diagram|n.|配線圖；接線圖|2|B|原在 elec.txt
+掛代號|rename|v.|重新命名|2|B|原在 it.txt
+掛代號|save as|v.|另存新檔|2|B|原在 it.txt
+掛代號|screenshot|n.|螢幕截圖|1|B|原在 it.txt
+拆卡|sweep|v.|掃出（CAD 功能）|2|B|已有：sweep 掃（地）（home.txt）
