@@ -3,7 +3,8 @@ D=cmudict.dict()
 M=dict(zip("AA AE AO AW AY B CH D DH EH EY F G HH IH IY JH K L M N NG OW OY P R S SH T TH UH UW V W Y Z ZH".split(),"ɑ æ ɔ aʊ aɪ b tʃ d ð ɛ e f g h ɪ i dʒ k l m n ŋ o ɔɪ p r s ʃ t θ ʊ u v w j z ʒ".split()))
 ON={tuple(x.split()) for x in "P R,P L,B R,B L,T R,D R,K R,K L,G R,G L,F R,F L,TH R,SH R,S P,S T,S K,S M,S N,S L,S W,T W,K W,D W,S P R,S T R,S K R,S P L,S K W,K Y,P Y,B Y,M Y,F Y,V Y,HH Y,S P Y,S K Y".split(',')}
 # 同形異音或需指定讀音的字：第幾個讀音，或直接寫音標
-FIX={'lead':'lid','live':'lɪv','alternate':'ˋɔltɚˏnet','compliment':'ˋkɑmpləmənt','cost':'kɔst','damage':'ˋdæmɪdʒ','hire':'haɪr','tired':'taɪrd',
+FIX={'cpr':'ˋsiˋpiˋɑr','eyewash':'ˋaɪˏwɑʃ','heatstroke':'ˋhitˏstrok','overexertion':'ˏovɚɪgˋzɝʃən','steel-toe':'ˋstilˋto','electrocution':'ɪˏlɛktrəˋkjuʃən','occupational':'ˏɑkjəˋpeʃənəl','violation':'ˏvaɪəˋleʃən','permit':'ˋpɝmɪt','evacuation':'ɪˏvækjuˋeʃən','evacuate':'ɪˋvækjuˏet','casualty':'ˋkæʒuəlti','lockout':'ˋlɑkˏaʊt','firefighter':'ˋfaɪɚˏfaɪtɚ','caution':'ˋkɔʃən','precaution':'prɪˋkɔʃən','workplace':'ˋwɝkˏples','walkway':'ˋwɔkˏwe','earplugs':'ˋɪrˏplʌgz','earmuffs':'ˋɪrˏmʌfs','eyewear':'ˋaɪˏwɛr','guardrail':'ˋgɑrdˏrel','sunburn':'ˋsʌnˏbɝn','housekeeping':'ˋhaʊsˏkipɪŋ','padlock':'ˋpædˏlɑk',
+'lead':'lid','live':'lɪv','alternate':'ˋɔltɚˏnet','compliment':'ˋkɑmpləmənt','cost':'kɔst','damage':'ˋdæmɪdʒ','hire':'haɪr','tired':'taɪrd',
 'used':'just','personal':'ˋpɝsənəl','refuse':'rɪˋfjuz','your':'jʊr','every':'ˋɛvri','everyday':'ˋɛvrɪˋde','research':'rɪˋsɝtʃ','remind':'rɪˋmaɪnd',
 'especially':'əˋspɛʃəli','ideal':'aɪˋdiəl','ensure':'ɪnˋʃʊr','stationary':'ˋsteʃənˏɛri','stationery':'ˋsteʃənˏɛri','advice':'ədˋvaɪs','advise':'ədˋvaɪz','accept':'əkˋsɛpt',
 'engineer':'ˏɛndʒəˋnɪr','lightweight':'ˋlaɪtˏwet','interpolation':'ɪnˏtɝpəˋleʃən','overheat':'ˏovɚˋhit','compact':'kəmˋpækt','toolbox':'ˋtulˏbɑks',
