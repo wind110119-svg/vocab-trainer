@@ -55,6 +55,13 @@ def icon(c):
     g = ICON.get(c)
     return '' if not g else f'<span class="ic" aria-hidden="true">{f"<svg viewBox=%s0 0 48 48%s>{g}</svg>" % (chr(34), chr(34)) if g[0] == "<" else g}</span>'
 
+if sys.argv[1:2] == ['--icons']:  # 把某個主題用到的圖排成一頁，截圖檢查用
+    css = re.search(r'\.ic\{.*?(?=\n/\* 遮)', open(SRC + '/book.template.html', encoding='utf-8').read(), re.S)[0]
+    L = [c for _, ws in load(sys.argv[2]) for c, _ in ws]
+    open('/tmp/icons.html', 'w', encoding='utf-8').write(f'<meta charset="utf-8"><style>:root{{--acc:#2448d8}}body{{font:12px sans-serif;margin:8px;display:grid;grid-template-columns:repeat(12,1fr);gap:8px}}div{{text-align:center}}{css}.ic{{width:80px;height:80px;margin:auto;font-size:60px;line-height:80px}}</style>'
+        + ''.join(f'<div>{icon(c)}{esc(c)}<br>{esc(C[c][1])}</div>' for c in L if c in ICON))
+    print('/tmp/icons.html', sum(c in ICON for c in L), '張，沒有圖：', '、'.join(c for c in L if c not in ICON)); sys.exit()
+
 T = open(SRC + '/book.template.html', encoding='utf-8').read(); items = ''; group = ''; head = ''; nokk = set()
 for line in open(SRC + '/words/_tags.txt', encoding='utf-8'):
     if line[0] == '=': group = line[1:].strip()
