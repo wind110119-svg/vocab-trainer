@@ -1,0 +1,52 @@
+# 生產製造手冊：格式同 mech.txt
+工廠與廠區: factory plant#1 facility shop~floor workshop#2 machine~shop clean~room layout@1 footprint#1@2 utilities@2
+生產線與工站: production~line line#2@1 assembly~line station workstation workbench bottleneck@0 line~balancing
+生產與工序: production produce@0 manufacture process operation#2 sequence routing method@1 fabricate know-how@1
+現場人員: worker operator#2@6 technician welder foreman supervisor@1 trainee skilled
+人力與班別: labor#1 manpower@6 shift#1 overtime#1 workload@7 handover@1
+生產計畫與交期: production~plan production~schedule schedule@1 due~date#1@6 delay@9 priority@8 demand@9 backlog@10 expedite@2
+工單與批次: work~order quantity@14 count@6 batch lot@7 ERP MES@3
+標示與追溯: label#1@1 barcode@11 serial~number@6 traceability@13
+作業標準: SOP work~instruction@1 manual#1 control~plan@5 standardize
+從開發到量產: development@0 prototype@0 pilot~run first~article first~article~inspection@7 ramp~up mass~production
+自製、外包與接單方式: in-house outsource@2 make-to-order make-to-stock shift#2 reshoring@3
+原料、在製品與成品: raw~material@5 material#1@0 component#1@0 semi-finished work~in~progress finished~goods inventory#1@14 buffer#2@3
+備料與供貨: kitting bin#1 supply~chain@14 shortage@11 packaging#1@10 shipment@14
+搬運與吊掛: material~handling cart forklift pallet crane@0 overhead~crane hoist relocate@2
+產能與產量: capacity@2 production~capacity output#1@8 daily~output throughput increase@10 utilization OEE
+時間與效率: cycle~time takt~time turnaround~time@0 efficiency@4 efficient@9 time-consuming@0
+運轉與停機: operate@0 operation#1 non-stop uptime availability#3@5 idle downtime down#1@0 line~stoppage shutdown@8
+成本與投資: cost@10 unit~cost labor~cost overhead#2@0 reduce@9 return~on~investment@1
+精實生產: lean~manufacturing waste#1 just-in-time kanban 5S clean@3 value~stream foolproof
+持續改善: improve@11 continuous~improvement kaizen streamline@6 optimization@1
+機器設備: machine#1 equipment manual#2 automatic@14 semi-automatic adjust@9 setup#1 changeover
+自動化與機器人: automation automate robot robotic~arm cobot@8 machine~tending@0 unattended@2 lights-out@0 smart~factory@0 system~integrator@1
+送料與自動搬運: feeder bowl~feeder@0 conveyor@0 indexing~table@0 sensor@2 palletizer@0 AGV@5 AMR@1
+設備驗收、啟用與除役: factory~acceptance~test@0 site~acceptance~test@2 commissioning@2 trial~run@13 dry~run@0 decommission@1
+保養: maintenance@2 preventive~maintenance predictive~maintenance@1 monitor#1@14 maintenance~log@5 operating~hours@2 oil~change@10
+故障與維修: breakdown jam#1@0 alarm@2 signal~tower@0 vibration@0 noise@1 repair@1 replace@0
+工具機: machine~tool lathe milling~machine mill drill~press surface~grinder CNC machining~center
+主軸與換刀: spindle tool~holder collet tool~change tool~changer@0
+工件夾持: workpiece clamp@2 clamping vise chuck magnetic~chuck fixture@0 jig tooling
+車削與銑削: machining@5 machine#2 turning threading cutting~tool milling~cutter end~mill
+孔加工: hole@11 drill#1 boring#2 reamer tap#1 tapping
+切削條件: cutting~speed feed~rate depth~of~cut toolpath zero~point roughing finishing machining~allowance
+刀具磨耗與震顫: tool~life tool~wear wear#1@3 tungsten~carbide@2 chatter@1
+切屑、毛邊與切削液: chip#2 coolant cutting~fluid@4 compressed~air@2 burr@0 deburr@4 chamfer@0
+研磨與拋光: grind grinding honing lapping polish surface~finish@3 roughness@10 rough#1@0
+放電、線切割與水刀: EDM wire~cutting waterjet~cutting
+雷射切割: laser~cutting fiber~laser@0 CO2~laser@2 laser~head@4 protective~window@4 assist~gas@0 power~density@0 dross@2
+焊接: weld@0 arc~welding spot~welding laser~welding@4 brazing spatter@0 heat-affected~zone@5 distortion#1
+沖壓與鈑金: sheet~metal@14 press#2@1 stamping die#1 punch shear bend press~brake
+鑄造與鍛造: casting die~casting investment~casting forging
+塑膠成型與 3D 列印: plastic@13 injection~molding@3 mold#1@0 trim@6 chiller@12 extrusion@0 3D~printing@9
+金屬材料: steel@1 aluminum@0 galvanized@0
+熱處理: heat~treatment@10 furnace harden quench tempering anneal carburize nitriding induction~hardening
+表面清潔與前處理: surface~treatment sandblast laser~cleaning@0 degrease@0 pickling@0 passivation@7
+電鍍與表面處理: plating electroplating@10 galvanize anodize anodizing@1 black~oxide
+塗裝: paint primer@11 powder~coating
+組裝與鎖固: assemble assembly@0 subassembly screw#1@13 bolt@0 thread#1@12 rivet adhesive
+手工具: hand~tool hammer@9 wrench@12 torque~wrench electric~screwdriver file#3
+尺寸與公差: dimension@3 tolerance@0 dimensional~check
+品質與檢驗: quality@1 inspection@0 defect@6 defect~rate@0 yield#2@1 rework@3 scrap@0 waste#2
+個人防護與粉塵: goggles#1@12 gloves@12 safety~shoes@1 dust@0
