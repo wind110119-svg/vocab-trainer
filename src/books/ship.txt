@@ -1,0 +1,42 @@
+# 出貨與物流手冊：一行一頁「標題: 卡片 卡片 …」；片語中的空白寫成 ~；@n 指定用第 n 句當例句（從 0 算），沒寫就用第 0 句
+出貨與運送: ship shipment shipping goods cargo dispatch transport transportation logistics supply~chain@6
+出貨方與收貨方: supplier@9 customer@12 shipper consignee notify~party exporter importer drop~shipment
+訂單與付款: purchase@7 purchase~order@4 quantity@12 minimum~order~quantity@6 confirm@0 invoice@0 letter~of~credit@2
+交期與急單: delivery~date lead~time@0 on~time@6 on-time~delivery@1 urgent@9 rush~order@7 expedite@1 overdue@3
+安排與改期: arrange@3 reschedule@8 buffer#2@0 cross-functional@9
+倉庫與庫存: warehouse@2 storage@2 stock#2@0 inventory#1@7 inbound outbound backorder@5 partial~shipment
+箱子與內容物: box carton crate wood@0 content@7
+包裝材料: pack@6 packaging#1 packing~material wrap tape stretch~wrap
+緩衝與防震: cushion#1 bubble~wrap foam#1 shock~absorber@10 shock~indicator
+綑綁與固定: strap rope@6 bundle secure#2@6 tarp@6
+防潮與防蟲: moisture humidity@13 desiccant waterproof@3 vacuum@0 rust@5 fumigation
+標籤與注意事項: label#1@1 shipping~label shipping~mark handling~instructions fragile@0 upright stackable
+尺寸與體積: dimension@6 length@9 width@12 height@0 volume#2@7 cubic~meter oversized
+重量: weight@5 gross~weight net~weight tare~weight load#1@4
+搬運與堆疊: forklift@0 pallet@0 pallet~jack@2 dolly@6 handle#2@6 stack#1@6 palletizer@0
+裝貨與卸貨: load#3 unload loading~dock@0 tail~lift hoist@11 winch@6
+卡車與陸運: truck van@5 trailer#1@6 vehicle@6 highway@7 train#1@6
+貨櫃: container full#1@6 empty@7 seal#2 FCL LCL consolidate bulk#2@2 depot
+船: vessel sail on~board aboard barge roll-on/roll-off
+港口: port#2 dock@2 quay crane@6 port~of~loading port~of~discharge transshipment
+空運: plane#2@3 airport@6 airline@7 flight@9 air~freight air~waybill dangerous~goods
+運輸業者: carrier#1 freight~forwarder shipping~company trucking
+郵寄與快遞: package#1 courier express#2 recipient@7 postage post~office
+訂艙與船期: booking cut-off departure@6 ETD arrival@7 ETA estimated expected transit~time
+路線與目的地: route@6 distance@6 destination@6 border
+國內與國外: domestic@7 overseas international@7 export#2@6 import#1@8 origin#2@0 reshoring@0
+運費: freight shipping~cost sea~freight prepaid surcharge@7
+貿易條件: Incoterms EXW FOB CIF DDP ownership@7
+出貨文件: packing~list commercial~invoice bill~of~lading original#1 certificate~of~origin
+通關: customs@6 customs~broker declare@6 declaration customs~clearance release#3
+關稅: duty tariff@11 HS~code exempt@9
+管制與許可: export~license export~control@9 permit@7 restriction@7 sanction@10
+扣留與滯櫃費: on~hold#2@5 detain demurrage detention#2
+追蹤貨況: tracking~number track#1@0 in~transit transit notify@1 arrival~notice forward#1@7
+延誤: delay@9 hold~up@1 congestion typhoon force~majeure@2
+送貨: deliver delivery@0 arrive address#1@6 delivery~address door-to-door last~mile distribution cold~chain
+取貨與簽收: pick~up#2@0 drop~off sign~for signature@6 delivery~note@0 proof~of~delivery receipt#2@3
+點收: count inspection@14 accept@11 missing@1 short-shipped discrepancy@6
+損壞與遺失: damage@5 damaged@2 damaged~in~transit scratch@3 dent@4 lost@7
+保險與賠償: insure@0 insurance@6 loss@10 claim#1@0 compensation#1@6
+退貨與換貨: return reject@0 replacement sort#1@1
