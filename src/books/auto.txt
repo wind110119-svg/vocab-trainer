@@ -1,0 +1,56 @@
+# 精密設備與自動化手冊：一行一頁「標題: 卡片 卡片 …」；片語中的空白寫成 ~；@n 指定用第 n 句當例句（從 0 算），沒寫就用第 0 句
+設備與規格: equipment@7 tool@7 high-precision high-end compact#1@6 footprint#1 serial~number@1 machine~builder system~integrator
+機台組成: component#1@8 mechanism@12 modular subsystem layout@11 integration@1 cabinet#1 enclosure@5
+機架與地基: frame@5 granite foundation@7 monolithic stiffness@10 gantry
+自動化生產: automation@7 automate@8 semi-automatic@1 unattended lights-out smart~factory machine~tending
+操作模式與啟動: operator#2@6 automatic~mode manual~mode start~button push~button@2 jog#1@5 dry~run
+操作畫面與警示: control~panel@7 touch~screen@5 HMI@8 alarm@2 fault~code@8 signal~tower
+馬達: servo servo~motor@6 stepper~motor@8 linear~motor direct~drive servo~drive
+傳動元件: gear#1@4 belt#1@6 coupling@9 reducer@5 harmonic~drive backlash#1@6 torque@10 holding~torque
+軸承與直線導引: bearing@11 crossed~roller~bearing ball~screw@3 linear~guide@8 preload@7 stiction
+載台與轉台: stage#2 linear~stage rotary~table indexing~table index#2 axis@6 travel~range degrees~of~freedom
+奈米級運動: piezo~actuator flexure air~bearing magnetic~levitation@4 slip~ring cable~carrier
+速度與慣性: speed@13 acceleration@7 decelerate jerk inertia@7 load#1@13
+路徑與同步: motion~control motion~controller trajectory interpolation coordinate#1@3 synchronize@6 sequence@6
+原點與極限: homing limit~switch@9 soft~limit hard~stop offset#1@4
+編碼器與位移量測: encoder@5 linear~encoder displacement~sensor laser~interferometer resolution#2@9
+閉迴路控制: control~system controller@3 closed-loop open-loop feedback#2 PID~control compensate@7
+增益調校與誤差: gain#2 tune#1 fine-tune@6 parameter@6 overshoot settling~time following~error
+精度與校正: precision@14 accuracy@7 positioning~accuracy absolute~accuracy repeatability@6 calibrate@10 calibration@10 error~compensation Abbe~error
+對位與偏差: align@9 alignment@11 aligner misalignment@9 thermal~expansion@1 thermal~drift
+振動與隔振: vibration@14 resonance@7 natural~frequency@7 damping@10 vibration~isolation optical~table@0
+感測器: sensor@6 proximity~sensor@4 photoelectric~sensor@4 load~cell@5 force~sensor sensitivity@7 noise@5
+氣動與夾持: pneumatic@11 compressed~air@13 cylinder#1@9 solenoid~valve@6 hose@5 actuator@7 gripper@8 pneumatic~gripper grip suction~cup@3 dew~point@2
+機器人種類: robot@3 industrial~robot robotic~arm@7 articulated six-axis~robot SCARA~robot cobot humanoid~robot
+手臂動作與範圍: joint payload work~envelope reach#3@3 end~effector tool~changer force~control singularity
+機器人教導: teach~pendant waypoint offline~programming pick~and~place@6 collision collision~detection
+送料與輸送: feeder@7 bowl~feeder conveyor@7 pallet~changer palletizer barcode~reader
+無人搬運: AGV AMR autonomous obstacle@1 lidar@2
+安全防護: emergency~stop@4 safety~door safety~fence guard@0 interlock@0 light~curtain@6 pinch~point@7 bypass@7 safety~relay fail-safe
+電源與配線: power~supply@1 wiring@13 connector@1 grounding@4 hook~up utilities@6
+PLC 與輸入輸出: PLC@4 programmable program@8 I/O~module scan~time trigger#1@8 handshake#2 watchdog~timer
+設備通訊: network@14 Ethernet EtherCAT fieldbus interface@1 latency@3 real-time@4
+軟體與韌體: software@8 firmware@3 algorithm@7 simulation@2 digital~twin
+工廠系統與智慧化: MES SCADA SECS/GEM recipe#2@6 Internet~of~Things edge~computing@3 artificial~intelligence@12
+相機與影像: machine~vision vision~system camera@8 image~sensor@2 image@4 pixel grayscale frame~rate exposure~time line~scan~camera
+鏡頭與視野: optics optical@2 focal~length@5 working~distance@0 field~of~view depth~of~field aperture@1 lens~mount@2 telecentric~lens optical~axis@3
+清晰與失焦: autofocus sharp#3@1 out~of~focus@4 blurry@7 blur@2 chromatic~aberration@2 distortion#2@0 ghost~image@2
+光源與打光: lighting illuminate@0 illumination@5 backlight ring~light coaxial~light@5 diffuser@0 strobe@3 flash#2@1 ambient~light@0
+反光與對比: contrast glare reflection@0 reflective@3 shadow@5 stray~light@5 saturation@4 dynamic~range@2
+光學元件與光路: beam#2@3 optical~path@4 filter#3@5 bandpass~filter@0 polarizer@1 beam~splitter@2 grating@4
+影像辨識: image~processing threshold edge~detection template~matching image~recognition@7 fiducial crosshair@0 AOI false~alarm
+雷射與 3D 量測: laser@9 laser~head@5 galvanometer@3 laser~welding@5 triangulation@1 structured~light@5 point~cloud@5 laser~tracker@1 array@2
+真空基礎: vacuum@2 pressure@13 atmospheric~pressure high~vacuum ultrahigh~vacuum torr pascal vacuum~gauge
+真空泵浦: vacuum~pump dry~pump roughing~pump turbo~pump cryopump foreline
+抽氣與破真空: pump~down evacuate#2 base~pressure vent#2 purge#2 exhaust@7
+洩漏與除氣: leak@7 leak~rate leak~detector helium@6 virtual~leak outgassing@11 degas bakeout
+真空零件與閥: valve@11 gate~valve slit~valve throttle~valve O-ring@7 bellows feedthrough viewport
+腔體: chamber@9 vacuum~chamber process~chamber transfer~chamber load~lock cluster~tool
+晶圓傳送: wafer@11 cassette@0 FOUP@0 load~port@2 EFEM lift~pin
+晶圓座與吸盤: vacuum~chuck electrostatic~chuck pedestal susceptor edge~ring heater@4 temperature@13
+氣體與電漿: flow~rate@11 mass~flow~controller showerhead#1@7 plasma@10 RF~generator uniformity@11
+潔淨與腔體保養: cleanroom@4 fan~filter~unit contamination@11 wet~clean seasoning
+安裝與驗收: factory~acceptance~test install@0 installation@7 commissioning@7 trial~run@14 site~acceptance~test qualify#1@10 tool~matching
+產能與稼動: throughput@13 wafers~per~hour cycle~time@13 bottleneck@9 utilization@13 OEE@0 uptime@5 downtime@14 availability#3
+故障與維修: breakdown@4 troubleshoot@13 screw#1@0 spare~parts@7 hot-swappable@4 retrofit@8 MTTR
+預防保養與可靠度: preventive~maintenance@12 predictive~maintenance@8 reliability@1 MTBF redundant@1 fault~tolerance
