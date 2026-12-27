@@ -26,7 +26,8 @@ BRK = {'housekeeping': 'house&shy;keeping', 'compensation': 'compen&shy;sation',
        'biodegradable': 'bio&shy;degradable', '[ˏbaɪodəˋgredəbəl]': '[ˏbaɪodə<wbr>ˋgredəbəl]',
        'environmental': 'environ&shy;mental', 'environmental protection': 'environ&shy;mental protection', 'deforestation': 'defores&shy;tation', 'remanufacture': 'remanu&shy;facture', 'extended producer responsibility': 'extended producer responsi&shy;bility', 'organizational boundary': 'organi&shy;zational boundary', 'misstatement': 'misstate&shy;ment', 'environmental product declaration': 'environ&shy;mental product declaration', 'environmental impact assessment': 'environ&shy;mental impact assessment', 'environmental policy': 'environ&shy;mental policy', 'environmental management system': 'environ&shy;mental management system', 'sustainability': 'sustain&shy;ability', 'corporate social responsibility': 'corporate social responsi&shy;bility', 'sustainability report': 'sustain&shy;ability report', 'greenwashing': 'green&shy;washing', 'supplier questionnaire': 'supplier question&shy;naire', 'questionnaire': 'question&shy;naire', '[ɪnˏvaɪrənˋmɛntəl]': '[ɪnˏvaɪrən<wbr>ˋmɛntəl]', '[ˏriˏmænjuˋfæktʃɚ]': '[ˏriˏmænju<wbr>ˋfæktʃɚ]',
        'subcontractor': 'subcon&shy;tractor', 'groundbreaking': 'ground&shy;breaking', 'prefabricated': 'prefabri&shy;cated', 'waterproofing': 'water&shy;proofing', 'weatherproof': 'weather&shy;proof', 'condensation': 'conden&shy;sation', 'fire compartment': 'fire compart&shy;ment', 'workmanship': 'workman&shy;ship', '[ˋgraʊndˏbrekɪŋ]': '[ˋgraʊnd<wbr>ˏbrekɪŋ]',
-       'nonrefundable': 'nonrefund&shy;able', 'announcement': 'announce&shy;ment', 'public transportation': 'public transpor&shy;tation', 'neighborhood': 'neighbor&shy;hood', 'accommodation': 'accommo&shy;dation', 'complimentary': 'compli&shy;mentary', 'reimbursement': 'reimburse&shy;ment'}  # 手機寬度放不下的長字：可以斷行的位置
+       'nonrefundable': 'nonrefund&shy;able', 'announcement': 'announce&shy;ment', 'public transportation': 'public transpor&shy;tation', 'neighborhood': 'neighbor&shy;hood', 'accommodation': 'accommo&shy;dation', 'complimentary': 'compli&shy;mentary', 'reimbursement': 'reimburse&shy;ment',
+       'recommendation': 'recommen&shy;dation', 'mouthwatering': 'mouth&shy;watering', 'stomachache': 'stomach&shy;ache'}  # 手機寬度放不下的長字：可以斷行的位置
 esc = html.escape; OUT = os.path.dirname(SRC)
 word = lambda c: c.split('#')[0]
 def load(tag):  # -> [(頁標題, [(卡片 id, 第幾句)])]
@@ -59,20 +60,21 @@ if sys.argv[1:2] == ['--pick']:
         out.append(l)
     open(path, 'w', encoding='utf-8').writelines(out); sys.exit()
 
-ICON = {}
+ICON = {}; OWN = {}
 for f in sorted(glob.glob(SRC + '/books/icons/*.txt')):
+    own = OWN[os.path.basename(f)[:-4]] = {}
     for l in open(f, encoding='utf-8'):
-        if l[0] != '#' and '|' in l: c, _, g = l.rstrip('\n').partition('|'); ICON.setdefault(c, g)
-def icon(c):
-    g = ICON.get(c)
+        if l[0] != '#' and '|' in l: c, _, g = l.rstrip('\n').partition('|'); own[c.rstrip('!')] = g; c[-1] == '!' or ICON.setdefault(c, g)  # 卡片後面加 ! ＝只給自己這本用
+def icon(c, tag):  # 自己手冊畫的圖優先（同一個字在不同情境可以有不同的圖），沒有才共用別本的
+    g = OWN.get(tag, {}).get(c) or ICON.get(c)
     return '' if not g else f'<span class="ic" aria-hidden="true">{f"<svg viewBox=%s0 0 48 48%s>{g}</svg>" % (chr(34), chr(34)) if g[0] == "<" else g}</span>'
 
 if sys.argv[1:2] == ['--icons']:  # 把某個主題用到的圖排成一頁，截圖檢查用
     css = re.search(r'\.ic\{.*?(?=\n/\* 遮)', open(SRC + '/book.template.html', encoding='utf-8').read(), re.S)[0]
     L = [c for _, ws in load(sys.argv[2]) for c, _ in ws]
     open('/tmp/icons.html', 'w', encoding='utf-8').write(f'<meta charset="utf-8"><style>:root{{--acc:#2448d8}}body{{font:12px sans-serif;margin:8px;display:grid;grid-template-columns:repeat(12,1fr);gap:8px}}div{{text-align:center}}{css}.ic{{width:80px;height:80px;margin:auto;font-size:60px;line-height:80px}}</style>'
-        + ''.join(f'<div>{icon(c)}{esc(c)}<br>{esc(C[c][1])}</div>' for c in L if c in ICON))
-    print('/tmp/icons.html', sum(c in ICON for c in L), '張，沒有圖：', '、'.join(c for c in L if c not in ICON)); sys.exit()
+        + ''.join(f'<div>{icon(c, sys.argv[2])}{esc(c)}<br>{esc(C[c][1])}</div>' for c in L if icon(c, sys.argv[2])))
+    print('/tmp/icons.html', sum(icon(c, sys.argv[2]) != '' for c in L), '張，沒有圖：', '、'.join(c for c in L if not icon(c, sys.argv[2]))); sys.exit()
 
 T = open(SRC + '/book.template.html', encoding='utf-8').read(); items = ''; group = ''; head = ''; nokk = set()
 for line in open(SRC + '/words/_tags.txt', encoding='utf-8'):
@@ -86,7 +88,7 @@ for line in open(SRC + '/words/_tags.txt', encoding='utf-8'):
         for c, i in ws:
             h = word(c); p, z, s, *_ = C[c]; en, zh = s[i]; q = c if c in kk.FIX else h; miss = kk.missing(q); nokk |= set(miss)  # 同字不同音的卡（lead#2 鉛）用卡片 id 查
             ph = '' if miss else kk.kk(q); long = max(long, len(h) + len(ph)); plain = re.sub(r'[\[\]]', '', en)
-            rows += (f'<div class="row"><b class="w" lang="en">{BRK.get(h, esc(h))}</b><span class="k">{BRK.get(ph, ph)}</span><span class="z"><i>{esc(p)}</i> {esc(z)}</span>{icon(c) if topic else ""}'
+            rows += (f'<div class="row"><b class="w" lang="en">{BRK.get(h, esc(h))}</b><span class="k">{BRK.get(ph, ph)}</span><span class="z"><i>{esc(p)}</i> {esc(z)}</span>{icon(c, tag) if topic else ""}'
                      f'<button class="say" data-t="{esc(SAY.get(c, SAY.get(h, h)))}" aria-label="唸 {esc(h)}">🔊</button>'
                      f'<button class="ex" data-t="{esc(plain)}"><span lang="en">{re.sub(r"\[(.+?)\]", r"<b>\1</b>", esc(en))}</span><small>{esc(zh)}</small></button></div>')
         pages += f'<section class="{"topic" if topic else "long" if long > 21 else ""}"><h1>{esc(t)}</h1><div class="grid">{rows}</div></section>'
@@ -96,7 +98,7 @@ for line in open(SRC + '/words/_tags.txt', encoding='utf-8'):
     if group != head: items += f'<h2>{group}</h2>'; head = group
     items += f'<a href="{tag}-book.html">{name}<small>{len(G)} 頁</small></a>'
     L = [c for _, ws in G for c, _ in ws]
-    print('手冊', name, len(G), '頁', len(L), '字，有圖', sum(c in ICON for c in L))
+    print('手冊', name, len(G), '頁', len(L), '字，有圖', sum(icon(c, tag) != '' for c in L))
     if topic:
         if len(set(L)) < len(L): print('  ⚠ 重複：', '、'.join(sorted({c for c in L if L.count(c) > 1})))
         if (x := [c for c in C if tag in C[c][4] and c not in L]): print('  沒收進手冊：', '、'.join(x))
