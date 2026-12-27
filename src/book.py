@@ -15,7 +15,7 @@ for f in glob.glob(SRC + '/words/*.txt'):
             k, p, z, _, *t = l[1:].split('|'); C[k] = (p, z, [], home, {home, *(t[0].split(',') if t else [])})
         elif l.count('|') == 2 and k: C[k][2].append(l.split('|')[:2])
 SAY = {w: 'to ' + w for w in 'close lead live alternate refuse reject produce'.split()} | {'contract#2': 'to contract', 'rpm': 'R P M', 'PLC': 'P L C', 'GD&T': 'G D and T', 'ECN': 'E C N', 'R&D': 'R and D', 'LED': 'L E D', 'UPS': 'U P S', 'AOI': 'A O I', 'HMI': 'H M I', 'PID control': 'P I D control', 'I/O module': 'I O module', 'EtherCAT': 'ether cat', 'SCARA robot': 'scara robot', 'SCADA': 'scada', 'lockout/tagout': 'lockout tagout', 'lead-free': 'led free', 'lead#2': 'led', 'VOC': 'V O C', 'ppm': 'P P M', 'pH': 'P H', 'UV curing': 'U V curing', 'UV index': 'U V index', 'CO2 laser': 'C O 2 laser', 'IT department': 'I T department', 'AI agent': 'A I agent', 'API': 'A P I', 'URL': 'U R L', 'GPU': 'G P U', 'VPN': 'V P N', 'SLA': 'S L A', 'ERP': 'E R P', 'MES': 'M E S', 'QR code': 'Q R code', 'IP address': 'I P address', 'USB flash drive': 'U S B flash drive', 'read-only': 'reed only', '5S': 'five S', 'OEE': 'O E E', 'CNC': 'C N C', 'EDM': 'E D M', 'SOP': 'S O P', 'AGV': 'A G V', 'AMR': 'A M R', 'AQL': 'A Q L', 'CMM': 'C M M', 'Cpk': 'C P K', 'FMEA': 'F M E A', 'SPC': 'S P C', 'PDCA': 'P D C A', 'PPAP': 'P pap', '8D report': '8 D report', 'gauge R&R': 'gauge R and R', 'go/no-go gauge': 'go no go gauge', '5 Whys': 'five whys', '100% inspection': 'one hundred percent inspection', 'use-as-is': 'use as is', 'ABS': 'A B S', 'PVC': 'P V C', 'IDM': 'I D M', 'EUV': 'E U V', 'CVD': 'C V D', 'PVD': 'P V D', 'ALD': 'A L D', 'CMP': 'C M P', 'MTBF': 'M T B F', 'MTTR': 'M T T R', 'OHT': 'O H T', 'FOUP': 'foop', 'EFEM': 'E fem', 'WIP': 'whip', 'DRAM': 'D ram', 'RF generator': 'R F generator', 'SECS/GEM': 'secks gem', 'HEPA filter': 'heppa filter', 'high-k': 'high K', 'MOSFET': 'moss fet', 'FinFET': 'fin fet', 'n-type': 'N type', 'p-type': 'P type', 'OSAT': 'O sat', 'BGA': 'B G A', 'QFN': 'Q F N', 'EMI shielding': 'E M I shielding', 'HAST': 'hast', 'CPR': 'C P R', 'CT scan': 'C T scan', 'MRI': 'M R I', 'IV drip': 'I V drip', 'ESG': 'E S G', 'CBAM': 'C bam', 'HVAC': 'H vack', 'ATM': 'A T M', 'DIY': 'D I Y', 'RSVP': 'R S V P'}  # 一字兩音：加 to 讓語音唸動詞
-BRK = {'glove compartment': 'glove compart&shy;ment', 'housekeeping': 'house&shy;keeping', 'compensation': 'compen&shy;sation', 'concentration': 'concen&shy;tration', 'monochromatic': 'mono&shy;chromatic', '[ˏmɑnəkroˋmætɪk]': '[ˏmɑnəkro<wbr>ˋmætɪk]', 'spectrometer': 'spectro&shy;meter', 'transmittance': 'transmit&shy;tance', 'interferometer': 'interfero&shy;meter', 'laser interferometer': 'laser interfero&shy;meter', 'misalignment': 'misalign&shy;ment', 'magnification': 'magnifi&shy;cation', '[ˏmægnəfəˋkeʃən]': '[ˏmægnəfə<wbr>ˋkeʃən]', '[kənˏtæməˋneʃən]': '[kənˏtæmə<wbr>ˋneʃən]', 'galvanometer': 'galvano&shy;meter', 'contamination': 'contami&shy;nation', 'embrittlement': 'embrittle&shy;ment', 'electromagnetic': 'electro&shy;magnetic', '[ɪˏlɛktromægˋnɛtɪk]': '[ɪˏlɛktro<wbr>mægˋnɛtɪk]', 'lockout/tagout': 'lockout/<wbr>tagout', 'semiconductor': 'semi&shy;conductor', 'microcontroller': 'micro&shy;controller', '[ˋmaɪkrokənˏtrolɚ]': '[ˋmaɪkro<wbr>kənˏtrolɚ]', 'potentiometer': 'potentio&shy;meter', 'programmable': 'program&shy;mable', 'thermocouple': 'thermo&shy;couple',
+BRK = {'notwithstanding': 'notwith<wbr>standing', 'glove compartment': 'glove compart&shy;ment', 'housekeeping': 'house&shy;keeping', 'compensation': 'compen&shy;sation', 'concentration': 'concen&shy;tration', 'monochromatic': 'mono&shy;chromatic', '[ˏmɑnəkroˋmætɪk]': '[ˏmɑnəkro<wbr>ˋmætɪk]', 'spectrometer': 'spectro&shy;meter', 'transmittance': 'transmit&shy;tance', 'interferometer': 'interfero&shy;meter', 'laser interferometer': 'laser interfero&shy;meter', 'misalignment': 'misalign&shy;ment', 'magnification': 'magnifi&shy;cation', '[ˏmægnəfəˋkeʃən]': '[ˏmægnəfə<wbr>ˋkeʃən]', '[kənˏtæməˋneʃən]': '[kənˏtæmə<wbr>ˋneʃən]', 'galvanometer': 'galvano&shy;meter', 'contamination': 'contami&shy;nation', 'embrittlement': 'embrittle&shy;ment', 'electromagnetic': 'electro&shy;magnetic', '[ɪˏlɛktromægˋnɛtɪk]': '[ɪˏlɛktro<wbr>mægˋnɛtɪk]', 'lockout/tagout': 'lockout/<wbr>tagout', 'semiconductor': 'semi&shy;conductor', 'microcontroller': 'micro&shy;controller', '[ˋmaɪkrokənˏtrolɚ]': '[ˋmaɪkro<wbr>kənˏtrolɚ]', 'potentiometer': 'potentio&shy;meter', 'programmable': 'program&shy;mable', 'thermocouple': 'thermo&shy;couple',
        'perpendicularity': 'perpendicu&shy;larity', 'multiplication': 'multi&shy;plication', 'approximately': 'approxi&shy;mately', 'approximation': 'approxi&shy;mation', 'measurement': 'measure&shy;ment', 'dimensionless': 'dimension&shy;less', 'perpendicular': 'perpen&shy;dicular', 'circumference': 'circum&shy;ference', 'displacement': 'displace&shy;ment', 'compressible': 'compres&shy;sible', 'incompressible': 'incompres&shy;sible', '[ˏpɝpənˏdɪkjəˋlærəti]': '[ˏpɝpənˏdɪkjə<wbr>ˋlærəti]',
        'additive manufacturing': 'additive manu&shy;facturing', '[ˋædətɪv ˏmænjəˋfæktʃərɪŋ]': '[ˋædətɪv ˏmænjə<wbr>ˋfæktʃərɪŋ]', 'machinability': 'machin&shy;ability', 'biocompatible': 'bio&shy;compatible', '[ˏbaɪokəmˋpætəbəl]': '[ˏbaɪokəm<wbr>ˋpætəbəl]', 'stress concentration': 'stress concen&shy;tration', 'electroplating': 'electro&shy;plating', 'decarburization': 'decarburi&shy;zation', '[diˏkɑrbjərəˋzeʃən]': '[diˏkɑrbjərə<wbr>ˋzeʃən]', 'superconductor': 'super&shy;conductor', 'polycrystalline': 'poly&shy;crystalline', 'recrystallization': 'recrystal&shy;lization', 'microstructure': 'micro&shy;structure', '[ˋmaɪkroˏstrʌktʃɚ]': '[ˋmaɪkro<wbr>ˏstrʌktʃɚ]', 'homogeneous': 'homo&shy;geneous', 'compound semiconductor': 'compound semi&shy;conductor', 'thermoplastic': 'thermo&shy;plastic', 'polycarbonate': 'poly&shy;carbonate', 'reinforcement': 'reinforce&shy;ment', 'nondestructive testing': 'non&shy;destructive testing', 'metallography': 'metal&shy;lography',
        'breakthrough': 'break&shy;through', 'commercialize': 'commer&shy;cialize', 'configuration': 'configu&shy;ration', 'documentation': 'documen&shy;tation', '[ˏdɑkjəmɛnˋteʃən]': '[ˏdɑkjəmɛn<wbr>ˋteʃən]', 'confidentiality': 'confiden&shy;tiality', '[ˏkɑnfəˏdɛnʃiˋæləti]': '[ˏkɑnfəˏdɛnʃi<wbr>ˋæləti]',
@@ -38,7 +38,7 @@ def load(tag):  # -> [(頁標題, [(卡片 id, 第幾句)])]
     G = []
     for l in open(f'{SRC}/books/{tag}.txt', encoding='utf-8'):
         l = l.strip()
-        if not l or l[0] == '#': continue
+        if not l or l[0] in '#%': continue
         t, _, r = l.rpartition(':'); ws = []
         for w in r.split():
             c, _, n = w.replace('~', ' ').partition('@')
@@ -53,7 +53,7 @@ if sys.argv[1:2] == ['--pick']:
     tag = sys.argv[2]; path = f'{SRC}/books/{tag}.txt'
     V = re.compile(r'\b(' + '|'.join(re.escape(word(c)) for c in C if C[c][3] == tag) + r')(s|es|ed|ing)?\b', re.I); out = []
     for l in open(path, encoding='utf-8'):
-        if l[0] != '#' and l.strip():
+        if l[0] not in '#%' and l.strip():
             t, _, r = l.strip().rpartition(':'); ws = r.split()
             for i, w in enumerate(ws):
                 c = w.replace('~', ' ')
@@ -80,28 +80,38 @@ if sys.argv[1:2] == ['--icons']:  # 把某個主題用到的圖排成一頁，�
         + ''.join(f'<div>{icon(c, sys.argv[2])}{esc(c)}<br>{esc(C[c][1])}</div>' for c in L if icon(c, sys.argv[2])))
     print('/tmp/icons.html', sum(icon(c, sys.argv[2]) != '' for c in L), '張，沒有圖：', '、'.join(c for c in L if not icon(c, sys.argv[2]))); sys.exit()
 
+USE = {'S': '＋句子', 'N': '＋名詞或 V-ing', 'V': '＋原形動詞', 'A': '放句首，後面加逗號'}
+def notes(tag):  # 功能詞的用法：src/books/notes/＜代號＞.txt，一行「卡片|說明」，開頭的代碼 S N V A 會展開
+    p = f'{SRC}/books/notes/{tag}.txt'; N = {}
+    for l in open(p, encoding='utf-8') if os.path.exists(p) else []:
+        if l[0] == '#' or '|' not in l: continue
+        c, _, t = l.strip().partition('|'); a, _, b = t.partition(' '); N[c] = USE[a] + (f'；{b}' if b else '') if a in USE else t
+    return N
+
 T = open(SRC + '/book.template.html', encoding='utf-8').read(); items = ''; group = ''; head = ''; nokk = set()
 for line in open(SRC + '/words/_tags.txt', encoding='utf-8'):
     if line[0] == '=': group = line[1:].strip()
     if '|' not in line or line[0] == '#': continue
     tag, name = line.strip().split('|')
     if not os.path.exists(f'{SRC}/books/{tag}.txt'): continue
-    G = load(tag); pages = toc = ''; topic = tag != 'confuse'  # 易混淆字是對照用的版面，其他主題是情境分頁
+    G = load(tag); NOTE = notes(tag); noic = '% 不放圖' in open(f'{SRC}/books/{tag}.txt', encoding='utf-8').read(); pages = toc = ''; topic = tag != 'confuse'  # 易混淆字是對照用的版面，其他主題是情境分頁
     for n, (t, ws) in enumerate(G):
+        t, _, tip = t.partition('｜')
         rows = ''; long = 0
         for c, i in ws:
             h = word(c); p, z, s, *_ = C[c]; en, zh = s[i]; q = c if c in kk.FIX else h; miss = kk.missing(q); nokk |= set(miss)  # 同字不同音的卡（lead#2 鉛）用卡片 id 查
             ph = '' if miss else kk.kk(q); long = max(long, len(h) + len(ph)); plain = re.sub(r'[\[\]]', '', en)
-            rows += (f'<div class="row"><b class="w" lang="en">{BRK.get(h, esc(h))}</b><span class="k">{BRK.get(ph, ph)}</span><span class="z"><i>{esc(p)}</i> {esc(z)}</span>{icon(c, tag) if topic else ""}'
-                     f'<button class="say" data-t="{esc(SAY.get(c, SAY.get(h, h)))}" aria-label="唸 {esc(h)}">🔊</button>'
+            rows += (f'<div class="row"><b class="w" lang="en">{BRK.get(h, esc(h))}</b><span class="k">{BRK.get(ph, ph)}</span><span class="z"><i>{esc(p)}</i> {esc(z)}</span>{icon(c, tag) if topic and not noic else ""}'
+                     f'<button class="say" data-t="{esc(SAY.get(c, SAY.get(h, h)))}" aria-label="唸 {esc(h)}">🔊</button>{f"<p class=u>{esc(NOTE[c])}</p>" if c in NOTE else ""}'
                      f'<button class="ex" data-t="{esc(plain)}"><span lang="en">{re.sub(r"\[(.+?)\]", r"<b>\1</b>", esc(en))}</span><small>{esc(zh)}</small></button></div>')
-        pages += f'<section class="{"topic" if topic else "long" if long > 21 else ""}"><h1>{esc(t)}</h1><div class="grid">{rows}</div></section>'
+        pages += f'<section class="{("topic noic" if noic else "topic") if topic else "long" if long > 21 else ""}"><h1>{esc(t)}</h1>{f"<p class=tip>{esc(tip)}</p>" if tip else ""}<div class="grid">{rows}</div></section>'
         toc += f'<button data-n="{n}"><em>{n+1}</em>{esc(t)}</button>'
     page = T.replace('/*PAGES*/', pages).replace('/*TOC*/', toc).replace('/*NAME*/', name).replace('/*KEY*/', tag + '-book')
     open(f'{OUT}/{tag}-book.html', 'w', encoding='utf-8').write(page)
     if group != head: items += f'<h2>{group}</h2>'; head = group
     items += f'<a href="{tag}-book.html">{name}<small>{len(G)} 頁</small></a>'
     L = [c for _, ws in G for c, _ in ws]
+    if (x := [c for c in NOTE if c not in L]): print('  ⚠ 有用法但不在手冊：', '、'.join(x))
     print('手冊', name, len(G), '頁', len(L), '字，有圖', sum(icon(c, tag) != '' for c in L))
     if topic:
         if len(set(L)) < len(L): print('  ⚠ 重複：', '、'.join(sorted({c for c in L if L.count(c) > 1})))

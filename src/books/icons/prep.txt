@@ -1,0 +1,136 @@
+# 卡片|圖（48×48 的 SVG 內容或一個 emoji）。class：a 重點色、k 淡色填滿、t 細線、c 中心線、b 粗線、f 填滿（挖洞）、o 粗圈
+in#1|<path d="M8 10V40H40V10"/><circle class=s cx="24" cy="31" r="6"/>
+on#1|<rect x="6" y="26" width="36" height="14"/><circle class=s cx="24" cy="19.5" r="6"/>
+at#1|<path d="M24 44Q9 27 9 18A15 15 0 0 1 39 18Q39 27 24 44Z"/><circle class=s cx="24" cy="18" r="5.5"/>
+inside|<rect x="8" y="8" width="32" height="32"/><circle class=s cx="24" cy="24" r="6"/>
+outside|<rect x="5" y="8" width="26" height="32"/><circle class=s cx="39" cy="30" r="5.5"/>
+into|<path d="M22 8H44V40H22V31M22 8V17"/><circle class=s cx="5" cy="24" r="4"/><path class=a d="M11 24L34 24M30.5 25.9L34 24L30.5 22.1"/>
+out of#1|<path d="M26 8H4V40H26V31M26 8V17"/><path class=a d="M10 24L37 24M33.5 25.9L37 24L33.5 22.1"/><circle class=s cx="43" cy="24" r="4"/>
+within|<circle class=c cx="24" cy="24" r="19"/><circle class=s cx="29" cy="20" r="5"/>
+over#1|<rect x="15" y="24" width="18" height="16"/><path class=a d="M5 30Q24 -8 43 28M43 28L36.5 25M43 28L45 21"/>
+above|<rect x="12" y="30" width="24" height="12"/><circle class=s cx="24" cy="9" r="5.5"/><path class=c d="M24 17V27"/>
+on top of|<rect x="8" y="28" width="32" height="14"/><rect class=k x="14" y="14" width="20" height="14"/>
+onto|<rect x="20" y="26" width="24" height="14"/><circle class=s cx="5" cy="31" r="4"/><path class=a d="M7 25Q12 8 28 21M28 21L21.5 20.5M28 21L27 14.5"/>
+atop|<path d="M4 42L24 16L44 42Z"/><circle class=s cx="24" cy="10" r="5"/>
+off#1|<rect x="4" y="24" width="22" height="16"/><circle class=s cx="40" cy="31" r="5"/><path class=a d="M15 20Q28 6 37 22M37 22L31 18.5M37 22L39 15.5"/>
+under#1|<path d="M4 12H44V17H4ZM9 17V42M39 17V42"/><circle class=s cx="24" cy="33" r="6"/>
+below|<path class=b d="M4 14H44"/><circle class=s cx="24" cy="36" r="5.5"/><path class=c d="M24 18V28"/>
+beneath|<path class=b d="M3 15H45"/><circle class=s cx="24" cy="23" r="6"/><path class=t d="M7 11L10 7M17 11L20 7M27 11L30 7M37 11L40 7"/>
+underneath|<path d="M4 40Q8 38 10 24Q13 10 24 10Q35 10 38 24Q40 38 44 40"/><circle class=s cx="24" cy="29" r="6.5"/>
+at the bottom of|<path d="M13 4V43H35V4"/><circle class=s cx="24" cy="37" r="5"/>
+in front of|<rect x="18" y="5" width="26" height="26"/><circle class=s cx="16" cy="34" r="9"/>
+behind|<circle class=s cx="33" cy="14" r="9"/><rect class=q x="5" y="14" width="26" height="26"/>
+at the front of|<path d="M3 12H38Q45 12 45 24V35H3Z"/><circle class=q cx="12" cy="36" r="4"/><circle class=q cx="36" cy="36" r="4"/><circle class=s cx="37" cy="23" r="4.5"/>
+at the back of|<path d="M3 12H38Q45 12 45 24V35H3Z"/><circle class=q cx="12" cy="36" r="4"/><circle class=q cx="36" cy="36" r="4"/><circle class=s cx="10" cy="23" r="4.5"/>
+ahead of|<path d="M3 34H45"/><circle cx="11" cy="27" r="5"/><circle class=s cx="37" cy="27" r="5"/><path d="M20 14L40 14M36.5 15.9L40 14L36.5 12.1"/>
+next to|<rect x="5" y="12" width="24" height="28"/><circle class=s cx="35.5" cy="33.5" r="6"/>
+beside|<circle class=s cx="12" cy="24" r="6"/><rect x="18.5" y="12" width="24" height="24"/>
+by#5|<rect x="5" y="6" width="22" height="22"/><path d="M16 6V28M5 17H27M3 28H29"/><circle class=s cx="35" cy="33" r="5.5"/><path d="M35 39V45"/>
+near|<rect x="4" y="16" width="18" height="18"/><circle class=s cx="36" cy="25" r="5.5"/><path class=c d="M25 25H28"/>
+close to|<rect x="4" y="16" width="20" height="18"/><circle class=s cx="35" cy="25" r="5.5"/><path class=a d="M25 40L35 40M32.4 41.4L35 40L32.4 38.6M27.6 38.6L25 40L27.6 41.4"/>
+alongside|<rect x="4" y="12" width="40" height="9" rx="4"/><rect class=k x="4" y="27" width="40" height="9" rx="4"/>
+far from|<rect x="2" y="18" width="9" height="12"/><circle class=s cx="42" cy="24" r="4"/><path d="M14 24L35 24M31.5 25.9L35 24L31.5 22.1M17.5 22.1L14 24L17.5 25.9"/>
+within reach of|<circle cx="9" cy="38" r="4"/><path class=c d="M9 9A29 29 0 0 1 38 38"/><path d="M12 35L23 24"/><circle class=s cx="26.5" cy="20.5" r="4.5"/>
+between|<rect x="3" y="10" width="11" height="28"/><rect x="34" y="10" width="11" height="28"/><circle class=s cx="24" cy="24" r="6"/>
+in between|<rect x="3" y="10" width="11" height="28"/><rect x="34" y="10" width="11" height="28"/><circle class=s cx="24" cy="24" r="6"/>
+among|<circle cx="10" cy="12" r="4.5"/><circle cx="26" cy="8" r="4.5"/><circle cx="40" cy="17" r="4.5"/><circle cx="38" cy="35" r="4.5"/><circle cx="22" cy="41" r="4.5"/><circle cx="8" cy="30" r="4.5"/><circle class=s cx="23" cy="24" r="5.5"/>
+in the middle of|<circle cx="24" cy="24" r="19"/><path class=c d="M24 5V43M5 24H43"/><circle class=s cx="24" cy="24" r="5"/>
+around#1|<rect class=k x="17" y="17" width="14" height="14"/><path class=a d="M27.3 5.3A19 19 0 1 1 17.5 6.1M15.2 9.4L17.5 6.1L13.6 5.2"/>
+opposite|<path d="M18 4V44M30 4V44"/><path class=c d="M24 6V42"/><circle class=s cx="9" cy="24" r="5"/><circle cx="39" cy="24" r="5"/>
+across from|<path d="M18 4V44M30 4V44"/><path class=c d="M24 6V42"/><circle class=s cx="9" cy="24" r="5"/><circle cx="39" cy="24" r="5"/>
+against#1|<path class=b d="M39 4V44M3 44H45"/><path class=a d="M37 10L18 43"/>
+on the side of|<rect x="6" y="8" width="26" height="32"/><rect class=k x="32" y="18" width="7" height="11"/>
+on the edge of|<path d="M3 24H33V30H3ZM8 30V44"/><circle class=s cx="29" cy="18" r="5.5"/>
+to|<path class=a d="M3 24L29 24M25.5 25.9L29 24L25.5 22.1"/><rect x="32" y="12" width="13" height="24"/>
+from|<rect x="3" y="12" width="13" height="24"/><path class=a d="M19 24L45 24M41.5 25.9L45 24L41.5 22.1"/>
+toward|<circle class=s cx="5" cy="24" r="4"/><path class=a d="M12 24L25 24M21.5 25.9L25 24L21.5 22.1"/><circle class=c cx="39" cy="24" r="6"/>
+up|<path class=k d="M3 42L45 16V42Z"/><path class=a d="M8 28L34 12M32 15.5L34 12L30 12.2"/>
+down#2|<path class=k d="M3 16L45 42H3Z"/><path class=a d="M14 12L40 28M36 27.8L40 28L38 24.5"/>
+aboard|<path d="M3 28H45L39 42H9Z"/><circle class=s cx="18" cy="22" r="5"/><circle class=s cx="31" cy="22" r="5"/>
+through#1|<path d="M12 8H36V16M12 8V16M12 32V40H36V32"/><path class=t d="M12 16H36M12 32H36"/><path class=a d="M2 24L46 24M42.5 25.9L46 24L42.5 22.1"/>
+across#1|<path d="M12 3V45M36 3V45"/><path class=c d="M24 5V43"/><path class=a d="M4 24L45 24M41.5 25.9L45 24L41.5 22.1"/>
+past#2|<rect x="16" y="24" width="16" height="18"/><path class=a d="M3 13L45 13M41.5 14.9L45 13L41.5 11.1"/>
+along|<path class=b d="M3 34H45"/><path class=a d="M4 24L44 24M40.5 25.9L44 24L40.5 22.1"/>
+via#1|<circle cx="6" cy="24" r="4"/><circle class=s cx="24" cy="24" r="5"/><circle cx="42" cy="24" r="4"/><path d="M11 24L18 24M15.4 25.4L18 24L15.4 22.6"/><path d="M30 24L37 24M34.4 25.4L37 24L34.4 22.6"/>
+beyond|<path d="M3 42L18 16L33 42"/><circle class=s cx="42" cy="37" r="4.5"/><path class=c d="M4 26Q22 -6 41 28"/>
+all over|<rect x="5" y="5" width="38" height="38" rx="3"/><circle class=s cx="12" cy="13" r="2.6"/><circle class=s cx="24" cy="11" r="2.6"/><circle class=s cx="35" cy="15" r="2.6"/><circle class=s cx="16" cy="24" r="2.6"/><circle class=s cx="28" cy="22" r="2.6"/><circle class=s cx="37" cy="28" r="2.6"/><circle class=s cx="11" cy="35" r="2.6"/><circle class=s cx="22" cy="34" r="2.6"/><circle class=s cx="32" cy="37" r="2.6"/>
+throughout|<rect x="3" y="18" width="42" height="12"/><rect class=s x="3" y="18" width="42" height="12"/>
+in#2|<path d="M5 9H43V43H5ZM5 17H43M14 5V12M34 5V12"/><rect class=s x="9" y="21" width="30" height="18"/>
+on#2|<path d="M5 9H43V43H5ZM5 17H43M14 5V12M34 5V12"/><path class=t d="M14.5 17V43M24 17V43M33.5 17V43M5 30H43"/><rect class=s x="24" y="30" width="9.5" height="13"/>
+at#2|<circle cx="24" cy="24" r="18"/><path class=a d="M24 24V11M24 24L33 29"/><circle class=s cx="24" cy="24" r="1.8"/>
+for#2|<path d="M3 30H45"/><path d="M9 25V35M39 25V35"/><path class=a d="M9 18L39 18M35.5 19.9L39 18L35.5 16.1M12.5 16.1L9 18L12.5 19.9"/>
+during|<rect class=k x="8" y="14" width="32" height="16"/><path d="M3 30H45"/><circle class=s cx="24" cy="22" r="4.5"/>
+over#3|<path d="M3 30H45"/><rect class=s x="8" y="18" width="32" height="12"/><path d="M40 14V35"/>
+in#3|<path d="M3 30H45"/><path d="M8 25V35"/><circle class=s cx="39" cy="30" r="5"/><path class=a d="M8 21Q23 5 37 22M37 22L30.5 19.5M37 22L38 15.5"/>
+through#2|<path d="M3 30H45"/><rect class=k x="9" y="24" width="30" height="12"/><circle class=s cx="9" cy="30" r="4"/><circle class=s cx="39" cy="30" r="4"/>
+since#2|<path d="M3 30H45"/><circle class=s cx="8" cy="30" r="4.5"/><path class=b d="M40 22V38"/><path class=a d="M13 20L39 20M35.5 21.9L39 20L35.5 18.1"/>
+starting from|<circle class=s cx="7" cy="24" r="5"/><path class=a d="M12 24L45 24M41.5 25.9L45 24L41.5 22.1"/>
+until|<path class=a d="M4 24L36 24M32.5 25.9L36 24L32.5 22.1"/><path class=b d="M40 10V38"/>
+before|<path d="M3 30H45"/><path class=b d="M32 18V40"/><circle class=s cx="14" cy="22" r="5"/>
+after|<path d="M3 30H45"/><path class=b d="M16 18V40"/><circle class=s cx="34" cy="22" r="5"/>
+prior to|<path d="M3 30H45"/><path class=b d="M32 18V40"/><circle class=s cx="14" cy="22" r="5"/>
+following#2|<path d="M3 30H45"/><path class=b d="M16 18V40"/><circle class=s cx="34" cy="22" r="5"/>
+by#1|<path d="M3 30H45"/><rect class=k x="4" y="24" width="29" height="6"/><path class=a d="M33 10V40M33 10L45 14.5L33 19"/>
+no later than|<path d="M3 30H45"/><rect class=k x="4" y="24" width="29" height="6"/><path class=a d="M33 10V40M33 10L45 14.5L33 19"/>
+at the beginning of|<rect x="3" y="18" width="42" height="12"/><rect class=s x="3" y="18" width="10" height="12"/>
+at the end of|<rect x="3" y="18" width="42" height="12"/><rect class=s x="35" y="18" width="10" height="12"/>
+in the course of|<rect x="3" y="18" width="42" height="12"/><rect class=s x="3" y="18" width="24" height="12"/>
+in the process of|<rect x="3" y="18" width="42" height="12"/><rect class=s x="3" y="18" width="24" height="12"/>
+on the verge of|<path d="M3 26H30V44"/><circle class=s cx="27" cy="20" r="5.5"/><path class=a d="M34 16Q41 20 41 31M41 31L37 26M41 31L44.500 26"/>
+on time|<circle cx="24" cy="24" r="18"/><path class=a d="M24 24V11M24 24H34"/><circle class=s cx="24" cy="24" r="1.8"/><circle class=q cx="38" cy="38" r="8"/><path class=a d="M34 38L37 41L42.500 34.500"/>
+ahead of schedule|<path d="M3 30H45"/><path class=b d="M36 14V40"/><circle class=s cx="20" cy="30" r="5"/><path class=a d="M34 18L22 18M25.5 16.1L22 18L25.5 19.9"/>
+with#2|🔨
+by#2|🚆
+by hand|✋
+on foot|🚶
+in cash|💵
+in person|<circle cx="13" cy="14" r="6"/><circle cx="35" cy="14" r="6"/><path d="M4 42V34Q4 25 13 25Q20 25 24 32Q28 25 35 25Q44 25 44 34V42"/>
+with#1|<circle class=s cx="16" cy="24" r="8"/><circle cx="32" cy="24" r="8"/>
+together with|<circle class=s cx="16" cy="24" r="8"/><circle cx="32" cy="24" r="8"/>
+along with|<circle class=s cx="16" cy="24" r="8"/><circle cx="32" cy="24" r="8"/>
+with#3|<rect x="7" y="14" width="26" height="26" rx="2"/><path class=a d="M33 20H40Q43 20 43 27Q43 34 40 34H33"/>
+without|<circle cx="13" cy="24" r="7"/><circle class=t cx="34" cy="24" r="7"/><path class=a d="M26 34L42 14"/>
+including|<circle class=c cx="24" cy="24" r="20"/><circle cx="15" cy="17" r="5"/><circle cx="15" cy="32" r="5"/><circle class=s cx="32" cy="24" r="6"/>
+excluding|<circle class=c cx="18" cy="24" r="15"/><circle cx="13" cy="18" r="4"/><circle cx="13" cy="30" r="4"/><circle cx="24" cy="24" r="4"/><circle cx="40" cy="24" r="5"/><path class=a d="M36 28L44 20"/>
+except|<circle class=c cx="18" cy="24" r="15"/><circle cx="13" cy="18" r="4"/><circle cx="13" cy="30" r="4"/><circle cx="24" cy="24" r="4"/><circle cx="40" cy="24" r="5"/><path class=a d="M36 28L44 20"/>
+except for|<circle class=c cx="18" cy="24" r="15"/><circle cx="13" cy="18" r="4"/><circle cx="13" cy="30" r="4"/><circle cx="24" cy="24" r="4"/><circle cx="40" cy="24" r="5"/><path class=a d="M36 28L44 20"/>
+as part of|<circle cx="24" cy="24" r="19"/><path class=s d="M24 24V5A19 19 0 0 1 43 24Z"/>
+besides#2|<circle cx="11" cy="24" r="7"/><circle class=s cx="37" cy="24" r="7"/><path d="M24 19V29M19 24H29"/>
+in addition to|<circle cx="11" cy="24" r="7"/><circle class=s cx="37" cy="24" r="7"/><path d="M24 19V29M19 24H29"/>
+as well as|<circle cx="11" cy="24" r="7"/><circle class=s cx="37" cy="24" r="7"/><path d="M24 19V29M19 24H29"/>
+plus|<path class=b d="M24 8V40M8 24H40"/>
+minus|<path class=b d="M8 24H40"/>
+about#2|<text class=x x="24" y="34">≈</text>
+around#2|<text class=x x="24" y="34">≈</text>
+over#2|<path class=c d="M4 28H44"/><rect class=k x="18" y="10" width="12" height="32"/>
+upwards of|<path class=c d="M4 28H44"/><rect class=k x="18" y="10" width="12" height="32"/>
+in excess of|<path class=c d="M4 28H44"/><rect class=k x="18" y="10" width="12" height="32"/>
+under#2|<path class=c d="M4 14H44"/><rect class=k x="18" y="24" width="12" height="18"/>
+up to#1|<path d="M4 12H44"/><rect class=k x="18" y="13" width="12" height="30"/><path class=a d="M9 40L9 17M10.9 20.5L9 17L7.1 20.5"/>
+by#4|<rect x="8" y="24" width="12" height="18"/><rect x="28" y="10" width="12" height="32"/><path class=t d="M20 24H26M22 10H27"/><path class=a d="M23 24L23 11M24.4 13.6L23 11L21.6 13.6"/>
+out of#2|<circle class=s cx="8" cy="24" r="3.4"/><circle class=s cx="16" cy="24" r="3.4"/><circle class=s cx="24" cy="24" r="3.4"/><circle class=s cx="32" cy="24" r="3.4"/><circle cx="40" cy="24" r="3.4"/>
+than|<rect x="8" y="28" width="12" height="14"/><rect class=k x="28" y="8" width="12" height="34"/>
+compared to|<path d="M24 6V40M14 42H34M8 14H40M8 14L3 28H13ZM40 14L35 28H45Z"/>
+in comparison with|<path d="M24 6V40M14 42H34M8 14H40M8 14L3 28H13ZM40 14L35 28H45Z"/>
+versus|<text class=x x="24" y="33">VS</text>
+like|<circle cx="14" cy="24" r="9"/><circle class=s cx="34" cy="24" r="9"/>
+similar to|<circle cx="14" cy="24" r="9"/><circle class=s cx="34" cy="24" r="9"/>
+unlike|<circle cx="13" cy="24" r="9"/><rect class=s x="28" y="15" width="17" height="17"/>
+different from|<circle cx="13" cy="24" r="9"/><rect class=s x="28" y="15" width="17" height="17"/>
+instead of|<circle cx="12" cy="34" r="8"/><path class=a d="M5 41L19 27"/><circle class=s cx="36" cy="34" r="8"/><path d="M12 20Q24 4 35 20M35 20L29 17.500M35 20L36.500 13.500"/>
+in place of|<circle cx="12" cy="34" r="8"/><path class=a d="M5 41L19 27"/><circle class=s cx="36" cy="34" r="8"/><path d="M12 20Q24 4 35 20M35 20L29 17.500M35 20L36.500 13.500"/>
+in lieu of|<circle cx="12" cy="34" r="8"/><path class=a d="M5 41L19 27"/><circle class=s cx="36" cy="34" r="8"/><path d="M12 20Q24 4 35 20M35 20L29 17.500M35 20L36.500 13.500"/>
+in exchange for|<path class=a d="M6 17L42 17M38.5 18.9L42 17L38.5 15.1"/><path d="M42 31L6 31M9.5 29.1L6 31L9.5 32.9"/>
+in favor of|👍
+in support of|👍
+against#2|👎
+at the expense of|<path d="M24 6V40M14 42H34M8 20L40 8M8 20L3 33H13ZM40 8L35 21H45Z"/>
+under pressure|<circle cx="24" cy="30" r="8"/><path class=a d="M24 4L24 20M22.1 16.5L24 20L25.9 16.5"/><path class=a d="M8 10L16 23M12.5 21L16 23L15.8 19"/><path class=a d="M40 10L32 23M32.2 19L32 23L35.5 21"/>
+in case of|🚨
+in the event of|🚨
+because of|<rect x="3" y="17" width="13" height="14"/><path class=a d="M19 24L30 24M26.5 25.9L30 24L26.5 22.1"/><rect class=k x="33" y="17" width="13" height="14"/>
+due to|<rect x="3" y="17" width="13" height="14"/><path class=a d="M19 24L30 24M26.5 25.9L30 24L26.5 22.1"/><rect class=k x="33" y="17" width="13" height="14"/>
+as a result of|<rect x="3" y="17" width="13" height="14"/><path class=a d="M19 24L30 24M26.5 25.9L30 24L26.5 22.1"/><rect class=k x="33" y="17" width="13" height="14"/>
+on behalf of|<circle cx="12" cy="14" r="6"/><path d="M3 40V33Q3 25 12 25Q21 25 21 33V40"/><circle class=s cx="36" cy="14" r="6"/><path class=c d="M27 40V33Q27 25 36 25Q45 25 45 33V40"/>
+in search of|🔍
+depending on|<path d="M24 44V28M24 28L10 12M24 28L38 12"/><path class=a d="M10 12V19M10 12H17M38 12V19M38 12H31"/>
