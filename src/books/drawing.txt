@@ -1,0 +1,54 @@
+# 工程圖面手冊：格式同 mech.txt
+圖面與草圖: drawing sketch draw diagram@1 blueprint figure#2@0 engineer@6 drafter
+圖面的種類: assembly~drawing subassembly~drawing detail~drawing layout~drawing layout@5 approval~drawing wiring~diagram@5 schematic@9
+圖紙與比例: sheet#1 template drawing~border scale#1 not~to~scale print@0
+標題欄: title~block drawing~number part~number part~name drawn~by checked~by approved~by
+三視圖與投影法: front~view top~view side~view bottom~view orthographic projection third-angle~projection first-angle~projection
+立體圖與爆炸圖: isometric~view oblique~view exploded~view exploded
+局部與輔助視圖: detail~view enlarged~view partial~view auxiliary~view
+剖視圖: section~view cross~section half~section broken-out~section cutting~plane~line hatching
+線條種類: line#3@1 outline centerline hidden~line phantom~line break~line line~weight
+標註與符號: note#1 label#1 symbol arrow leader~line callout annotation legend
+一般註記: general~notes unless~otherwise~specified reference#1 specify specification@10
+平面圖形: shape circle@8 circular@6 triangle@7 rectangle@2 rectangular@3 hexagon@7 diagonal
+立體形狀: solid@11 hollow@13 cylinder#2@6 sphere@6 cone@1 spiral@6
+點與對稱: center#1@6 midpoint@8 intersection#2@6 vertex@8 symmetric symmetrical@5 symmetry@8
+曲線與面積: curved arc tangent curvature@5 area#1@9
+方向與角度: horizontal vertical parallel perpendicular inclined@6 angle
+長寬高: length width height depth thickness@3 overall~length minimum~wall~thickness
+直徑與半徑: diameter@4 radius@0 outer~diameter inner~diameter
+位置與間距: spacing center~distance offset#1 bolt~circle
+尺寸標註: dimension@0 dimension~line extension~line reference~dimension basic~dimension chain~dimensioning baseline~dimensioning
+單位與換算: unit#1@6 millimeter@10 inch@7 metric imperial@6 convert calculate@13
+公差: tolerance@0 general~tolerance bilateral~tolerance unilateral~tolerance nominal deviation precision stack-up
+上下限: limit upper~limit@7 lower~limit@6 maximum@7 minimum@7 conform@5
+軸孔配合: fit#1 clearance@3 clearance~fit interference~fit press~fit@7 fit~tolerance mating interchangeable
+幾何公差的表示: GD&T geometric~tolerance feature~control~frame datum@3 tolerance~zone maximum~material~condition least~material~condition
+形狀公差: flat@1 flatness straightness roundness circularity cylindricity profile~tolerance
+方向與位置公差: perpendicularity parallelism position~tolerance true~position
+同心與偏擺: concentric concentricity eccentric#1@6 runout total~runout
+表面粗糙度: surface surface~finish roughness surface~texture
+表面處理: surface~treatment@0 coating@14 paint@4 primer@9 anodizing@11 sealant@0
+材料與熱處理: material#1@3 steel@14 stainless~steel@13 aluminum@10 heat~treatment@9 hardness@12
+孔與沉頭孔: hole through~hole#1 blind~hole slotted~hole drill~depth hole~callout hole~table counterbore countersink spotface
+螺紋: thread#1@9 tapped~hole thread~size pitch#1@0 coarse~thread fine~thread thread~depth undercut#1 thread~gauge@6
+邊與角: edge sharp~edge chamfer@3 fillet corner~radius burr@11 deburr
+槽與凹穴: slot@0 groove@5 notch@2 pocket#1 recess#1@7
+外形特徵: shoulder#1@4 taper rib#1 knurl
+零件與標準件: plate#1@2 bracket@4 flange@11 screw#1@5 bolt@11 nut#1@10 standard custom#1 off-the-shelf
+軸、鍵與傳動: shaft@9 bearing@7 keyway@7 keyseat backlash#1@11 mechanism@13
+鈑金與焊接: sheet~metal@9 flat~pattern bend~line weld@14 weldment welding~symbol all~around
+CAD 模型: CAD model#1 feature#1 parametric parameter attribute design~intent
+CAD 草圖: plane#1 origin#1 coordinate#1 grid#1 constraint
+CAD 建模功能: extrude revolve sweep#2 loft shell pattern#1 mirror#1
+CAD 畫面: zoom layer wireframe rendering screenshot@13 undo@6
+CAD 組立、干涉與模擬: assembly@1 assembly~constraint interference#1 interference~check collision@12 simulation@8 mesh@8
+檔案管理: file~name folder@3 save~as@1 copy@6 rename@0 delete@0 archive@4
+轉檔與權限: file~format export#1 import#2@4 gerber~file@3 access@9 permission@12 confidential
+物料清單: BOM item~number balloon#1 reference~numeral@3 quantity description model#2
+圖面有疑問: missing ambiguous discrepancy confirm@2 clarify@6
+標記與修改: mark markup#1 redline modify update simplify@13 redesign@0
+版次與變更: revision version revision~history revision~cloud change~request ECN effective~date supersede obsolete
+審圖與發行: design~review@2 approve@11 approval@9 reject@6 sign~off release#1 drawing~release design~freeze@3
+打樣與開發: prototype@11 mock-up@0 3D~printing@6 R&D@6
+量測與逆向工程: measure#1@2 inspection@14 reverse~engineering@0 point~cloud@1

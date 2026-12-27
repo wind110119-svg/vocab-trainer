@@ -10,7 +10,9 @@ FIX={'lead':'lid','live':'lɪv','alternate':'ˋɔltɚˏnet','compliment':'ˋkɑm
 '3d':'ˋθriˋdi','actuation':'ˏæktʃuˋeʃən','bushing':'ˋbʊʃɪŋ','cantilever':'ˋkæntəˏlivɚ','chamfer':'ˋtʃæmfɚ','encoder':'ɛnˋkodɚ','flexure':'ˋflɛkʃɚ','gusset':'ˋgʌsɪt',
 'keyway':'ˋkiˏwe','misalignment':'ˏmɪsəˋlaɪnmənt','preload':'ˋpriˏlod','reducer':'rɪˋdusɚ','runout':'ˋrʌnˏaʊt','spline':'splaɪn','stiction':'ˋstɪkʃən','threadlocker':'ˋθrɛdˏlɑkɚ',
 'plc':'ˋpiˋɛlˋsi','cavitation':'ˏkævəˋteʃən','clevis':'ˋklɛvɪs','degrease':'diˋgris','intensifier':'ɪnˋtɛnsəˏfaɪɚ','kink':'kɪŋk','poppet':'ˋpɑpɪt','pulsation':'pʌlˋseʃən','solenoid':'ˋsoləˏnɔɪd','strainer':'ˋstrenɚ','trunnion':'ˋtrʌnjən',
-'telescopic':'ˏtɛləˋskɑpɪk','actuate':'ˋæktʃuˏet','actuator':'ˋæktʃuˏetɚ','silencer':'ˋsaɪlənsɚ','gripper':'ˋgrɪpɚ','refill':'riˋfɪl','fluid':'ˋfluɪd','two-way':'ˋtuˋwe','airtight':'ˋɛrˏtaɪt','pinhole':'ˋpɪnˏhol','backup':'ˋbækˏʌp','forklift':'ˋfɔrkˏlɪft','outlet':'ˋaʊtˏlɛt','inlet':'ˋɪnˏlɛt'}
+'telescopic':'ˏtɛləˋskɑpɪk','actuate':'ˋæktʃuˏet','actuator':'ˋæktʃuˏetɚ','silencer':'ˋsaɪlənsɚ','gripper':'ˋgrɪpɚ','refill':'riˋfɪl','fluid':'ˋfluɪd','two-way':'ˋtuˋwe','airtight':'ˋɛrˏtaɪt','pinhole':'ˋpɪnˏhol','backup':'ˋbækˏʌp','forklift':'ˋfɔrkˏlɪft','outlet':'ˋaʊtˏlɛt','inlet':'ˋɪnˏlɛt',
+'anodizing':'ˋænəˏdaɪzɪŋ','callout':'ˋkɔlˏaʊt','centerline':'ˋsɛntɚˏlaɪn','circularity':'ˏsɝkjəˋlærəti','concentricity':'ˏkɑnsɛnˋtrɪsəti','counterbore':'ˋkaʊntɚˏbɔr','countersink':'ˋkaʊntɚˏsɪŋk','cylindricity':'ˏsɪlɪnˋdrɪsəti','deburr':'diˋbɝ','dimensioning':'dɪˋmɛnʃənɪŋ','ecn':'ˋiˋsiˋɛn','gd&t':'ˋdʒiˋdiənˋti','isometric':'ˏaɪsəˋmɛtrɪk','keyseat':'ˋkiˏsit','knurl':'nɝl','orthographic':'ˏɔrθəˋgræfɪk','perpendicularity':'ˏpɝpənˏdɪkjəˋlærəti','r&d':'ˋɑrənˋdi','redline':'ˋrɛdˏlaɪn','roundness':'ˋraʊndnɪs','spotface':'ˋspɑtˏfes','straightness':'ˋstretnɪs','weldment':'ˋwɛldmənt','wireframe':'ˋwaɪrˏfrem',
+'convert':'kənˋvɝt','fillet':'ˋfɪlɪt','offset':'ˋɔfˏsɛt','undo':'ʌnˋdu','auxiliary':'ɔgˋzɪljəri','engineering':'ˏɛndʒəˋnɪrɪŋ'}
 def one(w):
     if w in FIX and isinstance(FIX[w],str): return FIX[w]
     p=[]
