@@ -1,0 +1,55 @@
+# 化學手冊：格式同 mech.txt
+化學與物質: chemistry#1 chemical@0 substance element#1 compound mixture chemist
+原子與分子: atom molecule ion chemical~bond chemical~formula formula#1 periodic~table
+化學反應: chemical~reaction reaction#1 react catalyst synthesis decompose inert
+放熱、水解與電解: exothermic endothermic hydrolysis electrolysis electrolyte
+成分與純度: ingredient composition additive purity impurity trace#2 ppm
+固體、液體與氣體: liquid gas powder particle crystal fluid@4 vapor steam#1 plasma@0
+熔化與沸騰: melt solidify boil evaporate condense vaporize@5 liquefy sublimate
+溫度與熔沸點: temperature@0 heat@10 thermometer melting~point boiling~point freezing~point
+體積、密度與黏度: volume#2@12 density viscosity@7 viscous sticky
+外觀與質地: transparent colorless odor soft@6 brittle embrittlement@0 porous
+乾、濕與吸收: wet@13 dry@12 moisture@2 humidity absorb diffusion@2
+水與溶解: water@6 distilled~water deionized~water dissolve soluble solution#2 solvent saturated
+濃度與比例: concentration#2 concentrated dilute proportion mixing~ratio
+攪拌與乳化: mix stir agitate foam#2@7 emulsion emulsify surfactant suspension#2
+過濾與分離: filter#1@13 filter~paper activated~carbon@3 membrane@7 reverse~osmosis@8 distill
+沉澱與殘留: sediment precipitation#2 precipitate@7 residue
+酸與鹼: acid base#3 acidic alkaline pH litmus~paper neutralize buffer#3 titration
+常見的酸和鹼: vinegar@7 hydrochloric~acid sulfuric~acid nitric~acid hydrofluoric~acid@4 caustic~soda ammonia@1 mild@12
+空氣與惰性氣體: oxygen nitrogen hydrogen helium argon@6
+碳、硫的氣體: carbon~dioxide carbon~monoxide sulfur~dioxide@1 methane@8 ozone~layer@3
+非金屬元素: carbon silicon@1 sulfur phosphorus@3 boron@6 arsenic@5 chlorine fluorine@0 iodine
+常見金屬: metal@14 iron#1@2 copper@14 aluminum@8 silver@9 alloy@5 stainless~steel@6
+鍍層金屬與重金屬: zinc nickel chromium lead#2@0 mercury@6
+鈉、鉀、鈣、鋰: salt@7 sodium potassium calcium lithium@7
+有機化合物: organic inorganic hydrocarbon benzene formaldehyde ether urea VOC@8
+酒精與溶劑: alcohol@10 ethanol isopropyl~alcohol acetone thinner paint~stripper
+燃料: fuel@10 petroleum gasoline@6 diesel@2 natural~gas@3
+燃燒與滅火: ignite@0 combustion ash@0 fire~extinguisher@9
+易燃與爆炸: flammable@1 combustible@4 volatile#1 flash~point explosive explosion@0 gas~leak@0
+塑膠與高分子: plastic@10 resin@12 polymer monomer polyethylene@6 nylon@8
+橡膠與纖維: rubber silicone elastomer@3 fiber
+塑膠添加物: pigment@6 plasticizer@0 stabilizer@0 flame~retardant@4
+玻璃、陶瓷與水泥: glass#1@12 ceramic cement@3 asbestos@6
+膠與黏合: glue adhesive@6 epoxy sealant bond#3 cure#1 UV~curing@0
+潤滑、冷卻與蠟: lubricant coolant@0 cutting~fluid wax refrigerant@3
+塗裝: paint@3 spray primer coating conformal~coating@1
+漆面不良: adhesion peel#1 blister#1 stain discolor
+電鍍與表面處理: surface~treatment@1 plating@3 electroplating galvanized anodizing passivation black~oxide@6
+酸洗與蝕刻: scale#3@6 pickling laser~cleaning@2 etch@2 etchant@1 photoresist@0 silane@5
+生鏽與腐蝕: rust@6 rusty@0 corrosion@6 corrode oxidation oxidize oxide
+防鏽與耐化學性: rust~inhibitor galvanic~corrosion salt~spray~test@0 chemical~resistance@5 deteriorate@0
+清洗: clean@8 wipe rinse@2 soak immerse degrease
+清潔劑與污染: detergent cleaning~agent bleach@1 contamination@3
+實驗室: laboratory experiment@9 test@2 sample#1@13 reagent fume~hood
+玻璃器材: beaker flask test~tube pipette
+容器與存放: bottle@2 container@10 bucket@10 drum#2 label#1@6 storage@5 shelf~life@0
+危險與標示: dangerous@8 hazardous@5 harmful@6 toxic@5 corrosive@2 warning~sign@10 safety~data~sheet@3
+接觸與傷害: exposure#1@5 inhale@2 fumes@4 skin@9 irritation burn@9 first~aid@13
+防護用品: protective@8 goggles#1@0 gloves@2 rubber~gloves mask#1@10 respirator@1 ventilation@0
+輸送與洩漏: pump@9 pressure@8 leak@7 spill@2
+廢棄物與污染: waste#2@6 disposal dispose~of@4 wastewater emission pollution
+管制物質: restricted~substance RoHS
+光的吸收與穿透: absorption@4 transmittance@0 transmit#2@5 scatter#2@0 refractive~index@3
+螢光與放射: fluorescence@0 excite@1 emissivity@3

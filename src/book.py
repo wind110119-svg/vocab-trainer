@@ -14,8 +14,8 @@ for f in glob.glob(SRC + '/words/*.txt'):
         if l[:1] == '@':
             k, p, z, _, *t = l[1:].split('|'); C[k] = (p, z, [], home, {home, *(t[0].split(',') if t else [])})
         elif l.count('|') == 2 and k: C[k][2].append(l.split('|')[:2])
-SAY = {w: 'to ' + w for w in 'lead live alternate refuse reject produce'.split()} | {'rpm': 'R P M', 'PLC': 'P L C', 'GD&T': 'G D and T', 'ECN': 'E C N', 'R&D': 'R and D', 'LED': 'L E D', 'UPS': 'U P S', 'AOI': 'A O I', 'HMI': 'H M I', 'PID control': 'P I D control', 'I/O module': 'I O module', 'EtherCAT': 'ether cat', 'lockout/tagout': 'lockout tagout', 'lead-free': 'led free'}  # 一字兩音：加 to 讓語音唸動詞
-BRK = {'electromagnetic': 'electro&shy;magnetic', '[ɪˏlɛktromægˋnɛtɪk]': '[ɪˏlɛktro<wbr>mægˋnɛtɪk]', 'lockout/tagout': 'lockout/<wbr>tagout', 'semiconductor': 'semi&shy;conductor', 'microcontroller': 'micro&shy;controller', '[ˋmaɪkrokənˏtrolɚ]': '[ˋmaɪkro<wbr>kənˏtrolɚ]', 'potentiometer': 'potentio&shy;meter', 'programmable': 'program&shy;mable', 'thermocouple': 'thermo&shy;couple',
+SAY = {w: 'to ' + w for w in 'lead live alternate refuse reject produce'.split()} | {'rpm': 'R P M', 'PLC': 'P L C', 'GD&T': 'G D and T', 'ECN': 'E C N', 'R&D': 'R and D', 'LED': 'L E D', 'UPS': 'U P S', 'AOI': 'A O I', 'HMI': 'H M I', 'PID control': 'P I D control', 'I/O module': 'I O module', 'EtherCAT': 'ether cat', 'lockout/tagout': 'lockout tagout', 'lead-free': 'led free', 'lead#2': 'led', 'VOC': 'V O C', 'ppm': 'P P M', 'pH': 'P H', 'UV curing': 'U V curing'}  # 一字兩音：加 to 讓語音唸動詞
+BRK = {'contamination': 'contami&shy;nation', 'embrittlement': 'embrittle&shy;ment', 'electromagnetic': 'electro&shy;magnetic', '[ɪˏlɛktromægˋnɛtɪk]': '[ɪˏlɛktro<wbr>mægˋnɛtɪk]', 'lockout/tagout': 'lockout/<wbr>tagout', 'semiconductor': 'semi&shy;conductor', 'microcontroller': 'micro&shy;controller', '[ˋmaɪkrokənˏtrolɚ]': '[ˋmaɪkro<wbr>kənˏtrolɚ]', 'potentiometer': 'potentio&shy;meter', 'programmable': 'program&shy;mable', 'thermocouple': 'thermo&shy;couple',
        'perpendicularity': 'perpendicu&shy;larity', '[ˏpɝpənˏdɪkjəˋlærəti]': '[ˏpɝpənˏdɪkjə<wbr>ˋlærəti]'}  # 手機寬度放不下的長字：可以斷行的位置
 esc = html.escape; OUT = os.path.dirname(SRC)
 word = lambda c: c.split('#')[0]
@@ -74,10 +74,10 @@ for line in open(SRC + '/words/_tags.txt', encoding='utf-8'):
     for n, (t, ws) in enumerate(G):
         rows = ''; long = 0
         for c, i in ws:
-            h = word(c); p, z, s, *_ = C[c]; en, zh = s[i]; miss = kk.missing(h); nokk |= set(miss)
-            ph = '' if miss else kk.kk(h); long = max(long, len(h) + len(ph)); plain = re.sub(r'[\[\]]', '', en)
+            h = word(c); p, z, s, *_ = C[c]; en, zh = s[i]; q = c if c in kk.FIX else h; miss = kk.missing(q); nokk |= set(miss)  # 同字不同音的卡（lead#2 鉛）用卡片 id 查
+            ph = '' if miss else kk.kk(q); long = max(long, len(h) + len(ph)); plain = re.sub(r'[\[\]]', '', en)
             rows += (f'<div class="row"><b class="w" lang="en">{BRK.get(h, esc(h))}</b><span class="k">{BRK.get(ph, ph)}</span><span class="z"><i>{esc(p)}</i> {esc(z)}</span>{icon(c) if topic else ""}'
-                     f'<button class="say" data-t="{esc(SAY.get(h, h))}" aria-label="唸 {esc(h)}">🔊</button>'
+                     f'<button class="say" data-t="{esc(SAY.get(c, SAY.get(h, h)))}" aria-label="唸 {esc(h)}">🔊</button>'
                      f'<button class="ex" data-t="{esc(plain)}"><span lang="en">{re.sub(r"\[(.+?)\]", r"<b>\1</b>", esc(en))}</span><small>{esc(zh)}</small></button></div>')
         pages += f'<section class="{"topic" if topic else "long" if long > 21 else ""}"><h1>{esc(t)}</h1><div class="grid">{rows}</div></section>'
         toc += f'<button data-n="{n}"><em>{n+1}</em>{esc(t)}</button>'
