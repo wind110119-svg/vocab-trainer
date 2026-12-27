@@ -1,0 +1,59 @@
+# 材料手冊：一行一頁「標題: 卡片 卡片 …」；片語中的空白寫成 ~；@n 指定用第 n 句當例句（從 0 算），沒寫就用第 0 句
+材料大類: material#1@0 metal@1 plastic@12 ceramic@2 glass#1@1 composite@0 polymer@0 raw~material@7
+木、紙與皮革: wood@1 paper#2@2 leather@9 cork@1
+石頭、水泥與陶土: stone@2 cement concrete@1 clay porcelain
+布與纖維: cloth fabric@1 cotton@6 fiber@7 strand filament@1 weave
+鋼與鐵: iron#1 steel@2 stainless~steel@6 cast~iron@6 gray~cast~iron ductile~iron ferrous
+鋼的種類: carbon~steel low-carbon~steel alloy~steel tool~steel high-speed~steel spring~steel bearing~steel free-cutting~steel
+常見的非鐵金屬: aluminum@0 copper@6 brass@0 bronze zinc@0 tin lead#2@1 babbitt
+輕金屬與貴金屬: titanium magnesium lithium gold silver precious~metal
+合金: alloy@6 superalloy shape~memory~alloy metallic
+合金元素: nickel@4 chromium@4 manganese molybdenum tungsten vanadium cobalt sulfur@3
+成分與純度: element#1@1 content composition@1 chemical~composition trace~element purity@0 impurity@0
+板、帶與箔: plate#1@0 sheet~metal@12 strip#1 foil thickness@10
+棒與管: bar round~bar pipe@1 tube@7 steel~pipe seamless
+鋼胚與軋延: ingot slab billet hot-rolled cold-rolled wrought
+礦石與冶煉: ore smelt crucible molten@7 slag metallurgy metallurgist
+熔化與凝固: melt@13 melting~point@2 solidify@0 solidification room~temperature
+鑄造、鍛造與成形: casting@0 die~casting@6 forging@0 forge extrusion@9 bend@6 cold~working
+粉末與燒結: powder@6 powder~metallurgy sinter binder#1 slurry additive~manufacturing nanoparticle
+接合與加工性: weld@6 heat-affected~zone@0 brazing@7 adhesive@6 weldability machinability
+基本性質: property#1 mechanical~properties density@0 weight@1 lightweight@6 strength-to-weight~ratio biocompatible
+應力與應變: stress#1@0 strain#1@0 curve#1@0 stress-strain~curve elongation@6 necking
+強度: strength#1@2 tensile~strength@0 yield~strength compressive~strength shear~strength flexural~strength impact~strength@0
+彈性與剛性: elastic@0 elasticity elastic~modulus@1 stiff@9 stiffness@8 rigid@13 resilience damping viscoelastic
+變形: deform@9 plastic~deformation distortion#1@0 buckling creep@0 shrinkage@8
+軟、韌與脆: soft tough#1@3 toughness@0 toughen fracture~toughness ductile ductility malleable brittle@0
+硬度: hardness@0 surface~hardness core~hardness hardness~test indentation@2
+裂縫與斷裂: crack@4 microcrack fracture#1@7 brittle~fracture rupture@2 notch@1 stress~concentration
+疲勞與殘留應力: fatigue@0 fatigue~life fatigue~limit residual~stress@6 stress~relief shot~peening
+磨損與剝落: wear#1@3 wear~resistance abrasion abrasive@6 erosion spalling
+生鏽與腐蝕: rust@3 corrosion@0 corrode@0 acid@1 oxidation@2 oxide@0 pitting stress~corrosion~cracking corrosion~resistance
+耐得住與容易壞: resist resistant withstand@6 durable@2 chemical~resistance degrade@4 prone susceptible
+鍍層與表面處理: coating@0 plating@3 electroplating@0 galvanized@0 anodizing@0 passivation@0 hard~coating polish@0 surface~finish@3
+薄膜與基板: thin~film substrate sputtering@0 adhesion@6 scribe@0
+熱處理: heat~treatment@0 furnace@0 preheat@6 quench@0 tempering@0 anneal@5 normalize
+表面硬化: hardening case~hardening carburize@0 nitriding@0 induction~hardening@0 case~depth hardenability
+強化與擴散: work~hardening solution~treatment aging@2 precipitate diffusion
+氣體與高溫的影響: hydrogen@3 nitrogen@10 atmosphere#2 embrittlement decarburization scale#3 outgassing@0
+耐熱與導熱: heat-resistant@6 heat~resistance refractory thermal~conductivity emissivity@0
+熱膨脹與熱應力: thermal~expansion coefficient@1 thermal~stress thermal~shock
+導電與絕緣: conductive conductivity resistivity insulating dielectric dielectric~constant@2 breakdown~voltage superconductor
+磁鐵與壓電: magnet@8 magnetic permanent~magnet rare~earth piezoelectric
+晶體: crystal@6 crystalline@6 single~crystal polycrystalline amorphous lattice dislocation
+晶粒: grain grain~size grain~boundary grain~growth recrystallization microstructure
+相與鋼的組織: phase#2@1 phase~diagram solid~solution austenite ferrite pearlite martensite
+均勻與方向性: uniform#1@7 homogeneous segregation isotropic anisotropic
+內部缺陷: defect@0 flaw@3 porosity@3 porous@4 void#2@0 inclusion
+工程陶瓷: alumina zirconia silicon~carbide silicon~nitride aluminum~nitride boron~nitride carbide tungsten~carbide
+玻璃、石英與藍寶石: transparent@3 quartz fused~silica@2 optical~fiber@3 sapphire
+碳材料: diamond graphite graphene carbon~nanotube carbon~fiber@1
+半導體與液晶: silicon germanium compound~semiconductor@1 gallium~arsenide gallium~nitride@0 liquid~crystal
+塑膠與樹脂: resin@0 thermoplastic@0 thermoset@0 nylon@0 polycarbonate@0 acrylic@1 epoxy@1 polyimide glass~transition~temperature
+橡膠與發泡材: rubber@9 elastomer@0 silicone@0 foam#1@3 compression~set
+複合材料: reinforcement reinforce reinforced@0 matrix#1 glass~fiber@8 fiberglass aramid
+積層材料: laminate ply prepreg autoclave honeycomb delamination@0
+試驗與檢測: specimen tensile~test strain~gauge destructive~test@0 nondestructive~testing X-ray penetrate@2
+金相與分析: microscope magnification metallography mount@6 etch spectrometer failure~analysis
+牌號與替代: grade#1@6 material~grade specification@0 standard@7 conform@3 equivalent@6 substitute#1@9
+材質證明與追溯: certificate@6 mill~certificate test~report sample#1@9 batch@1 heat~number traceability@6 scrap@11
