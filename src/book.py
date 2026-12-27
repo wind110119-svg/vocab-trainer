@@ -28,7 +28,8 @@ BRK = {'housekeeping': 'house&shy;keeping', 'compensation': 'compen&shy;sation',
        'subcontractor': 'subcon&shy;tractor', 'groundbreaking': 'ground&shy;breaking', 'prefabricated': 'prefabri&shy;cated', 'waterproofing': 'water&shy;proofing', 'weatherproof': 'weather&shy;proof', 'condensation': 'conden&shy;sation', 'fire compartment': 'fire compart&shy;ment', 'workmanship': 'workman&shy;ship', '[ˋgraʊndˏbrekɪŋ]': '[ˋgraʊnd<wbr>ˏbrekɪŋ]',
        'nonrefundable': 'nonrefund&shy;able', 'announcement': 'announce&shy;ment', 'public transportation': 'public transpor&shy;tation', 'neighborhood': 'neighbor&shy;hood', 'accommodation': 'accommo&shy;dation', 'complimentary': 'compli&shy;mentary', 'reimbursement': 'reimburse&shy;ment',
        'recommendation': 'recommen&shy;dation', 'mouthwatering': 'mouth&shy;watering', 'stomachache': 'stomach&shy;ache',
-       'housewarming': 'house&shy;warming', '[ˏdihjuˋmɪdəˏfaɪɚ]': '[ˏdihju<wbr>ˋmɪdəˏfaɪɚ]'}  # 手機寬度放不下的長字：可以斷行的位置
+       'housewarming': 'house&shy;warming', '[ˏdihjuˋmɪdəˏfaɪɚ]': '[ˏdihju<wbr>ˋmɪdəˏfaɪɚ]',
+       'uncomfortable': 'uncom&shy;fortable', 'disappointment': 'disappoint&shy;ment', 'disappointing': 'disap&shy;pointing', 'embarrassing': 'embar&shy;rassing', 'overwhelmed': 'over&shy;whelmed', 'misunderstand': 'misunder&shy;stand', 'misunderstanding': 'misunder&shy;standing', '[ˏmɪsəndɚˋstændɪŋ]': '[ˏmɪsəndɚ<wbr>ˋstændɪŋ]'}  # 手機寬度放不下的長字：可以斷行的位置
 esc = html.escape; OUT = os.path.dirname(SRC)
 word = lambda c: c.split('#')[0]
 def load(tag):  # -> [(頁標題, [(卡片 id, 第幾句)])]
