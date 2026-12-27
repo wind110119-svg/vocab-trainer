@@ -1,12 +1,18 @@
 # 餐廳
 # A. 餐廳與人
-@restaurant|n.|餐廳|1
+@restaurant|n.|餐廳|1|expo,travel
 This [restaurant] serves the best beef noodles in Taipei, so there is always a long line.|這家餐廳有全台北最好吃的牛肉麵，所以總是大排長龍。|recipe;dessert
 We celebrated her birthday at an Italian [restaurant] and shared two large pizzas.|我們在一家義大利餐廳幫她慶生，還分著吃了兩個大披薩。|recipe;waiter
 The [restaurant] is closed on Mondays because the chef takes a day off.|這家餐廳星期一公休，因為主廚那天休假。|dessert;menu
 Can you recommend a quiet [restaurant] where I can take my parents for dinner?|你可以推薦一家安靜的餐廳，讓我帶爸媽去吃晚餐嗎？|kitchen;recipe
 She worked as a waitress in a Japanese [restaurant] when she was a student.|她學生時代在一家日本餐廳當服務生。|recipe;refrigerator
 The [restaurant] has only eight tables, so you should book a week ahead.|這家餐廳只有八張桌子，所以你最好提前一週訂位。|menu;chef
+We took the guests to a [restaurant] near the hotel and ordered eight dishes.|我們帶客人到飯店附近的餐廳，點了八道菜。|museum;pharmacy
+Is there a vegetarian [restaurant] near the show, where our Indian guests can eat?|展場附近有沒有素食餐廳，可以讓我們的印度客人用餐？|parking lot;pharmacy
+The [restaurant] was full, so the waiter asked us to wait outside for a table.|餐廳客滿，服務生請我們在外面等位子。|elevator;taxi
+Can you recommend a good seafood [restaurant] near the hotel?|你可以推薦飯店附近好吃的海鮮餐廳嗎？|allergy;pharmacy
+The waiter at the [restaurant] helped us choose three dishes from the menu.|餐廳的服務生幫我們從菜單上選了三道菜。|train station;pharmacy
+We booked a table for six at a [restaurant] with a view of the river.|我們在一家看得到河景的餐廳訂了六人桌。|taxi;gas station
 
 @café|n.|咖啡館；小餐館|1
 Let's meet at the [café] on the corner and have a latte.|我們約在轉角的咖啡館見，喝杯拿鐵吧。|kitchen;teapot
@@ -16,13 +22,16 @@ There is a small [café] inside the bookstore where you can read over a cup of t
 The owner of the [café] roasts his own coffee beans every morning.|咖啡館老闆每天早上都自己烘咖啡豆。|teapot;customer
 We had a light lunch at a street [café] in Paris and watched people walk by.|我們在巴黎街邊的咖啡館吃了簡單的午餐，看著人來人往。|kitchen;recipe
 
-@buffet|n.|自助餐；吃到飽|1
+@buffet|n.|自助餐；吃到飽|1|travel
 At the [buffet], you can take as much food as you want for one price.|在自助餐廳，付一個價錢就能想拿多少拿多少。|recipe;tip
 The hotel's breakfast [buffet] has over fifty dishes, from bread to congee.|飯店的自助式早餐有五十多道菜，從麵包到粥都有。|chopsticks;waiter
 I always eat too much at a [buffet] because I want to try everything.|我在吃到飽餐廳總是吃太多，因為每樣都想嚐嚐看。|recipe;bakery
 It's a [buffet], so please pick up a plate and help yourself.|這是自助餐，請自己拿盤子取用。|napkin;tip
 The lunch [buffet] costs 500 per person, and children under six eat free.|午間自助餐每人 500 元，六歲以下兒童免費。|spoon;kitchen
 Take small amounts at the [buffet]; you can always go back for more.|吃自助餐時每次少拿一點，反正隨時可以再去拿。|bill;recipe
+The hotel has a breakfast [buffet], so you can go back for more food as many times as you like.|飯店早餐是自助餐，所以你想回去拿幾次都可以。|recipe;waiter
+Take a plate and serve yourself at the [buffet].|拿個盤子，到自助餐檯自己取用。|front desk;bakery
+I tried twenty different dishes at the dinner [buffet] for one fixed price.|我在晚餐吃到飽以固定價格嚐了二十種不同的菜。|tip;napkin
 
 @bakery|n.|麵包店|1
 The smell of fresh bread from the [bakery] wakes me up every morning.|每天早上，麵包店飄來的新鮮麵包香都會把我喚醒。|pharmacy;laundry
@@ -108,15 +117,18 @@ Bring your own cup for a [takeaway] drink and get a small discount.|外帶飲料
 I'm too tired to cook, so I'll pick up a [takeaway] on my way home.|我累得不想煮，回家路上會順便買外帶。|recipe;reservation
 
 # B. 訂位與入座
-@table#2|n.|餐桌；（餐廳的）桌位|1
+@table#2|n.|餐桌；（餐廳的）桌位|1|home
 I'd like to book a [table] for four at seven tonight.|我想訂今晚七點四個人的位子。|recipe;plate
 Could we have a [table] by the window, please?|可以給我們靠窗的桌子嗎？|tray;kitchen
 Please wait here while we clean your [table] and put out new napkins.|請在這裡稍候，我們正在清理您的桌子並換上新餐巾。|menu;recipe
 All the [tables] are full, but one will be free in ten minutes.|所有桌位都滿了，不過十分鐘後會空出一桌。|menu;waiter
 The waiter put the soup in the middle of the [table] so everyone could reach it.|服務生把湯放在桌子中央，讓大家都舀得到。|refrigerator;stove
 Can you push these two [tables] together? There are ten of us.|可以把這兩張桌子併在一起嗎？我們有十個人。|menu;napkin
+Help me set the [table]; the soup and rice are almost ready.|幫我擺餐具，湯和飯快好了。|sofa;bed
+My son spilled milk all over the kitchen [table] at breakfast.|早餐時我兒子把牛奶灑得整張餐桌都是。|ceiling;faucet
+After dinner, everyone helps clear the [table] and wash the dishes.|晚餐後，大家都會幫忙收拾餐桌、洗碗。|wall;bathtub
 
-@seat|n./v.|座位；帶（客人）入座|1|sport,film
+@seat|n./v.|座位；帶（客人）入座|1|sport,film,confuse
 Is this [seat] taken, or can I sit here?|這個位子有人坐嗎？我可以坐這裡嗎？|menu;bill
 Please take a [seat], and I'll bring you the menu.|請坐，我去拿菜單給您。|sip;bite
 We'll [seat] you as soon as the rest of your party arrives.|等您同行的人到齊，我們就帶您入座。|chop;grill
@@ -129,6 +141,9 @@ The [seat] on this bike is too high for me.|這輛腳踏車的座椅對我來說
 Our [seats] were behind a pillar, and we could see only half the stage.|我們的座位在柱子後面，只看得到半個舞台。|script;costume
 Please return to your [seats]; the second half is about to begin.|請回到座位，下半場即將開始。|backstage;script
 He paid double for a [seat] in the front row of the concert.|他花兩倍價錢買演唱會第一排的座位。|poster;solo
+Is this [seat] taken, or may I sit here?|這個座位有人嗎？還是我可以坐這裡？|sit;set
+He gave up his [seat] on the bus to an old lady.|他在公車上把座位讓給一位老太太。|sit;sheet
+There are only two empty [seats] left in the back row.|最後一排只剩兩個空位。|sit;heat
 
 @party#1|n.|（同行的）一組人|2
 How many people are there in your [party]?|請問您們一共幾位？|plate;recipe
@@ -244,13 +259,16 @@ Choose your [side dishes] from the glass cabinet and take them to your table.|�
 Would you like rice or vegetables as a [side dish] with your fish?|您的魚要搭配飯還是蔬菜當配菜？|main course;doggy bag
 The [side dishes] are only 40 each, so we ordered five with our noodles.|小菜一份只要 40 元，所以我們配麵點了五份。|service charge;private room
 
-@dessert|n.|甜點|1
+@dessert|n.|甜點|1|confuse
 I'm full, but I always have room for [dessert], especially chocolate cake.|我吃飽了，但永遠有另一個胃裝甜點，尤其是巧克力蛋糕。|vinegar;breakfast
 We had ice cream for [dessert] after the steak.|吃完牛排後，我們吃了冰淇淋當甜點。|breakfast;appetizer
 The set dinner ends with coffee and a [dessert] of your choice.|晚間套餐最後會附咖啡和任選一款甜點。|vinegar;napkin
 She makes beautiful [desserts], such as fruit tarts and cheesecakes.|她會做很漂亮的甜點，像是水果塔和起司蛋糕。|dumpling;appetizer
 My daughter ate all her vegetables because she wanted [dessert] afterwards.|我女兒把青菜全吃光，因為她想在飯後吃甜點。|garlic;appetizer
 This [dessert] is too sweet for me; one spoonful is enough.|這道甜點對我來說太甜了，一口就夠。|garlic;vinegar
+I'm too full for [dessert], but the chocolate cake looks amazing.|我吃太飽，吃不下甜點了，但那個巧克力蛋糕看起來好棒。|desert;design
+We had soup, then fish, and ice cream for [dessert].|我們先喝湯，再吃魚，甜點是冰淇淋。|desert;vegetable
+My grandmother makes a sweet [dessert] with mango and milk.|我奶奶會用芒果和牛奶做一種甜點。|desert;insert
 
 @set meal|n.|套餐|2
 The [set meal] includes a burger, fries, and a drink.|套餐包含漢堡、薯條和飲料。|side dish;tap water
@@ -260,13 +278,16 @@ The lunch [set meals] come with soup, rice, and three small dishes.|午間套餐
 I'll have [set meal] number three, with iced tea instead of cola.|我要三號套餐，可樂換成冰茶。|waiting list;private room
 We ordered the [set meal] for four people because it was hard to choose from the menu.|菜單太難選，所以我們點了四人套餐。|high chair;service charge
 
-@special|n./adj.|（餐廳當日的）特餐；特別的|1
+@special|n./adj.|（餐廳當日的）特餐；特別的|1|adj
 What's the [special] today? I don't want to read the whole menu.|今天的特餐是什麼？我不想把整份菜單看完。|napkin;tip
 Today's [special] is grilled fish with lemon, and it's only on the menu until tonight.|今日特餐是檸檬烤魚，只供應到今晚。|receipt;tip
 The lunch [special] costs 180 and changes every day.|午間特餐 180 元，每天更換。|appetite;napkin
 The waiter wrote the [specials] on a blackboard next to the door.|服務生把特餐寫在門邊的黑板上。|napkin;spoon
 Try the soup of the day; it's a [special] made with fresh crab.|試試今日湯品，那是用新鮮螃蟹做的特餐。|bill;fork
 The chef made a [special] cake for their anniversary, with their names on it.|主廚為他們的結婚紀念日做了一個特別的蛋糕，上面有他們的名字。|raw;rotten
+You need a [special] tool for this nut; a normal wrench won't fit.|這顆螺帽要用特殊工具，一般扳手不合。|standard;similar
+Today is a [special] day for us, because it's our tenth wedding anniversary.|今天對我們來說是特別的日子，因為是結婚十週年。|normal;typical
+He gets no [special] treatment here, even though his father is the boss.|雖然他爸爸是老闆，他在這裡也沒有特別待遇。|usual;ordinary
 
 @course#2|n.|（一餐中的）一道菜|2
 The dinner has seven [courses], starting with soup and ending with fruit.|這頓晚餐有七道菜，從湯開始，以水果收尾。|calorie;fork
@@ -335,13 +356,16 @@ The pizza had too much bread and not enough [topping].|這個披薩餅皮太多�
 Pearls are the most popular [topping] for milk tea, but I prefer pudding.|珍珠是奶茶最受歡迎的配料，但我比較喜歡布丁。|straw;lid
 She put strawberries on the cake as a [topping].|她把草莓放在蛋糕上當配料。|dough;napkin
 
-@meal|n.|一餐；餐點|1
+@meal|n.|一餐；餐點|1|family
 Breakfast is the most important [meal] of the day, so don't skip it.|早餐是一天中最重要的一餐，別不吃。|bite;recipe
 Take this medicine three times a day after [meals].|這個藥一天三次，飯後服用。|recipe;kitchen
 We had a wonderful [meal] at the new French restaurant last night.|我們昨晚在新開的法國餐廳吃了很棒的一餐。|napkin;calorie
 He cooks one big [meal] on Sunday and eats it for three days.|他星期天煮一大餐，吃三天。|sip;napkin
 It's rude to look at your phone during a [meal] with your grandparents.|和祖父母吃飯時看手機很沒禮貌。|dish;topping
 The price includes a room for one night and two [meals], breakfast and dinner.|這個價格包含住宿一晚和早、晚兩餐。|snack;recipe
+Our family eats at least one [meal] together every day, usually dinner.|我們家每天至少會一起吃一餐，通常是晚餐。|snack;movie
+After the baby was born, friends brought us hot [meals] so we didn't have to cook.|寶寶出生後，朋友送來熱騰騰的餐點，讓我們不用煮飯。|recipe;toy
+My grandfather says a short prayer before each [meal] and then picks up his chopsticks.|我爺爺每餐飯前都會簡短禱告，然後才拿起筷子。|trip;nap
 
 @brunch|n.|早午餐|2
 We got up at ten on Sunday and went out for [brunch].|我們星期天十點才起床，出門吃早午餐。|midnight;supper
@@ -351,7 +375,7 @@ Eggs, toast, and coffee are typical for a late-morning [brunch].|蛋、吐司和
 Many young people in Taipei meet friends for [brunch] on weekend mornings.|很多台北的年輕人週末早上會跟朋友相約吃早午餐。|supper;flour
 I had a big [brunch], so I skipped lunch and just had dinner.|我早午餐吃得很豐盛，所以沒吃午餐，只吃了晚餐。|calorie;supper
 
-@allergic|adj.|過敏的|2|med
+@allergic|adj.|過敏的|2|med,expo,travel
 I'm [allergic] to peanuts, so I can't eat this cookie.|我對花生過敏，所以不能吃這塊餅乾。|hungry;thirsty
 Is anyone in your group [allergic] to seafood or nuts?|您們當中有人對海鮮或堅果過敏嗎？|tasty;hungry
 She is [allergic] to shrimp; her face swells up if she eats even one.|她對蝦子過敏，只要吃一隻臉就會腫起來。|addicted;starving
@@ -361,6 +385,12 @@ My son is [allergic] to eggs, and most cakes make his skin itch.|我兒子對雞
 Are you [allergic] to any medicine, such as penicillin?|您對任何藥物過敏嗎？例如盤尼西林。|immune;addicted
 I'm [allergic] to cats; my eyes get red and I start to sneeze.|我對貓過敏，眼睛會變紅，還會開始打噴嚏。|immune;similar
 He found out he was [allergic] to the drug when a rash covered his body.|他全身起疹子，才發現自己對這種藥過敏。|immune;grateful
+One guest is [allergic] to seafood, so please don't order any shrimp.|有一位客人對海鮮過敏，所以請不要點蝦子。|accustomed;grateful
+Ask the visitors if they are [allergic] to nuts before you offer them these cookies.|請訪客吃這些餅乾之前，先問他們是否對堅果過敏。|loyal;similar
+I'm [allergic] to cats, and my eyes turn red whenever I touch one.|我對貓過敏，一碰到貓眼睛就會變紅。|grateful;loyal
+I'm [allergic] to peanuts, so please tell me what's in this sauce.|我對花生過敏，所以請告訴我這個醬裡有什麼。|used;thirsty
+Learn how to say "I'm [allergic] to shrimp" in Thai so you don't get sick there.|學會用泰語說「我對蝦子過敏」，在那裡才不會生病。|similar;hungry
+She is [allergic] to feathers, so the hotel changed her pillow.|她對羽毛過敏，所以飯店幫她換了枕頭。|kind;famous
 
 @allergy|n.|過敏（症）|2|med
 Do you have any food [allergies] we should tell the chef about?|您有任何食物過敏需要我們告訴主廚嗎？|portion;calorie
@@ -398,13 +428,19 @@ I asked for a [well-done] steak, but this one is still red inside.|我點的是�
 Many chefs hate cooking steak [well-done] because the meat loses its juice.|很多主廚討厭把牛排煎到全熟，因為肉汁會流失。|raw;juicy
 It takes longer to cook a [well-done] steak than a rare one.|煎全熟的牛排比三分熟的花時間。|raw;sour
 
-@spicy|adj.|辣的|1
+@spicy|adj.|辣的|1|expo,travel
 This soup is so [spicy] that my mouth is burning.|這湯辣到我嘴巴像著火一樣。|sweet;bland
 How [spicy] would you like it: mild, medium, or very hot?|您要多辣？小辣、中辣還是大辣？|sour;fresh
 I can't eat [spicy] food; even a little chili makes me cry.|我不能吃辣，一點點辣椒就會讓我流眼淚。|sweet;creamy
 Sichuan dishes are [spicy] because they use a lot of dried chili.|川菜很辣，因為用了大量的乾辣椒。|bland;raw
 Drink some milk if the curry is too [spicy] for you.|如果咖哩對你來說太辣，就喝點牛奶。|bland;frozen
 The kids ordered noodles that weren't [spicy], and we added chili sauce to ours.|孩子們點不辣的麵，我們則在自己的麵裡加辣醬。|warm;ripe
+The soup was so [spicy] that our guest drank three glasses of water.|湯太辣了，我們的客人喝了三杯水。|bland;cold
+Thai food can be very [spicy] because it uses a lot of chili.|泰國菜可能很辣，因為用了很多辣椒。|bland;frozen
+If you can't eat [spicy] food, tell the cook to leave out the peppers.|如果你不能吃辣，請廚師不要放辣椒。|sweet;frozen
+The curry was so [spicy] that I drank three glasses of water.|咖哩太辣了，我喝了三杯水。|bland;sweet
+I can't eat [spicy] food, so please don't put any chili in my noodles.|我不能吃辣，所以請不要在我的麵裡加辣椒。|cold;salty
+Thai food can be very [spicy], and my mouth was burning after one bite.|泰國菜可能很辣，我吃一口嘴巴就像著火一樣。|sour;mild
 
 @sour|adj.|酸的|1
 Lemons are too [sour] to eat without sugar.|檸檬太酸，不加糖沒辦法吃。|sweet;salty
@@ -422,13 +458,16 @@ Children hate this green vegetable because it leaves a [bitter] taste, like medi
 The medicine was so [bitter] that she ate a candy right after it.|藥苦到她一吃完就馬上吃一顆糖。|sweet;tasty
 Rub the melon with salt to make it less [bitter] before you cook it.|煮苦瓜前先用鹽搓一搓，可以減少苦味。|crispy;nutritious
 
-@sweet|adj.|甜的|1
+@sweet|adj.|甜的|1|confuse
 This cake is too [sweet]; you must have used a whole bag of sugar.|這個蛋糕太甜了，你一定用了一整包糖。|bitter;salty
 The mangoes in July are big, juicy, and very [sweet], like honey.|七月的芒果又大又多汁，甜得像蜂蜜。|salty;bitter
 I'd like my tea half [sweet], with only a little sugar, please.|我的茶要半糖，只加一點糖，謝謝。|salty;sour
 Add some honey to make the drink a bit [sweeter].|加點蜂蜜，飲料會更甜一點。|salty;bitter
 I don't like [sweet] things, so I never order cake or ice cream.|我不喜歡吃甜的，所以從不點蛋糕或冰淇淋。|bitter;spicy
 The sauce tastes [sweet] because there is a lot of sugar in it.|這醬汁吃起來很甜，因為裡面有很多糖。|bitter;bland
+This tea is too [sweet]; how much sugar did you put in?|這杯茶太甜了，你放了多少糖？|sweat;salty
+Ripe mangoes are soft, [sweet], and full of juice.|成熟的芒果又軟又甜，而且多汁。|sweat;sour
+I love [sweet] things like cake, chocolate, and honey.|我喜歡蛋糕、巧克力和蜂蜜這類甜的東西。|sweat;bitter
 
 @salty|adj.|鹹的|1
 The soup is too [salty]; I need three glasses of water.|這湯太鹹了，我得喝三杯水。|bland;sweet
@@ -521,13 +560,16 @@ These chips taste [stale]; how long has the bag been open?|這洋芋片吃起來
 You can turn [stale] bread into toast or bread pudding instead of throwing it away.|放到變硬的麵包可以做成吐司或麵包布丁，不用丟掉。|liquid;raw
 The free cookies at the café were [stale] and hard, probably from last week.|咖啡館的免費餅乾又硬又不新鮮，大概是上週的。|juicy;fresh
 
-@fresh|adj.|新鮮的|1
+@fresh|adj.|新鮮的|1|adj
 The fish is very [fresh]; it was caught this morning.|這魚很新鮮，今天早上才捕的。|stale;rotten
 We buy [fresh] vegetables from the farmer every morning.|我們每天早上跟農夫買新鮮蔬菜。|stale;rotten
 Is this orange juice [fresh], or does it come from a bottle?|這柳橙汁是現榨的，還是瓶裝的？|raw;stale
 Put the milk in the fridge to keep it [fresh].|把牛奶放進冰箱保鮮。|stale;ripe
 The bread smells wonderful because it is [fresh] from the oven.|這麵包香極了，因為剛出爐。|rotten;stale
 [Fresh] fruit is healthier than canned fruit in sugar water.|新鮮水果比泡在糖水裡的罐頭水果健康。|rotten;stale
+Let's go outside for some [fresh] air; it's stuffy in here.|我們出去呼吸點新鮮空氣吧，這裡好悶。|stale;dirty
+Throw these eggs away; they aren't [fresh] anymore after two months in the fridge.|把這些蛋丟掉吧，在冰箱放了兩個月，已經不新鮮了。|rotten;raw
+The team needs some [fresh] ideas, because we keep repeating the same old ones.|團隊需要一些新點子，因為我們一直重複同樣的舊想法。|stale;outdated
 
 @rotten|adj.|腐爛的；腐敗的|2
 The eggs were [rotten], and the smell filled the whole kitchen.|蛋臭掉了，整個廚房都是那個味道。|fresh;sweet
@@ -585,7 +627,7 @@ A good wine has a long [aftertaste], even a minute after you drink it.|好酒餘
 The sauce was fine at first, but it had an oily [aftertaste].|這醬汁一開始還不錯，但後味有點油。|appetite;serving plate
 This cheap coffee has a burnt [aftertaste] that won't go away for ten minutes.|這便宜咖啡有股焦味，喝完十分鐘都散不掉。|portion;appetite
 
-@mild|adj.|溫和的；（味道）不辣的；輕微的|2|med,weather
+@mild|adj.|溫和的；（味道）不辣的；輕微的|2|med,weather,chem
 The curry is [mild], so even small children can eat it.|這咖哩不辣，連小小孩都能吃。|spicy;bitter
 Do you want the hot sauce or the [mild] one?|您要辣的醬還是不辣的？|spicy;rotten
 I can't eat very spicy food, so please make it [mild].|我不太能吃辣，請做小辣的就好。|spicy;sour
@@ -598,8 +640,11 @@ The drug has only [mild] side effects, such as a dry mouth.|這種藥只有輕�
 Winters in Kaohsiung are [mild], so you only need a light jacket.|高雄冬天氣候溫和，只需要薄外套。|harsh;freezing
 It was a [mild] day for January, about 20 degrees, and we ate outside.|以一月來說那天很暖和，大約 20 度，我們就在戶外吃飯。|bitter;freezing
 After a week of bitter cold, the weather turned [mild] and the snow melted.|嚴寒一週後，天氣轉為溫和，雪也融了。|harsh;icy
+Vinegar is a [mild] acid, while sulfuric acid is a strong one.|醋是溫和的酸，硫酸則是強酸。|concentrated;deadly
+Wash the plastic cover with a [mild] soap that will not harm the surface.|用不會傷表面的溫和肥皂清洗塑膠蓋。|toxic;corrosive
+The chemical caused only [mild] irritation, and the redness was gone in an hour.|這種化學品只造成輕微刺激，一小時後紅腫就消了。|severe;permanent
 
-@rich|adj.|（味道）濃郁的|2
+@rich#1|adj.|（味道）濃郁的|2
 The beef soup is [rich] because the bones were cooked for twelve hours.|這牛肉湯味道濃郁，因為牛骨熬了十二小時。|bland;frozen
 This chocolate cake is so [rich] that I can only eat a small slice.|這巧克力蛋糕太濃郁，我只能吃一小片。|bland;raw
 French food often uses butter and cream to make [rich] sauces.|法國菜常用奶油和鮮奶油做濃郁的醬汁。|watery;bland
@@ -814,7 +859,7 @@ It takes time to [peel] shrimp, so I like it when the shell is already off.|剝�
 Boiled eggs are easier to [peel] if you put them in cold water first.|水煮蛋先泡冷水，會比較好剝殼。|pour;melt
 Monkeys can [peel] a banana faster than I can.|猴子剝香蕉比我還快。|chop;bake
 
-@pour#1|v.|倒（液體）|1|site
+@pour#1|v.|倒（液體）|1|site,confuse
 [Pour] the milk into the glass slowly so it doesn't spill.|慢慢把牛奶倒進杯子裡，才不會灑出來。|chop;peel
 The waiter [poured] some wine for me to taste.|服務生倒了一點葡萄酒讓我試喝。|chop;fry
 In Taiwan, it's polite to [pour] tea for others before you fill your own cup.|在台灣，先幫別人倒茶再倒自己的，是一種禮貌。|bake;peel
@@ -824,6 +869,9 @@ Open the bottle and [pour] me half a glass, please.|請開瓶，幫我倒半杯�
 They will [pour] the concrete floor on Friday if it doesn't rain.|沒下雨的話，他們星期五會澆置混凝土地板。|chew;bake
 Shake the concrete as you [pour] it so that no air is left inside.|澆置混凝土時要同時震動，裡面才不會留空氣。|fry;swallow
 Set the bolts in place before the crew [pours] the foundation.|施工班澆置基礎之前，先把螺栓定位好。|chew;boil
+Could you [pour] me another cup of tea?|你可以再幫我倒一杯茶嗎？|poor;pore
+Mix the eggs and milk, then [pour] them into the pan.|把蛋和牛奶混合，然後倒進鍋裡。|poor;pore
+He [poured] the hot water slowly over the coffee.|他把熱水慢慢倒在咖啡粉上。|poor;pull
 
 @defrost|v.|解凍；退冰|3|home
 Take the meat out of the freezer and let it [defrost] overnight.|把肉從冷凍庫拿出來，放一晚退冰。|freeze;boil
@@ -984,13 +1032,16 @@ Add a spoonful of [soy sauce] for color and salt.|加一匙醬油，可以上色
 There is a bottle of black [soy sauce] and a bottle of white vinegar on every table.|每張桌上都有一瓶黑色的醬油和一瓶白醋。|butter;cream
 I used too much [soy sauce], so the fried rice became dark and salty.|我醬油放太多，炒飯變得又黑又鹹。|honey;sparkling water
 
-@vinegar|n.|醋|2
+@vinegar|n.|醋|2|chem
 Add a little [vinegar] to make the soup sour.|加一點醋，讓湯帶點酸味。|soy sauce;butter
 [Vinegar] is so sour that I can't drink it without water.|醋酸到不加水我根本喝不下去。|honey;cream
 The cucumbers were kept in salt and [vinegar], so they taste sour.|這些小黃瓜用鹽和醋醃過，所以吃起來酸酸的。|honey;flour
 Sushi rice is mixed with sugar and [vinegar], which gives it a slightly sour taste.|壽司飯拌了糖和醋，所以帶一點酸味。|butter;soy sauce
 Many people dip their dumplings in soy sauce with black [vinegar].|很多人吃水餃會沾醬油加烏醋。|honey;butter
 Italian salad often has olive oil and [vinegar] on it instead of a thick, creamy sauce.|義大利沙拉常淋橄欖油和醋，而不是濃稠的奶油醬。|flour;cream
+[Vinegar] is a weak acid that can remove the white scale from your kettle.|醋是弱酸，可以去除熱水壺裡的白色水垢。|caustic soda;salt
+[Vinegar] contains about 5% acetic acid, so it tastes sour.|醋含有約 5% 的醋酸，所以嚐起來是酸的。|honey;salt
+When you pour [vinegar] on baking soda, it bubbles and releases carbon dioxide.|把醋倒在小蘇打上，會冒泡並釋出二氧化碳。|cooking oil;alcohol
 
 @herb|n.|香草；草本植物|3
 Basil is an [herb] that gives Italian food its fresh, green smell.|羅勒是一種香草，讓義大利菜有清新的草香。|oyster;yolk
@@ -1040,13 +1091,16 @@ The squirrel hid some [nuts] in the ground for the winter.|松鼠把一些堅果
 Chop the [nuts] and sprinkle them over the ice cream.|把堅果切碎，撒在冰淇淋上。|broth;oyster
 Salted [nuts] go well with beer, but they make you thirsty.|鹹堅果很配啤酒，但會讓人口渴。|yolk;dough
 
-@dairy|n./adj.|乳製品（的）|2
+@dairy|n./adj.|乳製品（的）|2|confuse
 Milk, cheese, and yogurt are [dairy] products.|牛奶、起司和優格都是乳製品。|poultry;seafood
 He can't drink milk, so he avoids [dairy] and uses oat milk in his coffee.|他不能喝牛奶，所以避開乳製品，咖啡都加燕麥奶。|poultry;shellfish
 The [dairy] section of the supermarket is next to the eggs, and I bought butter there.|超市的乳製品區在雞蛋旁邊，我在那裡買了奶油。|seafood;poultry
 This [dairy] farm has two hundred cows and sells fresh milk.|這座酪農場有兩百頭乳牛，販售鮮奶。|poultry;shellfish
 Doctors say that [dairy] foods like milk are good for children's bones.|醫生說牛奶之類的乳製品對小孩的骨骼很好。|bland;frozen
 If you don't eat [dairy], you can't have the cheesecake.|如果你不吃乳製品，就不能吃起司蛋糕。|shellfish;poultry
+He can't drink milk or eat cheese, so please don't use any [dairy].|他不能喝牛奶也不能吃起司，所以請不要使用任何乳製品。|diary;bakery
+Butter and yogurt are in the [dairy] section, next to the milk.|奶油和優格在乳製品區，就在牛奶旁邊。|diary;daily
+The family keeps two hundred cows on their [dairy] farm.|這家人在他們的酪農場養了兩百頭牛。|diary;daisy
 
 @butter|n.|奶油|1
 Spread some [butter] on the toast while it's hot so it melts.|趁吐司還熱的時候抹上奶油，讓它融化。|vinegar;flour
@@ -1154,13 +1208,16 @@ Stack the clean [plates] in the cupboard, big ones at the bottom.|把乾淨的�
 He dropped a [plate] while washing up, and it broke into three pieces.|他洗碗時摔了一個盤子，破成三片。|sponge;spatula
 We use paper [plates] at parties so nobody has to wash up.|派對時我們用紙盤，這樣就沒人要洗碗。|spatula;pan
 
-@bowl|n.|碗|1
+@bowl|n.|碗|1|home
 I had a hot [bowl] of noodle soup for lunch.|我午餐吃了一碗熱騰騰的湯麵。|fork;slice
 Hold your rice [bowl] in one hand and your chopsticks in the other.|一手端飯碗，一手拿筷子。|oven;table
 Fill the [bowl] with soup, but not to the top.|把湯盛進碗裡，但不要盛太滿。|fork;napkin
 Two people are sharing this, so please give us an extra [bowl] for the soup.|這份是兩個人分著吃，請多給我們一個碗裝湯。|knife;toothpick
 Break three eggs into a deep [bowl] and mix them with a fork.|在深碗裡打三顆蛋，用叉子攪拌。|napkin;tray
 My son can eat three [bowls] of rice in one meal.|我兒子一餐可以吃三碗飯。|slice;sip
+She eats a [bowl] of cereal with milk every morning.|她每天早上吃一碗加牛奶的麥片。|fork;slice
+The cat's water [bowl] is empty again, so please fill it.|貓的水碗又空了，請幫忙裝滿。|collar;pillow
+Beat three eggs in a large [bowl], then add the flour.|在大碗裡打三顆蛋，再加入麵粉。|spoon;chopping board
 
 @mug|n.|馬克杯|2
 I drink my morning coffee from a big [mug] with my name on it.|我早上的咖啡都用一個印有我名字的大馬克杯喝。|fork;plate
@@ -1285,13 +1342,16 @@ Can you give us separate [checks]? We'd like to pay for our own food.|可以幫�
 The [check] came to 85 dollars, so we left 100 with the tip.|帳單總共 85 美元，所以我們連小費放了 100。|appetite;portion
 My uncle paid the [check] secretly when he said he was going to the restroom.|我叔叔說要去洗手間，其實偷偷去把帳結了。|appetizer;menu
 
-@tip|n./v.|小費；給小費|1
+@tip|n./v.|小費；給小費|1|travel
 In the US, you should leave a [tip] of about 18% for the waiter.|在美國，應該給服務生大約 18% 的小費。|coupon;recipe
 You don't need to [tip] in Taiwan, because a service charge is often included.|在台灣不需要給小費，因為通常已含服務費。|chew;order
 He left a big [tip] on the table because the service was great.|服務很棒，所以他在桌上留了一大筆小費。|menu;recipe
 We [tipped] the driver five dollars for carrying our bags.|司機幫我們提行李，我們給了他五美元小費。|bake;feed
 Waiters in some countries earn more from [tips] than from their pay.|有些國家的服務生，小費賺得比薪水多。|bill;tax
 In Japan, a waiter may run after you to give the [tip] back.|在日本，服務生可能會追出來把小費還給你。|menu;recipe
+In Japan, waiters may feel uncomfortable if you leave a [tip].|在日本，如果你留小費，服務生可能會覺得不自在。|menu;reservation
+It's normal to [tip] the taxi driver about ten percent in the United States.|在美國，通常會給計程車司機大約一成的小費。|park;drive
+He gave the hotel cleaner a two-dollar [tip] to thank her for her help.|他給了飯店清潔人員兩美元小費，感謝對方的幫忙。|fine;fare
 
 @split|v.|平分；分攤（費用）|2
 Let's [split] the bill; that's 500 each.|我們平分帳單吧，一人 500。|swallow;double
@@ -1438,13 +1498,16 @@ After lifting weights, he drinks a [protein] shake to build muscle.|重訓後，
 Eggs and chicken are good sources of [protein] for athletes.|雞蛋和雞肉是運動員很好的蛋白質來源。|fiber;sugar
 Muscles need [protein] to repair themselves after exercise.|運動後，肌肉需要蛋白質來修復。|sweat;ticket
 
-@recipe#1|n.|食譜；作法|1
+@recipe#1|n.|食譜；作法|1|confuse
 This cake is delicious! Can you give me the [recipe]?|這蛋糕好好吃！可以給我食譜嗎？|bill;appetite
 Follow the [recipe] step by step, and don't change the amount of flour.|照著食譜一步一步做，麵粉的量不要改。|appetite;menu
 The sauce is made from my grandmother's secret [recipe].|這醬汁是用我奶奶的祕方做的。|appetite;kitchen
 I found an easy [recipe] for beef curry on the Internet and cooked it for dinner.|我在網路上找到簡單的牛肉咖哩食譜，就煮來當晚餐。|diner;receipt
 The [recipe] says to bake it at 180 degrees for half an hour.|食譜上說要用 180 度烤半小時。|bill;dessert
 She writes every new [recipe] in a notebook, with the ingredients and cooking time.|她把每道新食譜都寫在筆記本裡，註明食材和烹調時間。|appetite;reservation
+Can you give me the [recipe] for this chicken soup? I want to make it at home.|你可以給我這道雞湯的食譜嗎？我想在家裡做。|receipt;receive
+The [recipe] says to bake the cake for forty minutes.|食譜上說蛋糕要烤四十分鐘。|receipt;recipient
+I followed the [recipe], but I added less sugar and more eggs.|我照著食譜做，但少放了點糖、多加了蛋。|receipt;recipient
 
 @food poisoning|n.|食物中毒|2|med
 He got [food poisoning] from bad oysters and threw up all night.|他吃到壞掉的牡蠣而食物中毒，吐了一整晚。|tap water;hot pot
@@ -1457,7 +1520,7 @@ We both ate the raw chicken and ended up in the hospital with [food poisoning].|
 In summer, clinics see more [food poisoning], because food goes bad quickly.|夏天食物容易壞，診所裡食物中毒的病人也變多。|jet lag;insomnia
 The doctor asked what we had eaten, because it looked like [food poisoning].|醫生問我們吃了什麼，因為看起來像食物中毒。|hay fever;sunburn
 
-@alcohol|n.|酒；酒類；酒精|2|med
+@alcohol|n.|酒；酒類；酒精|2|med,chem
 Don't drink [alcohol] if you're going to drive home.|如果要開車回家，就別喝酒。|broth;tap water
 This restaurant doesn't sell [alcohol], but you can bring your own wine.|這家餐廳不賣酒，但可以自己帶酒。|dessert;beef
 You must be 18 or older to buy [alcohol] in Taiwan.|在台灣，要年滿 18 歲才能買酒。|vinegar;flour
@@ -1467,14 +1530,23 @@ The doctor told him to stay away from [alcohol] because wine and beer hurt his l
 Beer and wine contain [alcohol], so don't drink them with this medicine.|啤酒和葡萄酒含有酒精，所以不要配這種藥喝。|oxygen;pollen
 The nurse cleaned my arm with [alcohol] before the shot.|打針前，護理師用酒精幫我的手臂消毒。|oil;blood
 He hasn't touched [alcohol] since the doctor found a problem with his liver.|自從醫生發現他的肝有問題，他就滴酒不沾了。|vegetable;toothbrush
+The nurse wiped my arm with [alcohol] to kill germs before the injection.|打針前，護理師用酒精擦我的手臂殺菌。|gasoline;grease
+[Alcohol] evaporates faster than water and makes your hands feel cool.|酒精揮發得比水快，會讓手覺得涼涼的。|lubricant;honey
+The small lamp burns [alcohol] with a clean blue flame to heat the test tube.|小燈燃燒酒精，用乾淨的藍色火焰加熱試管。|vinegar;water
 
-@drunk|adj.|喝醉的|1
+@drunk|adj.|喝醉的|1|safety,car
 He drank six bottles of beer and got [drunk].|他喝了六瓶啤酒，醉了。|ripe;fresh
 You're [drunk], so give me your car keys and take a taxi.|你喝醉了，把車鑰匙給我，去搭計程車。|sober;thirsty
 The [drunk] man couldn't walk straight when he left the bar.|那個喝醉的男人離開酒吧時，連路都走不直。|sober;nutritious
 I had only one glass of wine, so I'm not [drunk].|我只喝了一杯葡萄酒，沒有醉。|sober;ripe
 He was so [drunk] last night that he doesn't remember how he got home.|他昨晚醉到不記得自己怎麼回家的。|sober;crispy
 Some people start to sing loudly when they are [drunk].|有些人喝醉時會開始大聲唱歌。|raw;nutritious
+He smelled of beer and was clearly [drunk], so the guard did not let him in.|他一身啤酒味，明顯喝醉了，所以警衛不讓他進去。|sober;asleep
+Never drive a forklift when you are [drunk].|喝醉時絕對不可以開堆高機。|awake;sober
+The [drunk] driver could not walk in a straight line.|那名酒醉的駕駛連走直線都沒辦法。|careful;alert
+He was [drunk] after six beers, so we took his car keys away.|他喝了六瓶啤酒醉了，所以我們把他的車鑰匙拿走。|sober;hungry
+A [drunk] driver failed the breath test and lost his license for two years.|一名酒駕的駕駛沒通過酒測，駕照被吊銷兩年。|sober;sleepy
+Never get into a car if the driver is [drunk]; call a taxi instead.|如果駕駛喝醉了，千萬不要上車，改叫計程車。|sober;polite
 
 @hangover|n.|宿醉|3|med
 I drank too much last night, and now I have a terrible [hangover].|我昨晚喝太多，現在宿醉得很厲害。|appetite;recipe
@@ -1568,3 +1640,1151 @@ You can order at the [self-service] machine without talking to a cashier.|你可
 The restaurant changed to [self-service] because it couldn't find enough waiters.|這家餐廳找不到足夠的服務生，所以改成自助式。|well-done;leftovers
 Prices are low at a [self-service] restaurant because there are no waiters.|自助式餐廳價格便宜，因為沒有服務生。|seasonal;fully booked
 The sauces are [self-service]; take as much as you want from the counter.|醬料是自助的，可以到檯子那邊隨意取用。|well-done;overcooked
+
+@food|n.|食物|1|med,weather,world
+The hikers had plenty of water but no [food], so they went to bed hungry.|登山客水很多，但沒有食物，只好餓著肚子睡覺。|tea;soap
+Don't talk with your mouth full of [food]; chew and swallow first.|嘴裡塞滿食物時不要講話，先嚼完吞下去。|menu;air
+The [food] here is delicious, but the waiters are rude and the music is too loud.|這裡的東西很好吃，但服務生態度差，音樂也太大聲。|bill;chef
+We put the leftover [food] in boxes and took it home for tomorrow's lunch.|我們把剩下的食物裝盒帶回家當明天的午餐。|menu;fork
+Thai [food] is often spicy, sour and a little sweet at the same time.|泰國菜常常同時又辣又酸，還帶點甜。|weather;traffic
+My dog finished all the [food] in his bowl in ten seconds.|我的狗十秒就把碗裡的食物全吃光了。|toy;medicine
+Do not eat any [food] for eight hours before the surgery.|手術前八小時不要吃任何食物。|water;exercise
+Spicy [food] gives him stomachaches, so he orders mild dishes.|他吃辣的食物會胃痛，所以都點清淡的菜。|music;weather
+Chew your [food] well, and your stomach will have less work to do.|食物要細嚼慢嚥，胃的負擔才會比較小。|tea;water
+Store [food] such as canned fish and crackers before the typhoon arrives.|颱風來之前，先儲備魚罐頭、餅乾之類的食物。|fuel;medicine
+Without power, the [food] in the refrigerator went bad in two days.|沒有電，冰箱裡的食物兩天就壞了。|air;furniture
+Helicopters dropped rice, bread and other [food] to the villagers cut off by the landslide.|直升機空投白米、麵包和其他食物給因山崩受困的村民。|clothing;medicine
+Aid trucks delivered [food] to people who hadn't eaten for three days.|援助卡車把食物送給三天沒吃東西的民眾。|furniture;news
+A poor harvest has pushed up the price of [food], especially rice and bread.|歉收推高了食物價格，尤其是米和麵包。|clothing;gasoline
+Millions of people go hungry while tons of [food] are thrown away every day.|數百萬人挨餓，每天卻有成噸的食物被丟掉。|clothing;paper
+
+@eat|v.|吃|1
+I usually [eat] two bowls of rice after playing basketball.|我打完籃球通常會吃兩碗飯。|drink;pour
+She doesn't [eat] meat, so we ordered three vegetable dishes.|她不吃肉，所以我們點了三道青菜。|drink;bite
+He was so hungry that he [ate] the whole pizza by himself.|他餓到一個人把整個披薩吃光。|drink;cook
+Have you [eaten] yet? There is some fried rice on the table.|你吃了沒？桌上有炒飯。|drunk;boil
+In Taiwan, most people [eat] noodles with chopsticks and a spoon.|在台灣，大多數人吃麵會用筷子和湯匙。|grow;drink
+Please don't [eat] in the car; the seats are still full of cookie crumbs.|請不要在車上吃東西，座位上都還是餅乾屑。|sleep;smoke
+
+@drink|v./n.|喝；飲料|1|expo
+You should [drink] more water when the weather is this hot.|天氣這麼熱，你應該多喝點水。|eat;chew
+The set meal comes with soup and a [drink], such as iced tea or juice.|套餐附湯和一杯飲料，例如冰茶或果汁。|dessert;salad
+My father never [drinks] coffee after dinner because it keeps him awake.|我爸晚餐後從不喝咖啡，因為會睡不著。|chew;eat
+Would you like ice in your [drink], or do you want it warm?|你的飲料要加冰塊，還是要溫的？|sandwich;steak
+She [drank] a whole bottle of water after running five kilometers.|她跑完五公里後喝光了一整瓶水。|eat;bite
+If you [drink] beer tonight, please take a taxi home.|你今晚如果喝了啤酒，請搭計程車回家。|chew;fry
+Would you like a cold [drink], such as juice or cola, while you look around?|您參觀的時候，要不要來杯冷飲，像是果汁或可樂？|snack;towel
+Our guest doesn't [drink] alcohol, so please pour him some orange juice instead.|我們的客人不喝酒，請幫他倒柳橙汁。|chew;bake
+[Drink] plenty of water at the show, because talking all day makes your throat dry.|展覽時要多喝水，因為講一整天的話喉嚨會很乾。|spill;chew
+
+@cook|v./n.|煮；廚師|1|home,family,sport
+I don't know how to [cook], so I buy dinner outside every day.|我不會煮飯，所以每天都在外面買晚餐。|swim;drive
+My husband [cooked] a pot of beef soup for my parents.|我先生煮了一鍋牛肉湯給我爸媽喝。|eat;swallow
+The [cook] put on her apron and started frying the onions.|廚師穿上圍裙，開始炒洋蔥。|diner;farmer
+[Cook] the chicken until there is no pink meat inside.|把雞肉煮到裡面沒有粉紅色為止。|chew;freeze
+He works as a [cook] in the hotel kitchen and makes breakfast for 200 guests.|他在飯店廚房當廚師，替 200 位客人做早餐。|cashier;diner
+Rice takes about twenty minutes to [cook] on a gas stove.|用瓦斯爐煮飯大約要二十分鐘。|chew;chill
+I'm too tired to [cook] tonight, so let's order a pizza.|我今晚累到不想煮飯，我們叫披薩吧。|eat;sleep
+My father is a great [cook]; everyone loves his beef noodles.|我爸很會煮菜，大家都愛吃他的牛肉麵。|driver;singer
+[Cook] the rice first, because it takes about forty minutes.|先煮飯，因為大概要四十分鐘。|chop;eat
+My dad can't [cook], so we ate instant noodles when Mom was away.|我爸不會煮飯，所以媽媽不在時我們都吃泡麵。|swim;sing
+Grandma taught me to [cook] her famous beef soup.|奶奶教我煮她拿手的牛肉湯。|sew;invite
+My uncle is the best [cook] in the family, so he makes all the food on holidays.|我叔叔是家裡廚藝最好的人，所以節日的菜都由他做。|driver;singer
+When we go camping, my father [cooks] rice and soup over a small gas stove.|我們去露營時，我爸會用小瓦斯爐煮飯和湯。|freeze;eat
+My new hobby is learning to [cook] Italian food in my own kitchen.|我的新嗜好是在自家廚房學做義大利菜。|sing;drive
+He's a good [cook], and his guests always ask for more of his beef stew.|他很會做菜，客人總是想再多吃一點他的燉牛肉。|swimmer;dancer
+
+@breakfast|n.|早餐|1|travel
+I got up at seven and had toast and eggs for [breakfast].|我七點起床，早餐吃了吐司和蛋。|dinner;lunch
+Many people in Taiwan buy [breakfast] on the way to work at 8 a.m.|很多台灣人早上八點上班途中會買早餐。|dinner;dessert
+She had no time for [breakfast] this morning, so she was starving by ten.|她今天早上沒時間吃早餐，十點就餓壞了。|dinner;lunch
+[Breakfast] is the first meal of the day, and I never miss it.|早餐是一天的第一餐，我從不錯過。|dinner;midnight snack
+The hotel serves [breakfast] from 6:30 to 10:00 every morning.|飯店每天早上六點半到十點供應早餐。|dinner;lunch
+He eats cereal with milk for [breakfast] before the sun comes up.|天還沒亮，他就吃穀片配牛奶當早餐。|lunch;dinner
+The hotel serves [breakfast] from 6:30 to 10 a.m. on the second floor.|飯店在二樓供應早餐，時間是早上六點半到十點。|dinner;midnight snack
+We had an early flight and left before [breakfast], so I ate a banana in the taxi at 5 a.m.|我們班機很早，早餐前就離開，所以我清晨五點在計程車上吃了香蕉。|midnight snack;dessert
+Eggs, toast, and coffee are a typical [breakfast] to start the day here.|蛋、吐司和咖啡是這裡典型的早餐，用來展開一天。|dessert;dinner
+
+@lunch|n.|午餐|1
+Our [lunch] break is from noon to one o'clock.|我們的午休時間是中午十二點到一點。|dinner;breakfast
+Let's meet at 12:30 and have [lunch] near your office.|我們 12:30 見，在你公司附近吃午餐吧。|breakfast;dinner
+The boss often eats a sandwich for [lunch] between his morning and afternoon meetings.|老闆常在上午和下午的會議之間吃個三明治當午餐。|breakfast;dinner
+It's only noon and I ate at ten, so I'm not hungry for [lunch] yet.|現在才中午，我十點才吃過，所以還不餓，吃不下午餐。|bed;dinner
+Students bring a [lunch] box to school and heat it up at midday.|學生帶便當到學校，中午加熱來吃。|breakfast;tool
+After [lunch], she takes a short nap and starts work again at 1:30.|吃完午餐後她會小睡一下，一點半再開始工作。|breakfast;dinner
+
+@dinner|n.|晚餐|1|family
+We have [dinner] at seven in the evening, after everyone gets home.|我們晚上七點等大家都到家才吃晚餐。|breakfast;lunch
+He took his wife out for a romantic candlelight [dinner] last night.|他昨晚帶太太去吃了一頓浪漫的燭光晚餐。|breakfast;lunch
+We finished [dinner] at eight in the evening, watched a movie and went to bed.|我們晚上八點吃完晚餐，看了部電影就去睡了。|breakfast;lunch
+The client's flight lands at 5 p.m., so we can take him to [dinner].|客戶的班機下午五點抵達，所以我們可以帶他去吃晚餐。|breakfast;brunch
+Don't eat so many snacks this afternoon, or you won't want your [dinner] tonight.|今天下午別吃那麼多零食，不然晚上會吃不下晚餐。|breakfast;nap
+I'm working late tonight, so please have [dinner] without me.|我今晚要加班，請你們自己先吃晚餐。|breakfast;lunch
+Come over for [dinner] on Friday evening; my wife is making dumplings.|星期五晚上來我家吃晚餐吧，我太太要包餃子。|breakfast;lunch
+We always have a big [dinner] with the whole family on New Year's Eve, just before the fireworks.|除夕我們全家總會在放煙火前吃一頓豐盛的晚餐。|breakfast;nap
+The kids brush their teeth after [dinner] and go to bed at nine.|孩子們吃完晚餐刷牙，九點上床睡覺。|breakfast;lunch
+
+@water|n.|水|1|chem,env,home,weather,world,sport
+Boil the [water] first, and then put the noodles in.|先把水煮開，再把麵放進去。|rice;flour
+Can I have a glass of [water] without ice, please?|可以給我一杯不加冰的水嗎？|bread;salt
+The plants on the balcony died because nobody gave them [water] for a month.|陽台的植物死了，因為整個月沒人澆水。|coffee;soup
+[Water] has no color, no smell and no taste.|水無色、無臭、無味。|juice;vinegar
+Wash the vegetables in cold [water] before you cut them.|切菜前先用冷水把蔬菜洗乾淨。|milk;oil
+You can fill your bottle with drinking [water] at the station for free.|你可以在車站免費裝飲用水。|wine;soup
+Never pour [water] on burning sodium, because the two react violently.|絕對不要把水倒在燃燒的鈉上，因為兩者會劇烈反應。|sand;salt
+If acid gets into your eyes, rinse them with clean [water] for at least 15 minutes.|如果酸液濺入眼睛，要用清水沖洗至少 15 分鐘。|vinegar;alcohol
+Fix the leaking tap, because it wastes forty liters of [water] a day.|把漏水的水龍頭修好，因為它一天浪費四十公升的水。|electricity;paper
+It has not rained for months, so the factories must use less [water].|好幾個月沒下雨了，所以工廠必須減少用水。|paper;steel
+Turn off the tap; you're wasting [water].|把水龍頭關掉，你在浪費水。|paper;electricity
+The kettle turns off by itself when the [water] boils.|水滾了，熱水壺會自動斷電。|ice;bread
+During the drought, we collected rain and saved every drop of [water].|乾旱期間，我們收集雨水，每一滴水都省著用。|dust;air
+Villagers walk five kilometers to a well because there is no clean [water] to drink at home.|村民要走五公里到水井，因為家裡沒有乾淨的水可喝。|air;food
+Drink some [water] before you feel thirsty on a long run.|長跑時，口渴之前就先喝點水。|bread;salt
+
+@coffee|n.|咖啡|1|expo,med
+He needs a cup of strong black [coffee] to wake up every morning.|他每天早上都要喝一杯濃黑咖啡才會醒。|milk;soup
+The smell of freshly roasted [coffee] beans filled the shop.|店裡充滿了現烘咖啡豆的香味。|tea;juice
+I can't sleep if I drink [coffee] after three in the afternoon.|我下午三點以後喝咖啡就會睡不著。|milk;soup
+A latte is made with [coffee] and a lot of hot milk.|拿鐵是用咖啡加上很多熱牛奶做成的。|juice;beer
+Grind the beans just before you make the [coffee].|煮咖啡前再磨豆子就好。|tea;juice
+Do you want your [coffee] black, or with milk and sugar?|你的咖啡要黑的，還是要加牛奶和糖？|beer;soup
+Would you like milk and sugar in your [coffee] while we wait for the manager?|我們等經理的時候，您的咖啡要加牛奶和糖嗎？|soup;juice
+Our booth has a machine that grinds beans and makes fresh [coffee] for visitors.|我們攤位有一台機器，會磨豆子為參觀者現煮咖啡。|juice;tea
+The guest was sleepy after the night flight, so I bought him a strong black [coffee].|客人搭了夜班飛機很睏，所以我買了一杯濃黑咖啡給他。|milk;soup
+Don't drink [coffee] at night if caffeine keeps you awake.|如果咖啡因會讓你睡不著，晚上就別喝咖啡。|milk;soup
+Too much [coffee] makes my heart beat fast and my hands shake.|我喝太多咖啡會心跳加快、手發抖。|water;rice
+She stopped drinking black [coffee] because it gave her heartburn.|她不再喝黑咖啡，因為喝了會胃灼熱。|beef;water
+
+@tea|n.|茶|1|expo
+Put the leaves in the pot and let the [tea] stand for three minutes.|把茶葉放進壺裡，讓茶泡三分鐘。|coffee;juice
+Taiwan's high mountains are famous for growing oolong [tea].|台灣的高山以種植烏龍茶聞名。|milk;beer
+She put a [tea] bag in the cup and poured in hot water.|她把茶包放進杯子，倒入熱水。|shopping;plastic
+British people often add milk to their black [tea].|英國人常在紅茶裡加牛奶。|beer;vinegar
+We drank green [tea] with our mooncakes because they were too sweet.|月餅太甜，所以我們配綠茶喝。|coffee;wine
+The leaves are picked by hand, dried, and then sold as [tea].|葉子用手採下、乾燥後，再當茶葉販售。|milk;wine
+Taiwan grows excellent [tea] in the mountains, and guests like to take the dried leaves home.|台灣高山種出很棒的茶，客人喜歡帶茶葉回家。|fish;beer
+She put the leaves in the pot, added hot water, and poured [tea] for the visitors.|她把茶葉放進壺裡，加入熱水，然後為訪客倒茶。|coffee;juice
+Bubble [tea] was invented in Taiwan, so our foreign guests all wanted to try it.|珍珠奶茶是台灣發明的，所以我們的外國客人都想喝喝看。|coffee;beer
+
+@juice|n.|果汁|1
+She squeezed five oranges to make a glass of fresh [juice].|她擠了五顆柳橙，做成一杯新鮮果汁。|tea;milk
+Apple [juice] is sweet enough, so you don't need to add any sugar.|蘋果汁夠甜了，不用再加糖。|knife;tree
+This [juice] is 100% fruit, with no water or sugar added.|這款果汁是 100% 水果，沒加水也沒加糖。|beer;milk
+Don't throw away the [juice] in the pineapple can; it's good to drink.|鳳梨罐頭裡的果汁不要倒掉，很好喝。|label;metal
+Kids at the party can have orange [juice] instead of wine.|派對上的小朋友可以喝柳橙汁代替葡萄酒。|peel;beer
+Cut the watermelon on a tray, or the [juice] will run all over the table.|西瓜要在托盤上切，不然果汁會流得滿桌都是。|milk;seed
+
+@milk|n.|牛奶|1|shop
+The farmer gets fresh [milk] from his cows twice a day.|農夫每天從乳牛身上擠兩次新鮮牛奶。|juice;egg
+Cheese, butter and yogurt are all made from [milk].|起司、奶油和優格都是用牛奶做的。|juice;flour
+Babies drink only [milk] for the first few months of their lives.|嬰兒出生後的頭幾個月只喝奶。|coffee;beer
+He poured cold [milk] over his cereal and ate it with a spoon.|他把冰牛奶倒在穀片上，用湯匙吃。|beer;ketchup
+I drink a glass of warm [milk] before bed because it helps me sleep.|我睡前會喝一杯溫牛奶，幫助入睡。|coffee;vinegar
+The [milk] went sour because I forgot to put it back in the refrigerator.|我忘了把牛奶放回冰箱，結果酸掉了。|salt;sugar
+Cheese and butter are both made from [milk].|乳酪和奶油都是用牛奶做的。|flour;fruit
+A cow on this farm gives about 25 liters of [milk] a day.|這座農場的一頭乳牛一天大約產 25 公升牛奶。|beer;honey
+Put the [milk] in the fridge, or it will turn sour by this evening.|把牛奶放進冰箱，不然到今晚就會酸掉。|salt;sugar
+
+@beer|n.|啤酒|1|shop
+You can't buy [beer] here if you are under eighteen.|未滿十八歲不能在這裡買啤酒。|juice;soup
+The waiter poured the [beer] slowly so there wouldn't be too much foam on top.|服務生慢慢倒啤酒，以免上面泡沫太多。|wine;soup
+We shared six cans of cold [beer] while watching the baseball game.|我們邊看棒球賽，邊喝掉六罐冰啤酒。|soup;rice
+He can't drive now because he had two bottles of [beer] at dinner.|他晚餐喝了兩瓶啤酒，現在不能開車。|juice;tea
+German [beer] is made from grain, water, hops and yeast.|德國啤酒是用穀物、水、啤酒花和酵母釀成的。|cheese;juice
+This bar makes its own [beer], and it is bitter with a thick white foam.|這家酒吧自己釀啤酒，味道偏苦，泡沫又白又厚。|soup;bread
+The cold [beer] had thick white foam at the top of the glass.|冰啤酒在杯口有一層厚厚的白泡沫。|wine;tea
+[Beer] is made mainly from water, grain, and hops.|啤酒主要是用水、穀物和啤酒花釀造的。|wine;milk
+Don't drive home if you have drunk three cans of [beer].|喝了三罐啤酒就不要開車回家。|juice;soup
+
+@wine|n.|葡萄酒；酒|1|shop
+Red [wine] is made from dark grapes and goes well with steak.|紅酒是用深色葡萄釀的，很適合配牛排。|rice;tea
+Could you open this bottle of [wine]? The cork is stuck.|你可以幫我開這瓶葡萄酒嗎？軟木塞卡住了。|milk;ketchup
+This region of France is known for its white [wine] and its grape farms.|法國這個地區以白葡萄酒和葡萄園聞名。|rice;beer
+She never drinks and drives, so she said no to the [wine].|她絕不酒駕，所以婉拒了葡萄酒。|cheese;juice
+The older this [wine] gets, the better it tastes and the more it costs.|這款酒放得越久越好喝，也越貴。|milk;bread
+He put the [wine] in the cellar and kept it there for ten years.|他把葡萄酒放進酒窖，一放就是十年。|bread;salad
+This red [wine] is made from grapes grown in the south of France.|這款紅酒是用法國南部種的葡萄釀的。|beer;bread
+He pulled the cork out of the bottle and poured the red [wine].|他拔出瓶子的軟木塞，倒出紅酒。|milk;soup
+Old [wine] can cost more, so this bottle from 1990 is expensive.|老酒可能比較貴，所以這瓶 1990 年的很貴。|milk;juice
+
+@bread|n.|麵包|1|shop
+She cut two slices of [bread] and made a ham sandwich.|她切了兩片麵包，做了一份火腿三明治。|soup;rice
+Be careful with the [bread]; it came out of the oven two minutes ago.|小心這麵包，兩分鐘前才剛出爐。|salad;ice cream
+Mix flour, water, salt and yeast to make simple [bread].|把麵粉、水、鹽和酵母混合，就能做出簡單的麵包。|cheese;soup
+We need a loaf of [bread] and some butter for tomorrow's toast.|我們需要一條吐司麵包和一些奶油，明天早上烤來吃。|milk;rice
+He put a slice of [bread] in the toaster and spread jam on it.|他把一片麵包放進烤麵包機，再抹上果醬。|soup;cheese
+The birds in the park came down to eat the [bread] crumbs.|公園裡的鳥飛下來吃麵包屑。|coffee;milk
+I toasted two slices of [bread] and put butter on them.|我烤了兩片麵包，塗上奶油。|cheese;soup
+The bakery sells fresh [bread], still warm from the oven.|那家麵包店賣剛出爐、還熱熱的新鮮麵包。|ice cream;salad
+To make a sandwich, put some ham between two pieces of [bread].|做三明治時，把火腿夾在兩片麵包中間。|noodles;soup
+
+@rice|n.|米；飯|1
+Farmers in the south grow [rice] in fields full of water.|南部的農夫在注滿水的田裡種稻米。|bread;potato
+Would you like a bowl of white [rice] with your curry?|您的咖哩要配一碗白飯嗎？|bread;juice
+Sushi is made with [rice], fish and a little vinegar.|壽司是用米飯、魚和少許醋做成的。|pasta;bread
+Wash the [rice] twice, add water, and turn on the cooker.|米洗兩次，加水，然後按下電鍋。|bread;soup
+There were a few grains of [rice] stuck to his chin.|他下巴上黏了幾粒飯。|soup;milk
+In Japan, many people eat a bowl of [rice] with every meal.|在日本，很多人每餐都會吃一碗飯。|beer;sugar
+
+@meat|n.|肉|1|shop,confuse
+Vegetarians don't eat [meat], but many of them drink milk.|素食者不吃肉，但很多人會喝牛奶。|vegetable;fruit
+Beef, pork and lamb are three kinds of red [meat].|牛肉、豬肉和羊肉是三種紅肉。|sauce;vegetable
+The butcher cut the [meat] into thin slices for our hot pot.|肉販把肉切成薄片，讓我們煮火鍋。|soup;milk
+Use one knife for raw [meat] and another one for fruit.|切生肉用一把刀，切水果用另一把。|sugar;soup
+The lion eats about eight kilograms of [meat] a day.|這隻獅子一天大約吃八公斤的肉。|grass;bread
+He put the [meat] on the grill until it was brown on both sides.|他把肉放在烤架上，烤到兩面都變成褐色。|soup;salad
+She doesn't eat [meat], so we ordered vegetables and tofu for her.|她不吃肉，所以我們替她點了蔬菜和豆腐。|fruit;bread
+The butcher cut the [meat] off the bone and weighed it.|肉販把肉從骨頭上切下來秤重。|fruit;cheese
+Keep raw [meat], such as beef and chicken, in the coldest part of the fridge.|牛肉、雞肉等生肉要放在冰箱最冷的地方。|vegetable;juice
+She doesn't eat [meat], so we ordered tofu and vegetables for her.|她不吃肉，所以我們幫她點了豆腐和蔬菜。|meet;mat
+The [meat] is still pink inside; please cook it a little longer.|肉裡面還是粉紅色的，請再煮久一點。|meet;mat
+Pork is the most popular [meat] in our family.|豬肉是我們家最愛吃的肉。|meet;seafood
+
+@chicken|n.|雞肉；雞|1
+The farm's [chickens] lay about forty eggs a day.|農場的雞一天大約下四十顆蛋。|pig;cow
+We ordered fried [chicken] wings and two cold beers.|我們點了炸雞翅和兩杯冰啤酒。|fish;beef
+A [chicken] has two legs, and my sons always fight over them at dinner.|一隻雞有兩條腿，我兒子們晚餐時老是搶著吃。|crab;fish
+She is allergic to eggs, but she can still eat [chicken] meat.|她對蛋過敏，但還是可以吃雞肉。|milk;fruit
+The [chicken] ran across the yard, and white feathers flew everywhere.|那隻雞跑過院子，白色羽毛飛得到處都是。|cow;pig
+Boil the [chicken] bones for two hours to make a light, clear soup.|把雞骨頭熬兩小時，就能煮出清爽的高湯。|squid;tofu
+
+@fish|n.|魚；魚肉|1
+My uncle caught a big [fish] in the river yesterday.|我叔叔昨天在河裡抓到一條大魚。|chicken;cow
+Be careful of the small bones when you eat this [fish].|吃這條魚的時候小心小刺。|tofu;squid
+The [fish] in the tank opened and closed its mouth under the water.|水缸裡的魚在水中一張一合地動著嘴巴。|chicken;pig
+He sells fresh [fish] at the harbor when the boats come back.|漁船回來時，他就在港口賣鮮魚。|bread;pork
+Clean the [fish] and remove the scales before you steam it.|蒸魚前先把魚處理乾淨並刮掉魚鱗。|egg;chicken
+Squeeze a little lemon on the grilled [fish] to take away the sea smell.|在烤魚上擠點檸檬去腥。|cake;bread
+
+@egg|n.|蛋|1
+Break the [eggs] into a bowl and mix the yolks and whites.|把蛋打進碗裡，將蛋黃和蛋白攪勻。|onion;potato
+The hen sat on her [eggs] for three weeks until the chicks came out.|母雞孵蛋孵了三週，小雞才出來。|apple;nut
+I dropped the bag, and six of the ten [eggs] cracked.|我把袋子掉到地上，十顆蛋裂了六顆。|onion;banana
+Do you want your [egg] with a soft or a hard yolk?|你的蛋黃要半熟還是全熟？|sausage;tomato
+We painted boiled [eggs] in bright colors for the spring party.|我們把水煮蛋塗上鮮豔的顏色，準備春天的派對。|noodles;sausage
+The bird laid three small blue [eggs] in its nest.|那隻鳥在巢裡下了三顆藍色的小蛋。|apple;fish
+
+@cheese|n.|起司；乳酪|1
+The [cheese] on the pizza melted and stretched when I picked up a slice.|我拿起一片披薩時，融化的起司牽出長長的絲。|bread;onion
+[Cheese] is made from milk, and some kinds have a very strong smell.|起司是用牛奶做的，有些種類味道很重。|tofu;bread
+The mouse in the cartoon loves the yellow [cheese] with big holes.|卡通裡的老鼠最愛有大洞的黃色起司。|milk;soup
+Would you like a slice of [cheese] melted on your burger?|您的漢堡上要加一片融化的起司嗎？|bread;lettuce
+This French blue [cheese] is soft, salty and made from sheep's milk.|這款法國藍紋乳酪又軟又鹹，是用羊奶做的。|sausage;juice
+He sprinkled grated [cheese] over the pasta and put it in the oven to melt.|他把起司絲撒在義大利麵上，放進烤箱讓它融化。|salt;lettuce
+
+@soup|n.|湯|1
+Be careful, the [soup] is hot, so blow on your spoon first.|小心，湯很燙，先吹一吹湯匙。|salad;ice cream
+We always start with a bowl of hot tomato [soup] and then have the steak.|我們總是先喝一碗熱番茄湯，再吃牛排。|sandwich;ketchup
+There is too much salt in this [soup]; add a little more water.|這湯太鹹了，再加點水吧。|bread;steak
+My mother makes chicken [soup] in a big pot when I have a cold.|我感冒時，媽媽會用大鍋子煮雞湯。|sandwich;salad
+He drank the last of the [soup] straight from the bowl.|他直接就著碗把剩下的湯喝光。|rice;salad
+Put the noodles in a bowl and pour the hot [soup] over them.|把麵放進碗裡，再淋上熱湯。|bread;juice
+
+@salad|n.|沙拉|1
+She ordered a green [salad] with olive oil because she wanted something light and cold.|她想吃點清爽冰涼的，所以點了一份淋橄欖油的生菜沙拉。|soup;steak
+Wash the lettuce well, cut the tomatoes, and mix the [salad] in a large bowl.|把萵苣洗乾淨、番茄切好，然後在大碗裡拌沙拉。|pizza;soup
+Would you like the dressing on your [salad] or on the side?|您的沙拉醬要直接淋上去，還是另外放？|coffee;cake
+Potato [salad] is usually made with cold boiled potatoes, eggs and mayonnaise.|馬鈴薯沙拉通常是用放涼的水煮馬鈴薯、蛋和美乃滋做的。|juice;chip
+He eats a [salad] of raw vegetables every day to get more fiber.|他每天吃一份生菜沙拉來多攝取纖維。|steak;hamburger
+The [salad] looks sad because the leaves have been sitting out for hours.|這份沙拉看起來沒精神，因為菜葉已經放在外面好幾個小時了。|ice cream;ham
+
+@sandwich|n.|三明治|1
+He put ham and cheese between two slices of bread to make a [sandwich].|他把火腿和起司夾在兩片麵包中間做成三明治。|soup;pizza
+Cut the [sandwich] in half from corner to corner, and wrap it in paper.|把三明治沿對角切成兩半，再用紙包起來。|soup;noodles
+I bought an egg [sandwich] at the convenience store and ate it with one hand.|我在便利商店買了一個雞蛋三明治，用一隻手拿著吃。|soup;fried rice
+This [sandwich] is dry because the bread is two days old.|這個三明治很乾，因為麵包已經放兩天了。|soup;salad
+She toasted the bread first, so the tuna [sandwich] was warm and crispy.|她先把麵包烤過，所以鮪魚三明治又熱又脆。|sushi;salad
+What would you like in your [sandwich], tomato and lettuce or just bacon?|你的三明治裡要夾什麼？番茄和萵苣，還是只要培根？|milk;pudding
+
+@hamburger|n.|漢堡|1
+I'd like a [hamburger] with beef, cheese and lettuce in a soft round bun.|我要一個漢堡，圓圓軟軟的麵包夾牛肉、起司和萵苣。|sausage;pizza
+Dad cooked beef patties on the grill and made a [hamburger] for each of us.|爸爸在烤架上煎牛肉餅，幫我們每個人做了一個漢堡。|salad;soup
+The [hamburger] was so tall that I couldn't get my mouth around the bun.|這個漢堡高到我嘴巴咬不下整個麵包。|noodles;pizza
+Do you want fries and a soft drink with your [hamburger]?|你的漢堡要搭配薯條和汽水嗎？|cereal;soy milk
+She took the top bun off her [hamburger] and picked out the onions.|她把漢堡上層的麵包拿掉，挑出洋蔥。|soup;pizza
+The restaurant sells a vegetarian [hamburger] with a mushroom instead of a beef patty.|這家餐廳賣一種素漢堡，用香菇代替牛肉餅。|pancake;sushi
+
+@pizza|n.|披薩|1
+We ordered a large [pizza] and cut it into eight slices.|我們點了一個大披薩，切成八片。|soup;hamburger
+What toppings do you want on your [pizza], mushrooms or ham?|你的披薩上要放什麼料？蘑菇還是火腿？|coffee;soup
+The [pizza] arrived in a flat square box, still hot from the oven.|披薩裝在扁扁的方盒裡送來，還熱騰騰的剛出爐。|soup;salad
+Roll the dough into a thin circle, then add tomato sauce and cheese to make a [pizza].|把麵糰擀成薄薄的圓形，再加番茄醬汁和起司，就能做披薩。|sandwich;sushi
+He folded his slice of [pizza] so the melted cheese wouldn't fall off.|他把披薩對折，免得融化的起司掉下來。|lemon;ham
+The chef threw the [pizza] dough into the air and spun it.|主廚把披薩麵糰拋到空中旋轉。|rice;soup
+
+@steak|n.|牛排|1
+How would you like your [steak], rare, medium or well-done?|您的牛排要幾分熟？三分、五分，還是全熟？|salad;pizza
+The [steak] was so tough that I could hardly cut it with my knife.|這塊牛排硬到我用刀都快切不動。|soup;pudding
+He ordered a thick beef [steak] with black pepper sauce.|他點了一塊厚牛排配黑胡椒醬。|salad;cake
+Let the [steak] rest for five minutes after grilling so it stays juicy.|牛排烤好後靜置五分鐘，才能保持多汁。|salad;ice cream
+My wife likes her [steak] still red and juicy in the middle.|我太太喜歡牛排中間還紅紅的、多汁的。|soup;fried rice
+He is a vegetarian, so he can't eat the [steak].|他吃素，所以不能吃這塊牛排。|salad;bread
+
+@fruit|n.|水果|1|shop,med
+Apples and bananas are my favorite kinds of [fruit].|蘋果和香蕉是我最喜歡的水果。|vegetable;meat
+The [fruit] on the tree is still green, so wait until it gets ripe.|樹上的果子還是綠的，等熟了再摘吧。|root;meat
+We finished the meal with a plate of fresh [fruit], mostly watermelon and mango.|我們最後吃了一盤新鮮水果作結，大部分是西瓜和芒果。|meat;cheese
+Taiwan grows many kinds of tropical [fruit], such as pineapple and papaya.|台灣種很多種熱帶水果，例如鳳梨和木瓜。|vegetable;fish
+A tomato is a [fruit], although most people cook it like a vegetable.|番茄是一種果實，雖然多數人把它當蔬菜煮。|meat;drink
+Peel the [fruit] and take out the seeds before you make the smoothie.|打果昔前先把水果削皮、去籽。|bread;milk
+Apples, bananas, and grapes are the [fruit] that my children like best.|蘋果、香蕉和葡萄是我的孩子最喜歡的水果。|vegetable;meat
+After dinner we eat fresh [fruit], such as oranges or mangoes.|晚餐後我們會吃新鮮水果，例如柳橙或芒果。|seafood;bread
+In summer, this [fruit] stand sells sweet pineapples and watermelons.|夏天時，這個水果攤賣香甜的鳳梨和西瓜。|meat;flower
+Oranges and kiwis are [fruits] with a lot of vitamin C.|柳橙和奇異果是富含維生素 C 的水果。|vegetable;drug
+Bring [fruit] such as apples or grapes when you visit him in the hospital.|去醫院探望他時，帶點蘋果或葡萄之類的水果。|meat;medicine
+Instead of cake, she eats sweet [fruit] like mango for dessert.|她甜點不吃蛋糕，而是吃芒果之類的甜水果。|bread;soup
+
+@vegetable|n.|蔬菜|1|shop,med
+Carrots, spinach and cabbage are the [vegetables] I buy most often.|胡蘿蔔、菠菜和高麗菜是我最常買的蔬菜。|fruit;drink
+My son only eats meat and hates green [vegetables] like broccoli.|我兒子只吃肉，討厭青花菜之類的綠色蔬菜。|fruit;egg
+She grows lettuce, onions and other [vegetables] behind the house.|她在屋後種萵苣、洋蔥和其他蔬菜。|dessert;meat
+Stir-fry the [vegetables] quickly so the leaves stay green and crispy.|蔬菜要大火快炒，葉子才能保持翠綠爽脆。|egg;noodles
+We had one fish and two dishes of leafy [vegetables] for dinner.|我們晚餐吃了一條魚和兩盤葉菜。|meat;fruit
+A potato is a [vegetable] that grows under the ground.|馬鈴薯是一種長在地下的蔬菜。|seafood;drink
+Carrots and cabbage are [vegetables] that we buy at the morning market.|紅蘿蔔和高麗菜是我們在早市買的蔬菜。|fruit;spice
+My son won't eat green [vegetables], especially spinach.|我兒子不吃綠色蔬菜，尤其是菠菜。|meat;noodles
+She grows [vegetables] such as lettuce and onions on her balcony.|她在陽台種蔬菜，像是萵苣和洋蔥。|fruit;flower
+Green [vegetables] such as spinach and broccoli have a lot of fiber.|菠菜和花椰菜等綠色蔬菜含有大量纖維。|pill;seafood
+The doctor told him to eat less meat and more [vegetables], like cabbage and carrots.|醫生要他少吃肉、多吃蔬菜，例如高麗菜和紅蘿蔔。|sausage;dessert
+Cook the [vegetables] lightly so that the cabbage keeps its vitamins.|蔬菜稍微煮一下就好，高麗菜的維生素才能保留。|capsule;steak
+
+@apple|n.|蘋果|1
+She cut the red [apple] into quarters and removed the core.|她把紅蘋果切成四塊，挖掉果核。|banana;grape
+An [apple] turns brown soon after you cut it, so eat it right away.|蘋果切開後很快會變褐色，所以要馬上吃。|orange;onion
+The crunchy green [apples] are more sour than the red ones.|爽脆的青蘋果比紅的酸。|carrot;banana
+Snow White fell asleep after one bite of the red [apple].|白雪公主咬了一口紅蘋果就昏睡過去。|orange;potato
+We picked [apples] from the trees and baked a sweet pie with them.|我們從樹上摘蘋果，拿來烤甜派。|onion;watermelon
+He pointed at the tree and said an [apple] had fallen on his head.|他指著樹說，有顆蘋果掉到他頭上。|egg;onion
+
+@banana|n.|香蕉|1
+The monkey peeled the yellow [banana] and ate it in two bites.|猴子剝開黃色的香蕉，兩口就吃掉了。|grape;peanut
+Someone slipped on a [banana] peel that was lying on the sidewalk.|有人踩到人行道上的香蕉皮滑倒了。|grape;cherry
+These [bananas] are still green, so wait until they turn yellow and soft.|這些香蕉還是青的，等變黃變軟再吃。|strawberry;watermelon
+He eats a [banana] before running because it's soft and easy to peel.|他跑步前會吃根香蕉，因為又軟又好剝。|carrot;coconut
+A bunch of long yellow [bananas] was hanging in the fruit shop.|水果店裡掛著一串長長的黃香蕉。|grape;cherry
+The skin of the [banana] has turned black, but the inside is still sweet and soft.|這根香蕉的皮已經變黑，但裡面還是又甜又軟。|garlic;peanut
+
+@grape|n.|葡萄|1
+Wine is made from [grapes] that are picked in autumn.|葡萄酒是用秋天採收的葡萄釀成的。|potato;banana
+She bought a bunch of purple [grapes] and ate them one by one.|她買了一串紫葡萄，一顆一顆地吃。|banana;watermelon
+Raisins are just [grapes] that have been dried in the sun.|葡萄乾就是在太陽下曬乾的葡萄。|cherry;strawberry
+Cut the small round [grapes] in half before you give them to a child.|給小孩吃小圓葡萄之前要先切半。|watermelon;pineapple
+These seedless [grapes] are so small that I can put three in my mouth.|這些無籽葡萄很小，我一次可以放三顆進嘴裡。|watermelon;papaya
+The farm grows [grapes] on long vines and makes its own red wine.|這座農場在長長的藤架上種葡萄，自己釀紅酒。|apple;corn
+
+@strawberry|n.|草莓|1
+A [strawberry] is red and has tiny seeds on the outside.|草莓是紅色的，外面有很小的籽。|cherry;tomato
+We spent the morning picking [strawberries] from low plants close to the ground.|我們一早上都在低矮的植株上摘草莓。|coconut;cherry
+She put a fresh red [strawberry] on top of each small cupcake.|她在每個小杯子蛋糕上放一顆新鮮的紅草莓。|lemon;cucumber
+Pull off the green leaves and dip the [strawberries] in melted chocolate.|把綠色的蒂葉拔掉，再把草莓沾上融化的巧克力。|egg;grape
+The [strawberry] milk is pink and tastes like the red fruit from Dahu.|草莓牛奶是粉紅色的，喝起來就像大湖那種紅色水果。|banana;coconut
+[Strawberries] are soft and go bad quickly, so buy only one small box.|草莓很軟又容易壞，所以只買一小盒就好。|potato;onion
+
+@watermelon|n.|西瓜|1
+We cut the big [watermelon] into slices and spit out the black seeds.|我們把大西瓜切片，一邊吃一邊吐黑籽。|strawberry;banana
+This [watermelon] weighs eight kilograms, so please help me carry it.|這顆西瓜重八公斤，請幫我搬。|apple;peach
+He knocked on the green [watermelon] to hear if it was ripe inside.|他敲敲綠色的西瓜，聽裡面熟了沒。|grape;cucumber
+In summer, nothing is better than a cold slice of red [watermelon].|夏天沒有什麼比一片冰涼的紅西瓜更棒。|potato;garlic
+The [watermelon] rolled off the truck and broke open, red and wet, on the road.|西瓜從卡車上滾下來，在路上裂開，紅紅濕濕一片。|coconut;lemon
+A [watermelon] is large and round, with green stripes on the outside.|西瓜又大又圓，外皮有綠色條紋。|pineapple;pear
+
+@lemon|n.|檸檬|1
+Squeeze some [lemon] over the fish to make it taste fresh and sour.|在魚上擠點檸檬，吃起來會更清新帶酸。|banana;potato
+She made a face when she bit into the sour yellow [lemon].|她咬了一口酸酸的黃檸檬，臉都皺了起來。|corn;banana
+Put a slice of [lemon] in your tea if you like it a little sour.|如果喜歡茶帶點酸味，可以放一片檸檬。|onion;ham
+Mix [lemon] juice, sugar and cold water to make a sour summer drink.|把檸檬汁、糖和冷水混合，就是一杯酸酸的夏日飲料。|carrot;watermelon
+This bathroom cleaner is yellow and smells like fresh [lemons].|這款浴室清潔劑是黃色的，聞起來像新鮮檸檬。|garlic;mushroom
+We are out of vinegar, so use [lemon] to add the sour taste.|醋用完了，所以用檸檬來加點酸味。|honey;salt
+
+@tomato|n.|番茄|1
+Ketchup is made from ripe red [tomatoes], sugar and vinegar.|番茄醬是用熟透的紅番茄、糖和醋做的。|strawberry;carrot
+She put lettuce and a round slice of red [tomato] in the burger.|她在漢堡裡放了萵苣和一片圓圓的紅番茄。|potato;watermelon
+Many Italian pasta sauces are made with [tomatoes] and garlic.|許多義大利麵醬是用番茄和大蒜做的。|cucumber;lettuce
+Stir-fried eggs with [tomato] is a red and yellow dish that every Taiwanese child knows.|番茄炒蛋是紅黃相間的一道菜，每個台灣小孩都知道。|spinach;cucumber
+The [tomatoes] are still green, but they will turn red in the sun.|番茄還是綠的，但曬曬太陽就會變紅。|lettuce;potato
+Cherry [tomatoes] are small, round and juicy, so you can eat them whole.|小番茄又小又圓又多汁，可以整顆吃。|potato;corn
+
+@potato|n.|馬鈴薯|1
+French fries are made from [potatoes] cut into long thin sticks.|薯條是把馬鈴薯切成細長條做成的。|corn;onion
+Dig up the [potatoes] and brush the soil off their brown skin.|把馬鈴薯挖出來，刷掉褐色外皮上的泥土。|corn;tomato
+He mashed the boiled [potatoes] with butter and milk until they were smooth.|他把煮熟的馬鈴薯加奶油和牛奶搗成滑順的泥。|lettuce;peanut
+The chips in this bag are thin slices of fried [potato] with salt.|這包洋芋片是炸馬鈴薯薄片加鹽。|lettuce;watermelon
+You shouldn't eat a [potato] after it turns green or grows long shoots.|馬鈴薯變綠或長出長芽後就不該吃了。|cucumber;lettuce
+The steak comes with a baked [potato] wrapped in foil, with sour cream on top.|牛排附一顆用鋁箔紙包著烤的馬鈴薯，上面加酸奶油。|lettuce;cucumber
+
+@onion|n.|洋蔥|1
+Cutting [onions] always makes me cry, so I wear glasses in the kitchen.|切洋蔥總會讓我流淚，所以我在廚房會戴眼鏡。|potato;carrot
+He peeled the [onion] layer by layer until there was nothing left.|他把洋蔥一層一層剝，剝到什麼都不剩。|carrot;egg
+Fried [onion] rings are a popular side dish with burgers.|炸洋蔥圈是很受歡迎的漢堡配菜。|bean;lettuce
+My eyes hurt because someone is chopping [onions] next to me.|我眼睛好痛，因為有人在我旁邊切洋蔥。|mushroom;apple
+Cook the sliced [onion] slowly until it turns brown, soft and sweet.|把切片的洋蔥慢慢炒到變褐色、又軟又甜。|cucumber;ice
+Red [onions] have many thin layers and a strong smell when they are raw.|紅洋蔥有很多薄層，生的時候味道很嗆。|bean;tomato
+
+@garlic|n.|大蒜|1
+I don't want to eat [garlic] before my date because it gives me bad breath.|約會前我不想吃大蒜，因為會有口臭。|apple;carrot
+Add three cloves of [garlic] to the hot oil and fry until golden.|在熱油裡放三瓣大蒜，炸到金黃。|milk;corn
+In old stories, people use [garlic] to keep vampires away.|在古老的故事裡，人們用大蒜趕走吸血鬼。|ketchup;potato
+She spread butter and chopped [garlic] on the bread, and the whole kitchen smelled strong.|她在麵包上抹奶油和蒜末，整個廚房都是濃濃的味道。|sugar;cucumber
+Peel each clove of [garlic] and crush it with the side of the knife.|把每瓣大蒜剝皮，用刀面壓碎。|bread;ham
+His breath smelled of [garlic] after he ate the Korean barbecue.|他吃完韓式烤肉，嘴裡都是大蒜味。|water;rice
+
+@carrot|n.|胡蘿蔔|1
+The rabbit is chewing on a long orange [carrot].|兔子正在啃一根長長的橘色胡蘿蔔。|cabbage;grape
+People say eating [carrots] is good for your eyes, but my son hates the orange color.|大家說吃胡蘿蔔對眼睛好，但我兒子討厭那個橘色。|cucumber;onion
+We gave the snowman a [carrot] for a nose and two stones for eyes.|我們用胡蘿蔔幫雪人當鼻子，用兩顆石頭當眼睛。|cabbage;egg
+Peel the [carrots] and cut the hard orange roots into small cubes.|把胡蘿蔔削皮，再把硬硬的橘色根部切成小丁。|spinach;corn
+This cake is orange inside because it is made with grated [carrot].|這蛋糕裡面是橘色的，因為加了胡蘿蔔絲。|cucumber;coconut
+She pulled a [carrot] out of the ground by its green leaves.|她抓著綠葉，從地裡拔出一根胡蘿蔔。|banana;tomato
+
+@corn|n.|玉米|1
+He ate the grilled [corn] with both hands, turning it around like a flute.|他雙手拿著烤玉米，像吹笛子一樣轉著啃。|bean;onion
+Popcorn is made by heating dried [corn] until it pops.|爆米花是把乾玉米加熱到爆開做成的。|potato;bean
+We bought two ears of yellow [corn] at the night market.|我們在夜市買了兩根黃玉米。|garlic;carrot
+Pull off the green leaves and the silk before you boil the [corn].|煮玉米前先剝掉綠葉和玉米鬚。|egg;potato
+The [corn] in this field is taller than a man in July.|這片田裡的玉米七月時長得比人還高。|carrot;garlic
+Tacos are often made with thin flat bread from ground [corn].|墨西哥夾餅常用玉米磨粉做的薄餅來包。|lettuce;tomato
+
+@bean|n.|豆子|1
+Tofu and soy milk are both made from soy [beans].|豆腐和豆漿都是用黃豆做的。|potato;egg
+Soak the dry red [beans] in water overnight before making the sweet soup.|煮紅豆湯之前，先把乾紅豆泡水一晚。|onion;egg
+He roasts coffee [beans] in small batches and grinds them by hand.|他小批烘焙咖啡豆，再用手磨。|leaf;flour
+Jack threw the magic [beans] out of the window, and a tall plant grew.|傑克把魔豆丟出窗外，結果長出高大的植物。|egg;ice cube
+The [beans] are small, but they are full of protein and fill you up.|豆子雖小，卻富含蛋白質，很有飽足感。|salt;candy
+Open the long green pod and take out the [beans] inside.|把長長的綠色豆莢打開，取出裡面的豆子。|onion;garlic
+
+@cucumber|n.|小黃瓜|1
+She put cold green slices of [cucumber] on her eyes and lay down.|她把冰涼的綠色小黃瓜片敷在眼睛上躺下來。|garlic;onion
+Crush the [cucumber] with the flat of a knife, then add garlic and vinegar.|用刀面把小黃瓜拍碎，再加大蒜和醋。|soup;egg
+Pickles are small green [cucumbers] kept in salt water or vinegar.|酸黃瓜是把綠色的小黃瓜泡在鹽水或醋裡做的。|tomato;banana
+A [cucumber] is long and green, and most of it is water.|小黃瓜又長又綠，大部分是水分。|pumpkin;tomato
+Slice the [cucumber] with its green skin on and add it to the salad.|小黃瓜連綠皮切片，加進沙拉裡。|pineapple;carrot
+These sandwiches have cream cheese and thin green slices of [cucumber].|這些三明治夾了奶油乳酪和薄薄的綠色小黃瓜片。|carrot;ham
+
+@salt|n.|鹽；鹽類|1|chem
+Seawater has a lot of [salt] in it, so you can't drink it.|海水含有很多鹽，所以不能喝。|sugar;honey
+The soup is too bland; add a pinch of [salt].|這湯太淡了，加一小撮鹽吧。|ice;flour
+He sprinkled [salt] on the popcorn because he doesn't like it sweet.|他在爆米花上撒鹽，因為他不喜歡甜的。|sugar;honey
+In winter, workers put [salt] on the icy roads to melt the ice.|冬天工人會在結冰的路上撒鹽融冰。|milk;flour
+Doctors say too much [salt] can raise your blood pressure.|醫生說吃太多鹽會讓血壓升高。|water;fiber
+Please pass me the [salt] and pepper; this steak needs more flavor.|請把鹽和胡椒遞給我，這牛排味道不夠。|milk;candy
+Sea air carries [salt], which makes steel rust faster.|海風帶有鹽分，會讓鋼鐵更快生鏽。|sugar;vinegar
+When an acid reacts with a base, it forms water and a [salt].|酸和鹼反應時，會生成水和鹽類。|polymer;metal
+White [salt] crystals stayed in the dish after the sea water evaporated.|海水蒸發後，盤子裡留下白色的鹽結晶。|sulfur;alcohol
+
+@sugar|n.|糖|1
+I put two spoons of [sugar] in my coffee because it tastes too bitter.|咖啡太苦，所以我加了兩匙糖。|salt;pepper
+Too much [sugar] is bad for your teeth, so don't eat candy every day.|糖吃太多對牙齒不好，別每天吃糖果。|water;garlic
+In Taiwan, you can order bubble tea with half [sugar] and less ice.|在台灣，你可以點珍珠奶茶半糖少冰。|salt;vinegar
+Powdered [sugar] on top of the doughnut made it look like snow and taste sweeter.|甜甜圈上的糖粉看起來像雪，也讓它更甜。|salt;garlic
+This drink has no [sugar], so it isn't sweet at all.|這杯飲料沒加糖，所以一點都不甜。|ice;caffeine
+Heat the [sugar] in a pan until it melts and becomes brown caramel.|把糖放進鍋裡加熱，直到融化變成褐色的焦糖。|salt;egg
+
+@chocolate|n.|巧克力|1
+He gave her a heart-shaped box of [chocolates] on Valentine's Day.|情人節那天，他送她一盒心形包裝的巧克力。|onion;sausage
+The [chocolate] in my pocket melted and left a brown mark on my pants.|我口袋裡的巧克力融化了，在褲子上留下褐色痕跡。|coin;key
+Dark [chocolate] contains more cocoa and tastes more bitter than the milk kind.|黑巧克力的可可含量較高，比牛奶巧克力苦。|bread;honey
+Never give [chocolate] to a dog, because cocoa can make it very sick.|絕對不要給狗吃巧克力，可可會讓狗生重病。|meat;rice
+The children drank hot [chocolate] with marshmallows on a snowy evening.|下雪的晚上，孩子們喝著加棉花糖的熱巧克力。|ketchup;beer
+She melted a bar of [chocolate] to make a dark brown cake.|她融化一塊巧克力，做了一個深褐色的蛋糕。|cheese;soap
+
+@candy|n.|糖果|1
+Children in costumes knock on doors and ask for [candy] on Halloween.|萬聖節時，穿著變裝服的小孩會敲門要糖果。|salad;homework
+The dentist told my son to stop eating so much [candy].|牙醫叫我兒子別再吃那麼多糖果。|broccoli;tofu
+She unwrapped a piece of hard [candy] and put it in her mouth.|她剝開一顆硬糖的包裝紙，放進嘴裡。|lettuce;noodles
+Grandpa always has colorful [candies] in a glass jar for the kids.|爺爺總是在玻璃罐裡放著五顏六色的糖果給小朋友。|steak;pizza
+I sucked on a mint [candy] to stop my cough during the meeting.|開會時我含了一顆薄荷糖止咳。|noodles;leaf
+Cotton [candy] is pink, light and made of nothing but sugar and air.|棉花糖粉紅又輕飄飄，只有糖和空氣。|cheese;shirt
+
+@ice cream|n.|冰淇淋|1
+Eat your [ice cream] quickly before it melts all over your hand.|快吃你的冰淇淋，不然會融化得滿手都是。|cookie;salad
+Would you like your [ice cream] in a cone or in a cup?|你的冰淇淋要裝在甜筒還是杯子裡？|cake;sandwich
+Put the [ice cream] in the freezer as soon as we get home.|一到家就把冰淇淋放進冷凍庫。|cereal;bread
+I'll have two scoops of vanilla [ice cream] with chocolate sauce.|我要兩球香草冰淇淋加巧克力醬。|pizza;pastry
+The cold [ice cream] gave me a headache because I ate it too fast.|冰淇淋太冰，我又吃太快，結果頭痛。|pancake;curry
+The truck plays music and sells [ice cream] to children in summer.|夏天那台車會播放音樂，賣冰淇淋給小朋友。|liquor;gasoline
+
+@french fries|n.|薯條|1
+[French fries] are made by cutting potatoes into sticks and frying them in oil.|薯條是把馬鈴薯切條後油炸而成。|sausage;popcorn
+He dipped the hot, salty [french fries] in ketchup one at a time.|他把又熱又鹹的薯條一根一根沾番茄醬。|strawberry;noodles
+Can I change the [french fries] in the burger set to a salad?|漢堡套餐的薯條可以換成沙拉嗎？|fork;soft drink
+Cold [french fries] get soft and soggy, so eat them while they're still crispy.|薯條冷掉會變軟，要趁還酥脆時吃。|ice cube;soup
+A large order of [french fries] costs 60, and it comes in a red paper box.|大薯 60 元，裝在紅色紙盒裡。|water;coffee
+Sweet potatoes can also be cut into sticks and cooked like [french fries].|地瓜也可以切成條，像薯條一樣料理。|fried rice;pizza
+
+@fried rice|n.|炒飯|1
+Yesterday's cold rice is perfect for making [fried rice] with egg and green onion.|昨天的冷飯最適合拿來做蔥蛋炒飯。|sushi;pudding
+He tossed the [fried rice] in the wok so every grain was covered in egg.|他在炒鍋裡甩炒飯，讓每粒飯都裹上蛋。|soup;salad
+I ordered shrimp [fried rice], but it was oily and the grains were hard.|我點了蝦仁炒飯，但很油，米粒又硬。|dumpling;sandwich
+Beat two eggs, heat the oil, and cook the [fried rice] over a high flame.|打兩顆蛋、熱油，用大火炒飯。|smoothie;salad
+Ham and egg [fried rice] is the first rice dish my son learned to make.|火腿蛋炒飯是我兒子學會的第一道米飯料理。|pasta;pancake
+There wasn't enough plain rice left, so we couldn't make [fried rice].|剩下的白飯不夠，所以沒辦法做炒飯。|toast;french fries
+
+@waitress|n.|女服務生|1
+The [waitress] wrote down our order and said her manager would bring the wine.|女服務生記下我們點的餐，說她的經理會把酒送來。|waiter;customer
+We asked the [waitress] for the menu, and she brought two.|我們跟女服務生要菜單，她拿了兩份來。|diner;farmer
+The [waitress] brought our plates and said she would be right back with the drinks.|女服務生端來我們的餐點，說她馬上就把飲料送來。|guest;diner
+My sister works as a [waitress] and carries plates for eight hours a day.|我妹妹當女服務生，一天端八小時的盤子。|diner;driver
+The café needs a [waitress] or a waiter to serve tables on weekends.|這家咖啡館週末需要一名女服務生或男服務生來服務客人。|dentist;customer
+Could you ask the [waitress] to clear these dirty plates from our table?|你可以請女服務生把我們桌上的髒盤子收走嗎？|diner;farmer
+
+@cup|n.|杯子|1|shop,home
+He filled my [cup] with hot tea and told me to hold it by the handle.|他幫我的杯子倒滿熱茶，叫我拿著把手。|spoon;plate
+She drank three [cups] of coffee before her morning meeting.|她早上開會前喝了三杯咖啡。|plate;spoon
+Bring your own [cup] to the drink shop, and you'll save five dollars.|自備杯子去飲料店，可以省五元。|fork;bowl
+The [cup] was so hot that I burned my lip when I took a sip.|杯子很燙，我喝一口就燙到嘴唇。|chair;napkin
+Paper [cups] with plastic lids are used for takeaway coffee.|外帶咖啡用的是有塑膠蓋的紙杯。|towel;plate
+There is some lipstick on the edge of this [cup], and my tea is in it.|這個杯子的杯緣有口紅印，我的茶還在裡面。|fork;tablecloth
+She filled my [cup] with hot tea and gave me a cookie.|她把我的杯子倒滿熱茶，還給我一塊餅乾。|fork;plate
+I would like a [cup] of coffee with a little milk, please.|我想要一杯咖啡，加一點牛奶，謝謝。|slice;loaf
+Hold the [cup] by its handle, because the tea inside is very hot.|請拿杯子的把手，因為裡面的茶很燙。|straw;napkin
+I drink a [cup] of tea before I go to bed.|我睡前會喝一杯茶。|plate;spoon
+The handle broke off my favorite coffee [cup].|我最喜歡的咖啡杯把手斷掉了。|napkin;straw
+Pour the hot milk slowly, because the [cup] is almost full.|熱牛奶慢慢倒，杯子快滿了。|fork;tray
+
+@dish|n.|菜餚；盤子|1
+Mapo tofu is my favorite Sichuan [dish], but it's quite spicy.|麻婆豆腐是我最愛的四川菜，不過滿辣的。|drink;chef
+Whose turn is it to wash the [dishes] after dinner?|晚餐後輪到誰洗碗盤？|menu;recipe
+We ordered five [dishes] and a soup for four people to share.|我們點了五菜一湯，四個人一起吃。|recipe;drink
+He dropped a [dish] in the sink, and it broke into three pieces.|他把一個盤子掉在水槽裡，碎成三片。|napkin;meal
+This cold [dish] is made with chicken, cucumber and sesame sauce.|這道涼菜是用雞肉、小黃瓜和芝麻醬做的。|drink;kitchen
+The most popular [dish] on the menu is grilled fish with lemon.|菜單上最受歡迎的一道菜是檸檬烤魚。|waiter;drink
+
+@fast food|n.|速食|1
+[Fast food] like burgers and fries is cheap and ready in two minutes.|漢堡、薯條之類的速食便宜，兩分鐘就好。|seafood;fruit
+He gained ten kilograms because he ate [fast food] every night on the way home.|他每晚回家路上都吃速食，結果胖了十公斤。|salad;spinach
+We didn't have time to sit down for a meal, so we got some [fast food].|我們沒時間坐下來好好吃頓飯，就買了速食。|hot pot;furniture
+Most [fast food] is high in fat and salt and low in vitamins.|大多數速食高油高鹽，維生素又少。|fruit;tap water
+Three big [fast food] chains sell fried chicken and hamburgers near the station.|車站附近有三家大型速食連鎖店，賣炸雞和漢堡。|hot pot;sushi
+The kids wanted [fast food], so we picked up burgers at the drive-through.|小孩想吃速食，所以我們去得來速買了漢堡。|sushi;fruit
+
+@soft drink|n.|汽水；無酒精飲料|1
+Drivers should order a [soft drink] instead of beer or wine.|開車的人應該點無酒精飲料，別點啤酒或葡萄酒。|cocktail;liquor
+The bubbles in the [soft drink] went up his nose and made him cough.|汽水的氣泡衝到他的鼻子，害他咳嗽。|sandwich;soy milk
+One can of this [soft drink] has as much sugar as nine sugar cubes.|這種汽水一罐的含糖量等於九顆方糖。|tap water;tuna
+Shake a [soft drink] before you open it, and it will spray everywhere.|汽水打開前先搖一搖，就會噴得到處都是。|cookie;salad
+The burger set includes medium fries and a cold [soft drink] with ice.|漢堡套餐包含中薯和一杯加冰的汽水。|sandwich;steak
+Children can't have cocktails, but there are [soft drinks] in the refrigerator.|小孩不能喝雞尾酒，但冰箱裡有汽水。|beer;liquor
+
+@pineapple|n.|鳳梨|2
+Cut off the spiky leaves and the hard skin of the [pineapple].|把鳳梨刺刺的葉子和硬皮切掉。|grape;cherry
+Taiwan is known for its little square cakes filled with sweet [pineapple].|台灣以包著香甜鳳梨餡的方形小酥餅聞名。|garlic;onion
+Some people think it's wrong to put yellow rings of [pineapple] on a pizza.|有些人覺得把黃色的鳳梨圈放在披薩上是不對的。|tomato;strawberry
+The [pineapple] looks like a big pine cone with a crown of leaves on top.|鳳梨看起來像顆大松果，頭上還頂著一圈葉子。|banana;peach
+My tongue feels rough after eating too much fresh yellow [pineapple].|我吃太多新鮮的黃鳳梨，舌頭覺得刺刺的。|cheese;rice
+Farmers wear thick gloves to pick [pineapples] because the leaves have sharp points.|農夫採鳳梨要戴厚手套，因為葉子有尖刺。|strawberry;peach
+
+@peach|n.|桃子|2
+The soft skin of a [peach] is covered with tiny hairs.|桃子柔軟的外皮上覆著細毛。|cherry;banana
+In a Japanese story, a boy is born from a giant pink [peach].|在一個日本故事裡，有個男孩從粉紅色的大桃子裡出生。|cucumber;lemon
+[Peaches] bruise easily, so the farmer wraps each soft pink fruit in paper.|桃子很容易碰傷，所以農夫把每顆粉嫩的果實都用紙包起來。|coconut;pumpkin
+There is one big hard stone in the middle of a [peach].|桃子中間有一顆又大又硬的果核。|strawberry;banana
+Her cheeks were pink and soft like a ripe [peach].|她的臉頰粉嫩得像熟透的桃子。|broccoli;pineapple
+Peel the fuzzy skin off the [peaches] before you make the jam.|做果醬前，先把桃子毛茸茸的皮剝掉。|strawberry;grape
+
+@lettuce|n.|萵苣；生菜|2
+Wrap the grilled meat in a fresh green leaf of [lettuce] and eat it by hand.|把烤肉包在新鮮翠綠的生菜葉裡，用手拿著吃。|corn;carrot
+A basic green salad starts with [lettuce], washed and torn into pieces.|基本的蔬菜沙拉先從洗淨撕碎的萵苣開始。|potato;ginger
+The [lettuce] in my burger was old, and the thin leaves were brown.|我漢堡裡的生菜不新鮮，薄薄的葉子都變褐色了。|cheese;tomato
+Don't put [lettuce] in the freezer, or the leaves will become soft and wet.|不要把萵苣放進冷凍庫，不然葉子會變得又軟又濕。|bacon;corn
+A head of [lettuce] has light, crispy leaves that people usually eat raw.|一顆萵苣的葉子清爽脆口，大家通常生吃。|broccoli;garlic
+This bacon and tomato sandwich needs some green [lettuce] to make it fresh and crunchy.|這個培根番茄三明治需要加點綠色生菜，才會清脆爽口。|mustard;ketchup
+
+@spinach|n.|菠菜|2
+In the old cartoon, the sailor eats a can of [spinach] to become strong.|在那部老卡通裡，水手吃一罐菠菜就變強壯。|candy;corn
+A large bag of [spinach] leaves shrinks to almost nothing when you cook it.|一大包菠菜葉煮了之後會縮到幾乎沒有。|potato;carrot
+You have a piece of green [spinach] stuck between your front teeth.|你的門牙縫卡了一片綠色的菠菜。|carrot;tofu
+[Spinach] is a dark green leafy vegetable that contains a lot of iron.|菠菜是富含鐵質的深綠色葉菜。|radish;corn
+The pasta is green because the dough is made with [spinach].|這義大利麵是綠色的，因為麵糰裡加了菠菜。|carrot;garlic
+Wash the [spinach] three times, because sand hides between the leaves and red roots.|菠菜要洗三次，因為沙子會藏在葉子和紅色根部之間。|mushroom;onion
+
+@broccoli|n.|青花菜|2
+[Broccoli] looks like a little green tree, with a thick stem and a round top.|青花菜看起來像棵小綠樹，有粗粗的莖和圓圓的頭。|spinach;cucumber
+Cut the [broccoli] into small florets and steam them for three minutes.|把青花菜切成小朵，蒸三分鐘。|lettuce;carrot
+My daughter calls [broccoli] "trees" and only eats the green tops.|我女兒把青花菜叫做「樹」，而且只吃綠色的頭。|corn;tofu
+White cauliflower and green [broccoli] have almost the same shape.|白花椰菜和綠色的青花菜形狀幾乎一樣。|cucumber;bean
+Worms sometimes hide in the tight green buds of [broccoli].|菜蟲有時會躲在青花菜密密的綠色花苞裡。|onion;celery
+Don't throw away the thick stem of the [broccoli]; peel it and cook it with the flowers.|青花菜的粗莖別丟，削皮後可以和花的部分一起煮。|potato;garlic
+
+@ginger|n.|薑|2
+On cold nights, my mother makes hot sweet tea with slices of [ginger].|寒冷的夜晚，媽媽會用薑片煮熱甜茶。|cucumber;garlic
+Eat a thin pink slice of pickled [ginger] between pieces of sushi.|吃壽司時，中間可以吃一片粉紅色的醃薑。|egg;corn
+[Ginger] is a brown root with yellow flesh and a hot, spicy taste.|薑是褐色的根莖，肉是黃的，味道辛辣。|cucumber;banana
+Put a few slices of [ginger] in the pot to take away the fishy smell.|鍋裡放幾片薑去魚腥味。|bread;cheese
+Sweet potato soup with old [ginger] makes your whole body feel warm.|加老薑的地瓜湯喝了全身都暖起來。|lettuce;ice cream
+In December, people bake [ginger] cookies in the shape of a little man.|十二月時，人們會烤小人形狀的薑餅。|garlic;onion
+
+@peanut|n.|花生|2
+He spread [peanut] butter on his toast and got some stuck to his teeth.|他在吐司上抹花生醬，還黏到牙齒上。|cucumber;corn
+Crack the shell and you will find two [peanuts] inside.|把殼剝開，裡面會有兩粒花生。|potato;strawberry
+Airlines often serve small bags of salted [peanuts] with drinks.|航空公司常會送小包鹽味花生配飲料。|tomato;egg
+People with a nut allergy must never eat [peanuts].|對堅果過敏的人絕對不能吃花生。|carrot;apple
+The elephant picked up a tiny [peanut] with its trunk and ate it, shell and all.|大象用鼻子撿起一顆小花生，連殼一起吃掉。|watermelon;pumpkin
+[Peanuts] grow under the ground, and each shell holds two or three.|花生長在地下，每個殼裡有兩三粒。|corn;bean
+
+@honey|n.|蜂蜜|2
+Bees visit millions of flowers to make one jar of [honey].|蜜蜂要造訪數百萬朵花才能釀出一罐蜂蜜。|sugar;butter
+The bear put its paw into the bees' nest to get the [honey].|熊把爪子伸進蜂窩裡掏蜂蜜。|sugar;fish
+Babies under one year old should not eat [honey], even a little from a bee farm.|一歲以下的嬰兒不能吃蜂蜜，養蜂場買的一點點也不行。|rice;banana
+She stirred a spoonful of golden [honey] into her lemon tea to make it sweet.|她在檸檬茶裡攪入一匙金黃色的蜂蜜增加甜味。|vinegar;oil
+This [honey] is thick, sticky and tastes a little like the longan flowers the bees visited.|這蜂蜜又濃又黏，帶點蜜蜂採過的龍眼花香。|milk;salt
+The beekeeper sells wild [honey] at the farmers' market every Saturday.|養蜂人每週六在農夫市集賣野蜂蜜。|sausage;yogurt
+
+@yogurt|n.|優格|2
+[Yogurt] is thick, white and a little sour because good bacteria grow in the milk.|優格又濃又白，還帶點酸，因為牛奶裡有好菌生長。|butter;soy sauce
+I eat a small cup of plain [yogurt] with fruit and nuts for breakfast.|我早餐會吃一小杯原味優格配水果和堅果。|liquor;ketchup
+Peel the lid off the [yogurt] and lick it before you use the spoon.|把優格蓋子撕開，先舔一下再用湯匙吃。|bread;banana
+She drinks a bottle of [yogurt] every day because it's good for digestion.|她每天喝一瓶優酪乳，因為有助消化。|vinegar;mustard
+Mix cucumber and garlic into cold [yogurt] to make a simple white sauce.|把小黃瓜和大蒜拌進冰涼的優格，就是簡單的白醬。|coffee;ketchup
+Frozen [yogurt] has less fat than ice cream but tastes a little sour.|優格冰淇淋的脂肪比冰淇淋少，但帶點酸味。|bacon;butter
+
+@sausage|n.|香腸|2
+I bought a grilled pork [sausage] at the night market and ate it with raw garlic.|我在夜市買了一根烤豬肉香腸，配生大蒜吃。|pudding;pancake
+A hot dog is a [sausage] in a long bun with mustard on top.|熱狗堡就是長麵包夾香腸，上面加芥末醬。|steak;pancake
+The butcher fills the thin skins with minced pork to make [sausages].|肉販把豬絞肉灌進薄薄的腸衣裡做香腸。|steak;ham
+Poke small holes in the [sausage] so the skin doesn't burst on the grill.|在香腸上戳幾個小洞，烤的時候皮才不會爆開。|bacon;cheese
+German food is famous for long [sausages] served with bread, beer and mustard.|德國菜以長長的香腸聞名，搭配麵包、啤酒和芥末醬。|noodles;sushi
+Before the new year, my aunt hangs [sausages] on a bamboo pole to dry.|過年前，我阿姨會把香腸掛在竹竿上風乾。|dumpling;egg
+
+@salmon|n.|鮭魚|2
+[Salmon] swim up the river from the sea to lay their eggs.|鮭魚會從海裡逆流而上，到河裡產卵。|crab;duck
+The sushi chef put a slice of orange [salmon] on the rice.|壽司師傅把一片橘色的鮭魚放在飯上。|tuna;squid
+Smoked [salmon] with cream cheese is a popular filling for bagels.|煙燻鮭魚配奶油乳酪是很受歡迎的貝果夾餡。|clam;watermelon
+The bear stood in the river and caught a jumping [salmon] in its mouth.|熊站在河裡，用嘴接住一條跳起來的鮭魚。|squid;lobster
+Bake the [salmon] with the skin on until the pink flesh comes apart easily.|鮭魚帶皮烤到粉紅色的魚肉能輕易撥開。|clam;crab
+The farm in Norway raises [salmon] in large nets in cold seawater.|挪威的養殖場在冰冷海水裡的大網中養鮭魚。|cow;duck
+
+@crab|n.|螃蟹|2
+[Crabs] walk sideways across the sand and hide in small holes.|螃蟹在沙灘上橫著走，躲進小洞裡。|fish;clam
+Be careful, the [crab] can pinch your finger with its big claws.|小心，螃蟹的大螯會夾你的手指。|squid;clam
+Crack the legs of the [crab] with this tool and pull out the white meat.|用這個工具把蟹腳夾開，把白色的蟹肉抽出來。|squid;salmon
+Autumn is the best season for [crab] because they are full of orange roe.|秋天是吃螃蟹最好的季節，因為蟹黃飽滿。|turkey;clam
+The fisherman tied up the [crab]'s claws with a string before he sold it.|漁夫賣螃蟹前，先用繩子把蟹螯綁起來。|salmon;squid
+A [crab] has eight walking legs, two claws and a hard round shell.|螃蟹有八隻腳、兩隻螯和一個圓圓的硬殼。|clam;fish
+
+@sushi|n.|壽司|2
+We sat in front of the chef and ate [sushi] made with raw fish and rice.|我們坐在師傅面前，吃生魚片和米飯做的壽司。|steak;curry
+Plates of [sushi] go around the restaurant on a moving belt.|一盤盤壽司在餐廳的迴轉台上轉。|soup;hot pot
+Dip the fish side of the [sushi] in soy sauce, not the rice side.|壽司要用魚的那面沾醬油，不要用飯那面。|curry;salad
+She can't eat [sushi] while she is pregnant because the fish isn't cooked.|她懷孕時不能吃壽司，因為魚是生的。|toast;fried rice
+To make rolled [sushi], spread the rice on a sheet of seaweed first.|做壽司捲時，先把飯鋪在一張海苔上。|pizza;pancake
+This Japanese shop sells boxes of [sushi] with a small pack of soy sauce and wasabi.|這家日本店賣盒裝壽司，附小包醬油和芥末。|cereal;ice cream
+
+@curry|n.|咖哩|2
+Indian [curry] is made with many spices and is often eaten with rice.|印度咖哩用很多香料做成，常配飯吃。|sushi;pudding
+I spilled yellow [curry] on my white shirt, and the color won't wash out.|我把黃色咖哩灑到白襯衫上，顏色洗不掉。|water;salt
+The potatoes and carrots in the [curry] are soft after an hour of slow cooking.|咖哩裡的馬鈴薯和胡蘿蔔慢燉一小時後變得軟爛。|smoothie;sushi
+My tongue is burning because this Thai green [curry] is extremely spicy.|這泰式綠咖哩超辣，我舌頭像著火一樣。|pudding;yogurt
+Put the rice on one side of the plate and pour the [curry] on the other.|飯盛在盤子一邊，另一邊淋上咖哩。|pizza;pancake
+The whole house smells of spices whenever he cooks [curry].|他每次煮咖哩，整間屋子都是香料味。|rice;salad
+
+@pasta|n.|義大利麵（總稱）|2
+Boil the [pasta] in salted water for nine minutes, then add the tomato sauce.|義大利麵用鹽水煮九分鐘，再加番茄醬汁。|bread;lettuce
+Spaghetti is the most famous kind of Italian [pasta].|細長的直麵是最有名的一種義大利麵。|rice;cheese
+Would you like cream sauce or tomato sauce on your [pasta]?|您的義大利麵要白醬還是紅醬？|sushi;watermelon
+He twisted the long [pasta] around his fork and sauce flew onto his shirt.|他用叉子捲起長長的義大利麵，醬汁噴到襯衫上。|soup;pizza
+Fresh [pasta] made from flour and eggs cooks faster than the dried kind.|用麵粉和蛋做的新鮮義大利麵，比乾麵熟得快。|cheese;salad
+[Pasta] comes in many shapes, such as shells, tubes and long thin strings.|義大利麵有很多形狀，像是貝殼、管狀和細長條。|ketchup;milk
+
+@hot sauce|n.|辣醬|2
+Just one drop of this [hot sauce] made my eyes water and my mouth burn.|這辣醬只要一滴，就讓我飆淚、嘴巴像著火。|ketchup;soy sauce
+He puts [hot sauce] on everything because he loves chili peppers.|他愛吃辣椒，什麼都要加辣醬。|honey;mayonnaise
+If you can't eat spicy food, ask them to leave out the [hot sauce].|如果你不能吃辣，請他們不要加辣醬。|sugar;mayonnaise
+My aunt makes her own [hot sauce] from red chilies, garlic and vinegar.|我阿姨用紅辣椒、大蒜和醋自製辣醬。|ketchup;jam
+After eating the wings with extra [hot sauce], I drank a whole glass of cold milk.|吃完多加辣醬的雞翅後，我灌了一整杯冰牛奶解辣。|ice;honey
+The bottle has a picture of fire on it because the [hot sauce] is extremely strong.|這瓶子上畫著火焰，因為裡面的辣醬超級辣。|soy milk;olive oil
+
+@ketchup|n.|番茄醬|2
+My son dips his french fries in red [ketchup], not in mayonnaise.|我兒子薯條都沾紅色的番茄醬，不沾美乃滋。|mustard;soy sauce
+[Ketchup] is a thick, sweet red sauce made from tomatoes.|番茄醬是用番茄做的紅色濃稠甜醬。|mustard;soy sauce
+He shook the [ketchup] bottle, and it left a red spot on my white shirt.|他搖了搖番茄醬瓶，結果在我的白襯衫上留下一塊紅漬。|mustard;mayonnaise
+In the movie, the blood on his face was only [ketchup] from the kitchen.|電影裡他臉上的血其實只是廚房裡的番茄醬。|mayonnaise;honey
+Would you like a small pack of [ketchup] with your fries?|您的薯條要附一小包番茄醬嗎？|yogurt;soup
+Mix rice with [ketchup] until it turns red, and then cover it with an egg.|把飯和番茄醬拌到變紅，再蓋上一層蛋。|milk;soy sauce
+
+@pie|n.|派|2
+Grandma baked an apple [pie] with a golden crust on top.|奶奶烤了一個蘋果派，上面有金黃色的酥皮。|salad;juice
+Roll out the crust, add the pumpkin filling, and bake the [pie] for fifty minutes.|把派皮擀開，加入南瓜餡，再把派烤五十分鐘。|pudding;soup
+The crust of the [pie] was burnt, but the cherries inside were delicious.|派皮烤焦了，但裡面的櫻桃很好吃。|ice cream;smoothie
+He cut the round [pie] into six slices and put cream on each one.|他把圓圓的派切成六片，每片都加上鮮奶油。|smoothie;sandwich
+In the old comedy, the clown throws a cream [pie] in the man's face.|在那部老喜劇裡，小丑把奶油派砸在男人臉上。|chair;soup
+Lemon [pie] has a crispy base, a sour yellow filling and a white top.|檸檬派有酥脆的底、酸酸的黃色內餡和白色頂層。|juice;tea
+
+@bubble tea|n.|珍珠奶茶|2
+[Bubble tea] was invented in Taiwan and has chewy black balls at the bottom.|珍珠奶茶是台灣發明的，底部有 Q 彈的黑色珍珠。|cola;beer
+You need a wide straw to drink [bubble tea], or the pearls won't come up.|喝珍珠奶茶要用粗吸管，不然珍珠吸不上來。|beer;soy milk
+I ordered a [bubble tea] with less ice, but they forgot the pearls.|我點了少冰的珍珠奶茶，但他們忘了放珍珠。|black coffee;beer
+The foreign visitors wanted to try [bubble tea] and learn how the pearls are cooked.|外國訪客想喝喝看珍珠奶茶，也想了解珍珠怎麼煮。|wine;lemon tea
+One large cup of [bubble tea] with pearls has more calories than a bowl of rice.|一大杯加珍珠的珍奶，熱量比一碗飯還高。|tap water;green tea
+She chewed the last pearls and threw away her empty [bubble tea] cup.|她嚼完最後幾顆珍珠，把空的珍珠奶茶杯丟掉。|wine;coffee
+
+@tasty|adj.|好吃的；美味的|2
+The noodles were so [tasty] that I ordered a second bowl.|這麵好吃到我又點了一碗。|bland;stale
+Thank you for the [tasty] meal; everyone asked for more.|謝謝你準備這麼美味的一餐，大家都想再多吃一點。|bland;rotten
+Healthy food can also be [tasty] if you use fresh herbs and good oil.|只要用新鮮香草和好油，健康的食物也可以很好吃。|tasteless;hungry
+The soup looks strange, but it's actually [tasty], so I finished all of it.|這湯看起來很怪，但其實很好喝，所以我全喝光了。|disgusting;bland
+This stall sells such [tasty] fried chicken that people line up for an hour.|這攤的炸雞好吃到大家願意排隊一小時。|undercooked;rotten
+The cake wasn't pretty, but it was [tasty], and not a crumb was left.|蛋糕雖然不漂亮，但很好吃，連一點碎屑都不剩。|stale;thirsty
+
+@split the bill|phr.|分攤帳單；各付各的|2
+The total is 1,200 for four people, so let's [split the bill] and pay 300 each.|四個人總共 1,200 元，那就分攤帳單，每人付 300 元吧。|clear the table;wait in line
+He paid for everything because he didn't want to [split the bill] with a client.|他不想跟客戶分攤帳單，所以全部自己付了。|have an appetite;order takeout
+Can we [split the bill]? I'll pay for my steak, and she'll pay for her salad.|我們可以分開付嗎？我付我的牛排，她付她的沙拉。|skip dessert;book a table
+On their first date, they [split the bill], and each of them paid half.|他們第一次約會時各付各的，一人出一半。|skip dessert;leave the table
+We usually [split the bill] equally, even if someone eats a little more.|就算有人吃得比較多，我們通常還是平均分攤帳單。|call the waiter;wait in line
+The waiter used a calculator to help the group [split the bill] seven ways.|服務生用計算機幫這群人把帳單分成七份。|clear the table;book a table
+
+@for here or to go|phr.|內用還是外帶|2
+"Is your latte [for here or to go]?" "I'll drink it here, thanks."|「您的拿鐵內用還是外帶？」「我在這裡喝，謝謝。」|cash or card;rare or well-done
+The cashier asked me, "[For here or to go]?" and I said I'd eat at a table inside.|店員問我：「內用還是外帶？」我說我要在店裡坐著吃。|cash or card;hot or iced
+"Hi! [For here or to go]?" "Please put it in a bag. I have a train to catch."|「您好！內用還是外帶？」「請幫我裝袋，我要趕火車。」|small or large;hot or iced
+Tell me if it's [for here or to go], so I know whether to pack it in a box.|請告訴我內用還是外帶，我才知道要不要裝盒。|red or white;hot or iced
+Is your sandwich [for here or to go]? If you're staying, I'll put it on a plate.|您的三明治內用還是外帶？要在這裡吃的話，我就用盤子裝。|small or large;red or white
+At fast food counters abroad, you always hear the question "[for here or to go]" before they bag your food.|在國外速食店櫃台，店員幫你裝袋前總會問「內用還是外帶」。|window or aisle;rare or well-done
+
+@cabbage|n.|高麗菜；包心菜|1
+Taiwanese people love [cabbage] from the high mountains because its leaves are sweet.|台灣人很愛高山高麗菜，因為葉子很甜。|corn;potato
+Kimchi is made from [cabbage] leaves, chili powder and salt.|韓式泡菜是用大白菜葉、辣椒粉和鹽做的。|potato;peanut
+Pull off the outer leaves of the [cabbage] and cut the round head in half.|剝掉高麗菜的外葉，再把圓圓的菜球切成兩半。|carrot;mushroom
+The dumplings are filled with pork and finely chopped green [cabbage].|水餃包的是豬肉和切碎的綠色高麗菜。|corn;pumpkin
+A single [cabbage] was as big as a basketball and had hundreds of tight leaves.|一顆高麗菜就跟籃球一樣大，葉片層層緊密包著。|pumpkin;onion
+Fried noodles taste better with pork, carrot and some shredded [cabbage] leaves.|炒麵加豬肉、胡蘿蔔和一些高麗菜絲更好吃。|garlic;pear
+
+@mango|n.|芒果|2
+In summer, we eat shaved ice topped with yellow [mango] cubes.|夏天我們會吃鋪滿黃色芒果丁的剉冰。|garlic;lettuce
+There is one big flat seed in the middle of a [mango].|芒果中間有一顆又大又扁的籽。|banana;watermelon
+The skin of this [mango] is red and yellow, and the flesh inside is orange and sweet.|這顆芒果外皮紅黃相間，果肉橘黃香甜。|watermelon;coconut
+Some people get itchy lips when the sticky juice of a [mango] touches their skin.|有些人的皮膚碰到芒果黏黏的汁液，嘴唇會發癢。|potato;carrot
+Southern Taiwan sends boxes of sweet, golden [mangoes] to Japan every June.|每年六月，南台灣都會把一箱箱金黃香甜的芒果送到日本。|cabbage;cherry
+The Thai dessert is made with sticky rice, coconut milk and slices of ripe [mango].|這道泰式甜點是用糯米、椰奶和熟芒果片做的。|onion;cucumber
+
+@pear|n.|梨子|2
+A [pear] is narrow at the top and round at the bottom, like a light bulb.|西洋梨上窄下圓，像顆燈泡。|cherry;banana
+My grandfather's farm grows large brown [pears], and each one is wrapped in a paper bag.|我爺爺的果園種大顆的褐色梨子，每顆都套著紙袋。|strawberry;coconut
+In autumn, she cooks [pears] with sugar until the white flesh is soft.|秋天時，她會用糖燉梨子，燉到白色果肉變軟。|watermelon;carrot
+This crisp white [pear] is so juicy that my chin got wet with one bite.|這顆清脆白嫩的梨子多汁到我咬一口就滴到下巴。|potato;banana
+He drew a lady with a [pear] shape, small shoulders and wide hips.|他畫了一位梨形身材的女士，肩膀窄、臀部寬。|banana;corn
+Asian [pears] look like brown apples, but they are more crunchy and watery.|亞洲梨看起來像褐色的蘋果，但更脆、水分更多。|grape;cucumber
+
+@cherry|n.|櫻桃|2
+There is a small red [cherry] with a long stem on top of the sundae.|聖代上面有一顆帶長梗的小紅櫻桃。|peach;pineapple
+Spit out the little stone when you eat a [cherry].|吃櫻桃的時候要把小小的核吐出來。|strawberry;banana
+These two dark red [cherries] are joined together at the top by their stems.|這兩顆深紅色的櫻桃，梗的頂端連在一起。|pineapple;potato
+Japan is famous for its pink [cherry] blossoms in spring.|日本以春天粉紅色的櫻花聞名。|coconut;pumpkin
+Birds ate all the small red [cherries] before we could climb the tree and pick them.|我們還來不及爬樹去摘，鳥就把小紅櫻桃吃光了。|strawberry;watermelon
+Imported [cherries] are sold in small boxes, about thirty tiny fruits in each.|進口櫻桃裝在小盒裡賣，每盒大約三十顆小果實。|watermelon;papaya
+
+@papaya|n.|木瓜|2
+[Papaya] milk is an orange drink made from a tropical fruit.|木瓜牛奶是用熱帶水果做的橘色飲料。|potato;grape
+Cut the [papaya] in half and scoop out the hundreds of small black seeds.|把木瓜對半切開，挖出裡面幾百粒黑色小籽。|mango;coconut
+The green [papaya] is shredded and used in a spicy Thai salad.|青木瓜刨絲後用來做辣味泰式沙拉。|cherry;banana
+[Papayas] grow near the top of the tree, and their flesh is soft and orange.|木瓜長在樹的頂端附近，果肉又軟又橘。|strawberry;pineapple
+She ate half a [papaya] with a spoon after scooping out the black seeds.|她挖掉黑色的籽，用湯匙吃了半顆木瓜。|carrot;banana
+In my yard there is a tall [papaya] tree with big green fruit under its leaves.|我家院子有一棵高高的木瓜樹，葉子下結著大大的綠色果實。|cherry;strawberry
+
+@avocado|n.|酪梨|2
+Mash a ripe [avocado] and spread the soft green paste on toast.|把熟酪梨壓成泥，再把軟綿的綠色果泥抹在吐司上。|carrot;pear
+An [avocado] has dark green skin, creamy flesh and one large round seed.|酪梨有深綠色的皮、綿密的果肉和一顆大圓籽。|onion;orange
+[Avocado] has more healthy fat than almost any other fruit.|酪梨的健康脂肪比幾乎所有其他水果都多。|watermelon;grape
+Guacamole is a Mexican dip made from [avocados], lime and salt.|墨西哥酪梨醬是用酪梨、萊姆和鹽做成的沾醬。|carrot;strawberry
+The [avocado] is still as hard as a rock, so leave it out until it feels soft like butter.|這顆酪梨還硬得像石頭，放在外面等它變得像奶油一樣軟。|carrot;peanut
+California rolls are filled with crab, cucumber and creamy green slices of [avocado].|加州捲裡包了蟹肉、小黃瓜和綿密的綠色酪梨片。|lemon;tomato
+
+@coconut|n.|椰子|2
+He climbed the palm tree and threw down three [coconuts].|他爬上棕櫚樹，丟下三顆椰子。|pineapple;watermelon
+Make a hole in the hard shell and drink the water inside the [coconut].|在硬殼上打個洞，喝椰子裡的水。|egg;peach
+Many Thai soups use [coconut] milk to make them white and creamy.|許多泰式湯品會用椰奶讓湯變白變濃郁。|lemon;tomato
+On the beach, a man opened a green [coconut] with a big knife and put a straw in it.|海灘上有個人用大刀剖開一顆青椰子，插上吸管。|banana;cucumber
+The [coconut] is covered with rough brown hair, and its shell is as hard as wood.|椰子外面覆著粗糙的褐色纖維，殼跟木頭一樣硬。|lemon;peach
+Don't sleep under the palm tree, because a [coconut] could fall on your head.|不要在椰子樹下睡覺，椰子可能會掉下來砸到頭。|pumpkin;cabbage
+
+@celery|n.|芹菜|2
+She likes to dip long green sticks of [celery] in peanut butter.|她喜歡拿長長的綠色芹菜條沾花生醬。|tomato;onion
+The [celery] is so crunchy that everyone can hear me eating the long stalks.|芹菜好脆，我啃那長長的莖時大家都聽得到。|banana;cheese
+Chop a stalk of [celery] and put it in the soup with carrots and onions.|把一根芹菜莖切碎，和胡蘿蔔、洋蔥一起放進湯裡。|egg;garlic
+My brother hates the strong smell of [celery], so he picks out every green stalk.|我弟討厭芹菜的濃烈味道，所以會把綠色的莖全挑出來。|carrot;rice
+[Celery] has long pale green stems with strings that get stuck in your teeth.|芹菜有長長的淺綠色莖，上面的纖維會卡牙縫。|pumpkin;mushroom
+Squid is often stir-fried with green stalks of [celery] in Taiwanese restaurants.|台式餐廳常用綠色芹菜段來炒花枝。|peanut;potato
+
+@pumpkin|n.|南瓜|2
+At Halloween, children cut a scary face into a big orange [pumpkin].|萬聖節時，小朋友會在大大的橘色南瓜上刻出可怕的臉。|cucumber;grape
+In the fairy tale, a big round orange [pumpkin] becomes a golden carriage.|童話故事裡，又大又圓的橘色南瓜變成了一輛金色馬車。|garlic;egg
+This thick orange soup is made from [pumpkin], butter and cream.|這道濃稠的橘色湯是用南瓜、奶油和鮮奶油煮的。|lettuce;cucumber
+The farmer grew a giant orange [pumpkin] that weighed more than a cow.|那位農夫種出一顆比牛還重的巨大橘色南瓜。|cherry;bean
+[Pumpkin] seeds are flat and white, and people roast them as a snack.|南瓜子又扁又白，大家會烤來當零食。|banana;strawberry
+Put a candle inside the empty [pumpkin] so the eyes glow at night.|把蠟燭放進挖空的南瓜裡，眼睛晚上就會發光。|carrot;peanut
+
+@sweet potato|n.|地瓜|2
+An old man sells hot roasted [sweet potatoes] from a cart in winter.|冬天有位老伯推著車賣熱騰騰的烤地瓜。|lettuce;ice cube
+The leaves of the [sweet potato] are also eaten as a green vegetable in Taiwan.|在台灣，地瓜的葉子也被當成青菜吃。|onion;banana
+[Sweet potatoes] grow under the ground and have soft orange or yellow flesh when baked.|地瓜長在地下，烤過後果肉鬆軟，呈橘色或黃色。|pumpkin;corn
+The convenience store smells great because of the baked [sweet potatoes] by the counter.|便利商店櫃台旁的烤地瓜讓整間店香噴噴的。|cucumber;spinach
+Wrap the [sweet potato] in foil and bake it until the sugar comes out of its skin.|用鋁箔紙把地瓜包起來，烤到皮滲出糖蜜。|garlic;lettuce
+Deep-fried balls made from mashed [sweet potato] are a chewy night market snack.|用地瓜泥做的炸地瓜球是 Q 彈的夜市小吃。|spinach;lettuce
+
+@green onion|n.|蔥|2
+Sprinkle some chopped [green onion] on the soup for color and smell.|在湯上撒點蔥花增添顏色和香氣。|sugar;potato
+The street stall sells flaky pancakes with egg and [green onion] inside.|路邊攤賣的是加了蛋和蔥的酥脆蔥抓餅。|watermelon;cherry
+A [green onion] is a long thin plant with a white bottom and hollow green leaves.|蔥是細長的植物，底部是白色，葉子是中空的綠色。|carrot;cucumber
+The market lady gave me a bunch of [green onions] for free after I bought vegetables.|我買完菜，市場阿姨免費送我一把蔥。|pumpkin;salmon
+Yilan is famous for its [green onions], which have a long white part and smell sweet.|宜蘭以蔥聞名，蔥白長、氣味香甜。|cucumber;pumpkin
+Cut the [green onions] into three-centimeter pieces, and keep the white and green parts separate.|把蔥切成三公分小段，蔥白和蔥綠分開放。|tomato;ginger
+
+@bean sprouts|n.|豆芽菜|2
+[Bean sprouts] are thin and white, and they grow in the dark in a few days.|豆芽菜又細又白，在黑暗中幾天就長出來。|spinach;green onion
+Put a handful of crunchy white [bean sprouts] on top of the fried noodles.|在炒麵上放一把脆脆的白色豆芽菜。|carrot;sausage
+You can grow [bean sprouts] at home with only green beans, water and a dark box.|只要有綠豆、水和一個暗箱，你在家就能種豆芽菜。|mushroom;lettuce
+Pad Thai comes with peanuts, lime and a pile of raw white [bean sprouts].|泰式炒河粉會附花生、萊姆和一堆生的白色豆芽菜。|pumpkin;broccoli
+Pull the little tails off the [bean sprouts] before you cook them.|煮豆芽菜前先把小尾巴（根）摘掉。|tomato;egg
+The [bean sprouts] have just come out of the green beans and are two centimeters long.|豆芽菜剛從綠豆裡長出來，才兩公分長。|garlic;ginger
+
+@radish|n.|蘿蔔|2
+The cook boiled large round pieces of white [radish] in the beef soup.|廚師把大塊圓圓的白蘿蔔放進牛肉湯裡煮。|spinach;tomato
+A small red [radish] is white inside and tastes a little hot when it is raw.|紅色小蘿蔔裡面是白的，生吃帶點辛辣。|tomato;strawberry
+She pulled a fat white [radish] out of the ground and washed off the soil.|她從土裡拔出一條胖胖的白蘿蔔，把泥土洗掉。|cabbage;pumpkin
+Japanese restaurants serve grated white [radish] with fried food to make it less oily.|日本餐廳會用白蘿蔔泥配炸物來解膩。|spinach;chocolate
+Pickled yellow [radish] is long, crunchy and often sold with lunch boxes.|黃色的醃蘿蔔又長又脆，常附在便當裡。|spinach;lettuce
+We add rice flour to grated white [radish], steam it, and fry the cake for breakfast.|我們把白蘿蔔絲加米漿蒸熟，再煎成蘿蔔糕當早餐。|celery;strawberry
+
+@sesame|n.|芝麻|2
+The top of the hamburger bun is covered with tiny white [sesame] seeds.|漢堡麵包上面撒滿了小小的白芝麻。|watermelon;pumpkin
+In the story, the door opens when the man says, "Open, [Sesame]!"|故事裡，那個人說「芝麻開門！」門就打開了。|broccoli;pepper
+A few drops of [sesame] oil make the soup smell wonderful.|滴幾滴麻油，湯就會很香。|engine;baby
+Black [sesame] ice cream is dark gray and is made from tiny roasted seeds.|黑芝麻冰淇淋是深灰色的，用烤過的小籽粒做成。|pepper;strawberry
+Cold noodles with [sesame] sauce are a popular summer dish in Taiwan.|芝麻醬涼麵是台灣夏天很受歡迎的一道料理。|chocolate;strawberry
+Roast the [sesame] seeds in a dry pan, but keep the lid on because they are light and jump.|用乾鍋烘芝麻，但要蓋著鍋蓋，因為芝麻很輕會跳出來。|mango;peach
+
+@cereal|n.|早餐穀片|2
+My kids eat a bowl of [cereal] with cold milk every morning.|我家小孩每天早上都吃一碗穀片加冰牛奶。|steak;noodles
+Pour the [cereal] first and then the milk, or it will get soggy.|先倒穀片再倒牛奶，不然會變得軟爛。|yogurt;juice
+There is a small toy inside every box of this [cereal].|這款穀片每盒裡面都有一個小玩具。|milk;wine
+This [cereal] is made of corn flakes, nuts and dried fruit.|這款穀片裡有玉米片、堅果和果乾。|cheese;sausage
+He's too lazy to cook, so his breakfast is just [cereal] from a box.|他懶得煮，所以早餐就是盒裝穀片。|fried egg;pancake
+The [cereal] stays crunchy for only two minutes after you add the milk.|加了牛奶後，穀片只能脆兩分鐘。|yogurt;cheese
+
+@bacon|n.|培根|2
+Fry the thin strips of [bacon] until the fat turns golden and crispy.|把薄薄的培根條煎到油脂金黃酥脆。|tofu;lettuce
+An American breakfast often includes two eggs, toast and a few strips of [bacon].|美式早餐通常有兩顆蛋、吐司和幾條培根。|yogurt;cereal
+He doesn't eat pork, so please leave the [bacon] out of his sandwich.|他不吃豬肉，所以他的三明治請不要放培根。|cheese;tuna
+The smell of [bacon] frying in its own fat got everyone out of bed.|培根在自己的油脂裡滋滋作響，香味把大家都叫起床了。|cereal;lettuce
+Wrap each shrimp in a thin slice of [bacon] and grill until the fat melts.|每隻蝦用一片薄培根包起來，烤到油脂融化。|chocolate;ice
+[Bacon] is salty pork that is cut thin and often smoked.|培根是切薄的鹹豬肉，通常還會煙燻。|salmon;turkey
+
+@turkey|n.|火雞（肉）|2
+American families eat a large roast [turkey] on Thanksgiving Day.|美國家庭在感恩節會吃一隻大烤火雞。|crab;squid
+Chiayi is known for its rice bowl topped with shredded [turkey].|嘉義以火雞肉飯聞名。|cherry;honey
+The [turkey] weighed eight kilograms and took five hours to roast.|那隻火雞重八公斤，烤了五個小時。|clam;shrimp
+A [turkey] is a big bird with a red neck and a loud "gobble" sound.|火雞是一種大型的鳥，脖子是紅的，會大聲「咕嚕咕嚕」叫。|lobster;salmon
+After the holiday, we ate cold [turkey] sandwiches for a week because the bird was so big.|節日過後，因為那隻火雞太大，我們吃了一個禮拜的冷火雞肉三明治。|cheese;tuna
+Fill the inside of the [turkey] with bread and herbs, then tie its legs together.|把麵包和香草塞進火雞肚子裡，再把腳綁起來。|squid;salmon
+
+@duck|n.|鴨（肉）|2
+Beijing is famous for roast [duck] with thin, crispy skin.|北京以皮薄酥脆的烤鴨聞名。|squid;tuna
+The [ducks] are swimming on the pond and saying "quack."|鴨子在池塘裡游來游去，嘎嘎叫。|chicken;pig
+A mother [duck] crossed the road with six yellow babies behind her.|一隻鴨媽媽過馬路，後面跟著六隻黃色的小鴨。|fish;crab
+[Ducks] have wide, flat beaks and feet that are good for swimming.|鴨子的嘴巴又寬又扁，腳很適合游泳。|chicken;turkey
+The waiter cut the roast [duck] and wrapped the skin and meat in thin pancakes.|服務生把烤鴨片好，將皮和肉包進薄餅裡。|clam;crab
+A soft jacket filled with [duck] feathers keeps you warm in the snow.|填充鴨絨的柔軟外套能讓你在雪中保暖。|cow;fish
+
+@tuna|n.|鮪魚|2
+Open a can of [tuna] and mix the fish with mayonnaise for the sandwiches.|開一罐鮪魚罐頭，把魚肉拌美乃滋做三明治。|corn;chicken
+A big [tuna] can weigh more than 200 kilograms and swim very fast in the open sea.|大型鮪魚可以重達兩百多公斤，在大海裡游得很快。|crab;clam
+Donggang in southern Taiwan holds a festival for bluefin [tuna] every year.|南台灣的東港每年都會舉辦黑鮪魚季。|squid;lobster
+The dark red [tuna] on this sushi melts in your mouth.|這壽司上深紅色的鮪魚入口即化。|squid;egg
+The fishermen used strong lines to catch a huge [tuna] far from the coast.|漁夫用堅固的釣線，在離岸很遠的地方釣到一條巨大的鮪魚。|clam;turkey
+My cat comes running when she hears me open a can of [tuna].|我家的貓一聽到我開鮪魚罐頭就衝過來。|pineapple;coffee
+
+@lobster|n.|龍蝦|2
+The [lobster] turned bright red after five minutes in boiling water.|龍蝦在滾水裡煮五分鐘就變成鮮紅色。|squid;salmon
+A [lobster] has a long hard body, a wide tail and two big claws.|龍蝦有又長又硬的身體、寬寬的尾巴和兩隻大螯。|squid;tuna
+Use this tool to crack the claws of the [lobster] and take out the white meat.|用這個工具把龍蝦的螯夾開，取出白色的肉。|salmon;duck
+He ordered the most expensive seafood, a whole [lobster] with butter and garlic.|他點了最貴的海鮮：一整隻奶油蒜香龍蝦。|turkey;steak
+They put rubber bands around the claws of the live [lobsters] in the tank.|他們用橡皮筋套住水缸裡活龍蝦的螯。|fish;clam
+We cut the [lobster] in half through its hard shell and grilled it with cheese.|我們把龍蝦連硬殼對半剖開，加起司去烤。|sausage;squid
+
+@squid|n.|魷魚；花枝|2
+[Squid] have ten arms and shoot out black ink when they are afraid.|魷魚有十隻腕足，害怕時會噴出黑色墨汁。|crab;salmon
+Cut the body of the [squid] into white rings and fry them until crispy.|把花枝的身體切成白色圈圈，炸到酥脆。|clam;crab
+Don't cook the [squid] too long, or the arms will become as chewy as rubber.|花枝不要煮太久，不然腳會像橡皮一樣難嚼。|broccoli;clam
+The black pasta gets its color from [squid] ink.|這黑色的義大利麵，顏色來自墨魚汁。|tuna;lobster
+Dried [squid] is flat and chewy, and people grill it and tear it into strips.|魷魚乾扁扁的又有嚼勁，大家會烤過再撕成絲。|crab;clam
+The boats use bright lights at night to catch [squid] near the surface.|漁船晚上用強光在海面附近捕魷魚。|turkey;clam
+
+@clam|n.|蛤蜊|2
+Leave the [clams] in salt water so they spit out the sand.|把蛤蜊泡在鹽水裡吐沙。|squid;salmon
+When the [clams] open their shells, the soup is ready.|等蛤蜊的殼打開，湯就好了。|crab;tuna
+Don't eat a [clam] if its shell stays closed after cooking.|煮過之後殼還是緊閉的蛤蜊不要吃。|lobster;fish
+We dug in the wet sand with our hands and found dozens of [clams].|我們用手在濕沙裡挖，挖到幾十顆蛤蜊。|tuna;lobster
+A [clam] has two hard shells that close tightly when you touch it.|蛤蜊有兩片硬殼，一碰就會緊緊閉上。|shrimp;crab
+My mother makes [clam] soup with ginger, and the kids collect the little shells.|媽媽用薑煮蛤蜊湯，小孩則收集小小的殼。|squid;chicken
+
+@hot pot|n.|火鍋|2
+In winter, we sit around a boiling [hot pot] and cook thin slices of beef.|冬天我們會圍著滾燙的火鍋涮牛肉片。|salad;sandwich
+Put the meat in the [hot pot] for ten seconds, then dip it in sauce.|把肉放進火鍋涮十秒，再沾醬吃。|refrigerator;salad
+Would you like a spicy or a mild soup base for your [hot pot]?|您的火鍋湯底要辣的還是不辣的？|steak;smoothie
+Everyone at the table cooks their own food in the [hot pot].|桌上每個人都自己在火鍋裡煮食物。|freezer;salad
+We added cabbage, fish balls and noodles to the soup in the [hot pot].|我們把高麗菜、魚丸和麵加進火鍋的湯裡。|teapot;pizza
+At a [hot pot] restaurant, each person gets a small stove and a pot of soup.|在火鍋店，每個人都有一個小爐子和一鍋湯。|sushi;fast food
+
+@mayonnaise|n.|美乃滋|2
+[Mayonnaise] is a thick white sauce made from egg yolks and oil.|美乃滋是用蛋黃和油做的濃稠白醬。|ketchup;soy sauce
+Mix the tuna with white, creamy [mayonnaise] and put it in the sandwich.|把鮪魚和白色綿密的美乃滋拌勻，夾進三明治。|vinegar;soy sauce
+People who are allergic to eggs can't eat regular [mayonnaise].|對蛋過敏的人不能吃一般的美乃滋。|ketchup;mustard
+In Taiwan, cold bamboo shoots are served with lines of sweet white [mayonnaise] on top.|台灣的涼筍上面會擠上一條條甜甜的白色美乃滋。|coffee;ketchup
+He squeezed white [mayonnaise] over the grilled corn and added seaweed powder.|他在烤玉米上擠了白色的美乃滋，再撒上海苔粉。|soy sauce;hot sauce
+I asked for no [mayonnaise] because that creamy egg sauce has too much oil.|我說不要美乃滋，因為那種綿密的蛋黃醬太油了。|lettuce;vinegar
+
+@mustard|n.|芥末醬|2
+He put a line of yellow [mustard] on his hot dog.|他在熱狗上擠了一條黃色的芥末醬。|ketchup;soy sauce
+Hot dogs taste better with ketchup and spicy yellow [mustard].|熱狗加番茄醬和辛辣的黃芥末醬更好吃。|honey;milk
+[Mustard] is made by grinding small seeds with vinegar, and it stings your nose.|芥末醬是把小種子磨碎加醋做成的，會嗆鼻。|mayonnaise;butter
+Dijon is a French city that gave its name to a strong [mustard].|第戎是法國城市，有一種味道強烈的芥末醬就以它命名。|soy sauce;peanut
+A yellow stain on your tie? It looks like [mustard] from your sandwich.|你領帶上有黃色污漬？看起來是三明治的芥末醬。|mayonnaise;ink
+The sauce for the chicken mixes sweet honey with sharp yellow [mustard].|這雞肉的醬是用甜蜂蜜配上嗆辣的黃芥末醬調的。|sugar;milk
+
+@dressing|n.|（沙拉）醬料|2
+I'd like the salad [dressing] on the side, so I can add it myself.|沙拉醬請另外放，我想自己加。|dessert;fork
+Pour the [dressing] over the lettuce just before you eat it.|要吃之前再把醬料淋在萵苣上。|flour;dessert
+Shake the bottle well, because the oil and vinegar in the [dressing] separate.|瓶子要搖均勻，因為沙拉醬裡的油和醋會分離。|honey;ketchup
+A simple [dressing] for green salad is olive oil, lemon juice and salt.|搭配生菜沙拉的簡單醬料，就是橄欖油、檸檬汁和鹽。|bowl;soup
+The salad is healthy, but the creamy [dressing] on it has 300 calories.|沙拉很健康，但淋在上面的濃郁醬料就有 300 大卡。|juice;dish
+Which [dressing] would you like on your salad, Caesar or Italian?|您的沙拉要凱薩醬還是義式油醋醬？|drink;soup
+
+@pancake|n.|鬆餅；煎餅|2
+Pour the batter into the pan and turn the [pancake] when bubbles appear.|把麵糊倒進平底鍋，冒泡時就把鬆餅翻面。|cookie;pudding
+She ate a stack of three [pancakes] with butter and maple syrup.|她吃了三片疊在一起的鬆餅，配奶油和楓糖漿。|sausage;hamburger
+He threw the [pancake] up in the air, and it landed flat in the pan.|他把鬆餅往空中一拋，扁扁地落回鍋裡。|soup;pie
+[Pancakes] are thin, flat and round, and you cook them in a little oil.|煎餅又薄又扁又圓，用一點油煎就好。|pudding;sushi
+On Sundays, Dad makes [pancakes] from flour, eggs and milk, and we add syrup.|星期天爸爸會用麵粉、蛋和牛奶做鬆餅，我們再淋上糖漿。|salad;fried rice
+The first [pancake] always sticks to the pan, but the second one comes off easily.|第一片鬆餅總是黏鍋，第二片就很好翻起來。|pastry;soup
+
+@pudding|n.|布丁|2
+The [pudding] shook like jelly when I put the plate on the table.|我把盤子放到桌上時，布丁像果凍一樣晃動。|cookie;bread
+Turn the cup upside down, and the soft [pudding] will slide out with caramel on top.|把杯子倒扣，軟軟的布丁就會滑出來，上面還有焦糖。|cookie;ice cube
+My grandmother has no teeth, so she likes soft desserts like [pudding].|我奶奶沒有牙齒，所以喜歡布丁之類的軟甜點。|cookie;peanut
+You can add an egg [pudding] to your milk tea instead of pearls.|你可以在奶茶裡加雞蛋布丁代替珍珠。|sandwich;sausage
+Mix eggs, milk and sugar, then steam the cups until the [pudding] is just firm.|把蛋、牛奶和糖混合，放進杯子蒸到布丁剛好凝固。|popcorn;juice
+He ate the smooth yellow [pudding] with a small spoon and left the caramel.|他用小湯匙吃滑嫩的黃色布丁，留下焦糖。|cookie;candy
+
+@pastry|n.|酥皮點心；糕點|2
+The [pastry] has many thin layers, and pieces fell all over my shirt.|這酥皮點心有很多薄層，碎屑掉得我滿襯衫都是。|pudding;yogurt
+A croissant is a French [pastry] made with a lot of butter.|可頌是一種用很多奶油做的法式酥皮點心。|soup;sausage
+The bakery sells cakes, bread and other [pastries] fresh from the oven.|這家麵包店賣剛出爐的蛋糕、麵包和其他糕點。|smoothie;salad
+The [pastry] chef makes all the desserts, but he never cooks meat.|糕點師傅負責所有甜點，但從不煮肉。|sushi;barbecue
+Fold the dough and butter again and again to make a light, flaky [pastry].|把麵糰和奶油反覆摺疊，就能做出輕盈酥鬆的糕點。|pudding;noodles
+She filled the baked [pastry] with cream and put powdered sugar on top.|她在烤好的酥皮點心裡擠入鮮奶油，再撒上糖粉。|steak;tea
+
+@soy milk|n.|豆漿|2
+Many Taiwanese have hot [soy milk] and a fried dough stick for breakfast.|很多台灣人早餐喝熱豆漿配油條。|beer;ketchup
+She can't drink cow's milk, so she puts [soy milk] in her coffee.|她不能喝牛奶，所以咖啡裡加豆漿。|cream;yogurt
+To make [soy milk], soak the beans, grind them with water and boil the liquid.|做豆漿要先泡豆子，加水磨碎，再把漿煮滾。|juice;wine
+[Soy milk] is used to make tofu by adding something that makes it firm.|在豆漿裡加入凝固劑，就能做成豆腐。|coffee;soft drink
+Vegans can drink [soy milk] because it is made from beans, not from animals.|純素者可以喝豆漿，因為它是用豆子做的，不是來自動物。|honey;milk
+The breakfast shop serves sweet and salty [soy milk], both made from yellow beans.|這家早餐店賣甜豆漿和鹹豆漿，都是用黃豆做的。|beer;cocktail
+
+@smoothie|n.|冰沙；果昔|2
+Put the frozen berries, banana and yogurt in the blender to make a [smoothie].|把冷凍莓果、香蕉和優格放進果汁機，打成果昔。|salad;pie
+The [smoothie] was so thick and cold that I couldn't suck it up the straw.|這冰沙又濃又冰，我用吸管都吸不上來。|tea;pastry
+She drinks a green [smoothie] made from blended spinach, apple and ice.|她喝用菠菜、蘋果和冰塊打成的綠色果昔。|coffee;sandwich
+The blender is broken, so we can't make mango [smoothies] today.|果汁機壞了，所以今天沒辦法做芒果冰沙。|salad;toast
+The gym's bar sells banana [smoothies] with milk and protein powder.|健身房的吧台賣加牛奶和蛋白粉的香蕉果昔。|cocktail;pizza
+A fruit [smoothie] keeps more fiber than juice because the whole fruit is blended.|水果果昔比果汁保留更多纖維，因為整顆水果都打進去。|candy;tea
+
+@cocktail|n.|雞尾酒|2
+The bartender shook rum, lime and ice together to make a [cocktail].|酒保把蘭姆酒、萊姆和冰塊搖勻，調成一杯雞尾酒。|coffee;beer
+A [cocktail] is a mix of strong alcohol with juice or other drinks.|雞尾酒是用烈酒混合果汁或其他飲料調成的。|smoothie;soft drink
+Her [cocktail] came with a paper umbrella, and it tasted sweet but strong.|她的雞尾酒上插著小紙傘，喝起來甜甜的，但酒味很重。|soy milk;soup
+This bar has forty [cocktails], and the bartender can also mix one just for you.|這家酒吧有四十種雞尾酒，酒保還能替你特調一杯。|chair;steak
+Can you make this [cocktail] without alcohol? I'm driving.|這杯雞尾酒可以不加酒精嗎？我要開車。|bubble tea;milk
+Guests in evening dresses held [cocktails] and talked before the dinner began.|穿著晚禮服的賓客在晚宴開始前拿著雞尾酒聊天。|cereal;hot pot
+
+@liquor|n.|烈酒|2
+Kaoliang is a strong [liquor] from Kinmen that is 58 percent alcohol.|高粱是金門的烈酒，酒精濃度 58%。|beer;tea
+If you bring too many bottles of [liquor] through customs, you must pay alcohol tax.|如果帶太多瓶烈酒過海關，就得繳酒稅。|water;shampoo
+The [liquor] burned my throat, and one tiny glass was enough to make me dizzy.|這烈酒燒得我喉嚨發燙，一小杯就讓我頭暈。|juice;soy milk
+Whisky and vodka are two types of [liquor] that people drink in small glasses.|威士忌和伏特加是兩種用小杯子喝的烈酒。|beer;soft drink
+The shop needs a license to sell beer, wine and [liquor].|這家店要有執照才能賣啤酒、葡萄酒和烈酒。|bread;candy
+He soaked the plums in strong [liquor] for a year to make plum wine.|他把梅子泡在烈酒裡一年，釀成梅酒。|coffee;milk
+
+@caffeine|n.|咖啡因|2
+Coffee, tea and cola all contain [caffeine], which keeps you awake.|咖啡、茶和可樂都含有咖啡因，會讓人保持清醒。|alcohol;milk
+I'm sensitive to [caffeine], so one cup of coffee keeps me up all night.|我對咖啡因很敏感，喝一杯咖啡就整晚睡不著。|sugar;salt
+Energy drinks have a lot of [caffeine], so your heart may beat faster.|能量飲料含有大量咖啡因，心跳可能會變快。|fiber;protein
+Decaf coffee has had almost all of its [caffeine] taken out.|低因咖啡幾乎去除了所有的咖啡因。|water;flavor
+If you stop drinking coffee suddenly, the lack of [caffeine] may give you a headache.|突然不喝咖啡的話，缺少咖啡因可能會讓你頭痛。|salt;alcohol
+This herbal tea has no [caffeine], so you can drink it right before bed.|這款花草茶不含咖啡因，睡前也可以喝。|water;herb
+
+@decaf|adj./n.|低咖啡因的（咖啡）|2
+I can't sleep if I drink regular coffee at night, so I'll have a [decaf].|晚上喝一般咖啡我會睡不著，所以我要一杯低因咖啡。|beer;latte
+Is this coffee [decaf]? I'm trying to avoid caffeine while I'm pregnant.|這咖啡是低咖啡因的嗎？我懷孕期間想避開咖啡因。|spicy;gluten-free
+[Decaf] coffee tastes almost the same, but it won't keep you awake.|低因咖啡喝起來幾乎一樣，但不會讓你睡不著。|black;strong
+The doctor told him to switch to [decaf] because caffeine makes his heart race.|醫生叫他改喝低因咖啡，因為咖啡因會讓他心跳加速。|liquor;black tea
+"Regular or [decaf]?" "The one without caffeine, please. It's already nine p.m."|「一般還是低因？」「沒有咖啡因的，謝謝，都晚上九點了。」|iced;large
+The café uses special beans for its [decaf] latte, with 97% of the caffeine removed.|這家咖啡館的低因拿鐵用特殊的豆子，去除了 97% 的咖啡因。|sugar-free;iced
+
+@teapot|n.|茶壺|2
+Put the leaves in the [teapot], pour in hot water and close the lid.|把茶葉放進茶壺，倒入熱水，蓋上蓋子。|frying pan;plate
+He held the small clay [teapot] by its handle and filled our tiny cups.|他拿著小陶壺的把手，替我們的小茶杯斟滿。|napkin;fork
+The old man collects antique [teapots] and uses each one for a different tea.|那位老先生收藏古董茶壺，每一把都用來泡不同的茶。|clock;fork
+The spout of the [teapot] is broken, so tea runs down the side when I pour.|茶壺的壺嘴破了，倒茶時茶會沿著邊流下來。|mug;spoon
+Don't wash a clay [teapot] with soap, or your next tea will smell of it.|陶製茶壺不要用洗碗精洗，不然下次泡茶會有味道。|frying pan;spoon
+There's enough tea left in the [teapot] for two more cups.|茶壺裡剩下的茶還夠倒兩杯。|straw;plate
+
+@ice cube|n.|冰塊|2
+She dropped two [ice cubes] into her juice to make it colder.|她在果汁裡放了兩塊冰塊，讓它更冰。|tea bag;cookie
+Fill the tray with water and freeze it overnight to make [ice cubes].|把製冰盒裝滿水，冷凍一晚就能做冰塊。|cookie;salt
+The [ice cubes] in my cola have melted, and now it tastes like water.|我可樂裡的冰塊融化了，現在喝起來像水。|straw;lemon
+Wrap some [ice cubes] in a towel and hold the cold pack on your swollen ankle.|用毛巾包一些冰塊，冰敷在你腫起來的腳踝上。|candle;peanut
+The whisky was served with one large, clear [ice cube] in the glass.|那杯威士忌裡放了一顆又大又透明的冰塊。|lemon;cookie
+I heard the [ice cubes] fall from the machine in the refrigerator door.|我聽到冰塊從冰箱門上的製冰機掉下來。|pancake;sandwich
+
+@scrambled eggs|n.|炒蛋|2
+Beat the eggs with milk and stir them in the pan to make [scrambled eggs].|把蛋和牛奶打勻，在鍋裡拌炒成炒蛋。|fried egg;hard-boiled egg
+[Scrambled eggs] have no whole yolk, because the yolks and whites are mixed together.|炒蛋看不到完整的蛋黃，因為蛋黃和蛋白都混在一起了。|fried egg;hard-boiled egg
+Keep stirring the [scrambled eggs] over low heat so they stay soft.|炒蛋要用小火不停攪拌，才會保持軟嫩。|hard-boiled egg;toast
+He put a pile of soft yellow [scrambled eggs] on his toast with a spoon.|他用湯匙舀了一堆軟嫩的黃色炒蛋放在吐司上。|bacon;soy milk
+I broke the yolk by accident, so I stirred everything and made [scrambled eggs] instead.|我不小心弄破蛋黃，乾脆全部攪一攪改做炒蛋。|fried egg;pancake
+The hotel cook keeps the [scrambled eggs] loose and creamy, with small pieces of ham mixed in.|飯店廚師把炒蛋做得鬆軟滑嫩，裡面拌了小塊火腿。|hard-boiled egg;sausage
+
+@fried egg|n.|荷包蛋|2
+Break the egg into hot oil and don't stir it, and you'll have a [fried egg].|把蛋打進熱油裡，不要攪，就會煎成荷包蛋。|scrambled eggs;hard-boiled egg
+The [fried egg] on my rice has a crispy brown edge and a runny yolk.|我飯上的荷包蛋邊緣焦脆，蛋黃還會流出來。|scrambled eggs;soy milk
+Turn the [fried egg] over once in the pan if you don't like a soft yolk.|如果不喜歡蛋黃太軟，就把荷包蛋在鍋裡翻面一次。|hard-boiled egg;soup
+A [fried egg] looks like a white cloud with a yellow sun in the middle.|荷包蛋看起來像一朵白雲，中間有顆黃太陽。|sausage;pancake
+There was no oil left, so I couldn't make a [fried egg] for your noodles.|油用完了，所以沒辦法幫你的麵煎一顆荷包蛋。|hard-boiled egg;ice cube
+She slid the [fried egg] out of the pan carefully so the round yolk wouldn't break.|她小心地把荷包蛋從平底鍋滑出來，免得圓圓的蛋黃破掉。|scrambled eggs;bacon
+
+@hard-boiled egg|n.|水煮蛋|2
+Cook the eggs in water for ten minutes to make [hard-boiled eggs].|把蛋放在水裡煮十分鐘，就是水煮蛋。|fried egg;scrambled eggs
+Peel the shell off the [hard-boiled egg] under cold water.|在冷水下把水煮蛋的殼剝掉。|fried egg;scrambled eggs
+[Hard-boiled eggs] are easy to carry because they're still in their shells.|水煮蛋很好攜帶，因為還有殼包著。|scrambled eggs;pudding
+She packs a [hard-boiled egg] in its shell as a snack after the gym.|她會帶一顆帶殼的水煮蛋，當作健身後的點心。|smoothie;fried egg
+Boil the water, lower the eggs in, and wait until you have [hard-boiled eggs].|把水煮滾，放入雞蛋，等到變成全熟水煮蛋。|scrambled eggs;fried egg
+He rolled the [hard-boiled egg] on the table to crack its shell.|他把水煮蛋放在桌上滾一滾，讓蛋殼裂開。|fried egg;pancake
+
+@bite-sized|adj.|一口大小的|2
+Cut the chicken into [bite-sized] pieces so the kids can eat it with a fork.|把雞肉切成一口大小，讓小孩可以用叉子吃。|well-done;frozen
+The party snacks were [bite-sized], so nobody needed a knife.|派對點心都是一口大小，所以沒人需要用刀。|oversized;raw
+These [bite-sized] sandwiches disappear in one mouthful.|這些一口大小的三明治，一口就沒了。|huge;oversized
+She prefers [bite-sized] chocolates because she can put a whole one in her mouth.|她比較喜歡一口大小的巧克力，因為可以整顆放進嘴裡。|melted;oversized
+The steak comes already cut into [bite-sized] cubes, so you only need chopsticks.|這牛排已經切成一口大小的骰子塊，用筷子就能吃。|overcooked;whole
+Don't put the whole potato in the curry; make it [bite-sized] first.|不要把整顆馬鈴薯放進咖哩，先切成一口大小。|sugar-free;whole
+
+@all-you-can-eat|adj.|吃到飽的|2
+It's an [all-you-can-eat] restaurant, so you can go back for more as often as you like.|這是吃到飽餐廳，所以你想回去拿幾次都可以。|expensive;organic
+For 599, the [all-you-can-eat] barbecue lets you order meat for two hours without limit.|599 元的吃到飽烤肉，讓你兩小時內無限點肉。|home-cooked;sugar-free
+He didn't eat all day so that he could enjoy the [all-you-can-eat] buffet.|他一整天沒吃東西，就為了好好享受吃到飽自助餐。|sugar-free;bite-sized
+At an [all-you-can-eat] place, you pay one price but must not waste food.|在吃到飽餐廳，付一個價錢就好，但不能浪費食物。|organic;empty
+The [all-you-can-eat] lunch has a time limit of 90 minutes but no limit on plates.|這個吃到飽午餐限時 90 分鐘，但不限盤數。|light;home-cooked
+My teenage sons love [all-you-can-eat] sushi because one set meal never fills them up.|我兩個青少年兒子最愛吃到飽壽司，因為一份套餐永遠吃不飽。|bite-sized;spicy
+
+@mouthwatering|adj.|令人垂涎的|2
+The [mouthwatering] smell of roast beef made everyone feel hungry.|令人垂涎的烤牛肉香味讓大家都餓了起來。|disgusting;bland
+The photos on the menu look so [mouthwatering] that I want to order everything.|菜單上的照片看起來太誘人，讓我什麼都想點。|tasteless;stale
+After skipping lunch, the [mouthwatering] fried chicken in the window was hard to resist.|沒吃午餐的我，實在很難抗拒櫥窗裡令人垂涎的炸雞。|rotten;tasteless
+The cooking show is full of [mouthwatering] dishes, so don't watch it when you're on a diet.|這個烹飪節目滿滿都是令人垂涎的料理，減肥時可別看。|disgusting;moldy
+We couldn't wait to eat when the waiter brought out a [mouthwatering] plate of grilled lobster.|服務生端出一盤令人垂涎的烤龍蝦，我們等不及要開動。|poisonous;bland
+The writer's description of her mother's stew is so [mouthwatering] that readers ask for the recipe.|作者對媽媽燉菜的描寫令人垂涎，讀者都來要食譜。|disgusting;poisonous
+
+@gluten-free|adj.|無麩質的|2
+She can't eat wheat, so she buys [gluten-free] bread made from rice flour.|她不能吃小麥，所以買用米粉做的無麩質麵包。|sugar-free;frozen
+Is this cake [gluten-free]? My son gets sick when he eats wheat.|這蛋糕是無麩質的嗎？我兒子吃小麥會不舒服。|sugar-free;decaf
+Rice and corn are naturally [gluten-free], but bread made from wheat is not.|米和玉米天生不含麩質，但小麥做的麵包就不是。|sugar-free;spicy
+Ordinary beer contains barley, so people who can't eat it need a [gluten-free] one.|一般啤酒含有大麥，不能吃大麥的人要喝無麩質啤酒。|cold;decaf
+The menu marks [gluten-free] dishes with a picture of wheat crossed out.|菜單上用一個劃掉的小麥圖案標示無麩質餐點。|spicy;sugar-free
+Regular soy sauce is made with wheat, so choose a [gluten-free] brand for your guest.|一般醬油含小麥，所以要替你的客人選無麩質的牌子。|sugar-free;low-salt
+
+@sugar-free|adj.|無糖的|2
+My father has diabetes, so I bought him [sugar-free] cookies.|我爸有糖尿病，所以我買了無糖餅乾給他。|gluten-free;chocolate
+This [sugar-free] gum won't hurt your teeth.|這種無糖口香糖不會傷牙齒。|sticky;spicy
+She ordered a [sugar-free] green tea because sweet drinks make her gain weight.|她點了無糖綠茶，因為甜的飲料會讓她變胖。|creamy;decaf
+Even [sugar-free] cola tastes sweet because it contains a different sweetener.|就算是無糖可樂也會甜，因為裡面含有別種甜味劑。|frozen;warm
+The label says "[sugar-free]," but I can see honey and syrup on the list.|標籤寫著「無糖」，但我看到成分裡有蜂蜜和糖漿。|gluten-free;decaf
+Dentists would rather see children eat [sugar-free] candy than the usual sweet kind.|牙醫寧可小朋友吃無糖糖果，也不要吃一般的甜糖果。|colorful;gluten-free
+
+@drive-through|n.|得來速|2
+We ordered burgers at the [drive-through] without getting out of the car.|我們沒下車就在得來速點了漢堡。|buffet;kitchen
+There were ten cars waiting at the [drive-through], so I parked and went inside.|得來速有十台車在排隊，所以我停好車直接進店裡。|vending machine;bar
+Roll down your window and speak into the machine at the [drive-through].|到得來速時，把車窗搖下來對著機器說話。|bakery;buffet
+You can't walk up to the [drive-through]; it's only for cars and scooters.|得來速不能走路過去點餐，只供汽車和機車使用。|counter;café
+The bank also has a [drive-through], where drivers can use the ATM from their seats.|這家銀行也有得來速車道，駕駛可以坐在車上使用提款機。|cafeteria;waiting room
+He spilled hot coffee on the steering wheel right after leaving the [drive-through].|他剛離開得來速，就把熱咖啡灑在方向盤上。|elevator;kitchen
+
+@food truck|n.|餐車|2
+The [food truck] parks outside our office on Fridays and sells tacos.|那台餐車每週五停在我們公司外面賣墨西哥夾餅。|vending machine;restaurant
+Instead of renting a shop, he bought a [food truck] and drives to a new spot daily.|他沒有租店面，而是買了一台餐車，每天開到不同地點。|kitchen;food court
+There are no tables at the [food truck], so we ate standing on the sidewalk.|餐車沒有桌子，所以我們站在人行道上吃。|cafeteria;hotel
+The [food truck] had a flat tire and couldn't get to the music festival.|餐車爆胎，到不了音樂節會場。|bakery;chef
+You can follow the [food truck] online to see where it will stop tonight.|你可以在網路上追蹤這台餐車，看它今晚停在哪裡。|refrigerator;tablecloth
+He cooks in the back of the [food truck], and his wife takes orders at its window.|他在餐車後面煮，他太太在車窗口接單。|taxi;drawer
+
+@tablespoon|n.|湯匙（計量單位）|2
+Add one [tablespoon] of olive oil to the pan and heat it.|在鍋裡加一湯匙橄欖油加熱。|slice;loaf
+The recipe says one [tablespoon] of sugar, but I put in two because I like it sweet.|食譜說放一湯匙糖，但我愛吃甜，所以放了兩湯匙。|kilometer;slice
+Three teaspoons are equal to one [tablespoon].|三茶匙等於一湯匙。|loaf;kilogram
+You only need a [tablespoon] of soy sauce; a whole cup would be far too salty.|只需要一湯匙醬油，整杯的話會鹹得要命。|bottle;bucket
+Stir a [tablespoon] of honey into the warm water until it melts.|在溫水裡攪入一湯匙蜂蜜，直到溶化。|slice;loaf
+If you don't have a measuring spoon, one [tablespoon] is about 15 milliliters.|如果沒有量匙，一湯匙大約是 15 毫升。|slice;liter
+
+@condiment|n.|調味料；佐料|2
+Ketchup and mustard are the most common [condiments] for burgers.|番茄醬和芥末醬是漢堡最常見的佐料。|dessert;drink
+The soy sauce, vinegar and other [condiments] are on the small table by the wall.|醬油、醋和其他調味料放在牆邊的小桌子上。|chopsticks;appetizer
+Chili sauce is a popular [condiment] in Asia, served in little dishes on the side.|辣椒醬在亞洲是很受歡迎的佐料，會用小碟子裝著附在旁邊。|main course;beverage
+Would you like any [condiments] on your hot dog, such as mustard or onions?|您的熱狗要加什麼佐料嗎？例如芥末醬或洋蔥？|soft drink;napkin
+The airline gave us tiny packs of [condiments], including salt, pepper and mayonnaise.|航空公司給了我們小包的調味料，有鹽、胡椒和美乃滋。|fruit;utensils
+I have five half-empty jars of [condiments] in my refrigerator, mostly sauces and mustard.|我冰箱裡有五罐剩一半的調味料，大多是醬料和芥末醬。|leftovers;meat
+
+@garnish|n./v.|裝飾配菜；擺盤裝飾|2
+The green leaf on the steak is only a [garnish], so most people don't eat it.|牛排上的綠葉只是裝飾，所以大多數人不會吃。|main course;sauce
+[Garnish] the finished dish with a slice of lemon and some green herbs.|用一片檸檬和一些綠色香草裝飾完成的菜。|chop;boil
+The bartender put an orange peel on the edge of the glass as a [garnish].|酒保在杯緣放了一片柳橙皮當裝飾。|straw;meal
+Just before serving, the chef [garnished] the soup with cream and a tiny flower.|上菜前，主廚用鮮奶油和一朵小花裝飾那碗湯。|fry;peel
+Save a few cherries for the [garnish] so the cake looks pretty on top.|留幾顆櫻桃做裝飾，讓蛋糕上面看起來漂亮。|oven;dough
+The plate looked empty, so she [garnished] it with carrots cut into flowers.|盤子看起來太空，所以她用切成花的胡蘿蔔擺盤裝飾。|swallow;wash
+
+@savory|adj.|鹹的；鹹香的|2
+Do you prefer sweet pancakes or [savory] ones with ham and cheese?|你喜歡甜的煎餅，還是夾火腿和起司的鹹煎餅？|sugary;frozen
+I don't like sweet snacks; I want something [savory], like chips or cheese.|我不愛甜的零食，我想吃鹹的，像洋芋片或起司。|sugary;sour
+This [savory] pie is filled with beef, onions and gravy.|這個鹹派包了牛肉、洋蔥和肉汁。|sweet;raw
+The bakery sells sweet cakes in the morning and [savory] sausage rolls in the afternoon.|這家麵包店早上賣甜蛋糕，下午賣鹹的香腸捲。|sugary;sour
+In Taiwan, tofu pudding can be sweet, but in some places it's [savory], with soy sauce.|在台灣豆花是甜的，但有些地方是鹹的，加醬油吃。|sugary;crunchy
+After all that cake and chocolate, I'm craving something [savory], like salted nuts.|吃了那麼多蛋糕和巧克力後，我好想吃點鹹的，像是鹽味堅果。|sweet;bitter
+
+@lactose intolerant|adj.|乳糖不耐的|2
+I'm [lactose intolerant], so regular milk gives me a stomachache.|我有乳糖不耐症，所以喝一般牛奶會肚子痛。|vegetarian;thirsty
+She drinks soy milk instead of cow's milk because she's [lactose intolerant].|她喝豆漿不喝牛奶，因為她有乳糖不耐症。|hungry;left-handed
+If you're [lactose intolerant], ice cream and cream soup may upset your stomach.|如果你乳糖不耐，冰淇淋和奶油濃湯可能會讓你肚子不舒服。|drunk;starving
+He is [lactose intolerant], but he can eat hard cheese with very little milk sugar.|他有乳糖不耐症，但可以吃乳糖含量很低的硬質乳酪。|vegan;drunk
+Many Asian adults are [lactose intolerant] and feel sick after drinking a glass of milk.|很多亞洲成人有乳糖不耐症，喝一杯牛奶就會不舒服。|lactose-free;vegetarian
+The shop sells milk without lactose for customers who are [lactose intolerant].|這家店賣不含乳糖的牛奶給乳糖不耐的顧客。|hungry;gluten-free
+
+@gourmet|adj./n.|美食的；美食家|2
+The [gourmet] could name every herb in the sauce after one bite.|那位美食家嚐一口就能說出醬汁裡的每種香草。|recipe;spoon
+This shop sells [gourmet] chocolate made by hand from the best cocoa in the world.|這家店賣用全世界最好的可可手工製作的精品巧克力。|instant;stale
+He is a real [gourmet] who flies to other countries just to try fine restaurants.|他是真正的美食家，會專程飛到國外品嚐高級餐廳。|cashier;dish
+It's not fast food; it's a [gourmet] burger with fine beef and French cheese.|這不是速食，而是用上等牛肉和法國乳酪做的美食級漢堡。|instant;cheap
+The hotel is famous for its [gourmet] dinners, prepared by a top chef.|這家飯店以頂級主廚烹調的美食晚宴聞名。|canned;overcooked
+As a [gourmet], she never eats instant noodles and always knows which wine to order.|身為美食家，她從不吃泡麵，也總是知道該點哪款酒。|toddler;dessert
+
+@cookie#2|n.|餅乾|1
+She baked chocolate chip [cookies] and gave me two in a paper bag.|她烤了巧克力豆餅乾，用紙袋裝了兩片給我。|noodles;pudding
+The [cookie] broke into crumbs when I dropped it on the floor.|餅乾掉到地上碎成碎屑。|orange;milk
+Children leave milk and [cookies] by the tree for Santa on Christmas Eve.|平安夜時，孩子們會在聖誕樹旁放牛奶和餅乾給聖誕老人。|onion;steak
+He dipped a [cookie] in his milk, and half of it fell in.|他拿餅乾沾牛奶，結果半片掉了進去。|straw;ice cube
+Roll out the dough and cut the [cookies] into stars before you bake them.|把麵糰擀平，切成星星形狀的餅乾再拿去烤。|pudding;smoothie
+Close the tin tightly, or the [cookies] will become soft and lose their crunch.|罐子要蓋緊，不然餅乾會變軟、失去脆度。|jam;yogurt
+
+@glass#2|n.|玻璃杯|1
+Could I have a [glass] of cold water, please?|可以給我一杯冰水嗎？|plate;fork
+He dropped the wine [glass], and it broke into sharp pieces on the floor.|他把酒杯掉到地上，碎成尖銳的碎片。|napkin;spoon
+Raise your [glasses], everyone, and let's drink to the new couple!|大家舉杯，讓我們敬這對新人！|chair;plate
+She drank two [glasses] of milk because the curry was so spicy.|咖哩太辣了，她喝了兩杯牛奶。|slice;plate
+The beer [glass] was full to the top, and the foam ran down the side.|啤酒杯倒得滿滿的，泡沫沿著杯身流下來。|chopsticks;napkin
+You can see the red wine through the tall, thin [glass].|透過高高薄薄的玻璃杯，可以看見裡面的紅酒。|bucket;tray
+
+@jam#2|n.|果醬|2
+She spread strawberry [jam] on a slice of toast.|她在一片吐司上抹了草莓果醬。|juice;pie
+Boil the fruit with sugar for an hour until the [jam] is thick and sticky.|把水果和糖一起煮一小時，直到果醬又濃又黏。|salad;ice cream
+Grandma keeps jars of homemade peach [jam] in the kitchen cupboard.|奶奶在廚房櫥櫃裡放著一罐罐自製桃子果醬。|ice cream;tree
+This doughnut is filled with raspberry [jam], and it ran down my chin when I bit in.|這甜甜圈包了覆盆子果醬，我一咬就流到下巴。|seed;candy
+We picked so many blueberries that we made ten jars of [jam] with them.|我們摘了好多藍莓，做成十罐果醬。|pancake;ketchup
+Would you like butter and [jam] with your bread, or something salty like ham?|您的麵包要配奶油和果醬，還是火腿之類鹹的？|soy sauce;mustard

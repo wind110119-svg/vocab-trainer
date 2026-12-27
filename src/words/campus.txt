@@ -1,12 +1,15 @@
 # 校園
 # ── 人 ──
-@student|n.|學生|1
+@student|n.|學生|1|family
 There are thirty [students] in my son's class.|我兒子班上有三十個學生。|professor;principal
 As a [student], I took the bus to school every day and did my homework on it.|我當學生的時候每天搭公車上學，在車上寫作業。|janitor;dean
 One [student] fell asleep during the lecture, and the professor woke him up.|有個學生在課堂上睡著，教授把他叫醒。|textbook;lecturer
 The teacher asked every [student] to hand in the homework by Friday.|老師要求每位學生在星期五前交作業。|librarian;principal
 She was a very good [student] and always got the best grades in the class.|她是很優秀的學生，成績總是全班最好。|tutor;counselor
 He is still a [student]; he will graduate from university next summer.|他還是學生，明年夏天才會大學畢業。|graduate;lecturer
+My wife and I met when we were both [students] at the same university.|我和太太認識時，兩人都是同一所大學的學生。|toddler;twin
+My younger brother is still a [student], so my parents pay his school fees.|我弟弟還是學生，所以學費由爸媽付。|professor;grandfather
+My niece is a hard-working [student] who studies for every test.|我姪女是個用功的學生，每次考試都會認真準備。|coach;baby
 
 @teacher|n.|老師；教師|1
 My English [teacher] gives us a short test every Monday.|我們英文老師每週一都會給我們小考。|student;janitor
@@ -161,13 +164,19 @@ The university is hiring new [faculty] to teach computer science.|這所大學�
 This parking lot is for [faculty] and staff only, not for students.|這個停車場只給教職員使用，學生不能停。|undergraduate;freshman
 
 # ── 學校與場所 ──
-@school|n.|學校；上學|1
+@school|n.|學校；上學|1|family,world
 My daughter walks to [school] every morning with her friends.|我女兒每天早上和朋友一起走路上學。|bed;dormitory
 What time does [school] finish today? I need to pick up my son.|今天幾點放學？我要去接我兒子。|homework;lecture hall
 There are only fifty children and six teachers in this small mountain [school].|這所山上的小學校只有五十個孩子和六位老師。|bookstore;cafeteria
 The typhoon is coming, so there will be no [school] tomorrow.|颱風要來了，明天不用上課。|summer vacation;homework
 He left [school] at sixteen and went to work in a factory.|他十六歲就離開學校，到工廠工作。|diploma;homework
 All the children in this town go to the same [school] until they are twelve.|這個鎮上的孩子十二歲以前都念同一所學校。|diploma;university
+My daughter cried on her first day of [school], but now she loves her teacher.|我女兒第一天上學時哭了，但現在很喜歡老師。|vacation;marriage
+I drop off the kids at [school] at 7:30, before their first class starts.|我七點半送孩子到學校，趕在第一堂課開始前。|church;bedtime
+My son made two new friends at [school] during math class.|我兒子上數學課時在學校交了兩個新朋友。|home;work
+The new law requires every child between six and fifteen to go to [school].|新法規定，六到十五歲的兒童都必須上學。|work;war
+Teachers taught in tents after the earthquake destroyed the village [school].|地震摧毀村裡的學校後，老師們在帳篷裡上課。|bakery;prison
+The government will give free lunches to pupils at every public [school].|政府將為每所公立學校的學生提供免費午餐。|court;park
 
 @campus|n.|校園|2
 The [campus] is so large that students ride bikes between buildings.|校園很大，學生都騎腳踏車往返各棟建築。|classroom;lecture hall
@@ -177,13 +186,16 @@ Smoking is not allowed anywhere on [campus], even outdoors.|校園內全面禁�
 The company came to our [campus] to interview students before graduation.|那家公司在畢業前到我們校園面試學生。|syllabus;diploma
 We took a tour of the [campus] and saw the library, the dorms, and the sports field.|我們參觀了校園，看了圖書館、宿舍和運動場。|auditorium;classroom
 
-@university|n.|大學|1
+@university|n.|大學|1|world
 He studied mechanical engineering at [university] for four years.|他在大學念了四年機械工程。|kindergarten;elementary school
 After high school, she went to a [university] in Taipei to study law.|高中畢業後，她到台北的一所大學念法律。|kindergarten;cram school
 The [university] offers bachelor's, master's, and PhD programs.|這所大學設有學士、碩士和博士班。|high school;dormitory
 Our R&D team is working on this project with a [university] and two of its professors.|我們研發團隊和一所大學的兩位教授合作這個專案。|elementary school;preschool
 More than twenty thousand students are working toward degrees at this [university].|這所大學有兩萬多名學生在攻讀學位。|high school;preschool
 Which [university] did you graduate from, and what was your degree in?|你是哪所大學畢業的？念什麼學位？|elementary school;cram school
+Students at the [university] protested against a sharp rise in tuition fees.|該大學的學生抗議學費大幅上漲。|prison;kindergarten
+The minister studied law at a famous [university] and earned her degree in 1998.|這位部長曾在知名大學攻讀法律，1998 年取得學位。|embassy;museum
+Professors at the [university] published a study on voting habits among young adults.|這所大學的教授發表了一項年輕人投票習慣的研究。|barracks;kindergarten
 
 @college|n.|大學；學院|1
 She is saving money so that her kids can go to [college] after high school.|她在存錢，讓孩子高中畢業後能上大學。|kindergarten;preschool
@@ -281,13 +293,16 @@ The kids drew animals on the sidewalk with colored [chalk], and the rain washed 
 The [chalk] broke in half when he pressed too hard on the blackboard.|他在黑板上寫太用力，粉筆斷成兩半。|ink;calculator
 We switched to whiteboards because some students are allergic to [chalk] dust.|我們改用白板，因為有些學生對粉筆灰過敏。|ink;glue
 
-@desk|n.|書桌；辦公桌|1
+@desk|n.|書桌；辦公桌|1|home
 Please put your books under your [desk] and take out a pencil.|請把書放到書桌下，拿出鉛筆。|blackboard;chalk
 The boy sat at his [desk] and did his homework for two hours.|那個男孩坐在書桌前寫了兩小時的作業。|locker;pencil
 I left the report on your [desk], next to the keyboard.|我把報告放在你辦公桌上的鍵盤旁邊。|homework;blackboard
 Each classroom needs forty [desks] and forty chairs.|每間教室需要四十張書桌和四十張椅子。|blackboard;playground
 He spends eight hours a day at a [desk], so his back often hurts.|他每天坐在辦公桌前八小時，所以常常背痛。|calculator;playground
 There is a lamp and a computer on my [desk] in the dorm.|我宿舍的書桌上有一盞檯燈和一台電腦。|backpack;hallway
+Her [desk] is covered with textbooks, pens and an old lamp for studying.|她的書桌上堆滿了課本、筆，還有一盞念書用的舊檯燈。|bathtub;mattress
+We bought our daughter a [desk] and a chair before she started school.|女兒上學前，我們買了一套書桌椅給她。|pillow;sink
+I work from home, so I put a [desk] with two monitors in the corner of the bedroom.|我在家工作，所以在臥室角落放了一張擺著兩台螢幕的書桌。|toilet;carpet
 
 @library#2|n.|圖書館|1
 I borrowed three books from the [library], and I have to return them next week.|我從圖書館借了三本書，下週要還。|bookstore;cafeteria
@@ -508,13 +523,16 @@ Our [department] at university was small, so all the students knew each other.|�
 Which [department] are you in, chemistry or biology?|你念哪個系？化學系還是生物系？|grade;floor
 You need to pass an interview to get into the design [department] at this college.|要進這所大學的設計系，必須通過面試。|textbook;diploma
 
-@science|n.|科學；自然科|1
+@science|n.|科學；自然科|1|rd
 In [science] class, we grew beans and measured them every day.|自然課時，我們種豆子，每天量它們的高度。|history;literature
 She loves [science] and wants to do experiments in a lab when she grows up.|她很喜歡科學，長大後想在實驗室做實驗。|music;literature
 Physics, chemistry, and biology are all branches of [science].|物理、化學和生物都是科學的分支。|art;history
 Our [science] teacher showed us how a magnet can pull a nail.|自然老師示範磁鐵如何吸起釘子。|history;music
 [Science] has not yet found a complete answer to why we dream.|科學還沒有完全解開我們為什麼會做夢。|grammar;homework
 The [science] museum has a room where kids can try simple physics experiments.|科學博物館有一個房間，讓孩子動手做簡單的物理實驗。|art;literature
+Material [science] studies why some metals are stronger than others.|材料科學研究為什麼有些金屬比其他金屬堅固。|trademark;litigation
+She was good at [science] in school and later became a researcher.|她在學校時自然科很好，後來成為研究人員。|litigation;ownership
+Good [science] needs careful measurements and results that others can repeat.|好的科學需要仔細的量測，以及別人能重現的結果。|marketing;ownership
 
 @biology|n.|生物學；生物課|2
 In [biology], we learned how plants make food from sunlight.|生物課學了植物怎麼用陽光製造養分。|geography;economics
@@ -524,13 +542,19 @@ We had to cut open a frog in [biology] class.|我們在生物課上得解剖青�
 The [biology] textbook has pictures of the human heart and lungs.|生物課本上有人類心臟和肺的圖。|economics;geography
 Marine [biology] is the study of plants and animals that live in the sea.|海洋生物學研究生活在海裡的動植物。|literature;algebra
 
-@history|n.|歷史|1
+@history|n.|歷史|1|world,film
 In [history] class, we learned about the two world wars.|歷史課時，我們學了兩次世界大戰。|chemistry;geometry
 He knows a lot about Taiwanese [history], especially the events of the last hundred years.|他很懂台灣歷史，特別是近一百年發生的事。|algebra;biology
 I was bad at [history] because I could never remember the dates of old wars.|我歷史很差，因為老是記不住古代戰爭的年份。|physics;music
 The [history] teacher told us how the ancient city was destroyed 500 years ago.|歷史老師告訴我們那座古城五百年前是怎麼毀滅的。|chemistry;physical education
 The school was founded in 1895 and has a long [history].|這所學校創立於 1895 年，歷史悠久。|grade;lesson
 She studied [history] at university and now works in a museum of old Chinese art.|她大學念歷史，現在在中國古代藝術博物館工作。|chemistry;algebra
+Turnout was the highest in the country's [history], higher than in any election before.|投票率創下該國史上新高，超過以往任何一次選舉。|future;budget
+The two nations have a long [history] of border wars that goes back three centuries.|兩國的邊境戰爭歷史悠久，可追溯到三個世紀前。|future;speech
+Students there study the [history] of the civil war and visit its old battlefields.|當地學生會學習內戰的歷史，並參觀昔日戰場。|chemistry;forecast
+The film changes [history]: in real life, the king died ten years before the battle.|這部電影改寫了歷史，現實中國王在那場戰役前十年就過世了。|weather;costume
+This documentary covers the [history] of jazz, from its beginning to the present day.|這部紀錄片介紹爵士樂的歷史，從起源一直講到現在。|melody;future
+It was the longest-running show in television [history], with over nine thousand episodes.|這是電視史上播最久的節目，超過九千集。|commercial;weather
 
 @geography|n.|地理|2
 In [geography] class, we learned the names of rivers and mountains in Asia.|地理課時，我們學了亞洲河流和山脈的名稱。|chemistry;algebra
@@ -597,13 +621,16 @@ The professor uploads each [assignment] to the website, and we submit our answer
 This [assignment] took me six hours because I had to draw every part by hand.|這份作業花了我六小時，因為每個零件都要手繪。|lecture;semester
 His next [assignment] is to set up a new factory in Vietnam.|他的下一個任務是到越南設立新工廠。|curriculum;lecture
 
-@homework|n.|回家作業；功課|1
+@homework|n.|回家作業；功課|1|family
 My son does his [homework] right after dinner and then watches TV.|我兒子吃完晚飯就寫功課，然後看電視。|exam;attendance
 How much [homework] does the teacher give you every day?|老師每天給你們多少作業？|grade;exam
 I couldn't finish my math [homework], so I asked my sister for help.|我數學作業寫不完，所以請姊姊幫忙。|exam;blackboard
 "The dog ate my [homework]" is the oldest excuse in the book.|「狗把我的作業吃掉了」是最老套的藉口。|classroom;lesson
 You can't play video games until you finish your [homework].|功課寫完才能打電動。|grade;attendance
 The teacher checks our [homework] every morning and marks the wrong answers in red.|老師每天早上檢查作業，用紅筆標出錯的答案。|attendance;recess
+I sit with my daughter every evening and help her with her math [homework].|我每晚都坐在女兒旁邊，幫她看數學功課。|housework;lullaby
+No games until your [homework] is done; your teacher wants it tomorrow!|功課寫完才能玩遊戲，老師明天就要收！|dinner;housework
+My son forgot his [homework] at home, so I drove to school to give it to his teacher.|我兒子把作業忘在家裡，所以我開車送去學校給老師。|birthday;nap
 
 @project|n.|專案；（學校的）專題|1
 For our senior [project], four of us built a robot that can climb stairs.|我們四個人的大四專題做了一台會爬樓梯的機器人。|lecture;diploma
@@ -669,21 +696,27 @@ Read the [footnote] in small print at the bottom of the page; it says the data i
 In Word, you can add a [footnote], and it will appear at the bottom of the page.|在 Word 裡可以加註腳，它會出現在頁面底部。|title;chapter
 There is a small star next to the price, and the [footnote] below says tax is not included.|價格旁邊有個小星號，下方的註腳寫著未含稅。|chapter;essay
 
-@turn in|phr. v.|繳交（作業、報告）|2
+@turn in|phr. v.|繳交（作業、報告）|2|phv
 Please [turn in] your homework before the bell rings.|請在鐘響前交作業。|drop out;hand out
 I [turned in] my paper at 11:59, one minute before the deadline.|我在十一點五十九分交報告，離截止只剩一分鐘。|look up;drop out
 Did you [turn in] the assignment, or are you still working on it?|你交作業了嗎？還是還在寫？|turn up;stay up
 Students who don't [turn in] their reports will get a zero.|沒交報告的學生會得零分。|hand out;turn up
 The teacher said we could [turn in] our essays by email instead of on paper.|老師說作文可以用電子郵件交，不用交紙本。|figure out;fall behind
 He finished the exam early, [turned in] his answer sheet, and left the room.|他提早寫完，交了答案卷就離開教室。|hand out;turn down
+Students must [turn in] their homework before class begins.|學生必須在上課前交作業。|give out;plug in
+He [turned in] his report two days late, so his grade was lower.|他的報告晚了兩天才交，所以成績比較低。|look for;fall for
+Please [turn in] your answer sheet and leave the room quietly.|請交出答案卷，然後安靜離開教室。|drop out;wake up
 
-@proofread|v.|校對；檢查（錯字）|3
+@proofread|v.|校對；檢查（錯字）|3|mail
 Please [proofread] your essay for spelling mistakes before you hand it in.|交出去之前，請檢查文章有沒有拼錯字。|memorize;publish
 I asked a friend from Canada to [proofread] my English application letter.|我請一位加拿大朋友幫我校對英文申請信。|enroll;memorize
 She [proofread] the manual twice and still missed one wrong word.|她把手冊校對了兩遍，還是漏掉一個錯字。|memorize;graduate
 If you don't [proofread] the catalog, mistakes will be printed in 5,000 copies.|如果不校對型錄，錯誤就會印在五千本上。|attend;enroll
 Always [proofread] an email to a customer, or a wrong number may slip through.|寄給客戶的信一定要檢查一遍，不然可能漏掉寫錯的數字。|plagiarize;memorize
 He gets paid to [proofread] books and correct the grammar before they are printed.|他的工作是在書付印前校對並修改文法。|memorize;borrow
+[Proofread] your email for spelling mistakes before you press "Send."|按「傳送」之前，先檢查信裡有沒有拼字錯誤。|subscribe;archive
+She [proofread] the letter twice and still missed one typo.|她把信校對了兩次，還是漏掉一個錯字。|mail;fold
+Could you [proofread] my English? I'm worried about the grammar.|可以幫我校對一下英文嗎？我擔心文法有問題。|unsubscribe;forward
 
 @paraphrase|v./n.|換句話說；改寫|3
 Don't copy the sentence; [paraphrase] it in your own words.|不要照抄句子，用你自己的話改寫。|memorize;quote
@@ -717,13 +750,19 @@ The textbook gives a short [definition] of each new term in a box.|課本在方�
 By [definition], a leap year has 366 days.|根據定義，閏年有三百六十六天。|homework;pronunciation
 There is no single [definition] of success; it means different things to different people.|成功沒有單一的定義，對不同的人有不同的意義。|spelling;exam
 
-@question|n./v.|問題；題目；質疑|1
+@question|n./v.|問題；題目；質疑|1|meeting,mail
 If you have a [question], just ask me, and I'll explain it.|如果有問題就問我，我會解釋。|answer;grade
 The last [question] on the test was so hard that nobody could answer it.|考試最後一題太難，沒有人答得出來。|answer;score
 The students asked the engineer a lot of [questions] during the factory tour.|參觀工廠時，學生問了工程師很多問題。|answer;homework
 Read each [question] twice before you write your answer.|寫答案前，每一題都要讀兩遍。|grade;score
 He didn't understand my [question], so I asked it again more slowly.|他沒聽懂我的問題，所以我放慢速度再問一次。|answer;homework
 Some parents [questioned] the decision to close the school.|有些家長質疑關閉學校的決定。|graduate;memorize
+Please hold your [questions] until the end, and I will answer them all then.|請把問題留到最後，到時我會全部回答。|seat;attendance
+Before we vote, does anyone have a [question] about the proposal that needs explaining?|表決之前，有人對提案有需要說明的問題嗎？|ballot;signature
+Several members [questioned] the sales figures, because they looked much too high.|好幾位成員質疑銷售數字，因為看起來高得離譜。|applaud;forgive
+If you have any [questions], please don't hesitate to contact me.|如果您有任何問題，請隨時與我聯絡。|signature;apology
+I have a quick [question] about your invoice: does the total include tax?|關於您的請款單，我有個小問題：總金額含稅嗎？|payment;signature
+Thank you for your email. I will answer your [questions] one by one below.|謝謝您的來信，以下我會逐一回答您的問題。|receipt;address
 
 @lab report|n.|實驗報告|3
 After each experiment, we write a [lab report] with our data and results.|每次實驗後，我們要寫一份有數據和結果的實驗報告。|book review;report card
@@ -790,13 +829,22 @@ I had no idea, but it was [multiple choice], so I guessed C.|我完全不會，�
 A computer can grade a [multiple-choice] test in seconds by reading the filled circles.|電腦讀取塗黑的圓圈，幾秒就能改完選擇題考卷。|handwritten;open-ended
 On a [multiple-choice] question, cross out the two answers that are clearly wrong first.|做選擇題時，先刪掉兩個明顯錯誤的答案。|short answer;open-ended
 
-@answer|n./v.|答案；回答|1
+@answer|n./v.|答案；回答|1|meeting,mail,verb
 Write your [answer] in the box under each question.|把答案寫在每題下面的方格裡。|mistake;grade
 What is the [answer] to question five? I got 12.|第五題的答案是什麼？我算出來是十二。|reason;score
 Nobody could [answer] the teacher's question, so the room was silent.|沒有人能回答老師的問題，教室一片安靜。|ask;listen
 Check your [answers] again before you hand in the test.|交卷前再檢查一次答案。|grade;teacher
 She knew the right [answer] but was too shy to raise her hand.|她知道正確答案，但太害羞不敢舉手。|mistake;grade
 Please [answer] all the questions; don't leave any blank.|請回答所有題目，不要留空白。|ask;copy
+I don't have the [answer] now, but I'll check with the lab and tell you tomorrow.|我現在沒有答案，但我會問實驗室，明天告訴你。|ceiling;holiday
+The speaker [answered] five questions from the audience after her talk.|演講結束後，講者回答了觀眾的五個問題。|attend;agree
+Someone asked why the project was late, but the manager gave no clear [answer].|有人問專案為什麼延遲，但經理沒有給出明確的答案。|vote;invitation
+My question was simple, but his [answer] was two pages long and hard to follow.|我的問題很簡單，他的回答卻長達兩頁又很難懂。|deadline;signature
+Please see my [answers] in red below each of your questions.|請看我用紅字寫在您每個問題下方的回答。|invoice;recipient
+I don't know the [answer] to your question, but I will ask our engineer.|我不知道您這個問題的答案，但我會問我們的工程師。|deadline;reason
+I rang the bell twice, but nobody [answered] the door.|我按了兩次門鈴，但沒有人來應門。|reply;knock
+We asked about the new price last week, but the supplier hasn't given us an [answer] yet.|我們上週就問了新價格，但供應商還沒給我們答覆。|interview;apology
+She [answered] honestly when the manager asked who broke the gauge.|經理問是誰弄壞量規時，她誠實地回答了。|lie;tell
 
 @answer sheet|n.|答案卡；答案卷|3
 Write your name and student number at the top of the [answer sheet].|在答案卷最上方寫上姓名和學號。|dictionary;report card
@@ -846,13 +894,16 @@ The actor [memorized] all his lines in three days and didn't need the script.|�
 I read the poem again and again until I had [memorized] it.|我把那首詩讀了又讀，直到背起來為止。|publish;borrow
 You don't need to [memorize] this table because it will be printed on the exam paper.|這張表不用背，考卷上會印出來。|publish;spell
 
-@study|v./n.|念書；學習；研究|1
+@study|v./n.|念書；學習；研究|1|verb
 I have to [study] for my math test tonight, so I can't go out.|我今晚要念書準備數學考試，所以不能出門。|teach;graduate
 She [studied] law at university for four years.|她在大學念了四年法律。|memorize;enroll
 He [studies] English for thirty minutes every day on the train.|他每天在火車上念三十分鐘英文。|attend;enroll
 I can't [study] in my room because my roommate plays loud music.|我沒辦法在房間念書，因為室友音樂放很大聲。|graduate;attend
 A [study] of 500 students showed that sleep improves memory.|一項針對五百名學生的研究顯示，睡眠能增進記憶。|homework;textbook
 If you [study] hard, you will pass the exam.|用功念書就會通過考試。|forget;enroll
+Scientists are [studying] how whales communicate with one another.|科學家正在研究鯨魚如何互相溝通。|swim;speak
+My cousin went to Germany to [study] mechanical engineering.|我表弟去德國念機械工程。|graduate;build
+A new [study] shows that short naps improve memory.|一項新研究顯示，短暫小睡能改善記憶力。|bed;game
 
 @review#3|v./n.|複習|1
 Let's [review] what we learned last week before we start the new lesson.|開始上新課之前，我們先複習上週學的內容。|enroll;erase
@@ -1007,13 +1058,16 @@ I lost my [student ID], so the guard wouldn't let me into the dorm.|我弄丟學
 Put your [student ID] on the desk during the exam so we can check who you are.|考試時把學生證放在桌上，方便我們核對身分。|report card;notebook
 The new [student IDs] also work as bus cards.|新的學生證也能當公車卡用。|diploma;report card
 
-@bachelor's degree|n.|學士學位|2
+@bachelor's degree|n.|學士學位|2|hr
 It usually takes four years at a university to finish a [bachelor's degree].|在大學拿到學士學位通常要四年。|driver's license;high school diploma
 He has a [bachelor's degree] in mechanical engineering and is now applying for a master's program.|他有機械工程學士學位，正在申請碩士班。|high school diploma;driver's license
 You need a [bachelor's degree] before you can start a master's.|要先有學士學位才能念碩士。|doctorate;driver's license
 She got her [bachelor's degree] at 22 and her master's at 24.|她二十二歲拿到學士，二十四歲拿到碩士。|doctorate;retirement
 The job requires at least a [bachelor's degree], so high school graduates can't apply.|這份工作至少要大學學歷，所以高中畢業生不能應徵。|high school diploma;library card
 A [bachelor's degree] is the first degree you get from a university.|學士學位是在大學拿到的第一個學位。|master's degree;doctorate
+Most jobs here ask for a four-year [bachelor's degree], but some need only a high school diploma.|這裡大部分的工作要求四年制的學士學位，但有些只需要高中文憑。|driver's license;business card
+He has no [bachelor's degree], because he left university after two years to start working.|他沒有學士學位，因為他念了兩年大學就離開去工作。|driver's license;identity card
+On her résumé, she listed her [bachelor's degree] in accounting and the university's name.|她在履歷上列出會計學士學位和大學名稱。|sick leave;phone bill
 
 @master's degree|n.|碩士學位|2
 After university, he studied for two more years to get a [master's degree].|他大學畢業後又念了兩年，拿到碩士學位。|high school diploma;bachelor's degree
@@ -1136,13 +1190,16 @@ The teacher called his parents because he had [skipped class] and gone to the be
 I [skipped class] on Friday, so I don't know what the homework is.|我星期五蹺課，所以不知道作業是什麼。|pay attention;turn in
 Students who [skip class] miss the teacher's explanation and fall behind.|蹺課的學生會錯過老師的講解而落後。|hand out;pay attention
 
-@raise your hand|phr. v.|舉手|2
+@raise your hand|phr. v.|舉手|2|call
 [Raise your hand] if you know the answer, and wait until I call your name.|知道答案的人請舉手，等我叫你的名字。|skip class;take notes
 Please [raise your hand] before you speak in class.|上課發言前請先舉手。|drop out;skip class
 How many of you have been to Japan? [Raise your hand].|有多少人去過日本？請舉手。|turn in;drop out
 If you need another sheet of paper during the exam, just [raise your hand], and the proctor will come over.|考試時如果需要多一張紙，舉手監考人員就會過來。|stay up;drop out
 You don't have to [raise your hand] in this small class; just start talking.|這個小班不用舉手，直接開口就好。|drop out;fall behind
 The teacher can't see you at the back unless you [raise your hand] high.|你坐在後面，手要舉高老師才看得到。|take notes;turn in
+Click the hand icon to [raise your hand] if you want to ask a question.|如果想發問，請點手形圖示舉手。|leave the meeting;fall asleep
+Please [raise your hand] and wait until the host calls your name.|請舉手，等主持人叫到你的名字。|hang up;change your mind
+Two people [raised their hands], so let's hear their questions first.|有兩個人舉手，我們先聽聽他們的問題。|fall asleep;hang up
 
 @pay attention|phr. v.|專心；注意|1
 Please [pay attention]; this part will be on the exam.|請專心聽，這部分考試會考。|skip class;drop out
@@ -1160,21 +1217,27 @@ The teacher gives extra points for active [participation], not for sitting quiet
 The school wants more parent [participation] in its activities.|學校希望家長多參與活動。|competition;punishment
 Thank you for your [participation] in our survey.|感謝您參與我們的問卷調查。|knowledge;permission
 
-@learn|v.|學習；學會|1
+@learn|v.|學習；學會|1|verb
 I want to [learn] hydraulic design, so I signed up for a beginners' course.|我想學液壓設計，所以報名了初學者課程。|teach;forget
 Children [learn] languages faster than adults do.|小孩學語言比大人快。|teach;enroll
 She is [learning] to drive and has a lesson every Saturday.|她正在學開車，每週六上一堂課。|teach;graduate
 What did you [learn] in math class today? Did the teacher explain fractions?|你今天數學課學了什麼？老師有講分數嗎？|teach;enroll
 He [learned] English by listening to the radio when he was young.|他年輕時靠聽收音機學英文。|teach;graduate
 You can [learn] a lot from your own mistakes.|你可以從自己的錯誤中學到很多。|teach;enroll
+You can [learn] to swim at any age if you have a good coach.|只要有好教練，任何年齡都能學會游泳。|enjoy;teach
+We [learned] a lot from the customer's comments.|我們從客戶的意見中學到很多。|teach;inform
+I'm [learning] Japanese because I want to work in Tokyo.|我正在學日文，因為我想去東京工作。|forget;move
 
-@teach|v.|教；教書|1
+@teach|v.|教；教書|1|verb
 My aunt [teaches] math at a junior high school.|我阿姨在國中教數學。|learn;attend
 Can you [teach] me how to use this software? I've never tried it before.|你可以教我怎麼用這套軟體嗎？我從來沒用過。|learn;study
 He has [taught] English to children for ten years, and his students love him.|他教小朋友英文十年了，學生都很喜歡他。|learn;graduate
 Nobody [taught] her to cook; she learned it by herself.|沒有人教她做菜，她是自學的。|learn;study
 A good teacher doesn't just [teach] facts but also makes students think.|好老師不只教知識，也會讓學生思考。|forget;learn
 She will [teach] two courses at the university next year as a new professor.|她明年會以新教授的身分在大學教兩門課。|enroll;graduate
+My father [taught] me to ride a bike when I was six.|我六歲時，爸爸教我騎腳踏車。|learn;suggest
+Who will [teach] the new workers how to run this machine?|誰要教新員工操作這台機器？|learn;explain
+Losing that game [taught] us an important lesson.|輸掉那場比賽給我們上了重要的一課。|learn;lose
 
 @knowledge|n.|知識；了解|2
 He has a deep [knowledge] of materials because he has studied them for twenty years.|他研究材料二十年，所以有深厚的知識。|homework;textbook
@@ -1192,13 +1255,16 @@ The country's [literacy] rate rose to 98%, so nearly everyone can read.|該國�
 Reading to young children every night builds their [literacy] skills.|每天晚上唸書給小小孩聽，能培養他們的讀寫能力。|driving;cooking
 Media [literacy] teaches students to tell real news from fake news.|媒體素養教學生分辨真假新聞。|biology;geography
 
-@pronounce|v.|發音；唸|2
+@pronounce|v.|發音；唸|2|travel
 How do you [pronounce] this word? Is the "b" silent?|這個字怎麼唸？b 不發音嗎？|translate;write
 My name is hard for foreigners to [pronounce], so they call me Leo.|外國人覺得我的名字很難唸，所以叫我 Leo。|erase;borrow
 The "k" in "knife" is not [pronounced].|knife 的 k 不發音。|translate;spell
 She [pronounces] English words clearly, just like a news reporter.|她英文字發音很清楚，像新聞播報員一樣。|translate;erase
 The teacher asked us to listen and [pronounce] the word aloud after her.|老師要我們聽完跟著她大聲唸出這個字。|erase;translate
 "Desert" and "dessert" are [pronounced] differently, so listen carefully to the stress.|desert 和 dessert 的唸法不同，要仔細聽重音。|erase;memorize
+How do you [pronounce] the name of this station? I don't know which part to say louder.|這個站名怎麼唸？我不知道哪個部分要唸重音。|spell;translate
+The driver didn't understand me because I [pronounced] the street name wrong.|我把街名唸錯了，所以司機聽不懂。|park;arrive
+The "h" in "hour" is not [pronounced], so it sounds like "our."|「hour」的 h 不發音，所以聽起來像「our」。|write;print
 
 @pronunciation|n.|發音|2
 His [pronunciation] is so clear that everyone understands what he says.|他的發音很清楚，每個人都聽得懂他說什麼。|spelling;handwriting
@@ -1240,7 +1306,7 @@ The word is so new that you can't find it in any [dictionary].|這個字太新�
 I have a [dictionary] app on my phone that also reads each word aloud.|我手機裡有字典 app，還會把字唸出來。|calculator;calendar
 According to the [dictionary], the word has five different meanings.|根據字典，這個字有五種不同的意思。|syllabus;alphabet
 
-@detention|n.|（放學後）留校察看；留校|3
+@detention#1|n.|（放學後）留校察看；留校|3
 He got [detention] for being late three times and had to stay after school for an hour.|他因為遲到三次被罰留校，放學後得多待一小時。|homework;scholarship
 Students in [detention] must sit quietly in a room after the others go home.|被罰留校的學生，要在其他人回家後安靜坐在教室裡。|business;recess
 The teacher gave her [detention] because she was using her phone in class.|她上課用手機，老師罰她留校。|permission;praise
@@ -1289,13 +1355,16 @@ I went over the dates with a green [highlighter], and you can still read the wor
 Don't use a [highlighter] on library books; the color can't be removed.|不要在圖書館的書上用螢光筆，顏色弄不掉。|calculator;ruler
 He printed the drawing and marked the changed dimensions with an orange [highlighter].|他把圖印出來，用橘色螢光筆標出改過的尺寸。|stapler;eraser
 
-@calculator|n.|計算機|1
+@calculator|n.|計算機|1|math
 You may use a [calculator] to add up the numbers on the math test.|數學考試時可以用計算機加總數字。|dictionary;highlighter
 I can't work out 387 times 46 without a [calculator].|沒有計算機，我算不出 387 乘以 46。|ruler;stapler
 The [calculator] on my phone gave me a different total from yours.|我手機的計算機算出來的總數和你的不一樣。|dictionary;compass
 Engineering students need a scientific [calculator] for square roots and angles.|工程系學生需要工程計算機來算平方根和角度。|dictionary;stapler
 He did the sum in his head, and I checked it with a [calculator].|他用心算算出總和，我用計算機驗算。|ruler;dictionary
 The [calculator] runs on a small solar cell, so it needs no battery.|這台計算機用小型太陽能電池，不需要裝電池。|ruler;stapler
+This sum is too hard to do in my head, so may I use a [calculator]?|這題加法太難，我沒辦法心算，可以用計算機嗎？|ruler;thermometer
+The battery in my [calculator] was dead, so I added the numbers on paper.|我的計算機沒電了，所以我在紙上把數字加起來。|microscope;thermometer
+Press the square root key on the [calculator] to get the answer.|按計算機上的開根號鍵，就會得到答案。|ruler;caliper
 
 @ruler|n.|尺；直尺|2
 Draw a straight line with a [ruler].|用尺畫一條直線。|eraser;stapler
@@ -1370,13 +1439,16 @@ Some coworkers started an English [study group] that meets at lunch.|幾個同�
 Without my [study group], I would have had to prepare for the final all alone.|要不是有讀書會，我就得一個人準備期末考。|homework;roll call
 Each member of the [study group] sums up one chapter for the others.|讀書會的每個成員各整理一章給其他人。|proctor;syllabus
 
-@breakout room|n.|（線上會議的）分組討論室|3
+@breakout room|n.|（線上會議的）分組討論室|3|call
 The online teacher put us into [breakout rooms] of four people to talk.|線上老師把我們分到四人一間的分組討論室聊天。|lecture hall;library card
 After ten minutes, everyone left the [breakout rooms] and returned to the main video call.|十分鐘後，大家離開分組討論室，回到主視訊會議。|dormitory;locker
 Click "Join" to enter your [breakout room] on the screen.|點螢幕上的「加入」，進入你的分組討論室。|dormitory;lecture hall
 In our [breakout room], nobody turned on the camera or said a word.|我們的分組討論室裡，沒人開鏡頭，也沒人說話。|locker;blackboard
 The host can visit each [breakout room] during the webinar to answer questions.|線上研討會進行時，主持人可以進每間分組討論室回答問題。|dormitory;locker
 Webinars with 200 people often use [breakout rooms] for small group discussions.|兩百人的線上研討會常用分組討論室進行小組討論。|student ID;library card
+The host divided us into small groups and sent each group to a [breakout room].|主持人把我們分成小組，再把每組送進分組討論室。|shopping cart;recycle bin
+There were only four people in my [breakout room], so everyone had time to speak.|我的分組討論室只有四個人，所以每個人都有時間發言。|email address;calendar
+In five minutes, the [breakout rooms] will close, and we will all return to the main meeting.|五分鐘後分組討論室會關閉，大家都會回到主會議。|parking lot;business hours
 
 @self-paced|adj.|自訂進度的|3
 The course is [self-paced], so you can finish it in two weeks or two months.|這門課可以自訂進度，兩週或兩個月完成都行。|compulsory;academic
@@ -1474,13 +1546,16 @@ A degree from a [prestigious] school impresses employers with its famous name, b
 Parents want their children to attend [prestigious] schools with famous graduates.|家長希望孩子念有知名校友的名校。|unknown;noisy
 The job was so [prestigious] that hundreds of top scholars applied for it.|這個職位非常有聲望，好幾百位頂尖學者來應徵。|boring;ordinary
 
-@conference|n.|（學術、專業的）會議；研討會|2
+@conference|n.|（學術、專業的）會議；研討會|2|meeting
 Researchers from thirty countries met at the [conference] to share their results.|三十個國家的研究人員在研討會上分享成果。|pop quiz;scholarship
 She gave a talk at an international [conference] on fluid power in Germany.|她在德國一場流體動力的國際研討會上發表演講。|curriculum;classroom
 The three-day [conference] will be held at a hotel, with more than fifty speakers.|為期三天的研討會在飯店舉行，有超過五十位講者。|field trip;pop quiz
 My professor paid for my flight to the [conference] so I could present our paper.|教授幫我出機票，讓我去研討會發表論文。|kindergarten;library
 You must register for the [conference] by May to get the lower price.|五月前報名研討會，才能享有優惠價。|homework;degree
 At the parent-teacher [conference], we talked about our son's reading with his teacher.|在親師座談會上，我們和老師談兒子的閱讀情況。|homework;contest
+Our engineer will present a paper at a [conference] on bearing technology next month.|我們的工程師下個月會在軸承技術研討會上發表論文。|holiday;warehouse
+More than 500 experts from around the world came to the annual [conference] on energy.|五百多位來自世界各地的專家參加了年度能源研討會。|job interview;lunch break
+The company pays the [conference] fee and hotel for staff who want to hear the talks.|員工想去聽演講的話，公司會支付研討會的報名費和飯店費。|tuition;parking
 
 @critical thinking|n.|批判性思考；思辨|3
 [Critical thinking] means asking whether something is true before you believe it.|批判性思考是指相信一件事之前，先問它是不是真的。|rote learning;peer pressure
@@ -1521,3 +1596,380 @@ He was so [gifted] in math that he entered university at fourteen.|他數學天�
 Even [gifted] students have to work hard; talent alone is not enough.|就算是資優生也得努力，光有天分不夠。|absent;lazy
 Her teacher soon saw that she was [gifted] because she could read at the age of two.|她兩歲就會認字，老師很快就看出她是資優生。|ordinary;illiterate
 A [gifted] young engineer solved in one day the problem that had stopped us for months.|一位天賦過人的年輕工程師，一天就解決困擾我們好幾個月的問題。|careless;unskilled
+
+@write|v.|寫|1|confuse
+[Write] your name at the top of the test paper with a pen.|用筆在考卷最上面寫上名字。|listen;erase
+She [writes] in her diary every night before bed.|她每天晚上睡前都會寫日記。|speak;listen
+The teacher [wrote] the answer on the board with chalk.|老師用粉筆把答案寫在黑板上。|speak;listen
+He can speak Japanese, but he can't [write] the letters on paper.|他會說日語，但不會在紙上寫日文字母。|hear;sing
+My sister is [writing] a letter to her old teacher.|我妹妹正在寫信給她以前的老師。|speak;borrow
+Our homework is to [write] a story of about two hundred words.|我們的作業是寫一篇約兩百字的故事。|solve;graduate
+Please [write] your name at the top of the page.|請在這一頁最上面寫上你的名字。|right;ride
+She [writes] a long letter to her grandmother every month.|她每個月都寫一封長信給奶奶。|right;speak
+He is [writing] a book about his trip to India.|他正在寫一本關於印度之旅的書。|right;tell
+
+@English|n./adj.|英語（的）|1
+In Taiwan, many children learn [English] so that they can talk with people from other countries.|在台灣，很多孩子學英語，這樣就能和其他國家的人交談。|physics;geography
+Our [English] teacher taught us when to use "a" and "the."|英語老師教我們什麼時候要用 a 和 the。|math;biology
+How do you say this Chinese word in [English]?|這個中文字用英語怎麼說？|math;science
+She watches American movies to practice her [English].|她看美國電影來練習英語。|chemistry;math
+The menu is in Chinese and [English], so foreign guests can read it.|菜單有中文和英文，所以外國客人也看得懂。|geography;history
+The [English] alphabet has twenty-six letters.|英文字母表有二十六個字母。|geography;math
+
+@math|n.|數學（口語）|1
+In [math] class today, we learned how to add and subtract fractions.|今天的數學課，我們學了分數的加減。|history;music
+He is good with numbers, so [math] is his best subject.|他對數字很在行，所以數學是他最拿手的科目。|art;history
+I used a calculator to check my [math] homework.|我用計算機檢查數學作業。|English;music
+The [math] problem asks how many apples are left if you eat three.|這題數學問的是，如果吃掉三顆蘋果，還剩幾顆。|spelling;history
+Her [math] teacher drew a triangle and asked us to find its area.|她的數學老師畫了一個三角形，要我們算出面積。|art;music
+You need strong [math] to become an engineer because the job is full of calculations.|當工程師數學要好，因為這份工作要做很多計算。|spelling;history
+
+@page|n.|頁|1
+Please open your textbooks to [page] 52.|請把課本翻到第 52 頁。|desk;exam
+This novel has more than four hundred [pages].|這本小說有四百多頁。|shelf;author
+Someone tore a [page] out of the library book.|有人從圖書館的書上撕掉了一頁。|desk;shelf
+I read ten [pages] of the book before I fell asleep.|我讀了十頁書就睡著了。|pencil;library
+Turn the [page] and look at the picture on the other side.|翻到下一頁，看看另一面的圖。|desk;blackboard
+The answers are printed on the last [page] of the book.|答案印在書的最後一頁。|classroom;exam
+
+@word|n.|單字；字詞|1
+I looked up the new [word] in the dictionary to learn what it means.|我查字典，看那個新單字是什麼意思。|page;student
+How do you spell the [word] "beautiful"?|beautiful 這個字怎麼拼？|number;page
+He learns ten English [words] a day and uses each one in a sentence.|他每天學十個英文單字，每個都拿來造句。|grade;page
+The essay must be between 300 and 500 [words] long.|作文長度必須在 300 到 500 字之間。|student;grade
+"Cat" is a short [word] with only three letters.|cat 是個只有三個字母的短單字。|sentence;paragraph
+A sentence is made up of several [words].|一個句子由好幾個單字組成。|page;chapter
+
+@easy|adj.|簡單的；容易的|1|adj
+The test was so [easy] that everyone finished in ten minutes.|考試很簡單，大家十分鐘就寫完了。|difficult;long
+This book is [easy] to read because it uses only simple words.|這本書只用簡單的字，所以很容易讀。|impossible;hard
+Swimming is [easy] for her because she started at the age of three.|游泳對她來說很簡單，因為她三歲就開始學。|dangerous;difficult
+The first question was [easy], but the last one was too hard for anyone.|第一題很簡單，但最後一題難到沒人會。|difficult;complicated
+It's not [easy] to learn a language; it takes years of practice.|學語言不容易，需要練習好幾年。|difficult;hard
+With this map, it was [easy] to find the lecture hall, and we got there in two minutes.|有了這張地圖，很容易就找到演講廳，我們兩分鐘就到了。|hard;impossible
+The test was so [easy] that everyone got full marks.|考試太簡單了，大家都拿滿分。|difficult;strict
+The software is [easy] to use; even my grandmother learned it in five minutes.|這套軟體很好用，連我奶奶都五分鐘就學會了。|hard;impossible
+It isn't [easy] to raise three children alone, and she is always exhausted.|獨自養三個小孩不容易，她總是疲憊不堪。|difficult;tiring
+
+@difficult|adj.|困難的|1|adj
+The exam was so [difficult] that only two students passed.|考試很難，只有兩個學生及格。|easy;simple
+Chinese characters are [difficult] for foreigners to write because they have so many strokes.|中文字筆畫很多，外國人覺得很難寫。|easy;convenient
+It is [difficult] to study when your roommate plays loud music.|室友大聲放音樂的時候，很難專心讀書。|pleasant;easy
+Nobody could answer the teacher's [difficult] question.|沒有人答得出老師那個困難的問題。|simple;easy
+She explained the [difficult] idea again because half the class didn't understand it.|因為班上一半的人沒聽懂，她把那個困難的概念又解釋了一次。|obvious;simple
+Physics became too [difficult] for him, so he asked for a tutor.|物理對他來說變得太難，所以他請了家教。|easy;familiar
+The question was so [difficult] that not even the teacher could answer it.|這題太難，連老師都答不出來。|easy;obvious
+It is [difficult] to hear you, because the machine behind me is so loud.|我很難聽清楚你說的話，因為我後面的機器太吵了。|easy;simple
+Quitting smoking was [difficult], and it took him six tries.|戒菸很難，他試了六次才成功。|simple;effortless
+
+@example|n.|例子；範例|2
+The teacher gave us an [example] of how to use the new word.|老師給我們一個例子，示範怎麼用這個新單字。|exam;answer sheet
+For [example], lions and tigers both belong to the cat family.|舉例來說，獅子和老虎都是貓科動物。|homework;practice
+I still don't get it; can you show me another [example]?|我還是不懂，可以再給我看一個例子嗎？|semester;deadline
+Follow the [example] on the board and solve the next problem the same way.|照黑板上的範例，用同樣的方法解下一題。|deadline;excuse
+This dictionary has two [example] sentences for each word.|這本字典每個單字都有兩個例句。|homework;tuition
+Ice is a good [example] of water in solid form.|冰是水以固態存在的好例子。|exam;teacher
+
+@meaning|n.|意思；意義|2
+If you don't know the [meaning] of a word, check the dictionary.|如果不知道一個字的意思，就查字典。|length;author
+The word "bank" has more than one [meaning].|bank 這個字不只一個意思。|spelling;author
+I can read this sentence aloud, but I don't understand its [meaning].|這個句子我會唸，但不懂它的意思。|pronunciation;spelling
+Try to guess the [meaning] of the new word from the rest of the sentence.|試著從句子的其他部分猜出新單字的意思。|length;handwriting
+"Big" and "large" have almost the same [meaning].|big 和 large 的意思幾乎一樣。|spelling;length
+A small change in tone can change the [meaning] of a Chinese word.|聲調稍微改變，就會改變中文字的意思。|spelling;tuition
+
+@future|n./adj.|未來（的）|2
+What do you want to be in the [future], after you graduate?|你畢業以後，未來想做什麼？|past;semester
+We use "will" to talk about the [future], such as tomorrow or next year.|我們用 will 來談論未來，例如明天或明年。|past;history
+She is saving money now for her children's [future] education.|她現在就在存錢，作為孩子將來的教育費。|previous;past
+Nobody knows the [future], so prepare for different careers.|沒有人知道未來會怎樣，所以要為不同的職涯做好準備。|past;history
+The school hopes to build a new library in the near [future].|學校希望在不久的將來蓋一座新圖書館。|past;history
+He met his [future] wife at university, and they married five years later.|他在大學認識了未來的太太，五年後兩人結婚。|daily;distant
+
+@foreign language|n.|外語|2
+Students must study a [foreign language], such as French or Japanese, for two years.|學生必須修兩年外語，例如法語或日語。|lecture hall;mother tongue
+Living abroad is a great way to learn a [foreign language].|住在國外是學外語的好方法。|native speaker;mother tongue
+English is a [foreign language] for most people in Taiwan.|對多數台灣人來說，英語是外語。|mother tongue;capital letter
+She speaks three [foreign languages]: Spanish, German, and Korean.|她會說三種外語：西班牙語、德語和韓語。|native speaker;scholarship
+Speaking a [foreign language] can help you get a job in international sales.|會說外語有助於找到國外業務的工作。|scholarship;mother tongue
+He was nervous about giving a speech in a [foreign language] instead of Chinese.|不能用中文，要用外語演講，讓他很緊張。|mother tongue;textbook
+
+@listening comprehension|n.|聽力理解|2
+For the [listening comprehension] test, you hear each conversation only once.|聽力測驗中，每段對話只播放一次。|handwriting;reading comprehension
+Podcasts are good for your [listening comprehension], since there is nothing to read.|Podcast 沒有文字可讀，很適合訓練聽力理解。|handwriting;reading comprehension
+The speakers broke during the [listening comprehension] part, so nobody could hear the questions.|聽力測驗時喇叭壞了，所以沒有人聽得到題目。|punctuation;reading comprehension
+My [listening comprehension] is weak: I can read English, but I can't follow fast speech.|我的聽力很弱，看得懂英文，卻跟不上講得快的對話。|eyesight;reading comprehension
+She improved her [listening comprehension] by watching the news without subtitles.|她看新聞不開字幕，藉此提升聽力理解。|handwriting;spelling
+Put on your headphones; the [listening comprehension] section begins now.|請戴上耳機，聽力測驗現在開始。|essay question;reading comprehension
+
+@reading comprehension|n.|閱讀理解|2
+The [reading comprehension] part has three short articles with five questions each.|閱讀測驗有三篇短文，每篇五題。|listening comprehension;pronunciation
+Knowing more words will improve your [reading comprehension] of news articles.|認識更多單字，能提升你閱讀新聞文章的理解力。|handwriting;listening comprehension
+In the [reading comprehension] section, look back at the text to find the answer.|做閱讀測驗時，可以回頭看文章找答案。|listening comprehension;pronunciation
+His [reading comprehension] is poor; he reads every line but can't say what the story means.|他的閱讀理解力不好，每一行都讀了，卻說不出故事的意思。|listening comprehension;eyesight
+The children silently read a story and then answered [reading comprehension] questions about it.|孩子們默讀一則故事，然後回答閱讀理解問題。|listening comprehension;punctuation
+I ran out of time on [reading comprehension] because the passages were too long.|閱讀測驗的文章太長，我時間不夠用。|listening comprehension;roll call
+
+@spelling|n.|拼字|2
+Your [spelling] is wrong: "friend" has an "i" before the "e."|你拼錯了，friend 的 i 在 e 前面。|punctuation;pronunciation
+The computer checks my [spelling] and marks wrong letters in red.|電腦會檢查我的拼字，用紅色標出錯誤的字母。|handwriting;pronunciation
+We have a [spelling] test on twenty words every Friday.|我們每週五要考二十個單字的拼字。|geography;physics
+"Color" and "colour" are two [spellings] of the same word.|color 和 colour 是同一個字的兩種拼法。|meaning;antonym
+His [spelling] is terrible; he writes "skool" for "school."|他的拼字很糟，把 school 寫成 skool。|pronunciation;punctuation
+English [spelling] is hard because words like "knife" have silent letters.|英文拼字很難，因為像 knife 這樣的字有不發音的字母。|handwriting;punctuation
+
+@punctuation|n.|標點符號|2
+Commas and periods are kinds of [punctuation].|逗號和句號都是標點符號。|pronunciation;vocabulary
+He writes long messages with no [punctuation], so I can't see where a sentence ends.|他傳的長訊息都不加標點符號，我看不出句子在哪裡結束。|vocabulary;spelling
+Check your [punctuation]: this question needs a question mark, not a period.|檢查一下標點符號，這個問句要用問號，不是句號。|pronunciation;vocabulary
+Good [punctuation], such as commas in the right place, makes a sentence easier to read.|標點用得好，例如逗號放對位置，句子會更好讀。|pronunciation;attendance
+The teacher took off two points for wrong [punctuation] because I forgot the periods.|我忘了加句號，老師因為標點錯誤扣了兩分。|spelling;attendance
+In direct speech, the [punctuation] usually goes inside the quotation marks in American English.|在美式英語中，直接引述時標點通常放在引號裡面。|vowel;pronunciation
+
+@idiom|n.|慣用語；成語|2
+"Break a leg" is an [idiom] that means "good luck."|break a leg 是慣用語，意思是「祝好運」。|adjective;adverb
+You can't understand an [idiom] by looking at each word alone.|慣用語不能光看每個單字來理解。|alphabet;adverb
+"A piece of cake" is an English [idiom] for something very easy.|a piece of cake 是英文慣用語，形容非常簡單的事。|syllable;verb
+Many Chinese [idioms] have four characters and come from old stories.|很多中文成語由四個字組成，出自古老的故事。|vowel;comma
+He translated the [idiom] word by word, and nobody got the joke.|他逐字翻譯那個慣用語，結果沒人聽懂笑點。|comma;vowel
+She learned the [idiom] "raining cats and dogs" from a movie.|她從電影裡學到 raining cats and dogs 這個慣用語。|consonant;noun
+
+@middle school|n.|國中|1
+My daughter is thirteen and just started [middle school].|我女兒十三歲，剛上國中。|kindergarten;graduate school
+After [middle school], students go on to high school at about fifteen.|國中畢業後，學生大約十五歲會升上高中。|kindergarten;university
+He teaches seventh and eighth graders at a [middle school].|他在國中教七、八年級的學生。|nursing home;university
+In [middle school], between elementary school and high school, I grew ten centimeters in a year.|國中時期（介於國小和高中之間），我一年長高了十公分。|graduate school;kindergarten
+The children finish elementary school in June and enter [middle school] in September.|孩子們六月從國小畢業，九月進入國中。|graduate school;university
+We were classmates in [middle school] when we were both fourteen.|我們十四歲時是國中同學。|nursing home;university
+
+@class president|n.|班長|1
+The students voted for a new [class president] this morning.|學生們今天早上投票選出新班長。|janitor;professor
+As [class president], she speaks to the teacher for her classmates.|她身為班長，會代表同學跟老師溝通。|exchange student;principal
+Our [class president] stands up first and tells everyone to greet the teacher.|我們班長會先起立，喊口令要大家向老師問好。|janitor;dean
+He was chosen as [class president] because his classmates trust him.|他被選為班長，因為同學都信任他。|principal;librarian
+I helped the [class president] collect homework from the other students in our class.|我幫班長收班上其他同學的作業。|dean;security guard
+The [class president] of 3A asked his classmates to vote on where to go for the school trip.|三年 A 班的班長請同學投票決定校外教學要去哪裡。|librarian;professor
+
+@native speaker|n.|母語人士|2
+She grew up in London, so she is a [native speaker] of English.|她在倫敦長大，所以英語是她的母語。|beginner;exchange student
+He speaks French so well that people think he is a [native speaker].|他的法語好到大家以為他是母語人士。|beginner;freshman
+The school wants a [native speaker] to teach Japanese, preferably someone from Japan.|學校想找日語母語人士來教日語，最好是日本人。|beginner;roommate
+Ask a [native speaker] whether this English sentence sounds natural.|去問母語人士，這句英文聽起來自不自然。|foreign language;beginner
+[Native speakers] learn their language as babies, without studying grammar.|母語人士在嬰兒時期就學會自己的語言，不用學文法。|exchange student;beginner
+I practice Spanish online with a [native speaker] from Mexico.|我在線上跟一位來自墨西哥的母語人士練習西班牙語。|foreign language;librarian
+
+@winter break|n.|寒假|2
+We go skiing during [winter break] in January.|我們一月放寒假時會去滑雪。|summer vacation;lunch break
+School ends in mid-January, and [winter break] lasts about three weeks.|學校一月中結束，寒假大約放三週。|summer vacation;roll call
+The campus is cold and empty during [winter break], just before Chinese New Year.|農曆新年前的寒假期間，校園又冷又空蕩。|lunch break;summer vacation
+He went home for [winter break] and spent the New Year with his family.|他放寒假回家，和家人一起過年。|summer vacation;graduation ceremony
+Our [winter break] is shorter than the long summer vacation.|我們的寒假比漫長的暑假短。|academic year;graduate school
+Teachers gave us some homework for [winter break], to be handed in when school starts in February.|老師出了一些寒假作業，二月開學時要交。|summer vacation;roll call
+
+@essay question|n.|申論題|2
+The [essay question] asked us to explain our opinion in at least two hundred words.|那題申論題要我們用至少兩百字說明自己的看法。|true-or-false question;multiple choice
+I wrote a full page to answer the [essay question].|我寫了滿滿一頁來回答那題申論題。|roll call;true-or-false question
+[Essay questions] take a long time to grade because each answer is several paragraphs long.|申論題改起來很花時間，因為每個答案都有好幾段。|true-or-false question;multiple-choice question
+Plan your answer to the [essay question] before writing: opening, main points, and ending.|寫申論題之前先規劃好：開頭、重點和結尾。|true-or-false question;dress code
+A machine can mark the other parts, but a teacher must read the [essay questions].|其他部分可以用機器改，但申論題必須由老師來看。|true-or-false question;attendance
+Her hand hurt after writing long answers to three [essay questions].|她寫完三題申論題的長篇答案後，手都痛了。|true-or-false question;textbook
+
+@true-or-false question|n.|是非題|2
+For each [true-or-false question], write "T" or "F."|每一題是非題請寫 T 或 F。|essay question;classroom
+With a [true-or-false question], you have a fifty percent chance of guessing right.|是非題用猜的也有一半的機會答對。|essay question;lab report
+Each [true-or-false question] gives one statement, and you decide whether it is correct.|每一題是非題會給一個敘述，由你判斷對或錯。|essay question;syllabus
+I like [true-or-false questions] because there are only two choices.|我喜歡是非題，因為只有兩個選項。|essay question;scholarship
+The [true-or-false question] said, "The sun is a star," and I marked it "yes."|那題是非題寫著「太陽是恆星」，我選了「是」。|essay question;homework
+Mark a circle or a cross to answer each [true-or-false question].|每題是非題請畫圈或打叉作答。|essay question;tuition
+
+@fill in the blank|phr.|填空|2
+[Fill in the blank] with the correct form of the verb.|請用動詞的正確形式填空。|raise your hand;hand in
+"I ___ to school by bus." Please [fill in the blank] with one word.|「I ___ to school by bus.」請用一個單字填空。|drop out;take attendance
+To [fill in the blank], choose the best word from the box below.|填空時，請從下面框框裡選出最適合的字。|take attendance;enroll
+I didn't know the missing word, so I couldn't [fill in the blank].|我不知道缺的是哪個字，所以沒辦法填空。|drop out;skip class
+The student [filled in the blanks] on the worksheet with words from the story.|學生用故事裡的單字填好學習單上的空格。|skip class;drop out
+Listen to the song and [fill in the blanks] in the printed text as you hear each word.|聽這首歌，聽到單字時把紙本歌詞上的空格填好。|graduate;drop out
+
+@noun|n.|名詞|2
+A [noun] is the name of a person, place, or thing.|名詞是人、地方或事物的名稱。|verb;adverb
+"Teacher" and "school" are both [nouns].|teacher 和 school 都是名詞。|preposition;adjective
+Put "a" or "the" before a [noun] such as "book."|在 book 這類名詞前面要加 a 或 the。|verb;preposition
+Most English [nouns] add "-s" to show more than one thing.|大多數英文名詞加 -s 來表示不只一個。|adverb;adjective
+An adjective describes a [noun], as in "a red car."|形容詞用來描述名詞，例如 a red car。|verb;comma
+"Water" is a [noun] that we cannot count.|water 是不可數名詞。|adverb;syllable
+
+@verb|n.|動詞|2
+"Run," "eat," and "sleep" are [verbs] because they show actions.|run、eat 和 sleep 是動詞，因為它們表示動作。|adjective;preposition
+The past form of the [verb] "go" is "went."|動詞 go 的過去式是 went。|noun;adjective
+Add "-ing" to the [verb] when the action is happening now.|動作正在進行時，要在動詞後面加 -ing。|noun;adverb
+Every full English sentence needs a [verb], such as "is" or "make."|每個完整的英文句子都需要動詞，例如 is 或 make。|adjective;comma
+In "She sings well," the [verb] is "sings."|在 She sings well 這句裡，動詞是 sings。|preposition;adverb
+Change the [verb] to the past tense: "play" becomes "played."|把動詞改成過去式：play 變成 played。|noun;adjective
+
+@adjective|n.|形容詞|2
+"Tall," "red," and "happy" are [adjectives] that describe people or things.|tall、red 和 happy 是形容人事物的形容詞。|verb;noun
+In "a beautiful garden," the [adjective] comes before the noun.|在 a beautiful garden 中，形容詞放在名詞前面。|verb;adverb
+The [adjective] "bigger" compares the size of two things.|bigger 這個形容詞用來比較兩樣東西的大小。|preposition;verb
+Use more [adjectives] to tell me what the house looks like, such as old or bright.|多用一些形容詞告訴我房子的樣子，例如老舊或明亮。|verb;comma
+Many [adjectives] end in "-ful," such as "useful" and "careful."|很多形容詞以 -ful 結尾，例如 useful 和 careful。|verb;adverb
+Add "-ly" to the [adjective] "slow," and you get the adverb "slowly."|在形容詞 slow 後面加 -ly，就會變成副詞 slowly。|noun;verb
+
+@adverb|n.|副詞|2
+In "He runs quickly," the word "quickly" is the [adverb].|在 He runs quickly 中，quickly 是副詞。|adjective;preposition
+Many [adverbs] end in "-ly," such as "slowly" and "carefully."|很多副詞以 -ly 結尾，例如 slowly 和 carefully。|noun;verb
+An [adverb] can tell us how someone does an action, such as "loudly."|副詞可以告訴我們某人如何做一個動作，例如 loudly。|adjective;idiom
+"Always" and "never" are [adverbs] that show how often something happens.|always 和 never 是表示事情多常發生的副詞。|verb;consonant
+Use the [adverb] "well," not "good," to describe how she sings.|描述她唱得如何，要用副詞 well，不是 good。|noun;adjective
+You can change "quiet" into an [adverb] by adding "-ly."|quiet 加上 -ly 就可以變成副詞。|adjective;idiom
+
+@plural|n./adj.|複數（的）|2
+The [plural] of "child" is "children."|child 的複數是 children。|singular;synonym
+"Mice" is the [plural] form of "mouse," so it means more than one.|mice 是 mouse 的複數形，所以表示不只一隻。|singular;past
+Add "-es" to "box" to make it [plural]: one box, two boxes.|在 box 後面加 -es 變成複數：one box、two boxes。|singular;negative
+Use a [plural] verb such as "are" when you talk about three dogs.|談到三隻狗的時候，要用 are 之類的複數動詞。|singular;silent
+"Sheep" is the same in the singular and the [plural]: one sheep, ten sheep.|sheep 的單數和複數相同：one sheep、ten sheep。|vowel;prefix
+After "many," you need a [plural] noun, as in "many books."|many 後面要接複數名詞，例如 many books。|singular;blank
+
+@singular|adj./n.|單數（的）|2
+"Book" is [singular]; "books" is plural.|book 是單數，books 是複數。|silent;negative
+Use a [singular] verb such as "is" when there is only one person.|只有一個人的時候，要用 is 之類的單數動詞。|plural;multiple
+The [singular] of "teeth" is "tooth."|teeth 的單數是 tooth。|plural;antonym
+"A" and "an" go before [singular] nouns, never before two or more things.|a 和 an 放在單數名詞前面，絕不會放在兩個以上的東西前面。|plural;written
+"Every student" takes a [singular] verb, so we say "every student has," not "have."|every student 要接單數動詞，所以說 every student has，不是 have。|plural;silent
+Write the [singular] form of each word: "women" becomes "woman."|寫出每個字的單數形：women 變成 woman。|plural;future
+
+@vowel|n.|母音|2
+The five letters A, E, I, O, and U are [vowels].|A、E、I、O、U 這五個字母是母音。|consonant;comma
+Use "an" before a word that starts with a [vowel] sound, such as "apple."|開頭是母音的字，例如 apple，前面要用 an。|consonant;comma
+The word "cat" has one [vowel], the letter "a."|cat 這個字有一個母音，就是字母 a。|consonant;prefix
+Open your mouth wider when you say the [vowel] in "hot."|唸 hot 的母音時，嘴巴要張大一點。|comma;consonant
+The [vowel] in "ship" is short, but the one in "sheep" is long.|ship 的母音是短音，sheep 的母音是長音。|consonant;plural
+"Rhythm" is a strange word because it has no A, E, I, O, or U as a [vowel].|rhythm 是個奇怪的字，因為裡面沒有 A、E、I、O、U 當母音。|capital letter;consonant
+
+@consonant|n.|子音|2
+The letters B, C, D, and F are [consonants].|B、C、D、F 這些字母是子音。|vowel;syllable
+"Street" begins with three [consonants]: S, T, and R.|street 的開頭有三個子音：S、T、R。|vowel;adjective
+Use "a," not "an," before a word that starts with a [consonant] sound, such as "dog."|開頭是子音的字，例如 dog，前面要用 a，不是 an。|vowel;question mark
+Many learners drop the last [consonant] and say "ca" instead of "cat."|很多學習者會漏掉最後的子音，把 cat 唸成 ca。|vowel;noun
+In "stop," we double the final [consonant], P, before adding "-ing."|stop 加 -ing 之前，要重複最後的子音 P。|vowel;comma
+Your lips touch each other when you say the [consonant] "M."|發子音 M 時，上下嘴唇會碰在一起。|vowel;punctuation
+
+@syllable|n.|音節|2
+The word "banana" has three [syllables]: ba-na-na.|banana 這個字有三個音節：ba-na-na。|sentence;synonym
+In "hotel," the stress is on the second [syllable].|hotel 的重音在第二音節。|paragraph;comma
+Clap your hands once for each [syllable] in your name.|唸自己的名字時，每個音節拍一次手。|page;adjective
+"Dog" has only one [syllable], but "tiger" has two.|dog 只有一個音節，但 tiger 有兩個。|consonant;chapter
+You say the first [syllable] of "table" louder than the second.|唸 table 時，第一個音節要比第二個大聲。|paragraph;question mark
+Break a long word into [syllables], like "in-for-ma-tion," to say it more easily.|把長單字拆成音節，例如 in-for-ma-tion，會比較好唸。|sentence;idiom
+
+@comma|n.|逗號|2
+Put a [comma] between the items in a list, as in "red, blue, and green."|列舉的項目之間要加逗號，例如 red, blue, and green。|question mark;vowel
+A [comma] shows a short pause in the middle of a sentence.|逗號表示句子中間的短暫停頓。|question mark;capital letter
+You ended the sentence with a [comma], but it needs a period.|你在句尾用了逗號，但應該用句號。|syllable;prefix
+In English, large numbers have a [comma] after every three digits, like 1,000,000.|英文的大數字每三位數會加一個逗號，例如 1,000,000。|question mark;syllable
+Write a [comma] after "Dear Mr. Lin" at the start of a friendly letter.|寫一般書信時，開頭的 Dear Mr. Lin 後面要加逗號。|vowel;question mark
+In "Yes, I do," there is a [comma] after "Yes."|在 Yes, I do 裡，Yes 後面有一個逗號。|question mark;verb
+
+@question mark|n.|問號|2
+End the sentence "Where do you live" with a [question mark].|Where do you live 這句的句尾要加問號。|comma;capital letter
+You forgot the [question mark], so I didn't know you were asking me something.|你忘了加問號，所以我不知道你在問我問題。|comma;synonym
+"Are you coming" needs a [question mark] at the end, not a period.|Are you coming 句尾需要問號，不是句號。|prefix;comma
+The teacher drew a big red [question mark] beside the sentence she didn't understand.|老師在她看不懂的句子旁邊畫了一個大大的紅色問號。|vowel;synonym
+In Spanish, an upside-down [question mark] comes before a question.|在西班牙文裡，問句前面會放一個倒過來的問號。|vowel;prefix
+When you see a [question mark], raise your voice a little for "Are you ready?"|看到問號時，唸 Are you ready? 的語調要稍微上揚。|footnote;comma
+
+@capital letter|n.|大寫字母|2
+Every English sentence begins with a [capital letter].|每個英文句子的開頭都是大寫字母。|question mark;comma
+Write "Taiwan" with a [capital letter] because it is the name of a place.|Taiwan 是地名，所以要用大寫字母開頭。|question mark;comma
+The password must have at least one [capital letter], such as A or B.|密碼至少要有一個大寫字母，例如 A 或 B。|comma;syllable
+Change "monday" to "Monday"; days of the week need a [capital letter].|把 monday 改成 Monday，星期的名稱要用大寫字母開頭。|plural;question mark
+Please fill in the form in [capital letters], like "WANG," not "wang."|請用大寫字母填寫表格，例如 WANG，不是 wang。|foreign language;synonym
+The word "I" is always a [capital letter], even in the middle of a sentence.|I 這個字永遠要大寫，即使在句子中間也一樣。|question mark;consonant
+
+@synonym|n.|同義字|2
+"Begin" is a [synonym] of "start."|begin 是 start 的同義字。|antonym;prefix
+Use a [synonym], such as "glad," so you don't write "happy" five times.|用 glad 之類的同義字，就不用寫五次 happy。|antonym;comma
+"Quick" and "fast" are [synonyms] because they mean almost the same thing.|quick 和 fast 是同義字，因為意思幾乎相同。|antonym;verb
+What is a [synonym] for "large"? One answer is "big."|large 的同義字是什麼？其中一個答案是 big。|antonym;plural
+The website lists [synonyms], so I found "tiny" when I looked for a word like "small."|這個網站會列出同義字，所以我查類似 small 的字時找到了 tiny。|antonym;vowel
+The test asks you to choose the [synonym], the word closest in meaning.|這個測驗要你選出同義字，也就是意思最接近的字。|antonym;idiom
+
+@antonym|n.|反義字|2
+"Hot" is the [antonym] of "cold."|hot 是 cold 的反義字。|synonym;plural
+"Up" and "down" are [antonyms] because their meanings are opposite.|up 和 down 是反義字，因為意思相反。|synonym;noun
+Give me the [antonym] of "rich"; the answer is "poor."|說出 rich 的反義字，答案是 poor。|synonym;definition
+Adding "un-" to "happy" makes its [antonym], "unhappy."|happy 加上 un- 就變成反義字 unhappy。|synonym;adverb
+We played a game: I said "big," and she shouted the [antonym], "small!"|我們玩了一個遊戲：我說 big，她就喊出反義字 small！|synonym;syllable
+Learn a word with its [antonym], like "open" and "close," to remember both.|把單字和反義字一起學，例如 open 和 close，兩個都會記住。|synonym;question mark
+
+@prefix|n.|字首|2
+The [prefix] "un-" at the start of a word often means "not."|放在單字開頭的字首 un- 通常表示「不」。|verb;synonym
+Add the [prefix] "re-" to "write," and you get "rewrite."|在 write 前面加上字首 re-，就變成 rewrite。|comma;adjective
+In "preview," the [prefix] "pre-" means "before."|在 preview 這個字裡，字首 pre- 表示「之前」。|noun;synonym
+A [prefix] is put at the beginning of a word to change its meaning.|字首加在單字的開頭，用來改變字義。|question mark;paragraph
+"Impossible" has the [prefix] "im-" in front of "possible."|impossible 是在 possible 前面加上字首 im-。|synonym;vowel
+The [prefix] "bi-" means "two," as in "bicycle."|字首 bi- 的意思是「二」，例如 bicycle。|antonym;verb
+
+@flip through|phr.|（快速）翻閱|2
+I [flipped through] the magazine in two minutes while waiting for the dentist.|等牙醫的時候，我花兩分鐘快速翻了翻雜誌。|turn in;turn down
+She [flipped through] her notes quickly before walking into the exam.|她走進考場前很快翻了一下筆記。|calm down;drop out of
+Just [flip through] the book and look at the pictures; you don't need to read it all.|翻一翻這本書、看看圖片就好，不用全部讀完。|memorize;translate
+He [flipped through] the dictionary to find the page for the letter M.|他翻著字典，找字母 M 的那一頁。|turn in;proofread
+Before buying a textbook, I [flip through] a few chapters to see if it looks clear.|買課本之前，我會先翻幾章，看看內容清不清楚。|turn in;hand in
+We [flipped through] the old yearbook and laughed at our hair.|我們翻著舊的畢業紀念冊，笑我們當年的髮型。|flunk;graduate from
+
+@glue stick|n.|口紅膠|2
+Use a [glue stick] to stick the photo onto the paper.|用口紅膠把照片黏在紙上。|highlighter;ruler
+The [glue stick] is dry, and my paper stars keep falling off the card.|口紅膠乾掉了，我的紙星星一直從卡片上掉下來。|pencil;calculator
+Turn the bottom of the [glue stick] to push it up, and then rub it on the paper.|轉動口紅膠底部把它推出來，再塗在紙上。|scissors;stapler
+Put the cap back on the [glue stick], or it won't be sticky tomorrow.|把口紅膠的蓋子蓋回去，不然明天就不黏了。|pen;highlighter
+The children cut out the shapes and used a [glue stick] to join them together.|孩子們把圖形剪下來，再用口紅膠黏在一起。|eraser;ruler
+A [glue stick] is cleaner than liquid glue for sticking paper in a notebook.|要把紙黏在筆記本上，口紅膠比膠水乾淨。|correction tape;pencil
+
+@correction tape|n.|修正帶|2
+I wrote the wrong date in pen, so I covered it with [correction tape].|我用原子筆寫錯日期，所以用修正帶蓋掉。|highlighter;glue stick
+[Correction tape] puts a thin white strip over your mistake, and you can write on it at once.|修正帶會在寫錯的地方蓋上一條白色薄膜，馬上就能在上面寫字。|chalk;highlighter
+An eraser can't remove ink, so use [correction tape] instead.|橡皮擦擦不掉墨水，所以改用修正帶吧。|chalk;ruler
+Don't use [correction tape] on the contract; cross out the error and sign next to it.|合約上不要用修正帶，把錯的地方劃掉，在旁邊簽名。|calculator;dictionary
+The white [correction tape] ran out, so I had to rewrite the whole page.|白色的修正帶用完了，所以我只好整頁重寫。|blackboard;calculator
+You can still see the old word if you hold the [correction tape] up to the light.|把塗了修正帶的地方對著光，還是看得到原本的字。|calculator;ruler
+
+@alma mater|n.|母校|2
+She went back to her [alma mater] twenty years after she graduated there.|她畢業二十年後回到母校。|diploma;student ID
+He gave money to his [alma mater] to help the students who came after him.|他捐錢給母校，幫助學弟妹。|yearbook;report card
+Our [alma mater] invites its former students back for a party every November.|我們母校每年十一月都會邀請校友回去參加聚會。|student loan;classmate
+I met three people from my [alma mater]; we had all studied in the same building.|我遇到三個同母校的人，我們都在同一棟樓上過課。|diploma;faculty
+The professor now teaches at his [alma mater], where he got his own degree.|這位教授現在在母校任教，他自己的學位就是在那裡拿到的。|kindergarten;high school
+When my [alma mater] won the game, I put on my old college shirt.|母校贏得比賽時，我穿上了以前的大學校服。|classroom;thesis
+
+@letter#2|n.|字母|1
+The English alphabet begins with the [letter] A.|英文字母表的第一個字母是 A。|sentence;chapter
+The word "dog" has three [letters].|dog 這個字有三個字母。|sentence;adjective
+The [letter] K is silent in "know."|know 裡面的字母 K 不發音。|paragraph;page
+My daughter can write all twenty-six [letters], from A to Z.|我女兒會寫全部二十六個字母，從 A 到 Z。|number;essay
+What is the first [letter] of your last name? Mine is C.|你的姓氏第一個字母是什麼？我的是 C。|comma;page
+You left out one [letter]: "goverment" should have an N before the M.|你漏了一個字母：goverment 的 M 前面應該有一個 N。|sentence;punctuation
+
+@tense#2|n.|（動詞的）時態|2
+Use the past [tense] to talk about what you did yesterday.|談論昨天做的事要用過去時態。|noun;vowel
+"I am eating" is in the present continuous [tense].|I am eating 是現在進行式。|syllable;adjective
+Chinese verbs don't change with [tense], but English verbs do, like "go" and "went."|中文動詞不隨時態變化，但英文動詞會，例如 go 和 went。|punctuation;spelling
+The word "tomorrow" tells you to use the future [tense].|tomorrow 這個字告訴你要用未來式。|consonant;plural
+Don't change [tense] in the middle of the story: write "walked" and "saw," not "walked" and "see."|故事中途不要變換時態：要寫 walked 和 saw，不要寫 walked 和 see。|capital letter;handwriting
+Which [tense] should I use here, "has gone" or "went"?|這裡應該用哪個時態，has gone 還是 went？|noun;prefix
+
+@period#3|n.|句號|2
+Put a [period] at the end of a statement such as "I like tea."|I like tea 這類直述句的句尾要加句號。|question mark;comma
+A [period] is a small dot that ends a sentence.|句號是結束句子的小圓點。|capital letter;comma
+In American English, the dot at the end of a sentence is called a [period].|在美式英語中，句尾的那個點叫做 period。|comma;syllable
+Start a new sentence with a capital letter after the [period].|句號之後的新句子要用大寫字母開頭。|comma;prefix
+There should be a [period] after "Mr" in American English: "Mr. Smith."|在美式英語中，Mr 後面要加一個點：Mr. Smith。|question mark;comma
+You wrote one long sentence; use a [period] here to make two short ones.|你寫了一個很長的句子，這裡用句號分成兩個短句吧。|vowel;synonym
+
+@binder#2|n.|活頁夾|2
+Open the rings of the [binder] and put the new pages inside.|打開活頁夾的圓環，把新的紙張放進去。|envelope;stapler
+I keep my worksheets in a [binder], with a colored divider for each subject.|我把學習單收在活頁夾裡，每個科目用彩色分隔頁隔開。|pencil case;calculator
+Punch three holes in the paper so it fits in the [binder].|在紙上打三個洞，才能放進活頁夾。|envelope;pencil case
+Her science [binder] was so full of papers that it wouldn't close.|她的自然科活頁夾塞滿了紙，都闔不起來了。|highlighter;calculator
+Unlike a notebook, a [binder] lets you add pages or take them out.|活頁夾和筆記本不同，可以隨時加頁或抽頁。|dictionary;ruler
+The teacher asked us to buy a two-inch [binder] to hold all the handouts.|老師要我們買一個兩吋的活頁夾，用來放所有講義。|eraser;stapler

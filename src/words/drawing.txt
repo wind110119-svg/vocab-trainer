@@ -1,22 +1,35 @@
 # 工程圖面
-
 # ── A. 圖面種類與視圖 ──
-
-@drawing|n.|圖面；工程圖|1
+@drawing|n.|圖面；工程圖|1|mech,rd,qc,plastic
 Please send me the latest [drawing] of the cylinder bracket.|請把油壓缸支架的最新圖面寄給我。|depth;zoom
 The machinist found a missing dimension on the [drawing].|加工師傅發現圖面上少了一個尺寸。|zoom;depth
 We cannot start machining until the customer approves the [drawing].|客戶核准圖面之前，我們不能開始加工。|zoom;arrow
 Each part in the machine has its own [drawing] and part number.|機器上每個零件都有自己的圖面和料號。|arrow;zoom
 I printed the [drawings] on A3 paper for the design review.|我把圖面印成 A3，準備設計審查用。|hole;edge
 The [drawing] shows the hole positions but not the thread size.|圖面標出了孔位，但沒有標螺紋規格。|depth;edge
+The [drawing] shows a 30 mm shaft, but the bearing in the parts list has a 25 mm bore.|圖面畫的是 30 mm 的軸，但零件表裡的軸承內徑是 25 mm。|gearbox;bracket
+Add the tightening torque of each bolt to the assembly [drawing].|把每支螺栓的鎖緊扭力加到組裝圖上。|motor;lubricant
+I will change the bracket in the 3D model first and then update the [drawing].|我會先改 3D 模型裡的支架，再更新圖面。|bearing;prototype
+The patent examiner asked us to number each part in the [drawing].|專利審查委員要求我們在圖面上為每個零件標上編號。|royalty;license
+The prototype does not match the [drawing]; the hole is 5 mm too low.|樣機和圖面不符，孔的位置低了 5 mm。|inventor;budget
+The inspector checks each size on the part against the [drawing].|檢驗員把零件上的每個尺寸拿來和圖面核對。|scrap;complaint
+We rejected the lot because the holes were not where the [drawing] shows them.|我們退了這批貨，因為孔的位置和圖面標示的不同。|caliper;burr
+The [drawing] shows a draft angle of one degree on all the side walls.|圖面上標示所有側壁的拔模角為一度。|pellet;invoice
+Mark the gate position on the [drawing] so that the toolmaker knows where to cut.|在圖面上標出澆口位置，讓模具師傅知道要在哪裡加工。|spare part;payslip
 
-@sketch|n./v.|草圖；畫草圖|1
+@sketch|n./v.|草圖；畫草圖|1|mech,rd
 I made a quick [sketch] of the idea on a piece of paper.|我在一張紙上把這個構想快速畫成草圖。|tolerance;offset
 In CAD, every feature starts from a 2D [sketch].|在 CAD 裡，每個特徵都從一張 2D 草圖開始。|tolerance;angle
 He [sketched] the bracket on the whiteboard during the meeting.|他在會議中把支架畫在白板上。|extrude;zoom
 Fully define the [sketch] before you extrude it.|擠出之前，先把草圖完全定義好。|tolerance;deviation
 The customer sent a hand [sketch] instead of a proper drawing.|客戶寄來一張手繪草圖，而不是正式圖面。|hole;depth
 Can you [sketch] the layout so we can discuss it?|你可以先把配置畫個草圖，讓我們討論嗎？|deburr;knurl
+Draw a quick [sketch] of the gear arrangement before you open the CAD program.|打開 CAD 程式之前，先快速畫一張齒輪配置的草圖。|bearing;contract
+She [sketched] three ideas for the clamp in pencil, and we chose the simplest one.|她用鉛筆畫了三個夾具構想的草圖，我們選了最簡單的那個。|lubricate;tighten
+This is only a rough [sketch] on a napkin, so do not make parts from it.|這只是畫在餐巾紙上的草圖，不要照著做零件。|gearbox;prototype
+He drew a quick [sketch] of his idea on a paper napkin.|他在餐巾紙上快速畫了一張草圖來呈現他的點子。|prototype;patent
+Let me [sketch] the mechanism on the whiteboard so you can see how it moves.|我在白板上畫個機構草圖，讓你看看它怎麼動。|patent;abandon
+The rough [sketch] has no dimensions, so nobody can make the part from it yet.|這張粗略的草圖沒有尺寸，所以還沒有人能照著做出零件。|setback;royalty
 
 @blueprint|n.|藍圖；設計圖|2|site
 Old [blueprints] of the factory are kept in the archive room.|工廠的舊藍圖都保存在檔案室。|fillet;taper
@@ -210,7 +223,6 @@ A factory of this [scale] needs its own substation.|這種規模的工廠需要�
 The storm caused damage on a huge [scale].|這場暴風造成了大規模的損害。|angle;depth
 
 # ── B. 標註與註記 ──
-
 @annotation|n.|註解；標註|2
 Add an [annotation] to explain the special heat treatment.|加一個註解說明特殊的熱處理。|offset;edge
 The [annotations] on this drawing are too small to read.|這張圖上的標註字太小，看不清楚。|edge;arc
@@ -227,7 +239,7 @@ The general [notes] are listed above the title block.|一般註記列在標題�
 I missed the [note] about the thread depth and made it too shallow.|我漏看了螺紋深度的註記，結果做得太淺。|arrow;arc
 Please make a [note] of the customer's request in the meeting minutes.|請把客戶的要求記在會議記錄裡。|arrow;arc
 
-@label#1|n./v.|標籤；標示；貼標籤|1|safety,ship,shop,med
+@label#1|n./v.|標籤；標示；貼標籤|1|safety,ship,shop,med,chem,mfg,qc,plastic
 Each view has a [label] such as "SECTION A-A".|每個視圖都有一個標示，例如「SECTION A-A」。|arc;edge
 Put a [label] with the part number on the box.|在箱子上貼一張寫有料號的標籤。|arc;fillet
 The [label] under the detail view shows its scale.|局部放大圖下方的標示寫出了它的比例。|fillet;arc
@@ -295,7 +307,7 @@ The [hatching] is too dense and looks almost black when printed.|剖面線太密
 Thin ribs are not given [hatching] even when they are cut.|薄肋即使被剖到也不畫剖面線。|arrow;deburr
 Change the [hatching] pattern to show that the part is rubber.|改變剖面線的圖樣，表示這個零件是橡膠。|centerline;arrow
 
-@outline|n.|外形；輪廓；大綱|2|pack,campus
+@outline|n.|外形；輪廓；大綱|2|pack,campus,it,verb
 The thick lines show the [outline] of the part.|粗實線表示零件的外形。|arrow;label
 Cut the plate along the [outline] marked on the drawing.|沿著圖面上標示的外形切割板材。|arrow;label
 The [outline] of the motor is shown with a thin phantom line.|馬達的外形用細的假想線畫出。|arrow;label
@@ -308,6 +320,9 @@ Both chips fit the same socket, because their packages have the same [outline].|
 Before you write the essay, make an [outline] of its main points.|寫文章之前，先列出重點大綱。|enrollment;envelope
 The professor put an [outline] of the lecture on the first slide, with five topics.|教授在第一張投影片放了課程大綱，列出五個主題。|exam;attendance
 My thesis advisor wants to see an [outline] of all the chapters by Friday.|指導教授要在星期五前看到全部章節的大綱。|diploma;album
+Ask the AI tool for a short [outline] of the report before it writes the full text.|先請 AI 工具列出報告的簡短大綱，再讓它寫全文。|password;virus
+The icon is only a white [outline] of a house, with nothing inside.|這個圖示只有房子的白色輪廓，裡面什麼都沒有。|column;cursor
+We could see only the dark [outline] of the mountains against the evening sky.|在傍晚的天空下，我們只看得見山的黑色輪廓。|weight;price
 
 @legend|n.|圖例|2
 The [legend] explains what each color on the diagram means.|圖例說明圖上每個顏色代表什麼。|outline;arrow
@@ -342,7 +357,6 @@ All parts must be cleaned and [deburred] before painting.|所有零件上漆前�
 [Deburring] takes time, so add it to the cycle time estimate.|去毛邊需要時間，所以要算進週期時間的估計裡。|obsolete;ambiguous
 
 # ── C. 尺寸、公差、幾何公差 ──
-
 @nominal|adj.|公稱的；名目上的|2
 The [nominal] diameter of the shaft is 25 mm.|這根軸的公稱直徑是 25 mm。|obsolete;confidential
 The actual size may vary slightly from the [nominal] size.|實際尺寸可能跟公稱尺寸略有差異。|obsolete;ambiguous
@@ -400,29 +414,38 @@ Choose the [fit] based on whether the parts must slide or stay fixed.|依照零�
 A loose [fit] here will cause the gear to wobble.|這裡配合太鬆的話，齒輪會晃動。|taper;offset
 Check the [fit] table to find the tolerance for H7.|查配合表找出 H7 的公差。|offset;knurl
 
-@interference fit|n.|干涉配合；緊配合|3
+@interference fit|n.|干涉配合；緊配合|3|mech
 The bearing is mounted with an [interference fit], so it must be pressed on.|軸承是以干涉配合安裝，所以必須用壓的。|clearance fit;hatching
 An [interference fit] holds the gear in place without a key.|干涉配合不用鍵就能把齒輪固定住。|clearance fit;offset
 We heated the hub to assemble the [interference fit].|我們把輪轂加熱來組裝這個干涉配合。|clearance fit;bolt circle
 With an [interference fit], the shaft is slightly larger than the hole.|在干涉配合中，軸比孔稍大。|clearance fit;tolerance zone
 An [interference fit] cannot be taken apart easily.|干涉配合不容易拆開。|clearance fit;bolt circle
 H7/p6 is a common [interference fit] for bushings.|H7/p6 是襯套常用的干涉配合。|clearance fit;leader line
+Cool the pin in liquid nitrogen so that it slides in; it becomes an [interference fit] when it warms up.|把銷放進液態氮冷卻，讓它能滑進去，回溫後就成了干涉配合。|clearance fit;tapped hole
+With an [interference fit], friction alone keeps the ring from turning in the housing.|採用干涉配合時，光靠摩擦力就能防止環在殼體裡轉動。|clearance fit;end cap
+The bushing is 0.03 mm larger than its hole, which gives an [interference fit].|襯套比孔大 0.03 mm，形成干涉配合。|clearance fit;gear ratio
 
-@clearance fit|n.|間隙配合；鬆配合|3
+@clearance fit|n.|間隙配合；鬆配合|3|mech
 A [clearance fit] lets the shaft rotate freely in the bushing.|間隙配合讓軸可以在襯套裡自由轉動。|interference fit;bolt circle
 With a [clearance fit], the hole is always larger than the shaft.|在間隙配合中，孔一定比軸大。|interference fit;tolerance zone
 The locating pin needs a [clearance fit] so the cover can be removed by hand.|定位銷需要間隙配合，蓋子才能用手拆下來。|interference fit;hatching
 H7/h6 is a close [clearance fit] for locating parts.|H7/h6 是用來定位零件的精密間隙配合。|interference fit;bolt circle
 Change the press fit to a [clearance fit] so the parts slide together easily.|把壓入配合改成間隙配合，零件就能輕鬆滑入組合。|interference fit;centerline
 If the [clearance fit] is too loose, the shaft will rattle.|間隙配合如果太鬆，軸就會喀喀作響。|interference fit;bolt circle
+The wheel must spin freely on the axle, so use a [clearance fit].|輪子必須在輪軸上自由轉動，所以要用間隙配合。|interference fit;safety factor
+The pin is 9.98 mm and the hole is 10.00 mm, so this is a [clearance fit].|銷是 9.98 mm，孔是 10.00 mm，所以這是間隙配合。|interference fit;blind hole
+A [clearance fit] leaves a thin space for oil between the shaft and the bushing.|間隙配合會在軸和襯套之間留下一層薄薄的空間給油。|interference fit;tapped hole
 
-@stack-up|n.|公差累積（tolerance stack-up）|3
+@stack-up|n.|公差累積（tolerance stack-up）|3|mech
 A tolerance [stack-up] showed that the cover might hit the gear.|公差累積分析顯示，蓋子可能會撞到齒輪。|runout;knurl
 Dimension each hole from the same datum to avoid [stack-up].|每個孔都從同一個基準標尺寸，以避免公差累積。|runout;knurl
 With five parts in a row, the [stack-up] can exceed 0.5 mm.|五個零件串在一起，公差累積可能超過 0.5 mm。|knurl;fillet
 Chain dimensioning causes tolerance [stack-up] along the length of the part.|連續式尺寸標註會沿著零件長度造成公差累積。|knurl;fillet
 Run a [stack-up] before you tighten the tolerances.|收緊公差之前，先做一次公差累積分析。|knurl;fillet
 The gap is too small because nobody checked the [stack-up].|間隙太小，是因為沒有人檢查公差累積。|knurl;fillet
+Ten washers of 2 ± 0.1 mm have a tolerance [stack-up] of ± 1 mm in the worst case.|十片 2 ± 0.1 mm 的墊圈，最壞情況下公差累積是 ± 1 mm。|friction;resonance
+The tolerance [stack-up] of the gears and spacers may leave no gap for the snap ring.|齒輪和間隔環的公差累積，可能讓扣環沒有空間可裝。|vibration;lubrication
+Use one shim at the end to correct the [stack-up] of all the small thickness errors.|在末端用一片墊片，修正所有微小厚度誤差的累積。|corrosion;torque
 
 @GD&T|n.|幾何尺寸與公差|3
 [GD&T] controls form, orientation, and location, not just size.|GD&T 管控形狀、方向和位置，而不只是尺寸。|BOM;ECN
@@ -478,21 +501,27 @@ The [flatness] of this mirror is one tenth of a wavelength, so the beam keeps it
 Straight fringes tell us that the [flatness] of the glass is good.|條紋筆直，表示這片玻璃的平面度很好。|color;brightness
 If you tighten the clamp too much, the mirror bends and loses its [flatness].|如果夾具鎖得太緊，反射鏡會彎曲而失去平面度。|wavelength;transparency
 
-@straightness|n.|真直度|3
+@straightness|n.|真直度|3|qc
 The [straightness] of the long shaft is checked between centers.|長軸的真直度是架在兩頂心之間檢查的。|flatness;perpendicularity
 Poor [straightness] of the piston rod damaged the seal.|活塞桿的真直度不良，把油封弄壞了。|flatness;parallelism
 The guide rail needs a [straightness] of 0.01 mm per meter.|導軌需要每公尺 0.01 mm 的真直度。|roundness;concentricity
 Heat treatment can affect the [straightness] of thin rods.|熱處理會影響細長桿件的真直度。|flatness;concentricity
 The [straightness] symbol is a short horizontal line.|真直度的符號是一條短橫線。|flatness;roundness
 We straightened the bent rod until its [straightness] was within tolerance.|我們把彎掉的桿子校直，直到真直度在公差內。|roundness;flatness
+Roll the long rod on the surface plate and look for gaps to judge its [straightness].|把長桿放在平台上滾動，看有沒有間隙，來判斷真直度。|roundness;hardness
+The rail bends 0.3 mm over one meter, so its [straightness] does not meet the drawing.|這支滑軌每公尺彎 0.3 mm，所以真直度不符合圖面。|roundness;hardness
+Store the long bars on many supports, or they will sag and lose their [straightness].|長棒料要用多個支撐點存放，否則會下垂而失去真直度。|roundness;ductility
 
-@roundness|n.|真圓度|3
+@roundness|n.|真圓度|3|qc
 The [roundness] of the bore affects how well the seal works.|內孔的真圓度會影響油封的效果。|flatness;straightness
 A three-jaw chuck can squeeze a thin tube and ruin its [roundness].|三爪夾頭可能把薄管夾變形，破壞它的真圓度。|flatness;straightness
 On the drawing, the [roundness] symbol is a simple circle.|在圖面上，真圓度的符號是一個簡單的圓。|flatness;straightness
 We checked the [roundness] of the bearing seat at three points.|我們在三個位置檢查軸承座的真圓度。|flatness;straightness
 Poor [roundness] makes the shaft measure as an oval.|真圓度不良，量起來軸就會是橢圓的。|flatness;straightness
 [Roundness] is checked in one cross section at a time.|真圓度是一次檢查一個截面。|flatness;straightness
+Turn the part on the table while a needle touches its side, and the machine records its [roundness].|讓零件在轉台上旋轉，測針接觸側面，機器就會記錄真圓度。|hardness;length
+The ball for the bearing has a [roundness] error of only 0.1 micron.|這顆軸承用鋼珠的真圓度誤差只有 0.1 微米。|weight;corrosion
+The hole is slightly oval, so its [roundness] is out of tolerance.|這個孔有點橢圓，所以真圓度超出公差。|depth;hardness
 
 @cylindricity|n.|圓柱度|3
 [Cylindricity] controls roundness and straightness along the whole length.|圓柱度同時管控整段長度上的真圓度和真直度。|flatness;concentricity
@@ -502,37 +531,49 @@ The honed bore must meet a [cylindricity] of 0.005 mm.|搪磨過的缸孔必須�
 The [cylindricity] symbol is a circle between two parallel lines.|圓柱度的符號是兩條平行線中間夾一個圓。|flatness;parallelism
 A shaft with good roundness can still fail [cylindricity] if it is bent.|一根真圓度良好的軸，如果彎了，圓柱度還是會不合格。|flatness;perpendicularity
 
-@perpendicularity|n.|垂直度|3
+@perpendicularity|n.|垂直度|3|qc
 The [perpendicularity] of the face to the bore must be within 0.02 mm.|端面對內孔的垂直度必須在 0.02 mm 以內。|roundness;flatness
 Poor [perpendicularity] between the column and the base makes the press tilt.|立柱和底座之間垂直度不良，會讓壓床傾斜。|parallelism;roundness
 The [perpendicularity] symbol looks like an upside-down T.|垂直度的符號像一個倒過來的 T。|parallelism;flatness
 Check the [perpendicularity] of the mounting face with a square.|用直角規檢查安裝面的垂直度。|parallelism;roundness
 The cylinder rod will bend if the [perpendicularity] of the mounting is poor.|安裝的垂直度如果不好，油壓缸的活塞桿會彎。|roundness;flatness
 [Perpendicularity] is always measured relative to a datum.|垂直度一定是相對於某個基準來量測。|roundness;flatness
+Set the square against the base and the wall, and look for light to check the [perpendicularity].|把直角尺靠在底面和側壁上，看有沒有透光，檢查垂直度。|roughness;roundness
+The post leans 0.5 mm over its height, so its [perpendicularity] to the base is out of tolerance.|這根柱子在全高上傾斜了 0.5 mm，所以對底面的垂直度超出公差。|hardness;concentricity
+The hole is not at 90 degrees to the face, and the CMM shows a [perpendicularity] error of 0.08 mm.|這個孔和端面沒有成 90 度，三次元量測儀顯示垂直度誤差是 0.08 mm。|roundness;flatness
 
-@parallelism|n.|平行度|3
+@parallelism|n.|平行度|3|qc
 The two guide rails need a [parallelism] of 0.02 mm.|兩條導軌需要 0.02 mm 的平行度。|roundness;cylindricity
 Check the [parallelism] of the top face to datum A.|檢查頂面相對於基準 A 的平行度。|roundness;cylindricity
 Poor [parallelism] of the platens causes uneven pressure on the mold.|壓板的平行度不良，會造成模具受壓不均。|roundness;cylindricity
 In GD&T, the [parallelism] symbol is two slanted lines.|在 GD&T 中，平行度的符號是兩條斜線。|roundness;cylindricity
 The [parallelism] between the shafts affects the belt life.|兩軸之間的平行度會影響皮帶壽命。|roundness;flatness
 Grind both faces of the spacer to improve their [parallelism].|研磨間隔環的兩個面，改善它們的平行度。|roundness;cylindricity
+The plate is 20.00 mm thick at one end and 20.08 at the other, so the [parallelism] is bad.|這塊板一端厚 20.00 mm，另一端 20.08，所以平行度很差。|roundness;concentricity
+Lay one face on the surface plate and move the indicator over the top face to check the [parallelism].|把一面放在平台上，用量錶在頂面移動，檢查平行度。|roundness;hardness
+A chip under the workpiece during grinding ruined the [parallelism] of the two faces.|研磨時工件底下有一片切屑，毀了兩個面的平行度。|concentricity;hardness
 
-@concentricity|n.|同心度|3
+@concentricity|n.|同心度|3|qc
 The [concentricity] of the two bores affects the shaft alignment.|兩個內孔的同心度會影響軸的對心。|flatness;perpendicularity
 Poor [concentricity] between the rotor and the housing causes vibration.|轉子和殼體之間同心度不良，會造成振動。|flatness;parallelism
 Many designers now use runout instead of [concentricity] because it is easier to measure.|很多設計者現在改用偏擺取代同心度，因為比較好量。|flatness;perpendicularity
 Turning both diameters in one setup gives good [concentricity].|在同一次夾持中車出兩個外徑，同心度就會好。|flatness;parallelism
 The [concentricity] symbol is two circles, one inside the other.|同心度的符號是兩個圓，一個套在另一個裡面。|flatness;parallelism
 The pump shaft needs a [concentricity] of 0.01 mm to the bearing seats.|泵浦軸相對軸承座需要 0.01 mm 的同心度。|flatness;parallelism
+The tube is 3 mm thick on one side and 2 mm on the other, so its [concentricity] is poor.|這根管子一邊厚 3 mm、另一邊 2 mm，所以同心度很差。|flatness;hardness
+To check the [concentricity], we compared the center of the small bore with that of the large one.|為了檢查同心度，我們比對小孔和大孔的中心。|roughness;flatness
+Boring both holes without moving the part improved their [concentricity] from 0.05 to 0.01 mm.|在不移動零件的情況下搪兩個孔，同心度從 0.05 改善到 0.01 mm。|flatness;hardness
 
-@runout|n.|偏擺；跳動|3|qc
+@runout|n.|偏擺；跳動|3|qc,mech
 Check the [runout] with a dial indicator while turning the shaft.|一邊轉動軸，一邊用量錶檢查偏擺。|flatness;parallelism
 The pulley has too much [runout], so the belt shakes.|皮帶輪的偏擺太大，所以皮帶會抖。|flatness;parallelism
 Total [runout] controls the whole surface, not just one circle.|全偏擺管控整個表面，而不只是一個圓。|flatness;parallelism
 The [runout] of the spindle is less than 0.005 mm.|主軸的偏擺小於 0.005 mm。|flatness;parallelism
 Too much [runout] on the motor shaft will damage the coupling.|馬達軸偏擺太大會損壞聯軸器。|flatness;parallelism
 Circular [runout] is measured relative to the datum axis.|圓偏擺是相對基準軸線來量測的。|flatness;parallelism
+Turn the shaft slowly and watch the needle move; that movement is the [runout].|慢慢轉動軸並看指針擺動，那個擺動量就是偏擺。|torque;hardness
+The bent shaft has 0.3 mm of [runout], so the pulley wobbles.|彎掉的軸有 0.3 mm 的偏擺，所以皮帶輪會晃。|tension;preload
+Put the gear in a different position on the hub to reduce its [runout] from 0.08 to 0.03 mm.|把齒輪在輪轂上換個位置安裝，把偏擺從 0.08 降到 0.03 mm。|weight;stiffness
 
 @true position|n.|真位置；位置度|3
 The hole must be within 0.1 mm of its [true position].|孔必須落在距真位置 0.1 mm 以內。|bolt circle;title block
@@ -542,7 +583,7 @@ The CMM report shows the [true position] error of each hole.|三次元報告列�
 The bolt holes are out of [true position], so the cover will not fit.|螺栓孔的位置度超差，所以蓋子裝不上去。|hatching;quantity
 Use [true position] instead of plus-minus tolerances for hole patterns.|孔群要用位置度，而不是正負公差。|title block;hatching
 
-@surface finish|n.|表面粗糙度；表面加工品質|2|mat
+@surface finish|n.|表面粗糙度；表面加工品質|2|mat,mech,hyd,mfg,qc,plastic
 The sealing face needs a fine [surface finish] of Ra 0.8.|密封面需要 Ra 0.8 的細緻表面粗糙度。|bolt circle;centerline
 A rough [surface finish] on the rod will wear out the seal.|活塞桿表面太粗糙，會把油封磨壞。|centerline;angle
 The [surface finish] symbol looks like a check mark.|表面粗糙度符號看起來像打勾。|bolt circle;centerline
@@ -552,16 +593,31 @@ The customer rejected the parts because the [surface finish] was too rough.|客�
 A rough [surface finish] gives fatigue cracks an easy place to start.|粗糙的表面加工品質，讓疲勞裂縫容易產生。|chemical composition;melting point
 The hardness tester needs a good [surface finish], so grind the spot first.|硬度計需要良好的表面加工品質，所以要先研磨測試點。|raw material;melting point
 Cold-rolled sheet has a better [surface finish] than hot-rolled sheet.|冷軋板的表面品質比熱軋板好。|heat number;boiling point
+The oil seal needs a smooth [surface finish] on the shaft, or its lip wears out quickly.|油封需要軸的表面夠光滑，否則唇部很快就會磨損。|gear ratio;safety factor
+Polishing improves the [surface finish] and makes the shaft less likely to crack from fatigue.|拋光能改善表面粗糙度，讓軸比較不容易因疲勞而裂開。|gear ratio;tensile strength
+Polish the piston rod to a [surface finish] of Ra 0.2 so the seal lasts longer.|把活塞桿拋光到表面粗糙度 Ra 0.2，油封會更耐用。|wall thickness;stroke length
+Lower the feed rate to get a smoother [surface finish] on the turned shaft.|降低進給率，車削的軸就能得到更光滑的表面。|cycle time;hardness
+The inspector ran the roughness tester over the bore, and the [surface finish] was Ra 0.6.|檢驗員用粗糙度計量測內孔，表面粗糙度是 Ra 0.6。|yield strength;inner diameter
+Polish the cavity to a mirror-like [surface finish] if the lens must be clear.|如果鏡片必須透明，就把模穴拋光到像鏡面一樣的表面品質。|wall thickness;clamping force
 
-@roughness|n.|粗糙度|2|qc
+@roughness|n.|粗糙度|2|qc,mech,hyd,optic,mfg
 Surface [roughness] is usually given as an Ra value.|表面粗糙度通常以 Ra 值表示。|flatness;straightness
 We measured the surface [roughness] with a portable tester.|我們用攜帶式量測儀量了表面粗糙度。|offset;taper
 A lower [roughness] value means a smoother surface.|粗糙度值越低，表面就越光滑。|offset;taper
 The [roughness] of the bore is Ra 0.4 after honing.|搪磨後內孔的粗糙度是 Ra 0.4。|taper;offset
 High [roughness] on the sliding surface increases friction.|滑動面的粗糙度高，摩擦力就會增加。|taper;offset
 The drawing specifies a maximum [roughness] of Ra 1.6.|圖面規定最大粗糙度為 Ra 1.6。|taper;offset
+A shaft with high [roughness] feels like sandpaper and wears out the bushing.|粗糙度高的軸摸起來像砂紙，會磨壞襯套。|stiffness;hardness
+Polish the groove to lower the [roughness], since tiny scratches can start a fatigue crack.|把溝槽拋光以降低粗糙度，因為微小刮痕可能引發疲勞裂痕。|hardness;tension
+For a sliding fit, a [roughness] of Ra 0.8 or better is usually needed on the shaft.|滑動配合的軸，粗糙度通常要達到 Ra 0.8 或更好。|torque;weight
+If the [roughness] of the rod is too high, the seal wears out in weeks.|如果活塞桿的粗糙度太高，油封幾週內就會磨壞。|length;price
+Honing lowers the [roughness] of the bore to about Ra 0.2.|搪磨可以把缸孔的粗糙度降到大約 Ra 0.2。|diameter;depth
+A rough surface scatters light, so the sensor can measure [roughness] without contact.|粗糙的表面會散射光線，所以感測器可以不接觸就量出粗糙度。|weight;hardness
+Polish the mirror until its [roughness] is below 1 nm, so that it scatters very little light.|把鏡面拋光到粗糙度低於 1 nm，讓它幾乎不散射光。|wavelength;diameter
+A worn insert raised the surface [roughness] from Ra 0.8 to Ra 2.5.|刀片磨損，讓表面粗糙度從 Ra 0.8 增加到 Ra 2.5。|thickness;temperature
+Pull the stylus across the surface to measure its [roughness].|讓探針劃過表面，就能量測它的粗糙度。|weight;voltage
 
-@precision|n.|精度；精密|2|qc,auto
+@precision|n.|精度；精密|2|qc,auto,math,optic
 This machine can cut parts with a [precision] of 0.005 mm.|這台機器能以 0.005 mm 的精度加工零件。|quantity;revision
 [Precision] parts are measured in a temperature-controlled room.|精密零件在恆溫室裡量測。|deburr;zoom
 High [precision] costs more, so only use it where it is needed.|高精度比較貴，所以只用在需要的地方。|revision;drafter
@@ -571,8 +627,14 @@ Hydraulic valves are [precision] components with very small clearances.|液壓�
 A semiconductor stage needs far higher [precision] than a normal machine tool.|半導體載台需要的精度遠高於一般工具機。|humidity;discount
 The arm moves with great [precision], so it never touches the edge of the slot.|手臂移動的精度很高，所以從不碰到槽的邊緣。|vibration;noise
 Temperature control is the key to [precision], because metal grows when it gets warm.|溫度控制是精度的關鍵，因為金屬變熱會膨脹。|delivery;automation
+The three readings were almost the same, which shows the high [precision] of the gauge.|三次讀數幾乎相同，可見這個量具的精度很高。|velocity;temperature
+The [precision] of this ruler is only 1 mm, so it cannot show 0.2 mm.|這把尺的精度只有 1 mm，所以量不出 0.2 mm。|weight;slope
+Using 3.14159 instead of 3.1 gives the calculation more [precision].|用 3.14159 而不用 3.1，可以讓計算的精度更高。|gravity;momentum
+The laser can cut with a [precision] of 0.01 mm.|這台雷射的切割精度可達 0.01 mm。|brightness;wavelength
+[Precision] optics must be polished until the surface error is only a few nanometers.|精密光學元件必須拋光到表面誤差只有幾奈米。|budget;garden
+The stage moves the lens with high [precision], in steps of one micron.|這個平台能以一微米的步距高精度移動鏡頭。|humidity;volume
 
-@length|n.|長度|1|math
+@length|n.|長度|1|math,ship,mech,hyd,qc
 The total [length] of the shaft is 450 mm.|這根軸的總長是 450 mm。|angle;roughness
 Cut the tube to a [length] of 1.2 m.|把管子切成 1.2 m 長。|angle;roughness
 The stroke [length] of the cylinder is 200 mm.|油壓缸的行程長度是 200 mm。|angle;roughness
@@ -582,8 +644,14 @@ The thread [length] is not shown on the drawing.|圖面上沒有標螺紋長度�
 If you double the [length] of a bar, it stretches twice as much under the same pull.|棒子的長度變兩倍，在同樣的拉力下就會多伸長一倍。|diameter;density
 The [length] of a pendulum decides how long each swing takes.|擺的長度決定每次擺動要多久。|color;weight
 Speed is the [length] of the path divided by the time.|速率是路徑的長度除以時間。|width;weight
+The [length] of the crate is 13 meters, so it won't fit in a 40-foot container.|木箱的長度是 13 公尺，所以裝不進 40 呎貨櫃。|weight;address
+Cut the straps to a [length] of 3 meters so they go around the box.|把束帶剪成 3 公尺長，才繞得過箱子。|speed;price
+Under load, the spring is pressed from a free [length] of 80 mm to 50 mm.|受力時，彈簧從自由長度 80 mm 壓縮到 50 mm。|weight;angle
+The key must be 5 mm shorter than the [length] of the hub.|鍵必須比輪轂的長度短 5 mm。|speed;weight
+The [length] of the cylinder grows by 500 mm when the rod is fully out.|活塞桿完全伸出時，油壓缸的長度會增加 500 mm。|pressure;bore
+Lay the bar beside a two-meter ruler to check its [length] from end to end.|把棒料放在兩公尺的尺旁邊，檢查從頭到尾的長度。|diameter;hardness
 
-@width|n.|寬度|1|math,site
+@width|n.|寬度|1|math,site,ship,mech,qc
 The [width] of the keyway is 8 mm.|鍵槽寬度是 8 mm。|angle;roughness
 The belt [width] must match the groove of the pulley.|皮帶寬度必須配合皮帶輪的溝槽。|roughness;quantity
 The door [width] is only 900 mm, so the machine must be taken apart.|門寬只有 900 mm，所以機器必須拆開才能搬進去。|angle;roughness
@@ -596,8 +664,11 @@ The road is 8 meters in [width], enough for two trucks side by side.|這條路�
 Measure the [width] of the corridor at its narrowest point.|量走廊最窄處的寬度。|depth;radius
 The door has a [width] of 2.4 meters, just enough for the machine to pass.|門寬 2.4 公尺，剛好夠機台通過。|weight;roughness
 The [width] of the road from side to side must be at least six meters for the crane.|道路兩側之間的寬度至少要六公尺，吊車才能進來。|thickness;scale
+The [width] of the door is 2.3 meters, so a wider crate cannot go through.|門的寬度是 2.3 公尺，所以更寬的木箱過不去。|weight;color
+A gear with a larger face [width] spreads the load over a longer line of contact.|齒面寬度較大的齒輪，能把負載分散在更長的接觸線上。|weight;speed
+The slot is 8.1 mm across, but the drawing gives a maximum [width] of 8.05 mm.|這個槽寬 8.1 mm，但圖面上的最大寬度是 8.05 mm。|height;hardness
 
-@height|n.|高度|1|med,math,site
+@height|n.|高度|1|med,math,site,ship,mech
 The overall [height] of the unit is 1,850 mm.|這台機組的總高是 1,850 mm。|angle;roughness
 Adjust the [height] of the table to the worker's waist.|把工作台的高度調到作業員腰部的位置。|roughness;depth
 The center [height] of the pump must match the motor.|泵浦的中心高必須跟馬達一致。|angle;roughness
@@ -614,7 +685,7 @@ The [height] of the building is limited to 21 meters in this area.|這一區的�
 What is the [height] of the crane hook above the floor?|天車吊鉤離地面的高度是多少？|width;radius
 Lower the ceiling [height] to save on air conditioning.|把天花板高度降低，可以節省空調費用。|thickness;tolerance
 
-@depth|n.|深度|1|math
+@depth|n.|深度|1|math,mech,qc
 The hole [depth] is 20 mm, not including the drill point.|孔深 20 mm，不含鑽尖。|width;roughness
 The thread [depth] must be at least 1.5 times the diameter.|螺紋深度至少要是直徑的 1.5 倍。|width;roughness
 The groove for the retaining ring is 2 mm in [depth].|扣環的溝槽深 2 mm。|angle;roughness
@@ -624,8 +695,14 @@ The blind hole has a flat bottom at a [depth] of 30 mm.|這個盲孔在 30 mm �
 The water pressure rises by about 1 bar for every 10 meters of [depth].|水深每增加 10 公尺，水壓大約增加 1 bar。|width;length
 The pool has a [depth] of 2 meters, so I can't stand on the bottom.|這個泳池深 2 公尺，所以我踩不到底。|width;length
 A diver at a [depth] of 20 m feels about three times the pressure at the surface.|潛水員在 20 公尺深的地方，承受的壓力大約是水面的三倍。|width;temperature
+Cut the keyway to a [depth] of 4 mm below the surface of the shaft.|把鍵槽切到軸表面下 4 mm 的深度。|speed;hardness
+The bolt goes 15 mm into the hole, so the thread needs a [depth] of at least 18 mm.|螺栓會旋入孔內 15 mm，所以螺紋深度至少要 18 mm。|diameter;pitch
+If the groove has too little [depth], the retaining ring sticks out and falls off.|如果溝槽深度不夠，扣環會凸出來而脫落。|friction;speed
+Push the thin rod of the caliper to the bottom of the hole to measure its [depth].|把卡尺的細測桿伸到孔底，量測深度。|diameter;roughness
+The scratch has a [depth] of 0.1 mm, so we can polish it out.|這道刮痕深度是 0.1 mm，所以可以拋光去除。|weight;hardness
+The laser mark must have a [depth] of at least 0.2 mm, or paint will fill it up.|雷射刻印的深度至少要 0.2 mm，否則油漆會把它填平。|color;hardness
 
-@angle|n.|角度|1|math
+@angle|n.|角度|1|math,mech,optic,qc
 The chamfer [angle] on the end of the shaft is 45 degrees.|軸端的倒角角度是 45 度。|depth;width
 Bend the plate to an [angle] of 90°.|把板子彎成 90°。|offset;edge
 The [angle] between the two faces must be checked with a protractor.|兩個面之間的角度要用量角器檢查。|depth;width
@@ -635,22 +712,34 @@ The cylinder pushes the arm at a 30° [angle].|油壓缸以 30° 的角度推動
 The two smaller [angles] of a right triangle add up to 90 degrees.|直角三角形裡兩個較小的角加起來是 90 度。|diameter;area
 When the [angle] of the slope is large enough, the box starts to slide.|斜坡的角度夠大時，箱子就會開始滑動。|midpoint;center
 Each [angle] of an equal-sided triangle is 60 degrees.|正三角形的每個角都是 60 度。|length;area
+The two shafts meet at an [angle] of 15 degrees, so we use a universal joint.|兩支軸的夾角是 15 度，所以我們用萬向接頭。|axis;speed
+Turn the nut by hand first, and then rotate it through an [angle] of 90 degrees.|先用手轉螺帽，再把它轉過 90 度的角度。|weight;area
+Set the [angle] between the mirror and the beam to 45 degrees to turn the light to the right.|把鏡子和光束之間的角度設成 45 度，讓光轉向右邊。|brightness;distance
+Light leaves a mirror at the same [angle] at which it arrives.|光離開鏡面的角度和到達時的角度相同。|color;price
+The CMM shows that the [angle] of the slope is 29.4 degrees, not 30.|三次元量測儀顯示斜面的角度是 29.4 度，不是 30 度。|depth;thickness
+Check the [angle] between the two plates with a square; it should be exactly 90 degrees.|用直角尺檢查兩塊板之間的角度，應該剛好是 90 度。|diameter;weight
 
-@outer diameter|n.|外徑（OD）|2
+@outer diameter|n.|外徑（OD）|2|hyd
 The [outer diameter] of the pipe is 60.5 mm.|這支管子的外徑是 60.5 mm。|center distance;centerline
 Grind the [outer diameter] of the shaft to fit the bearing.|研磨軸的外徑，讓它配合軸承。|center distance;hatching
 A tube is ordered by its [outer diameter] and wall thickness.|管材是以外徑和壁厚來訂購的。|center distance;bolt circle
 The [outer diameter] of the wheel is worn by 2 mm.|輪子的外徑磨耗了 2 mm。|center distance;bolt circle
 The shaft's [outer diameter] is too large to pass through the seal.|軸的外徑太大，穿不過油封。|center distance;angle
 The O-ring sits on the shaft, so its inner diameter matters more than its [outer diameter].|O 型環是套在軸上，所以內徑比外徑重要。|center distance;bolt circle
+Choose the clamp by the [outer diameter] of the hose, because it goes around the outside.|管夾要依軟管的外徑來選，因為它是夾在外面的。|inner diameter;flow rate
+Paint adds a little to the [outer diameter] of the cylinder, but the bore stays the same.|油漆會讓油壓缸的外徑稍微變大，但缸徑不變。|inner diameter;stroke length
+We turned the [outer diameter] of the piston on a lathe until it fit inside the barrel.|我們用車床車削活塞外徑，直到能裝進缸筒裡。|oil temperature;inner diameter
 
-@inner diameter|n.|內徑（ID）|2
+@inner diameter|n.|內徑（ID）|2|hyd
 The [inner diameter] of the bearing is 25 mm.|這顆軸承的內徑是 25 mm。|center distance;hatching
 Rust reduced the [inner diameter] of the pipe.|生鏽讓管子的內徑變小了。|center distance;arrow
 The hose [inner diameter] determines how much flow it can carry.|軟管內徑決定了它能通過多少流量。|center distance;angle
 Measure the [inner diameter] with a bore gauge.|用內徑量錶量測內徑。|center distance;bolt circle
 The bushing's [inner diameter] shrinks slightly after it is pressed in.|襯套壓入之後，內徑會稍微縮小。|center distance;drafter
 A small [inner diameter] increases the pressure drop.|內徑小會增加壓降。|center distance;bolt circle
+The [inner diameter] of the barrel must match the outside of the piston.|缸筒的內徑必須配合活塞的外側。|flow rate;oil level
+Oil flows faster when the [inner diameter] of the hose is too small.|軟管內徑太小時，油的流速會變快。|oil level;outer cover
+Honing makes the [inner diameter] of the tube smooth and slightly larger.|搪磨會讓管子的內徑變得光滑，並且稍微變大。|room temperature;outer diameter
 
 @center distance|n.|中心距|2
 The [center distance] between the two gears is 120 mm.|兩個齒輪之間的中心距是 120 mm。|bolt circle;outer diameter
@@ -694,8 +783,7 @@ One [metric] ton is exactly 1,000 kg.|一公噸正好是 1,000 公斤。|imperia
 Most countries use [metric] units, but the US still uses feet and pounds.|大部分國家使用公制單位，但美國仍然用英尺和磅。|imperial;angular
 
 # ── D. 幾何形狀與加工特徵 ──
-
-@hole|n.|孔|1|confuse
+@hole|n.|孔|1|confuse,mech,mfg,qc
 Drill a 10 mm [hole] through the plate.|在板子上鑽一個 10 mm 的貫穿孔。|edge;arc
 The [hole] is too small for the bolt.|這個孔太小，螺栓穿不過去。|edge;arc
 Four mounting [holes] are located on the base.|底座上有四個安裝孔。|edge;arc
@@ -705,30 +793,45 @@ Use a reamer to finish the [hole] to size.|用鉸刀把孔精修到尺寸。|edg
 The mouse came in through a small [hole] in the wall.|老鼠從牆上的小洞跑進來。|whole;while
 There is a [hole] in my sock, and my toe is cold.|我的襪子破了一個洞，腳趾好冷。|whole;while
 The bolt [holes] don't line up with the frame.|螺栓孔和機架對不上。|whole;while
+Ream the [hole] so that the dowel pin fits without play.|把孔鉸過，讓定位銷裝進去沒有間隙。|key;belt
+The bolt is 10 mm thick, so drill an 11 mm clearance [hole] in the plate.|螺栓直徑 10 mm，所以在板子上鑽一個 11 mm 的間隙孔。|bearing;spring
+Drill a 10 mm [hole] through the plate for the bolt.|在鋼板上鑽一個 10 mm 的貫穿孔讓螺栓穿過。|edge;corner
+The pin does not fit, because the [hole] was drilled 0.2 mm too small.|插銷裝不進去，因為孔鑽小了 0.2 mm。|surface;screw
+The pin gauge does not go into the [hole], so it was drilled too small.|針規進不去這個孔，所以孔鑽太小了。|shaft;label
+Shine a light into the [hole] and look for burrs at the bottom.|用燈照進孔裡，看看底部有沒有毛邊。|bolt;screw
 
-@through hole#1|n.|貫穿孔|2
+@through hole#1|n.|貫穿孔|2|mech
 A [through hole] goes all the way through the part.|貫穿孔就是整個穿過零件的孔。|blind hole;bolt circle
 Change the tapped hole to a [through hole] and use a nut.|把螺紋孔改成貫穿孔，再配一顆螺帽。|blind hole;bolt circle
 The note "THRU" means it is a [through hole].|註記「THRU」表示這是貫穿孔。|blind hole;knurl
 Chips are easier to remove from a [through hole].|貫穿孔的切屑比較容易清除。|blind hole;bolt circle
 The bolt passes through a [through hole] in the bracket and into the frame.|螺栓穿過支架上的貫穿孔，再鎖進機架。|blind hole;centerline
 A [through hole] does not need a depth dimension.|貫穿孔不需要標深度。|blind hole;tapped hole
+You can see light from the other side through a [through hole].|從貫穿孔可以看到另一側的光。|blind hole;dowel pin
+We changed the blind hole to a [through hole] so that the old pin can be pushed out from behind.|我們把盲孔改成貫穿孔，這樣就能從後面把舊的銷頂出來。|hex nut;gear tooth
+Put the bolt in the [through hole] and fasten it with a nut on the far side.|把螺栓穿過貫穿孔，再從另一側用螺帽鎖緊。|blind hole;tapped hole
 
-@blind hole|n.|盲孔；不貫穿孔|3
+@blind hole|n.|盲孔；不貫穿孔|3|mech
 A [blind hole] does not go all the way through the part.|盲孔沒有貫穿零件。|through hole;bolt circle
 Tapping a [blind hole] needs care so the tap does not hit the bottom.|攻盲孔要小心，別讓絲攻撞到孔底。|through hole;bolt circle
 The depth of the [blind hole] must be shown on the drawing.|盲孔的深度必須標在圖面上。|through hole;arc
 Chips collect at the bottom of a [blind hole].|切屑會積在盲孔底部。|through hole;centerline
 We used a [blind hole] so oil cannot leak out the other side.|我們用盲孔，油就不會從另一側漏出來。|through hole;bolt circle
 A drilled [blind hole] has a cone-shaped bottom from the drill point.|鑽出來的盲孔，底部會有鑽尖留下的錐形。|through hole;knurl
+Air gets trapped in a [blind hole], so a dowel pin is hard to push in.|空氣會被困在盲孔裡，所以定位銷很難壓進去。|through hole;hex nut
+The bolt must be short enough not to touch the bottom of the [blind hole].|螺栓必須夠短，才不會頂到盲孔的底部。|through hole;hex nut
+Drill a [blind hole] 20 mm deep, because the other side of the plate must stay smooth.|鑽一個 20 mm 深的盲孔，因為板子的另一面必須保持平整。|through hole;center distance
 
-@tapped hole|n.|螺紋孔；攻牙孔|2
+@tapped hole|n.|螺紋孔；攻牙孔|2|mech
 The [tapped hole] is M8, 15 mm deep.|這個螺紋孔是 M8，深 15 mm。|through hole;bolt circle
 Use a [tapped hole] so we do not need a nut on the back side.|改用螺紋孔，背面就不需要螺帽。|through hole;bolt circle
 The thread in the [tapped hole] was stripped when the bolt was overtightened.|螺栓鎖太緊，把螺紋孔的牙鎖崩了。|through hole;counterbore
 Clean the [tapped hole] before you screw in the bolt.|鎖螺栓之前，先把螺紋孔清乾淨。|centerline;arrow
 An aluminum part needs a deeper [tapped hole] than a steel one.|鋁件的螺紋孔要比鋼件深。|bolt circle;centerline
 The [tapped hole] callout shows the thread size and depth.|螺紋孔的標註寫出螺紋規格和深度。|centerline;drafter
+Screw the eyebolt into the [tapped hole] on top of the motor before you lift it.|吊起馬達之前，把吊環螺栓旋進馬達頂部的螺紋孔。|through hole;dowel pin
+The [tapped hole] in the housing already has threads, so the bolt needs no nut.|殼體上的螺紋孔已經有牙，所以螺栓不需要螺帽。|through hole;snap ring
+Tighten the M6 screw gently, or you will tear the threads out of the [tapped hole].|輕輕鎖緊 M6 螺絲，否則會把螺紋孔的牙扯壞。|through hole;disc spring
 
 @counterbore|n.|沉頭孔（平底）|3
 A [counterbore] lets the bolt head sit below the surface.|沉頭孔讓螺栓頭沉到表面以下。|bolt circle;fillet
@@ -833,7 +936,7 @@ A quarter of a circle is an [arc] of 90 degrees.|四分之一圓是 90 度的圓
 The ball followed an [arc] through the air, up and then down.|球在空中劃出一道弧線，先上升再落下。|diameter;edge
 In the same circle, a longer [arc] has a larger angle at the center.|在同一個圓裡，弧越長，圓心角就越大。|radius;diameter
 
-@perpendicular|adj.|垂直的（互成直角）|2|math,optic
+@perpendicular|adj.|垂直的（互成直角）|2|math,optic,mech
 The bore must be [perpendicular] to the mounting face.|內孔必須垂直於安裝面。|tangent;metric
 Draw a line [perpendicular] to the edge at the center of the hole.|在孔中心畫一條垂直於這條邊的線。|metric;concentric
 The two shafts are [perpendicular], so we use bevel gears.|兩根軸互相垂直，所以用傘齒輪。|parallel;metric
@@ -846,8 +949,11 @@ The shortest path from a point to a line is [perpendicular] to that line.|從一
 When the beam is [perpendicular] to the mirror, it goes straight back to where it came from.|光束和鏡面垂直時，會沿原路直直返回。|parallel;invisible
 The normal is always [perpendicular] to the surface.|法線永遠和表面垂直。|parallel;oblique
 Keep the laser head [perpendicular] to the plate, or the cut edge will be slanted.|雷射頭要和板子保持垂直，否則切邊會是斜的。|parallel;adjacent
+The shoulder must be [perpendicular] to the shaft, or the bearing will sit at an angle.|軸肩必須和軸垂直，否則軸承會裝歪。|parallel;loose
+Drill the hole [perpendicular] to the plate, not at a slant.|鑽孔時要和板子垂直，不要斜斜地鑽。|parallel;eccentric
+In a worm gearbox, the output shaft is [perpendicular] to the input shaft, at 90 degrees.|在蝸輪減速機裡，輸出軸和輸入軸垂直，成 90 度。|parallel;equal
 
-@parallel|adj.|平行的|2|math,optic
+@parallel|adj.|平行的|2|math,optic,mech
 The two guide rails must be [parallel] within 0.02 mm.|兩條導軌必須平行，誤差在 0.02 mm 以內。|perpendicular;concentric
 Draw a line [parallel] to the bottom edge.|畫一條跟底邊平行的線。|metric;concentric
 The top face is not [parallel] to the base, so the cover sits at a slight angle.|頂面跟底面不平行，所以蓋子裝上去有點歪。|metric;concentric
@@ -860,6 +966,9 @@ Friction acts [parallel] to the surface, against the sliding.|摩擦力平行於
 Rays from the sun are almost [parallel] when they reach the Earth.|太陽的光線到達地球時幾乎是平行的。|perpendicular;opaque
 A collimator turns the spreading light into a [parallel] beam.|準直器把散開的光變成平行光束。|perpendicular;conical
 Two mirrors that are exactly [parallel] reflect each other again and again.|兩面完全平行的鏡子會不斷互相反射。|perpendicular;transparent
+Spur gears must run on [parallel] shafts that stay the same distance apart.|正齒輪必須裝在平行的軸上，軸距保持一致。|perpendicular;eccentric
+The door sticks because the two rails are not [parallel]; they get closer at one end.|門會卡住，因為兩條軌道不平行，其中一端比較靠近。|vertical;rigid
+A key has two [parallel] sides, so its width is the same from end to end.|鍵有兩個平行的側面，所以從頭到尾寬度都一樣。|perpendicular;loose
 
 @horizontal|adj.|水平的|1|math
 Mount the pump in a [horizontal] position next to the tank.|泵浦要水平安裝在油箱旁邊。|confidential;metric
@@ -883,7 +992,7 @@ The line x = 2 is [vertical], so it goes straight up.|直線 x = 2 是垂直的�
 Gravity pulls in the [vertical] direction, straight down.|重力往垂直方向拉，直直向下。|horizontal;diagonal
 On the graph, the [vertical] axis runs from the bottom to the top.|在圖上，縱軸是從下往上。|horizontal;circular
 
-@concentric|adj.|同心的|3|math
+@concentric|adj.|同心的|3|math,mech
 The two bores must be [concentric] within 0.01 mm.|兩個內孔必須同心，誤差在 0.01 mm 以內。|tangent;horizontal
 Add a [concentric] constraint between the hole and the shaft.|在孔和軸之間加一個同心拘束。|horizontal;metric
 The circles are [concentric], so they share the same center.|這些圓是同心的，所以圓心相同。|tangent;horizontal
@@ -893,6 +1002,9 @@ The rings on the company logo are [concentric] circles.|公司標誌上的圓環
 The waves spread out from the stone in [concentric] circles.|波浪以石頭為中心，一圈一圈往外擴散成同心圓。|perpendicular;eccentric
 Two circles with the same center are [concentric].|圓心相同的兩個圓是同心圓。|eccentric;tangent
 The target has five [concentric] rings, all around the same middle point.|這個靶有五個同心環，都圍繞著同一個中心點。|eccentric;linear
+The bearing seats at both ends must be [concentric], so grind them in one setup.|兩端的軸承安裝面必須同心，所以要在同一次裝夾中研磨。|eccentric;perpendicular
+The gear wobbles because its bore is not [concentric] with its teeth.|齒輪會晃，因為內孔和輪齒不同心。|lightweight;eccentric
+A round shoulder on the cover fits into the bore and keeps the two parts [concentric].|蓋子上的圓形凸肩裝進孔內，讓兩個零件保持同心。|eccentric;loose
 
 @tangent|adj./n.|相切的；切線|3|math
 The line is [tangent] to the circle at one point.|這條線和圓在一個點上相切。|concentric;metric
@@ -933,22 +1045,30 @@ The [weldment] drawing shows the weld symbols and sizes.|焊接件的圖面標�
 A [weldment] is cheaper than a casting for a one-off machine.|做單台機器時，焊接件比鑄件便宜。|drafter;quantity
 
 # ── E. CAD 操作 ──
-
-@CAD|n.|電腦輔助設計（CAD）|1
+@CAD|n.|電腦輔助設計（CAD）|1|rd,plastic
 We design all our parts in [CAD] before making them.|所有零件在製作前，我們都先用 CAD 設計。|BOM;ECN
 Export the [CAD] model as a STEP file for the supplier.|把 CAD 模型匯出成 STEP 檔給供應商。|BOM;ECN
 The [CAD] software we use in our department is Inventor 2021.|我們部門用的 CAD 軟體是 Inventor 2021。|BOM;ECN
 He learned 2D [CAD] before moving to 3D modeling.|他先學 2D CAD，之後才轉到 3D 建模。|BOM;ECN
 The [CAD] file is too large to send by email.|這個 CAD 檔太大，沒辦法用 email 寄。|GD&T;stack-up
 Check the dimensions in [CAD] instead of measuring the printout.|在 CAD 裡確認尺寸，不要去量印出來的圖。|BOM;ECN
+We build the 3D model in [CAD] before we make a real prototype.|製作實體樣機之前，我們會先用 CAD 建立 3D 模型。|court;litigation
+With [CAD], you can change a dimension and see the new shape at once.|用 CAD 改一個尺寸，馬上就能看到新的形狀。|litigation;funding
+Export the [CAD] file as STEP so the simulation software can open the 3D model.|把 CAD 檔匯出成 STEP 格式，模擬軟體才能開啟這個 3D 模型。|royalty;lawsuit
+The designer drew the 3D model of the cover in [CAD] and sent the file to the mold shop.|設計師用 CAD 畫了蓋子的 3D 模型，再把檔案寄給模具廠。|stock;cash
+Open the [CAD] file and measure the wall thickness on the screen.|打開 CAD 檔案，在螢幕上量肉厚。|audio;MRP
+She learned to use [CAD] software to draw parts instead of a pencil and ruler.|她學會用 CAD 軟體畫零件，不再用鉛筆和尺。|accounting;translation
 
-@model#1|n./v.|（3D）模型；建模|1
+@model#1|n./v.|（3D）模型；建模|1|expo
 Open the 3D [model] and check for interference.|打開 3D 模型檢查有沒有干涉。|BOM;ECN
 The drawing views are created from the [model].|圖面視圖是從模型產生的。|BOM;ECN
 If you change the [model], the drawing updates automatically.|只要改模型，圖面就會自動更新。|ECN;quantity
 Send the customer a simplified [model] without the internal parts.|寄給客戶一個沒有內部零件的簡化模型。|BOM;ECN
 The supplier asked for a [model] in STEP format.|供應商要一個 STEP 格式的模型。|BOM;ECN
 I [modeled] the bracket and calculated its weight.|我把支架建模，算出它的重量。|zoom;supersede
+Turn the 3D [model] on the touch screen to see the pump from every side.|在觸控螢幕上轉動 3D 模型，就能從各個角度看這台泵浦。|slogan;price
+Our designer built a computer [model] of the booth so we could see it before it was made.|設計師建了攤位的電腦模型，讓我們在搭建前就能看到樣子。|handshake;invoice
+The visitor asked for a 3D [model] of the valve to put into his CAD drawing.|參觀者索取閥的 3D 模型，想放進他的 CAD 圖。|discount;sample
 
 @model#2|n.|型號|1|buy,car
 Which [model] of pump are you using on this machine?|你們這台機器用的是哪個型號的泵浦？|layer;grid
@@ -1029,13 +1149,16 @@ Any three points that are not in a line lie in just one [plane].|任何不在同
 The box slides down the inclined [plane] because of its weight.|箱子因為自己的重量而沿著斜面滑下去。|sphere;radius
 The x-y [plane] is flat and has no thickness.|x-y 平面是平的，沒有厚度。|sphere;cube
 
-@plane#2|n.|飛機|1|travel
+@plane#2|n.|飛機|1|travel,ship
 Our [plane] to Frankfurt leaves at 11:30 p.m.|我們飛法蘭克福的飛機晚上 11:30 起飛。|grid;layer
 I always try to sleep on the [plane].|我在飛機上總是盡量睡覺。|grid;layer
 The [plane] landed an hour late because of the storm.|因為暴風雨，飛機晚了一小時降落。|grid;origin
 The spare parts were sent by [plane] to save time.|為了節省時間，備品用空運寄出。|grid;layer
 We had to change [planes] in Hong Kong.|我們得在香港轉機。|grid;origin
 The engineer took the first [plane] out to fix the machine.|工程師搭第一班飛機趕去修機器。|grid;layer
+The [plane] carries 100 tons of cargo and lands in Anchorage for fuel.|這架飛機載著 100 噸貨物，在安克拉治降落加油。|truck;barge
+Our parts missed the last [plane], so they will fly tomorrow morning.|我們的零件沒趕上最後一班飛機，所以明天早上才會飛。|train;ship
+Workers rolled the pallets through the big door of the cargo [plane] before takeoff.|起飛前，工人把棧板從貨機的大門推進去。|barge;truck
 
 @origin#1|n.|原點|2|math
 Place the center of the shaft at the [origin].|把軸的中心放在原點。|grid;layer
@@ -1184,7 +1307,6 @@ A neutral [file format] like STEP works in any CAD software.|像 STEP 這種中�
 The program accepts only one [file format], which is CSV.|這個程式只接受一種檔案格式，就是 CSV。|recycle bin;hard drive
 
 # ── F. 圖面管理與變更 ──
-
 @part number|n.|料號；零件編號|1
 Every drawing must show the [part number] in the title block.|每張圖面都必須在標題欄標出料號。|bolt circle;design intent
 Please quote this item by [part number], not by description.|請用料號報價，不要用品名。|design intent;hatching
@@ -1201,7 +1323,7 @@ Each [revision] of the drawing must be kept in the PDM system.|圖面的每個�
 The parts were made to an old [revision], so the holes are in the wrong place.|零件是照舊版做的，所以孔位不對。|quantity;drafter
 After the third [revision], the customer finally approved the design.|改到第三版，客戶終於核准了設計。|quantity;drafter
 
-@version|n.|版本|1|it,film
+@version|n.|版本|1|it,film,mail,rd
 Inventor 2021 cannot open files saved in a newer [version].|Inventor 2021 打不開用較新版本存的檔案。|quantity;drafter
 Please send me the PDF [version] of the drawing.|請寄給我這張圖面的 PDF 版。|quantity;drafter
 Which [version] of the software are you using?|你用的是哪個版本的軟體？|quantity;drafter
@@ -1211,6 +1333,12 @@ The English [version] of the brochure is not ready yet.|型錄的英文版還沒
 The long [version] of the film includes twenty minutes that were cut before.|這部電影的加長版收錄了先前剪掉的二十分鐘。|genre;audience
 I prefer the slow [version] of the song, with only a guitar.|我比較喜歡這首歌只用吉他伴奏的慢板版本。|lyrics;concert
 There are three film [versions] of this story, and each has a different ending.|這個故事有三個電影版本，每版結局都不同。|audience;critic
+Please use the latest [version] of the drawing; the old one has a wrong dimension.|請用最新版本的圖面，舊版有一個尺寸是錯的。|sender;folder
+Which [version] of the contract did you sign, the one from May or the one from June?|您簽的是哪一版合約，五月的還是六月的？|signature;clause
+Rev. A had two mistakes, but they are fixed in the new [version].|A 版有兩個錯誤，但在新版本中已經修正了。|inbox;deadline
+The second [version] of the prototype is lighter than the first one.|第二版樣機比第一版輕。|inventor;royalty
+Which [version] of the drawing did you use, A or B?|你用的是哪個版本的圖面，A 還是 B？|inventor;budget
+We tested the old [version] and the new one side by side.|我們把舊版本和新版本放在一起測試比較。|deadline;theory
 
 @release#1|v./n.|發行；發布|2|film
 Do not [release] the drawing until the checker signs it.|檢圖者簽核之前，不要發行圖面。|deburr;knurl
@@ -1269,7 +1397,7 @@ The [item numbers] changed after we added a new part.|新增零件後，項次�
 Sort the BOM by [item number] before you print it.|列印之前，先把 BOM 依項次排序。|center distance;fillet
 Two balloons show the same [item number] because the part is used twice.|兩個零件號球顯示同一個項次，因為這個零件用了兩次。|bolt circle;center distance
 
-@quantity|n.|數量|1|confuse
+@quantity|n.|數量|1|confuse,buy,ship,math,mfg
 The [quantity] column shows how many of each part are needed.|數量欄顯示每個零件需要幾個。|revision;drafter
 The BOM says the [quantity] is 4, but there are only 3 holes.|BOM 寫數量是 4，但只有 3 個孔。|drafter;markup
 We ordered the wrong [quantity] of bolts, so the assembly was delayed.|我們螺栓訂錯數量，所以組裝延誤了。|drafter;markup
@@ -1279,6 +1407,12 @@ A small [quantity] of oil leaked from the fitting.|接頭漏出了少量的油�
 Please check the [quantity]: there should be 50 pieces in each box.|請確認數量：每箱應該有 50 件。|quality;qualified
 If you order a larger [quantity], the unit price will be lower.|如果訂購數量較多，單價會比較低。|quality;qualified
 We ordered the wrong [quantity]: 500 pieces, not 50.|我們訂錯數量了：訂成 500 件，不是 50 件。|quality;qualified
+The unit price depends on the [quantity]: ten pieces or ten thousand?|單價取決於數量：是十個還是一萬個？|currency;signature
+We ordered 200 bolts but got 180, so please correct the [quantity] on the invoice.|我們訂了 200 支螺栓，卻只收到 180 支，所以請更正發票上的數量。|address;warranty
+The [quantity] on the packing list is 50, but we counted only 48 in the crate.|裝箱單上的數量是 50，但我們在木箱裡只數到 48 個。|price;address
+Please check the [quantity] when the goods arrive: there should be 12 boxes.|貨到時請核對數量，應該有 12 箱。|route;signature
+Enter the [quantity], such as 200 pieces, and the sheet will work out the total price.|輸入數量（例如 200 件），表格就會算出總價。|temperature;distance
+The work order says the [quantity] is 200, but only 180 parts are in the box.|工單上寫的數量是 200，但箱子裡只有 180 個零件。|weight;deadline
 
 @description|n.|品名；描述；說明|1
 The [description] in the BOM says "Bracket, cylinder mount".|BOM 裡的品名寫著「支架，油壓缸安裝座」。|quantity;drafter
@@ -1350,7 +1484,7 @@ A good [drafter] notices missing dimensions before the drawing is released.|好�
 The [drafter] used the wrong template, so the title block is outdated.|繪圖員用錯範本，所以標題欄是舊的。|quantity;markup
 We hired a part-time [drafter] to update the old drawings.|我們請了一位兼職繪圖員來更新舊圖面。|quantity;markup
 
-@sign off|v.|簽核；簽字核可|2|phv
+@sign off|v.|簽核；簽字核可|2|phv,qc
 The project manager must [sign off] on the drawing before release.|發行前，專案經理必須簽核這張圖面。|deburr;knurl
 Quality [signed off] on the first article, so we can start production.|品保已經簽核首件，所以可以開始量產。|zoom;mirror
 Nobody has [signed off] on the ECN yet.|還沒有人簽核這份 ECN。|zoom;mirror
@@ -1360,8 +1494,11 @@ I can't [sign off] on this design until the stress calculation is done.|應力�
 The doctor has to [sign off] before you can go home from the hospital.|醫生簽字同意後，你才能出院回家。|eat out;fall off
 Both parents must [sign off] on the school trip.|爸媽兩人都必須簽字同意學校旅行。|break down;fall apart
 The bank [signed off] on our house loan yesterday.|銀行昨天核准了我們的房貸。|sell out;grow up
+Both inspectors must [sign off] on the test sheet before the machine leaves the plant.|機器出廠前，兩位檢驗員都必須在測試表上簽核。|break down;run out
+The quality manager refused to [sign off] on the lot until the cracks were explained.|在裂痕原因說明清楚之前，品質經理拒絕簽核這批貨。|drop out;show up
+Has the auditor [signed off] on our corrective action, or is he still waiting for proof?|稽核員簽核我們的矯正措施了嗎？還是仍在等證明？|wear out;break down
 
-@standard|n./adj.|標準；標準的|1|adj,mat,env
+@standard|n./adj.|標準；標準的|1|adj,mat,env,mech,rd,qc
 Use [standard] bolts whenever possible to reduce cost.|盡量使用標準螺栓，以降低成本。|custom;obsolete
 Our drawings follow the ISO [standard] for symbols and line types.|我們的圖面在符號和線型上遵循 ISO 標準。|custom;obsolete
 The [standard] lead time for this cylinder is four weeks.|這支油壓缸的標準交期是四週。|tangent;concentric
@@ -1374,6 +1511,9 @@ The [standard] allows no more than 0.03 percent sulfur in this steel.|標準規�
 The effluent meets the national [standard], so we may release it.|放流水符合國家標準，所以可以排放。|drought;pollutant
 ISO 14001 is the best-known [standard] for environmental management.|ISO 14001 是最知名的環境管理標準。|landfill;pollutant
 Our report follows the GRI [standards], which most companies use.|我們的報告依循大部分公司採用的 GRI 準則。|chimney;landfill
+A [standard] M8 bolt is in every shop, but an M8.5 bolt must be specially made.|標準的 M8 螺栓每間店都有，但 M8.5 的螺栓得特別訂做。|rare;broken
+The lab followed the ISO [standard] for testing the strength of metal.|實驗室依照測試金屬強度的 ISO 標準進行。|royalty;patent
+ISO 9001 is an international [standard] for quality management systems.|ISO 9001 是品質管理系統的國際標準。|defect;caliper
 
 @custom#1|adj.|客製的；訂製的|2|buy,confuse,adj
 The customer wants a [custom] cylinder with a 1,200 mm stroke.|客戶要一支行程 1,200 mm 的客製油壓缸。|obsolete;tangent
@@ -1436,7 +1576,7 @@ An [ambiguous] drawing leads to parts that do not fit.|不明確的圖面會做�
 Writing the word "approximately" in a note makes the tolerance [ambiguous].|在註記裡寫「大約」這個詞，會讓公差變得不明確。|interchangeable;metric
 If anything on the drawing is [ambiguous], ask before you cut metal.|圖面上有任何不明確的地方，開始加工前先問清楚。|interchangeable;metric
 
-@missing|adj.|缺少的；遺漏的；不見的|1|adj,ship,weather
+@missing|adj.|缺少的；遺漏的；不見的|1|adj,ship,weather,mail,qc,shop
 A dimension is [missing] for the slot width.|長槽孔寬度少標了一個尺寸。|horizontal;metric
 Two bolts were [missing] from the shipment, so we could not finish the assembly.|這批貨少了兩顆螺栓，所以我們沒辦法完成組裝。|horizontal;metric
 The [missing] tolerance caused an argument with the supplier.|漏標的公差引起跟供應商的爭執。|horizontal;tangent
@@ -1446,8 +1586,14 @@ The [missing] cover allowed dust to get into the gearbox.|少了蓋子，灰塵�
 Two climbers have been [missing] since the avalanche on Friday, and teams are looking for them.|兩名登山客從週五雪崩後就失蹤，搜救隊正在尋找。|injured;safe
 The names of the [missing] people are on a list at the shelter; no one knows where they are.|失蹤者的名單貼在避難所，沒有人知道他們在哪裡。|rescued;homeless
 A roof panel is [missing] after the storm; the wind must have blown it away.|暴風雨後少了一片屋頂板，一定是被風吹走了。|soaked;dusty
+Page 3 is [missing] from the PDF you sent; it jumps from page 2 to page 4.|您寄來的 PDF 少了第三頁，從第二頁直接跳到第四頁。|blurry;extra
+Your email mentions an attachment, but the file is [missing].|您的信提到有附件，但檔案不見了。|heavy;urgent
+The camera checks each assembly and stops the line if a screw is [missing].|相機會檢查每個組件，如果少了螺絲就會停線。|acceptable;certified
+One signature is [missing] from the inspection report, so we cannot release the lot.|檢驗報告上少了一個簽名，所以我們不能放行這批貨。|defective;stable
+One shoe is [missing]; there is only a left shoe in the box.|少了一隻鞋，盒子裡只有左腳的。|tight;comfortable
+Two buttons are [missing] from this shirt, so I can't close it.|這件襯衫少了兩顆鈕扣，所以扣不起來。|visible;available
 
-@confidential|adj.|機密的|2|confuse,adj,expo,rd
+@confidential|adj.|機密的|2|confuse,adj,expo,rd,mail,it
 This drawing is [confidential] and may not be shared with third parties.|這張圖面屬於機密，不得提供給第三方。|interchangeable;metric
 The title block has a [confidential] notice from our company.|標題欄有一段本公司的機密聲明。|interchangeable;metric
 Mark the file "[confidential]" before you send it to the supplier.|寄給供應商之前，在檔案上標註「機密」。|interchangeable;tangent
@@ -1483,7 +1629,7 @@ We [modified] the prototype twice before it passed the noise test.|樣機修改�
 If we [modify] the hook a little, it will no longer infringe their claim.|如果把掛鉤稍微修改一下，就不會再侵害他們的請求項。|imitate;publish
 The examiner asked us to [modify] claim 3, because one word was not clear.|審查委員要求我們修改請求項 3，因為有一個詞不清楚。|infringe;imitate
 
-@update|v./n.|更新；最新消息|1|verb,it
+@update|v./n.|更新；最新消息|1|verb,it,mail,call
 Please [update] the BOM after the ECN is approved.|ECN 核准後，請更新 BOM。|zoom;knurl
 The drawing views did not [update] after the model changed.|模型改了之後，圖面視圖沒有更新。|knurl;deburr
 Download the latest software [update] before the test.|測試前先下載最新的軟體更新。|knurl;deburr
@@ -1492,3 +1638,586 @@ Remember to [update] the revision letter in the title block.|記得更新標題�
 Our price list for spare parts is [updated] every January.|我們的備品價目表每年一月更新。|knurl;deburr
 The app will close for a minute to install the [update].|app 會關閉一分鐘來安裝更新。|keyboard;password
 Windows [updated] itself last night and restarted my computer.|Windows 昨晚自動更新，還把我的電腦重新啟動。|scroll;print
+Do you have any [update] on our order? We haven't heard from you for two weeks.|我們的訂單有最新消息嗎？我們已經兩週沒收到您的消息了。|influence;signature
+There is no new [update] from the factory yet; I will write to you again tomorrow.|工廠那邊還沒有新消息，我明天會再寫信給您。|recipient;typo
+Please [update] the mailing list, because two of the people on it have left.|請更新郵寄名單，因為裡面有兩個人已經離職了。|translate;repeat
+Let's start the call with a quick [update] on the test results.|我們先快速說明測試結果的最新進度，再開始通話。|break;song
+The app needs an [update], so I can't join the meeting for two more minutes.|這個 app 需要更新，所以我還要兩分鐘才能加入會議。|agenda;invitation
+I'll call you every Friday to [update] you on our progress.|我每週五會打電話向你報告最新進度。|explain;repeat
+
+@draw|v.|畫；繪製|1
+[Draw] a circle around the hole that needs to be moved.|在需要移動的孔外面畫一個圓圈。|measure;tighten
+She [drew] the bracket in CAD and sent the file this morning.|她用 CAD 畫好支架，今天早上把檔案寄出去了。|machine;weld
+Use a pencil and a ruler to [draw] a straight line on the paper.|用鉛筆和尺在紙上畫一條直線。|cut;read
+My boss [draws] his ideas on the whiteboard because pictures are faster than words.|我主管會把構想畫在白板上，因為圖比文字快。|erase;hide
+Before CAD, engineers [drew] every part by hand with pens and rulers.|在 CAD 出現之前，工程師用筆和尺手工繪製每個零件。|print;scan
+The front view is already [drawn]; now add the side view next to it.|前視圖已經畫好了，現在在旁邊加上側視圖。|delete;polish
+
+@dimension line|n.|尺寸線|1
+The [dimension line] has an arrow at each end and a number in the middle.|尺寸線兩端各有一個箭頭，中間有一個數字。|centerline;hidden line
+Write the value 25 above the [dimension line], halfway between the two arrows.|把數值 25 寫在尺寸線上方、兩個箭頭的正中間。|centerline;cutting plane line
+The two extension lines are 40 mm apart, and the [dimension line] runs between them.|兩條延伸線相距 40 mm，尺寸線就畫在它們之間。|leader line;hidden line
+Keep the first [dimension line] about 10 mm from the outline so that the number is easy to read.|第一條尺寸線要離輪廓約 10 mm，數字才容易看清楚。|centerline;title block
+The arrows of the [dimension line] should touch the extension lines.|尺寸線的箭頭應該碰到延伸線。|hidden line;centerline
+Place the shorter [dimension line] closer to the part and the overall length outside it.|較短的尺寸線放在靠近零件的地方，總長放在外側。|title block;hatching
+
+@extension line|n.|尺寸界線；延伸線|1
+Each [extension line] starts just off the edge of the part and goes past the dimension line.|每條延伸線都從零件邊緣外一點點開始，並超出尺寸線。|leader line;hidden line
+Leave a small gap between the outline and the [extension line] so that they do not look connected.|輪廓和延伸線之間要留一點空隙，才不會看起來連在一起。|hidden line;centerline
+Two [extension lines] mark the ends of the length, and the dimension line runs between them.|兩條延伸線標出長度的兩端，尺寸線則畫在它們之間。|leader line;hidden line
+The arrow of the dimension line ends at the [extension line].|尺寸線的箭頭停在延伸線上。|hatching;title block
+An [extension line] carries the edge of the part out to where the dimension is placed.|延伸線把零件的邊緣引出到標註尺寸的位置。|hidden line;break line
+The dimension sits outside the view, so its two [extension lines] must lead back to the edges being measured.|尺寸放在視圖外面，所以兩條延伸線必須連回被量測的邊緣。|centerline;hidden line
+
+@bottom view|n.|仰視圖；下視圖|1
+The [bottom view] shows the four feet under the machine base.|仰視圖呈現機座底下的四個腳座。|top view;section view
+In third-angle projection, the [bottom view] is placed below the front view.|在第三角法中，仰視圖放在前視圖的下方。|top view;side view
+These holes are drilled from below, so dimension them in the [bottom view].|這些孔是從下面鑽的，所以要標在仰視圖上。|top view;front view
+Look at the part from underneath, and you will see the [bottom view].|從零件下方往上看，看到的就是仰視圖。|top view;side view
+The drain plug is under the tank, so it appears in the [bottom view].|洩油塞在油箱底下，所以會出現在仰視圖上。|top view;title block
+Add a [bottom view] because the grooves on the underside are hard to understand.|底面的溝槽不好理解，請加一張仰視圖。|top view;front view
+
+@drawing number|n.|圖號|1
+The [drawing number] is in the title block, just above the revision letter.|圖號在標題欄裡，就在版次字母的上方。|phone number;tracking number
+Two different drawings must never have the same [drawing number].|兩張不同的圖面絕對不能用同一個圖號。|scale;material
+Please tell me the [drawing number], and I will find the drawing in PDM.|請告訴我圖號，我會在 PDM 裡找出那張圖。|line weight;surface finish
+Write the [drawing number] and revision on the PO so the shop uses the right drawing.|請在訂單上寫明圖號和版次，加工廠才會用對的圖。|phone number;deadline
+The supplier quoted the wrong part because one digit of the [drawing number] was missing.|供應商報錯零件，因為圖號少了一碼。|line weight;scale
+A new drawing gets the next free [drawing number] from the system.|新圖面會從系統取得下一個可用的圖號。|phone number;paper size
+
+@part name|n.|零件名稱|1
+The [part name] in the title block is "Mounting Bracket".|標題欄裡的零件名稱是「安裝支架」。|part number;drawing number
+Use a clear [part name], such as "Upper Cover", instead of just "Part 1".|請用清楚的零件名稱，例如「上蓋」，不要只寫「零件 1」。|scale;serial number
+The [part name] is "Piston Rod" in English and 活塞桿 in Chinese.|零件名稱英文是「Piston Rod」，中文是「活塞桿」。|part number;revision
+The [part name] says "Cover", but the drawing clearly shows a shaft.|零件名稱寫的是「蓋子」，但圖面明明是一支軸。|general tolerance;scale
+Many brackets share one [part name], so use the number to order the right one.|很多支架用同一個零件名稱，所以請用料號來訂購正確的那個。|part number;serial number
+Please translate each [part name] in the BOM into English for the customer.|請幫客戶把 BOM 裡的每個零件名稱翻成英文。|part number;quantity
+
+@file name|n.|檔名|1
+Add the date to the [file name], for example "layout_0512.pdf".|檔名裡請加上日期，例如「layout_0512.pdf」。|password;line weight
+Do not use spaces or special symbols in the [file name], or the server cannot open it.|檔名不要用空格或特殊符號，不然伺服器會打不開。|line weight;user name
+The [file name] ends in ".step", so it is a 3D model.|檔名結尾是「.step」，所以這是 3D 模型。|password;part name
+I can't find the drawing because someone changed the [file name].|有人改了檔名，所以我找不到那張圖。|line weight;font
+Two files in the same folder cannot have the same [file name].|同一個資料夾裡的兩個檔案不能用相同的檔名。|size;date
+The [file name] should include the drawing number, so we can search for the PDF easily.|檔名應該包含圖號，這樣我們才容易搜尋到 PDF。|password;user name
+
+@mark|n./v.|記號；標記|1|qc
+Put a red [mark] next to every dimension that is wrong.|在每個錯誤的尺寸旁邊做一個紅色記號。|screw;hole
+I [marked] the wrong dimensions in red, so you can see them quickly.|我把錯誤的尺寸用紅色標出來，讓你能很快看到。|measure;machine
+[Mark] the center of the hole with a pen before you drill it.|鑽孔之前，先用筆標出孔的中心。|tighten;polish
+There is a small [mark] on the shaft that shows where the key goes.|軸上有一個小記號，標示鍵要裝在哪裡。|line weight;scale
+The changed areas are [marked] with a triangle on the drawing.|修改過的地方在圖面上用三角形標示。|weld;delete
+The inspector puts a check [mark] beside each dimension after measuring it.|檢驗員量完每個尺寸後，會在旁邊打一個勾。|scale;bolt
+Put a red [mark] on each rejected part, so that nobody uses it by mistake.|在每個不合格的零件上做紅色記號，以免有人誤用。|sample;dent
+The paint [mark] on the bolt head shows that it has already been tightened.|螺栓頭上的漆記表示它已經鎖緊了。|defect;thread
+Make a small [mark] with a pen next to the scratch, so I can find it.|用筆在刮痕旁邊做個小記號，這樣我才找得到。|gauge;burr
+
+@thread size|n.|螺紋規格|1
+The [thread size] is M8, so use an M8 bolt.|螺紋規格是 M8，所以要用 M8 的螺栓。|sheet size;surface finish
+The drawing says the hole is tapped but gives no [thread size], so we cannot choose a bolt.|圖面說這個孔要攻牙，卻沒有標螺紋規格，所以我們沒辦法選螺栓。|sheet size;part name
+What [thread size] is this hole, M10 or M12?|這個孔的螺紋規格是多少，M10 還是 M12？|surface finish;paper size
+Check the [thread size] with a thread gauge before you order the bolts.|訂螺栓之前，先用螺紋規確認螺紋規格。|surface finish;wall thickness
+We changed the [thread size] from M6 to M8 because the bolts kept breaking.|因為螺栓一直斷，我們把螺紋規格從 M6 改成 M8。|corner radius;scale
+Different ports have different [thread sizes], such as G1/4 and G3/8.|不同的油口有不同的螺紋規格，例如 G1/4 和 G3/8。|line weight;paper size
+
+@shape|n.|形狀|1|math,plastic
+The plate has the [shape] of a triangle, with one hole in each corner.|這塊板是三角形的，每個角各有一個孔。|weight;color
+A round [shape] is easier to turn on a lathe than a square one.|圓形的東西比方形的更容易在車床上加工。|scale;color
+The front view shows the [shape] of the part, but not how thick it is.|前視圖呈現零件的形狀，但看不出它有多厚。|thickness;weight
+We changed the [shape] of the handle from square to round.|我們把把手的形狀從方形改成圓形。|material;price
+The gasket must have the same [shape] as the cover, with the same corners and holes.|墊片的形狀必須和蓋子一樣，有相同的轉角和孔。|material;weight
+Heat bent the plate out of [shape], so it no longer sits flat.|熱讓板子變形了，所以它不再能平放。|color;scale
+The two parts weigh the same, but their [shapes] differ: one is round and one is square.|這兩個零件一樣重，但形狀不同：一個是圓的，一個是方的。|temperature;speed
+What [shape] is the hole in the plate, round or square?|板子上的孔是什麼形狀，圓的還是方的？|color;depth
+A hexagon is a [shape] with six sides.|六邊形是有六個邊的形狀。|number;distance
+The melt takes the [shape] of the cavity as it cools and hardens.|熔膠冷卻硬化時，就會變成模穴的形狀。|weight;speed
+The heated clip lost its [shape] and became flat instead of curved.|加熱過的夾子變形了，變成平的而不是彎的。|label;color
+Because of its round [shape], the bottle rolls off the table easily.|因為形狀是圓的，這個瓶子很容易從桌上滾下來。|label;price
+
+@spacing|n.|間距；間隔|1
+The [spacing] between the holes is 25 mm from center to center.|孔與孔的間距是中心到中心 25 mm。|diameter;weight
+Ten holes in a row with equal [spacing] need only one note on the drawing.|一排十個等間距的孔，在圖面上只需要一個註記。|hardness;thickness
+Increase the [spacing] between the two sensors so they do not touch each other.|把兩個感測器的間距加大，讓它們不會互相碰到。|roughness;weight
+The bolts are at 60-degree [spacing] around the flange, so there are six of them.|螺栓以 60 度的間隔排在法蘭上，所以共有六支。|thread depth;torque
+The lines of text are too close together, so please use wider [spacing].|文字的行與行太近了，請用寬一點的間距。|scale;color
+The [spacing] of the shelves is 300 mm, enough room for one box on each level.|層板的間距是 300 mm，每一層剛好夠放一個箱子。|roughness;tolerance
+
+@curved|adj.|彎曲的；弧形的|1
+Use an arc to draw the [curved] edge, not a straight line.|弧形的邊要用圓弧畫，不要用直線。|flat;vertical
+The [curved] surface follows the shape of the pipe, so the clamp fits around it.|弧形的表面貼合管子的形狀，所以管夾能包住它。|flat;straight
+The cover is [curved] like a bow, so it will not lie flat on the table.|這個蓋子像弓一樣彎曲，所以沒辦法平放在桌上。|flat;rectangular
+A ruler cannot measure a [curved] line, but a soft tape can follow it.|尺沒辦法量彎曲的線，但軟尺可以順著它量。|straight;horizontal
+Water runs off the [curved] roof on both sides because its middle is the highest point.|水會從弧形屋頂的兩側流下，因為中間是最高點。|flat;horizontal
+The arms of the chair are [curved], with no straight lines or corners at all.|椅子的扶手是弧形的，完全沒有直線或直角。|straight;square
+
+@sharp edge|n.|銳邊；尖角|1
+Remove all [sharp edges] so that nobody cuts their hands.|去除所有銳邊，才不會有人割傷手。|round corner;blind hole
+The [sharp edge] of the plate cut my glove.|板子的銳邊割破了我的手套。|center distance;title block
+The O-ring was damaged because it passed over a [sharp edge] during assembly.|O 型環受損，因為組裝時它經過了一處尖角。|round corner;hidden line
+Add a 0.5 mm chamfer to break the [sharp edges].|加 0.5 mm 的倒角，把銳邊去掉。|blind hole;tapped hole
+The note says "Break all [sharp edges]" because sheet metal parts can cut people.|註記寫「所有銳邊須倒鈍」，因為鈑金件可能會割傷人。|blind hole;bend line
+A cable that rubs against a [sharp edge] will soon be cut through.|電纜如果一直磨到銳邊，很快就會被割斷。|round corner;center distance
+
+@overall length|n.|總長|1
+The [overall length] of the shaft, from one end to the other, is 250 mm.|這支軸從一端到另一端的總長是 250 mm。|thread depth;wall thickness
+Add the three steps, 20, 50 and 30 mm, and the [overall length] is 100 mm.|把 20、50、30 mm 三段加起來，總長就是 100 mm。|diameter;corner radius
+The [overall length] of the machine is 3 m, so it will not fit in a 2.5 m container.|機器總長 3 公尺，所以放不進 2.5 公尺的貨櫃。|corner radius;wall thickness
+Give the [overall length] so that the shop knows how long to cut the bar.|請標出總長，讓加工廠知道棒材要切多長。|corner radius;surface finish
+With the rod fully extended, the [overall length] of the cylinder grows from 550 to 900 mm.|活塞桿完全伸出時，油壓缸的總長會從 550 mm 增加到 900 mm。|inner diameter;wall thickness
+Put the [overall length] outside the shorter dimensions, farthest from the part.|總長要放在較短尺寸的外側，離零件最遠的位置。|surface finish;title block
+
+@cutting plane line|n.|割面線；剖切線|2
+The [cutting plane line] shows where the part is cut for section A-A.|割面線標示 A-A 剖面是從零件的哪裡切開。|dimension line;extension line
+Letters at both ends of the [cutting plane line] match the name of the section view.|割面線兩端的字母對應剖視圖的名稱。|hidden line;extension line
+Arrows on the [cutting plane line] show which way you look at the section.|割面線上的箭頭表示觀看剖面的方向。|extension line;hidden line
+Move the [cutting plane line] so that the section passes through both ports.|移動割面線，讓剖面同時通過兩個油口。|dimension line;title block
+The section view was wrong because the [cutting plane line] missed the center of the hole.|剖視圖不對，因為割面線沒有通過孔的中心。|dimension line;leader line
+Without a [cutting plane line], nobody can tell where section B-B was taken.|沒有割面線，就沒人知道 B-B 剖面是從哪裡剖的。|hidden line;dimension line
+
+@enlarged view|n.|放大圖|2
+The groove is only 1 mm wide, so show it in the [enlarged view] at 5:1.|這個溝槽只有 1 mm 寬，所以請用 5:1 的放大圖表示。|bottom view;front view
+The text looks tiny here, but it is five times bigger in the [enlarged view].|這裡的字看起來很小，但在放大圖裡大了五倍。|top view;side view
+Draw a circle around the tiny feature, and put its [enlarged view] beside the main view.|在細小的特徵外畫一個圓圈，並把它的放大圖放在主視圖旁邊。|bottom view;title block
+At 4:1, the [enlarged view] makes the shape of the tiny groove easy to see.|4:1 的放大圖讓細小溝槽的形狀一目了然。|front view;general notes
+Detail C is the [enlarged view], so everything in it looks five times bigger than in the other views.|詳圖 C 是放大圖，所以裡面的東西看起來都比其他視圖大五倍。|side view;front view
+The chamfer looks like a dot at 1:1, so we need its [enlarged view] to read the angle.|倒角在 1:1 下看起來像一個點，所以需要它的放大圖才能看清角度。|parts list;bottom view
+
+@revision history|n.|版次紀錄；改版紀錄|2
+The [revision history] lists every change to the drawing, with its date.|版次紀錄列出圖面的每次修改和日期。|parts list;hole table
+According to the [revision history], the hole was moved in Rev. C last May.|根據改版紀錄，這個孔是去年五月在 C 版移動的。|title block;hole table
+Look at the [revision history] to see who changed the material and when.|查看改版紀錄，就知道是誰在什麼時候改了材質。|parts list;surface finish
+Every time you release a new version, add one line to the [revision history].|每次發行新版時，都要在版次紀錄裡加一行。|bill;hole table
+The [revision history] shows that this part has been changed four times since 2019.|版次紀錄顯示，這個零件從 2019 年以來改過四次。|parts list;feature control frame
+Rev. A should be the first line in the [revision history].|A 版應該是版次紀錄的第一行。|hole table;tolerance zone
+
+@general notes|n.|一般註記；通用說明|2
+The [general notes] apply to the whole drawing, not just to one hole.|一般註記適用於整張圖面，而不只是某一個孔。|leader line;hole callout
+"Remove all burrs" is written in the [general notes] near the title block.|「去除所有毛邊」寫在標題欄附近的一般註記裡。|centerline;tolerance zone
+Read the [general notes] first, because they tell you the rules for every feature.|先看一般註記，因為它們說明了所有特徵適用的規則。|dimension line;hatching
+Instead of repeating the same sentence at every hole, put it once in the [general notes].|與其在每個孔都重複同一句話，不如在一般註記裡寫一次就好。|dimension line;leader line
+Number the [general notes] from 1 to 8 so we can talk about each sentence easily.|把一般註記從 1 編號到 8，這樣每一條都方便討論。|hidden line;hatching
+The supplier did not read the [general notes], so the parts came without oil or labels.|供應商沒有看一般註記，所以零件來的時候沒上油也沒貼標籤。|centerline;tolerance zone
+
+@welding symbol|n.|焊接符號|2
+The [welding symbol] tells the welder what type of weld to make and how big.|焊接符號告訴焊工要焊哪一種焊道、尺寸多大。|datum symbol;title block
+A small triangle on the [welding symbol] means a fillet weld.|焊接符號上的小三角形代表填角焊。|surface finish symbol;hole callout
+The flag on the [welding symbol] means the joint is welded on site.|焊接符號上的旗子表示這個接頭要在現場焊接。|datum symbol;hole callout
+There is no [welding symbol] on this joint, so the shop does not know how to join the plates.|這個接頭沒有焊接符號，所以工廠不知道要怎麼把板子接起來。|hole table;thread size
+The circle on the [welding symbol] means weld all around the tube.|焊接符號上的圓圈表示要沿著管子全周焊接。|hole callout;datum symbol
+The number beside the triangle in the [welding symbol] is the size of the weld.|焊接符號裡三角形旁邊的數字是焊道的尺寸。|title block;datum symbol
+
+@position tolerance|n.|位置度公差|2
+A [position tolerance] controls how far the hole center can move from its true position.|位置度公差控制孔中心可以偏離理論正確位置多遠。|surface finish;profile tolerance
+The [position tolerance] of the bolt holes is 0.2, so all four bolts will go in.|螺栓孔的位置度公差是 0.2，所以四支螺栓都鎖得進去。|surface finish;hardness
+The hole has the right size, but its center is off, so it fails the [position tolerance].|孔的尺寸正確，但中心偏了，所以不符合位置度公差。|flatness;surface finish
+To check the [position tolerance], the CMM compares the real hole center with the theoretical one.|檢查位置度公差時，三次元會比較實際孔中心和理論孔中心。|roundness;straightness
+Add a [position tolerance] of 0.1 to locate the holes from datums A, B and C.|加上 0.1 的位置度公差，以基準 A、B、C 來定位這些孔。|surface roughness;flatness
+The symbol for [position tolerance] is a circle with a cross through it.|位置度公差的符號是一個圓加上穿過它的十字。|parallelism;flatness
+
+@bilateral tolerance|n.|雙向公差|2
+"30 ± 0.1" is a [bilateral tolerance], because the size can be larger or smaller.|「30 ± 0.1」是雙向公差，因為尺寸可以偏大也可以偏小。|unilateral tolerance;basic dimension
+With a [bilateral tolerance], the size may vary in both directions from the nominal.|採用雙向公差時，尺寸可以從標稱值往兩個方向變動。|unilateral tolerance;reference dimension
+The limits are 19.95 and 20.05, so this is a [bilateral tolerance] around 20.|上下限是 20.05 和 19.95，所以這是以 20 為中心的雙向公差。|unilateral tolerance;basic dimension
+We changed +0.2/0 to ±0.1, which made it a [bilateral tolerance].|我們把 +0.2/0 改成 ±0.1，它就變成了雙向公差。|unilateral tolerance;reference dimension
+A plus-minus sign usually means that a [bilateral tolerance] is used.|正負號通常表示採用雙向公差。|unilateral tolerance;profile tolerance
+Give this length a [bilateral tolerance], since a little too long or too short is fine.|這個長度請用雙向公差，因為稍長或稍短都沒關係。|unilateral tolerance;basic dimension
+
+@profile tolerance|n.|輪廓度公差|2
+Use a [profile tolerance] to control the shape of the curved surface.|用輪廓度公差來控制這個曲面的形狀。|position tolerance;thread size
+A [profile tolerance] of 0.2 lets the curved surface lie up to 0.1 mm on either side of the CAD shape.|0.2 的輪廓度公差容許曲面在 CAD 形狀的兩側各偏離最多 0.1 mm。|thread depth;hardness
+The edge of the cam is not a simple arc, so give it a [profile tolerance].|凸輪的邊緣不是單純的圓弧，所以要給它輪廓度公差。|position tolerance;roundness
+We scanned the blade and compared its whole outline with the model to check the [profile tolerance].|我們掃描葉片，把整個輪廓和模型比對，以檢查輪廓度公差。|thread depth;position tolerance
+A [profile tolerance] can control a line or a whole surface, even an irregular one.|輪廓度公差可以控制一條線或整個面，連不規則的也行。|roundness;thread depth
+The symbol for the [profile tolerance] of a surface looks like a half circle with a flat bottom.|面輪廓度公差的符號看起來像一個底部平的半圓。|position tolerance;flatness
+
+@coarse thread|n.|粗牙|2
+M10 x 1.5 is a [coarse thread], while M10 x 1.25 is a fine thread.|M10 x 1.5 是粗牙，M10 x 1.25 則是細牙。|left-hand thread;blind hole
+If the drawing only says "M8" with no pitch, it means the [coarse thread].|如果圖面只寫「M8」而沒有標牙距，指的就是粗牙。|left-hand thread;fine thread
+A [coarse thread] has a larger pitch, so the bolt goes in with fewer turns.|粗牙的牙距較大，所以螺栓轉較少圈就能鎖入。|fine thread;knurl
+We use a [coarse thread] in soft aluminum because its bigger teeth are harder to strip.|軟的鋁材我們用粗牙，因為牙比較大，不容易滑牙。|fine thread;keyway
+The bolt goes in quickly because its [coarse thread] has few turns per centimeter.|這支螺栓鎖得很快，因為它的粗牙每公分的圈數很少。|fine thread;countersink
+A little dirt will not jam a [coarse thread], since there is more space between the teeth.|一點髒汙不會卡死粗牙，因為牙與牙之間的空間比較大。|fine thread;knurl
+
+@fine thread|n.|細牙|2
+A [fine thread] has a smaller pitch than a coarse thread of the same diameter.|同樣直徑下，細牙的牙距比粗牙小。|left-hand thread;blind hole
+The adjusting screw uses a [fine thread], so one turn moves it only 0.5 mm.|調整螺絲用細牙，所以轉一圈只移動 0.5 mm。|coarse thread;tapped hole
+Always write the pitch for a [fine thread], for example M12 x 1.25.|細牙一定要寫出牙距，例如 M12 x 1.25。|coarse thread;chamfer
+The wall is thin, so choose a [fine thread] to fit more turns into the short depth.|壁很薄，所以要選細牙，在很短的深度裡容納更多牙數。|coarse thread;countersink
+M10 usually has a 1.5 mm pitch, but this [fine thread] has only 1 mm.|M10 的牙距通常是 1.5 mm，但這個細牙只有 1 mm。|coarse thread;knurl
+Because its pitch is so small, a [fine thread] takes many turns to tighten.|因為牙距很小，細牙要轉很多圈才能鎖緊。|coarse thread;keyway
+
+@thread depth|n.|螺紋深度|2
+The hole is 25 mm deep, but the [thread depth] is only 20 mm.|孔深 25 mm，但螺紋深度只有 20 mm。|overall length;corner radius
+The bolt stopped before it was tight because the [thread depth] was too short.|螺栓還沒鎖緊就停住了，因為螺紋深度不夠。|corner radius;surface finish
+Drill a little deeper than the [thread depth] so the tap does not hit the bottom.|鑽孔要比螺紋深度再深一點，絲攻才不會碰到底。|wall thickness;outer diameter
+"M6 ↧ 12" means an M6 tapped hole with a [thread depth] of 12 mm.|「M6 ↧ 12」表示 M6 螺紋孔，螺紋深度 12 mm。|corner radius;outer diameter
+In aluminum, we use a [thread depth] of about twice the bolt diameter.|在鋁材上，我們採用的螺紋深度大約是螺栓直徑的兩倍。|line weight;surface finish
+Screw the gauge in until it stops, and count the turns to find the [thread depth].|把螺紋規鎖到底，數一數圈數，就能知道螺紋深度。|wall thickness;corner radius
+
+@slotted hole|n.|長孔；腰形孔|2
+Use a [slotted hole] so that the bolt can slide left and right for adjustment.|用長孔，讓螺栓可以左右滑動來調整。|tapped hole;blind hole
+The [slotted hole] is 9 mm wide and 20 mm long, with round ends.|這個長孔寬 9 mm、長 20 mm，兩端是圓的。|blind hole;countersink
+Loosen the bolt, move the motor along the [slotted hole], and set the belt tension.|鬆開螺栓，沿著長孔移動馬達，調整皮帶張力。|tapped hole;title block
+The sensor bracket has a [slotted hole], so its height can be adjusted by 10 mm.|感測器支架有一個長孔，所以高度可以調整 10 mm。|tapped hole;blind hole
+A [slotted hole] is longer than it is wide, so give both dimensions.|長孔的長度大於寬度，所以兩個尺寸都要標。|tapped hole;blind hole
+One hole is round to fix the position, and the other is a [slotted hole] to allow for error.|一個孔是圓的，用來固定位置，另一個是長孔，用來容許誤差。|blind hole;tapped hole
+
+@corner radius|n.|轉角圓角半徑|2
+The pocket has a [corner radius] of 5 mm, so a 10 mm end mill can reach it.|這個口袋的轉角半徑是 5 mm，所以直徑 10 mm 的端銑刀做得到。|thread size;thread depth
+A larger [corner radius] reduces stress where the two walls meet.|轉角半徑越大，兩面壁相接處的應力就越小。|overall length;thread depth
+The cutter is round, so an inside corner always has some [corner radius].|刀具是圓的，所以內轉角一定會有一點圓角半徑。|line weight;thread size
+A [corner radius] of zero is impossible here, since the tool cannot make a perfectly sharp corner.|這裡的轉角半徑不可能是零，因為刀具做不出完全尖銳的轉角。|roughness;line weight
+The cover does not fit into the pocket because its [corner radius] is smaller than that of the pocket.|蓋板放不進口袋，因為它的轉角半徑比口袋的小。|thread depth;line weight
+We rounded the four corners of the phone case with a [corner radius] of 8 mm.|我們把手機殼的四個角做成半徑 8 mm 的圓角。|thread depth;wall thickness
+
+@flat pattern|n.|（鈑金）展開圖|2
+The laser cutter needs the [flat pattern], not the bent part.|雷射切割機需要的是展開圖，不是折好的零件。|section view;hole table
+The [flat pattern] shows the sheet metal part before it is bent.|展開圖呈現鈑金件折彎之前的樣子。|exploded view;title block
+CAD unfolds the bracket and creates a [flat pattern] with the bend lines.|CAD 會把支架攤平，產生帶有折彎線的展開圖。|section view;break line
+The size of the [flat pattern] depends on the bend radius and the thickness of the sheet.|展開圖的大小取決於折彎半徑和板厚。|title block;hole callout
+Please send the [flat pattern] as a DXF so we can cut the sheet and bend it later.|請提供 DXF 格式的展開圖，讓我們先切板，之後再折彎。|exploded view;parts list
+If you unfold a paper box and lay it on the table, you see its [flat pattern].|把紙盒拆開攤在桌上，看到的就是它的展開圖。|section view;centerline
+
+@interference check|n.|干涉檢查|2
+Run the [interference check] to see whether any parts overlap in the assembly.|執行干涉檢查，看看組立件裡有沒有零件重疊。|heat treatment;spell check
+The [interference check] found that the bolt head goes 2 mm into the cover.|干涉檢查發現螺栓頭會撞進蓋子 2 mm。|spell check;heat treatment
+Before we release the design, finish the [interference check] so that nothing hits the door.|發行設計之前要完成干涉檢查，確保沒有東西會撞到門。|credit check;surface treatment
+The parts looked fine on screen, but the [interference check] showed that two of them shared the same space.|零件在螢幕上看起來沒問題，但干涉檢查顯示有兩個零件佔了同一個空間。|title block;spell check
+We skipped the [interference check], so nobody noticed that the pipe passed through the frame.|我們略過了干涉檢查，所以沒人發現管子穿過了機架。|heat treatment;credit check
+Open the robot arm fully and repeat the [interference check], since it may touch the wall.|把機械手臂完全伸展，再做一次干涉檢查，因為它可能會碰到牆。|spell check;surface treatment
+
+@not to scale|phr.|未按比例繪製|2
+This sketch is [not to scale], so do not measure anything from it.|這張草圖未按比例繪製，所以不要從圖上量任何尺寸。|up to date;approved by
+"NTS" on a drawing means "[not to scale]".|圖面上的「NTS」表示「未按比例繪製」。|checked by;all around
+The gap looks huge on the picture only because the picture is [not to scale].|間隙在圖上看起來很大，只是因為這張圖沒有照比例畫。|out of stock;drawn by
+The map is [not to scale], so the two cities may be farther apart than they look.|這張地圖未按比例繪製，所以兩座城市的實際距離可能比看起來更遠。|up to date;in stock
+The view is marked [not to scale], so use the written dimensions only.|這個視圖標註為未按比例繪製，所以只能用寫出來的尺寸。|all around;out of stock
+Although the diagram is [not to scale], the written numbers are correct.|這張示意圖雖然沒有照比例畫，但寫出來的數字是正確的。|drawn by;up to date
+
+@drawn by|phr.|繪圖者|1
+The title block says "[Drawn by]: Kevin", so ask him why he drew it this way.|標題欄寫著「繪圖者：Kevin」，所以去問他為什麼這樣畫。|out of stock;all around
+This drawing was [drawn by] our new engineer on her first day.|這張圖是我們的新工程師第一天上班時畫的。|caused by;powered by
+The name after "[Drawn by]" is the person who made the drawing in CAD.|「繪圖者」後面的名字，是用 CAD 畫這張圖的人。|approved by;checked by
+Your name goes in the "[Drawn by]" box, because you made the drawing.|你的名字要填在「繪圖者」欄位，因為圖是你畫的。|approved by;checked by
+The sketch on the board was [drawn by] the customer to explain his idea.|白板上的草圖是客戶畫的，用來說明他的構想。|powered by;caused by
+The cartoon in the safety poster was [drawn by] a worker who loves art.|安全海報上的漫畫是一位熱愛美術的員工畫的。|caused by;powered by
+
+@checked by|phr.|審圖者|1
+The drawing must be [checked by] a second engineer, who looks for mistakes.|圖面必須由第二位工程師審查，找出錯誤。|caused by;drawn by
+The "[Checked by]" box is for the person who looks for errors before the manager approves.|「審圖者」欄位是給主管核准之前負責找錯誤的人填的。|drawn by;approved by
+Every dimension was [checked by] a senior engineer, and he found two errors.|每個尺寸都由一位資深工程師審過，他找到兩個錯誤。|powered by;caused by
+Amy drew it, Ben reviewed it for mistakes, so write "[Checked by]: Ben".|圖是 Amy 畫的，Ben 審查有沒有錯誤，所以要寫「審圖者：Ben」。|drawn by;powered by
+If nobody signs under "[Checked by]", the errors may go straight to the shop.|如果沒有人在「審圖者」下面簽名，錯誤可能就直接流到現場。|drawn by;not to scale
+My report was [checked by] a coworker, so the spelling mistakes are gone.|我的報告由同事檢查過了，所以拼字錯誤都沒了。|caused by;replaced by
+
+@approved by|phr.|核准者|1
+The manager signs in the "[Approved by]" box to allow the release.|經理在「核准者」欄位簽名，允許發行。|drawn by;caused by
+The drawing cannot be released until it is [approved by] the head of R&D.|圖面要等研發主管核准後才能發行。|drawn by;followed by
+"[Approved by]" is the last box, and the person who signs there gives final permission.|「核准者」是最後一欄，在那裡簽名的人給予最終許可。|drawn by;checked by
+My leave has been [approved by] my boss, so I can take Friday off.|我的假已經由主管核准，所以我星期五可以休假。|caused by;replaced by
+Any purchase over 100,000 dollars must be [approved by] the general manager before we order.|超過十萬元的採購，下單前必須經總經理核准。|followed by;powered by
+The change was [approved by] the customer, who said yes in an email yesterday.|這項變更已獲客戶核准，對方昨天在郵件中同意了。|powered by;caused by
+
+@all around|phr.|全周；四周|1
+Weld [all around] the pipe, not just on one side.|管子要全周焊接，不要只焊一邊。|in stock;up to date
+The note "2 mm gap [all around]" means the gap is the same on every side.|註記「四周間隙 2 mm」表示每一邊的間隙都一樣。|not to scale;in stock
+There are high walls [all around] the factory, so you can only enter by the gate.|工廠四周都有高牆，所以只能從大門進入。|according to;in charge of
+Leave one meter of space [all around] the machine so we can reach every side.|機器四周要留一公尺的空間，讓我們每一面都碰得到。|instead of;ahead of
+A circle on the welding symbol means "weld [all around]".|焊接符號上的圓圈表示「全周焊接」。|drawn by;out of stock
+Put tape [all around] the box so that no side can open.|把箱子四周都貼上膠帶，讓每一面都不會打開。|because of;according to
+
+@break line|n.|斷裂線|2
+The shaft is 3 m long, so use a [break line] to show it shorter on the paper.|這支軸長 3 公尺，所以用斷裂線在圖紙上縮短表示。|centerline;title block
+The [break line] shows that the middle part of the long bar has been left out.|斷裂線表示這支長棒的中間部分被省略了。|dimension line;datum
+A wavy [break line] marks where the part has been cut short in the drawing.|波浪形的斷裂線標示零件在圖上被截短的位置。|centerline;dimension line
+Although the [break line] shortens the view, the dimension still gives the real length.|雖然斷裂線把視圖縮短了，尺寸標的仍然是實際長度。|leader line;datum
+The two ends of the pipe matter, but the middle is all the same, so add a [break line].|管子的兩端才重要，中間都一樣，所以加一條斷裂線來省略。|dimension line;welding symbol
+Without a [break line], this 6 m rail would not fit on an A3 sheet at 1:1.|如果不用斷裂線，這條 6 公尺的軌道以 1:1 畫不進 A3 圖紙。|leader line;centerline
+
+@phantom line|n.|假想線（兩點鏈線）|2
+A [phantom line] has one long dash followed by two short dashes.|假想線是一長劃接兩短劃。|centerline;hidden line
+Use a [phantom line] to show the other position of the moving arm.|用假想線表示活動臂的另一個位置。|dimension line;extension line
+The next machine is not our part, so draw it with [phantom lines] for reference.|旁邊那台機器不是我們的零件，所以用假想線畫出來供參考。|dimension line;extension line
+The [phantom line] shows where the door will be when it is open.|假想線表示門打開時的位置。|dimension line;title block
+The parts drawn in [phantom lines] are not included; they only show what is around our unit.|用假想線畫的零件不包含在內，只是表示我們機組周圍有什麼。|leader line;hatching
+Unlike a centerline, a [phantom line] has two short dashes between the long ones.|和中心線不同，假想線的長劃之間有兩個短劃。|hidden line;leader line
+
+@broken-out section|n.|局部剖視圖|2
+A [broken-out section] cuts away only a small area to show the hidden hole.|局部剖視圖只切掉一小塊區域，露出隱藏的孔。|half section;bottom view
+We only need to see one screw inside, so use a [broken-out section] instead of a full section.|我們只需要看裡面的一支螺絲，所以用局部剖視圖，不用全剖視圖。|top view;hole table
+An irregular thin line shows the edge of the [broken-out section].|一條不規則的細線標示局部剖視圖的邊界。|half section;parts list
+Most of the view stays normal, and the [broken-out section] opens just one corner of the housing.|視圖大部分保持原樣，局部剖視圖只剖開外殼的一角。|half section;bottom view
+It looks as if a small piece were torn off the part, so this is a [broken-out section].|看起來像是零件被撕掉一小塊，所以這是局部剖視圖。|half section;hole table
+Use a [broken-out section] at the keyway so the rest of the shaft stays uncut.|在鍵槽處用局部剖視圖，讓軸的其他部分保持不剖。|half section;bottom view
+
+@half section|n.|半剖視圖|2
+In a [half section], one side shows the inside and the other side shows the outside.|在半剖視圖中，一邊呈現內部，另一邊呈現外形。|top view;broken-out section
+The valve body is symmetric, so a [half section] shows both its inside and its outside.|閥體是對稱的，所以一張半剖視圖就能同時呈現內部和外形。|bottom view;top view
+For a [half section], imagine that one quarter of the part has been cut away.|畫半剖視圖時，想像零件被切掉四分之一。|bottom view;parts list
+The centerline divides the [half section] into a cut side and an uncut side.|中心線把半剖視圖分成剖開的一側和未剖的一側。|exploded view;hole table
+Use a [half section] only when the left and right sides of the part are the same.|只有零件左右兩側相同時，才使用半剖視圖。|parts list;broken-out section
+The hatching covers just the right side of the centerline because this is a [half section].|剖面線只畫在中心線的右側，因為這是半剖視圖。|bottom view;title block
+
+@first-angle projection|n.|第一角法（投影）|2
+In [first-angle projection], the top view is placed below the front view.|在第一角法中，俯視圖放在前視圖的下方。|third-angle projection;baseline dimensioning
+Most European drawings use [first-angle projection], while American ones use third-angle.|多數歐洲圖面用第一角法，美國圖面則用第三角法。|wall thickness;line weight
+The left side view is on the right, so this drawing uses [first-angle projection].|左側視圖放在右邊，所以這張圖用的是第一角法。|third-angle projection;chain dimensioning
+In [first-angle projection], the object sits between the viewer and the projection plane.|在第一角法中，物體位於觀察者和投影面之間。|third-angle projection;heat treatment
+We made the part as a mirror image because we read the [first-angle projection] as third-angle.|我們把零件做成鏡像了，因為把第一角法看成第三角法。|surface texture;baseline dimensioning
+Germany uses [first-angle projection], so their top view is under the front view.|德國採用第一角法，所以他們的俯視圖在前視圖下面。|third-angle projection;chain dimensioning
+
+@oblique view|n.|斜視圖|2
+In this [oblique view], the front face keeps its true shape, and the depth lines go back at an angle.|在這張斜視圖中，正面保持真實形狀，深度線則以某個角度往後延伸。|top view;section view
+The [oblique view] looks 3D, but its front face is drawn flat, just as in the front view.|斜視圖看起來是立體的，但正面是平的畫法，和前視圖一樣。|top view;flat pattern
+On the front face, a circle stays a true circle in the [oblique view], but not in the isometric view.|正面上的圓在斜視圖裡仍是正圓，但在等角圖裡就不是。|bottom view;hole table
+To make the [oblique view], draw the front face first and then add depth lines at 45 degrees.|畫斜視圖時，先畫正面，再加上 45 度的深度線。|top view;flat pattern
+One [oblique view] shows the front, one side and the top of a box in a single picture.|一張斜視圖就能同時呈現盒子的正面、一個側面和頂面。|bottom view;side view
+A quick [oblique view] gives a 3D look without changing the shape of the front.|快速畫一張斜視圖，不改變正面形狀就能有立體感。|section view;side view
+
+@partial view|n.|局部視圖|2
+Only one end of the shaft matters here, so a [partial view] is enough.|這裡只有軸的一端重要，所以畫局部視圖就夠了。|parts list;title block
+A [partial view] shows just one area of the part and leaves out the rest.|局部視圖只呈現零件的某個區域，其餘省略。|title block;revision history
+Draw a [partial view] of the flange instead of repeating the whole machine.|畫法蘭的局部視圖就好，不用把整台機器再畫一次。|parts list;hole table
+The full side view takes too much space, so we replaced it with a [partial view] of the port area.|完整的側視圖太佔空間，所以我們改用油口區域的局部視圖。|parts list;exploded view
+Because this is a [partial view], you cannot see the left end of the cylinder.|因為這是局部視圖，所以看不到油壓缸的左端。|title block;parts list
+A break line marks where the [partial view] stops, since the rest is not drawn.|斷裂線標示局部視圖結束的位置，因為其餘部分沒有畫出來。|parts list;hole table
+
+@drawing border|n.|圖框|2
+The [drawing border] is the thick frame around the edge of the sheet.|圖框就是圖紙邊緣一圈的粗框線。|hatching;leader line
+Keep all views and notes inside the [drawing border], or they may be cut off when printed.|所有視圖和註記都要放在圖框內，不然列印時可能會被切掉。|tolerance zone;hole callout
+The letters and numbers along the [drawing border] help you find an area, such as B4.|圖框邊上的字母和數字可以幫你找到某個區域，例如 B4。|leader line;centerline
+Our template already has the [drawing border] and title block, so just add the views.|我們的範本已經有圖框和標題欄，只要加上視圖就好。|tolerance zone;bend line
+The title block sits in the lower right corner of the [drawing border].|標題欄位於圖框的右下角。|centerline;datum
+The printer cut off part of the [drawing border] because the paper was too small.|紙太小，所以印表機把圖框切掉了一部分。|tolerance zone;center distance
+
+@revision cloud|n.|雲形標記（圈出改版處）|2
+A [revision cloud] around the hole tells the reader that it has just been changed.|孔外圍的雲形標記告訴看圖的人，這裡剛改過。|title block;bolt circle
+Draw a [revision cloud] around every area that is different from Rev. B.|在每個和 B 版不同的地方畫上雲形標記。|parts list;title block
+Only two places have a [revision cloud], so you can find what changed quickly.|只有兩個地方有雲形標記，所以你很快就能找到改了什麼。|centerline;title block
+Remove the old [revision cloud] before you mark the changes for Rev. D.|標示 D 版的修改之前，先把舊的雲形標記刪掉。|parts list;tolerance zone
+The wavy red loop is a [revision cloud], not part of the product.|那個紅色波浪圈是雲形標記，不是產品的一部分。|tapped hole;title block
+The material was changed, but nobody put a [revision cloud] on it, so the supplier missed it.|材質改了，但沒有人畫上雲形標記，所以供應商沒注意到。|bolt circle;surface finish
+
+@surface texture|n.|表面紋理；表面織構|2
+The [surface texture] of the handle is rough, so it does not slip in your hand.|把手的表面紋理粗糙，所以握在手裡不會滑。|overall length;line weight
+Roughness, waviness and lay are all part of [surface texture].|粗糙度、波紋和紋理方向都屬於表面織構。|thread size;line weight
+The two parts have the same shape, but one feels like sand because of its [surface texture].|這兩個零件形狀相同，但其中一個因為表面紋理，摸起來像沙子。|overall length;file name
+Milling and grinding leave a different [surface texture] on the metal.|銑削和研磨會在金屬上留下不同的表面紋理。|thread size;part name
+Polishing changes the [surface texture] of the steel from dull and rough to smooth.|拋光會把鋼材的表面紋理從暗沉粗糙變成光滑。|drawing number;hardness
+The mold gives the plastic cover a leather-like [surface texture].|模具讓塑膠蓋有皮革般的表面紋理。|wall thickness;center distance
+
+@hole callout|n.|孔標註|2
+The [hole callout] "4X Ø9 THRU" means four 9 mm holes that go all the way through.|孔標註「4X Ø9 THRU」表示四個直徑 9 mm 的貫穿孔。|title block;datum symbol
+Everything about the tapped holes, such as size, depth and number, is in one [hole callout].|螺紋孔的所有資訊，例如尺寸、深度、數量，都在一個孔標註裡。|break line;title block
+The [hole callout] gives the diameter and depth, and its arrow points to the edge of the hole.|孔標註寫出直徑和深度，它的箭頭指向孔的邊緣。|revision history;title block
+The [hole callout] says M8, but the model shows a hole for M6.|孔標註寫 M8，但模型上的孔是 M6 的。|surface finish symbol;break line
+Add the counterbore size to the [hole callout] so the bolt head has enough room.|把沉頭孔的尺寸加到孔標註裡，讓螺栓頭有足夠的空間。|revision cloud;centerline
+We drilled only two holes because we did not notice "4X" in the [hole callout].|我們只鑽了兩個孔，因為沒注意到孔標註裡的「4X」。|welding symbol;title block
+
+@hole table|n.|孔位表|2
+The plate has 60 holes, so list their X and Y positions in a [hole table].|這塊板有 60 個孔，所以用孔位表列出它們的 X、Y 位置。|title block;leader line
+Each row of the [hole table] gives one hole's name, position and size.|孔位表的每一列都列出一個孔的名稱、位置和尺寸。|parts list;feature control frame
+Hole A1 is at X = 20 and Y = 35, according to the [hole table].|根據孔位表，A1 孔位於 X = 20、Y = 35。|revision history;parts list
+A [hole table] keeps the view clean, because we do not need a dimension for every hole.|孔位表能讓視圖保持清爽，因為不必為每個孔都標尺寸。|title block;parts list
+Before drilling the manifold, the operator copied the coordinates from the [hole table].|鑽油路板之前，操作員從孔位表抄下座標。|parts list;revision history
+All positions in the [hole table] are measured from the lower left corner of the plate.|孔位表裡的所有位置都是從板子的左下角量起。|parts list;title block
+
+@chain dimensioning|n.|連續尺寸標註|2
+With [chain dimensioning], each dimension starts where the last one ends.|採用連續尺寸標註時，每個尺寸都從前一個尺寸結束的地方開始。|baseline dimensioning;third-angle projection
+In [chain dimensioning], the tolerances add up from one hole to the next.|在連續尺寸標註中，公差會從一個孔累積到下一個孔。|baseline dimensioning;surface finish
+The dimensions 20, 30 and 25 are placed end to end, so this is [chain dimensioning].|20、30、25 這三個尺寸首尾相接，所以這是連續尺寸標註。|baseline dimensioning;first-angle projection
+The last hole was 0.4 mm off because [chain dimensioning] let small errors add up.|最後一個孔偏了 0.4 mm，因為連續尺寸標註讓小誤差累積起來。|baseline dimensioning;heat treatment
+Use [chain dimensioning] when the distance between neighboring holes matters most.|當相鄰孔的距離最重要時，用連續尺寸標註。|surface treatment;baseline dimensioning
+We avoid [chain dimensioning] on long rails because ten tolerances of 0.1 can become 1 mm.|長軌道上我們避免用連續尺寸標註，因為十個 0.1 的公差可能累積成 1 mm。|baseline dimensioning;third-angle projection
+
+@baseline dimensioning|n.|基準線尺寸標註|2
+With [baseline dimensioning], every dimension starts from the same edge.|採用基準線尺寸標註時，每個尺寸都從同一個邊開始。|chain dimensioning;third-angle projection
+Use [baseline dimensioning] so that errors do not add up from hole to hole.|用基準線尺寸標註，誤差就不會逐孔累積。|chain dimensioning;first-angle projection
+In [baseline dimensioning], the left face is zero, and all holes are measured from it.|在基準線尺寸標註中，左側面是零點，所有孔都從它量起。|chain dimensioning;surface finish
+The holes are at 20, 50 and 75 mm from one datum edge, so this is [baseline dimensioning].|這些孔距離同一個基準邊 20、50、75 mm，所以這是基準線尺寸標註。|chain dimensioning;third-angle projection
+We changed to [baseline dimensioning], so now each hole has its own dimension from datum A.|我們改用基準線尺寸標註，所以現在每個孔都有自己從基準 A 起算的尺寸。|heat treatment;chain dimensioning
+[Baseline dimensioning] is easy for the operator, because all positions share one starting point.|基準線尺寸標註對操作員很方便，因為所有位置都共用一個起點。|chain dimensioning;surface finish
+
+@unilateral tolerance|n.|單向公差|2
+"20 +0.1/0" is a [unilateral tolerance], because the size can only go up.|「20 +0.1/0」是單向公差，因為尺寸只能往上偏。|bilateral tolerance;basic dimension
+With a [unilateral tolerance], the size may vary in only one direction from the nominal.|採用單向公差時，尺寸只能從標稱值往一個方向變動。|bilateral tolerance;reference dimension
+The shaft must never be larger than 30, so use a [unilateral tolerance] of 0/-0.02.|這支軸絕對不能大於 30，所以用 0/-0.02 的單向公差。|bilateral tolerance;thread size
+One side of the tolerance is zero, which makes it a [unilateral tolerance].|公差的其中一邊是零，所以它是單向公差。|bilateral tolerance;basic dimension
+An H7 hole has a [unilateral tolerance], since its lower deviation is always zero.|H7 孔採單向公差，因為它的下偏差永遠是零。|bilateral tolerance;reference dimension
+Instead of ±0.05, write +0.1/0 if you need a [unilateral tolerance].|如果你需要單向公差，就寫 +0.1/0，不要寫 ±0.05。|bilateral tolerance;thread depth
+
+@fit tolerance|n.|配合公差|2
+The [fit tolerance] between the shaft and the bearing is H7/g6, so the shaft can slide in.|軸和軸承之間的配合公差是 H7/g6，所以軸可以滑入。|surface texture;corner radius
+Choose the [fit tolerance] first, because it decides whether the pin will be loose or tight in the hole.|先選定配合公差，因為它決定銷在孔裡是鬆還是緊。|line weight;hardness
+Change the [fit tolerance] from H7/p6 to H7/h6 so we can assemble the two parts by hand.|把配合公差從 H7/p6 改成 H7/h6，這樣兩個零件就能用手組裝。|thread size;surface finish
+A letter and a number, such as H7 or g6, are used to show the [fit tolerance].|配合公差用字母加數字來表示，例如 H7 或 g6。|line weight;wall thickness
+The pin fell out of the hole because the [fit tolerance] was too loose.|銷從孔裡掉出來，因為配合公差太鬆。|corner radius;hardness
+For a tight joint between the hub and the shaft, we need a [fit tolerance] like H7/s6.|輪轂和軸要緊密結合，我們需要像 H7/s6 這樣的配合公差。|thread depth;surface texture
+
+@least material condition|n.|最小實體狀態|2
+At [least material condition], a hole is at its largest allowed size.|在最小實體狀態下，孔處於允許的最大尺寸。|maximum material condition;true position
+At [least material condition], a shaft is at its smallest allowed diameter.|在最小實體狀態下，軸處於允許的最小直徑。|maximum material condition;surface finish
+The symbol for [least material condition] is the letter L in a circle.|最小實體狀態的符號是圓圈裡的字母 L。|maximum material condition;surface texture
+A part weighs the least when every feature is at [least material condition].|當每個特徵都處於最小實體狀態時，零件最輕。|maximum material condition;true position
+Use [least material condition] when you must protect the thin wall between a large hole and the edge.|需要保護大孔和邊緣之間的薄壁時，使用最小實體狀態。|surface finish;maximum material condition
+For a hole of 10 +0.2/0, the [least material condition] is 10.2 mm.|對於 10 +0.2/0 的孔，最小實體狀態是 10.2 mm。|maximum material condition;center distance
+
+@minimum wall thickness|n.|最小壁厚|2
+The [minimum wall thickness] is 3 mm, so do not make the tube any thinner.|最小壁厚是 3 mm，所以管壁不可以再薄了。|overall length;corner radius
+Between the two oil holes, keep a [minimum wall thickness] of 5 mm so it does not crack under pressure.|兩個油孔之間要保持 5 mm 的最小壁厚，才不會在壓力下破裂。|corner radius;surface finish
+The casting cracked because the thinnest side was below the [minimum wall thickness].|鑄件裂開了，因為最薄的一側低於最小壁厚。|thread size;overall length
+For this printer, the [minimum wall thickness] is 0.8 mm; anything thinner will break.|這台印表機的最小壁厚是 0.8 mm，再薄就會斷。|scale;drill depth
+Higher pressure needs a thicker tube, so the [minimum wall thickness] rises to 4 mm.|壓力越高，管子就要越厚，所以最小壁厚提高到 4 mm。|overall length;thread size
+Cut the housing open and measure its thinnest point to check the [minimum wall thickness].|把外殼切開，量最薄的地方，確認最小壁厚。|drill depth;overall length
+
+@drill depth|n.|鑽孔深度|2
+The [drill depth] is 30 mm, but only the first 24 mm has threads.|鑽孔深度是 30 mm，但只有前 24 mm 有螺紋。|hole spacing;outer diameter
+Measure the [drill depth] to the end of the straight wall, not to the tip of the cone.|鑽孔深度要量到直壁的末端，不是量到錐尖。|outer diameter;line weight
+The drill went through the bottom of the plate because the [drill depth] was set too large.|鑽頭鑽穿了板子底部，因為鑽孔深度設得太大。|surface finish;hole spacing
+A through hole needs no [drill depth] on the drawing, but a blind hole does.|貫穿孔在圖面上不需要標鑽孔深度，但盲孔需要。|part name;outer diameter
+Set the [drill depth] to 40 mm so the hole just reaches the oil channel.|把鑽孔深度設成 40 mm，讓孔剛好通到油路。|corner radius;surface texture
+Leave extra [drill depth] below the threads so that chips have somewhere to go.|螺紋下方要多留一些鑽孔深度，讓切屑有地方去。|outer diameter;line weight
+
+@bend line|n.|折彎線|2
+The [bend line] on the flat pattern shows where the sheet will be folded.|展開圖上的折彎線標示板材要在哪裡折。|dimension line;leader line
+Keep the holes at least 6 mm from the [bend line], or they will stretch when the sheet is bent.|孔離折彎線至少要 6 mm，不然折彎時會被拉變形。|leader line;title block
+The operator puts the [bend line] right under the punch and folds the plate to 90 degrees.|操作員把折彎線對準上模正下方，將板子折成 90 度。|break line;leader line
+"UP 90°" beside the [bend line] tells the shop which way to fold the metal.|折彎線旁邊的「UP 90°」告訴工廠要往哪個方向折。|break line;centerline
+This bracket has two [bend lines] because it is folded twice into a U shape.|這個支架有兩條折彎線，因為它要折兩次變成 U 形。|leader line;break line
+The plate was folded 2 mm away from the [bend line], so one side came out too short.|板子折的位置偏離折彎線 2 mm，所以有一邊變得太短。|extension line;break line
+
+@parametric|adj.|參數化的；參數式的|2
+In a [parametric] model, you change one number and the whole shape updates.|在參數化模型中，改一個數字，整個形狀就會更新。|handmade;hollow
+Because the model is [parametric], making a longer version takes only one minute.|因為模型是參數化的，做一個加長版只要一分鐘。|fragile;handwritten
+A STEP file is not [parametric], so you cannot edit the original dimensions.|STEP 檔不是參數化的，所以你沒辦法編輯原本的尺寸。|metallic;visible
+[Parametric] design lets us create ten cylinder sizes from one model and a table of values.|參數化設計讓我們用一個模型加一張數值表，就能產生十種油壓缸尺寸。|manual;handmade
+Link the hole spacing to the width with a formula to make the part fully [parametric].|用公式把孔距和寬度連結起來，讓這個零件完全參數化。|waterproof;magnetic
+In [parametric] CAD, the length can be written as a formula, such as "2 x width".|在參數式 CAD 裡，長度可以寫成公式，例如「2 x 寬度」。|handwritten;hydraulic
+
+@assembly constraint|n.|組合條件；裝配限制|2
+Add one more [assembly constraint] to keep the cover flush with the housing in the 3D model.|再加一個組合條件，讓 3D 模型裡的蓋子和外殼保持齊平。|dimension line;interference
+The shaft can still move in the model because one [assembly constraint] is missing.|軸在模型裡還會動，因為少了一個組合條件。|hole table;line weight
+A mate is one kind of [assembly constraint], and it puts two faces against each other.|貼合是一種組合條件，讓兩個面互相貼在一起。|exploded view;drawing border
+If you delete this [assembly constraint], the bolt will no longer stay in line with the hole.|如果刪掉這個組合條件，螺栓就不會再和孔保持同心。|drawing number;title block
+The model shows an error because two [assembly constraints] conflict with each other.|模型顯示錯誤，因為有兩個組合條件互相衝突。|part name;scale
+Each part needs enough [assembly constraints] to fix its position to the other parts.|每個零件都需要足夠的組合條件，才能固定它和其他零件的相對位置。|general notes;line weight
+
+@exploded|adj.|分解的；爆炸圖的|2
+In the [exploded] drawing, all the parts are pulled apart so you can see each one.|在爆炸圖中，所有零件都被拉開，所以每一個都看得到。|assembled;hidden
+The manual shows the pump in [exploded] form, with space between every part.|手冊以分解的形式呈現泵浦，每個零件之間都有空隙。|assembled;solid
+Switch from the assembled view to the [exploded] view to see the seals inside.|從組合狀態的視圖切換成分解視圖，就能看到裡面的密封件。|front;bottom
+Click once and the model changes from complete to [exploded], with each part moving outward.|點一下，模型就會從完整狀態變成分解狀態，每個零件都往外移動。|closed;hidden
+This [exploded] diagram shows the order in which the washers and springs come off the shaft.|這張分解圖呈現墊圈和彈簧從軸上拆下來的順序。|circular;electrical
+Customers can find spare part numbers easily when the picture is [exploded] rather than assembled.|圖片用分解的方式而不是組合狀態呈現時，客戶很容易找到備品料號。|closed;hidden
+
+@subassembly drawing|n.|次組立圖|2
+The pump module is built first, and its [subassembly drawing] shows only that group of parts.|泵浦模組要先組裝，它的次組立圖只呈現那一組零件。|detail drawing;wiring diagram
+The main drawing refers to three [subassembly drawings], one for each module of the machine.|總圖引用了三張次組立圖，機器的每個模組各一張。|bend line;leader line
+A single part needs a detail drawing, but this small group of five parts needs a [subassembly drawing].|單一零件需要零件圖，但這一小組五個零件需要次組立圖。|wiring diagram;hole callout
+Follow the [subassembly drawing] to put the valve block together before it goes on the machine.|閥塊裝上機器之前，先照次組立圖組好。|wiring diagram;flat pattern
+On the [subassembly drawing], the gearbox is shown with its own shafts, gears and bearings already in place.|在次組立圖上，齒輪箱和它自己的軸、齒輪、軸承都已經裝在定位。|wiring diagram;flat pattern
+The whole machine is too complex for one sheet, so we made a [subassembly drawing] for each unit.|整台機器太複雜，一張圖畫不完，所以我們為每個單元各做一張次組立圖。|revision cloud;thread size
+
+@wireframe|n.|線框（模型）|2
+In [wireframe] mode, you see only the edges of the part, not its faces.|在線框模式下，只看得到零件的邊線，看不到面。|rendering;surface texture
+A [wireframe] looks like a shape made of thin metal wires.|線框模型看起來像用細金屬線做成的形狀。|rendering;title block
+Switch to [wireframe] so you can see through the housing and select the edge behind it.|切換成線框顯示，就能看穿外殼，選到後面的邊線。|rendering;print
+Old computers could show only a [wireframe], because drawing solid surfaces was too slow.|舊電腦只能顯示線框，因為畫出實體表面太慢了。|rendering;hole table
+The [wireframe] has lines but no surfaces, so you cannot measure its weight.|線框模型只有線、沒有面，所以無法量出重量。|prototype;casting
+All the lines overlap in the [wireframe], so it is hard to tell the front from the back.|線框裡所有的線都疊在一起，所以很難分辨前後。|parts list;rendering
+
+@rendering|n.|彩現；擬真算圖|2
+The [rendering] looks like a real photo, although the machine has not been built yet.|這張擬真算圖看起來像真的照片，雖然機器還沒做出來。|flat pattern;wireframe
+We used a [rendering] with real colors and shadows on the cover of the brochure.|我們在型錄封面用了一張有真實色彩和陰影的彩現圖。|wireframe;hole table
+The computer needs an hour to finish the [rendering] because of the lights and reflections.|因為有燈光和反射，電腦要花一小時才能完成彩現。|wireframe;flat pattern
+Change the paint to blue in the [rendering] so the customer can see how it will look.|在算圖裡把塗裝改成藍色，讓客戶看看實際會是什麼樣子。|hole table;wireframe
+The customer thought the [rendering] was a photograph of the finished product.|客戶以為那張算圖是成品的照片。|parts list;flat pattern
+For a realistic [rendering], choose the right material, light and background.|想做出逼真的彩現，就要選對材質、燈光和背景。|tolerance;wireframe
+
+@approval drawing|n.|承認圖|2
+We send the [approval drawing] to the customer and start production only after they sign it.|我們把承認圖寄給客戶，等他們簽名後才開始生產。|wireframe;packing list
+The customer returned the [approval drawing] with a signature, so we can order the material.|客戶簽回了承認圖，所以我們可以訂料了。|receipt;packing list
+The customer has not signed the [approval drawing] yet, so please do not cut any steel.|客戶還沒簽承認圖，所以請先不要下料。|revision cloud;packing list
+Until the customer signs the [approval drawing], our design is only a proposal, not a final agreement.|在客戶簽承認圖之前，我們的設計只是提案，還不是最後的協議。|flat pattern;packing list
+Please check the [approval drawing] and sign it if the dimensions meet your needs.|請確認承認圖，如果尺寸符合需求就請簽名。|invoice;wireframe
+Keep the signed [approval drawing], because it proves that the customer accepted the design.|簽過的承認圖要留著，因為它能證明客戶接受了這個設計。|receipt;packing list
+
+@layout drawing|n.|配置圖|2
+The [layout drawing] shows where each machine will stand in the factory.|配置圖標示每台機器在廠房裡的擺放位置。|detail drawing;wiring diagram
+We need a [layout drawing] of the room to check whether the forklift can pass between the machines.|我們需要這個房間的配置圖，確認堆高機能不能從機器之間通過。|flat pattern;wiring diagram
+The [layout drawing] is at 1:100, because it must show the whole production line.|配置圖的比例是 1:100，因為它必須呈現整條產線。|detail drawing;hole callout
+On the [layout drawing], move the control panel closer to the door.|在配置圖上，把控制盤移到離門近一點的位置。|flat pattern;detail drawing
+The customer sent a floor plan, and we placed our equipment on it to make the [layout drawing].|客戶提供了平面圖，我們把設備放上去，做成配置圖。|flat pattern;detail drawing
+Before the machine arrives, the [layout drawing] tells the customer where to prepare power and air.|機器到之前，配置圖會告訴客戶要在哪裡準備電源和氣源。|packing list;flat pattern
+
+@drawing release|n.|圖面發行|2
+After the [drawing release], any change must go through an ECN.|圖面發行之後，任何變更都必須走 ECN。|spell check;drawing number
+The last signature is still missing, so the [drawing release] has been delayed.|還缺最後一個簽名，所以圖面發行延後了。|drawing border;line weight
+The shop can start machining only after the [drawing release], not while the design is still a draft.|加工廠要等圖面發行後才能開始加工，設計還是草稿時不行。|lunch break;line weight
+The [drawing release] is planned for June 5, so all checks must be done by June 4.|圖面發行預定在 6 月 5 日，所以所有審查都要在 6 月 4 日前完成。|drawing number;drawing border
+PDM sends an email to purchasing on the day of the [drawing release].|圖面發行當天，PDM 會寄信通知採購。|line weight;drawing number
+We found an error one day after the [drawing release], so we had to issue Rev. B.|圖面發行後隔天我們就發現錯誤，所以只好發行 B 版。|drawing border;hole callout
+
+@line weight|n.|線條粗細|2
+Use a [line weight] of 0.5 mm for outlines and 0.25 mm for dimension lines.|輪廓線的線條粗細用 0.5 mm，尺寸線用 0.25 mm。|file name;wall thickness
+All the lines look the same because the [line weight] was not set before printing.|所有線條看起來都一樣，因為列印前沒有設定線條粗細。|drawing number;surface texture
+A heavier [line weight] makes the outline stand out from the thin centerlines.|較粗的線條能讓輪廓從細的中心線中凸顯出來。|material;thread size
+The hatching looks too dark on paper, so choose a thinner [line weight].|剖面線印在紙上看起來太黑，請選細一點的線條。|wall thickness;part name
+Change the [line weight] of the border from 0.35 to 0.7 mm so that it looks thicker.|把圖框的線條粗細從 0.35 改成 0.7 mm，看起來會粗一點。|thread depth;drawing number
+The standard has a rule for [line weight]: thick lines for visible edges and thin ones for hatching.|標準規定了線條粗細：可見邊用粗線，剖面線用細線。|surface texture;wall thickness
+
+@spotface|n.|魚眼孔；（螺栓座面的）刮平面|2
+The casting surface is rough, so add a [spotface] to give the bolt head a flat seat.|鑄件表面粗糙，所以加一個魚眼孔，讓螺栓頭有平整的座面。|knurl;thread
+A [spotface] is very shallow, just deep enough to clean up the surface around the hole.|魚眼孔很淺，深度只要能把孔周圍的表面加工平整就好。|keyway;knurl
+Without a [spotface], the bolt head touches the rough casting on only one side.|沒有魚眼孔的話，螺栓頭只有一側會碰到粗糙的鑄件表面。|thread;centerline
+The washer does not sit flat on the cast surface, so machine a [spotface] around the hole.|墊圈在鑄造面上放不平，所以在孔的周圍加工一個魚眼孔。|keyway;knurl
+Unlike a counterbore, the [spotface] does not hide the bolt head; it only makes a flat area.|和沉頭孔不同，魚眼孔不會把螺栓頭藏起來，只是做出一塊平面。|taper;knurl
+The [spotface] must be a little wider than the washer, so the whole washer rests on it.|魚眼孔必須比墊圈稍寬，整個墊圈才能平貼在上面。|thread;keyway
+
+@keyseat|n.|鍵座|2
+Mill a [keyseat] in the shaft so that the key can sit in it.|在軸上銑一個鍵座，讓鍵可以放進去。|spotface;countersink
+The key drops into the [keyseat] on the shaft and fits into the slot in the hub.|鍵放進軸上的鍵座，並嵌入輪轂上的槽。|countersink;chamfer
+The [keyseat] is 8 mm wide, so it takes an 8 mm key.|鍵座寬 8 mm，所以要配 8 mm 的鍵。|knurl;fillet
+A shaft can crack at the corner of the [keyseat], where the key pushes on it.|軸可能在鍵座的轉角處裂開，也就是鍵施力的地方。|thread;spotface
+The key is loose because the [keyseat] was cut too wide.|鍵會鬆動，因為鍵座銑得太寬。|chamfer;blind hole
+Measure the depth of the [keyseat], or the key may stick up too high to go into the hub.|要量鍵座的深度，不然鍵可能凸出太高，裝不進輪轂。|chamfer;countersink
+
+@loft|v.|疊層拉伸（CAD 功能）|2
+[Loft] the square and the circle together to make a smooth shape from one to the other.|把方形和圓形疊層拉伸，做出從一端平滑過渡到另一端的形狀。|revolve;mirror
+To [loft] a shape, you need at least two profiles on different planes.|要做疊層拉伸，至少需要兩個位在不同平面上的輪廓。|zoom;shell
+I [lofted] between three different sections to make the body of the boat.|我在三個不同的截面之間做疊層拉伸，做出船身。|revolve;zoom
+The duct changes from round to rectangular, so [loft] it between the two end sketches.|這個風管從圓形變成矩形，所以在兩端的草圖之間做疊層拉伸。|revolve;mirror
+You cannot extrude this blade, because its section changes along the length; [loft] it through five profiles instead.|這個葉片不能用擠出，因為截面沿長度會變化，要改用五個輪廓做疊層拉伸。|shell;zoom
+CAD could not [loft] the two profiles because one of them was not closed.|CAD 無法對這兩個輪廓做疊層拉伸，因為其中一個沒有封閉。|shell;zoom
+
+@shell|v.|薄殼（CAD 功能）|2
+[Shell] the solid block to leave a hollow box with 2 mm walls.|對實心方塊做薄殼，留下壁厚 2 mm 的中空盒子。|loft;mirror
+Extrude the body first, then [shell] it to remove the inside and keep a 3 mm wall.|先擠出本體，再做薄殼，把內部挖空，保留 3 mm 的壁厚。|revolve;zoom
+I [shelled] the cover to 2.5 mm, so it is now light and hollow.|我把蓋子做成 2.5 mm 的薄殼，所以它現在又輕又中空。|revolve;extrude
+Select the top face as the opening, and then [shell] the box so it becomes an empty container.|選頂面當開口，再對盒子做薄殼，它就變成空的容器。|mirror;extrude
+The part is too heavy as a solid, so [shell] it with a wall thickness of 4 mm.|這個零件做成實心太重，所以用 4 mm 的壁厚做薄殼。|zoom;mirror
+If you [shell] a cup to 1 mm, only a thin wall and a bottom are left.|如果把杯子做成 1 mm 的薄殼，就只剩下薄薄的杯壁和杯底。|extrude;loft
+
+@circularity|n.|真圓度|2
+[Circularity] tells you how close each cross section is to a perfect circle.|真圓度告訴你每個截面有多接近完美的圓。|flatness;straightness
+The shaft section is slightly oval, so it fails the [circularity] tolerance.|這支軸的截面有點橢圓，所以不符合真圓度公差。|parallelism;flatness
+[Circularity] is checked one cross section at a time, while cylindricity covers the whole surface.|真圓度是一次檢查一個截面，圓柱度則涵蓋整個表面。|parallelism;hardness
+We turned the ring on the measuring machine and found that its [circularity] was 0.02 mm out.|我們在量測儀上轉動圓環，發現真圓度超差 0.02 mm。|perpendicularity;straightness
+The jaws squeezed the thin tube into a triangle-like shape and ruined its [circularity].|夾爪把薄管夾成近似三角形，破壞了它的真圓度。|perpendicularity;roughness
+[Circularity] does not need a datum, because the section is only compared with a perfect circle.|真圓度不需要基準，因為截面只是和完美的圓做比較。|parallelism;perpendicularity
+
+@total runout|n.|總偏轉度|2
+To check [total runout], rotate the shaft and slide the dial gauge along its whole length.|檢查總偏轉度時，要轉動軸，同時讓量錶沿著全長移動。|surface finish;hardness
+Circular runout checks one ring at a time, but [total runout] covers the whole surface.|圓偏轉度一次只檢查一圈，總偏轉度則涵蓋整個表面。|hardness;thread depth
+The [total runout] is 0.03 mm, measured over the full surface while the roller turned.|總偏轉度是 0.03 mm，是在滾輪轉動時量測整個表面得到的。|minimum wall thickness;corner radius
+The symbol for [total runout] has two arrows, while circular runout has only one.|總偏轉度的符號有兩個箭頭，圓偏轉度只有一個。|flatness;true position
+A bent shaft wobbles when it turns, so it cannot pass the [total runout] check.|彎掉的軸轉動時會晃，所以通不過總偏轉度檢查。|surface roughness;thread depth
+Keep the shaft turning around datum A while you measure its [total runout].|量測總偏轉度時，要讓軸持續繞著基準 A 轉動。|overall length;hardness
+
+@sweep#2|v.|掃出（CAD 功能）|2
+Draw a circle and [sweep] it along the curved path to make the pipe.|畫一個圓，沿著彎曲的路徑掃出，做成管子。|zoom;mirror
+To [sweep] a profile, you need one sketch for the shape and another for the path.|要掃出一個輪廓，需要一張形狀的草圖和一張路徑的草圖。|zoom;shell
+I [swept] the seal profile along the edge of the door to create the rubber strip.|我把密封條的輪廓沿著門邊掃出，做出橡膠條。|revolve;zoom
+Do not extrude the handle, because it is not straight; [sweep] it along this curve.|把手不要用擠出，因為它不是直的，要沿著這條曲線掃出。|mirror;shell
+The groove was made by [sweeping] a small circle along the spiral path.|這條溝槽是把小圓沿著螺旋路徑掃出做成的。|mirror;zoom
+CAD cannot [sweep] the big circle along this path because the corner is too tight.|CAD 無法把大圓沿著這條路徑掃出，因為轉角太急。|shell;mirror

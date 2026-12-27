@@ -1,28 +1,46 @@
 # 軟體與 IT
 # ── A. 硬體與裝置 ──
-@computer|n.|電腦|1
+@computer|n.|電腦|1|call
 My [computer] takes five minutes to start every morning.|我的電腦每天早上開機都要五分鐘。|cookie;folder
 The new engineer needs a [computer] with a good graphics card for 3D work.|新來的工程師需要一台顯示卡夠好的電腦來做 3D。|cursor;syntax
 Turn off your [computer] before you leave the office on Friday.|星期五離開辦公室前，請把電腦關機。|bookmark;spreadsheet
 The machine is controlled by a small [computer] inside the cabinet.|這台機器由電控箱裡的一台小電腦控制。|folder;keyword
 Someone spilled coffee on the [computer] in the meeting room.|有人把咖啡灑在會議室的電腦上。|digit;software
 This [computer] is too old to run the latest version of Inventor.|這台電腦太舊，跑不動最新版的 Inventor。|folder;loop
+My [computer] is too old to run the meeting program, so I'll join on my phone.|我的電腦太舊，跑不動會議程式，所以我會用手機加入。|keyboard;calculator
+Let me restart my [computer], because the meeting program has stopped working.|我把電腦重開機一下，因為會議程式沒有反應了。|printer;invitation
+The sound is coming from my [computer] instead of my headset.|聲音是從我的電腦出來的，而不是從耳機。|password;invitation
 
-@laptop|n.|筆記型電腦；筆電|1
+@laptop|n.|筆記型電腦；筆電|1|call,shop,campus
 I take my [laptop] home when I need to work at night.|晚上需要工作時，我會把筆電帶回家。|digit;server
 The battery in this [laptop] only lasts two hours.|這台筆電的電池只能撐兩小時。|folder;software
 Please bring your own [laptop] to the training course.|請自備筆電來上訓練課程。|network;database
 He opened his [laptop] and connected it to the projector.|他打開筆電，接上投影機。|cookie;keyword
 Our service engineers use a [laptop] to change the PLC program on site.|我們的服務工程師在現場用筆電修改 PLC 程式。|latency;folder
 A [laptop] is easier to carry than a desktop computer.|筆電比桌上型電腦好攜帶。|server;network
+I took my [laptop] to the coffee shop and joined the meeting from there.|我帶筆電到咖啡店，在那裡加入會議。|landline;projector
+Close your [laptop] when you finish the call, and it will go to sleep.|通話結束後把筆電闔上，它就會進入睡眠狀態。|headset;microphone
+She put her [laptop] on some books to raise the camera to eye level.|她把筆電墊在幾本書上，讓鏡頭升到眼睛的高度。|phone line;agenda
+A light [laptop] with a good keyboard is best for writing on the train.|要在火車上寫東西，最好選鍵盤好用的輕薄筆電。|printer;camera
+He opened his [laptop] in the café and typed an email to his boss.|他在咖啡館打開筆電，打了一封電子郵件給老闆。|umbrella;headphones
+My [laptop] battery lasts only an hour, so I plug it in when I type reports.|我的筆電電池只能撐一小時，所以打報告時我會插電。|calculator;flashlight
+He types his notes on a [laptop] during the lecture.|他上課時用筆電打筆記。|notebook;blackboard
+My [laptop] battery died in the middle of the online class.|線上課上到一半，我的筆電沒電了。|dictionary;textbook
+She closed her [laptop] and put it in her bag after finishing the essay file.|她寫完論文檔案後，把筆電闔上放進包包。|printer;desk
 
-@tablet#1|n.|平板電腦|2
+@tablet#1|n.|平板電腦|2|call,shop
 Operators check the work instructions on a [tablet] next to the machine.|作業員用機器旁的平板查看作業指導書。|bookmark;plugin
 You can sign the delivery note with your finger on this [tablet].|你可以用手指直接在這台平板上簽送貨單。|folder;icon
 The [tablet] has a ten-inch touch screen and no keyboard.|這台平板有十吋觸控螢幕，沒有鍵盤。|mouse;software
 My son watches cartoons on the [tablet] after dinner.|我兒子晚餐後用平板看卡通。|printer;antivirus
 We bought a waterproof [tablet] for use on the shop floor.|我們買了一台防水平板在現場使用。|loop;database
 The inspector takes photos with a [tablet] and uploads them right away.|檢驗員用平板拍照，然後馬上上傳。|barcode;printer
+Grandpa likes video calls on the [tablet] because its screen is bigger than a phone's.|爺爺喜歡用平板視訊，因為螢幕比手機大。|landline;radio
+He drew on his [tablet] with a pen, and we saw the picture in the meeting.|他用筆在平板上畫圖，我們在會議中就看得到。|microphone;headset
+You can hold this [tablet] in one hand and touch the screen with the other.|你可以一手拿著這台平板，另一手觸控螢幕。|projector;desktop
+The little girl draws on the [tablet] by moving her finger across its screen.|小女孩用手指在平板螢幕上滑動來畫畫。|keyboard;printer
+A [tablet] is bigger than a phone, but it has no keyboard like a laptop.|平板比手機大，但不像筆電有鍵盤。|watch;headphones
+I read e-books on my [tablet], because its screen is bigger than my phone's.|我用平板看電子書，因為螢幕比我的手機大。|watch;radio
 
 @monitor#2|n.|螢幕；顯示器|1
 I use two [monitors], one for CAD and one for email.|我用兩台螢幕，一台畫 CAD，一台看郵件。|timestamp;software
@@ -32,7 +50,7 @@ Adjust the height of your [monitor] so your neck does not hurt.|調整螢幕高�
 The cable between the [monitor] and the computer was loose.|螢幕和電腦之間的線鬆了。|software;folder
 Security guards watch the cameras on a large [monitor].|警衛在大螢幕上看監視器畫面。|barcode;digit
 
-@screen#1|n.|螢幕；畫面|1|film
+@screen#1|n.|螢幕；畫面|1|film,call,expo,optic
 The [screen] on my phone cracked when I dropped it.|我的手機摔到地上，螢幕裂了。|barcode;app
 Do not touch the [screen] with oily gloves.|不要戴著油膩的手套碰螢幕。|software;network
 An error message appeared on the [screen], and then the machine stopped.|螢幕上出現一則錯誤訊息，接著機器就停了。|icon;mouse
@@ -42,6 +60,12 @@ My eyes get tired after looking at the [screen] all day.|整天盯著螢幕，�
 The cinema has a [screen] as tall as a five-story building.|那家戲院的銀幕有五層樓高。|popcorn;microphone
 Sit in the middle row for the best view of the [screen].|坐中間那排看銀幕的角度最好。|script;soundtrack
 Watching a big action movie on a phone [screen] is just not the same.|用手機螢幕看動作大片，感覺就是不一樣。|speaker;poster
+The call is still going, but my [screen] is black and I can't see anyone.|通話還在進行，但我的螢幕全黑，看不到任何人。|keyboard;speaker
+Can everyone see the drawing on my [screen], or should I make it bigger?|大家都看得到我螢幕上的圖面嗎？還是要放大一點？|microphone;charger
+We play our company video on a 65-inch [screen] at the back of the booth.|我們在攤位後方用 65 吋螢幕播放公司影片。|carpet;microphone
+The sun was so bright that visitors could not read the words on the [screen].|陽光太強，參觀者看不清楚螢幕上的字。|speaker;stage
+The part appears on the [screen] at 50 times its real size.|零件以實際大小的 50 倍顯示在螢幕上。|tripod;lens cap
+Sunlight on the [screen] makes it hard to read the numbers on my laptop.|陽光照在螢幕上，讓我很難看清楚筆電上的數字。|keyboard;battery
 
 @keyboard|n.|鍵盤|1
 The letter E on my [keyboard] does not work.|我鍵盤上的 E 鍵壞了。|mouse;monitor
@@ -51,21 +75,27 @@ Clean the dust between the keys of your [keyboard] once a month.|每個月清一
 I prefer a full-size [keyboard] with a number pad for entering data.|輸入資料時，我比較喜歡有數字鍵的全尺寸鍵盤。|mouse;scanner
 Press Ctrl and S on the [keyboard] at the same time to save.|同時按鍵盤上的 Ctrl 和 S 就能存檔。|monitor;printer
 
-@mouse#1|n.|滑鼠|1
+@mouse#1|n.|滑鼠|1|call
 Click the left button of the [mouse] to select a face.|按滑鼠左鍵選取一個面。|keyboard;shortcut
 Move the [mouse] slowly until the line turns blue.|慢慢移動滑鼠，直到線條變成藍色。|website;server
 A wireless [mouse] is more convenient, but the battery can run out.|無線滑鼠比較方便，但電池可能會沒電。|folder;cursor
 Roll the [mouse] wheel to zoom in on the drawing.|滾動滑鼠滾輪放大圖面。|barcode;printer
 My wrist hurts because I use the [mouse] all day.|我整天用滑鼠，手腕會痛。|loop;monitor
 The [mouse] does not work well on a glass table.|滑鼠在玻璃桌面上不太靈敏。|software;server
+Move your [mouse] to the bottom of the window, and the mute button will appear.|把滑鼠移到視窗下方，靜音按鈕就會出現。|headset;keyboard
+Everyone could hear me clicking my [mouse] during the call.|通話時，大家都聽得到我按滑鼠的聲音。|webcam;screen
+The battery in my wireless [mouse] died, so I couldn't click the "Join" button.|我的無線滑鼠沒電了，所以沒辦法點「加入」按鈕。|headset;speaker
 
-@printer|n.|印表機；列印機|1
+@printer|n.|印表機；列印機|1|campus
 The [printer] on the second floor is out of paper again.|二樓的印表機又沒紙了。|scanner;icon
 Our large-format [printer] can handle drawings up to A1 size.|我們的大圖印表機最大可以印到 A1 圖面。|bookmark;barcode
 I sent the file to the [printer], but nothing came out.|我把檔案送到印表機，但什麼都沒印出來。|cursor;mouse
 Replace the ink in the [printer] when the colors look light.|顏色變淡時，請更換印表機的墨水。|monitor;cache
 Someone left a confidential drawing on the [printer] last night.|昨晚有人把機密圖面留在印表機上。|password;software
 The 3D [printer] can make a plastic sample overnight.|這台 3D 列印機一個晚上就能做出塑膠樣品。|bookmark;server
+The [printer] in the library is out of paper, so I can't print my report.|圖書館的印表機沒紙了，所以我沒辦法列印報告。|calculator;dictionary
+Send the file to the [printer], and pick up your ten pages there.|把檔案傳到印表機，再去那裡拿你的十頁文件。|stapler;blackboard
+The [printer] needs new ink because the words on the paper are too light.|印表機該換墨水了，因為紙上的字太淡。|keyboard;stapler
 
 @scanner#1|n.|掃描器；掃描機|2|optic
 Put the paper face down on the [scanner] and press the green button.|把紙正面朝下放在掃描器上，按綠色按鈕。|bookmark;monitor
@@ -78,13 +108,16 @@ Spray the shiny part with white powder, or the 3D [scanner] will not see it.|在
 The laser [scanner] measured the whole building in one day from 20 positions.|雷射掃描儀從 20 個位置，一天就量完整棟建築。|pointer;printer
 Stick small round dots on the part so that the [scanner] can join the pictures.|在零件上貼小圓點，讓掃描器能把影像接起來。|chiller;printer
 
-@webcam|n.|網路攝影機；視訊鏡頭|2
+@webcam|n.|網路攝影機；視訊鏡頭|2|call
 Nobody can see me because my [webcam] is not working.|我的視訊鏡頭壞了，所以沒人看得到我。|bookmark;printer
 Some people put tape over the [webcam] to protect their privacy.|有些人會用膠帶貼住視訊鏡頭來保護隱私。|shortcut;digit
 The picture from this cheap [webcam] is dark and blurry.|這支便宜的視訊鏡頭畫面又暗又模糊。|barcode;driver
 We need an external [webcam] because the desktop computer has no camera.|桌上型電腦沒有鏡頭，所以我們需要外接的視訊鏡頭。|printer;scanner
 Look straight into the [webcam] when you talk to the customer.|跟客戶講話時，請直視視訊鏡頭。|bookmark;shortcut
 I moved the [webcam] so everyone at the table could be seen.|我移動了視訊鏡頭，讓桌邊每個人都入鏡。|cursor;printer
+My [webcam] is broken, so you can hear me, but you can't see me.|我的視訊鏡頭壞了，所以你聽得到我，但看不到我。|microphone;keyboard
+He put a piece of tape over the [webcam] so that nobody could watch him.|他在視訊鏡頭上貼了一塊膠帶，這樣就沒有人能看到他。|speaker;charger
+Look into the [webcam], not at the screen, and the customer will feel you are looking at them.|看著視訊鏡頭而不是螢幕，客戶就會覺得你在看著他們。|microphone;mouse
 
 @hardware|n.|硬體|2
 The problem is in the [hardware], so reinstalling the program will not help.|問題出在硬體，所以重裝程式沒有用。|driver;QR code
@@ -159,7 +192,7 @@ The firewall blocks this [port], so the two programs cannot communicate.|防火�
 Connect the monitor to the HDMI [port] on the left side.|把螢幕接到左側的 HDMI 插孔。|latency;software
 The PLC talks to the PC through a serial [port].|PLC 透過序列埠和電腦通訊。|bandwidth;keyboard
 
-@barcode|n.|條碼|2|shop
+@barcode|n.|條碼|2|shop,mfg,pack
 Scan the [barcode] on the box to record the shipment.|掃描箱子上的條碼來登錄出貨。|timeout;webcam
 Each part number has its own [barcode] on the label.|每個料號的標籤上都有自己的條碼。|processor;tablet
 The [barcode] was scratched, so the machine could not read it.|條碼刮花了，機器讀不到。|webcam;processor
@@ -169,23 +202,35 @@ A [barcode] is a set of black lines that a machine can read.|條碼是一組機�
 The [barcode] on the milk wouldn't scan, so the cashier typed in the numbers.|牛奶上的條碼刷不過，收銀員就手動輸入號碼。|password;folder
 At the self-checkout, turn each item until the machine can see its [barcode].|在自助結帳機，把每樣商品轉一轉，直到機器看得到條碼。|browser;password
 Scan the [barcode] with your phone, and the app will show the price in other shops.|用手機掃描條碼，app 就會顯示其他店的價格。|keyboard;username
+Scan the [barcode] on the box, and the system will show the part number.|掃描箱子上的條碼，系統就會顯示料號。|lid;scratch
+The scanner could not read the [barcode] because it was covered with oil.|條碼沾滿了油，所以掃描器讀不到。|battery;noise
+Each work order has a [barcode] that the operator scans when starting the job.|每張工單上都有條碼，操作員開工時會掃描。|chip;deadline
+Scan the [barcode] on the wafer box before you load it.|裝載晶圓盒之前，先掃描上面的條碼。|vacuum;adhesive
+The [barcode] tells the machine which lot is on the reel.|條碼會告訴機器捲盤上是哪一批貨。|adhesive;blade
+The scanner could not read the [barcode], because the label was wet.|掃描器讀不到條碼，因為標籤濕了。|solder;blade
 
-@QR code|n.|QR 碼；二維條碼|2
+@QR code|n.|QR 碼；二維條碼|2|expo
 Scan the [QR code] with your phone to open the manual.|用手機掃描 QR 碼就能打開說明書。|checkbox;plugin
 There is a [QR code] on the machine that links to the parts list.|機器上有個 QR 碼，可以連到零件表。|antivirus;username
 Point your phone camera at the [QR code] on the table to order food.|用手機鏡頭對準桌上的 QR 碼點餐。|website;bandwidth
 A [QR code] is square and can hold more data than a barcode.|QR 碼是方形的，能存的資料比條碼多。|webcam;server
 My business card has a [QR code], so people can save my contact details.|我的名片上有 QR 碼，別人可以直接儲存我的聯絡資料。|antivirus;webcam
 Do not scan a [QR code] from an unknown sender; it may be a scam.|不要掃描陌生人傳來的 QR 碼，可能是詐騙。|docking station;processor
+Scan this [QR code] with your phone to download our catalog.|用手機掃描這個 QR 碼，就能下載我們的型錄。|business card;key ring
+The [QR code] on the poster is too small, so phones can't read it.|海報上的 QR 碼太小，手機讀不到。|slogan;banner
+Open your camera and point it at the [QR code] to go to our website.|打開相機對準 QR 碼，就能連到我們的網站。|spotlight;name tag
 
 # ── B. 系統與帳號 ──
-@software|n.|軟體|1
+@software|n.|軟體|1|auto
 We use this [software] to draw parts and assemblies.|我們用這套軟體畫零件和組立件。|hardware;webcam
 The [software] is free for students but not for companies.|這套軟體學生可以免費用，公司不行。|processor;toolbar
 Please install the new [software] on all the computers in the office.|請在辦公室所有電腦上安裝新軟體。|docking station;webcam
 The machine is fine; the problem is in the [software].|機器沒問題，問題出在軟體。|header;syntax
 Our accounting [software] cannot open this kind of file.|我們的會計軟體打不開這種檔案。|hardware;keyboard
 They sell [software] that helps factories plan their production.|他們賣的軟體可以幫工廠安排生產。|toolbar;shortcut
+Download the latest [software] to fix the bug in the camera.|下載最新的軟體，修正相機的程式錯誤。|lens;cable
+The [software] froze, so we restarted the computer and opened it again.|軟體當掉了，所以我們重新啟動電腦，再把它打開。|bracket;lens
+Install the [software] on your laptop to change the settings of the servo drive.|把軟體安裝到筆電上，就能修改伺服驅動器的設定。|bearing;motor
 
 @system|n.|系統|1
 The [system] will be down for maintenance from 10 p.m. to midnight.|系統晚上十點到十二點停機維護。|docking station;keyword
@@ -211,21 +256,30 @@ Which [application] do you use to edit photos?|你用哪個應用程式修照片
 The [application] needs permission to use your camera.|這個應用程式需要取得相機的使用權限。|tablet;syntax
 Too many open [applications] can make your computer slow.|開太多應用程式會讓電腦變慢。|timestamp;hacker
 
-@app|n.|（手機）應用程式；app|1
+@app|n.|（手機）應用程式；app|1|call,travel
 I use an [app] on my phone to learn English words.|我用手機上的 app 學英文單字。|shortcut;hacker
 Download the bank's [app] to check your account at any time.|下載銀行的 app，隨時都能查帳戶。|username;memory
 This [app] uses a lot of battery, so I deleted it.|這個 app 很耗電，所以我把它刪了。|processor;header
 The [app] sends me a message when my package arrives.|包裹送達時，這個 app 會傳訊息給我。|timeout;toolbar
 You can order lunch through the [app] without talking to anyone.|你可以用 app 訂午餐，不用跟任何人講話。|hacker;hotspot
 Is there an [app] for tracking my running distance?|有沒有可以記錄跑步距離的 app？|timestamp;shortcut
+Download the [app] on your phone, and you can make free video calls.|在手機上下載這個 app，就能免費視訊通話。|charger;microphone
+The meeting [app] closed by itself, so I had to open it and join again.|會議 app 自己關掉了，我只好重新打開再加入。|agenda;minutes
+Please update the [app] to the newest version before our call.|通話前，請先把 app 更新到最新版本。|battery;speaker
+I use a translation [app] on my phone to read menus.|我用手機上的翻譯 app 看菜單。|error;charger
+Download the airline's [app] to get messages about gate changes on your phone.|下載航空公司的 app，就能在手機上收到登機門變更的通知。|lounge;pilot
+You can call a taxi with this [app]; just type in where you want to go.|你可以用這個 app 叫計程車，只要輸入目的地就行。|calculator;meter
 
-@program|n.|程式|1
+@program|n.|程式|1|auto
 I wrote a small [program] that fills in the part numbers.|我寫了一個小程式來填料號。|keyword;processor
 The [program] stops every time I open a large drawing.|我每次開大圖，這個程式就停掉。|timeout;barcode
 Load the new [program] into the PLC and test it slowly.|把新程式載入 PLC，慢慢測試。|docking station;timeout
 Click Start and type the name of the [program] you want to open.|按「開始」，輸入想開啟的程式名稱。|cursor;docking station
 The [program] checks every file name and lists the wrong ones.|這個程式會檢查每個檔名，並列出錯誤的。|bandwidth;tablet
 Save your work before you close the [program].|關閉程式之前請先存檔。|password;username
+Copy the robot [program] to a USB drive before you change any code.|修改任何程式碼之前，先把機器人程式複製到隨身碟。|arm;gripper
+The engineer wrote a new [program] to make the robot stack boxes.|工程師寫了一個新程式，讓機器人堆疊箱子。|bearing;cable
+There is a mistake in line 40 of the [program], so the robot stops there.|程式第 40 行有錯，所以機器人會停在那裡。|gearbox;gripper
 
 @uninstall|v.|解除安裝；移除（程式）|2
 [Uninstall] the old version before you install the new one.|安裝新版之前，先移除舊版。|swipe;toggle
@@ -235,13 +289,19 @@ If the app does not work, [uninstall] it and install it again.|app 不能用的�
 The IT department [uninstalled] all the software without a license.|IT 部門把沒有授權的軟體全部移除了。|format;refresh
 After I [uninstalled] that program, my computer became much faster.|我移除那個程式之後，電腦變快很多。|scroll;print
 
-@restart|v./n.|重新啟動；重開機|1
+@restart|v./n.|重新啟動；重開機|1|service,call
 [Restart] the computer now to finish installing the update.|請現在重新啟動電腦，完成更新安裝。|download;paste
 Have you tried to [restart] your phone to fix it?|你有試過把手機重開機來解決嗎？|paste;compile
 The program will [restart] by itself after the installation.|安裝完成後，程式會自動重新啟動。|paste;swipe
 A simple [restart] often solves the problem in one minute.|簡單重開機往往一分鐘就能解決問題。|download;processor
 The server was [restarted] at midnight, and it works fine now.|伺服器半夜重新啟動過，現在運作正常。|paste;drag
 Save all your files first, because the PC needs a [restart].|電腦需要重開機，請先把所有檔案存好。|folder;download
+Turn off the controller, wait thirty seconds, and then [restart] it to see if the error is gone.|關掉控制器，等三十秒，再重新啟動，看錯誤是否消失。|measure;insulate
+The update is finished, but you must [restart] the computer to use the new version.|更新完成了，但你必須重新開機才能使用新版本。|unplug;measure
+After the blackout, it took two hours to [restart] all the machines on the line.|停電之後，花了兩小時才把產線上的機器全部重新啟動。|insulate;invite
+If you can't hear anything, [restart] your computer and join the call again.|如果什麼都聽不到，請把電腦重開機，再重新加入通話。|interrupt;invite
+I had to [restart] my phone because it couldn't find a signal.|我的手機找不到訊號，只好重新開機。|answer;mute
+Wait a moment, please. My laptop is [restarting] after an update.|請等一下，我的筆電更新後正在重新啟動。|join;apologize
 
 @reboot|v./n.|重新開機|3
 [Reboot] the controller after you change the IP address.|改完 IP 位址後，把控制器重新開機。|toggle;paste
@@ -262,7 +322,7 @@ My old tablet [shuts down] whenever the battery drops below 20%.|我的舊平板
 The kids were still playing, so I [shut down] the game console myself.|孩子們還在玩，所以我自己把遊戲機關了。|cheer up;look up to
 Save your homework before you [shut down] the laptop.|關掉筆電之前，先把作業存檔。|fill in;eat out
 
-@log in|v.|登入|1|phv,campus
+@log in|v.|登入|1|phv,campus,service,call
 [Log in] with your employee number and password.|用你的員工編號和密碼登入。|shut down;scroll
 I can't [log in] because I forgot my password.|我忘記密碼，所以無法登入。|reboot;shut down
 You must [log in] before you can see the prices.|要先登入才看得到價格。|shut down;uninstall
@@ -275,6 +335,9 @@ My grandfather needs help every time he [logs in] to his email.|我爺爺每次�
 [Log in] with your student number to see your grades.|用你的學號登入，就能查看成績。|drop out;hand in
 I can't [log in] to the course website because I forgot my password.|我忘了密碼，所以無法登入課程網站。|look up;turn in
 All students must [log in] five minutes before the online class begins.|所有學生都要在線上課程開始前五分鐘登入。|graduate;fall behind
+Enter your user name and password to [log in] to the service website.|輸入你的使用者名稱和密碼，登入維修網站。|turn off;break down
+After three wrong passwords, I can't [log in] until tomorrow morning.|密碼輸錯三次後，我要到明天早上才能登入。|wear out;warm up
+I can't [log in] to the meeting because I forgot my password.|我忘了密碼，沒辦法登入會議。|hang up;speak up
 
 @log out|v.|登出|1|phv
 Remember to [log out] when you use a shared computer.|使用共用電腦時，記得登出。|calculate;drag
@@ -303,13 +366,22 @@ My [username] is "bowen88" on almost every website.|我在幾乎每個網站的�
 The [username] cannot contain spaces or special characters.|使用者名稱不能有空格或特殊字元。|webcam;monitor
 The log shows the [username] of the person who deleted the file.|日誌會顯示刪除檔案的人的使用者名稱。|monitor;software
 
-@password|n.|密碼|1
+@password|n.|密碼|1|mail,call,shop
 Your [password] must have at least eight characters.|你的密碼至少要有八個字元。|keyboard;digit
 Never write your [password] on a note next to your monitor.|千萬不要把密碼寫在螢幕旁的便條紙上。|tablet;software
 I forgot my [password] and had to ask IT to reset it.|我忘了密碼，只好請 IT 幫我重設。|network;software
 The system asks you to change your [password] every three months.|系統每三個月會要求你更換密碼。|docking station;network
 What is the Wi-Fi [password] for visitors to your office?|你們辦公室訪客用的 Wi-Fi 密碼是什麼？|loop;icon
 Use a strong [password] that nobody can guess.|使用沒有人猜得到的高強度密碼。|processor;monitor
+For safety, I will send the [password] for the file in a separate email.|為了安全，我會用另一封信寄送檔案的密碼。|font;stamp
+A real bank will never ask for your [password] by email.|真正的銀行絕對不會用電子郵件詢問你的密碼。|opinion;complaint
+I can't open the PDF because it asks me for a [password].|我打不開這個 PDF，因為它要求輸入密碼。|recipient;salutation
+The meeting asks for a [password]; is it the six numbers in your email?|會議要求輸入密碼，是你信裡的那六個數字嗎？|headset;ringtone
+Don't say your [password] over the phone, even if the caller says he is from the bank.|就算對方說他是銀行的人，也不要在電話中說出你的密碼。|greeting;apology
+I forgot my phone's [password], so I can't unlock it to make a call.|我忘了手機密碼，沒辦法解鎖打電話。|charger;ringtone
+Enter your email and [password] to log in to your shopping account.|輸入電子郵件和密碼，登入你的購物帳號。|receipt;warranty
+Don't tell anyone your [password], or they could log in and buy things.|不要把密碼告訴任何人，不然他們可能會登入買東西。|height;shopping list
+I forgot my [password], so the site sent me a link to set a new one.|我忘了密碼，所以網站寄了連結讓我設定新的。|parcel;coupon
 
 @settings|n.|設定|1
 Open [Settings] on your phone and turn on dark mode.|打開手機的「設定」，把深色模式開起來。|timeout;scanner
@@ -400,13 +472,19 @@ Use the mouse wheel to [scroll] up and down.|用滑鼠滾輪上下捲動。|calc
 He [scrolls] through the news on his phone during lunch.|他午餐時會用手機滑新聞。|type;reboot
 Freeze the top row so it stays there when you [scroll] down.|把第一列凍結，往下捲動時它就會留在原處。|sync;print
 
-@copy|v./n.|複製；副本|1
+@copy|v./n.|複製；副本|1|drawing,campus
 [Copy] the part number and paste it into the search box.|複製料號，貼到搜尋框裡。|undo;scroll
 Press Ctrl+C to [copy] the text you selected.|按 Ctrl+C 複製選取的文字。|paste;undo
 Make a [copy] of the file before you change it.|修改檔案之前先做一份副本。|cursor;shortcut
 I [copied] the drawings to a USB flash drive for the supplier.|我把圖面複製到隨身碟給供應商。|undo;encrypt
 You can't [copy] text from this PDF because it is locked.|這份 PDF 被鎖定，沒辦法複製文字。|undo;encrypt
 Always work on a [copy] so the original stays safe.|一定要在副本上作業，原始檔才安全。|password;shortcut
+Do not draw the same bracket again; just [copy] it from the old assembly.|不要再畫一次同樣的支架，從舊的組立件複製過來就好。|delete;hide
+Keep one paper [copy] of the drawing next to the machine for the operator.|在機器旁邊放一份紙本圖面，給操作員看。|password;tolerance
+The shop used an old [copy] of the drawing and made the wrong part.|加工廠用了舊的圖面副本，做錯了零件。|folder;wrench
+Don't [copy] your classmate's answers; do your own work.|不要抄同學的答案，要自己寫。|translate;enroll
+Please make thirty [copies] of this worksheet, one for each student.|請把這張學習單影印三十份，每個學生一份。|mistake;chapter
+[Copy] the sentences from the board into your notebook.|把黑板上的句子抄到筆記本上。|listen;borrow
 
 @paste|v.|貼上|1
 Copy the table from Excel and [paste] it into the report.|從 Excel 複製表格，貼到報告裡。|undo;toggle
@@ -424,13 +502,16 @@ I [cut] the last paragraph and pasted it at the top of the page.|我把最後一
 Use copy, not [cut], if you want to keep the file in both folders.|如果兩個資料夾都要保留檔案，請用複製，不要用剪下。|undo;reboot
 The scissors icon means [cut], and the two pages mean copy.|剪刀圖示代表剪下，兩張紙的圖示代表複製。|paste;double-click
 
-@undo|v.|復原（上一步）|2
+@undo|v.|復原（上一步）|2|drawing
 Press Ctrl+Z to [undo] the last change you made.|按 Ctrl+Z 復原你剛才做的修改。|redo;paste
 I deleted the wrong line, so I clicked "[Undo]."|我刪錯線，所以按了「復原」。|paste;drag
 You cannot [undo] this action, so please check it carefully.|這個動作無法復原，請仔細確認。|paste;right-click
 Can I [undo] the changes I made ten minutes ago?|我可以復原十分鐘前做的修改嗎？|type;swipe
 He moved the hole by mistake and quickly [undid] it.|他不小心移動了孔位，馬上按了復原。|paste;calculate
 Once you close the file, you can no longer [undo] the changes you made.|關閉檔案之後，就不能再復原你做的修改了。|swipe;type
+I moved the wrong hole, so I pressed Ctrl+Z to [undo] it.|我移錯孔了，所以按 Ctrl+Z 復原。|save;print
+You cannot [undo] the change after the file is closed, so check it first.|檔案關閉後就無法復原修改，所以要先檢查。|import;print
+If you delete the wrong line, just click [Undo], and it will come back.|如果刪錯線，只要按「復原」，它就會回來。|save as;print
 
 @redo|v.|重做；取消復原|3
 Press Ctrl+Y to [redo] the step you just undid.|按 Ctrl+Y 重做剛才復原的步驟。|undo;paste
@@ -440,13 +521,16 @@ You can only [redo] something after you have undone it.|要先復原過，才能
 If undo takes you back one step, [redo] takes you forward again.|復原是退回一步，重做則是再往前一步。|drag;compile
 The file was lost, so I had to [redo] the whole drawing.|檔案不見了，我只好整張圖重畫。|undo;toggle
 
-@refresh|v.|重新整理（畫面）|2
+@refresh|v.|重新整理（畫面）|2|call
 [Refresh] the page to see the latest stock numbers.|重新整理頁面就能看到最新庫存數字。|encrypt;paste
 The dashboard [refreshes] every 30 seconds to show new data.|儀表板每 30 秒會重新整理一次，顯示新資料。|paste;migrate
 If the picture does not load, press F5 to [refresh] the page.|圖片沒載入的話，按 F5 重新整理頁面。|delete;scroll
 The new file does not appear until you [refresh] the folder.|要重新整理資料夾，新檔案才會出現。|scroll;encrypt
 Do not [refresh] the page while the payment is being processed.|付款處理中，請勿重新整理頁面。|paste;right-click
 Right-click the pivot table and choose "[Refresh]" to update the numbers.|在樞紐分析表上按右鍵，選「重新整理」來更新數字。|log out;swipe
+If the meeting page is blank, [refresh] your browser.|如果會議頁面是空白的，請重新整理瀏覽器。|answer;mute
+I [refreshed] the page, and the "Join" button finally appeared.|我重新整理頁面後，「加入」按鈕終於出現了。|print;fold
+You need to [refresh] the page to see the new messages in the chat.|你要重新整理頁面，才看得到聊天室的新訊息。|close;translate
 
 @shortcut#1|n.|快速鍵；捷徑|2
 Ctrl+S is the [shortcut] for saving a file.|Ctrl+S 是存檔的快速鍵。|folder;loop
@@ -456,13 +540,16 @@ Is there a [shortcut] for hiding a part in the assembly?|在組立件裡隱藏�
 The [shortcut] does not work because the original file was moved.|原始檔案被移走了，所以捷徑失效了。|cache;keyword
 He uses [shortcuts] so well that he hardly touches the mouse.|他快速鍵用得很熟，幾乎不碰滑鼠。|bookmark;syntax
 
-@menu#1|n.|選單；功能表|1
+@menu#1|n.|選單；功能表|1|expo
 Open the File [menu] and choose "Save as."|打開「檔案」功能表，選「另存新檔」。|cookie;scanner
 The [menu] is in Chinese, but the manual is in English.|選單是中文，但說明書是英文。|memory;mouse
 I can't find the print command in this [menu].|我在這個選單裡找不到列印指令。|mouse;password
 Press the three lines in the corner to open the [menu].|按角落的三條線打開選單。|mouse;processor
 Right-click the part, and a [menu] with ten choices will appear.|在零件上按右鍵，就會出現一個有十個選項的選單。|tablet;bookmark
 The machine's main [menu] has four items: Run, Stop, Setup, and Alarm.|機器的主選單有四個項目：運轉、停止、設定和警報。|scanner;cookie
+Touch "Language" in the [menu] on the screen to change from Chinese to English.|點一下螢幕選單上的「語言」，就能從中文切換成英文。|speaker;badge
+The [menu] on our new controller has only five items, so visitors learn it quickly.|我們新控制器的選單只有五個項目，參觀者很快就學會。|cable;handle
+Open the settings [menu] and turn down the brightness of the display.|打開設定選單，把顯示器的亮度調低。|brochure;microphone
 
 @icon|n.|圖示|2
 The [icon] with a small printer on it means "print."|上面有小印表機的圖示代表「列印」。|loop;keyboard
@@ -472,21 +559,27 @@ A red [icon] appears next to the file when it is locked.|檔案被鎖定時，�
 My desktop is covered with [icons], so I can't find anything.|我的桌面滿滿都是圖示，什麼都找不到。|processor;timestamp
 The app's [icon] is a green leaf on a white background.|這個 app 的圖示是白底加一片綠葉。|password;cache
 
-@window#1|n.|視窗|1
+@window#1|n.|視窗|1|call
 Close this [window] and go back to the main page.|關掉這個視窗，回到主頁面。|mouse;barcode
 I keep the drawing and the BOM open in two [windows] side by side.|我把圖面和 BOM 開在兩個並排的視窗。|docking station;bookmark
 A small [window] appeared and asked for my password.|跳出一個小視窗，要我輸入密碼。|webcam;hotspot
 Drag the corner of the [window] to change its size.|拖曳視窗的角落來改變大小。|processor;antivirus
 The error [window] will not go away, even when I click OK.|就算我按了確定，錯誤視窗還是不消失。|scanner;folder
 Too many open [windows] make it hard to find the right one.|開太多視窗，很難找到要的那一個。|tablet;cookie
+Drag the video [window] to the corner so that it doesn't cover your slides.|把影像視窗拖到角落，才不會蓋住投影片。|microphone;speaker
+I closed the wrong [window] on my screen and left the meeting by mistake.|我關錯螢幕上的視窗，不小心離開了會議。|speaker;password
+Share only one [window], not your whole desktop, so we can't see your emails.|只分享一個視窗，不要分享整個桌面，我們就看不到你的郵件。|webcam;microphone
 
-@tab|n.|分頁；頁籤|2
+@tab|n.|分頁；頁籤|2|call
 Open the link in a new [tab] so you do not lose this page.|用新分頁開啟連結，才不會離開這個頁面。|mouse;bandwidth
 I have thirty browser [tabs] open right now.|我現在開了三十個瀏覽器分頁。|tablet;bandwidth
 The prices are on the second [tab] of the Excel file.|價格在 Excel 檔的第二個頁籤。|password;cache
 Click the "View" [tab] at the top to change the display.|點上方的「檢視」頁籤來更改顯示方式。|router;mouse
 She closed the wrong [tab] and lost the form she was filling in.|她關錯分頁，正在填的表單就不見了。|keyboard;plugin
 Each machine has its own [tab] in the maintenance spreadsheet.|在維修試算表裡，每台機器都有自己的頁籤。|processor;hotspot
+I have twenty [tabs] open in my browser, and I can't find the meeting page.|我的瀏覽器開了二十個分頁，找不到會議頁面。|speaker;keyboard
+The meeting link opens in a new [tab] of your browser.|會議連結會在瀏覽器的新分頁開啟。|voice;battery
+Close the [tab] that is playing music, because we can all hear it.|請關掉正在播音樂的分頁，因為我們都聽得到。|keyboard;agenda
 
 @button#1|n.|按鈕|1
 Press the red [button] to stop the machine.|按紅色按鈕停止機器。|bandwidth;timeout
@@ -520,13 +613,22 @@ Put the [cursor] at the end of the line and press Enter.|把游標放在行尾�
 The [cursor] is moving by itself, so something is wrong with the mouse.|游標自己在動，滑鼠應該有問題。|bookmark;folder
 Click the box, and a blinking [cursor] will appear there.|點一下方框，那裡就會出現閃爍的游標。|cookie;memory
 
-@screenshot|n.|螢幕截圖|1
+@screenshot|n.|螢幕截圖|1|mail,service,drawing
 Please send me a [screenshot] of the error message.|請把錯誤訊息的螢幕截圖傳給我。|barcode;scanner
 I took a [screenshot] of the map before I lost the signal.|我在沒訊號之前先截了地圖的圖。|cache;loop
 Add some [screenshots] to the manual to show each step.|在說明書裡加一些截圖來說明每個步驟。|processor;keyword
 Press these two buttons together to take a [screenshot] on your phone.|同時按這兩個鍵就能在手機上截圖。|password;router
 The [screenshot] shows that the temperature was 82 degrees at 3 p.m.|截圖顯示下午三點時溫度是 82 度。|printer;syntax
 Paste the [screenshot] into the email so IT can see the problem.|把截圖貼進郵件，IT 才看得到問題。|hotspot;scanner
+Please send me a [screenshot] so I can see the error message on your screen.|請傳一張螢幕截圖給我，讓我看看你畫面上的錯誤訊息。|keyboard;password
+I took a [screenshot] of the web page and pasted it into the email.|我把網頁截圖，貼到信裡。|voicemail;nap
+The [screenshot] in your email is too small, so I can't read the numbers on the menu.|你信裡的螢幕截圖太小，我看不清楚選單上的數字。|subject line;recipient
+If the error message disappears too fast to read, take a [screenshot] of it.|如果錯誤訊息消失太快來不及看，就把它截圖下來。|signature;password
+The [screenshot] shows exactly what was on her computer when the program failed.|這張螢幕截圖清楚顯示程式當掉時她電腦上的畫面。|signature;keyboard
+Press these two keys together to save a [screenshot] of the whole display.|同時按這兩個鍵，就能把整個畫面存成截圖。|password;speaker
+I took a [screenshot] of the error message in CAD and sent it to IT.|我把 CAD 的錯誤訊息截圖下來，傳給 IT 部門。|signature;font
+A [screenshot] of the 3D model is enough, since the customer does not have CAD.|給 3D 模型的螢幕截圖就夠了，因為客戶沒有 CAD。|password;keyboard
+Press the Print Screen key to take a [screenshot], and then mark the problem in red.|按 Print Screen 鍵擷取螢幕畫面，再用紅色標出問題。|break;seat
 
 @checkbox|n.|核取方塊；勾選框|2
 Tick the [checkbox] if you agree to the terms.|同意條款的話，請勾選方塊。|memory;latency
@@ -604,37 +706,55 @@ Two people cannot edit the same [file] at the same time.|兩個人不能同時�
 Please send me the original CAD [file], not a PDF.|請寄原始的 CAD 檔給我，不要寄 PDF。|checkbox;tablet
 He deleted the wrong [file] and had to draw the part again.|他刪錯檔案，只好重畫零件。|keyboard;router
 
-@folder|n.|資料夾|1
+@folder|n.|資料夾|1|mail,drawing
 Create a new [folder] for each customer project.|每個客戶專案都建一個新資料夾。|pop-up;icon
 All the photos from the test are in this [folder].|測試的所有照片都在這個資料夾裡。|checkbox;pop-up
 There are more than 3,000 files in one [folder], so it opens slowly.|一個資料夾裡有三千多個檔案，所以開得很慢。|password;toolbar
 Who moved the drawings out of the "Approved" [folder]?|誰把圖面從「已核准」資料夾移走了？|toolbar;tablet
 The [folder] is empty because someone deleted everything.|資料夾是空的，因為有人把東西全刪了。|timeout;webcam
 Give the [folder] a clear name, such as "2026_Press_Taiwan."|幫資料夾取個清楚的名稱，例如「2026_Press_Taiwan」。|tablet;latency
+I moved all the emails about this project into one [folder].|我把這個專案的所有郵件都移到同一個資料夾。|attachment;stamp
+Your message went to my spam [folder], so I didn't see it until this morning.|您的信跑到我的垃圾郵件資料夾，所以我今天早上才看到。|signature;envelope
+Create a separate [folder] for each customer to keep your mailbox tidy.|幫每位客戶各建一個資料夾，讓信箱保持整齊。|recipient;password
+Save the drawings in the project [folder] so everyone can find them.|把圖面存到專案資料夾，讓大家都找得到。|printer;font
+Each customer has a separate [folder] on the server with all of their files inside.|每個客戶在伺服器上都有獨立的資料夾，裡面放著他們所有的檔案。|keyboard;password
+The assembly shows missing parts because someone moved them to another [folder].|組立件顯示缺少零件，因為有人把它們移到別的資料夾了。|printer;password
 
-@shared folder|n.|共用資料夾；共享資料夾|2
+@shared folder|n.|共用資料夾；共享資料夾|2|mail
 Put the report in the [shared folder] so everyone can read it.|把報告放到共用資料夾，大家都能看。|naming convention;docking station
 I can't open the [shared folder] because I have no permission.|我沒有權限，所以打不開共用資料夾。|QR code;docking station
 Files in the [shared folder] are backed up every night.|共用資料夾裡的檔案每晚都會備份。|recycle bin;docking station
 Don't keep the latest version on your own PC; save it in the [shared folder].|最新版不要留在自己的電腦，請存到共用資料夾。|naming convention;operating system
 Purchasing and R&D use the same [shared folder] for supplier drawings.|採購和研發共用同一個資料夾存放供應商圖面。|docking station;image recognition
 Someone from another team changed my file in the [shared folder].|別組的人改了我放在共用資料夾裡的檔案。|QR code;operating system
+I put the drawings in the [shared folder] so that the whole team can open them.|我把圖面放在共用資料夾，讓整個團隊都能開啟。|recycle bin;subject line
+You don't have to email me the file; just save it in our [shared folder].|你不用把檔案寄給我，存到我們的共用資料夾就好。|phone line;mailing list
+Ask IT for permission if you can't open the [shared folder] on the server.|如果你打不開伺服器上的共用資料夾，請向資訊部申請權限。|front door;mailing address
 
-@rename|v.|重新命名|2
+@rename|v.|重新命名|2|drawing
 [Rename] the file with the new part number.|用新的料號重新命名檔案。|toggle;minimize
 I wrote a script to [rename] 500 photos at once.|我寫了一個腳本，一次幫五百張照片改名。|log in;minimize
 If you [rename] a part file, the assembly cannot find it.|如果把零件檔改名，組立件就會找不到它。|log in;print
 You can't [rename] a file while it is open in another program.|檔案在別的程式開著時，不能改名。|reboot;log out
 He [renamed] the folder from "New" to "2026 Projects."|他把資料夾從「New」改名為「2026 Projects」。|log out;double-click
 Click the name slowly twice to [rename] the folder.|在名稱上慢慢點兩下，就能重新命名資料夾。|scroll;migrate
+Please [rename] the file from "Part1" to "Upper_Cover".|請把檔案從「Part1」重新命名為「Upper_Cover」。|print;delete
+If you [rename] a part outside PDM, the assembly cannot find it under its old name.|如果你在 PDM 以外的地方把零件改名，組立件就無法用舊名字找到它。|print;measure
+We [renamed] the folder because the project name had changed.|我們把資料夾重新命名，因為專案名稱改了。|weld;tighten
 
-@delete|v.|刪除|1
+@delete|v.|刪除|1|mail,drawing
 Do not [delete] the old drawings; move them to the archive.|不要刪掉舊圖面，把它們移到封存區。|reboot;type
 I [deleted] the email by mistake and can't get it back.|我不小心刪了那封郵件，救不回來了。|save;drag
 [Delete] the files you no longer need to free up space.|刪掉不再需要的檔案來騰出空間。|save;copy
 Are you sure you want to [delete] this record forever?|你確定要永久刪除這筆紀錄嗎？|sync;migrate
 Only the administrator can [delete] a user account.|只有管理員可以刪除使用者帳號。|scroll;type
 Select the extra line and press the [Delete] key to remove it.|選取多餘的線，按 Delete 鍵把它刪掉。|save;drag
+If you received this email by mistake, please [delete] it and tell us.|如果您誤收此信，請刪除並通知我們。|sign;translate
+I [deleted] your message by accident. Could you send it to me again?|我不小心刪掉您的訊息了，可以再寄一次給我嗎？|translate;proofread
+My mailbox was full, so I [deleted] two thousand old emails.|我的信箱滿了，所以我刪除了兩千封舊郵件。|receive;print
+[Delete] the extra line, because it is not part of the shape.|把多餘的線刪掉，因為它不屬於這個形狀。|copy;dimension
+Someone [deleted] the part file by mistake, so the assembly will not open.|有人不小心把零件檔刪掉了，所以組立件打不開。|copy;print
+Do not [delete] the old revision; we may need to look at it again.|不要刪除舊版次，我們可能還需要再看。|read;keep
 
 @save#1|v.|儲存；存檔|1
 [Save] your work every ten minutes in case the program crashes.|每十分鐘存一次檔，以免程式當掉。|reboot;delete
@@ -644,15 +764,18 @@ The program asks if you want to [save] your changes.|程式會問你要不要儲
 [Save] the photo to your phone so you can see it offline.|把照片存到手機，沒網路時也能看。|reboot;toggle
 My changes were not [saved], so I had to start over.|我的修改沒有存到，只好重來。|swipe;reboot
 
-@save as|v.|另存新檔|2
+@save as|v.|另存新檔|2|drawing
 Use "[Save as]" to keep the original file and make a new one.|用「另存新檔」保留原檔，再做一份新的。|migrate;image recognition
 Choose "[Save as]" and give the drawing a different name.|選「另存新檔」，幫圖面取另一個名字。|log out;undo
 If you click "Save" instead of "[Save as]," you will lose the old version.|如果按成「儲存」而不是「另存新檔」，舊版就沒了。|log out;right-click
 Go to "[Save as]" and change the file type to PDF.|到「另存新檔」把檔案類型改成 PDF。|migrate;primary key
 With "[Save as]," you can put a copy in another folder.|用「另存新檔」可以在另一個資料夾放一份副本。|log out;undo
 The file is read-only, so you have to use "[Save as]" to keep your changes.|檔案是唯讀的，要保留修改就得用「另存新檔」。|undo;log out
+Use "[Save As]" to keep the original file and make a new one with a different name.|用「另存新檔」來保留原始檔案，並用不同名稱建立一個新檔。|undo;print
+To make a similar part, open the old one and click "[Save As]" to give it a new name.|要做類似的零件時，打開舊檔，按「另存新檔」給它一個新名稱。|undo;delete
+Click "[Save As]" and choose PDF to create a second file for the supplier.|按「另存新檔」並選擇 PDF，為供應商產生另一個檔案。|delete;log out
 
-@download|v./n.|下載|1|film
+@download|v./n.|下載|1|film,mail
 You can [download] the catalog from our website for free.|你可以從我們的網站免費下載型錄。|drag;type
 The [download] will take about ten minutes on this slow connection.|這個網速很慢，下載大概要十分鐘。|shortcut;tablet
 [Download] the STEP file and open it in your CAD software.|下載 STEP 檔，用你的 CAD 軟體打開。|reboot;type
@@ -662,8 +785,11 @@ The [download] stopped at 90%, so I had to start again.|下載停在 90%，我�
 You can [download] the episodes at home and watch them offline on the plane.|你可以在家下載影集，在飛機上離線觀看。|broadcast;rehearse
 The song was [downloaded] a million times on the first day.|這首歌第一天就被下載一百萬次。|rehearse;audition
 The [download] stopped at 90 percent, so I couldn't watch the end of the film.|下載停在 90%，所以我看不到電影結局。|premiere;ending
+Click the button to [download] the file and save it on your computer.|點這個按鈕就能下載檔案，存到你的電腦裡。|upload;attach
+The file is too big for email, so please [download] it from this link.|檔案太大，無法用郵件寄送，請從這個連結下載。|upload;forward
+I [downloaded] the manual from your website, but I couldn't open the file.|我從貴公司網站下載了手冊，但檔案打不開。|upload;subscribe
 
-@upload|v./n.|上傳|1|campus
+@upload|v./n.|上傳|1|campus,mail
 [Upload] the drawings to the supplier's website before noon.|中午前把圖面上傳到供應商的網站。|download;type
 The file is too large to [upload]; the limit is 20 MB.|檔案太大無法上傳，上限是 20 MB。|toggle;log in
 I [uploaded] the photos to the cloud so my family can see them.|我把照片上傳到雲端，讓家人可以看。|download;right-click
@@ -673,6 +799,9 @@ The technician [uploads] his report to the server after each visit.|技術員每
 Please [upload] your homework to the course website as a PDF file.|請把作業存成 PDF 檔，上傳到課程網站。|memorize;download
 The professor [uploads] his slides after every class so that students can download them.|教授每堂課後會上傳投影片，讓學生下載。|erase;grade
 I forgot to [upload] my essay, so the system showed that I had handed in nothing.|我忘了上傳文章，所以系統顯示我什麼都沒交。|proofread;download
+Please [upload] your drawings to our website before the deadline.|請在截止日前把您的圖面上傳到我們的網站。|download;reply
+The video is too large to attach, so I [uploaded] it to the cloud and sent you the link.|影片太大無法夾帶，所以我把它上傳到雲端，再把連結寄給你。|delete;print
+Take a photo of the receipt with your phone and [upload] it to the system.|用手機拍下收據，再上傳到系統。|unsubscribe;download
 
 @sync|v./n.|同步|2
 My phone and laptop [sync] automatically, so the calendar is always the same.|我的手機和筆電會自動同步，所以行事曆永遠一致。|double-click;right-click
@@ -722,29 +851,41 @@ Excel can highlight all the [duplicate] values in red.|Excel 可以把所有重�
 Two departments entered the same order, so we have a [duplicate].|兩個部門輸入了同一張訂單，所以有一筆重複。|shortcut;pop-up
 Check for [duplicate] part numbers before you import the BOM.|匯入 BOM 之前，先檢查有沒有重複的料號。|user-friendly;offline
 
-@archive|n./v.|封存；歸檔；檔案庫|3
+@archive|n./v.|封存；歸檔；檔案庫|3|mail,drawing
 We [archive] finished projects at the end of every year.|我們每年年底會把完成的專案封存。|reboot;type
 The drawings from 2005 are in the [archive], not in the active folder.|2005 年的圖面在封存區，不在使用中的資料夾。|pop-up;password
 [Archive] old emails to keep your inbox small.|把舊郵件封存，收件匣才不會太大。|calculate;sync
 You can search the [archive], but you can't change anything in it.|你可以搜尋封存區，但不能更改裡面的東西。|pop-up;monitor
 Obsolete versions of the drawing are [archived], not deleted.|作廢的圖面版本是封存起來，不是刪掉。|scroll;minimize
 It took me an hour to find the old test report in the [archive].|我花了一小時才在檔案庫找到那份舊測試報告。|cursor;tablet
+I don't delete old emails; I [archive] them in case I need them later.|我不會刪除舊郵件，而是把它們封存，以備日後需要。|erase;unsubscribe
+Finished projects are moved to the [archive], where we keep them for ten years.|已完成的專案會移到檔案庫，保存十年。|recycle bin;agenda
+[Archive] the message, and it will leave your inbox without being deleted.|把訊息封存，它就會離開收件匣，但不會被刪除。|reply;print
+We [archive] old drawings instead of deleting them, because customers may still need spare parts.|舊圖面我們會封存而不是刪除，因為客戶可能還需要備品。|destroy;forget
+The 1998 drawing is no longer in use, but you can still find it in the [archive].|1998 年那張圖已經不用了，但在檔案庫裡還找得到。|calendar;printer
+When a project ends, PDM [archives] its files so that nobody can change them.|專案結束後，PDM 會把檔案封存，讓任何人都不能修改。|print;lose
 
-@compress|v.|壓縮|3
+@compress|v.|壓縮|3|mail
 [Compress] the photos before you send them by email.|用郵件寄照片之前先壓縮。|swipe;refresh
 I [compressed] the folder into a ZIP file.|我把資料夾壓縮成 ZIP 檔。|delete;type
 The program can [compress] a 50 MB file to 8 MB.|這個程式可以把 50 MB 的檔案壓縮成 8 MB。|calculate;encrypt
 If you [compress] a picture too much, it becomes blurry.|圖片壓縮過頭就會變模糊。|double-click;reboot
 We [compress] the old files to save space on the server.|我們把舊檔案壓縮，節省伺服器的空間。|duplicate;scroll
 Text files [compress] well, but videos do not get much smaller.|文字檔壓縮效果很好，但影片小不了多少。|migrate;refresh
+Please [compress] the photos into one ZIP file before you email them.|寄出前，請把照片壓縮成一個 ZIP 檔。|translate;enlarge
+After I [compressed] the file, its size dropped from 50 MB to 8 MB.|我把檔案壓縮後，大小從 50 MB 降到 8 MB。|rename;copy
+The attachment is too large for your mail server, so I will [compress] it.|附件對你們的郵件伺服器來說太大了，所以我會把它壓縮。|enlarge;forward
 
-@file size|n.|檔案大小|2
+@file size|n.|檔案大小|2|mail
 The [file size] is 45 MB, so the email was rejected.|檔案大小是 45 MB，所以郵件被退回。|web page;drop-down menu
 Lower the picture quality to reduce the [file size].|降低圖片品質來減少檔案大小。|operating system;web page
 The maximum [file size] for uploads is 10 MB.|上傳的檔案大小上限是 10 MB。|web page;operating system
 Adding threads to every bolt increases the [file size] of the assembly.|每顆螺栓都畫螺紋，會讓組立件的檔案變大。|web page;timeout
 Check the [file size] first; anything over 1 GB takes too long to send.|先看檔案大小，超過 1 GB 的傳送時間會太久。|checkbox;operating system
 Why is the [file size] so large when there are only two pages?|只有兩頁，檔案怎麼會這麼大？|username;help desk
+The [file size] is 40 MB, which is too big to send by email.|檔案大小是 40 MB，太大了，無法用郵件寄送。|page number;email address
+Please reduce the [file size] by making the photos smaller.|請把照片縮小，以減少檔案大小。|phone bill;tax rate
+What is the largest [file size] that your mail server can accept?|你們的郵件伺服器最大能接受多大的檔案？|job title;subject line
 
 @path|n.|（檔案）路徑；小路|2
 The program cannot find the file because the [path] is wrong.|路徑錯了，所以程式找不到檔案。|printer;pop-up
@@ -754,13 +895,16 @@ The file [path] is too long; Windows allows only 260 characters.|檔案路徑太
 Do not use Chinese characters in the [path], or the script may fail.|路徑裡不要用中文字，不然腳本可能會失敗。|plugin;webcam
 The install [path] for most programs is C:\Program Files.|大多數程式的安裝路徑是 C:\Program Files。|latency;tablet
 
-@print|v.|列印|1
+@print|v.|列印|1|drawing
 Please [print] two copies of this drawing on A3 paper.|這張圖請用 A3 紙印兩份。|migrate;undo
 I need to [print] my boarding pass before I go to the airport.|去機場之前，我得先把登機證印出來。|log in;log out
 The labels are [printed] automatically when the box is closed.|箱子封好時，標籤會自動列印。|drag;swipe
 Don't [print] this email unless you really need it on paper.|除非真的需要紙本，否則請不要列印這封郵件。|minimize;undo
 The report [printed] in color, but I wanted black and white.|報告印成彩色，但我想要黑白的。|drag;delete
 You can [print] on both sides to save paper.|你可以雙面列印來省紙。|migrate;calculate
+[Print] the drawing on A3 paper, because the text is too small on A4.|圖面請用 A3 紙列印，因為印在 A4 上字太小。|delete;email
+I [printed] the PDF in black and white, so the red marks look gray.|我把 PDF 印成黑白的，所以紅色標記看起來是灰色。|rename;delete
+Set the scale to 100% before you [print], or the size on paper will be wrong.|列印前先把比例設成 100%，不然紙上的大小會不對。|log in;log out
 
 @read-only|adj.|唯讀的|3
 The file is [read-only], so you can view it but not change it.|檔案是唯讀的，可以看但不能改。|corrupted;blank
@@ -846,7 +990,7 @@ Open the [spreadsheet] and type the test results in column C.|打開試算表，
 A [spreadsheet] is good for small lists, but large ones need a database.|小清單用試算表就好，但大量資料就需要資料庫。|shortcut;tablet
 He made a [spreadsheet] to calculate the cylinder force at each pressure.|他做了一張試算表，計算每個壓力下的油缸出力。|router;timeout
 
-@formula#2|n.|公式（試算表、數學）|2|rd,math
+@formula#2|n.|公式（試算表、數學）|2|rd,math,hyd
 The [formula] in this cell adds the numbers in column B.|這個儲存格裡的公式會加總 B 欄的數字。|checkbox;plugin
 Force equals pressure times area; that is the basic [formula].|力等於壓力乘以面積，這是基本公式。|memory;hacker
 The total is wrong because the [formula] is missing one row.|公式漏掉一列，所以總數不對。|webcam;hacker
@@ -859,6 +1003,9 @@ The [formula] works only for thin walls; for thick ones, use a simulation.|這�
 The [formula] for the area of a circle is πr².|圓面積的公式是 πr²。|diameter;unit
 Use the [formula] v = d / t to find the speed.|用公式 v = d / t 算出速度。|graph;unit
 I forgot the [formula] for the volume of a cone, so I looked it up.|我忘了圓錐體積的公式，所以去查了一下。|temperature;axis
+The [formula] for cylinder force is pressure times area.|油壓缸出力的公式是壓力乘以面積。|symptom;brochure
+Put the bore and the pressure into the [formula], and you get the force.|把缸徑和壓力代入公式，就能得到出力。|envelope;reservoir
+You used the wrong [formula]: the rod area must be subtracted for the pulling force.|你用錯公式了：算拉力時必須扣掉活塞桿的面積。|wrench;fitting
 
 @format|n./v.|格式；設定格式|1
 Write the date in this [format]: year, month, day.|日期請用這個格式寫：年、月、日。|plugin;username
@@ -1005,7 +1152,7 @@ A [primary key] can never be empty or repeated.|主鍵永遠不能是空的，�
 We use the order number as the [primary key] of this table.|我們用訂單編號當這張資料表的主鍵。|web page;docking station
 The database rejected the record because its [primary key] already exists.|主鍵已經存在，所以資料庫拒絕了這筆紀錄。|web page;docking station
 
-@calculate|v.|計算|1|env,math
+@calculate|v.|計算|1|env,math,hyd,drawing,verb
 The spreadsheet [calculates] the weight from the length and diameter.|試算表會用長度和直徑計算重量。|print;minimize
 [Calculate] the total price of the order, including 5% tax.|計算這張訂單含 5% 稅的總價。|log in;scroll
 The software can [calculate] the stress in the frame.|這套軟體可以計算機架的應力。|right-click;download
@@ -1018,6 +1165,9 @@ The software [calculates] our monthly CO2 from the electricity bill.|這套軟�
 [Calculate] the average of 8, 10, and 12.|計算 8、10、12 的平均值。|exceed;weigh
 If you know the voltage and the resistance, you can [calculate] the current.|知道電壓和電阻，就能計算電流。|weigh;repel
 How did you [calculate] this angle? I get 35 degrees, not 53.|你是怎麼算出這個角度的？我算出來是 35 度，不是 53 度。|weigh;add
+[Calculate] the cylinder force by multiplying the pressure by the piston area.|把壓力乘以活塞面積，來計算油壓缸的出力。|tighten;seal
+CAD can [calculate] the weight of the part from its volume and density.|CAD 可以用體積和密度計算出零件的重量。|deburr;lift
+Can you [calculate] how much paint we need for these four walls?|你能算一下這四面牆需要多少油漆嗎？|paint;spend
 
 @filter#2|n./v.|篩選（資料）|2
 [Filter] the list to show only the parts that are out of stock.|篩選清單，只顯示缺貨的零件。|encrypt;calculate
@@ -1027,13 +1177,16 @@ You can [filter] the products by price, color, and size.|你可以依價格、�
 Some rows are missing because a [filter] is still on.|有些列不見了，是因為篩選還開著。|timestamp;header
 Add a [filter] to the first row of the table in Excel.|在 Excel 表格的第一列加上篩選。|cache;digit
 
-@import#2|v./n.|匯入（資料、檔案）|2
+@import#2|v./n.|匯入（資料、檔案）|2|drawing
 You can [import] the BOM from Excel into the ERP.|你可以把 Excel 的 BOM 匯入 ERP。|double-click;minimize
 The [import] failed because one column was missing.|少了一欄，所以匯入失敗。|printer;header
 I [imported] the STEP file, but some faces were lost.|我匯入了 STEP 檔，但有些面不見了。|log in;minimize
 [Import] your contacts from your old phone to the new one.|把聯絡人從舊手機匯入新手機。|swipe;minimize
 Check the units before you [import] a model from another CAD program.|從別套 CAD 匯入模型前，先確認單位。|compile;minimize
 The system [imports] the bank's exchange rates every morning.|系統每天早上會匯入銀行的匯率。|toggle;right-click
+[Import] the supplier's STEP file into our assembly to see if the motor fits.|把供應商的 STEP 檔匯入我們的組立件，看看馬達裝不裝得下。|delete;drill
+When I [imported] the DXF, the units changed from millimeters to inches.|我匯入 DXF 時，單位從公釐變成了英吋。|tighten;weld
+You can [import] hole positions from an Excel table instead of typing each one into CAD.|你可以從 Excel 表匯入孔位，不用一個一個輸入到 CAD。|erase;print
 
 @load#2|v.|載入；讀取（程式、頁面、檔案）|2
 The page takes ten seconds to [load] on my phone.|這個頁面在我手機上要十秒才載入。|log in;merge
@@ -1044,29 +1197,50 @@ The website [loads] faster now because we made the pictures smaller.|我們把�
 Please wait a few seconds while the map is [loading].|地圖載入中，請稍候幾秒。|log in;swipe
 
 # ── F. 網路 ──
-@network|n.|網路（系統）|1
+@network|n.|網路（系統）|1|call,elec,auto
 All the machines in the factory are connected to the same [network].|工廠裡所有機器都連到同一個網路。|header;folder
 The [network] is down, so nobody can open the shared folder.|網路斷了，所以沒人能打開共用資料夾。|syntax;loop
 Visitors must use the guest [network], not the company one.|訪客必須使用訪客網路，不能用公司的。|pop-up;barcode
 The [network] cable was damaged when we moved the desks.|我們搬桌子時弄壞了網路線。|username;folder
 Opening files over the [network] is slower than opening them on your PC.|透過網路開檔案，比在自己電腦上開還慢。|scanner;syntax
 IT found an unknown device on our [network] last night.|IT 昨晚在我們的網路上發現一個不明裝置。|header;digit
+The company [network] is down, so no one can join the online meeting from the office.|公司網路斷了，所以沒有人能從辦公室加入線上會議。|cafeteria;elevator
+There is no mobile [network] in the mountains, so you can't call me this weekend.|山上沒有行動網路，所以你這個週末打不通我的電話。|keyboard;calendar
+Which mobile [network] do you use? My phone company has poor signal here.|你用哪一家的行動網路？我的電信公司在這裡訊號很差。|ringtone;battery
+All the PLCs in the plant are connected to the same [network] and share data.|工廠裡所有的 PLC 都連到同一個網路並共享資料。|battery;fuse
+Each drive needs its own address on the [network].|每台驅動器在網路上都需要自己的位址。|battery;heater
+One bad cable brought down the whole communication [network] for an hour.|一條壞掉的電纜讓整個通訊網路癱瘓了一小時。|polarity;insulation
+The robots, PLCs, and computers share data over the factory [network].|機器人、PLC 和電腦透過工廠網路共享資料。|foundation;pipeline
+The [network] is down, so the machine cannot send data to the server.|網路斷了，所以機台無法把資料傳到伺服器。|lighting;ventilation
+Each device on the [network] needs its own IP address.|網路上的每個裝置都需要自己的 IP 位址。|shelf;pipeline
 
-@internet|n.|網際網路；網路|1
+@internet|n.|網際網路；網路|1|call,home
 I found the answer on the [internet] in five minutes.|我五分鐘就在網路上找到答案。|keyword;folder
 The hotel has free [internet] in every room.|這家飯店每個房間都有免費網路。|header;syntax
 The machine can run normally without an [internet] connection.|這台機器不用連上網際網路也能正常運作。|timestamp;keyboard
 Don't believe everything you read on the [internet].|網路上看到的不要全都相信。|icon;timestamp
 The [internet] was so slow that the video call kept stopping.|網路太慢，視訊通話一直中斷。|syntax;folder
 Some old factories in the area still have no [internet].|這一區有些老工廠到現在還沒有網路。|username;cursor
+You can join by phone if your [Internet] is too slow for video.|如果你的網路太慢，跑不動視訊，可以用電話加入。|printer;handwriting
+The hotel's [Internet] was down, so I couldn't open my email or join the call.|飯店的網路斷了，所以我沒辦法收信，也沒辦法加入通話。|elevator;swimming pool
+Calls over the [Internet] are free, but you need a good connection.|用網路打電話是免費的，但需要良好的連線。|post office;loudspeaker
+The [internet] is down, so we can't stream any movies tonight.|網路斷了，所以今晚沒辦法看串流電影。|refrigerator;heater
+Our rent includes water and [internet], so I don't need a separate data plan.|我們的房租含水費和網路，所以我不用另外申辦網路方案。|furniture;parking
+Kids shouldn't share their address with strangers on the [internet].|小孩不應該在網路上把地址告訴陌生人。|battery;keyboard
 
-@Wi-Fi|n.|無線網路|1
+@Wi-Fi|n.|無線網路|1|call,home
 What is the [Wi-Fi] password in this café?|這家咖啡廳的 Wi-Fi 密碼是什麼？|pop-up;recycle bin
 The [Wi-Fi] signal is weak at the back of the warehouse.|倉庫後面的 Wi-Fi 訊號很弱。|syntax;digit
 Turn on [Wi-Fi] so you don't use up your mobile data.|打開 Wi-Fi，才不會用光行動數據。|timestamp;read-only
 Our tablets connect to the server through [Wi-Fi], not a cable.|我們的平板是用 Wi-Fi 連到伺服器，不是用線。|timestamp;toolbar
 There is free [Wi-Fi] on the high-speed train.|高鐵上有免費 Wi-Fi。|keyword;digit
 My phone can't find the office [Wi-Fi] today.|我的手機今天找不到辦公室的 Wi-Fi。|header;toolbar
+The [Wi-Fi] in the meeting room is weak, so sit closer to the router.|會議室的無線網路很弱，所以請坐靠近路由器一點。|air conditioner;projector
+What's the [Wi-Fi] password here? I have a video call in five minutes.|這裡的無線網路密碼是什麼？我五分鐘後有視訊通話。|elevator;whiteboard
+I turned off [Wi-Fi] and used my phone's mobile data for the call.|我關掉無線網路，改用手機的行動數據通話。|voicemail;caller ID
+The [Wi-Fi] signal is weak in the bedroom because the router is in the living room.|臥室的無線網路訊號很弱，因為路由器在客廳。|electricity;doorbell
+What's your [Wi-Fi] password? I want to connect my phone.|你們的無線網路密碼是什麼？我想把手機連上去。|furniture;electricity
+We restarted the router, and the [Wi-Fi] started working again.|我們把路由器重新開機，無線網路就恢復了。|dishwasher;faucet
 
 @server#1|n.|伺服器|2
 All our drawings are stored on the company [server].|我們所有的圖面都存在公司的伺服器。|header;barcode
@@ -1076,13 +1250,22 @@ We need a bigger [server] because 100 people use the system now.|現在有一百
 Only the IT manager can restart the [server].|只有 IT 主管可以重新啟動伺服器。|timestamp;hacker
 The website is on a [server] in Japan.|這個網站放在日本的伺服器上。|cursor;checkbox
 
-@website|n.|網站|1
+@website|n.|網站|1|mail,expo,travel,shop,campus
 You can find our product catalog on our [website].|你可以在我們的網站上找到產品型錄。|header;mouse
 The company [website] has not been updated since 2022.|公司網站從 2022 年之後就沒更新過。|loop;cookie
 Many customers find us through our [website] and then send an inquiry.|很多客戶是透過網站找到我們，然後寄來詢價。|syntax;pop-up
 Our new [website] is in Chinese, English, and Japanese.|我們的新網站有中文、英文和日文版。|loop;username
 I ordered the bearing from a [website] in Germany, and it came in four days.|我在德國的一個網站上訂了這顆軸承，四天就到了。|header;digit
 Put a contact form on the [website] so visitors can ask questions.|在網站上放一個聯絡表單，讓訪客可以提問。|timestamp;barcode
+You can find the full catalog on our [website] at any time of day.|您隨時都能在我們的網站上找到完整型錄。|voicemail;envelope
+The link at the bottom of my email takes you to our company [website].|我信件最下方的連結會帶您到我們公司的網站。|password;letterhead
+You can register for the show on its [website] or in person at the entrance.|你可以在展覽的網站上登記，也可以到入口現場登記。|poster;badge
+Our [website] crashed because ten thousand people clicked on it in one hour.|一小時內有一萬人點進我們的網站，網站就當掉了。|brochure;booth
+Check the train times on the station's [website] before you leave.|出發前先上車站的網站查火車時刻。|platform;locker
+The hotel looked bigger in the pictures on its [website] than it really was.|飯店在網站照片上看起來比實際上大。|elevator;front desk
+The shop has a [website] where you can order clothes at any hour.|那家店有網站，你隨時都可以在上面訂購衣服。|fitting room;shop window
+I typed the store's name into my phone and opened its [website].|我在手機上輸入店名，打開了它的網站。|parcel;cashier
+The school posts exam dates on its [website], so check the page online.|學校會把考試日期公布在網站上，所以請上網查看。|blackboard;yearbook
 
 @web page|n.|網頁|1
 This [web page] explains how to replace the filter.|這個網頁說明如何更換濾心。|latency;help desk
@@ -1116,13 +1299,19 @@ Save the link as a [bookmark] in your browser.|把連結存成瀏覽器書籤。
 I [bookmarked] a few hotels to compare them later.|我把幾家飯店加入書籤，之後再比較。|reboot;toggle
 Click the star next to the address to add a [bookmark].|點網址旁邊的星星就能加入書籤。|cache;header
 
-@link|n./v.|連結|1
+@link|n./v.|連結|1|mail,call
 Click the [link] in the email to reset your password.|點郵件裡的連結來重設密碼。|printer;cache
 The [link] is broken, so the page won't open.|連結失效了，所以頁面打不開。|checkbox;timestamp
 I'll send you a [link] to the shared folder.|我會把共用資料夾的連結傳給你。|antivirus;processor
 Each part number in the table [links] to its drawing.|表格裡的每個料號都會連結到它的圖面。|reboot;drag
 Copy this [link] and open it in your browser.|複製這個連結，在瀏覽器裡打開。|keyboard;cache
 Don't share this [link] with anyone outside the company.|不要把這個連結分享給公司外部的人。|cursor;keyboard
+Click the [link] in this email to open the online form.|點這封信裡的連結，就能打開線上表單。|signature;greeting
+The [link] you sent me doesn't work; it opens an empty page.|你傳給我的連結不能用，打開是空白頁。|password;stamp
+Before you click a [link] in a strange email, check where it leads.|點開奇怪郵件裡的連結之前，先看它會連到哪裡。|subject;greeting
+Just click the [link] to join the call; you don't need a password.|只要點連結就能加入通話，不需要密碼。|signature;voicemail
+I'll paste the [link] to the file in the chat box so you can open it now.|我會把檔案連結貼在聊天欄，你現在就可以打開。|headset;voice
+This [link] is for last week's meeting; please send me the new one.|這是上週會議的連結，請傳新的給我。|webcam;battery
 
 @URL|n.|網址|3
 Type the [URL] into the box at the top of the browser.|在瀏覽器上方的框裡輸入網址。|scanner;tablet
@@ -1140,7 +1329,7 @@ The HMI lost its connection because someone changed the [IP address].|有人改�
 Write the [IP address] of each machine on the network drawing.|把每台機器的 IP 位址寫在網路圖上。|file size;mandatory field
 The router gives each phone an [IP address] automatically.|路由器會自動分配 IP 位址給每支手機。|drop-down menu;recycle bin
 
-@online|adj./adv.|線上的；在線上|1|shop
+@online|adj./adv.|線上的；在線上|1|shop,travel,adv
 You can pay the bill [online] or at a convenience store.|你可以線上繳費，或到便利商店繳。|read-only;blank
 I bought these shoes [online], and they are too small.|這雙鞋是我在網路上買的，結果太小了。|read-only;blank
 The [online] manual is newer than the printed one.|線上說明書比印刷版的新。|blank;corrupted
@@ -1150,6 +1339,12 @@ She takes an [online] English class with a teacher in the Philippines.|她上線
 I saw the lamp in a shop but bought it [online], because it was cheaper on the website.|我在店裡看到這盞燈，但在網路上買，因為網站上比較便宜。|offline;manually
 Many small shops closed after people started to buy everything [online].|大家開始什麼都在網路上買之後，很多小店就關門了。|offline;upside down
 It's hard to buy shoes [online], because you can't try them on first.|在網路上買鞋很難，因為不能先試穿。|in person;offline
+It's cheaper to buy museum tickets [online] than at the door.|在線上買博物館門票比現場買便宜。|abroad;by hand
+I booked the hotel [online] from my phone in five minutes.|我用手機花五分鐘就在線上訂好飯店。|upstairs;by hand
+There is no Wi-Fi in the cabin, so we couldn't get [online] all weekend.|小木屋沒有 Wi-Fi，所以我們整個週末都沒辦法上網。|asleep;outdoors
+I never go to the bank now; I pay all my bills [online] with my phone.|我現在都不去銀行了，所有帳單都用手機在線上付。|outdoors;offline
+The class is [online], so you can join from home with a laptop.|這門課是線上的，所以你可以在家用筆電上課。|outdoors;offline
+She met her husband [online], after they had chatted on a website for months.|她和先生是在網路上認識的，兩人在網站上聊了好幾個月。|offline;upstairs
 
 @offline|adj./adv.|離線的；未連線的|2
 Download the map so you can use it [offline] in the mountains.|先下載地圖，在山上沒網路也能用。|online;user-friendly
@@ -1183,13 +1378,16 @@ A [firewall] protects the company network from hackers.|防火牆能保護公司
 Don't turn off the [firewall], even for five minutes.|就算只有五分鐘，也不要關掉防火牆。|cookie;syntax
 We put a [firewall] between the office network and the machines.|我們在辦公室網路和機台之間設了一道防火牆。|header;pop-up
 
-@VPN|n.|虛擬私人網路|3
+@VPN|n.|虛擬私人網路|3|call
 Connect to the [VPN] before you open the company files from home.|在家開公司檔案之前，先連上 VPN。|driver;bookmark
 The [VPN] lets me work as if I were in the office.|VPN 讓我就像在辦公室一樣工作。|pop-up;toolbar
 In some countries, you need a [VPN] to use Google.|在有些國家，要用 VPN 才能使用 Google。|hacker;digit
 Our engineers use a [VPN] to reach machines at the customer's factory.|我們的工程師用 VPN 連到客戶工廠的機器。|bookmark;webcam
 The [VPN] makes the connection safer, but it is a little slower.|VPN 讓連線更安全，但速度會慢一點。|cursor;timestamp
 My [VPN] disconnects every hour, so I have to log in again.|我的 VPN 每小時會斷線，我得重新登入。|cookie;header
+Turn on the [VPN] before you open company files from the hotel.|在飯店開啟公司檔案之前，先打開 VPN。|webcam;ringtone
+The [VPN] makes my connection safer but slower, so the video sometimes freezes.|VPN 讓我的連線更安全但更慢，所以影像有時會停住。|headset;charger
+I can't reach the office network from home because the [VPN] is not connected.|我在家連不到辦公室網路，因為 VPN 沒有連上。|speaker;agenda
 
 @hotspot|n.|（手機分享的）熱點|2
 I turned on the [hotspot] on my phone so my laptop could get online.|我打開手機熱點，讓筆電可以上網。|barcode;loop
@@ -1199,7 +1397,7 @@ Can I connect to your [hotspot] for a minute to send this file?|我可以連你�
 The café next door has a free [hotspot] for customers.|隔壁咖啡廳有提供客人免費熱點。|username;processor
 My data plan does not include a [hotspot], so I can't share my connection.|我的資費方案不含熱點，所以沒辦法分享網路。|webcam;cookie
 
-@cookie|n.|（網站存的）cookie；瀏覽紀錄小檔案|3
+@cookie#1|n.|（網站存的）cookie；瀏覽紀錄小檔案|3
 The website uses a [cookie] to remember your language.|網站用 cookie 記住你的語言。|keyboard;monitor
 Delete your [cookies] if you can't log in to the site.|如果無法登入網站，請把 cookie 清掉。|scanner;tablet
 Every site in Europe asks you to accept [cookies].|歐洲的每個網站都會要你接受 cookie。|scanner;monitor
@@ -1230,7 +1428,7 @@ The minister says that food supply is a question of national [security].|部長�
 [Security] was tight at the summit, with 3,000 police officers on the streets.|高峰會戒備森嚴，街上有三千名警察。|turnout;traffic
 The UN [Security] Council met to discuss the missile attack.|聯合國安全理事會開會討論這起飛彈攻擊。|tourism;welfare
 
-@virus|n.|病毒|1|med
+@virus|n.|病毒|1|med,world
 My computer is slow because it has a [virus].|我的電腦中毒了，所以跑得很慢。|username;keyword
 The [virus] spread to every PC on the network in one hour.|病毒一小時內就擴散到網路上的每台電腦。|keyword;keyboard
 Scan the USB drive for a [virus] before you open any files.|打開任何檔案之前，先掃描隨身碟有沒有病毒。|syntax;webcam
@@ -1240,6 +1438,9 @@ The factory stopped for two days because of a computer [virus].|工廠因為電�
 The flu is caused by a [virus], so antibiotics won't work.|流感是病毒引起的，所以抗生素沒有用。|vitamin;fracture
 This [virus] spreads through the air when people cough.|這種病毒會在人咳嗽時經由空氣傳播。|bruise;cavity
 Wash your hands with soap to kill the [virus].|用肥皂洗手，可以殺死病毒。|vitamin;symptom
+The [virus] spreads through the air, so passengers must wear masks.|這種病毒透過空氣傳播，所以乘客必須戴口罩。|injury;vaccine
+Scientists are working on a vaccine to protect people against the new [virus].|科學家正在研發疫苗，保護民眾不受新病毒侵襲。|law;medicine
+Travelers infected with the [virus] had to stay in quarantine for ten days.|感染這種病毒的旅客必須隔離十天。|rumor;vaccine
 
 @antivirus|n./adj.|防毒軟體；防毒的|2
 The [antivirus] software found a problem in this file.|防毒軟體在這個檔案裡發現問題。|spreadsheet;corrupted
@@ -1276,15 +1477,18 @@ The company hired a [hacker] to test its own security.|公司雇了一名駭客�
 The government believes that foreign [hackers] attacked the power network.|政府認為是外國駭客攻擊了電網。|refugee;diplomat
 A teenage [hacker] broke into the ministry's computers from his bedroom.|一名青少年駭客在自己房間裡入侵了該部的電腦。|burglar;hostage
 
-@phishing|n.|網路釣魚|3
+@phishing|n.|網路釣魚|3|mail
 This [phishing] email looks like a message from the bank.|這封釣魚郵件看起來就像銀行寄來的。|hardware;spreadsheet
 All our employees are trained to recognize [phishing] messages.|我們所有員工都受過訓練，能辨認釣魚訊息。|hardware;database
 He entered his password on a [phishing] site and lost his account.|他在釣魚網站輸入密碼，結果帳號被盜。|hardware;icon
 [Phishing] tricks people into giving away their passwords.|網路釣魚會騙人交出密碼。|hardware;backup
 Bad spelling is often a sign of a [phishing] email.|錯字連篇常常是釣魚郵件的徵兆。|hardware;database
 Report any [phishing] attempts to the IT department right away.|發現任何網路釣魚行為，請馬上通報 IT 部門。|hardware;printer
+This must be a [phishing] email, because a real bank never asks for your card number.|這一定是網路釣魚郵件，因為真正的銀行絕不會問你的卡號。|birthday;thank-you
+The IT department warned us about [phishing] emails that pretend to come from our boss.|資訊部警告我們，有網路釣魚郵件假冒老闆寄信。|birthday;wedding
+The [phishing] page looked just like our real login page, and it stole his password.|那個網路釣魚頁面看起來跟我們真正的登入頁一模一樣，還偷走了他的密碼。|travel;weather
 
-@scam|n.|詐騙；騙局|2|world
+@scam|n.|詐騙；騙局|2|world,call,travel,shop
 It was a [scam]: the shop took the money and disappeared.|那是詐騙，商店收了錢就消失了。|backup;website
 If the price is too good to be true, it may be a [scam].|價格好到不像真的，可能就是詐騙。|backup;icon
 My uncle lost NT$200,000 in an online [scam].|我叔叔在網路詐騙中損失了二十萬元。|backup;barcode
@@ -1294,14 +1498,23 @@ Changing the supplier's bank account by email is a common [scam].|用郵件通�
 Police warned the elderly about a phone [scam] in which callers pretend to be officials.|警方警告老年人，小心假冒官員的電話詐騙。|debate;survey
 She lost all her savings in an online dating [scam].|她在網路交友詐騙中失去所有積蓄。|ballot;census
 The gang ran a [scam] that sold fake visas to migrants.|這個幫派經營騙局，向移民販售假簽證。|charity;trial
+The call was a [scam]: the man pretended to be a police officer and asked for money.|那通電話是詐騙，那個男人假裝成警察要錢。|bargain;promotion
+If a caller says you won a prize but must pay first, it is a [scam].|如果來電者說你中獎了，但必須先付錢，那就是詐騙。|discount;survey
+The cheap tour was a [scam]; they took our money and never came to pick us up.|那個便宜的行程是騙局，他們收了錢卻從沒來接我們。|gift;success
+Watch out for the taxi [scam] where drivers say the meter is broken and charge you triple.|小心計程車詐騙，司機會說跳表壞了，然後收你三倍的錢。|lane;stand
+The website was a [scam]; it took our money and never sent the shoes.|那個網站是詐騙，收了我們的錢卻沒寄鞋子來。|bargain;best seller
+Don't click the link; it is a [scam] to steal your credit card number.|不要點那個連結，那是要偷你信用卡號的詐騙。|discount;receipt
 
-@encrypt|v.|加密|3
+@encrypt|v.|加密|3|mail
 [Encrypt] the file with a password before you email it.|用郵件寄出之前，先用密碼把檔案加密。|swipe;drag
 The laptop's hard drive is [encrypted], so a thief can't read it.|筆電硬碟有加密，所以小偷讀不到資料。|double-click;sync
 The website [encrypts] your card number to keep it safe.|網站會把你的卡號加密來確保安全。|toggle;swipe
 Hackers [encrypted] all the files and asked for money.|駭客把所有檔案加密，然後要求付錢。|scroll;upgrade
 Messages in this app are [encrypted], so only you and your friend can read them.|這個 app 的訊息有加密，只有你和朋友看得到。|delete;drag
 We [encrypt] customer drawings before we store them in the cloud.|我們把客戶圖面加密後才存到雲端。|scroll;log in
+We [encrypt] the file so that no one can read it without the password.|我們把檔案加密，沒有密碼就沒有人能讀取。|print;translate
+Customer data must be [encrypted] before you send it by email.|客戶資料在用電子郵件寄出前必須加密。|delete;publish
+If the email is [encrypted], a thief will see only meaningless letters.|如果郵件有加密，竊賊只會看到無意義的字母。|forward;translate
 
 @two-factor authentication|n.|雙重驗證；雙因素驗證|3
 With [two-factor authentication], you need your password and a code from your phone.|開啟雙重驗證後，你需要密碼和手機上的驗證碼。|pivot table;data entry
@@ -1359,13 +1572,16 @@ A lost laptop can lead to a [data breach].|弄丟一台筆電就可能導致資�
 We must tell our customers about a [data breach] within three days.|發生資料外洩，我們必須在三天內告知客戶。|primary key;pivot table
 Someone sent the price list to the wrong person, and that is a [data breach].|有人把價格表寄錯人，這就算是資料外洩。|search engine;hard drive
 
-@suspicious|adj.|可疑的|2
+@suspicious|adj.|可疑的|2|mail
 Don't open a [suspicious] attachment, even if you know the sender.|就算認識寄件人，也不要開可疑的附件。|user-friendly;blank
 The bank noticed a [suspicious] payment and called me.|銀行發現一筆可疑付款，就打電話給我。|user-friendly;read-only
 The email looks [suspicious] because the address is strange.|這封郵件看起來很可疑，因為地址很奇怪。|user-friendly;online
 The system locks the account if it sees [suspicious] activity.|系統如果發現可疑活動，就會鎖住帳號。|user-friendly;blank
 A login from Russia at 3 a.m. is very [suspicious].|凌晨三點從俄羅斯登入，非常可疑。|user-friendly;blank
 Tell IT if you receive a [suspicious] message asking for your password.|如果收到可疑訊息要你提供密碼，請告訴 IT。|blank;user-friendly
+Don't open the attachment if the sender looks [suspicious].|如果寄件人看起來很可疑，就不要打開附件。|polite;familiar
+The email was [suspicious] because the "bank" had spelled its own name wrong.|這封信很可疑，因為那家「銀行」連自己的名字都拼錯。|concise;official
+I got a [suspicious] message asking me to send money to a stranger.|我收到一則可疑的訊息，要我匯錢給陌生人。|reliable;courteous
 
 @block#2|v.|封鎖；阻擋|2|weather,car
 The company [blocks] social media sites during working hours.|公司在上班時間會封鎖社群網站。|refresh;right-click
@@ -1430,13 +1646,16 @@ The [error] went away after I restarted the computer.|我重開電腦之後，�
 A small [error] in the formula changed the final price.|公式裡的一個小錯誤改變了最後的價格。|scanner;driver
 Please check the form for [errors] before you send it.|送出表單前，請先檢查有沒有錯誤。|router;driver
 
-@error message|n.|錯誤訊息|1
+@error message|n.|錯誤訊息|1|service
 What does the [error message] on the screen say?|螢幕上的錯誤訊息寫什麼？|hard drive;recycle bin
 Take a photo of the [error message] and send it to IT.|把錯誤訊息拍下來傳給 IT。|search engine;response time
 The [error message] is in German, so I can't understand it.|錯誤訊息是德文，我看不懂。|hard drive;recycle bin
 An [error message] appears every time I try to print.|每次我要列印，就會出現錯誤訊息。|primary key;search engine
 A good [error message] tells you what to do next.|好的錯誤訊息會告訴你下一步該怎麼做。|verification code;drop-down menu
 The program closed without showing any [error message].|程式沒有顯示任何錯誤訊息就關掉了。|image recognition;help desk
+An [error message] on the screen says, "Oil level too low."|螢幕上的錯誤訊息寫著：「油位過低。」|tool kit;service fee
+Please send me a photo of the [error message] so I can read the exact words.|請把錯誤訊息拍照傳給我，讓我看清楚確切的文字。|power cord;warranty period
+The software closed suddenly, and an [error message] popped up in red letters.|軟體突然關閉，並跳出紅字的錯誤訊息。|spare part;user manual
 
 @glitch|n.|（暫時的）小故障；小毛病|3
 A small [glitch] made the numbers jump on the screen.|一個小故障讓螢幕上的數字亂跳。|shortcut;backup
@@ -1446,7 +1665,7 @@ The new system had a few [glitches] in the first week.|新系統第一週出了�
 We had a technical [glitch] during the online meeting.|線上會議時我們遇到一點技術小故障。|syntax;password
 The [glitch] disappeared by itself, so we never found the cause.|故障自己消失了，所以我們一直沒找到原因。|barcode;keyboard
 
-@fix|v./n.|修正；修好|1|home
+@fix|v./n.|修正；修好|1|home,service
 Can you [fix] this problem before the customer notices?|你可以在客戶發現之前修好這個問題嗎？|print;migrate
 The update [fixes] three bugs and adds a new report.|這次更新修正了三個 bug，並新增一份報表。|right-click;drag
 There is no easy [fix] for this kind of error.|這種錯誤沒有簡單的解法。|timeout;tablet
@@ -1456,6 +1675,9 @@ Restarting is only a temporary [fix], and the problem will come back.|重開機�
 My dad [fixed] the leaking faucet with a new rubber ring.|我爸換了新的橡膠圈，把漏水的水龍頭修好了。|flush;clog
 Can you [fix] the toilet? It won't stop running.|你會修馬桶嗎？它的水一直流個不停。|decorate;fold
 He tried to [fix] the washing machine himself and made it worse.|他想自己修洗衣機，結果弄得更糟。|unpack;sweep
+The technician [fixed] the leaking pump in an hour, so we don't need a new one.|技術員一小時就修好漏油的泵浦，所以我們不需要買新的。|destroy;complain
+We can't [fix] this board because the chip is burnt, so please order a new one.|這塊電路板的晶片燒掉了，我們沒辦法修，請訂一塊新的。|overheat;assist
+My uncle can [fix] almost any old radio with just a screwdriver and some wire.|我叔叔只要一支螺絲起子和一些電線，幾乎什麼舊收音機都能修好。|listen;delay
 
 @run#1|v.|執行；運作（程式、機器）|1
 [Run] the program as administrator if it does not start.|程式無法啟動的話，請以系統管理員身分執行。|encrypt;print
@@ -1519,15 +1741,18 @@ The [API] allows only 100 requests per minute.|這個 API 每分鐘只允許一�
 Read the [API] documents before you write any code.|寫程式碼之前，先看 API 文件。|pop-up;digit
 The weather app stopped working because the [API] changed.|因為 API 改了，天氣 app 就不能用了。|latency;loop
 
-@function#1|n.|功能；函式|2
+@function#1|n.|功能；函式|2|rd
 This [function] adds up all the numbers in a list.|這個函式會把清單裡的數字全部加起來。|header;hacker
 The search [function] doesn't work on my phone.|搜尋功能在我的手機上不能用。|hotspot;digit
 Which [function] do you use most in Excel?|你在 Excel 裡最常用哪個功能？|hacker;timestamp
 The new version has a [function] for comparing two drawings.|新版有一個比較兩張圖面的功能。|cookie;virus
 Write one [function] for each task to keep the code clean.|每個工作寫成一個函式，程式碼才會乾淨。|keyword;cookie
 The [function] returns zero if the file does not exist.|檔案不存在的話，這個函式會回傳零。|timeout;barcode
+The main [function] of this pin is to stop the plate from turning.|這根銷的主要功能是防止板子轉動。|royalty;inventor
+We added a new [function] that stops the motor when someone opens the door.|我們加了一項新功能，有人開門時馬達就會停止。|theory;lawsuit
+The patent describes the [function] of each part and how the parts work together.|專利說明了每個零件的功能，以及它們如何一起運作。|salary;royalty
 
-@variable#1|n.|變數|3|rd,math
+@variable#1|n.|變數|3|rd,math,confuse
 Store the pressure in a [variable] called "P1."|把壓力存到名為「P1」的變數裡。|hacker;plugin
 Give each [variable] a clear name, not just "a" or "b."|每個變數都要取清楚的名字，不要只用「a」或「b」。|pop-up;docking station
 The program failed because the [variable] had no value.|因為變數沒有值，所以程式執行失敗。|browser;router
@@ -1540,6 +1765,9 @@ The equation shows how the force depends on two [variables]: speed and angle.|�
 In y = 5x + 2, x is a [variable], and 5 and 2 are fixed numbers.|在 y = 5x + 2 裡，x 是變數，5 和 2 是固定的數字。|unit;graph
 There are two [variables], x and y, so we need two equations.|有 x 和 y 兩個變數，所以我們需要兩個方程式。|triangle;digit
 The letter t is the [variable] for time in this formula.|在這個公式裡，字母 t 是代表時間的變數。|unit;axis
+Change only one [variable] at a time, so you know what caused the result.|一次只改變一個變數，這樣才知道是什麼造成結果。|various;vegetable
+In this equation, x is a [variable] and 5 is a constant.|在這個方程式中，x 是變數，5 是常數。|various;vegetable
+The biggest [variable] in our travel plan is the weather.|我們旅行計畫裡最大的變數是天氣。|various;valley
 
 @syntax|n.|語法（程式語言）|3
 The program won't run because of a [syntax] error in line 10.|第 10 行有語法錯誤，所以程式無法執行。|driver;keyboard
@@ -1660,7 +1888,7 @@ Keep the [logic] separate from the screen design.|程式邏輯要和畫面設計
 The foundry makes [logic] chips for phones and computers at its newest fab.|這家代工廠在最新的晶圓廠生產手機和電腦用的邏輯晶片。|potato;wood
 A processor is a [logic] chip that contains billions of tiny switches.|處理器是一種邏輯晶片，含有數十億個微小的開關。|blank;broken
 
-@compile|v.|編譯（程式）|3
+@compile#1|v.|編譯（程式）|3
 [Compile] the program again after you change the code.|改完程式碼後，要重新編譯程式。|calculate;scroll
 The code won't [compile] because one bracket is missing.|少了一個括號，所以程式碼無法編譯。|refresh;right-click
 It takes five minutes to [compile] the whole project.|編譯整個專案要五分鐘。|toggle;drag
@@ -1799,7 +2027,7 @@ Training for [end users] will take half a day.|終端使用者的訓練需要半
 We asked ten [end users] to try the machine and give their opinions.|我們請十位終端使用者試用機器並提供意見。|response time;error message
 Is the [end user] in Vietnam or in Thailand?|最終用戶在越南還是泰國？|error message;web page
 
-@troubleshoot|v.|排除故障；找出問題並解決|2|service
+@troubleshoot|v.|排除故障；找出問題並解決|2|service,elec,auto
 This guide helps you [troubleshoot] common network problems.|這份指南可以幫你排除常見的網路問題。|encrypt;sync
 We can [troubleshoot] the machine remotely if it is online.|只要機器有連線，我們就能遠端排除故障。|print;compress
 It took two hours to [troubleshoot] the sensor, and it was just a loose wire.|排查感測器花了兩小時，結果只是一條線鬆了。|toggle;scroll
@@ -1809,6 +2037,12 @@ Good notes make it easier to [troubleshoot] the same fault next time.|筆記做�
 Please [troubleshoot] the pump with the checklist before you ask for a service visit.|申請到場服務之前，請先用檢查表排除泵浦的問題。|reassure;encrypt
 The engineer stayed on the phone and helped me [troubleshoot] the hydraulic unit.|工程師一直在電話上，協助我排除油壓單元的故障。|compensate;download
 New technicians learn to [troubleshoot] the machine in their first month.|新進技術員第一個月就要學會排除機器故障。|expire;complain
+Use the wiring diagram to [troubleshoot] the circuit and find the broken wire.|用配線圖來排查電路，找出斷掉的電線。|recharge;amplify
+It took the electrician three hours to [troubleshoot] the motor problem.|電工花了三個小時才排除馬達的問題。|insulate;amplify
+When you [troubleshoot] a dead machine, first check whether there is power.|排查一台沒有反應的機器時，先確認有沒有電。|solder;duplicate
+The robot stopped for no clear reason, so we called an engineer to [troubleshoot] it.|機器人不明原因停機，所以我們請工程師來排除故障。|advertise;weigh
+Look up the error code first when you [troubleshoot] the servo drive.|排除伺服驅動器的故障時，先查錯誤代碼。|paint;pack
+It took two hours to [troubleshoot] the machine and find the broken wire.|花了兩個小時排除機器故障，找出那條斷掉的電線。|export;advertise
 
 @user-friendly|adj.|好用的；容易使用的|2
 The new screen is so [user-friendly] that nobody needs training.|新畫面很好用，大家都不需要訓練。|corrupted;outdated
@@ -1838,13 +2072,22 @@ After the seal was replaced, the engineer closed the [ticket].|油封更換之�
 Add the fault code and some photos to the [ticket] to help the service engineer.|把故障代碼和幾張照片加到工單裡，方便維修工程師處理。|lifespan;toolbox
 
 # ── J. 人工智慧 ──
-@artificial intelligence|n.|人工智慧|1
+@artificial intelligence|n.|人工智慧|1|rd,semi,auto,news
 [Artificial intelligence] can write emails and answer questions.|人工智慧可以寫郵件、回答問題。|response time;file size
 Our camera uses [artificial intelligence] to find scratches on the surface.|我們的相機用人工智慧找出表面的刮痕。|recycle bin;web page
 Many people worry that [artificial intelligence] will take their jobs.|很多人擔心人工智慧會搶走他們的工作。|file size;web page
 The company is spending a lot of money on [artificial intelligence].|公司正在人工智慧上投入大筆資金。|file size;error message
 [Artificial intelligence] still makes mistakes, so check its answers.|人工智慧還是會出錯，所以要檢查它的答案。|web page;naming convention
 He took a course on [artificial intelligence] to improve his work.|他為了提升工作能力，去上了人工智慧課程。|drop-down menu;file size
+With [artificial intelligence], the computer learns to find scratches in photos.|有了人工智慧，電腦能學會在照片中找出刮痕。|reverse engineering;market research
+We let [artificial intelligence] choose the best shape from 5,000 computer-made designs.|我們讓人工智慧從 5,000 個電腦產生的設計中選出最好的形狀。|prior art;mass production
+The robot uses [artificial intelligence] to decide how to pick up parts it has never seen.|這台機器人用人工智慧來判斷如何拿起從沒看過的零件。|market research;intellectual property
+Chips for [artificial intelligence] train large models that can answer questions and write text.|人工智慧用的晶片可以訓練大型模型，讓模型回答問題和撰寫文字。|air conditioning;wafer cleaning
+The fab uses [artificial intelligence] that learns from thousands of photos to recognize defects.|晶圓廠利用人工智慧，從數千張照片中學習辨識缺陷。|ultrapure water;carrier gas
+The inspection camera uses [artificial intelligence] to learn what a scratch looks like.|檢查相機利用人工智慧，學習刮痕長什麼樣子。|compressed air;hydraulic oil
+With [artificial intelligence], the robot learns from its mistakes and gets better at picking.|有了人工智慧，機器人會從錯誤中學習，取料越來越準。|compressed air;lubrication
+[Artificial intelligence] that can write and draw may replace some office jobs.|會寫作和畫圖的人工智慧可能取代部分辦公室工作。|climate change;foreign exchange
+The chipmaker's sales soared on demand for processors that run [artificial intelligence].|執行人工智慧的處理器需求強勁，讓那家晶片廠營收飆升。|real estate;climate change
 
 @chatbot|n.|聊天機器人|2
 The [chatbot] on our website answers simple questions day and night.|我們網站上的聊天機器人日夜都能回答簡單的問題。|processor;syntax
@@ -1881,7 +2124,7 @@ Save your best [prompts] in a file so you can use them again.|把最好用的提
 Give an example in your [prompt] to show the format you need.|在提示詞裡舉個例子，說明你要的格式。|loop;hotspot
 Type "yes" at the [prompt] to continue the installation.|在提示訊息出現時輸入「yes」，繼續安裝。|barcode;response time
 
-@data center|n.|資料中心|2|news,elec
+@data center|n.|資料中心|2|news,elec,pack
 A [data center] holds thousands of servers and runs day and night.|資料中心裡有好幾千台伺服器，日夜不停運轉。|help desk;meeting room
 The new [data center] needs as much electricity as a small city.|新的資料中心用電量和一座小城市一樣多。|hard drive;parking lot
 Our cloud files are stored in a [data center] in Japan.|我們的雲端檔案存放在日本的一座資料中心。|power plant;recycle bin
@@ -1891,6 +2134,9 @@ A fire in the [data center] took dozens of websites offline.|資料中心失火�
 The US tech giant will spend $10 billion on a [data center] full of AI servers.|這家美國科技巨頭將斥資一百億美元，興建裝滿 AI 伺服器的資料中心。|pension;stock exchange
 Local residents oppose the [data center], because its servers use so much power and water.|當地居民反對興建這座資料中心，因為伺服器用電和用水量太大。|pension;central bank
 Shares of cooling suppliers surged on orders from new [data centers].|受惠於新資料中心的訂單，散熱廠股價大漲。|recession;parking lot
+The [data center] has ten thousand servers and uses as much power as a small town.|這座資料中心有一萬台伺服器，用電量和一個小鎮一樣多。|curing oven;parking lot
+AI servers in a [data center] run day and night, so their chips must be very reliable.|資料中心的 AI 伺服器日夜運轉，所以晶片必須非常可靠。|curing oven;test socket
+The company is building a huge [data center] to run its cloud service.|公司正在興建一座大型資料中心，來運作雲端服務。|probe card;parking lot
 
 @neural network|n.|神經網路|3
 This [neural network] is a computer model loosely based on the human brain.|這個神經網路是一種電腦模型，概念上模仿人腦。|spreadsheet;operating system
@@ -1975,13 +2221,16 @@ Tech giants are racing to buy [computing power], so AI chip orders keep hitting 
 The government will build a national AI center to offer cheap [computing power] to startups.|政府將興建國家級 AI 中心，提供新創公司便宜的算力。|housing market;interest rate
 The price of renting [computing power] fell 20% as more AI servers came online.|隨著更多 AI 伺服器上線，租用算力的價格下降了 20%。|cost of living;stock market
 
-@GPU|n.|圖形處理器（GPU）|2|news
+@GPU|n.|圖形處理器（GPU）|2|news,pack
 A [GPU] was first made for games, but now it also trains AI models.|GPU 原本是為遊戲設計的，但現在也用來訓練 AI 模型。|webcam;printer
 The [GPU] draws the 3D model on the screen, so rotation is smooth.|GPU 負責在螢幕上繪製 3D 模型，所以轉動起來很順。|router;hard drive
 A [GPU] has thousands of small cores that work at the same time.|GPU 有好幾千個小核心同時運作。|keyboard;router
 The simulation ran ten times faster after we added a [GPU] to the computer.|電腦加裝 GPU 之後，模擬的速度快了十倍。|webcam;scanner
 Each server holds eight [GPUs], and they produce a lot of heat.|每台伺服器裝了八顆 GPU，會產生大量的熱。|mouse;password
 Because of the AI boom, a high-end [GPU] now costs more than a car.|因為 AI 熱潮，一顆高階 GPU 現在比一台車還貴。|keyboard;mouse
+The [GPU] sits in the middle of the package, with memory stacks around it.|GPU 位在封裝體中央，周圍環繞著記憶體堆疊。|lead frame;reel
+This [GPU] performs the huge number of calculations needed to train AI models.|這顆 GPU 負責訓練 AI 模型所需的大量運算。|heat spreader;probe card
+The [GPU] uses 700 watts when it runs AI software, so the package needs strong cooling.|GPU 執行 AI 軟體時要用 700 瓦，所以封裝體需要強力散熱。|interposer;solder ball
 
 @supercomputer|n.|超級電腦|3|news
 A [supercomputer] can do in one hour what a laptop does in years.|筆電要算好幾年的東西，超級電腦一小時就能算完。|typewriter;calculator
@@ -2023,13 +2272,16 @@ The meeting software uses [speech recognition] to write down every word that peo
 His strong accent confused the [speech recognition], and it typed the wrong words.|他的口音很重，讓語音辨識搞混，打出了錯的字。|facial recognition;image recognition
 [Speech recognition] is much better now; it even understands my Taiwanese grandmother.|語音辨識現在進步很多，連我阿嬤講台語它都聽得懂。|facial recognition;wireless charging
 
-@virtual reality|n.|虛擬實境（VR）|3|film
+@virtual reality|n.|虛擬實境（VR）|3|film,expo
 Put on the headset, and [virtual reality] shows you a completely computer-made world.|戴上頭戴裝置，虛擬實境就會讓你看到一個完全由電腦做出來的世界。|speech recognition;augmented reality
 New operators practice in [virtual reality] before they touch the real machine.|新進作業員先在虛擬實境中練習，再碰真的機器。|source code;machine learning
 In [virtual reality], you cannot see the real room, so be careful not to hit the wall.|在虛擬實境裡看不到真正的房間，所以小心別撞到牆。|augmented reality;video call
 The customer walked through the new factory in [virtual reality] before it was built.|工廠還沒蓋，客戶就先在虛擬實境裡走了一圈。|speech recognition;source code
 Some people feel sick in [virtual reality], because their eyes see movement but their body does not feel it.|有些人玩虛擬實境會頭暈，因為眼睛看到在動，身體卻沒感覺。|machine learning;source code
 The game uses [virtual reality], so when you turn your head, the scene turns too.|這款遊戲用的是虛擬實境，你轉頭時場景也會跟著轉。|speech recognition;data entry
+Put on this [virtual reality] headset, and you will feel as if you are inside our factory.|戴上這副虛擬實境頭盔，你會覺得自己就像在我們的工廠裡。|social media;3D printing
+With [virtual reality], visitors can walk through a building that has not been built yet.|透過虛擬實境，參觀者可以走進一棟還沒蓋好的建築。|sign language;first aid
+Some people feel dizzy in [virtual reality] because their eyes see movement but their body is still.|有些人在虛擬實境中會頭暈，因為眼睛看到移動，身體卻沒動。|social media;business attire
 
 @augmented reality|n.|擴增實境（AR）|3|service
 [Augmented reality] adds digital images on top of the real world you see.|擴增實境是在你看到的真實世界上疊加數位影像。|virtual reality;machine learning
@@ -2071,13 +2323,16 @@ The camera supports live [streaming], so we can watch the test from the office.|
 The [streaming] company lost a million viewers after it raised its monthly fee.|這家串流業者調漲月費後，流失了一百萬名觀眾。|shipping;construction
 Turn off HD video, because [streaming] uses a lot of mobile data.|把高畫質影片關掉，因為串流會用掉很多行動數據。|printing;typing
 
-@social media|n.|社群媒體|1|news,world
+@social media|n.|社群媒體|1|news,world,expo
 She posts photos of her food on [social media] every day.|她每天在社群媒體上貼食物照片。|voicemail;source code
 The company uses [social media] to reach young customers.|這家公司利用社群媒體接觸年輕客群。|sign language;voicemail
 A video of the accident spread on [social media] within minutes.|事故的影片幾分鐘內就在社群媒體上傳開。|voicemail;hard drive
 Do not share photos of the factory on [social media], because they may show secret designs.|不要把工廠照片放上社群媒體，因為可能會拍到機密設計。|hard drive;source code
 Teenagers spend about three hours a day on [social media].|青少年每天大約花三小時在社群媒體上。|data entry;hard drive
 The singer has five million followers on [social media].|這位歌手在社群媒體上有五百萬名追蹤者。|voicemail;public transport
+We post photos of the booth on [social media] every day, and people click "like."|我們每天在社群媒體上發布攤位照片，大家會按讚。|carpet;hospitality
+A short video of our robot got a million views on [social media].|我們機器人的短片在社群媒體上有一百萬次觀看。|business attire;foot traffic
+Share this post on [social media] and tag two friends to win a prize.|在社群媒體上分享這則貼文並標記兩位朋友，就有機會得獎。|floor space;hospitality
 
 @cybersecurity|n.|網路安全；資安|3|news
 Our [cybersecurity] team found that a hacker had entered the network.|我們的資安團隊發現有駭客入侵網路。|bookkeeping;catering
@@ -2118,3 +2373,241 @@ Handmade parts are fine for samples, but this method is not [scalable] to mass p
 Investors like [scalable] businesses that can grow fast without many more workers.|投資人喜歡可以擴大規模的事業，不用增加很多人力就能快速成長。|bankrupt;seasonal
 The software was not [scalable] and slowed down when we added a second factory.|這套軟體無法擴充，我們加入第二座工廠後就變慢了。|colorful;obsolete
 We need a [scalable] design that works for both small and very large orders.|我們需要可以擴大規模的設計，小訂單和超大訂單都能應付。|fragile;temporary
+
+@type|v.|打字；輸入|1
+Please [type] your password and press Enter.|請輸入密碼，然後按 Enter。|mute;drag
+She can [type] 80 words a minute without looking at the keyboard.|她不看鍵盤，一分鐘可以打 80 個字。|download;install
+I [typed] the wrong address, so the email never arrived.|我打錯地址，所以電子郵件一直沒寄到。|install;mute
+Don't [type] in capital letters; it looks like you are shouting.|不要用大寫字母打字，看起來像在大吼。|scroll;upload
+My fingers were cold, so I was [typing] slowly on the keyboard.|我的手指很冰，所以在鍵盤上打字很慢。|charge;crash
+Just [type] a part number in the search box to find the drawing.|只要在搜尋框輸入料號，就能找到圖面。|restart;mute
+
+@information|n.|資訊；資料|1|campus
+For more [information] about the product, please visit our website.|想了解更多產品資訊，請瀏覽我們的網站。|electricity;hardware
+This web page gives [information] on delivery times and prices.|這個網頁提供交期和價格的資訊。|storage;hardware
+The file contains personal [information] such as names and phone numbers.|這個檔案含有姓名、電話等個人資料。|software;hardware
+I need one more piece of [information] before I can fill in the form.|我還需要一項資料，才能填這張表格。|furniture;equipment
+Some of the [information] on this website is wrong; the phone number has changed.|這個網站上有些資訊是錯的，電話號碼已經換了。|electricity;bandwidth
+Can you send me some [information] about your training courses?|可以寄一些貴公司訓練課程的資料給我嗎？|bandwidth;furniture
+I found useful [information] about the university on its website.|我在這所大學的網站上找到了有用的資訊。|homework;tuition
+The poster gives [information] about the time and place of the lecture.|海報上有講座時間和地點的資訊。|permission;equipment
+For more [information] about scholarships, please ask at the student office.|如需更多獎學金資訊，請洽學生事務處。|punctuation;equipment
+
+@video|n.|影片；視訊|1|expo
+We watched a short [video] that shows how to change the filter.|我們看了一段短片，內容是如何更換濾芯。|printer;folder
+The [video] is three minutes long and has Chinese subtitles.|這部影片長三分鐘，有中文字幕。|photo;invoice
+She recorded a [video] so we could hear the strange noise the pump was making.|她錄了一段影片，讓我們聽聽泵浦發出的怪聲。|photo;font
+Turn on your [video] so we can see your face in the meeting.|請打開視訊，這樣開會時我們才看得到你的臉。|microphone;keyboard
+He stopped the [video] at two minutes and played that part again.|他把影片停在兩分鐘處，再播一次那一段。|folder;photo
+Please upload a [video] of the machine running, because photos can't show the movement.|請上傳機器運轉的影片，因為照片看不出動作。|spreadsheet;font
+We made a two-minute [video] that shows how the machine folds a metal sheet.|我們拍了一支兩分鐘的影片，展示機器如何折金屬板。|photo;poster
+The [video] has no sound, so we added words at the bottom of the screen.|這支影片沒有聲音，所以我們在畫面下方加了文字。|brochure;poster
+Press play to watch the [video] about our new factory.|按下播放鍵，觀看介紹我們新工廠的影片。|photo;leaflet
+
+@identity|n.|身分|1
+The bank asked for my birthday to make sure of my [identity].|銀行詢問我的生日，以確認我的身分。|eyesight;software
+Someone stole her [identity] and opened a credit card in her name.|有人盜用她的身分，用她的名字辦了信用卡。|antivirus;keyboard
+You need a passport to prove your [identity] at the airport.|在機場需要用護照來證明你的身分。|luggage;password
+He hid his [identity] by using a false name on the forum.|他在論壇上用假名來隱藏身分。|password;attachment
+The system sends a code to your phone to confirm your [identity].|系統會傳驗證碼到你的手機，以確認你的身分。|bandwidth;font
+The police still do not know the [identity] of the man in the video.|警方仍不知道影片中那名男子的身分。|resolution;version
+
+@home page|n.|首頁|1
+The [home page] is the first thing visitors see when they open our website.|首頁是訪客打開我們網站時第一個看到的東西。|shopping cart;error log
+Click the company logo to go back to the [home page].|點一下公司標誌就能回到首頁。|power button;hard drive
+We put photos of the new machine on the [home page] of our website.|我們把新機器的照片放在網站首頁。|error log;keyboard
+The [home page] has links to all the other pages on the site.|首頁有連到網站其他所有頁面的連結。|touchpad;hard drive
+When I start the browser, the company [home page] opens automatically.|我一開瀏覽器，就會自動打開公司首頁。|power button;printer
+The [home page] takes ten seconds to load because the pictures are too big.|首頁要花十秒才能載入，因為圖片太大了。|power button;touchpad
+
+@font|n.|字型|2
+The letters are hard to read, so please use a bigger [font].|這些字很難閱讀，請用大一點的字型。|folder;barcode
+Arial and Times New Roman are two common [fonts].|Arial 和 Times New Roman 是兩種常見的字型。|browser;spreadsheet
+The Chinese characters show up as squares because the [font] is not installed.|中文字顯示成方塊，因為沒有安裝字型。|keyboard;webcam
+Use the same [font] for all the titles so the report looks neat.|所有標題都用同一種字型，報告看起來才整齊。|folder;browser
+I changed the [font] from 12 to 14 points.|我把字型從 12 級改成 14 級。|browser;cursor
+A simple [font] with thick letters is easier to read on a small screen.|筆畫粗、樣式簡單的字型，在小螢幕上比較容易閱讀。|browser;webcam
+
+@bold#1|adj.|粗體的|2
+The important numbers are in thick, [bold] type so that they stand out.|重要的數字用粗粗的粗體字，讓它們更醒目。|wireless;blurry
+Put the title in [bold] letters to make it thicker and darker.|把標題設成粗體字，讓它更粗更黑。|italic;blank
+The warning was printed in big, [bold] letters that nobody could miss.|警語用又大又粗的粗體字印出來，沒有人會看漏。|invisible;blank
+Select the word and press Ctrl+B to make it [bold].|選取這個字，按 Ctrl+B 把它變成粗體。|italic;hidden
+Only the headings should be [bold]; the normal text stays thin.|只有標題要用粗體，一般內文維持細體。|italic;encrypted
+The [bold] letters on the label are so thick that you can read them from far away.|標籤上的粗體字很粗，從遠處也看得清楚。|blurry;invisible
+
+@hyperlink|n.|超連結|2
+Click the [hyperlink] to open the web page in your browser.|點一下超連結，就會在瀏覽器中打開網頁。|password;font
+The blue underlined text in the email is a [hyperlink] to our order form.|郵件裡藍色有底線的文字，是連到我們訂購單的超連結。|barcode;virus
+The [hyperlink] in the manual is broken and leads to an error page.|手冊裡的超連結失效了，會連到錯誤頁面。|font;cursor
+Don't click a [hyperlink] in an email from someone you don't know.|不要點擊陌生人來信中的超連結。|keyboard;font
+I added a [hyperlink] to cell B2, so one click opens the drawing.|我在 B2 儲存格加了超連結，點一下就會開啟圖面。|font;border
+Each item in the table of contents has a [hyperlink] that takes you to the right page.|目錄裡每一項都有超連結，可以帶你到正確的頁面。|watermark;footnote
+
+@dark mode|n.|深色模式|2
+In [dark mode], the app shows white text on a black background.|在深色模式下，這個 app 會以黑底白字顯示。|airplane mode;safe mode
+I use [dark mode] at night because a bright screen hurts my eyes.|我晚上會用深色模式，因為太亮的螢幕會讓眼睛不舒服。|airplane mode;silent mode
+On some phones, [dark mode] saves battery because black pixels use no light.|在某些手機上，深色模式能省電，因為黑色像素不發光。|safe mode;silent mode
+After I turned on [dark mode], the white window became black.|我開啟深色模式後，白色的視窗就變黑了。|airplane mode;autosave
+The black lines of the drawing are hard to see in [dark mode].|在深色模式下，圖面上的黑線很難看清楚。|airplane mode;silent mode
+Our app has a bright theme for daytime and [dark mode] for the evening.|我們的 app 白天用明亮主題，晚上用深色模式。|safe mode;autosave
+
+@AI agent|n.|AI 代理（能自動執行任務）|2
+The [AI agent] reads each customer email, checks the stock, and writes a reply by itself.|AI 代理會自己讀取每封客戶郵件、查庫存，再寫好回覆。|search engine;spreadsheet
+We gave the [AI agent] one goal, and it planned and finished all the steps alone.|我們給 AI 代理一個目標，它就自己規劃並完成所有步驟。|file server;firewall
+Our [AI agent] can book a meeting room and send the invitations for you.|我們的 AI 代理可以幫你預訂會議室並寄出邀請。|search bar;firewall
+The [AI agent] must ask a person before it places an order.|AI 代理下訂單之前，必須先詢問真人。|hard drive;spreadsheet
+Unlike a simple chatbot, this [AI agent] uses other programs to complete the whole task.|和簡單的聊天機器人不同，這個 AI 代理會使用其他程式來完成整個任務。|hard drive;touch screen
+Limit what the [AI agent] may do, because it makes decisions and acts without waiting for you.|要限制 AI 代理能做的事，因為它會自己做決定並執行，不會等你。|touch screen;search bar
+
+@subfolder|n.|子資料夾|1
+Each project folder has a [subfolder] for photos and another one for drawings.|每個專案資料夾都有一個放照片的子資料夾，和一個放圖面的子資料夾。|router;browser
+Create a [subfolder] inside the main folder and name it "Old versions."|在主資料夾裡建立一個子資料夾，命名為「舊版本」。|browser;search engine
+The file is not in the main folder; look in the [subfolder] called "2024."|檔案不在主資料夾裡，請到名為「2024」的子資料夾找。|keyboard;cursor
+There are too many files here, so let's sort them into [subfolders] by year.|這裡檔案太多了，我們按年份分到子資料夾吧。|printer;cursor
+When you copy a folder, all its [subfolders] and files are copied too.|複製資料夾時，裡面所有的子資料夾和檔案也會一起複製。|browser;touchpad
+The path is too long because the drawing is five [subfolders] deep.|路徑太長了，因為這張圖放在第五層子資料夾裡。|password;website
+
+@power button|n.|電源鍵|1
+Hold down the [power button] for ten seconds to force the laptop to shut down.|按住電源鍵十秒，強制筆電關機。|touchpad;webcam
+The computer does not start even when I press the [power button].|我按了電源鍵，電腦還是沒有開機。|search bar;webcam
+Press the [power button] to turn on the printer.|按電源鍵打開印表機。|paper tray;USB port
+A small light on the [power button] shows that the computer is on.|電源鍵上的小燈亮著，表示電腦開著。|search bar;recycle bin
+Someone pressed the [power button] by mistake, and the server went off.|有人不小心按到電源鍵，伺服器就關掉了。|space bar;touchpad
+The [power button] is broken, so I cannot switch on the computer.|電源鍵壞了，所以我沒辦法打開電腦。|USB port;webcam
+
+@find and replace|phr.|尋找並取代|1
+Use [find and replace] to change every "2024" to "2025" in the file.|用尋找並取代，把檔案裡所有的「2024」改成「2025」。|spell check;print preview
+With [find and replace], I corrected the customer's name in 80 places at once.|我用尋找並取代，一次改好 80 處的客戶名稱。|print preview;screen sharing
+Press Ctrl+H to open [find and replace], then enter the old word and the new word.|按 Ctrl+H 打開尋找並取代，再輸入舊字和新字。|task manager;print preview
+The [find and replace] function swapped all the commas for dots in five seconds.|尋找並取代功能在五秒內把所有逗號換成了點。|spell check;screen sharing
+Be careful with [find and replace]: if you change "cat" to "dog," "category" becomes "dogegory."|使用尋找並取代要小心：如果把「cat」改成「dog」，「category」會變成「dogegory」。|page break;print preview
+The part number changed, so I ran [find and replace] on the whole document to update it.|料號改了，所以我對整份文件執行尋找並取代來更新。|spell check;dark mode
+
+@touchpad|n.|觸控板|1
+My laptop's [touchpad] is broken, so I have to use a mouse.|我筆電的觸控板壞了，所以只能用滑鼠。|charger;speaker
+Slide two fingers on the [touchpad] to scroll down the page.|兩指在觸控板上滑動，就能往下捲動頁面。|webcam;charger
+The [touchpad] does not respond when my fingers are wet.|我的手指濕濕的時候，觸控板就沒有反應。|webcam;headset
+Tap the [touchpad] twice to open the file.|在觸控板上點兩下就能開啟檔案。|charger;speaker
+My thumb touches the [touchpad] while I type, and the cursor jumps.|我打字時拇指會碰到觸控板，游標就會亂跳。|webcam;battery
+To move the cursor, I prefer a mouse to the small [touchpad] below the keyboard.|移動游標時，我比較喜歡用滑鼠，而不是鍵盤下方的小觸控板。|webcam;hard drive
+
+@italic|adj.|斜體的|2
+Book titles are usually written in [italic] letters, which lean to the right.|書名通常用往右傾斜的斜體字書寫。|bold;blank
+Select the word and press Ctrl+I to make it [italic].|選取這個字，按 Ctrl+I 把它變成斜體。|bold;hidden
+The slanted words in this sentence are in [italic] type.|這個句子裡傾斜的字是斜體字。|bold;wireless
+Foreign words in the manual are [italic], so they look slanted.|手冊裡的外文字用斜體，所以看起來斜斜的。|bold;encrypted
+The sloping [italic] letters are hard to read on this tiny label.|傾斜的斜體字印在這麼小的標籤上，很難閱讀。|vertical;bold
+The font comes in three styles: normal, thick, and [italic], which leans to the side.|這個字型有三種樣式：一般、粗體，以及往一側傾斜的斜體。|bold;digital
+
+@factory reset|n.|恢復原廠設定|2
+A [factory reset] erases everything and returns the phone to its original settings.|恢復原廠設定會清除所有資料，讓手機回到最初的設定。|screen lock;software update
+Do a [factory reset] before you sell the phone, so nobody can see your photos.|賣手機前先恢復原廠設定，別人才看不到你的照片。|video call;software update
+Back up your files first, because a [factory reset] deletes them all.|請先備份檔案，因為恢復原廠設定會把它們全部刪除。|video call;screen lock
+After the [factory reset], the tablet was as empty as the day we bought it.|恢復原廠設定後，這台平板就像剛買時一樣空空的。|screen lock;software update
+I forgot the router password, so I did a [factory reset] to get the original one back.|我忘了路由器的密碼，所以恢復原廠設定，讓密碼變回原本的。|speed test;software update
+The touch panel lost all our parameters after a [factory reset].|恢復原廠設定後，觸控面板上我們設定的參數全都不見了。|screen lock;speed test
+
+@search bar|n.|搜尋列|2
+Type the part number into the [search bar] and press Enter.|在搜尋列輸入料號，然後按 Enter。|progress bar;power button
+The [search bar] at the top of the page helps you find products quickly.|頁面上方的搜尋列可以幫你快速找到產品。|progress bar;error message
+I entered "valve" in the [search bar] and got 300 results.|我在搜尋列輸入「valve」，得到 300 筆結果。|progress bar;recycle bin
+The [search bar] suggests words after you type the first two letters.|你輸入前兩個字母後，搜尋列就會建議字詞。|progress bar;power button
+Click the magnifying glass next to the [search bar] to start looking.|點一下搜尋列旁邊的放大鏡就能開始搜尋。|hard drive;USB port
+The website has no [search bar], so I had to open every page to find the manual.|這個網站沒有搜尋列，所以我得打開每一頁來找手冊。|progress bar;shopping cart
+
+@progress bar|n.|進度條|2
+The [progress bar] shows that 60 percent of the file has been downloaded.|進度條顯示檔案已經下載了 60%。|search bar;home page
+The [progress bar] stopped at 99 percent for ten minutes.|進度條停在 99% 長達十分鐘。|search bar;power button
+When the [progress bar] reaches the right end, the installation is finished.|進度條跑到最右邊時，安裝就完成了。|cursor;search bar
+Without a [progress bar], users don't know how long they still have to wait.|沒有進度條，使用者就不知道還要等多久。|search bar;file name
+A green [progress bar] slowly became longer while the files were being copied.|複製檔案時，綠色的進度條慢慢變長。|search bar;recycle bin
+Look at the [progress bar] to see how much of the update is done.|看進度條就能知道更新完成了多少。|space bar;file name
+
+@storage space|n.|儲存空間|2
+Delete old videos to free up some [storage space] on your phone.|刪掉舊影片，就能釋出手機的一些儲存空間。|access rights;battery life
+There is not enough [storage space] to save this 4 GB file.|儲存空間不足，無法儲存這個 4 GB 的檔案。|battery life;screen size
+The cloud plan gives each user 100 GB of [storage space].|這個雲端方案提供每位使用者 100 GB 的儲存空間。|network speed;access rights
+The drawings take up most of the [storage space] on the server.|圖面占掉了伺服器大部分的儲存空間。|access rights;network speed
+My phone says its [storage space] is full, so I can't take any more photos.|手機顯示儲存空間已滿，所以我不能再拍照了。|screen size;network speed
+We bought a bigger hard drive because we ran out of [storage space].|我們買了更大的硬碟，因為儲存空間用完了。|battery life;training data
+
+@access rights|n.|存取權限|2
+Only managers have the [access rights] to open the salary folder.|只有主管有打開薪資資料夾的存取權限。|storage space;screen size
+When someone leaves the company, IT removes all their [access rights] on the same day.|有人離職時，資訊部當天就會移除他們所有的存取權限。|typing speed;battery life
+New employees get basic [access rights], so they can read files but not change them.|新進員工只有基本的存取權限，所以能讀檔案但不能修改。|storage space;typing speed
+The administrator can change your [access rights] from "read" to "edit."|管理員可以把你的存取權限從「讀取」改成「編輯」。|screen size;storage space
+I can see the folder but cannot open it, so please check my [access rights].|我看得到這個資料夾卻打不開，請檢查我的存取權限。|typing speed;battery life
+We review the [access rights] of all users every year to protect confidential files.|我們每年檢視所有使用者的存取權限，以保護機密檔案。|typing speed;screen size
+
+@training data|n.|訓練資料|2
+The AI learns from [training data], so wrong examples lead to wrong answers.|AI 從訓練資料中學習，所以錯誤的範例會導致錯誤的答案。|access rights;battery life
+We used 10,000 photos of scratches as [training data] for the inspection model.|我們用一萬張刮痕照片當作檢驗模型的訓練資料。|source code;login details
+The [training data] had no pictures of black parts, so the AI cannot recognize them.|訓練資料裡沒有黑色零件的照片，所以 AI 認不出來。|power supply;login details
+The model works well on the [training data] but badly on new images.|這個模型在訓練資料上表現很好，但遇到新影像就很差。|progress bar;access rights
+People labeled each image by hand to prepare the [training data] for the model.|有人用手動方式標註每張影像，為模型準備訓練資料。|source code;storage space
+More [training data] usually helps an AI model make fewer mistakes.|訓練資料越多，通常能讓 AI 模型少犯錯。|software bug;login details
+
+@no-code|adj.|免寫程式的|2
+With this [no-code] tool, you can build an app by dragging blocks, not by programming.|有了這個免寫程式的工具，你只要拖拉方塊就能做出 app，不必寫程式。|read-only;handwritten
+The [no-code] platform lets office staff make their own apps without a programmer.|這個免寫程式的平台讓辦公室人員不靠程式設計師就能自己做 app。|encrypted;read-only
+She can't write programs, so she built the form on a [no-code] platform.|她不會寫程式，所以用免寫程式的平台做出這張表單。|handwritten;encrypted
+[No-code] tools are easy to learn, because you never write a single line of a program.|免寫程式的工具很好學，因為你一行程式都不用寫。|encrypted;handwritten
+A [no-code] website builder is enough for our simple page; we don't need a programmer.|我們的網頁很簡單，用免寫程式的架站工具就夠了，不需要程式設計師。|read-only;biometric
+Our sales staff know nothing about programming, so we chose a [no-code] tool for them.|我們的業務人員完全不懂程式，所以我們為他們選了免寫程式的工具。|outdated;biometric
+
+@virtual machine|n.|虛擬機|2
+A [virtual machine] lets you run a second operating system in a window on your computer.|虛擬機讓你在電腦的一個視窗裡執行第二套作業系統。|search engine;hard drive
+We run five [virtual machines] on one physical server.|我們在一台實體伺服器上執行五台虛擬機。|keyboard;touch screen
+The old software only works on Windows 7, so we keep a [virtual machine] with that system.|這套舊軟體只能在 Windows 7 上跑，所以我們保留一台裝有該系統的虛擬機。|search engine;network cable
+If a virus infects the [virtual machine], just delete it and make a new copy.|如果虛擬機中毒，只要刪掉它，再做一份新的就好。|power supply;network cable
+Each [virtual machine] acts like a separate computer, but it is only software.|每台虛擬機運作起來就像一台獨立的電腦，但它其實只是軟體。|hard drive;network cable
+The tester opened a [virtual machine] to try the program without touching the real computer.|測試人員打開虛擬機來試這個程式，不會動到真正的電腦。|search engine;recycle bin
+
+@biometric|adj.|生物辨識的|2
+The door lock uses [biometric] data such as fingerprints and faces.|這個門鎖使用指紋、臉部等生物辨識資料。|handwritten;financial
+[Biometric] login is convenient, because you cannot leave your finger at home.|生物辨識登入很方便，因為你不可能把手指忘在家裡。|offline;anonymous
+The new laptop has a [biometric] sensor that reads your fingerprint.|這台新筆電有生物辨識感測器，可以讀取你的指紋。|magnetic;seismic
+A password can be changed, but [biometric] data like your face stays with you for life.|密碼可以更改，但像臉部這樣的生物辨識資料會跟著你一輩子。|temporary;financial
+Passengers walk through a [biometric] gate, which checks their faces instead of their tickets.|旅客通過生物辨識閘門，系統檢查的是臉，而不是票。|mechanical;handwritten
+The law protects [biometric] information, including voices, faces, and eye scans.|法律保護生物辨識資訊，包括聲音、臉部和眼睛掃描。|financial;anonymous
+
+@passkey|n.|通行金鑰|2
+With a [passkey], you sign in with your face or finger instead of typing a password.|有了通行金鑰，你可以用臉或手指登入，不必輸入密碼。|screenshot;user name
+Your [passkey] stays on your phone, so there is no password for hackers to steal.|通行金鑰存在你的手機裡，所以沒有密碼可讓駭客偷走。|home page;user name
+The website asked me to replace my password with a [passkey].|這個網站要求我把密碼換成通行金鑰。|screenshot;bookmark
+If you lose the phone that holds your [passkey], sign in with another device.|如果存有通行金鑰的手機不見了，請用其他裝置登入。|search engine;home page
+A [passkey] only works on the real website, so a fake login page cannot trick you.|通行金鑰只在真正的網站上有效，所以假的登入頁面騙不了你。|screenshot;font
+I touched the fingerprint sensor, and the [passkey] logged me in at once.|我碰一下指紋感測器，通行金鑰就立刻讓我登入了。|bookmark;screenshot
+
+@beta version|n.|測試版|2
+The [beta version] still has bugs, so don't use it for real orders.|測試版還有錯誤，所以不要用來處理真正的訂單。|final version;user manual
+Before the official release, twenty customers tried the [beta version] and reported problems.|正式推出之前，有二十位客戶試用測試版並回報問題。|final version;error log
+After three months of testing the [beta version], the company released the finished app.|測試版試用三個月後，公司推出了完成的 app。|final version;home page
+This is only a [beta version]; some functions do not work yet.|這只是測試版，有些功能還不能用。|final version;backup copy
+Users of the [beta version] can still ask for changes before the app is finished.|在 app 完成之前，測試版的使用者還可以要求修改。|error log;final version
+The program is in its [beta version], so expect it to crash from time to time.|這個程式還在測試版，所以偶爾會當掉是正常的。|final version;user manual
+
+@concatenate|v.|串接（文字）|2
+This formula [concatenates] the first name and the last name into one cell.|這個公式把名字和姓氏串接到同一個儲存格。|subtract;multiply
+If you [concatenate] "AB" and "12", you get "AB12."|把「AB」和「12」串接起來，就會得到「AB12」。|multiply;sort
+We [concatenate] the project code and a serial number to create each part number.|我們把專案代碼和流水號串接起來，產生每個料號。|subtract;delete
+The program [concatenated] three short strings into one long line of text.|這個程式把三個短字串串接成一長行文字。|delete;download
+Use the & sign in Excel to [concatenate] text from two cells.|在 Excel 裡用 & 符號來串接兩個儲存格的文字。|multiply;print
+Remember to add a space when you [concatenate] the two words, or they will run together.|串接這兩個字時記得加一個空格，否則會黏在一起。|encrypt;delete
+
+@conditional formatting|n.|條件式格式設定|2
+With [conditional formatting], any value above 10 turns red automatically.|有了條件式格式設定，超過 10 的數值就會自動變紅色。|spell check;page break
+I used [conditional formatting] to color all the late orders yellow.|我用條件式格式設定，把所有逾期訂單標成黃色。|file sharing;print preview
+The [conditional formatting] makes a cell green when the result is OK and red when it is not.|條件式格式設定會在結果 OK 時讓儲存格變綠色，不 OK 時變紅色。|spell check;autosave
+Set up [conditional formatting] so that dates in the past are shown in red.|請設好條件式格式設定，讓已過的日期以紅色顯示。|screen sharing;page break
+The cell changed color because of [conditional formatting], not because someone painted it.|儲存格變色是因為條件式格式設定，不是有人手動塗的。|print preview;file sharing
+The colors in this Excel sheet come from the [conditional formatting] rules.|這張 Excel 工作表的顏色來自條件式格式設定的規則。|autosave;screen sharing
+
+@macro|n.|巨集|2
+I recorded a [macro] that repeats these twenty steps with one click.|我錄了一個巨集，按一下就能重複這二十個步驟。|border;font
+This Excel [macro] copies the data and makes the chart automatically.|這個 Excel 巨集會自動複製資料並製作圖表。|font;border
+Excel warns you before it runs a [macro], because it could contain a virus.|Excel 執行巨集之前會先警告你，因為裡面可能有病毒。|chart;font
+The [macro] saves me an hour of copying and pasting every Monday.|這個巨集每週一幫我省下一小時的複製貼上。|font;column
+The file has a [macro], so save it as .xlsm or the program inside will be lost.|這個檔案有巨集，要存成 .xlsm，否則裡面的程式會不見。|chart;border
+She wrote a [macro] in VBA to rename all the drawings.|她用 VBA 寫了一個巨集，為所有圖面重新命名。|border;column

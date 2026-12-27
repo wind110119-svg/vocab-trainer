@@ -863,7 +863,7 @@ The camera module plugs into a slot on the [motherboard] of the industrial compu
 A leaking capacitor on the [motherboard] made the controller restart again and again.|主機板上有一顆電容漏液，讓控制器一再重新開機。|power cord;light bulb
 We design a small board for our circuit and buy a standard [motherboard] for the computer.|我們自己設計電路用的小板子，電腦用的主機板就買標準品。|breadboard;solar panel
 
-@laser marking|n.|雷射刻印；雷射打標|2|optic
+@laser marking|n.|雷射刻印；雷射打標|2|optic,plastic
 [Laser marking] writes the logo and the lot number on top of the package.|雷射刻印把商標和批號刻在封裝體上表面。|back grinding;die attach
 [Laser marking] does not wear off, but printed ink can be wiped away.|雷射刻印不會磨掉，印刷的油墨則可能被擦掉。|wire bonding;singulation
 The [laser marking] was too shallow, so nobody could read the part number.|雷射刻印太淺，所以沒有人看得清楚料號。|pin count;final test
@@ -873,6 +873,9 @@ Check the date code after [laser marking], because a wrong code means the wrong 
 [Laser marking] can turn the steel black without removing any material.|雷射刻印可以讓鋼材變黑，而不去除任何材料。|laser cutting;machining
 White plastic needs a UV laser, or the letters made by [laser marking] will be too pale to read.|白色塑膠要用紫外線雷射，否則雷射刻印的字會太淡而看不清楚。|laser cutting;machine vision
 The code made by [laser marking] is read at once by a camera to make sure it is clear.|雷射刻印的條碼會立刻由相機讀取，確認是否清楚。|laser welding;laser cleaning
+With [laser marking], the serial number is burned into the plastic and cannot be wiped off.|用雷射刻印，序號會燒進塑膠裡，擦不掉。|pad printing;ultrasonic cleaning
+[Laser marking] needs no ink, because a beam of light changes the color of the surface.|雷射打標不需要油墨，因為是用光束改變表面的顏色。|pad printing;painting
+A special additive makes the black plastic turn white during [laser marking], so the code is easy to read.|特殊添加劑讓黑色塑膠在雷射刻印時變白，所以代碼很容易讀。|deburring;drying
 
 @trim and form|n./v.|切腳成形（切斷並彎折引腳）|3
 In [trim and form], the leads are cut from the frame and bent into shape.|切腳成形時，會把引腳從導線架上切斷，再彎成需要的形狀。|wire bonding;back grinding
@@ -1034,13 +1037,16 @@ Units that pass [final test] are packed on tape and shipped to the customer.|通
 The yield at [final test] fell to 92%, and most of the bad units had open leads.|最終測試的良率掉到 92%，大多數不良品是引腳斷路。|wafer sort;lithography
 [Final test] is the last chance to stop a bad package before it leaves the factory.|最終測試是在不良封裝品離開工廠前，攔下它的最後機會。|wafer sort;die attach
 
-@tester|n.|測試機|2
+@tester|n.|測試機|2|qc
 The [tester] sends signals to the chip and checks the answers.|測試機把訊號送給晶片，並檢查它的回應。|stencil;furnace
 One [tester] can check 16 chips at the same time.|一台測試機可以同時測 16 顆晶片。|dicing saw;oven
 The [tester] costs a million dollars, so every second of test time matters.|這台測試機要價一百萬美元，所以每一秒測試時間都很重要。|reel;tray
 The same chip passed on one [tester] and failed on another, so we compared the two machines.|同一顆晶片在一台測試機通過，在另一台卻不合格，所以我們比較了這兩台機器。|chiller;furnace
 Load the right program into the [tester] before you start the new product.|開始測新產品之前，先把正確的程式載入測試機。|cassette;grinding wheel
 The [tester] measured the current of each pin and found a short on pin 12.|測試機量測每支接腳的電流，發現第 12 腳短路。|air dryer;stencil
+The [tester] fills each valve with air, watches the pressure, and prints pass or fail.|測試機把每個閥充氣、監看壓力，然後印出合格或不合格。|supplier;caliper
+Before each shift, run a known good unit through the [tester] to see that it works properly.|每班開始前，先用已知的良品跑一次測試機，確認它運作正常。|label;certificate
+The [tester] said "fail" for every unit, but the real problem was its own broken cable.|測試機把每台都判「不合格」，但真正的問題是它自己的線斷了。|checklist;customer
 
 @prober|n.|針測機（移動晶圓、讓探針對準銲墊的機台）|3
 The [prober] moves the wafer under the needles, one chip at a time.|針測機移動晶圓，讓晶片一顆一顆來到探針下方。|reel;magazine
@@ -1154,13 +1160,16 @@ A [parametric test] showed that the threshold voltage had shifted by 50 millivol
 We use small test structures in the scribe line for the [parametric test].|我們利用切割道裡的小型測試結構來做參數測試。|drop test;ball shear test
 The chip works, but the [parametric test] found that it draws too much current.|晶片能運作，但參數測試發現它耗用太多電流。|visual inspection;wire pull test
 
-@functional test|n.|功能測試|2
+@functional test|n.|功能測試|2|qc
 A [functional test] checks whether the chip does its job correctly.|功能測試檢查晶片是否正確執行它的工作。|parametric test;salt spray test
 In the [functional test], we write data to the memory and read it back.|功能測試時，我們把資料寫入記憶體，再讀回來。|drop test;leak test
 The voltage and the current were normal, but the chip failed the [functional test].|電壓和電流都正常，但晶片沒通過功能測試。|parametric test;hardness test
 During the [functional test], the controller must respond to every button on the panel.|功能測試時，控制器必須對面板上的每個按鈕都有反應。|tensile test;salt spray test
 The [functional test] runs at full speed to see if the logic gives the right answers.|功能測試以全速執行，看邏輯電路是否給出正確答案。|die shear test;leak test
 After the repair, do a quick [functional test] to make sure that all the features work.|維修後做一次快速的功能測試，確認所有功能都正常。|hardness test;tensile test
+In the [functional test], we press each button and check that the machine does what it should.|功能測試時，我們會按每個按鈕，確認機器的動作正確。|hardness test;tensile test
+The pump looks fine from the outside, but it failed the [functional test] because it moved no oil.|泵浦外觀看起來沒問題，但沒通過功能測試，因為打不出油。|visual inspection;salt spray test
+After measuring the size, do a [functional test]: open and close the valve ten times under pressure.|量完尺寸後要做功能測試：在有壓力的狀態下把閥開關十次。|hardness test;tensile test
 
 @contact resistance|n.|接觸電阻|3
 Dirt on the needle raises the [contact resistance] between the needle and the pad.|針上的髒污會使探針和銲墊之間的接觸電阻升高。|test coverage;loop height
@@ -1210,13 +1219,16 @@ A wide [guard band] protects the customer but rejects more good chips.|較寬的
 Without a [guard band], a chip right at the limit might fail at the customer's site.|沒有保護帶的話，剛好在界限上的晶片可能會在客戶端不合格。|reel;wafer map
 A more accurate tester lets us use a smaller [guard band].|測試機越準確，我們就能用越小的保護帶。|failure rate;solder mask
 
-@overkill|n.|誤宰（把良品誤判為不良）；過度、小題大作|3
+@overkill|n.|誤宰（把良品誤判為不良）；過度、小題大作|3|qc
 [Overkill] means that good chips are rejected by mistake.|誤宰是指良品晶片被錯誤地判退。|test escape;throughput
 Dirty sockets caused 3% [overkill], and those chips passed when we tested them again.|髒的測試座造成 3% 的誤宰，那些晶片重測後都通過了。|bandwidth;test escape
 Tighter limits catch more bad units but also increase [overkill].|界限收得越緊，能抓到越多不良品，但也會增加誤宰。|throughput;bandwidth
 We throw away money when [overkill] is high, because those units were fine.|誤宰率高就等於把錢丟掉，因為那些產品其實是好的。|yield;durability
 Using a robot to move one small box is [overkill]; just carry it.|用機器人搬一個小箱子太小題大作了，用手拿就好。|shortage;evidence
 The camera calls every tiny spot a defect, so its [overkill] rate is too high.|相機把每個小點都當成缺陷，所以誤宰率太高。|test escape;utilization
+The camera is set too strict, so its [overkill] is high and many good parts end up in the reject bin.|相機設定得太嚴，誤宰率很高，很多良品被丟進不良品箱。|traceability;yield
+Measuring a wooden box with a CMM is [overkill]; a tape measure is enough.|用三次元量測儀量木箱太小題大作了，用捲尺就夠了。|rework;sampling
+We rechecked the 50 rejected units, and 40 were fine, which means 80% of the rejects were [overkill].|我們複檢了 50 台被退的產品，其中 40 台沒問題，表示退件中有 80% 是誤宰。|rust;scrap
 
 @test escape|n.|漏測品；漏網不良（不良品通過測試流出）|3
 A [test escape] is a bad chip that passes the test and reaches the customer.|漏測品是通過測試、流到客戶手上的不良晶片。|known good die;golden sample
@@ -1234,15 +1246,18 @@ Do not [retest] a unit more than twice, or a bad one may pass by luck.|一顆不
 The repaired board must be [retested] before it goes back to the customer.|修好的電路板必須重新測試，才能送回客戶。|ship;damage
 A high [retest] rate wastes tester time, so check the needles first.|重測率高會浪費測試機的時間，所以要先檢查探針。|discount;interest
 
-@golden sample|n.|標準樣品；黃金樣品（用來核對機台的樣品）|2
+@golden sample|n.|標準樣品；黃金樣品（用來核對機台的樣品）|2|qc
 We measure the [golden sample] every morning to check that the tester is correct.|我們每天早上量測標準樣品，確認測試機是準的。|test escape;molding compound
 The [golden sample] is a good unit whose values are already known.|標準樣品是一顆數值已知的良品。|test escape;test program
 If the [golden sample] fails, the problem is the machine, not the product.|如果標準樣品測不過，問題就在機台，而不是產品。|raw material;device under test
 Keep the [golden sample] in a locked box, and never ship it.|標準樣品要鎖在盒子裡，絕對不能出貨。|scribe line;finished goods
 Compare the new parts with the [golden sample] that the customer approved.|把新零件和客戶認可的標準樣品做比較。|test escape;scribe line
 Both factories use the same [golden sample] to make sure that their results agree.|兩座工廠使用同一顆標準樣品，以確保結果一致。|labor cost;scrap
+We know the exact weight of the [golden sample], so we use it to check the scale each morning.|我們知道標準樣品的精確重量，所以每天早上用它來核對秤。|customer return;foreign matter
+The tester gave a wrong value for the [golden sample], so we stopped it and called the engineer.|測試機對標準樣品測出錯誤的數值，所以我們停機並通知工程師。|audit report;sampling plan
+Handle the [golden sample] with gloves; if it changes, we can no longer trust the machine check.|拿標準樣品時要戴手套，如果它變了，機台核對的結果就不能信了。|quality target;scrap rate
 
-@correlation|n.|相關性；（機台間的）比對|2|rd,math
+@correlation|n.|相關性；（機台間的）比對|2|rd,math,qc
 We ran a [correlation] between the two testers, and their results were almost the same.|我們做了兩台測試機的比對，結果幾乎相同。|refund;countermeasure
 There is a strong [correlation] between humidity and the number of bad bonds.|濕度和不良銲點的數量之間有很強的相關性。|discount;countermeasure
 Good [correlation] means that the wafer test can predict the final result.|相關性良好，表示晶圓測試能預測最終的結果。|adhesion;ventilation
@@ -1255,6 +1270,9 @@ The [correlation] between the simulation and the test is good, so we can trust t
 Height and weight have a positive [correlation]: taller people are usually heavier.|身高和體重呈正相關：比較高的人通常比較重。|fraction;equation
 A [correlation] of zero means there is no straight-line relation between the two variables.|相關係數是零，表示兩個變數之間沒有直線關係。|sum;percentage
 The points lie almost on a rising straight line, so the [correlation] is close to 1.|這些點幾乎都在一條上升的直線上，所以相關係數接近 1。|area;remainder
+We found a [correlation] between oil temperature and size: the hotter the oil, the bigger the part.|我們發現油溫和尺寸之間有相關性：油越熱，零件越大。|calibration;contract
+Before shipping, we did a [correlation] with the customer's CMM, and both gave the same values.|出貨前，我們和客戶的三次元量測儀做了比對，兩邊的數值相同。|recurrence;complaint
+There is no [correlation] between the operator and the defects; every shift has the same number.|作業員和缺陷之間沒有相關性，每一班的數量都一樣。|calibration;tolerance
 
 @system-level test|n.|系統級測試（在接近實際使用的環境下測試，SLT）|3
 A [system-level test] runs the chip the way that a real product would use it.|系統級測試以真實產品的使用方式來運行晶片。|wafer sort;ball shear test
@@ -1377,7 +1395,7 @@ Putting the open parts in a dry cabinet stops the [floor life] clock.|把已開�
 Parts at level 1 have an unlimited [floor life], so no dry bag is needed.|第 1 級零件的現場壽命沒有限制，所以不需要乾燥袋。|loop height;exchange rate
 Record when you open the bag, so that you know how much [floor life] is left.|記下開袋的時間，這樣才知道現場壽命還剩多少。|pin count;test coverage
 
-@electrostatic discharge|n.|靜電放電（ESD）|2|elec
+@electrostatic discharge|n.|靜電放電（ESD）|2|elec,semi
 [Electrostatic discharge] from your finger can kill a chip, even if you feel nothing.|手指的靜電放電可能毀掉晶片，即使你毫無感覺。|thermal expansion;outgassing
 Wear a wrist strap to protect the chips from [electrostatic discharge].|戴上靜電手環，保護晶片不受靜電放電損壞。|wire sweep;residual stress
 [Electrostatic discharge] is more common in dry winter air.|靜電放電在乾燥的冬天空氣中更常發生。|popcorning;corrosion
@@ -1387,6 +1405,9 @@ We test each design with a 2,000-volt pulse to check its [electrostatic discharg
 Put on a grounded wrist strap before you open the bag, to prevent [electrostatic discharge].|打開袋子前先戴上接地手環，防止靜電放電。|power outage;voltage drop
 The board failed after someone handled it without gloves, probably because of [electrostatic discharge].|有人沒戴手套就拿板子，之後板子就壞了，可能是靜電放電造成的。|power factor;alternating current
 A small diode next to the USB port protects the board against [electrostatic discharge].|USB 埠旁邊的小二極體能保護板子不受靜電放電損害。|humidity;voltage drop
+[Electrostatic discharge] made a tiny spark on the reticle and damaged its fine pattern.|靜電放電在光罩上產生微小火花，損壞了細微圖案。|laminar flow;planarization
+Ionizers remove static from the wafer surface and prevent [electrostatic discharge].|離子風扇去除晶圓表面的靜電，防止靜電放電。|gravity;planarization
+Ground the robot arm, so that charge cannot build up and cause [electrostatic discharge].|機械手臂要接地，電荷才不會累積而造成靜電放電。|water leak;laminar flow
 
 @electromigration|n.|電遷移（大電流把金屬原子推走）|3
 [Electromigration] happens when a strong current slowly pushes metal atoms along the wire.|強電流慢慢把導線裡的金屬原子推走，就是電遷移。|popcorning;outgassing
@@ -1513,3 +1534,115 @@ The tip of the [probe] is dirty, so the contact is poor.|探針的尖端髒了�
 If the [probe] presses too hard, it breaks through the thin pad.|探針壓得太用力，會刺穿薄薄的銲墊。|solder paste;purchase order
 This wafer has been [probed] three times, and the pads are badly scratched.|這片晶圓已經針測三次，銲墊刮傷得很嚴重。|encapsulate;dispense
 A test card may have thousands of [probes], all at exactly the same height.|一張探針卡可能有數千根探針，高度全都一致。|reel;wire bonder
+
+@electrical test|n.|電性測試|1
+The [electrical test] checks whether current can flow through every pin of the chip.|電性測試檢查電流是否能通過晶片的每支接腳。|optical inspection;drop test
+The chip looks perfect, but it failed the [electrical test] because of a short circuit inside.|這顆晶片外觀完美，但因為內部短路，沒通過電性測試。|optical inspection;drop test
+During the [electrical test], probes send a small current through each die.|電性測試時，探針會讓小電流通過每顆晶粒。|laser marking;back grinding
+A quick [electrical test] found an open circuit in package number 12.|快速的電性測試在第 12 號封裝體裡發現斷路。|laser marking;drop test
+The [electrical test] measures the voltage and current of each chip.|電性測試量測每顆晶片的電壓和電流。|drop test;plasma cleaning
+Chips that leak current are found in the [electrical test] and thrown away.|漏電流的晶片會在電性測試中被找出來並丟棄。|optical inspection;plasma cleaning
+
+@molding|n.|壓模；封膠；成型|2
+During [molding], hot liquid resin flows around the die and the wires.|壓模時，高溫的液態樹脂會流過晶粒和銲線周圍。|dicing;back grinding
+After [molding], the chip and its wires are covered by hard black plastic.|封膠後，晶片和銲線就被堅硬的黑色塑膠包覆。|dicing;wire bonding
+If the resin flows too fast during [molding], it can push the gold wires to one side.|封膠時如果樹脂流得太快，可能會把金線推向一邊。|die attach;dicing
+The [molding] press closes at 175°C and pushes the resin into the cavities.|壓模機在 175°C 合模，把樹脂壓入模穴。|dicing;singulation
+An air bubble stayed in the resin during [molding], so there is a hole in the black plastic.|封膠時樹脂裡殘留氣泡，所以黑色塑膠上有個洞。|back grinding;singulation
+We clean the press often so that the resin does not stick to it during [molding].|我們經常清潔壓模機，封膠時樹脂才不會黏在上面。|wire bonding;back grinding
+
+@test yield|n.|測試良率|2
+The [test yield] was 98 percent, so only 2 percent of the chips were rejected.|測試良率是 98%，所以只有 2% 的晶片被剔除。|test time;pin count
+If the probe card is dirty, good chips fail and the [test yield] drops.|如果探針卡髒了，良品也會測試失敗，測試良率就會下降。|pin count;loop height
+We tested 1,000 chips, and 950 passed, so the [test yield] is 95 percent.|我們測試了 1,000 顆晶片，950 顆通過，所以測試良率是 95%。|test time;failure rate
+The [test yield] rose from 90 to 96 percent after we cleaned the dirty sockets.|我們清潔髒掉的測試座後，測試良率從 90% 上升到 96%。|failure rate;junction temperature
+The report gives the [test yield] of each lot, with the number of chips that passed and failed.|報告列出每批的測試良率，以及通過和未通過的晶片數量。|bond line thickness;loop height
+A low [test yield] means that we are throwing away too many packaged chips.|測試良率低，表示我們丟掉了太多封裝好的晶片。|pin count;junction temperature
+
+@die crack|n.|晶粒破裂|2
+Too much force from the needle caused a [die crack] in the thin silicon.|頂針用力過大，造成薄薄的矽晶粒破裂。|cold joint;ink dot
+A [die crack] that starts at the sawn edge can grow through the silicon.|從切割邊緣開始的晶粒裂痕，可能會擴展到整片矽。|solder bridge;wire sweep
+Under the microscope, we saw a [die crack] running across the silicon.|在顯微鏡下，我們看到晶粒上有一條橫跨矽面的裂痕。|cold joint;wire sweep
+Bending the package hard can cause a [die crack], because silicon is brittle.|用力彎折封裝體可能造成晶粒破裂，因為矽很脆。|tin whisker;ink dot
+The thinner the silicon, the higher the risk of a [die crack] during handling.|矽越薄，取放時晶粒破裂的風險就越高。|solder bridge;tin whisker
+Because of a [die crack], the chip had split into two pieces.|因為晶粒破裂，晶片裂成了兩半。|ink dot;solder bridge
+
+@curing oven|n.|固化烤箱|2
+Put the strips in the [curing oven] at 150°C until the glue becomes hard.|把料條放進 150°C 的固化烤箱，直到膠變硬。|dicing saw;wire bonder
+The [curing oven] heats the silver paste for one hour so it hardens.|固化烤箱把銀膠加熱一小時，使它硬化。|wire bonder;dicing saw
+After die attach, the lead frames go into the [curing oven] to harden the glue.|黏晶後，導線架會送進固化烤箱，讓膠硬化。|test socket;probe card
+The paste is still soft because the [curing oven] was not hot enough.|銀膠還是軟的，因為固化烤箱不夠熱。|test socket;dicing saw
+Nitrogen fills the [curing oven] to keep the hot copper from oxidizing.|固化烤箱裡充滿氮氣，以防止高溫的銅氧化。|pick-up tool;probe card
+Do not open the door of the [curing oven] during the two-hour heating cycle.|在兩小時的加熱過程中，不要打開固化烤箱的門。|load board;dicing saw
+
+@pick-up tool|n.|吸嘴；取放工具|2
+The [pick-up tool] lifts each die from the tape with a vacuum.|吸嘴用真空把每顆晶粒從膠帶上吸起來。|probe card;dicing saw
+A rubber [pick-up tool] is soft, so it does not scratch the die when it lifts it.|橡膠吸嘴很軟，吸起晶粒時不會刮傷它。|probe card;curing oven
+The die fell because the vacuum hole in the [pick-up tool] was blocked.|晶粒掉了下來，因為吸嘴的真空孔堵住了。|curing oven;test socket
+Use a smaller [pick-up tool] for this die, or it will lift the next one too.|這顆晶粒要用小一點的吸嘴，否則會連旁邊那顆也吸起來。|curing oven;lead frame
+Dust on the [pick-up tool] left a mark on every die it lifted.|吸嘴上的灰塵，在它吸起的每顆晶粒上都留下痕跡。|curing oven;load board
+The [pick-up tool] moves down, holds the die by suction, and places it on the substrate.|吸嘴下降，用吸力吸住晶粒，再把它放到基板上。|test socket;lead frame
+
+@good die|n.|良品晶粒|2
+The wafer map shows each [good die] in green and each failed one in red.|晶圓圖用綠色標示良品晶粒，用紅色標示不良的晶粒。|bad die;lead frame
+Only a [good die] that has passed the wafer test is picked up and packaged.|只有通過晶圓測試的良品晶粒才會被取出並封裝。|bad die;dummy die
+The tester found 500 [good dies] and 20 failed ones on this wafer.|測試機在這片晶圓上找到 500 顆良品晶粒和 20 顆不良的。|bad die;solder ball
+This is a [good die] that works perfectly, so don't put it in the scrap box.|這是功能完全正常的良品晶粒，不要放進報廢箱。|bad die;ink dot
+If a [good die] is stacked on a failed one, it is wasted too.|如果良品晶粒疊在不良的晶粒上，也會跟著浪費掉。|bad die;probe card
+The cost per [good die] falls when more chips on the wafer pass the test.|晶圓上通過測試的晶片越多，每顆良品晶粒的成本就越低。|bad die;test socket
+
+@bad die|n.|不良晶粒|2
+The machine puts an ink dot on each [bad die] so that nobody packages it.|機器會在每顆不良晶粒上點墨，以免有人拿去封裝。|good die;solder ball
+Leave the [bad dies] on the tape; they failed the wafer test.|把不良晶粒留在膠帶上，它們沒通過晶圓測試。|good die;gold wire
+One [bad die] in the stack makes the whole memory package useless.|堆疊中只要有一顆不良晶粒，整顆記憶體封裝就沒用了。|good die;golden sample
+We scrapped the [bad dies] because they leaked too much current.|我們報廢了不良晶粒，因為漏電流太大。|good die;ink dot
+The wafer map marks the [bad die] in red, so the machine does not pick it up.|晶圓圖把不良晶粒標成紅色，所以機器不會取它。|good die;lead frame
+Many [bad dies] are near the edge of the wafer, where defects are more common.|許多不良晶粒都在晶圓邊緣附近，那裡的缺陷比較常見。|good die;copper pillar
+
+@assembly yield|n.|封裝良率|2
+The [assembly yield] dropped to 97 percent because many wires broke during bonding.|封裝良率掉到 97%，因為打線時斷了很多線。|pin count;loop height
+From 1,000 good dies, we got 990 good packages, so the [assembly yield] is 99 percent.|1,000 顆良品晶粒做出 990 顆良品封裝，所以封裝良率是 99%。|failure rate;junction temperature
+Better glue control raised the [assembly yield], and fewer packages were scrapped.|膠量控制得更好後，封裝良率提高，報廢的封裝體也變少。|failure rate;pin count
+The [assembly yield] counts only losses from packaging, not dies that failed at wafer test.|封裝良率只計算封裝造成的損失，不包含晶圓測試不良的晶粒。|junction temperature;bond line thickness
+Chips that crack during die attach lower the [assembly yield].|黏晶時破裂的晶片會拉低封裝良率。|pin count;failure rate
+The packaging plant promised to keep the [assembly yield] above 99.5 percent.|封裝廠承諾把封裝良率維持在 99.5% 以上。|failure rate;loop height
+
+@wire break|n.|斷線|2
+A [wire break] between the die and the lead frame causes an open circuit.|晶粒和導線架之間斷線會造成斷路。|solder bridge;ink dot
+The gold wire snapped, so the bonder stopped and showed a [wire break] alarm.|金線斷掉了，所以打線機停下來，並顯示斷線警報。|ink dot;cold joint
+The X-ray image shows a [wire break]: the gold line is cut in the middle.|X 光影像顯示有斷線：金線從中間斷開。|solder bridge;die crack
+Too much pulling force on the thin gold wire leads to a [wire break].|對細金線施加過大的拉力會導致斷線。|solder bridge;ink dot
+The gold wire had split in two, and this [wire break] caused the failure.|金線斷成兩截，就是這處斷線造成失效。|cold joint;die crack
+A [wire break] stops the current, because the two ends no longer touch.|斷線會使電流中斷，因為兩端不再接觸。|ball bond;tin whisker
+
+@non-stick on pad|n.|銲線不黏墊|2
+[Non-stick on pad] means that the ball did not bond to the chip and lifted off.|銲線不黏墊是指銲球沒有黏在晶片上而脫離。|wire sweep;solder bridge
+Dirt on the bond pad can cause [non-stick on pad], so the ball comes off at once.|銲墊上的髒污可能造成銲線不黏墊，銲球一下就脫落。|wire sweep;popcorning
+The wire bonder gave a [non-stick on pad] alarm because the ball did not stay on the aluminum.|打線機發出銲線不黏墊的警報，因為銲球沒有固定在鋁墊上。|solder bridge;die crack
+Plasma cleaning removes the dirt that causes [non-stick on pad] during wire bonding.|電漿清洗可以去除打線時造成銲線不黏墊的髒污。|overkill;die crack
+After we raised the ultrasonic power, every ball stayed on the chip, and [non-stick on pad] disappeared.|我們提高超音波功率後，每顆銲球都牢牢黏在晶片上，不黏墊的問題就消失了。|popcorning;overkill
+With [non-stick on pad], the first end of the wire is not attached to the chip at all.|發生銲線不黏墊時，銲線的第一端完全沒有接在晶片上。|popcorning;wire sweep
+
+@glass substrate|n.|玻璃基板|2
+A [glass substrate] stays flatter than a plastic-based one when it gets hot.|受熱時，玻璃基板比塑膠材質的基板更能保持平整。|gold wire;solder ball
+Handle the [glass substrate] carefully, because it can shatter like a window.|處理玻璃基板要小心，因為它可能像窗戶一樣碎裂。|lead frame;gold wire
+Light passes through the [glass substrate], so you can see the marks on the other side.|光可以穿透玻璃基板，所以看得到另一面的記號。|lead frame;motherboard
+Lasers help make tiny holes in the [glass substrate], which are then filled with copper.|雷射協助在玻璃基板上做出微小的孔，之後再填入銅。|gold wire;solder ball
+The main problem with the [glass substrate] is that small cracks start at its edges.|玻璃基板的主要問題是邊緣容易產生小裂痕。|silver paste;solder paste
+Unlike plastic, a [glass substrate] is smooth enough for very fine copper lines.|和塑膠不同，玻璃基板夠平滑，可以做很細的銅線路。|silver paste;solder ball
+
+@co-packaged optics|n.|共同封裝光學（CPO）|2
+[Co-packaged optics] puts the optical parts next to the switch chip in one package.|共同封裝光學把光學元件和交換器晶片放在同一個封裝體裡。|wire bonding;burn-in
+With [co-packaged optics], data leaves the package as light through a fiber.|採用共同封裝光學後，資料會以光的形式經由光纖離開封裝體。|wire bonding;flip chip
+Data centers want [co-packaged optics], because sending data by light near the chip saves power.|資料中心想要共同封裝光學，因為在晶片附近就用光傳資料比較省電。|back grinding;wire sweep
+[Co-packaged optics] shortens the copper path between the chip and the optical parts.|共同封裝光學縮短了晶片和光學元件之間的銅線路徑。|burn-in;back grinding
+If an optical part fails in [co-packaged optics], it is hard to replace, because it is inside the package.|共同封裝光學的光學元件如果壞了會很難更換，因為它就在封裝體裡。|wafer sort;dicing
+Fibers must be very clean in [co-packaged optics], because dust blocks the light.|共同封裝光學中的光纖必須非常乾淨，因為灰塵會擋住光線。|wire bonding;die attach
+
+@optical inspection|n.|光學檢查|2
+The [optical inspection] uses cameras to find scratches on the package.|光學檢查用相機找出封裝體上的刮痕。|electrical test;burn-in
+A camera takes a picture of each die during [optical inspection].|光學檢查時，相機會拍下每顆晶粒的照片。|burn-in;plasma cleaning
+[Optical inspection] cannot find a crack inside the package, because light does not pass through the black plastic.|光學檢查找不到封裝體內部的裂痕，因為光無法穿透黑色塑膠。|electrical test;drop test
+Good lighting is important for [optical inspection], because the camera must see small scratches clearly.|打光對光學檢查很重要，因為相機必須清楚看到細小的刮痕。|drop test;plasma cleaning
+In the [optical inspection], the software compared the photo with a good sample and found a missing ball.|光學檢查時，軟體把照片和良品比對，發現少了一顆錫球。|temperature cycling;electrical test
+Dirt on the camera lens made the [optical inspection] reject many good packages.|相機鏡頭上的髒污，讓光學檢查誤判剔除了很多良品封裝。|burn-in;electrical test

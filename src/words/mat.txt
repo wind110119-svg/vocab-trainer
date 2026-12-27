@@ -1,20 +1,38 @@
 # 材料
 # ── 金屬 ──
-@metal|n.|金屬|1
+@metal|n.|金屬|1|mech,hyd,chem
 Most [metals] conduct heat and electricity much better than plastics do.|大部分金屬的導熱和導電能力都比塑膠好得多。|ceramic;wood
 Iron, copper, and aluminum are the three [metals] we use most in our machines.|鐵、銅和鋁是我們機器上最常用的三種金屬。|polymer;resin
 The bin on the left is for [metal] scrap, such as steel chips and aluminum cans.|左邊的桶子放金屬廢料，例如鋼屑和鋁罐。|cotton;liquid
 You can bend a [metal] sheet into shape, but a sheet of glass will break.|金屬板可以折彎成形，玻璃板卻會破掉。|glass;ceramic
 Gold is a soft yellow [metal] that never rusts.|黃金是一種柔軟的黃色金屬，永遠不會生鏽。|polymer;gas
 The security gate beeped because he had a [metal] key in his pocket.|他口袋裡有一把金屬鑰匙，所以安檢門嗶嗶叫。|rubber;wood
+Grease keeps the two [metal] parts from rubbing directly on each other and wearing.|潤滑脂能避免兩個金屬零件直接互相摩擦而磨損。|water;paper
+The magnet at the bottom of the gearbox catches small bits of [metal] from the worn gears.|齒輪箱底部的磁鐵會吸住齒輪磨損掉下的金屬碎屑。|rubber;plastic
+Unlike rubber, [metal] rings when you hit it with a hammer.|和橡膠不同，金屬用槌子敲會發出響亮的聲音。|grease;cloth
+Tiny pieces of [metal] in the filter show that the pump is wearing out.|濾芯裡有細小的金屬屑，表示泵浦正在磨損。|paper;wood
+A magnet in the tank collects small [metal] particles from the oil.|油箱裡的磁鐵會吸住油中細小的金屬顆粒。|plastic;rubber
+The plastic guide keeps [metal] from rubbing against metal inside the cylinder.|塑膠導向環讓油壓缸裡的金屬不會互相摩擦。|water;air
+Copper is a [metal] that conducts electricity very well.|銅是導電性很好的金屬。|gas;polymer
+Acid eats into the [metal] and leaves small holes in the steel plate.|酸會侵蝕金屬，在鋼板上留下小洞。|rubber;glass
+Sodium is a soft [metal] that conducts electricity, while chlorine is a poisonous gas.|鈉是會導電的柔軟金屬，氯則是有毒的氣體。|plastic;gas
 
-@iron#1|n.|鐵|1
+@iron#1|n.|鐵|1|mech,chem,site
 Steel is mainly [iron] with a small amount of carbon added.|鋼的主要成分是鐵，再加上少量的碳。|copper;aluminum
 Pure [iron] is too soft for most machine parts, so carbon is added to make steel.|純鐵太軟，不適合做大部分的機械零件，所以加入碳做成鋼。|glass;rubber
 [Iron] reacts with water and oxygen to form red rust.|鐵和水、氧氣反應，形成紅色的鐵鏽。|gold;plastic
 A magnet picks up the [iron] powder but leaves the aluminum chips behind.|磁鐵會吸起鐵粉，但鋁屑會留在原地。|copper;sand
 Red meat and spinach are good sources of [iron] for your blood.|紅肉和菠菜是補血所需鐵質的良好來源。|silicon;glass
 The ore from this mine is rich in [iron], so it is sold to steel mills.|這座礦場的礦石含鐵量高，所以賣給煉鋼廠。|rubber;gold
+Cast [iron] is heavy and absorbs vibration well, so it is used for machine beds.|鑄鐵很重又能有效吸收振動，所以用來做機器床身。|plastic;rubber
+The magnet sticks to the [iron] cover but not to the aluminum one.|磁鐵會吸在鐵蓋上，但不會吸在鋁蓋上。|copper;brass
+Unpainted [iron] turns red with rust after one night in the rain.|沒上漆的鐵在雨中放一個晚上，就會生出紅鏽。|aluminum;plastic
+When [iron] meets water and oxygen, it turns into red-brown rust.|鐵遇到水和氧，就會變成紅棕色的鏽。|gold;aluminum
+The chemical symbol for [iron] is Fe.|鐵的化學符號是 Fe。|lead;silver
+A magnet can pull [iron] powder out of the sand.|磁鐵可以把鐵粉從沙子裡吸出來。|copper;aluminum
+The old [iron] gate is covered with red rust and hard to open.|那扇舊鐵門佈滿紅色鐵鏽，很難打開。|glass;plastic
+A magnet picks up small pieces of [iron] from the workshop floor.|磁鐵把工作間地板上的小鐵屑吸起來。|wood;rubber
+Steel is made mostly of [iron], with a small amount of carbon.|鋼的主要成分是鐵，再加上少量的碳。|copper;plastic
 
 @carbon steel|n.|碳鋼|2
 [Carbon steel] is strong and cheap, but it rusts if it is not painted or plated.|碳鋼又強又便宜，但如果不塗裝或電鍍就會生鏽。|stainless steel;glass
@@ -102,7 +120,7 @@ This black grease contains [molybdenum] disulfide to protect metal under heavy l
 Chromium and [molybdenum] are the two main alloying elements in chromoly steel.|鉻和鉬是鉻鉬鋼的兩種主要合金元素。|helium;tin
 [Molybdenum] melts at about 2,600°C, so it is used for parts inside vacuum furnaces.|鉬的熔點約 2,600°C，所以用來做真空爐內的零件。|zinc;magnesium
 
-@silicon|n.|矽|2|semi,pack
+@silicon|n.|矽|2|semi,pack,elec,chem
 Most computer chips are made on thin round slices of [silicon].|大部分電腦晶片是做在薄薄的圓形矽片上。|copper;rubber
 Do not confuse [silicon], a hard gray element, with silicone, a soft rubber.|不要把灰色堅硬的元素矽，和柔軟的矽膠混淆。|silver;plastic
 Adding [silicon] to aluminum helps the molten metal fill the mold.|在鋁裡加入矽，有助於熔融金屬充滿模具。|sulfur;oxygen
@@ -115,8 +133,11 @@ The transistor channel is made of [silicon], and the wires above it are copper.|
 [Silicon] is hard but brittle, so a thin chip breaks if you press one point.|矽又硬又脆，所以薄晶片只要壓到一點就會破。|rubber;clay
 The blade must cut through the [silicon] without cracking the circuits on top.|刀片必須切穿矽，又不能讓上面的電路裂開。|cement;solvent
 [Silicon] expands much less than the plastic board under it when heated.|受熱時，矽的膨脹比下方的塑膠電路板小得多。|steam;atmosphere
+Most transistors are made of [silicon], which comes from sand.|大多數電晶體是用矽做的，而矽來自沙子。|copper;rubber
+The [silicon] cells in a solar panel turn sunlight into electricity.|太陽能板裡的矽電池把陽光轉成電力。|copper;rubber
+[Silicon] is found in sand and is the second most common element in the earth's crust.|矽存在於沙子中，是地殼中含量第二多的元素。|helium;gold
 
-@gold|n.|金；黃金|1|pack
+@gold|n.|金；黃金|1|pack,news
 [Gold] never rusts, so old coins still shine after hundreds of years.|黃金不會生鏽，所以古老的金幣過了幾百年仍然閃亮。|iron;zinc
 The connector pins are plated with [gold] to keep a good electrical contact.|連接器的針腳鍍金，以保持良好的電氣接觸。|iron;silicon
 She wears a [gold] ring on her left hand.|她左手戴著一枚金戒指。|sulfur;hydrogen
@@ -126,8 +147,11 @@ The winner of the race took home the [gold] medal.|比賽的冠軍帶走了金�
 The [gold] wire stays clean, because this metal does not react with air.|金線能保持乾淨，因為這種金屬不會和空氣反應。|iron;magnesium
 A thin layer of [gold] on the contacts keeps them from oxidizing.|接點上薄薄的一層金，能防止它們氧化。|clay;wood
 Copper wire is much cheaper than [gold], but it is harder and can damage the pads.|銅線比金便宜得多，但它比較硬，可能損壞銲墊。|iron;wood
+Many people buy [gold] in a crisis because this metal has kept its value for centuries.|許多人在危機時買黃金，因為這種金屬幾百年來一直保值。|rust;iron
+Central banks keep bars of [gold] in deep underground vaults.|央行把金條存放在地下深處的金庫裡。|chocolate;steel
+[Gold] rose above 4,000 dollars an ounce for the first time.|黃金首次突破每盎司 4,000 美元。|crude oil;copper
 
-@silver|n.|銀|1|pack
+@silver|n.|銀|1|pack,chem
 [Silver] conducts electricity even better than copper, but it is expensive.|銀的導電性甚至比銅還好，但是很貴。|rubber;glass
 The runner in second place received a [silver] medal.|第二名的跑者得到了銀牌。|gold;bronze
 [Silver] spoons turn black over time and need to be polished.|銀湯匙時間久了會變黑，需要擦亮。|plastic;gold
@@ -137,14 +161,20 @@ She got a pair of [silver] earrings for her birthday.|她生日時收到一對�
 The die attach paste is full of tiny [silver] flakes that carry heat and current.|黏晶膠裡充滿細小的銀片，用來導熱和導電。|quartz;porcelain
 [Silver] turns black when it meets sulfur, so keep the frames in sealed bags.|銀遇到硫會變黑，所以導線架要放在密封袋裡。|glass;diamond
 The tips of the copper leads are plated with [silver], so the gold wire bonds well to them.|銅引腳的尖端鍍銀，讓金線能接合得很好。|concrete;ceramic
+[Silver] slowly turns black when it reacts with sulfur in the air.|銀和空氣中的硫反應時會慢慢變黑。|plastic;gold
+The symbol Ag stands for [silver].|符號 Ag 代表銀。|gold;aluminum
+[Silver] conducts electricity even better than copper, but it costs much more.|銀的導電性甚至比銅好，但貴很多。|iron;rubber
 
-@lithium|n.|鋰|2
+@lithium|n.|鋰|2|chem
 Electric cars run on [lithium] batteries, which are light and store a lot of energy.|電動車使用鋰電池，它很輕，又能儲存很多能量。|concrete;rubber
 You cannot put a spare [lithium] battery in your checked luggage.|備用鋰電池不能放在託運行李裡。|helium;ceramic
 [Lithium] is so light that it floats on oil.|鋰非常輕，輕到可以浮在油上。|lead;gold
 This general-purpose grease is thickened with [lithium] soap and works up to 120°C.|這種通用潤滑脂用鋰皂增稠，最高可用到 120°C。|glass;gold
 The price of [lithium] jumped because so many battery factories were being built.|因為大量興建電池工廠，鋰的價格大漲。|sand;wood
 [Lithium] is the lightest of all the metals on earth.|鋰是地球上所有金屬中最輕的。|tungsten;hydrogen
+[Lithium] is the lightest metal, so batteries made with it weigh very little.|鋰是最輕的金屬，所以用它做的電池很輕。|lead;iron
+In a phone battery, [lithium] ions move from one electrode to the other.|手機電池裡，鋰離子會從一個電極移動到另一個電極。|helium;mercury
+Demand for [lithium] has jumped because electric car batteries need it.|鋰的需求大增，因為電動車電池需要它。|arsenic;mercury
 
 @cobalt|n.|鈷|3
 [Cobalt] holds the hard grains together in a cemented carbide tool.|在燒結碳化物刀具中，鈷把硬質顆粒黏結在一起。|water;sulfur
@@ -154,13 +184,16 @@ Drills with 5 percent [cobalt] keep their hardness better when cutting stainless
 Battery makers want to use less [cobalt], because it is costly and comes from only a few countries.|電池廠想減少鈷的用量，因為它很貴，而且只產自少數幾個國家。|sand;oxygen
 Magnets made of samarium and [cobalt] still work well at 300°C.|用釤和鈷製成的磁鐵在 300°C 仍能正常運作。|rubber;lead
 
-@lead#2|n.|鉛|2
+@lead#2|n.|鉛|2|chem
 RoHS limits the amount of [lead] in solder because it is toxic.|RoHS 限制焊錫中的鉛含量，因為鉛有毒。|tin;silver
 [Lead] is so soft and heavy that you can scratch it with your fingernail.|鉛又軟又重，用指甲就能刮出痕跡。|tungsten;aluminum
 A small amount of [lead] in the steel makes the chips break easily.|鋼裡含有少量的鉛，會讓切屑容易斷。|oxygen;rubber
 The X-ray room has [lead] in its walls to stop the radiation.|X 光室的牆壁裡有鉛，用來擋住輻射。|foam;cotton
 Old paint may contain [lead], so wear a mask when you sand it.|舊油漆可能含鉛，所以打磨時要戴口罩。|water;gold
 Car batteries are heavy because they are full of [lead] plates.|汽車電池很重，因為裡面全是鉛板。|foam;magnesium
+Old house paint may contain [lead], a heavy metal that can harm children's brains.|老房子的油漆可能含有鉛，這種重金屬會傷害兒童的腦部。|iron;calcium
+We removed [lead] from our solder and now use tin, silver and copper.|我們的焊料已經不含鉛，現在用的是錫、銀和銅。|silver;tin
+The symbol Pb stands for [lead].|符號 Pb 代表鉛。|phosphorus;potassium
 
 @rare earth|n.|稀土|3
 The strongest magnets are made with [rare earth] elements such as neodymium.|最強的磁鐵是用釹這類稀土元素製成的。|carbon fiber;cast iron
@@ -219,7 +252,7 @@ The oxygen sensor in a car exhaust uses a [zirconia] ceramic.|汽車排氣管裡
 Of the two ceramics, alumina is cheaper, but [zirconia] is less likely to chip.|兩種陶瓷中，氧化鋁比較便宜，但氧化鋯比較不容易崩角。|copper;epoxy
 These white [zirconia] balls never rust and are used in pumps for chemicals.|這些白色的氧化鋯球不會生鏽，用在化學品泵浦裡。|cast iron;graphite
 
-@silicon carbide|n.|碳化矽|3|semi
+@silicon carbide|n.|碳化矽|3|semi,pack
 [Silicon carbide], or SiC, is one of the hardest ceramics after diamond.|碳化矽（SiC）是僅次於鑽石的最硬的陶瓷之一。|carbon steel;tin
 Power chips made of [silicon carbide] waste less energy in electric cars.|碳化矽製成的功率晶片，在電動車裡浪費的能量比較少。|stainless steel;concrete
 The mechanical seal has [silicon carbide] faces that can run in dirty water.|這個機械軸封使用碳化矽密封面，可以在髒水中運轉。|cotton;solder
@@ -232,6 +265,9 @@ A [silicon carbide] MOSFET can block more than 1,000 volts in an electric car.|�
 A [silicon carbide] tube in the furnace lasts longer than a metal one, because it does not oxidize quickly.|爐子裡的碳化矽管比金屬管耐用，因為它不容易氧化。|polyimide;magnesium
 The mirror of the space telescope is [silicon carbide], a ceramic that is light and very stiff.|太空望遠鏡的鏡子用的是碳化矽，這種陶瓷又輕又硬。|epoxy;clay
 Brake discs made of carbon and [silicon carbide] stay strong even when they glow red.|用碳和碳化矽做的煞車盤，就算燒到發紅還是很強韌。|polyimide;tin
+[Silicon carbide] is so hard that it wears out the dicing blade quickly.|碳化矽非常硬，會讓切割刀片很快磨損。|silver paste;molding compound
+Power chips made of [silicon carbide] work at higher voltage and temperature than silicon ones.|碳化矽做的功率晶片，能在比矽晶片更高的電壓和溫度下工作。|solder paste;gold wire
+Electric cars use [silicon carbide] chips to waste less power in the inverter.|電動車使用碳化矽晶片，以減少逆變器的電力損耗。|molding compound;silver paste
 
 @carbide|n.|碳化物；碳化鎢（鎢鋼）|3
 [Carbide] end mills can cut hardened steel much faster than high-speed steel ones.|鎢鋼端銑刀切削硬化鋼的速度，比高速鋼端銑刀快得多。|aluminum;plastic
@@ -241,7 +277,7 @@ We changed to a [carbide] drill, because the normal one wore out after 20 holes.
 [Carbide] is sintered from hard ceramic grains and a little cobalt.|硬質合金（鎢鋼）是由堅硬的陶瓷顆粒和少量的鈷燒結而成。|plywood;rubber
 Large [carbides] in the die steel can break out and leave small pits.|模具鋼中的大顆碳化物可能脫落，留下小坑。|liquid;magnet
 
-@glass|n.|玻璃|1|site,optic
+@glass#1|n.|玻璃|1|site,optic,chem
 Be careful, because the [glass] cover breaks easily if you hit it.|小心，玻璃蓋一敲就容易破。|rubber;leather
 [Glass] is transparent and hard, but it has almost no ductility.|玻璃透明又硬，但幾乎沒有延展性。|copper;rubber
 The oil level gauge has a small window made of [glass].|油位計有一個玻璃做的小窗。|steel;graphite
@@ -254,6 +290,9 @@ Four workers with suction cups carried the big sheet of [glass] to the window fr
 A lens made of [glass] scratches less easily than a plastic one.|玻璃製的透鏡比塑膠的更不容易刮傷。|paper;light
 Ordinary [glass] blocks 10.6-micron light, so it cannot be used as a CO2 laser lens.|一般玻璃會擋住 10.6 微米的光，所以不能當作二氧化碳雷射的透鏡。|air;vacuum
 The camera looks through a sheet of [glass], and dust on it shows in every picture.|相機隔著一片玻璃拍攝，上面的灰塵會出現在每張照片裡。|steel;plywood
+Most acids can be kept in [glass] bottles because they do not attack this material.|大部分的酸都能裝在玻璃瓶裡，因為它們不會侵蝕這種材料。|paper;iron
+The beaker is made of heat-resistant [glass], so you can see the liquid boiling inside.|燒杯是耐熱玻璃做的，所以看得到裡面的液體在沸騰。|steel;copper
+Hydrofluoric acid is unusual because it can eat into [glass], which is mostly silicon dioxide.|氫氟酸很特別，它會侵蝕主要成分是二氧化矽的玻璃。|wax;plastic
 
 @quartz|n.|石英|3|semi,optic
 [Quartz] is a very pure form of silicon dioxide found in sand.|石英是沙子裡一種很純的二氧化矽。|graphite;cobalt
@@ -315,7 +354,7 @@ The large water tank is [fiberglass], made from resin and layers of glass cloth.
 Electricians use [fiberglass] ladders, because metal ones can carry current.|電工使用玻璃纖維梯子，因為金屬梯子會導電。|aluminum;copper
 We cover the hot pipe with [fiberglass] wool to keep the heat in.|我們用玻璃纖維棉包住熱管來保溫。|silver;sheet metal
 
-@cement|n.|水泥|2|site
+@cement|n.|水泥|2|site,chem
 Mix the [cement] with sand and water to make mortar.|把水泥和沙、水混合，做成砂漿。|steel;glass
 A bag of [cement] gets hard if it is left open in the rain.|一包水泥如果沒封好又淋到雨，就會變硬。|sand;cotton
 Concrete is made of [cement], water, sand, and small stones.|混凝土是由水泥、水、沙和小石頭組成的。|rubber;plywood
@@ -325,6 +364,9 @@ We poured a [cement] floor and waited a week before we moved the machine in.|我
 Keep the bags of [cement] off the ground and under a cover.|水泥袋要墊高離地，並且蓋好。|glass;brass
 Too much water in the mix makes the [cement] weak when it hardens.|拌合時加太多水，水泥硬化後強度會不足。|steel;copper
 Wet [cement] can burn your skin, so wear rubber gloves.|濕水泥會灼傷皮膚，所以要戴橡膠手套。|wood;brass
+[Cement] hardens when it reacts with water, even at the bottom of a river.|水泥與水反應就會硬化，即使在河底也一樣。|wax;clay
+Making [cement] releases a lot of carbon dioxide, because limestone must be heated.|製造水泥會排放大量二氧化碳，因為必須加熱石灰石。|ice;salt
+Acid rain slowly eats away the [cement] between the bricks.|酸雨會慢慢侵蝕磚塊之間的水泥。|plastic;glass
 
 @concrete|n.|混凝土|2|site
 The machine sits on a thick [concrete] floor to reduce vibration.|機器放在厚厚的混凝土地板上，以減少振動。|leather;foam
@@ -337,13 +379,22 @@ The floor needs 20 cm of [concrete] to carry the new press.|地面需要 20 公�
 The [concrete] truck came late, so we finished pouring after dark.|混凝土車來晚了，所以我們天黑後才灌完。|leather;aluminum
 In hot weather, spray water on new [concrete] so that it doesn't dry too fast and crack.|天氣熱時，要在新澆的混凝土上灑水，才不會乾太快而裂開。|rubber;copper
 
-@wood|n.|木頭；木材|1
+@wood|n.|木頭；木材|1|ship,site,home
 The crate is made of [wood] and must be heat-treated before export.|這個木箱是木頭做的，出口前必須經過熱處理。|glass;aluminum
 [Wood] is stronger along the grain than across it.|木材順著紋理比橫著紋理更強。|steel;glass
 The table is made of solid [wood], so it smells like a forest.|這張桌子是實木做的，所以有森林的味道。|steel;quartz
 [Wood] swells when it gets wet and shrinks when it dries.|木頭濕了會膨脹，乾了會收縮。|glass;steel
 We put a piece of [wood] under the part so that the steel table would not scratch it.|我們在零件下面墊一塊木頭，這樣鋼製檯面就不會刮傷它。|abrasive;acid
 A carpenter turned the old [wood] from the house into a bookshelf.|木匠把老房子的舊木材做成了書架。|concrete;gas
+Boxes made of [wood] need a heat-treatment stamp, because insects can live inside.|用木頭做的箱子需要有熱處理戳記，因為裡面可能有蟲。|steel;plastic
+We nail thick pieces of [wood] to the container floor to stop the machine from sliding.|我們把厚木塊釘在貨櫃地板上，防止機器滑動。|paper;glass
+The [wood] of the old pallet is rotten, so the nails come out easily.|舊棧板的木頭爛掉了，所以釘子很容易脫落。|glass;metal
+The door is made of [wood], so keep it away from water and termites.|這扇門是木頭做的，所以要遠離水和白蟻。|glass;aluminum
+Fire spreads fast in houses made of [wood], because it burns easily.|木造房屋的火勢蔓延很快，因為木頭容易燃燒。|concrete;brick
+The carpenter cut the [wood] with a saw and joined the pieces with nails.|木匠用鋸子鋸木頭，再用釘子把它們接起來。|cement;glass
+The floor is real [wood], so don't let water sit on it or it will rot.|地板是真的木頭，不要讓水積在上面，不然會爛掉。|glass;marble
+He cut some [wood] with a saw and built a shelf for the living room.|他用鋸子鋸了一些木頭，幫客廳做了一個架子。|paint;cloth
+We burn [wood] in the fireplace to keep warm in winter.|冬天我們在壁爐裡燒木頭取暖。|brick;glass
 
 @clay|n.|黏土|2|site
 [Clay] is soft when it is wet and becomes hard after it is fired.|黏土濕的時候很軟，燒過之後就變硬。|quartz;iron
@@ -384,7 +435,7 @@ The steel [reinforcement] must be covered by at least 4 cm of concrete.|鋼筋�
 The inspector counts the bars in the [reinforcement] before the concrete is poured.|灌漿前，檢查員會清點配筋的數量。|hardness;ductility
 After the earthquake, the columns needed [reinforcement] with steel plates.|地震後，柱子需要用鋼板補強。|corrosion;hardness
 
-@reinforce|v.|補強；強化|2|site
+@reinforce|v.|補強；強化|2|site,mech,verb
 We [reinforced] the bracket with a rib to stop it from bending.|我們用一條肋補強支架，防止它彎曲。|dissolve;waste
 Glass fibers [reinforce] the nylon and make it twice as strong.|玻璃纖維補強尼龍，使它的強度變成兩倍。|corrode;contaminate
 The old bridge was [reinforced] with carbon fiber sheets.|這座舊橋用碳纖維片補強。|melt;weaken
@@ -394,6 +445,12 @@ Do not make the whole plate thicker; just [reinforce] the area around the hole.|
 We [reinforced] the floor with extra steel beams before the 30-ton press came in.|30 噸的壓床進廠前，我們用額外的鋼樑補強樓板。|melt;etch
 Old school buildings were [reinforced] so that they can survive a strong earthquake.|老校舍都做了補強，才撐得過強震。|melt;anneal
 [Reinforce] the wall around the new door, because we have cut away part of it.|新開的門四周牆體要補強，因為我們切掉了一部分。|polish;melt
+The frame bent under the load, so we [reinforced] it with a steel plate on each side.|機架在負載下彎了，所以我們在兩側各用一片鋼板補強。|lubricate;loosen
+Add ribs to [reinforce] the thin wall without making it thicker.|加上肋條來補強薄壁，而不用增加厚度。|weaken;drill
+A steel insert [reinforces] the thread in the soft plastic, so the screw does not tear it out.|鋼製嵌件能補強軟塑膠裡的螺紋，讓螺絲不會把它扯壞。|melt;damage
+We [reinforced] the corners of the box with metal strips.|我們用金屬條補強箱子的邊角。|melt;peel
+The test results [reinforce] our belief that the new design is better.|測試結果更加強了我們的看法：新設計比較好。|repair;believe
+Praise [reinforces] good behavior in young children.|稱讚能強化幼兒的良好行為。|punish;behave
 
 @laminate|n./v.|積層板；層壓|3|pack
 The [laminate] is made of eight layers of carbon cloth and epoxy.|這塊積層板是由八層碳纖布和環氧樹脂製成的。|ingot;powder
@@ -482,7 +539,7 @@ The part shrinks by about 18 percent when it is [sintered].|這個零件燒結�
 If you [sinter] the powder for too long, the grains will grow too large.|如果粉末燒結太久，晶粒會長得太大。|peel;weigh
 Carbide tools are [sintered], not cast, because tungsten melts at such a high temperature.|鎢鋼刀具是燒結的而不是鑄造的，因為鎢的熔點太高了。|melt;pour
 
-@binder|n.|黏結劑；結合劑|3
+@binder#1|n.|黏結劑；結合劑|3
 A little [binder] holds the ceramic powder together until it is fired.|少量的黏結劑可以把陶瓷粉末黏在一起，直到燒成為止。|solvent;scrap
 Heat the part slowly to burn out the [binder] before sintering.|燒結前要慢慢加熱零件，把黏結劑燒掉。|furnace;crucible
 Without enough [binder], the pressed powder breaks apart in your hand.|黏結劑不夠的話，壓好的粉末一拿就散掉。|coolant;water
@@ -648,13 +705,16 @@ We pull a test bar to measure the [mechanical properties] of the steel.|我們�
 Cold working makes the metal stronger and changes other [mechanical properties] too.|冷加工使金屬變強，也會改變其他機械性質。|trace element;raw material
 The two steels have the same composition but different [mechanical properties], such as hardness.|這兩種鋼成分相同，但硬度等機械性質不同。|melting point;chemical composition
 
-@yield strength|n.|降伏強度|3
+@yield strength|n.|降伏強度|3|mech
 If the stress is higher than the [yield strength], the steel will stay bent.|如果應力超過降伏強度，鋼就會彎了回不來。|melting point;hardness
 The tie rod must stay below its [yield strength], so it can spring back after each stroke.|拉桿的應力必須低於降伏強度，這樣每次行程後才能彈回原狀。|boiling point;fatigue life
 S355 means that the steel has a [yield strength] of 355 MPa.|S355 表示這種鋼的降伏強度是 355 MPa。|hardness;elongation
 A grade 8.8 bolt has a [yield strength] of 640 MPa, which is 80 percent of its tensile strength.|8.8 級螺栓的降伏強度是 640 MPa，為抗拉強度的 80%。|melting point;thermal conductivity
 The [yield strength] is the stress at which metal starts to deform permanently.|降伏強度是金屬開始永久變形時的應力。|hardness;creep
 The stress in the frame is 90 MPa, far below the [yield strength] of 235 MPa.|機架的應力是 90 MPa，遠低於 235 MPa 的降伏強度。|melting point;density
+Divide the [yield strength] by the working stress to get the safety factor.|把降伏強度除以工作應力，就得到安全係數。|gear ratio;stroke length
+The bracket stayed bent after the overload, so the stress must have passed the [yield strength].|支架過載後就彎著回不來，所以應力一定超過了降伏強度。|gear ratio;center distance
+Tighten the bolt to about 70% of its [yield strength], so that it stretches but springs back.|把螺栓鎖到大約降伏強度的 70%，讓它伸長但仍能彈回。|service life;surface finish
 
 @compressive strength|n.|抗壓強度|3
 Concrete has high [compressive strength], so it is good for heavy machine foundations.|混凝土的抗壓強度高，適合做重型機器的地基。|elongation;thermal conductivity
@@ -715,13 +775,22 @@ Lead is soft and [malleable], so workers can press it around the pipe by hand.|�
 The more [malleable] the metal is, the easier it is to roll into thin sheet.|金屬越容易延展，就越容易軋成薄板。|brittle;corrosive
 Aluminum foil shows how [malleable] aluminum is, because it is rolled so thin.|鋁箔能軋得這麼薄，顯示鋁有多容易延展。|rigid;abrasive
 
-@soft|adj.|軟的；柔軟的|1
+@soft|adj.|軟的；柔軟的|1|chem,plastic,shop,food,adj
 Lead is so [soft] that you can mark it with your fingernail.|鉛很軟，用指甲就能留下痕跡。|brittle;rigid
 Aluminum is too [soft] for this gear, so the teeth would wear out quickly.|鋁太軟，不適合做這個齒輪，齒很快就會磨掉。|hard;magnetic
 Use a [soft] hammer made of plastic so that you do not damage the shaft.|用塑膠製的軟鎚，才不會損壞軸。|heavy-duty;stiff
 The pillow is so [soft] that my head sinks right into it.|枕頭好軟，我的頭整個陷了進去。|rigid;hollow
 After annealing, the copper is [soft] and easy to bend by hand.|退火後，銅變軟，用手就容易彎。|brittle;hard
 A hard shaft runs in a [soft] bushing, so the cheap bushing wears first.|硬的軸在軟的襯套裡轉動，所以便宜的襯套會先磨損。|transparent;liquid
+Sodium is so [soft] that you can cut it with a knife.|鈉軟到可以用刀子切開。|hard;brittle
+The hard rubber became [soft] and swollen after a week in the solvent.|硬橡膠在溶劑裡泡了一週後變得又軟又脹。|dry;brittle
+The handle is covered with a [soft] rubber layer that feels comfortable in the hand.|把手外面包了一層柔軟的橡膠，握起來很舒服。|brittle;sharp
+The part was still [soft] when it was ejected, so the pins left dents in it.|零件頂出時還是軟的，所以頂針在上面留下凹痕。|brittle;empty
+This pillow is so [soft] that my head sinks deep into it.|這個枕頭軟到我的頭會深深陷進去。|hard;flat
+Baby clothes must be [soft], so that they don't scratch the skin.|嬰兒衣服一定要柔軟，才不會刮傷皮膚。|rough;stiff
+Boil the potatoes until they're [soft] enough to mash with a fork.|把馬鈴薯煮到軟得可以用叉子壓碎。|raw;crunchy
+Fresh bread is [soft], but after two days it gets as hard as a brick.|新鮮麵包很軟，但過兩天就硬得像磚頭。|tough;moldy
+The baby's skin is as [soft] as silk.|寶寶的皮膚像絲綢一樣柔軟。|rough;hard
 
 @elasticity|n.|彈性|3
 Rubber has great [elasticity], so it goes back to its shape after you stretch it.|橡膠的彈性很好，拉長後會恢復原狀。|conductivity;brittleness
@@ -763,13 +832,16 @@ Without [stress relief], the casting slowly changed shape after machining.|沒�
 Welding locks forces into the plate, and [stress relief] removes most of them.|焊接會把內力鎖在鋼板裡，應力消除能去掉大部分。|electroplating;oxidation
 Hold the welded tank at 600°C for two hours for [stress relief], and then cool it slowly.|焊接桶槽在 600°C 保溫兩小時做應力消除，然後慢慢冷卻。|quench;anodizing
 
-@embrittlement|n.|脆化|3
+@embrittlement|n.|脆化|3|chem
 Hydrogen from acid cleaning can cause [embrittlement] in high-strength bolts.|酸洗產生的氫可能造成高強度螺栓脆化。|elasticity;ductility
 After [embrittlement], the plastic snaps where it used to bend.|脆化之後，塑膠原本能彎的地方一折就斷。|lubrication;reinforcement
 Tempering some steels near 500°C causes [embrittlement], so they break under impact.|有些鋼在 500°C 附近回火會脆化，一受衝擊就斷。|toughness;elasticity
 The bolts broke without any bending, which is a sign of [embrittlement].|螺栓完全沒有彎曲就斷了，這是脆化的徵兆。|ductility;friction
 UV light causes [embrittlement] of the cable cover, and it cracks when touched.|紫外線使電纜外皮脆化，一碰就裂。|elasticity;insulation
 Bake the plated screws at 200°C to prevent hydrogen [embrittlement].|電鍍後的螺絲要在 200°C 烘烤，以防止氫脆。|lubrication;insulation
+Hydrogen can enter steel during plating and cause [embrittlement], so bolts break without warning.|電鍍時氫可能進入鋼材造成脆化，螺栓會毫無預警地斷裂。|lubrication;adhesion
+Bake high-strength bolts soon after plating to prevent hydrogen [embrittlement].|高強度螺栓電鍍後要儘快烘烤，以防止氫脆化。|lubrication;combustion
+Years of sunlight caused [embrittlement] of the plastic cover, and it cracked when we bent it.|多年日曬讓塑膠蓋脆化，我們一彎它就裂了。|adhesion;condensation
 
 @wear resistance|n.|耐磨性|2
 Hard chrome gives the piston rod good [wear resistance].|硬鉻讓活塞桿有良好的耐磨性。|thermal expansion;elongation
@@ -838,13 +910,19 @@ The broken bolt shows [necking], so it was pulled too hard, not worn out by fati
 Once [necking] begins, all the stretching happens in that narrow part.|一旦開始頸縮，所有的伸長都集中在那個變細的部位。|corrosion;quench
 Measure the smallest diameter at the [necking] after the bar has broken.|試棒斷裂後，量測頸縮處的最小直徑。|flange;coating
 
-@buckling|n.|挫曲；壓彎|3
+@buckling|n.|挫曲；壓彎|3|mech,hyd
 A long, thin rod may fail by [buckling] when you push on its end.|細長的桿子從端面推壓時，可能會因挫曲而失效。|corrosion;necking
 To prevent [buckling], use a thicker piston rod for a long stroke.|為了防止挫曲，長行程要用較粗的活塞桿。|leakage;oxidation
 Pulling a rod never causes [buckling]; only pushing does.|拉桿子不會造成挫曲，只有推才會。|necking;elongation
 The thin wall bent sideways under the load, which is called [buckling].|薄壁在負荷下往側面彎曲，這就叫挫曲。|creep;erosion
 Add supports in the middle of the long column to stop [buckling].|在長柱中間加支撐，以防止挫曲。|corrosion;pitting
 A short, thick column is safe from [buckling] even with a heavy load on top.|短而粗的柱子即使頂部負荷很重，也不會挫曲。|corrosion;recrystallization
+A compression spring that is too long and thin can bend sideways, which is [buckling].|太細長的壓縮彈簧可能往側面彎掉，這就是挫曲。|corrosion;lubrication
+Pushing on a long screw may cause [buckling], so let the nut pull it instead.|推壓長螺桿可能造成挫曲，所以要改成讓螺帽拉它。|corrosion;leakage
+The short column will be crushed before [buckling] happens, but the long one will bend first.|短柱會在發生挫曲之前就被壓壞，長柱則會先彎掉。|lubrication;evaporation
+A long rod under a pushing load must be checked for [buckling].|長的活塞桿承受推力時，必須檢查會不會挫曲。|foaming;cavitation
+The rod bent sideways like a bow; this is typical [buckling].|活塞桿像弓一樣往側面彎，這是典型的挫曲。|corrosion;leakage
+Halving the free length of the rod makes it four times safer against [buckling].|活塞桿的自由長度減半，抗挫曲的安全性就變成四倍。|rust;evaporation
 
 @spalling|n.|（表面）剝落；崩落|3
 [Spalling] is when flakes of metal break off the bearing surface.|剝落是指金屬碎片從軸承表面脫落。|galvanize;necking
@@ -854,7 +932,7 @@ Repeated rolling loads start cracks under the surface, and [spalling] follows.|�
 Once [spalling] begins, metal chips get into the grease and the damage grows fast.|一旦開始剝落，金屬碎屑會進入潤滑脂，損壞會迅速擴大。|polish;lubrication
 The hammer face showed [spalling] at the edge, so we threw it away before chips flew off.|鎚頭邊緣出現崩落，所以我們在碎片飛出之前就把它丟了。|plating;lubrication
 
-@damping|n.|阻尼；減振能力|3|math
+@damping|n.|阻尼；減振能力|3|math,auto
 Cast iron has good [damping], so machine tools made of it vibrate less.|鑄鐵的阻尼性好，所以用它做的工具機振動較少。|ductility;conductivity
 Steel rings like a bell for a long time because its [damping] is low.|鋼敲起來像鐘一樣響很久，因為它的阻尼低。|hardness;density
 Rubber pads add [damping], so the shaking dies away quickly.|橡膠墊能增加阻尼，讓晃動很快消失。|hardness;stiffness
@@ -864,6 +942,9 @@ The granite base has high [damping], which keeps the measuring head still.|花�
 With no [damping], a pendulum would swing forever.|如果沒有阻尼，擺會一直擺動下去。|gravity;mass
 More [damping] makes the vibration stop sooner.|阻尼越大，振動就越快停止。|momentum;symmetry
 The oil in the shock absorber supplies the [damping], so the car stops bouncing.|避震器裡的油提供阻尼，讓車子不再彈跳。|gravity;inertia
+With too little [damping], the arm keeps shaking long after it stops.|阻尼太小時，手臂停下來之後還會晃很久。|lighting;noise
+The granite base has good [damping], so vibration dies away quickly.|花崗岩底座的減振能力很好，所以振動很快就消失。|elasticity;conductivity
+Rubber mounts add [damping] and stop the shaking in half the time.|橡膠腳座能增加阻尼，讓晃動的時間減半。|torque;voltage
 
 @resilience|n.|回彈力；回復力；韌性（應變能力）|3|env
 The [resilience] of the rubber lets it bounce back after each hit.|橡膠的回彈力讓它每次受到撞擊後都能彈回來。|density;brittleness
@@ -903,7 +984,7 @@ The [thermal conductivity] of copper is high, so a copper lead frame cools the c
 Epoxy with silver flakes has better [thermal conductivity] than plain epoxy.|含銀片的環氧樹脂，導熱性比一般環氧樹脂好。|elongation;hardness test
 We need a paste with higher [thermal conductivity] to remove heat from this chip.|我們需要熱傳導率更高的膠，才能把這顆晶片的熱帶走。|room temperature;fatigue limit
 
-@thermal expansion|n.|熱膨脹|3|pack,math
+@thermal expansion|n.|熱膨脹|3|pack,math,mech,auto
 Leave a gap between the rails to allow for [thermal expansion] in summer.|軌道之間要留間隙，以容許夏天的熱膨脹。|fatigue life;corrosion
 Because of [thermal expansion], the hot shaft became 0.05 mm longer.|由於熱膨脹，受熱的軸變長了 0.05 mm。|stress relief;corrosion resistance
 Aluminum has about twice the [thermal expansion] of steel, so the gap changes with temperature.|鋁的熱膨脹約為鋼的兩倍，所以間隙會隨溫度改變。|hardness;elastic modulus
@@ -916,6 +997,9 @@ Underfill protects the bumps from the stress caused by [thermal expansion].|底�
 [Thermal expansion] makes a 10 m steel pipe about 6 mm longer when it heats up by 50 degrees.|10 公尺的鋼管升溫 50 度，熱膨脹會讓它大約伸長 6 mm。|static friction;surface tension
 The liquid in an old thermometer rises because of [thermal expansion].|舊式溫度計裡的液體會上升，是因為熱膨脹。|static electricity;free fall
 To find the [thermal expansion], multiply the length, the coefficient, and the temperature change.|要算熱膨脹量，就把長度、係數和溫度變化相乘。|kinetic energy;center of gravity
+The ball screw grew 0.05 mm as it warmed up, and this [thermal expansion] moved the zero point.|滾珠螺桿升溫後伸長了 0.05 mm，這個熱膨脹讓原點偏移了。|metal fatigue;human error
+Aluminum has about twice the [thermal expansion] of steel, so the fit gets loose when it is hot.|鋁的熱膨脹大約是鋼的兩倍，所以變熱時配合會變鬆。|tensile strength;gear ratio
+The steel frame grew 0.02 mm in the heat because of [thermal expansion].|鋼架因為熱膨脹，在高溫下伸長了 0.02 mm。|static friction;magnetic field
 
 @coefficient|n.|係數|2|pack,math
 The friction [coefficient] between oiled steel surfaces is about 0.1.|上了油的鋼面之間，摩擦係數大約是 0.1。|specimen;certificate
@@ -942,13 +1026,16 @@ In the [thermal shock] test, the parts move from a hot bath to a cold one in sec
 The package cracked from [thermal shock] when hot parts were cleaned in cold liquid.|熱的零件用冷液體清洗時，封裝體因熱衝擊而裂開。|solid solution;heat number
 Lower the oven temperature slowly to protect the chips from [thermal shock].|爐溫要慢慢降低，避免晶片受到熱衝擊。|trace element;powder metallurgy
 
-@conductive|adj.|導電的；導熱的|2
+@conductive|adj.|導電的；導熱的|2|elec
 Copper is very [conductive], so it is used for wires.|銅的導電性很好，所以用來做電線。|porous;brittle
 Rubber is not [conductive], so rubber gloves protect you from electric shock.|橡膠不導電，所以橡膠手套能保護你不觸電。|flexible;elastic
 The floor is covered with [conductive] paint to carry static electricity to the ground.|地板塗了導電漆，把靜電導到大地。|transparent;flammable
 A [conductive] adhesive with silver powder can connect the chip to the board.|含銀粉的導電膠可以把晶片接到電路板上。|insulating;edible
 Graphite is one of the few nonmetals that are [conductive].|石墨是少數會導電的非金屬之一。|solid;ductile
 Water with salt in it is more [conductive] than pure water, so the current increases.|含鹽的水比純水更導電，所以電流會變大。|transparent;brittle
+Copper is highly [conductive], so it is widely used for wires.|銅的導電性很好，所以廣泛用來做電線。|flammable;waterproof
+Rubber gloves protect you from electric shock because rubber is not [conductive].|橡膠手套能保護你不觸電，因為橡膠不導電。|waterproof;flexible
+Salty water is more [conductive] than pure water and can cause a short circuit.|鹽水比純水更容易導電，可能造成短路。|flammable;transparent
 
 @conductivity|n.|導電率；導電性|2
 Silver has the highest electrical [conductivity] of all metals.|銀是所有金屬中導電性最高的。|hardness;toughness
@@ -1009,13 +1096,16 @@ Because there is no resistance, a [superconductor] does not heat up when current
 Scientists dream of a [superconductor] that works at room temperature without cooling.|科學家夢想有一種不用冷卻、在室溫下就能運作的超導體。|concrete;coolant
 A magnet can float above a cooled [superconductor].|磁鐵可以飄浮在冷卻後的超導體上方。|lubricant;capacitor
 
-@resist|v.|抵抗；耐（熱、腐蝕、磨耗）|2
+@resist|v.|抵抗；耐（熱、腐蝕、磨耗）|2|verb
 Stainless steel [resists] rust better than carbon steel.|不鏽鋼比碳鋼更耐鏽。|absorb;cause
 The coating helps the tool [resist] heat and wear.|這層鍍膜幫助刀具耐熱、耐磨。|generate;increase
 This rubber does not [resist] oil well; it swells and becomes soft.|這種橡膠不耐油，會膨脹變軟。|contain;release
 Choose a material that can [resist] acid for the inside of the tank.|桶槽內側要選能耐酸的材料。|produce;leak
 Hard surfaces [resist] scratches, so the phone still looks new.|堅硬的表面耐刮，所以手機看起來還很新。|attract;collect
 The cake looked so good that I could not [resist] eating a second piece.|蛋糕看起來太好吃了，我忍不住吃了第二塊。|deny;fail
+I couldn't [resist] another piece of chocolate, so I ate it.|我抵擋不住再吃一塊巧克力的誘惑，就把它吃了。|enjoy;accept
+The town [resisted] the enemy for two months before it fell.|這座城鎮抵抗敵軍兩個月後才淪陷。|surrender;welcome
+This paint [resists] heat, so we use it on the furnace door.|這種漆很耐熱，所以我們把它用在爐門上。|melt;burn
 
 @resistant|adj.|有抵抗力的；耐…的|2
 The PTFE seal is [resistant] to almost all chemicals.|PTFE 密封件幾乎能耐所有化學品。|harmful;equal
@@ -1117,13 +1207,16 @@ The [aging] test keeps the plastic at 100°C for 1,000 hours to see how it chang
 Sunlight and oxygen are the main causes of plastic [aging].|陽光和氧氣是塑膠老化的主因。|shrinkage;toughness
 If the [aging] time is too long, the aluminum becomes soft again.|如果時效時間太長，鋁會再度變軟。|lead;delivery
 
-@precipitate|v./n.|析出；析出物|3
+@precipitate|v./n.|析出；析出物|3|chem
 During aging, fine particles [precipitate] in the aluminum and make it stronger.|時效時，細小粒子在鋁中析出，使它更強。|evaporate;corrode
 If the steel cools slowly, carbides [precipitate] along the grain boundaries.|如果鋼冷卻得慢，碳化物會沿著晶界析出。|oxidize;melt
 Salt [precipitates] at the bottom of the glass when the solution cools.|溶液冷卻時，鹽會在杯底析出。|melt;evaporate
 The tiny [precipitates] in the alloy stop dislocations from moving.|合金中的微小析出物會阻止差排移動。|lubricant;foil
 Heat the alloy until all the [precipitates] dissolve again.|把合金加熱到所有析出物再次溶解為止。|crack;crucible
 A white solid [precipitated] when we added the chemical to the clear water.|我們把藥劑加入清水時，析出了白色固體。|evaporate;corrode
+If the solution cools too fast, salt crystals will [precipitate] and settle at the bottom.|溶液冷卻太快時，鹽的結晶會析出並沉到底部。|boil;evaporate
+Adding caustic soda makes the metal ions [precipitate] out of the wastewater as a solid.|加入燒鹼會讓金屬離子從廢水中析出成固體。|evaporate;dissolve
+We filtered out the white [precipitate] that had formed in the beaker.|我們把燒杯裡形成的白色析出物濾掉。|vapor;solvent
 
 @normalize|v.|正常化（加熱後空冷）；標準化|3
 We [normalize] the forgings by heating them and letting them cool in still air.|我們把鍛件加熱後在靜止空氣中冷卻，進行正常化。|quench;anodize
@@ -1173,7 +1266,7 @@ The Jominy test sprays water on one end of a hot bar to measure [hardenability].
 For large gears, choose a steel with better [hardenability], or only the skin will harden.|大型齒輪要選硬化能較好的鋼，否則只有表層會變硬。|weldability;shelf life
 Steel with good [hardenability] can be cooled slowly in oil and still get hard.|硬化能好的鋼可以在油中慢慢冷卻，仍然會變硬。|thermal conductivity;purity
 
-@diffusion|n.|擴散|3|semi
+@diffusion|n.|擴散|3|semi,chem
 In carburizing, carbon moves into the steel by [diffusion].|滲碳時，碳靠擴散進入鋼中。|gravity;friction
 [Diffusion] is faster at high temperature, because the atoms move more.|高溫時擴散比較快，因為原子活動得更劇烈。|hardness;solidify
 Put a drop of ink in still water, and [diffusion] slowly spreads the color.|在靜止的水中滴一滴墨水，擴散會慢慢把顏色散開。|gravity;corrosion
@@ -1183,6 +1276,9 @@ The deeper the nitrogen must go, the longer the [diffusion] takes.|氮要滲得�
 Heat drives the dopant into the silicon by [diffusion].|熱讓摻質以擴散的方式進入矽裡。|exposure;reflection
 A barrier film stops the [diffusion] of copper into the oxide.|阻障膜阻止銅擴散到氧化層裡。|reflection;alignment
 Keep the anneal short, or dopant [diffusion] will make the junction too deep.|退火時間要短，否則摻質擴散會讓接面變得太深。|metrology;overlay
+[Diffusion] is the movement of molecules from high to low concentration.|擴散是分子從高濃度往低濃度移動的現象。|combustion;solidification
+You can smell perfume from across a still room because of [diffusion].|在沒有風的房間另一頭也聞得到香水味，是因為擴散。|gravity;corrosion
+High temperature speeds up the [diffusion] of carbon into the steel surface.|高溫會加快碳往鋼材表面擴散的速度。|combustion;evaporation
 
 # ── 顯微組織 ──
 @microstructure|n.|顯微組織|3
@@ -1378,13 +1474,16 @@ The foreign atoms in a [solid solution] bend the lattice and make the metal stro
 Heating dissolves the particles, and the alloy becomes a [solid solution] again.|加熱會使粒子溶解，合金再度變成固溶體。|thin film;single crystal
 Copper and zinc form a [solid solution], so you cannot see separate zinc under the microscope.|銅和鋅形成固溶體，所以在顯微鏡下看不到分開的鋅。|grain boundary;stress concentration
 
-@scale#3|n.|（金屬表面的）氧化皮；鏽皮|3
+@scale#3|n.|（金屬表面的）氧化皮；鏽皮|3|chem
 Black [scale] forms on the steel when it is hot-rolled in air.|鋼在空氣中熱軋時，表面會形成黑色的氧化皮。|foil;gauge
 Remove the [scale] with acid or shot blasting before you paint the plate.|塗裝鋼板前，先用酸洗或噴砂去除氧化皮。|magnet;hardness
 The [scale] fell off in flakes when we hit the hot billet with a hammer.|我們用鎚子敲打高溫胚料時，氧化皮一片片掉下來。|coolant;lattice
 Hard [scale] on the forging wears out the cutting tool quickly.|鍛件上堅硬的氧化皮會讓刀具很快磨損。|grease;moisture
 Heat the parts in a vacuum so that no [scale] forms on the surface.|在真空中加熱零件，表面就不會產生氧化皮。|magnet;lattice
 High-pressure water washes the [scale] off the red-hot slab before rolling.|軋製前，高壓水把燒紅扁鋼胚上的氧化皮沖掉。|heat number;zinc
+Pickling in acid removes the black [scale] from hot-rolled steel.|酸洗能去除熱軋鋼表面的黑色氧化皮。|adhesive;primer
+When steel is heated in air, a layer of oxide [scale] forms on its surface.|鋼材在空氣中加熱時，表面會形成一層氧化皮。|wax;grease
+Remove the [scale] left by heat treatment, or the zinc plating will not stick.|要去除熱處理留下的氧化皮，否則鍍鋅附著不上去。|hardness;primer
 
 @atmosphere#2|n.|（爐內、製程的）氣體環境|3
 Fill the furnace with a nitrogen [atmosphere] so that the parts do not oxidize.|在爐內充入氮氣環境，零件才不會氧化。|slurry;coolant
@@ -1403,21 +1502,27 @@ Mount the small [specimen] in resin so that it is easy to polish.|把小試片�
 Mark every [specimen] with a number, or you will mix up the results.|每個試片都要標上編號，否則結果會搞混。|temperature;atmosphere
 The museum has a beautiful [specimen] of a rare butterfly.|這間博物館有一個漂亮的稀有蝴蝶標本。|furnace;formula
 
-@tensile test|n.|拉伸試驗|3
+@tensile test|n.|拉伸試驗|3|qc
 In a [tensile test], a bar is pulled slowly until it breaks.|拉伸試驗是把試棒慢慢拉伸到斷裂為止。|hardness test;leak test
 The [tensile test] gives us the yield strength and the elongation of the steel.|拉伸試驗能得到鋼的降伏強度和伸長率。|salt spray test;X-ray
 We need a round bar with threaded ends for the [tensile test], so the grips can pull it.|拉伸試驗需要兩端有螺紋的圓棒，夾頭才能拉住。|salt spray test;heat treatment
 The curve from the [tensile test] shows stress against strain.|拉伸試驗的曲線顯示應力和應變的關係。|leak test;hardness test
 The weld passed the [tensile test], because the plate broke first and not the weld.|焊道通過了拉伸試驗，因為先斷的是母材而不是焊道。|salt spray test;leak test
 Pull slowly, because the speed of the [tensile test] changes the result.|要慢慢拉，因為拉伸試驗的速度會影響結果。|hardness test;quench
+The bolt broke at 52 kN in the [tensile test], well above the required pull.|這支螺栓在拉伸試驗中到 52 kN 才斷，遠高於要求的拉力。|hardness test;salt spray test
+For the [tensile test], both ends of the bar are gripped and pulled apart.|做拉伸試驗時，會夾住試棒兩端往外拉。|leak test;hardness test
+A [tensile test] destroys the sample, since we pull it until it snaps in two.|拉伸試驗會破壞樣品，因為我們會把它拉到斷成兩截。|leak test;visual inspection
 
-@hardness test|n.|硬度試驗|2
+@hardness test|n.|硬度試驗|2|qc
 A [hardness test] presses a small ball or diamond into the surface.|硬度試驗是把小鋼球或鑽石壓進表面。|tensile test;heat treatment
 The Rockwell [hardness test] is quick and gives a number such as HRC 60.|洛氏硬度試驗很快，會得到像 HRC 60 這樣的數值。|leak test;salt spray test
 Do the [hardness test] on a flat, clean area, not on the scale.|硬度試驗要在平整乾淨的地方做，不要打在氧化皮上。|failure analysis;phase diagram
 The [hardness test] left a small dent, so test on a hidden surface.|硬度試驗會留下小凹痕，所以要在看不到的表面測。|leak test;phase diagram
 After heat treatment, we do a [hardness test] on five parts from each lot.|熱處理後，我們從每批中抽五件做硬度試驗。|phase diagram;fire drill
 Leave some space between two dents in a [hardness test], or the second value will be too high.|硬度試驗的兩個壓痕之間要留距離，否則第二個數值會偏高。|leak test;mill certificate
+The shaft failed the [hardness test]: it was only 45 HRC instead of 58.|這支軸沒通過硬度試驗，只有 45 HRC，而不是 58。|leak test;salt spray test
+Grind off the soft outer layer before the [hardness test], or the HRC value will be too low.|做硬度試驗前，先磨掉軟的表層，否則 HRC 值會太低。|leak test;functional test
+We do the [hardness test] on a sample bar, because the diamond tip would leave a dent in the part.|我們用試棒做硬度試驗，因為鑽石壓頭會在零件上留下凹痕。|driving test;leak test
 
 @indentation|n.|壓痕；凹痕|3
 Measure the size of the [indentation] under the microscope to get the Vickers hardness.|在顯微鏡下量測壓痕大小，就能得到維氏硬度。|coating;atmosphere
@@ -1451,7 +1556,7 @@ Our lab does not have the equipment for [metallography], so we send the samples 
 The [metallography] report includes photos of ferrite and pearlite at 200 times.|金相報告附有放大 200 倍的肥粒鐵和波來鐵照片。|shipping;leakage
 We used [metallography] to check the depth of the nitrided layer.|我們用金相檢驗來確認氮化層的深度。|lubrication;plating
 
-@microscope|n.|顯微鏡|2|campus,optic
+@microscope|n.|顯微鏡|2|campus,optic,qc
 Look at the scratch under the [microscope] to see how deep it is.|用顯微鏡看這道刮痕，了解它有多深。|crucible;caliper
 The [microscope] shows the grains at 500 times their real size.|顯微鏡把晶粒放大到實際大小的 500 倍。|thermometer;furnace
 An electron [microscope] can show details that light cannot.|電子顯微鏡能顯示光學看不到的細節。|thermometer;crucible
@@ -1464,6 +1569,9 @@ The lab has twenty [microscopes], so two students must share one to look at the 
 The [microscope] has three objective lenses: 5x, 10x, and 50x.|這台顯微鏡有三顆物鏡：5 倍、10 倍和 50 倍。|projector;flashlight
 Look through the [microscope] to measure the width of the laser cut, which is only 0.1 mm.|用顯微鏡觀察，量測雷射切口的寬度，只有 0.1 mm。|telescope;binoculars
 Dust on the sample looks like big rocks under the [microscope].|在顯微鏡下，樣品上的灰塵看起來像大石頭。|telescope;umbrella
+At 200 times under the [microscope], we could see that the crack started at a small hole.|在顯微鏡 200 倍下，我們看到裂痕是從一個小孔開始的。|caliper;micrometer
+Cut the sample, polish it, and look at the grains with a [microscope].|把樣品切開、拋光，再用顯微鏡看晶粒。|caliper;hammer
+The needle tip is too small for our eyes, so we checked it under a [microscope].|針尖小到肉眼看不清楚，所以我們用顯微鏡檢查。|mirror;furnace
 
 @magnification|n.|放大倍率|3|optic
 At a [magnification] of 1,000 times, you can clearly see the needles of martensite.|在 1,000 倍的放大倍率下，可以清楚看到針狀的麻田散鐵。|temperature;thickness
@@ -1476,7 +1584,7 @@ The lens has a [magnification] of 0.5, so a 10 mm part is 5 mm wide on the senso
 A telescope with a [magnification] of 50 makes the moon look 50 times closer.|放大倍率 50 倍的望遠鏡，讓月亮看起來近了 50 倍。|wavelength;brightness
 With a telecentric lens, a part does not look bigger when it comes closer, because the [magnification] is constant.|使用遠心鏡頭時，零件靠近也不會看起來變大，因為放大倍率是固定的。|brightness;color temperature
 
-@etch|v.|（用化學藥劑）腐蝕；蝕刻|3|semi
+@etch|v.|（用化學藥劑）腐蝕；蝕刻|3|semi,chem
 [Etch] the polished steel with weak acid for ten seconds to show the grains.|用弱酸腐蝕拋光後的鋼十秒，讓晶粒顯現。|paint;weld
 If you [etch] the sample too long, the surface turns black.|如果試片腐蝕太久，表面會變黑。|weigh;lubricate
 The company name is [etched] into the glass with acid.|公司名稱用酸蝕刻在玻璃上。|weld;solder
@@ -1486,8 +1594,11 @@ Copper is [etched] away with chemicals to leave the lines on the circuit board.|
 We [etch] the oxide with a fluorine plasma to open the contact holes.|我們用含氟電漿蝕刻氧化層，打開接觸孔。|deposit;coat
 Do not [etch] too long, or you will cut into the layer below.|不要蝕刻太久，否則會吃到下面那一層。|align;store
 The parts of the film that are not covered by resist are [etched] away.|薄膜沒有被光阻蓋住的部分會被蝕刻掉。|deposit;align
+A weak acid [etches] the polished steel so that the grains show under the microscope.|弱酸會腐蝕拋光過的鋼，讓晶粒在顯微鏡下顯現出來。|lubricate;paint
+The strong acid left on the counter overnight [etched] a dull mark into the stone.|強酸留在檯面上一整晚，在石材上腐蝕出一塊霧霧的痕跡。|dilute;neutralize
+The smooth concrete floor was [etched] with acid to make it rough enough to hold paint.|光滑的混凝土地面用酸腐蝕過，讓它粗糙到能附著油漆。|lubricate;polish
 
-@failure analysis|n.|失效分析|3|pack
+@failure analysis|n.|失效分析|3|pack,rd
 The lab did a [failure analysis] to find out why the tie rod broke.|實驗室做了失效分析，找出拉桿斷裂的原因。|purchase order;heat treatment
 Do not clean the broken surfaces before the [failure analysis], or you may lose clues.|失效分析之前不要清潔斷面，否則可能失去線索。|purchase order;mass production
 The [failure analysis] showed that the crack started at a tool mark.|失效分析顯示，裂縫是從刀痕開始的。|raw material;packing list
@@ -1497,6 +1608,9 @@ A good [failure analysis] looks at the design, the material, and how the part wa
 For [failure analysis], we open the package with acid and look at the chip.|做失效分析時，我們用酸打開封裝體，觀察晶片。|solution treatment;stress relief
 The customer sent back five dead chips and asked for a [failure analysis] report.|客戶退回五顆故障的晶片，並要求失效分析報告。|cold working;heat number
 [Failure analysis] showed that water had corroded the bond pads.|失效分析顯示，水氣腐蝕了銲墊。|recrystallization;yield strength
+The [failure analysis] showed that the shaft broke from metal fatigue.|失效分析顯示，軸是因金屬疲勞而斷裂。|patent search;market research
+We sent the broken gear to the lab for [failure analysis].|我們把斷掉的齒輪送到實驗室做失效分析。|market research;mass production
+Keep the broken pieces, because we need them for the [failure analysis].|把碎片留著，我們做失效分析時需要。|patent application;market research
 
 @spectrometer|n.|光譜儀；分光儀|3|optic
 The [spectrometer] makes a spark on the steel and reads the light to find each element.|光譜儀在鋼上打火花，再讀取光線來找出各種元素。|caliper;furnace
@@ -1525,15 +1639,18 @@ A special instrument can find a [trace element] at one part per million.|特殊�
 Iron makes up 98 percent of this steel, so it is not a [trace element].|這種鋼有 98% 是鐵，所以鐵不是微量元素。|melting point;raw material
 Zinc is a [trace element] that our bodies need in tiny amounts.|鋅是我們身體需要的微量元素，用量極少。|raw material;precious metal
 
-@content|n.|含量；內容|2
+@content|n.|含量；內容|2|ship
 The carbon [content] of this steel is 0.45 percent.|這種鋼的含碳量是 0.45%。|thickness;temperature
 Check the moisture [content] of the powder before you press it.|壓製粉末之前，先檢查它的含水量。|hardness;thickness
 Food with a high salt [content] is not good for your blood pressure.|含鹽量高的食物對血壓不好。|color;temperature
 A higher nickel [content] makes the stainless steel more expensive.|鎳含量越高，不鏽鋼就越貴。|corrosion;hardness
 Low sulfur [content] helps the steel bend without cracking.|低含硫量有助於鋼彎曲時不開裂。|melting point;density
 The video has good [content], but the sound is poor.|這支影片內容很好，但聲音很差。|viscosity;purity
+Write the [contents] of the box on the label, for example "20 gear pumps."|把箱子的內容物寫在標籤上，例如「20 台齒輪泵」。|driver;speed
+Customs opened the crate to see if its [contents] matched the packing list.|海關打開木箱，檢查內容物是否和裝箱單相符。|height;color
+The moisture [content] of the wooden pallets must be below 20 percent before shipping.|出貨前，木棧板的含水率必須低於 20%。|price;speed
 
-@X-ray|n.|X 光；X 射線|2|pack,med
+@X-ray|n.|X 光；X 射線|2|pack,med,optic,qc,semi,safety
 We used [X-ray] to look for holes inside the casting without cutting it.|我們用 X 光檢查鑄件內部有沒有孔洞，不用切開它。|adhesive;lubricant
 The dentist took an [X-ray] of my tooth.|牙醫幫我的牙齒拍了 X 光。|specimen;weld
 Everyone must leave the room before the [X-ray] machine is turned on.|X 光機開啟前，所有人都必須離開房間。|crucible;caliper
@@ -1546,6 +1663,9 @@ Bumps under the chip cannot be seen by eye, so we inspect them by [X-ray].|晶�
 The doctor looked at the [X-ray] and showed me where the bone was broken.|醫生看了 X 光片，指給我看骨頭斷在哪裡。|prescription;stethoscope
 Take off your necklace before the chest [X-ray], because metal shows up in the picture.|照胸部 X 光前請拿下項鍊，因為金屬會出現在影像上。|surgery;vaccine
 Tell the staff if you are pregnant before they take an [X-ray].|如果您懷孕了，照 X 光之前要告訴工作人員。|elevator;pill
+An [X-ray] image shows the air bubbles inside the casting without cutting it open.|X 光影像不用切開鑄件，就能顯示內部的氣泡。|infrared;microscope
+The [X-ray] of the casting showed holes deep inside, although the surface looked perfect.|鑄件的 X 光片顯示內部深處有孔洞，雖然表面看起來很完美。|caliper;fingerprint
+The [X-ray] passes through the package and shows empty spaces inside the solder balls.|X 光穿過封裝，顯示出錫球內部的空洞。|slurry;magnet
 
 @nondestructive testing|n.|非破壞檢測|3|pack
 [Nondestructive testing] finds cracks without damaging the part.|非破壞檢測可以找出裂縫而不損壞零件。|stamping;heat treatment
@@ -1566,13 +1686,16 @@ Clean and sand the surface well before you bond the [strain gauge] to it.|黏貼
 A load cell has small [strain gauges] inside that turn force into an electric signal.|荷重元裡面有小型應變規，把力轉換成電訊號。|encoder;solenoid valve
 Point the [strain gauge] in the direction of the main stress.|應變規要對準主應力的方向。|thermometer;solenoid valve
 
-@mill certificate|n.|材質證明書（鋼廠出具）|3
+@mill certificate|n.|材質證明書（鋼廠出具）|3|qc
 The [mill certificate] shows the chemical composition and strength of this batch of steel.|材質證明書顯示這批鋼的化學成分和強度。|purchase order;business card
 Ask the supplier for the [mill certificate] when you order steel plate.|訂購鋼板時，要向供應商索取材質證明書。|business card;boarding pass
 The heat number on the plate must match the number on the [mill certificate].|鋼板上的爐號必須和材質證明書上的號碼相符。|business card;packing list
 Without a [mill certificate], we cannot prove what grade of steel this is.|沒有材質證明書，我們就無法證明這是哪一種牌號的鋼。|boarding pass;floor plan
 According to the [mill certificate], the yield strength is 372 MPa.|根據材質證明書，降伏強度是 372 MPa。|packing list;credit note
 The steel maker, not the trading company, issues the [mill certificate].|材質證明書由鋼廠出具，而不是貿易商。|purchase order;boarding pass
+Before we accept the steel, we compare its heat number with the one on the [mill certificate].|允收鋼材前，我們會把爐號和材質證明書上的核對。|gauge block;calibration label
+The [mill certificate] says 0.45% carbon, but our own test showed only 0.20%.|材質證明書上寫含碳量 0.45%，但我們自己測只有 0.20%。|calibration label;packing list
+File the [mill certificate] for each steel plate, because the auditor may ask who made it.|每塊鋼板的材質證明書都要歸檔，因為稽核員可能會問是哪家鋼廠做的。|pay slip;control chart
 
 @heat number|n.|爐號（同一爐鋼的編號）|3
 The [heat number] tells us which furnace batch the steel came from.|爐號告訴我們這批鋼來自哪一爐。|lead time;hardness test
@@ -1816,3 +1939,185 @@ Seal the parts in a vacuum bag before they go into the [autoclave].|零件送進
 The hospital uses its [autoclave] to kill germs on the tools with hot steam.|醫院用高壓滅菌鍋，以高溫蒸氣殺死器械上的細菌。|X-ray;spectrometer
 The wing is 30 meters long, so it needs a very big [autoclave] for curing.|機翼長 30 公尺，固化時需要非常大的熱壓罐。|spectrometer;crucible
 Never open the [autoclave] until the pressure is back to zero.|壓力回到零之前，絕對不要打開熱壓罐。|microscope;specimen
+
+@stone|n.|石頭；石材|1|site
+The old bridge is built of [stone] blocks cut from the mountain.|這座老橋是用從山上切下來的石塊蓋成的。|rubber;plastic
+He tripped over a big [stone] on the path and hurt his foot.|他在小路上被一塊大石頭絆倒，傷了腳。|leaf;feather
+The measuring table is granite, a hard [stone] that never rusts.|這張量測平台是花崗岩，一種永遠不會生鏽的堅硬石材。|metal;wood
+Farmers pick up every [stone] in the field, because it could break the plow.|農夫把田裡的每塊石頭都撿走，因為石頭可能會弄壞犁。|leaf;insect
+The [stone] walls of the castle are two meters thick and 800 years old.|城堡的石牆有兩公尺厚，已經有 800 年歷史。|paper;cloth
+A sharp little [stone] in my shoe hurts every time I take a step.|我鞋子裡有一顆尖尖的小石頭，每走一步都會痛。|feather;sock
+The old wall was built of large [stones] taken from the river.|那面老牆是用從河裡搬來的大石頭砌成的。|curtain;pipe
+The bucket of the excavator hit a big [stone] in the ground and stopped.|挖土機的挖斗碰到地下的大石頭就停住了。|cloud;puddle
+Marble is a beautiful [stone], but acid can leave marks on it.|大理石是很美的石材，但酸會在上面留下痕跡。|plastic;metal
+
+@cloth|n.|布；抹布|1|confuse
+Wipe the lens with a soft, dry [cloth], not with a paper towel.|請用柔軟的乾布擦鏡頭，不要用紙巾。|solvent;wrench
+She bought two meters of [cloth] to sew a new curtain.|她買了兩公尺的布，要縫新窗簾。|wire;wood
+Cover the machine with a large [cloth] to keep the dust off.|用一塊大布把機器蓋住，免得沾到灰塵。|magnet;hammer
+Dip the [cloth] in water, squeeze it out, and clean the window.|把抹布浸到水裡再擰乾，然後擦窗戶。|stone;ladder
+Cut the [cloth] with scissors and sew the two pieces together.|用剪刀把布剪開，再把兩塊縫在一起。|wood;brick
+A white [cloth] covered the dinner table and hung down almost to the floor.|餐桌上鋪著一塊白布，幾乎垂到地板。|plate;stone
+Wipe the table with a damp [cloth].|用濕抹布把桌子擦一擦。|clothes;clock
+She bought two meters of red [cloth] to make a skirt.|她買了兩公尺紅布來做裙子。|clothes;close
+Cover the bowl with a clean [cloth] and let the dough rest.|用乾淨的布蓋住碗，讓麵團靜置。|clothes;cloud
+
+@steel pipe|n.|鋼管|1
+Weld the two [steel pipes] together so that oil can flow from one to the other.|把兩根鋼管焊在一起，讓油能從一根流到另一根。|rubber hose;round bar
+The water line uses galvanized [steel pipe], because the zinc prevents rust.|這條水管線用鍍鋅鋼管，因為鋅可以防鏽。|rubber hose;copper wire
+A [steel pipe] is hollow, so it is lighter than a solid bar of the same diameter.|鋼管是空心的，所以比同直徑的實心棒輕。|steel plate;round bar
+The handrail is made of hollow [steel pipe] with an outside diameter of 40 mm.|扶手是用外徑 40 mm 的空心鋼管做的。|plywood;steel plate
+Cut a thread on the end of the [steel pipe] and screw it into the elbow.|在鋼管末端車牙，再把它鎖進彎頭。|rubber hose;copper wire
+Oil flows from the pump to the cylinder through a seamless [steel pipe].|油從泵浦經過無縫鋼管流到油缸。|round bar;steel plate
+
+@ductile iron|n.|球墨鑄鐵|2
+The graphite in [ductile iron] is shaped like small balls, so cracks do not spread easily.|球墨鑄鐵裡的石墨是小球狀，所以裂紋不容易擴大。|gray cast iron;stainless steel
+Unlike gray cast iron, [ductile iron] can bend a little before it breaks.|和灰鑄鐵不同，球墨鑄鐵在斷裂前可以稍微彎曲。|glass;porcelain
+A little magnesium is added to the melted iron to make [ductile iron].|在熔化的鐵水裡加一點鎂，就能做出球墨鑄鐵。|gray cast iron;bronze
+The valve body is cast in [ductile iron], because gray iron could crack at this pressure.|閥體用球墨鑄鐵鑄造，因為灰鑄鐵在這種壓力下可能會裂。|babbitt;porcelain
+FCD450 is a grade of [ductile iron] with a tensile strength of 450 MPa.|FCD450 是一種球墨鑄鐵牌號，抗拉強度 450 MPa。|fiberglass;brass
+[Ductile iron] pipes can bend slightly in an earthquake, while clay ones simply break.|地震時球墨鑄鐵管可以稍微彎曲，陶管則會直接斷掉。|porcelain;gray cast iron
+
+@surface hardness|n.|表面硬度|2
+Nitriding gives the shaft a high [surface hardness], while the inside stays tough.|氮化讓軸有很高的表面硬度，內部則保持強韌。|core hardness;melting point
+Press the hardness tester against the outside of the roller to check its [surface hardness].|把硬度計壓在滾輪外側，檢查它的表面硬度。|core hardness;tensile strength
+The part scratches easily because its [surface hardness] is too low.|這個零件很容易刮傷，因為表面硬度太低。|melting point;density
+The [surface hardness] is 60 HRC, but two millimeters below the skin it drops to 30.|表面硬度是 60 HRC，但表層下兩毫米處就降到 30。|core hardness;surface roughness
+Chrome plating raises the [surface hardness] of the rod, so dirt does not scratch it.|鍍鉻會提高活塞桿的表面硬度，所以髒汙不會刮傷它。|core hardness;density
+Too much grinding heat lowered the [surface hardness] of the teeth from 62 to 50 HRC.|研磨產生的熱太多，使齒面的表面硬度從 62 降到 50 HRC。|surface roughness;thermal conductivity
+
+@stress-strain curve|n.|應力應變曲線|2
+The tensile test machine draws a [stress-strain curve] as it pulls the specimen.|拉伸試驗機一邊拉試片，一邊畫出應力應變曲線。|phase diagram;heat number
+The slope of the first part of the [stress-strain curve] is the elastic modulus.|應力應變曲線前段的斜率就是彈性模數。|phase diagram;mill certificate
+On the [stress-strain curve], the yield point is where the straight line starts to bend.|在應力應變曲線上，降伏點就是直線開始轉彎的地方。|assembly drawing;phase diagram
+The highest point of the [stress-strain curve] gives the tensile strength.|應力應變曲線的最高點就是抗拉強度。|grain boundary;material grade
+Glass has a short [stress-strain curve], because it breaks before it stretches much.|玻璃的應力應變曲線很短，因為它還沒拉長多少就斷了。|test report;phase diagram
+The area under the [stress-strain curve] shows how much energy the steel can absorb.|應力應變曲線下的面積代表鋼材能吸收多少能量。|serial number;grain boundary
+
+@brittle fracture|n.|脆性斷裂|2
+The cast handle snapped with no bending first, a typical [brittle fracture].|鑄造把手完全沒彎就直接斷掉，是典型的脆性斷裂。|plastic deformation;stress relief
+At very low temperatures, some steels lose toughness and fail by [brittle fracture].|在極低溫下，有些鋼材會失去韌性，發生脆性斷裂。|melting;thermal expansion
+A [brittle fracture] happens suddenly, with almost no stretching as a warning.|脆性斷裂會突然發生，事前幾乎沒有伸長可以當作警訊。|plastic deformation;solution treatment
+The broken surface is flat and shows no necking, so this was a [brittle fracture].|斷面平整，也沒有頸縮，所以這是脆性斷裂。|ductile fracture;surface treatment
+Hydrogen in the hard bolt led to [brittle fracture], and the head broke off without warning.|硬螺栓裡的氫造成脆性斷裂，螺栓頭毫無預警就斷了。|stress relief;surface treatment
+To prevent [brittle fracture], choose a steel that stays tough at −40°C.|為了防止脆性斷裂，請選用在 −40°C 仍保持韌性的鋼材。|melting;overheating
+
+@low-carbon steel|n.|低碳鋼|2
+[Low-carbon steel] has less than about 0.25 percent carbon, so it is soft and easy to bend.|低碳鋼的含碳量低於約 0.25%，所以質地軟、容易彎。|tool steel;gray cast iron
+Car body panels are pressed from [low-carbon steel], because it stretches without cracking.|車身鈑件用低碳鋼沖壓而成，因為它能延展而不會裂開。|bearing steel;gray cast iron
+Quenching hardly hardens [low-carbon steel], because it has too little carbon.|淬火幾乎無法使低碳鋼變硬，因為它的碳太少。|tool steel;bearing steel
+You can weld [low-carbon steel] easily, usually without heating it first.|低碳鋼很容易焊接，通常不必先預熱。|gray cast iron;tool steel
+To harden this [low-carbon steel], we first add carbon to its surface by carburizing.|要讓這種低碳鋼變硬，我們先用滲碳把碳加到表面。|bronze;high-speed steel
+Most nails are cheap [low-carbon steel], so they bend instead of breaking.|大部分的釘子是便宜的低碳鋼，所以會彎而不會斷。|tungsten carbide;gray cast iron
+
+@alloy steel|n.|合金鋼|2
+[Alloy steel] has extra elements added to it, such as chromium, nickel, and molybdenum.|合金鋼裡加了其他元素，例如鉻、鎳和鉬。|pure iron;carbon fiber
+SCM440 is an [alloy steel] that contains chromium and molybdenum.|SCM440 是含有鉻和鉬的合金鋼。|aluminum alloy;elastomer
+Carbon steel does not harden deep enough here, so we changed the shaft to [alloy steel].|碳鋼在這裡淬不夠深，所以我們把軸改成合金鋼。|pure iron;copper
+Adding chromium and molybdenum to carbon steel turns it into [alloy steel].|在碳鋼裡加入鉻和鉬，就成了合金鋼。|gray cast iron;brass
+[Alloy steel] costs more than plain carbon steel, because nickel and molybdenum are expensive.|合金鋼比一般碳鋼貴，因為鎳和鉬的價格高。|gray cast iron;concrete
+These 1,000 MPa bolts are made of [alloy steel] that has been quenched and tempered.|這些 1,000 MPa 的螺栓是用經過調質處理的合金鋼製成。|pure iron;brass
+
+@spring steel|n.|彈簧鋼|2
+[Spring steel] bends a long way and then returns to its original shape.|彈簧鋼可以彎很多，然後恢復原來的形狀。|lead;gray cast iron
+The clip is made of [spring steel], so it snaps back after you open it.|這個夾子是彈簧鋼做的，所以打開後會彈回去。|lead;clay
+SUP9 is a [spring steel] that is often made into coil springs for heavy machines.|SUP9 是一種彈簧鋼，常用來做重型機械的螺旋彈簧。|babbitt;gray cast iron
+Press this thin washer flat and it pops up again, because it is [spring steel].|把這個薄墊圈壓平，它又會彈起來，因為它是彈簧鋼。|wax;paper
+A retaining ring must open and close without staying bent, so it is made of [spring steel].|扣環開合後不能維持變形，所以用彈簧鋼製作。|copper;pure iron
+The leaf springs under the truck are [spring steel], which has a very high elastic limit.|卡車底下的板片彈簧是彈簧鋼，它的彈性限度很高。|babbitt;free-cutting steel
+
+@gray cast iron|n.|灰鑄鐵|2
+The machine bed is [gray cast iron], because its graphite flakes absorb vibration.|機床床身是灰鑄鐵，因為它的片狀石墨會吸收振動。|aluminum;stainless steel
+[Gray cast iron] is cheap and easy to cast, but it breaks if you try to bend it.|灰鑄鐵便宜又容易鑄造，但硬要彎它就會斷。|low-carbon steel;copper
+Flakes of graphite give [gray cast iron] its dull color where it breaks.|片狀石墨讓灰鑄鐵的斷面呈現暗沉的顏色。|porcelain;bronze
+FC250 is a [gray cast iron] that is poured into sand molds to make machine bases.|FC250 是一種灰鑄鐵，澆入砂模製成機器底座。|spring steel;free-cutting steel
+Do not hit the [gray cast iron] cover with a hammer, because it may crack.|不要用鐵鎚敲灰鑄鐵蓋，因為可能會裂。|low-carbon steel;rubber
+When you machine [gray cast iron], the chips come off as black powder, not long curls.|加工灰鑄鐵時，切屑會是黑色粉末，而不是長長的捲屑。|aluminum;low-carbon steel
+
+@bearing steel|n.|軸承鋼|2
+The balls and rings are made of [bearing steel] and hardened to about 60 HRC.|鋼珠和內外環用軸承鋼製作，並淬硬到約 60 HRC。|low-carbon steel;babbitt
+SUJ2 is a [bearing steel] with about one percent carbon and 1.5 percent chromium.|SUJ2 是軸承鋼，含約 1% 的碳和 1.5% 的鉻。|low-carbon steel;gray cast iron
+[Bearing steel] must be very clean, because tiny inclusions start cracks under the rolling balls.|軸承鋼必須非常純淨，因為微小的夾雜物會在滾動的鋼珠下方引發裂紋。|concrete;cork
+The guide pins are ground from [bearing steel], because they must be hard and resist wear.|導銷用軸承鋼研磨而成，因為它們必須又硬又耐磨。|pure iron;cork
+The rollers failed early because the maker used mild steel instead of hardened [bearing steel].|這些滾子提早損壞，因為製造商用了軟鋼，而不是淬硬的軸承鋼。|low-carbon steel;bronze
+Keep these balls oiled, because [bearing steel] has only 1.5 percent chromium and rusts quickly.|這些鋼珠要保持有油，因為軸承鋼只含 1.5% 的鉻，很快就會生鏽。|stainless steel;brass
+
+@free-cutting steel|n.|易切鋼；快削鋼|2
+[Free-cutting steel] contains sulfur or lead, which makes the chips break easily.|易切鋼含有硫或鉛，使切屑容易斷。|pure iron;spring steel
+The lathe can run faster on [free-cutting steel], because the tool wears so slowly.|車床加工易切鋼可以開比較快，因為刀具磨耗很慢。|tool steel;tungsten carbide
+Millions of these small screws must be machined quickly, so we use [free-cutting steel].|這種小螺絲要快速加工幾百萬顆，所以我們用易切鋼。|titanium;tungsten carbide
+[Free-cutting steel] is hard to weld, because the sulfur in it can cause cracks.|易切鋼很難焊接，因為裡面的硫可能造成裂紋。|low-carbon steel;pure iron
+12L14 is a [free-cutting steel] with a little lead added for easy machining.|12L14 是一種易切鋼，加了少量的鉛，方便切削加工。|spring steel;bearing steel
+[Free-cutting steel] is great for fast turning but too weak for heavily loaded gears.|易切鋼很適合高速車削，但強度不夠，不適合重負載齒輪。|titanium;superalloy
+
+@core hardness|n.|心部硬度|2
+Carburizing hardens only the skin, so the [core hardness] stays around 35 HRC.|滲碳只會讓表層變硬，所以心部硬度維持在 35 HRC 左右。|surface hardness;melting point
+Cut the gear in half and measure the [core hardness] at the center of the section.|把齒輪切成兩半，在斷面中心量測心部硬度。|surface hardness;case depth
+The inside of the shaft is too soft: its [core hardness] is only 20 HRC.|這根軸的內部太軟：心部硬度只有 20 HRC。|surface hardness;surface roughness
+The middle of the thick bar cooled too slowly, so its [core hardness] is low.|這根粗棒的中間冷卻太慢，所以心部硬度偏低。|surface hardness;flash point
+A lower [core hardness] keeps the middle of the tooth tough, while the outside is hard.|心部硬度較低，可以讓輪齒中間保持強韌，而外層是硬的。|surface hardness;melting point
+You cannot test the [core hardness] from the outside; you have to cut the part open.|心部硬度沒辦法從外面測，必須把零件切開。|surface hardness;surface roughness
+
+@round bar|n.|圓棒|2
+Put the [round bar] in the lathe and turn it down to 30 mm in diameter.|把圓棒夾到車床上，車到直徑 30 mm。|sheet metal;foil
+We cut the pins from a long [round bar] with a diameter of 12 mm.|我們從一根直徑 12 mm 的長圓棒切出這些銷。|square bar;steel plate
+A [round bar] can roll off the table, so put a block on each side of it.|圓棒可能會從桌上滾下來，所以兩側各放一個擋塊。|square bar;steel plate
+The shaft is machined from a solid [round bar], not from a hollow piece.|這根軸是用實心圓棒加工的，不是用空心料。|steel pipe;foil
+The supplier sells [round bars] by diameter and length, such as 50 mm by 3 m.|供應商依直徑和長度賣圓棒，例如 50 mm × 3 m。|steel plate;square bar
+Hold the [round bar] in a V-block so that it does not roll while you drill it.|用 V 型枕固定圓棒，鑽孔時才不會滾動。|square bar;sheet metal
+
+@material grade|n.|材質等級；材質牌號|2
+The drawing must show the [material grade], such as S45C or SUS304.|圖面必須標示材質牌號，例如 S45C 或 SUS304。|surface roughness;serial number
+SUS304 and SUS316 are two different [material grades] of stainless steel.|SUS304 和 SUS316 是不鏽鋼的兩種不同牌號。|heat number;grain size
+The supplier used a cheaper [material grade], S20C instead of S45C.|供應商用了比較便宜的材質，用 S20C 取代 S45C。|serial number;grain boundary
+Please tell us which [material grade] you need: S45C, SCM440, or another steel.|請告訴我們您需要哪種材質牌號：S45C、SCM440 或其他鋼材。|heat number;surface roughness
+The note says only "steel" without a [material grade], so the shop does not know which to buy.|註記只寫「鋼」，沒有材質牌號，所以工廠不知道該買哪一種。|serial number;melting point
+We paint the bar ends to show the [material grade]: blue for S45C and red for SCM440.|我們在棒材端面塗漆來表示材質牌號：藍色是 S45C，紅色是 SCM440。|grain size;melting point
+
+@toughen|v.|使變強韌|2
+Tempering [toughens] the hard steel, so it no longer cracks when you drop it.|回火讓硬鋼變強韌，所以掉到地上也不會再裂開。|corrode;melt
+Tiny rubber particles [toughen] the brittle plastic, so it can take a hard hit.|微小的橡膠粒子讓脆性塑膠變強韌，所以能承受重擊。|weaken;dissolve
+The factory heats the glass and cools it quickly to [toughen] it against breaking.|工廠把玻璃加熱後快速冷卻，讓它變強韌、不易破裂。|crack;corrode
+Fine grains [toughen] steel, while coarse grains make it break more easily.|細晶粒會讓鋼變強韌，粗晶粒則使它更容易斷裂。|weaken;rust
+The fibers [toughen] the ceramic by stopping small cracks from growing.|纖維能阻止小裂紋擴大，使陶瓷變得更強韌。|dissolve;erode
+Pure alumina breaks too easily, so we add zirconia to [toughen] it.|純氧化鋁太容易破，所以我們加入氧化鋯讓它變強韌。|erode;weaken
+
+@babbitt|n.|巴氏合金（軸承合金）|2
+[Babbitt] is a soft alloy of tin or lead that is used to line large bearings.|巴氏合金是一種以錫或鉛為主的軟合金，用來當大型軸承的襯層。|carbide;quartz
+Small bits of dirt sink into the soft [babbitt] and do not scratch the shaft.|小髒粒會陷進柔軟的巴氏合金裡，不會刮傷軸。|carbide;ceramic
+The turbine shaft runs on a film of oil over the smooth [babbitt] lining of the bearing.|渦輪軸在軸承光滑的巴氏合金襯層上，靠一層油膜運轉。|cork;fiberglass
+If the oil film breaks down, the [babbitt] melts first and saves the steel shaft.|如果油膜破裂，巴氏合金會先熔化，保住鋼軸。|carbide;ceramic
+White metal is another name for [babbitt], the soft lining in many plain bearings.|白合金是巴氏合金的另一個名稱，也就是許多滑動軸承裡的軟襯層。|graphite;brass
+To repair the old bearing, they melted out the [babbitt] and poured in a new layer.|為了修理這個舊軸承，他們把巴氏合金熔掉，再澆上新的一層。|fiberglass;cork
+
+@stress corrosion cracking|n.|應力腐蝕開裂|2
+Tension and hot salt water together caused [stress corrosion cracking] in the stainless pipe.|拉力加上熱鹽水，使不鏽鋼管發生應力腐蝕開裂。|case hardening;thermal expansion
+[Stress corrosion cracking] needs three things: tension, a sensitive metal, and a corrosive liquid or gas.|應力腐蝕開裂需要三個條件：拉力、敏感的金屬，以及腐蝕性的液體或氣體。|shot peening;solidification
+Shot peening puts the surface in compression, which helps prevent [stress corrosion cracking].|珠擊讓表面處於受壓狀態，有助於防止應力腐蝕開裂。|work hardening;solidification
+The brass fitting split in air with ammonia, a classic case of [stress corrosion cracking].|黃銅接頭在含氨的空氣中裂開，是典型的應力腐蝕開裂。|shot peening;electroplating
+Without tensile stress, [stress corrosion cracking] cannot start, even in salt water.|沒有拉應力，就算在鹽水裡也不會發生應力腐蝕開裂。|thermal expansion;evaporation
+The tank failed from [stress corrosion cracking], although the load was far below the yield strength.|雖然負載遠低於降伏強度，這個槽體仍因應力腐蝕開裂而損壞。|surface tension;lubrication
+
+@cork|n.|軟木|2
+Pull the [cork] out of the bottle, and then pour the wine.|把軟木塞從瓶子拔出來，然後倒酒。|label;glass
+[Cork] comes from the bark of a tree and floats on water.|軟木取自樹皮，會浮在水上。|graphite;clay
+We pinned the notice to the [cork] board on the wall.|我們用圖釘把通知釘在牆上的軟木板上。|glass;steel
+The gasket is made of [cork], which is light and easy to squeeze.|這個墊片是軟木做的，又輕又容易壓縮。|concrete;quartz
+The coaster is made of [cork], so a hot cup does not harm the table.|這個杯墊是軟木做的，所以熱杯子不會傷到桌面。|ice;wax
+Soft [cork] under the machine absorbs vibration, because it is full of tiny air pockets.|機器底下的軟木能吸收振動，因為裡面充滿微小的氣室。|granite;porcelain
+
+@vanadium|n.|釩|2
+A little [vanadium] in tool steel forms very hard carbides that resist wear.|工具鋼裡加少量的釩，會形成很硬又耐磨的碳化物。|lead;sulfur
+Many wrenches are marked CR-V, which stands for chrome [vanadium] steel.|很多扳手上標著 CR-V，代表鉻釩鋼。|manganese;tungsten
+A small addition of [vanadium] keeps the grains in the steel fine during heat treatment.|加入少量的釩，可以讓鋼的晶粒在熱處理時保持細小。|helium;sulfur
+The chemical symbol V stands for [vanadium], a hard gray metal.|化學符號 V 代表釩，是一種堅硬的灰色金屬。|tungsten;magnesium
+The titanium alloy Ti-6Al-4V contains six percent aluminum and four percent [vanadium].|鈦合金 Ti-6Al-4V 含有 6% 的鋁和 4% 的釩。|carbon;tungsten
+Tungsten, molybdenum, and [vanadium] all form the hard carbides in high-speed steel.|鎢、鉬和釩都會在高速鋼中形成硬質碳化物。|copper;tin
+
+@paper#2|n.|紙|1
+The printer is out of [paper], so please add 100 sheets.|印表機沒紙了，請補 100 張。|ink;glue
+Write your name and phone number on this piece of [paper].|請把你的姓名和電話寫在這張紙上。|wire;ice
+[Paper] is made from wood pulp and tears easily.|紙是用木漿做的，很容易撕破。|brick;rubber
+Fold the [paper] in half and put it in the envelope.|把紙對折，放進信封裡。|brick;ink
+Read the report on the screen instead of printing it, and we will save [paper].|在螢幕上看報告，不要印出來，這樣可以省紙。|petroleum;glue
+The bag is made of [paper], so it will fall apart in the rain.|這個袋子是紙做的，所以淋到雨會破掉。|nylon;steel

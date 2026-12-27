@@ -20,7 +20,7 @@ Used solvent that catches fire easily is classified as [hazardous] waste under T
 Keep [hazardous] waste away from the river and off the bare ground.|有害廢棄物要遠離河川，也不能直接放在裸露的地面上。|renewable;eco-friendly
 Can we replace this [hazardous] cleaner with a water-based one?|我們可以把這種有害的清潔劑換成水性的嗎？|biodegradable;eco-friendly
 
-@danger|n.|危險|1|weather
+@danger|n.|危險|1|weather,world
 The sign on the door says "[Danger]! High voltage. Keep out."|門上的標誌寫著「危險！高壓電，禁止進入。」|exposure;precaution
 The workers were in [danger] because the crane was overloaded.|吊車超載，作業員當時身陷危險。|precaution;exposure
 Do not enter the tank until the safety officer says there is no [danger].|在安全人員確認沒有危險之前，不要進入槽體。|bandage;walkway
@@ -32,14 +32,26 @@ Children are kept away from the machines because of the [danger].|因為有危�
 The [danger] is not over yet; more rocks could fall from the hill.|危險還沒過去，山上可能還會有落石。|relief;season
 Children don't understand the [danger] of swimming in high waves.|孩子不了解在大浪中游泳的危險。|forecast;comfort
 People living near the volcano are in [danger] if it erupts.|火山一旦爆發，附近的居民就有危險。|shelter;comfort
+Residents near the volcano are in [danger] and must leave their homes at once.|火山附近的居民有危險，必須立刻離家。|luck;peace
+The reporter's life was in [danger] after she received several death threats.|這名記者收到數次死亡威脅後，性命堪憂。|order;fashion
+Officials say there is no [danger] to the public, so schools will stay open.|官員表示對民眾沒有危險，所以學校會照常上課。|benefit;safety
 
-@dangerous|adj.|危險的|1|adj
+@dangerous|adj.|危險的|1|adj,chem,weather,car
 It is [dangerous] to reach into the machine while it is running.|在機器運轉時把手伸進去很危險。|protective;corrosive
 Climbing on the racks is [dangerous] and not allowed.|攀爬貨架很危險，是不允許的。|protective;slippery
 Removing the guard makes the press very [dangerous] to use.|拆掉護罩會讓這台壓床用起來非常危險。|protective;corrosive
 Some chemicals become [dangerous] when they are mixed together.|有些化學品混在一起時會變得危險。|protective;slippery
 The [dangerous] part of the job is lifting the mold into the machine.|這份工作危險的部分是把模具吊進機器。|protective;combustible
 Driving the forklift too fast is [dangerous] in a busy area.|在人多的區域開堆高機開太快很危險。|protective;corrosive
+Mixing bleach and ammonia is [dangerous], because it makes a toxic gas.|把漂白水和氨水混在一起很危險，因為會產生有毒氣體。|healthy;safe
+Is this chemical [dangerous], or can I touch it with bare hands?|這種化學品危險嗎？還是可以徒手碰？|harmless;soluble
+Hydrogen is more [dangerous] than helium, because it burns easily.|氫氣比氦氣危險，因為它容易燃燒。|heavy;inert
+It's [dangerous] to swim in the sea when a typhoon is coming.|颱風要來時在海裡游泳很危險。|safe;comfortable
+The road became [dangerous] after rocks fell from the hillside.|山坡落石後，這條路變得很危險。|safe;popular
+Never touch a fallen power line after a storm; it's extremely [dangerous].|暴風雨過後千萬不要碰掉落的電線，非常危險。|harmless;boring
+It's [dangerous] to pass a truck on a curve, because you can't see oncoming cars.|在彎道超越卡車很危險，因為看不到對向來車。|safe;wise
+This intersection is so [dangerous] that three people have died here this year.|這個路口非常危險，今年已經有三個人在這裡喪命。|safe;convenient
+Driving with worn tires in heavy rain is [dangerous]; the car can slide off the road.|下大雨時用磨平的輪胎開車很危險，車子可能滑出路面。|harmless;safe
 
 @unsafe|adj.|不安全的|1|adj
 Stop the work immediately if conditions become [unsafe].|如果狀況變得不安全，立刻停止作業。|protective;unconscious
@@ -49,13 +61,16 @@ The inspector marked the old crane as [unsafe].|檢查員把那台舊吊車判�
 Most accidents come from [unsafe] acts, not from bad luck.|大多數事故來自不安全的行為，而不是運氣不好。|protective;corrosive
 It is [unsafe] to work under a load that is held only by the hydraulic cylinder.|在只靠油壓缸撐住的負載下方作業並不安全。|protective;toxic
 
-@harmful|adj.|有害的|2|adj
+@harmful|adj.|有害的|2|adj,chem
 The fumes from heated plastic can be [harmful] to your lungs.|塑膠加熱產生的煙對肺可能有害。|protective;slippery
 Long exposure to loud noise is [harmful] to hearing.|長時間暴露在大噪音下對聽力有害。|protective;slippery
 The label warns that this coolant is [harmful] if swallowed.|標籤警告這種切削液吞食有害。|protective;slippery
 We replaced the old paint with one that has no [harmful] chemicals.|我們把舊油漆換成不含有害化學物質的產品。|protective;slippery
 Sitting in a bad posture all day can be [harmful] to your back.|整天坐姿不良可能傷害背部。|protective;flammable
 UV light from welding is [harmful] to the eyes.|焊接的紫外線對眼睛有害。|slippery;flammable
+This vapor is [harmful] to your lungs, so open the windows.|這種蒸氣對肺有害，所以要打開窗戶。|soluble;helpful
+The label warns that the liquid is [harmful] if you swallow it.|標籤警告，誤吞這種液體對身體有害。|harmless;delicious
+Not every chemical is [harmful]; water and salt are chemicals too.|不是每種化學品都有害，水和鹽也是化學物質。|invisible;harmless
 
 @precaution|n.|預防措施；防範|2|med,weather
 As a [precaution], we shut down the line until the leak was found.|為了預防起見，我們先停線，直到找到漏點。|hazard;exposure
@@ -97,7 +112,7 @@ Never [expose] your skin to the cleaning acid.|絕對不要讓皮膚接觸清洗
 The cable was damaged and the copper wire was [exposed].|電線受損，銅線露出來了。|inhale;evacuate
 Night-shift workers are [exposed] to more fatigue risk.|夜班作業員面臨較高的疲勞風險。|protect;inhale
 
-@toxic|adj.|有毒的|2|adj,chem,env
+@toxic|adj.|有毒的|2|adj,chem,env,semi
 Burning plastic gives off [toxic] gases, so never burn scrap parts.|燃燒塑膠會釋放有毒氣體，所以絕對不要焚燒廢料。|protective;slippery
 Keep [toxic] chemicals away from food and drinks.|把有毒化學品遠離食物和飲料。|protective;slippery
 The fumes are [toxic], so the room needs good ventilation.|這些煙霧有毒，所以房間需要良好通風。|protective;slippery
@@ -107,24 +122,33 @@ Some cleaning products become [toxic] when mixed with bleach.|有些清潔用品
 The sludge is [toxic], so it cannot be used as fertilizer.|這批污泥有毒，所以不能當肥料。|renewable;recyclable
 [Toxic] waste from the plating line must be stored in closed drums.|電鍍線的有毒廢棄物必須存放在密閉的桶子裡。|renewable;edible
 Burning plastic outdoors releases [toxic] smoke.|露天燃燒塑膠會釋放有毒的煙。|recyclable;reusable
+Arsine is so [toxic] that breathing a tiny amount can kill a person.|砷化氫毒性很強，吸入極少量就可能致命。|harmless;expensive
+The room has gas detectors, because a [toxic] leak could poison the workers.|房間裡有氣體偵測器，因為有毒氣體外洩可能讓作業員中毒。|harmless;noisy
+Nitrogen is not [toxic], but it can still kill you by replacing the oxygen in a room.|氮氣沒有毒，但它會取代房間裡的氧氣，仍可能致命。|invisible;natural
 
-@flammable|adj.|易燃的|2|chem
+@flammable|adj.|易燃的|2|chem,confuse
 Keep [flammable] liquids away from the welding area.|讓易燃液體遠離焊接區。|unconscious;dizzy
 Paint thinner is highly [flammable], so keep it away from sparks.|油漆稀釋劑極度易燃，所以要遠離火花。|protective;unconscious
 [Flammable] materials must be stored in a fire-resistant cabinet.|易燃物必須存放在防火櫃裡。|protective;unconscious
 The warning label says "[Flammable] gas" in red letters.|警告標籤用紅字寫著「易燃氣體」。|unconscious;dizzy
 Do not smoke near [flammable] materials such as paint and oil.|不要在油漆、油料等易燃物附近抽菸。|protective;unconscious
 Oily rags are [flammable], so put them in a metal bin with a lid.|沾油的抹布易燃，要放進有蓋的金屬桶。|protective;unconscious
+This spray is [flammable], so keep it away from the stove.|這種噴霧易燃，請遠離爐子。|nonflammable;washable
+Dry grass is highly [flammable], and one cigarette can start a wildfire.|乾草非常易燃，一根菸就能引發野火。|nonflammable;edible
+Passengers may not carry [flammable] liquids such as gasoline on the plane.|乘客不得攜帶汽油等易燃液體上飛機。|nonflammable;drinkable
 
-@combustible|adj.|可燃的|3|chem
+@combustible|adj.|可燃的|3|chem,confuse
 Wood pallets and cardboard are [combustible] materials, so do not store them near the oven.|木棧板和紙箱是可燃材料，所以不要放在烤箱旁邊。|unconscious;dizzy
 Remove all [combustible] materials within ten meters of the welding work.|清除焊接作業十公尺內的所有可燃物。|unconscious;dizzy
 Fine metal dust can be [combustible] in the air.|細微的金屬粉塵在空氣中可能可燃。|unconscious;dizzy
 The storage room is full of [combustible] packaging.|儲藏室裡堆滿可燃的包裝材料。|unconscious;dizzy
 [Combustible] liquids burn less easily than flammable ones, but they still burn.|可燃液體比易燃液體不容易燒，但還是會燒。|protective;unconscious
 Keep [combustible] waste such as paper and rags away from the heater.|把紙張、抹布等可燃廢棄物遠離加熱器。|unconscious;dizzy
+Wood and paper are [combustible], so keep them away from the fireplace.|木材和紙都是可燃的，所以要遠離壁爐。|nonflammable;compatible
+Stone is not [combustible], so the old castle survived the fire.|石頭不可燃，所以那座古堡在火災中保存了下來。|comfortable;compatible
+Do not store [combustible] materials such as cardboard near the heater.|不要把紙箱等可燃物存放在暖爐附近。|nonflammable;comfortable
 
-@explosion|n.|爆炸|2|world,film
+@explosion|n.|爆炸|2|world,film,chem
 A gas leak can cause an [explosion] if there is a spark.|瓦斯外洩遇到火花可能引發爆炸。|exposure;eyewash station
 The [explosion] blew out the windows of the paint room.|爆炸把噴漆房的窗戶震破了。|exposure;sling
 Dust [explosions] can happen in grain and wood factories.|穀物和木材工廠可能發生粉塵爆炸。|hygiene;bandage
@@ -137,6 +161,9 @@ Police believe that the [explosion] was caused by a bomb hidden in a car.|警方
 The [explosion] in the film was real, and the crew had only one chance to shoot it.|片中的爆炸是真的，劇組只有一次機會拍攝。|dialogue;monologue
 The hero walks away from the [explosion] without looking back at the fire.|主角頭也不回地走離爆炸現場的火海。|audition;applause
 For the final [explosion], they blew up an old factory with nobody inside.|最後那場爆炸，他們炸掉一座空無一人的舊工廠。|choreography;soundtrack
+Keep sparks away from hydrogen, because even a small one can cause a huge [explosion].|火花要遠離氫氣，因為即使很小的火花也可能引發大爆炸。|stain;flood
+The [explosion] blew out all the windows of the chemical plant.|爆炸把化學工廠的窗戶全震碎了。|odor;stain
+Fine powder in the air can burn so fast that it causes a dust [explosion].|空氣中的細粉可能燃燒得非常快，引發粉塵爆炸。|filter;shortage
 
 @corrosive|adj.|腐蝕性的|3|chem
 Battery acid is [corrosive] and can burn your skin.|電池酸液具腐蝕性，可能灼傷皮膚。|protective;unconscious
@@ -154,7 +181,7 @@ The forklift's diesel [fumes] are not safe in a closed warehouse.|堆高機的�
 He felt dizzy after breathing in the solvent [fumes].|他吸入溶劑揮發的氣體後覺得頭暈。|bruise;earplugs
 Do not use this cleaner in a small room; the [fumes] are strong.|不要在小房間用這種清潔劑，氣味很濃。|bruise;earplugs
 
-@dust|n.|粉塵；灰塵|1|env,home,site
+@dust|n.|粉塵；灰塵|1|env,home,site,service,optic,mfg
 Wear a mask because the grinding [dust] is very fine.|要戴口罩，因為研磨粉塵非常細。|posture;exposure
 [Dust] on the motor can cause it to overheat.|馬達上的灰塵會讓它過熱。|exposure;caution
 The dust collector removes [dust] from the cutting area.|集塵機把切割區的粉塵吸走。|ventilation;hygiene
@@ -201,13 +228,16 @@ Stop the machine before you clean near the [moving parts].|在運動部件附近
 Loose clothing near [moving parts] is a serious hazard.|在轉動部位附近穿寬鬆衣物是嚴重的危險。|fumes;earplugs
 The sensor checks that all [moving parts] have stopped before the door unlocks.|感測器確認所有運動部件都停止後，門才會解鎖。|fumes;earplugs
 
-@high voltage|n.|高壓電|2
+@high voltage|n.|高壓電|2|elec
 Only licensed electricians may open the [high voltage] panel.|只有合格電工可以打開高壓電盤。|hot work;hard hat
 The yellow sign on the cabinet says "Danger: [High Voltage]."|電箱上的黃色標誌寫著「危險：高壓電」。|hot work;hard hat
 Touching a [high voltage] line can kill instantly.|碰到高壓線可能當場致命。|hot work;hard hat
 The fence keeps people away from the [high voltage] equipment.|圍籬讓人遠離高壓設備。|hot work;hard hat
 Rubber gloves are required for [high voltage] work.|高壓電作業必須戴絕緣手套。|hard hat;fire drill
 Stay at least three meters from the [high voltage] cables.|與高壓電纜保持至少三公尺距離。|hard hat;fire drill
+Danger! [High voltage]! Do not open this cabinet while the power is on.|危險！高壓電！通電時請勿打開此電箱。|low battery;room temperature
+Only trained workers may repair the [high voltage] lines, because one touch can kill.|只有受過訓練的人員才能維修高壓電線，因為一碰就可能致命。|low battery;standby power
+Power companies send electricity at [high voltage] to reduce losses in long cables.|電力公司以高壓電輸送電力，以減少長距離電纜的損失。|room temperature;overspeed
 
 @confined space|n.|侷限空間|3
 A tank is a [confined space], so you need a permit to enter it.|槽體是侷限空間，進入需要許可。|pinch point;near miss
@@ -282,7 +312,7 @@ He has some [hearing loss] after thirty years in the stamping shop.|他在沖壓
 To prevent [hearing loss], keep noise exposure below 85 decibels.|為了預防聽力損失，噪音暴露要控制在 85 分貝以下。|heat stroke;near miss
 [Hearing loss] happens slowly, so many workers do not notice it.|聽力損失發生得很慢，所以很多作業員沒有察覺。|heat stroke;near miss
 
-@inhale|v.|吸入|2|med
+@inhale|v.|吸入|2|med,chem
 Do not [inhale] the fumes from the glue.|不要吸入膠水揮發的氣體。|expose;crush
 He [inhaled] some smoke and was taken to the clinic.|他吸入了一些煙，被送到診所。|expose;crush
 Wear a respirator so you do not [inhale] the fine powder.|戴呼吸防護具，以免吸入細粉末。|expose;crush
@@ -292,8 +322,11 @@ Move to fresh air if you have [inhaled] the vapor.|如果吸入了蒸氣，要�
 Put the inhaler in your mouth, press it, and [inhale] deeply.|把吸入器放進嘴裡，按下去，然後深深吸氣。|swallow;sneeze
 The doctor asked me to [inhale], hold my breath, and then breathe out.|醫生叫我吸氣、憋氣，然後吐氣。|chew;sweat
 Children who [inhale] their parents' cigarette smoke get sick more often.|吸入父母二手菸的孩子比較常生病。|digest;prescribe
+Do not [inhale] the vapor; wear a mask and work near the fan.|不要吸入蒸氣，要戴口罩並在風扇附近作業。|wipe;drink
+He felt dizzy after he [inhaled] paint fumes in the closed room.|他在密閉房間裡吸入油漆揮發的氣體後，覺得頭暈。|pour;filter
+Stand upwind of the leaking tank so that you do not [inhale] the gas.|站在漏氣槽體的上風處，才不會吸入氣體。|spill;drink
 
-@injury|n.|傷害；受傷|1|med,sport
+@injury|n.|傷害；受傷|1|med,sport,weather,car
 He suffered a hand [injury] while changing the cutting blade.|他在更換刀片時手部受傷。|precaution;hazard
 There were no [injuries] in the fire last night.|昨晚的火災沒有人受傷。|ventilation;first aid
 Back [injuries] are common when people lift heavy boxes the wrong way.|用錯誤方式搬重箱子時，很容易背部受傷。|precaution;ventilation
@@ -308,6 +341,7 @@ He couldn't play in the final because of an ankle [injury].|他因為腳踝受�
 A shoulder [injury] kept the pitcher out of the game for three months.|肩膀受傷讓那名投手三個月無法出賽。|victory;training
 Warming up properly lowers the risk of [injury].|好好熱身可以降低受傷的風險。|victory;boredom
 He's back on the field after a long knee [injury].|膝蓋傷了很久後，他重返球場。|jersey;victory
+The falling sign missed him, so he escaped the typhoon without [injury].|掉落的招牌沒砸到他，所以他在颱風中毫髮無傷。|umbrella;food
 
 @injure|v.|使受傷；傷到|1|confuse,med
 Two workers were [injured] when the scaffold collapsed.|鷹架倒塌時有兩名作業員受傷。|inhale;ignite
@@ -339,7 +373,7 @@ There's been an [accident] ahead: two cars and a scooter are blocking the lane.|
 Take photos of the scene before you move the cars after an [accident].|發生車禍後，移動車輛前要先拍下現場照片。|oil change;test drive
 Most [accidents] at this corner happen because drivers don't slow down.|這個轉角的車禍，大多是因為駕駛沒有減速。|detour;parking space
 
-@incident#1|n.|事件；事故（含未造成傷害者）|2
+@incident#1|n.|事件；事故（含未造成傷害者）|2|confuse
 Any safety [incident] must be reported, even if no one was hurt.|任何安全事件都要通報，即使沒有人受傷。|bandage;walkway
 The [incident] took place on the night shift at about 2 a.m.|事件發生在夜班凌晨兩點左右。|posture;precaution
 After the [incident], we added a second guard to the machine.|那次事件之後，我們給機器加裝了第二道護罩。|posture;bandage
@@ -348,6 +382,9 @@ Please describe the [incident] in as much detail as possible.|請盡可能詳細
 The number of reported [incidents] fell by 30% this year.|今年通報的事件數量下降了 30%。|precaution;earmuffs
 The [incident] report must include photos and witness names.|事件報告必須附上照片和目擊者姓名。|precaution;ladder
 The company is investigating the [incident] with the police.|公司正與警方一起調查這起事件。|posture;precaution
+Police are looking for people who saw the [incident] outside the bank.|警方正在尋找目擊銀行外那起事件的人。|incidence;influence
+Two strange [incidents] happened at the hotel on the same night.|同一個晚上，飯店裡發生了兩起怪事。|incidence;resident
+The flight landed safely without any [incident].|班機平安降落，沒有發生任何事故。|incidence;instance
 
 @wound|n.|傷口|2|med
 Clean the [wound] with water before you put on a bandage.|貼繃帶前先用水清洗傷口。|sprain;earplugs
@@ -371,7 +408,7 @@ I got a [cut] on my foot from a shell on the beach.|我在海灘上被貝殼割�
 He [cut] his chin while he was shaving in the hotel bathroom.|他在飯店浴室刮鬍子時割到下巴。|swallow;sprain
 It's only a small [cut], but wash it and put on a band-aid.|只是小割傷，不過還是要洗乾淨並貼上 OK 繃。|headache;cramp
 
-@burn|n./v.|燒燙傷；燙傷|1|med
+@burn|n./v.|燒燙傷；燙傷|1|med,chem
 Do not touch the barrel; it is hot enough to [burn] your skin.|不要碰料管，它燙到會灼傷皮膚。|cut;rinse
 Cool the [burn] under running water for at least 15 minutes.|燙傷處要用流動的冷水沖至少 15 分鐘。|bandage;near miss
 He got a [burn] on his arm from a drop of hot oil.|他的手臂被一滴熱油燙傷了。|sprain;bruise
@@ -381,6 +418,9 @@ I [burned] my hand on the heater by mistake.|我不小心被加熱器燙到手�
 She got a [burn] on her tongue from the hot tea.|她喝熱茶燙到舌頭。|cavity;fracture
 Don't put toothpaste on a [burn]; hold it under cool running water.|燙傷不要塗牙膏，要用流動的冷水沖。|cavity;cough
 He [burned] his fingers when he picked up the hot pan.|他拿起熱鍋子時燙到手指。|sprain;infect
+Concentrated acid can cause a serious [burn] on your skin.|濃酸會在皮膚上造成嚴重的灼傷。|cough;fracture
+He got a chemical [burn] on his arm when the caustic soda splashed.|燒鹼濺出來時，他的手臂受到化學灼傷。|sprain;fever
+The [burn] on her hand came from touching a hot beaker.|她手上的燙傷是碰到熱燒杯造成的。|bruise;flu
 
 @bruise|n.|瘀青；瘀傷|2|med
 He has a big [bruise] on his leg where the box hit him.|他腿上被箱子撞到的地方有一大塊瘀青。|burn;first aid
@@ -418,7 +458,7 @@ Bite on this cotton until the [bleeding] stops, and don't rinse your mouth today
 Heavy [bleeding] after surgery is dangerous, so call the nurse at once.|手術後大量出血很危險，要馬上叫護理師。|exercise;sleeping
 The [bleeding] from his nose lasted ten minutes and ruined his shirt.|他流鼻血流了十分鐘，把襯衫都弄髒了。|itching;sneezing
 
-@first aid|n.|急救|1|med
+@first aid|n.|急救|1|med,expo,chem
 The [first aid] kit is on the wall next to the office door.|急救箱掛在辦公室門旁的牆上。|eyewash station;fire drill
 Every shift must have at least one person trained in [first aid].|每一班至少要有一位受過急救訓練的人。|ambulance;smoke
 He gave [first aid] to the worker until the ambulance arrived.|他在救護車到達前為作業員做急救。|eyewash station;near miss
@@ -428,6 +468,12 @@ The [first aid] course takes two days and includes CPR.|急救課程為期兩天
 She learned [first aid], so she knew what to do when the child choked.|她學過急救，所以孩子噎到時知道該怎麼做。|surgery;acupuncture
 [First aid] can't replace a doctor, but it helps until the ambulance comes.|急救不能取代醫生，但能在救護車到之前幫上忙。|sick leave;intensive care
 Every parent should take a [first aid] class to learn how to treat burns and cuts.|每位父母都應該上急救課，學習如何處理燙傷和割傷。|yoga;intensive care
+A visitor cut his finger, so we took him to the [first aid] room to clean the wound.|有位參觀者割傷手指，所以我們帶他到急救站清洗傷口。|press conference;power outlet
+Two of our booth staff know [first aid] and can help if someone is hurt.|我們有兩位攤位人員懂急救，有人受傷時可以幫忙。|small talk;table manners
+The [first aid] box in the hall contains bandages, gloves and medical tape.|展館的急救箱裡有繃帶、手套和醫療膠帶。|sales pitch;small talk
+The safety sheet explains the [first aid] steps if someone swallows the cleaner.|安全資料表說明有人誤吞清潔劑時的急救步驟。|storage;packing
+Give [first aid] at once by rinsing the chemical burn with running water.|立刻用流動的水沖洗化學灼傷處，進行急救。|permission;training
+Everyone in the lab had learned [first aid], so they knew how to treat his acid burn.|實驗室每個人都學過急救，所以知道怎麼處理他的酸灼傷。|accounting;titration
 
 @bandage|n.|繃帶；OK 繃|2|med
 Put a [bandage] on the cut to keep it clean.|在割傷處貼上 OK 繃，保持乾淨。|bruise;wound
@@ -574,7 +620,7 @@ Check your [personal protective equipment] for damage before each shift.|每班�
 The required [personal protective equipment] is shown on the sign at the door.|門口的標誌上標示了必須穿戴的個人防護具。|stored energy;hot work
 Visitors must also wear [personal protective equipment] in the workshop.|訪客在工廠裡也必須穿戴個人防護具。|stored energy;two-hand control
 
-@protective|adj.|防護的；保護用的|1
+@protective|adj.|防護的；保護用的|1|chem
 Wear [protective] clothing when you spray the paint.|噴漆時要穿防護衣。|toxic;dizzy
 Put on [protective] gloves before you handle the hot parts.|拿高溫零件前先戴上防護手套。|toxic;flammable
 The machine has a [protective] cover over the belt.|機器的皮帶上方有一個防護蓋。|toxic;flammable
@@ -583,8 +629,11 @@ The workers wore [protective] suits to clean up the chemical spill.|作業員穿
 A [protective] film is left on the stainless steel sheet until assembly.|不鏽鋼板上的保護膜會留到組裝時才撕掉。|toxic;fatal
 Welders need [protective] masks with dark glass for their eyes.|焊工需要裝有深色鏡片的防護面罩來保護眼睛。|toxic;dizzy
 The parts are packed in [protective] foam to avoid scratches.|零件用保護泡棉包裝，避免刮傷。|toxic;fatal
+Wear [protective] clothing when you handle strong acid.|處理強酸時要穿防護衣。|casual;wet
+The zinc layer is a [protective] coating that keeps the steel from rusting.|鋅層是保護性塗層，能防止鋼材生鏽。|harmful;flammable
+Leave the [protective] film on the glass until installation, so it does not get scratched.|安裝前先留著玻璃上的保護膜，才不會刮傷。|corrosive;explosive
 
-@protect|v.|保護；防護|1|env
+@protect|v.|保護；防護|1|env,verb
 Safety glasses [protect] your eyes from flying chips.|安全眼鏡保護你的眼睛不被飛濺的切屑打到。|expose;inhale
 Earplugs help to [protect] your hearing in the press shop.|在沖壓廠，耳塞有助於保護你的聽力。|expose;ignite
 The fence [protects] people from the moving robot arm.|圍籬保護人員不被移動中的機械手臂碰到。|expose;inhale
@@ -594,6 +643,9 @@ A fuse [protects] the circuit from too much current.|保險絲保護電路不受
 The law was made to [protect] rivers and lakes from pollution.|制定這項法律是為了保護河川和湖泊免受污染。|contaminate;violate
 We chose a site far from the wetland to [protect] the birds.|我們選了遠離濕地的地點，以保護鳥類。|emit;violate
 Planting trees along the shore helps [protect] the village from floods.|沿岸種樹有助於保護村莊免受水災。|contaminate;generate
+Wear a hat to [protect] your face from the sun.|戴頂帽子保護臉不被太陽曬傷。|wash;burn
+The mother bear will attack anyone to [protect] her babies.|母熊為了保護小熊，會攻擊任何人。|frighten;escape
+We put foam around the parts to [protect] them during transport.|我們在零件周圍放泡棉，在運送途中保護它們。|damage;lose
 
 @hard hat|n.|安全帽|1|site
 Wear a [hard hat] on the building site at all times.|在工地任何時候都要戴安全帽。|apron;earplugs
@@ -614,7 +666,7 @@ The [safety glasses] have side shields to protect from the side.|這副安全眼
 Clean your [safety glasses] if you cannot see clearly through them.|如果透過安全眼鏡看不清楚，就把它擦乾淨。|earmuffs;safety shoes
 Even visitors must wear [safety glasses] on the shop floor.|即使是訪客，在廠內也必須戴安全眼鏡。|earmuffs;apron
 
-@goggles#1|n.|護目鏡（密合式）|2|optic
+@goggles#1|n.|護目鏡（密合式）|2|optic,chem,mfg
 Wear chemical [goggles], not just glasses, when mixing the acid.|調配酸液時要戴化學護目鏡，不能只戴眼鏡。|earplugs;gloves
 The [goggles] seal around the eyes, so liquid cannot get in.|護目鏡會密貼眼睛周圍，液體進不去。|earplugs;gloves
 My [goggles] keep fogging up in the cold room.|我的護目鏡在冷凍室裡一直起霧。|earplugs;gloves
@@ -624,8 +676,14 @@ Put the [goggles] over your eyes before you open the valve on the acid tank.|打
 Put on the laser [goggles] first, and only then open the cover of the beam path.|先戴上雷射護目鏡，然後才打開光路的蓋子。|earplug;gloves
 These orange [goggles] stop green laser light, but they are useless against a red beam.|這副橘色護目鏡能擋綠光雷射，但對紅光束沒有用。|gloves;respirator
 Everybody near the open laser must protect their eyes with [goggles], even those who only watch.|開放式雷射附近的每個人都必須戴護目鏡保護眼睛，只是旁觀的人也一樣。|earplug;safety shoes
+Put on [goggles] so that acid cannot splash into your eyes.|戴上護目鏡，免得酸液濺進眼睛。|earplugs;gloves
+My [goggles] are foggy, and I cannot see the beaker clearly.|我的護目鏡起霧了，看不清楚燒杯。|boots;gloves
+Ordinary glasses are open at the sides, so wear sealed [goggles] when you pour chemicals.|一般眼鏡側面是開放的，所以倒化學品時要戴密合式護目鏡。|apron;earplugs
+Put on your [goggles] before you blow chips off the part, because they can fly into your eyes.|吹除零件上的切屑前要戴上護目鏡，因為切屑可能飛進眼睛。|gloves;boots
+My [goggles] were so scratched that I could not see the scale clearly.|我的護目鏡刮痕太多，害我看不清楚刻度。|earplugs;gloves
+Coolant splashed on his face, but his [goggles] kept it out of his eyes.|切削液濺到他臉上，幸好護目鏡擋住，沒有進到眼睛裡。|gloves;earplugs
 
-@gloves|n.|手套|1|weather
+@gloves|n.|手套|1|weather,chem,mfg
 Always wear cut-resistant [gloves] when handling sharp sheet metal parts.|搬運銳利的鈑金零件時一定要戴防割手套。|goggles;earmuffs
 Do not wear [gloves] when using the drill press; they can get caught.|使用鑽床時不要戴手套，可能會被捲入。|goggles;earmuffs
 These rubber [gloves] protect your hands from the cleaning acid.|這雙橡膠手套保護你的手不接觸清洗用的酸液。|goggles;earmuffs
@@ -635,6 +693,12 @@ Take off your [gloves] before you touch the touch screen.|碰觸控螢幕前先�
 My fingers are freezing; I should have brought my [gloves].|我的手指快凍僵了，早知道就帶手套。|boots;sunglasses
 Wear waterproof [gloves] when you play in the snow, or your hands will get cold.|玩雪時要戴防水手套，不然手會很冷。|boots;scarf
 He lost his [gloves] and had to keep his hands in his pockets all day.|他手套弄丟了，只好整天把手放在口袋裡。|boots;scarf
+Wear thick [gloves] when you pour liquid nitrogen, or it will freeze your fingers.|倒液態氮時要戴厚手套，否則手指會凍傷。|boots;goggles
+The solvent went through his thin [gloves] and made his hands red.|溶劑滲透他的薄手套，讓他的手發紅。|goggles;boots
+Change your [gloves] if the acid has made a hole near the thumb.|如果酸在拇指附近蝕出破洞，就要換手套。|shoes;goggles
+Wear [gloves] to protect your hands from the sharp edges of the sheet metal.|請戴手套，保護雙手不被鈑金的銳利邊緣割傷。|goggles;boots
+Do not wear [gloves] when you use the drill press, because your fingers could be pulled in.|使用鑽床時不要戴手套，因為手指可能會被捲進去。|earplugs;goggles
+Use clean [gloves] to pick up the polished parts, or you will leave fingerprints.|拿取拋光件時要戴乾淨手套，否則會留下指紋。|goggles;boots
 
 @earplugs|n.|耳塞|1
 Put in your [earplugs] before you enter the press shop.|進沖壓廠之前先戴上耳塞。|goggles;gloves
@@ -652,13 +716,16 @@ The cushions on the [earmuffs] are worn and no longer seal well.|耳罩的耳墊
 My glasses stop the [earmuffs] from sealing around my ears.|我的眼鏡讓耳罩無法密合在耳朵周圍。|goggles;gloves
 Keep the [earmuffs] on until you leave the noisy area.|在離開吵雜區域之前，耳罩都要戴著。|goggles;gloves
 
-@respirator|n.|呼吸防護具；防毒面具|3
+@respirator|n.|呼吸防護具；防毒面具|3|chem
 Wear a [respirator] with the right filter when spraying paint.|噴漆時要戴裝有正確濾罐的呼吸防護具。|apron;earplugs
 A simple dust mask is not a [respirator] for chemical vapors.|簡單的防塵口罩不能當作防化學蒸氣的呼吸防護具。|apron;earplugs
 Change the filters on the [respirator] every month.|呼吸防護具的濾罐每個月更換。|apron;earplugs
 The [respirator] must fit tightly around the nose and mouth.|呼吸防護具必須緊貼口鼻周圍。|apron;earplugs
 Workers who need a [respirator] must pass a fit test first.|需要使用呼吸防護具的作業員必須先通過密合度測試。|apron;earplugs
 A beard can stop the [respirator] from sealing properly.|鬍子可能讓呼吸防護具無法正確密合。|apron;earplugs
+This [respirator] supplies clean air, so you can breathe safely inside the tank.|這種呼吸防護具會供應乾淨空氣，讓你在槽內能安全呼吸。|fire extinguisher;helmet
+Replace the filter in your [respirator] when you begin to smell the chemical through it.|戴著時開始聞到化學品味道，就要更換防毒面具的濾罐。|hard hat;goggles
+A beard keeps the [respirator] from sealing against your face, so toxic gas can get in.|鬍子會讓防毒面具無法與臉部密合，有毒氣體就會跑進去。|glove;apron
 
 @face shield|n.|面罩（防護面罩）|2
 Wear a [face shield] when you use the angle grinder.|使用手提砂輪機時要戴防護面罩。|padlock;ladder
@@ -668,7 +735,7 @@ A [face shield] should be worn over safety glasses, not instead of them.|防護�
 The plastic [face shield] is scratched and hard to see through.|那個塑膠防護面罩刮花了，很難看清楚。|earplugs;apron
 When pouring hot oil, use a [face shield] and long gloves.|倒熱油時要使用防護面罩和長手套。|padlock;earplugs
 
-@mask#1|n.|口罩；面罩|1|med
+@mask#1|n.|口罩；面罩|1|med,chem
 Wear a dust [mask] when you sweep the grinding area.|清掃研磨區時要戴防塵口罩。|padlock;guardrail
 The welding [mask] darkens automatically when the arc starts.|電弧一產生，焊接面罩就會自動變暗。|padlock;guardrail
 Many workers wear a [mask] in the paint room.|很多作業員在噴漆房裡戴口罩。|padlock;bandage
@@ -678,14 +745,23 @@ Visitors to the clean room must wear a [mask] and a cap.|進入無塵室的訪�
 Please wear a [mask] in the clinic if you are coughing.|如果您有咳嗽，在診所裡請戴口罩。|cast;crutch
 The surgeon put on a [mask] and gloves before the operation.|手術前，外科醫生戴上口罩和手套。|cast;bandage
 On crowded trains in flu season, a [mask] helps keep germs out of your nose.|流感季節搭擁擠的電車時，口罩有助於把病菌擋在鼻子外面。|bandage;hearing aid
+Wear a [mask] over your nose and mouth when you weigh fine powder.|秤細粉時，要戴口罩遮住口鼻。|helmet;glove
+The carbon filter in this [mask] stops you from breathing in the solvent.|這個面罩的活性碳濾材能避免你吸入溶劑。|apron;glove
+If you can smell paint inside your [mask], it does not fit your face well.|如果在面罩裡還聞得到油漆味，表示它跟你的臉不夠貼合。|glove;apron
 
-@safety shoes|n.|安全鞋|1
+@safety shoes|n.|安全鞋|1|mfg,site
 [Safety shoes] with steel toes are required in the warehouse.|在倉庫必須穿有鋼頭的安全鞋。|face shield;earplugs
 His [safety shoes] protected his toes when the mold fell.|模具掉下來時，他的安全鞋保護了他的腳趾。|face shield;earplugs
 The company buys new [safety shoes] for each worker every year.|公司每年替每位員工買新的安全鞋。|face shield;earplugs
 These [safety shoes] have soles that do not slip on oil.|這雙安全鞋的鞋底在油上不會打滑。|face shield;earplugs
 You cannot enter the factory in sandals; [safety shoes] are a must.|不能穿涼鞋進工廠，一定要穿安全鞋。|face shield;earplugs
 Make sure your [safety shoes] fit well before a long shift.|上長班之前，確認安全鞋合腳。|face shield;earplugs
+A die weighs 50 kg, so wear [safety shoes] in case you drop one on your toes.|一副模具重達 50 公斤，所以要穿安全鞋，以防砸到腳趾。|earmuffs;goggles
+The soles of these [safety shoes] do not slip on an oily floor.|這雙安全鞋的鞋底在油膩的地板上不會打滑。|gloves;earmuffs
+New workers get a pair of [safety shoes] in their own size on the first day; sandals are not allowed.|新進人員第一天會領到一雙合腳的安全鞋，廠內不准穿涼鞋。|earmuffs;safety glasses
+A brick fell on his foot, but his [safety shoes] saved his toes.|磚塊掉到他腳上，但安全鞋保住了他的腳趾。|earplugs;gloves
+[Safety shoes] have a steel cap at the front and a sole that nails can't go through.|安全鞋前端有鋼頭，鞋底釘子也刺不穿。|goggles;earplugs
+Visitors to the site must change their sandals for [safety shoes].|進入工地的訪客必須把涼鞋換成安全鞋。|goggles;gloves
 
 @safety harness|n.|全身式安全帶|2|site
 Clip your [safety harness] to the anchor point before you climb out.|爬出去之前，先把安全帶掛到錨點上。|face shield;earplugs
@@ -728,13 +804,16 @@ She [put on] her coat and gloves because it was snowing.|外面在下雪，所�
 [Put on] your shoes, or we'll be late for school.|把鞋子穿上，不然我們上學要遲到了。|throw away;hang up
 He [put on] a tie for the first time at his sister's wedding.|他在姊姊的婚禮上第一次打領帶。|look after;run out of
 
-@lockout/tagout|n.|上鎖掛牌（LOTO）|3
+@lockout/tagout|n.|上鎖掛牌（LOTO）|3|elec
 Follow the [lockout/tagout] procedure before you repair the machine.|維修機器前要遵守上鎖掛牌程序。|two-hand control;personal protective equipment
 [Lockout/tagout] stops someone from turning on the power while you work.|上鎖掛牌可以防止有人在你作業時打開電源。|two-hand control;hot work
 Each worker uses their own lock for [lockout/tagout].|上鎖掛牌時，每位作業員都用自己的鎖。|two-hand control;hot work
 The accident happened because [lockout/tagout] was not used.|事故發生是因為沒有執行上鎖掛牌。|hot work;pinch point
 All maintenance staff must be trained in [lockout/tagout].|所有保養人員都必須接受上鎖掛牌訓練。|two-hand control;pinch point
 The [lockout/tagout] tag shows your name and the date.|上鎖掛牌的吊牌上寫著你的姓名和日期。|two-hand control;hot work
+Follow the [lockout/tagout] steps so nobody can turn on the power while you are inside.|請遵守上鎖掛牌的步驟，這樣你在裡面時才不會有人送電。|quality control;fire drill
+The electrician put his own padlock and warning tag on the breaker during [lockout/tagout].|執行上鎖掛牌時，電工在斷路器上加了自己的掛鎖和警告牌。|fire drill;data entry
+He was shocked because he skipped [lockout/tagout] and someone switched the breaker back on.|他跳過上鎖掛牌，有人又把斷路器打開，結果他就觸電了。|data entry;quality control
 
 @padlock|n.|掛鎖；安全鎖|2
 Put your [padlock] on the main switch and keep the key with you.|把你的安全鎖鎖在主開關上，鑰匙自己帶著。|apron;ambulance
@@ -840,7 +919,7 @@ It is strictly [prohibited] to remove the machine guards.|嚴禁拆除機器護�
 The sign with a red circle and a line shows a [prohibited] action.|紅色圓圈加斜線的標誌表示禁止的行為。|protective;dizzy
 Open flames are [prohibited] within 15 meters of the paint store.|油漆倉庫 15 公尺內禁止明火。|protective;dizzy
 
-@permit|n.|許可證；作業許可|2|ship,env,site
+@permit|n.|許可證；作業許可|2|ship,env,site,service,expo
 You need a hot work [permit] before you weld in the warehouse.|在倉庫焊接前需要取得動火作業許可。|padlock;bandage
 The [permit] must be signed by the safety officer.|作業許可必須由安全人員簽核。|padlock;bandage
 A confined space entry [permit] is valid for one shift only.|侷限空間進入許可只在一個班次內有效。|padlock;sling
@@ -855,6 +934,7 @@ The [permit] limits how many tonnes of solvent we may use each year.|許可證�
 The city gave us a [permit] to close one lane while the crane is working.|市政府核發許可，讓我們在吊車作業時封閉一個車道。|hazard;helmet
 You need a [permit] to cut down the trees on the building site.|砍掉工地上的樹需要許可證。|barrier;hazard
 The [permit] lets us work at night, but only until the end of this month.|許可證准許我們夜間施工，但只到這個月底。|barrier;respirator
+You need a hot work [permit] before you can weld inside this factory.|在這間工廠裡焊接之前，你需要動火作業許可。|receipt;warranty
 
 @hot work|n.|動火作業（焊接、切割、研磨等）|3
 Welding, cutting, and grinding are all [hot work].|焊接、切割和研磨都屬於動火作業。|first aid;near miss
@@ -894,7 +974,7 @@ Don't buy the medicine if someone has [tampered with] the box.|如果藥盒有�
 He said that somebody had [tampered with] his bike and cut the brakes.|他說有人動過他的腳踏車，把煞車線剪斷了。|look up to;sign for
 The player was sent home for [tampering with] the ball.|那名球員因為擅自動手腳改變球的狀態，被遣送回家。|run out of;fill in
 
-@crane|n.|吊車；天車|1|ship,site
+@crane|n.|吊車；天車|1|ship,site,hyd,mfg
 The overhead [crane] lifts the mold into the machine.|天車把模具吊進機器裡。|ladder;walkway
 Check the hook and the wire rope before you use the [crane].|使用吊車前先檢查吊鉤和鋼索。|ladder;walkway
 The mobile [crane] could not lift the machine because it was too heavy.|機器太重，移動式吊車吊不起來。|ladder;walkway
@@ -906,6 +986,10 @@ We need a 50-ton [crane] at the site to unload the press.|現場需要一台 50 
 The [crane] could not reach the roof, so we ordered one with a longer arm.|吊車搆不到屋頂，所以我們改叫吊臂更長的。|ladder;forklift
 Close the road before the [crane] lifts the beams over it.|吊車把鋼樑吊過馬路上方之前，先封閉道路。|scaffold;sprinkler
 Rent the [crane] for one day only, because it costs NT$30,000 a day.|吊車只租一天就好，因為一天要三萬元。|walkway;safety officer
+The [crane] lifted the 3-ton cylinder over the machine with a steel cable.|吊車用鋼索把 3 噸重的油壓缸吊過機器上方。|forklift;conveyor
+The boom of the mobile [crane] is raised by two large hydraulic cylinders.|移動式吊車的吊臂由兩支大型油壓缸舉起。|ladder;compressor
+An overhead [crane] lifted the 10-ton casting onto the machine table.|天車把 10 噸重的鑄件吊上機台工作台。|sensor;light
+The mold weighs two tons, so we need the [crane] to change it.|這套模具重兩噸，所以我們需要用吊車來換模。|ladder;hammer
 
 @sling|n.|吊帶；吊索|2|site
 Check the [sling] for cuts before every lift.|每次吊掛前檢查吊帶有沒有割痕。|ladder;walkway
@@ -959,7 +1043,7 @@ The painters need a [scaffold] to reach the top of the outside wall.|油漆工�
 It took two days to build the [scaffold] around the new office building.|花了兩天才在新辦公大樓四周搭好鷹架。|barrier;alarm
 After the typhoon, check every joint of the [scaffold] before anyone climbs it.|颱風過後，任何人爬上去之前，要先檢查鷹架的每個接點。|goggles;sprinkler
 
-@lift#1|v./n.|抬起；搬起；吊起|1|med,sport,site
+@lift#1|v./n.|抬起；搬起；吊起|1|med,sport,site,hyd
 Bend your knees and keep your back straight when you [lift] a heavy box.|搬重箱子時要彎膝、背打直。|collapse;ignite
 Do not [lift] more than 25 kg by yourself.|不要自己一個人搬超過 25 公斤的東西。|collapse;tip over
 Ask a coworker to help you [lift] the motor onto the bench.|請同事幫你把馬達抬到工作台上。|collapse;tip over
@@ -1044,7 +1128,7 @@ A covered [walkway] protects people from falling objects next to the building si
 The new plan includes a [walkway] between the two buildings on the second floor.|新規劃在二樓有一條走道連接兩棟建築。|sprinkler;fire alarm
 Pipes crossed the [walkway], so we built two steps over them.|管子橫跨走道，所以我們做了兩階踏板跨過去。|safety data sheet;fire extinguisher
 
-@fire extinguisher|n.|滅火器|1|home
+@fire extinguisher|n.|滅火器|1|home,chem,site
 Every worker should know how to use a [fire extinguisher].|每位作業員都應該知道怎麼使用滅火器。|smoke detector;sprinkler
 The [fire extinguisher] is checked every month and the date is written on the tag.|滅火器每月檢查，日期寫在吊牌上。|assembly point;guardrail
 Pull the pin, then aim the [fire extinguisher] at the base of the fire.|拔掉插銷，然後把滅火器對準火源底部。|smoke detector;sprinkler
@@ -1054,14 +1138,23 @@ He put out the small fire with a [fire extinguisher].|他用滅火器撲滅了�
 Keep a small [fire extinguisher] near the kitchen in case the oil catches fire.|廚房附近放一個小滅火器，以防油鍋起火。|watering can;flashlight
 There is a red [fire extinguisher] by the elevator on every floor of our building.|我們大樓每層樓的電梯旁都有一個紅色滅火器。|shoe rack;flowerpot
 My father put out the kitchen fire with a [fire extinguisher].|我爸用滅火器撲滅廚房的火。|smoke detector;flashlight
+Use a CO2 [fire extinguisher], not water, on a small solvent fire.|小型溶劑火災要用二氧化碳滅火器，不要用水。|first aid kit;fume hood
+Pull the pin of the [fire extinguisher] and aim at the bottom of the flames.|拉開滅火器的插銷，對準火焰底部。|smoke detector;fume hood
+Water makes burning oil spread, so grab the foam [fire extinguisher] instead.|水會讓燃燒的油擴散，所以要改用泡沫滅火器。|smoke detector;first aid kit
+He grabbed the [fire extinguisher] from the wall and put out the burning paper.|他從牆上拿下滅火器，把燃燒的紙撲滅。|flashlight;first aid kit
+Pull the pin of the [fire extinguisher], then aim at the bottom of the flames.|拉開滅火器的插銷，然後對準火焰底部。|smoke detector;hammer drill
+Keep a [fire extinguisher] nearby when you weld, in case a spark makes the wood burn.|焊接時旁邊要放滅火器，以免火花讓木材燒起來。|tape measure;doorbell
 
-@fire alarm|n.|火災警報（器）|1
+@fire alarm|n.|火災警報（器）|1|site
 When the [fire alarm] sounds, leave the building at once.|火災警報響起時，立刻離開建築物。|fire extinguisher;eyewash station
 Someone pressed the [fire alarm] button by mistake.|有人誤按了火災警報按鈕。|assembly point;guardrail
 The [fire alarm] is tested every Friday at 10 a.m.|火災警報每週五上午十點測試。|assembly point;guardrail
 Smoke from the welding set off the [fire alarm].|焊接產生的煙觸發了火災警報。|eyewash station;assembly point
 The [fire alarm] was so loud that nobody could hear the announcements.|火災警報太大聲，沒人聽得到廣播。|eyewash station;assembly point
 If you see a fire, break the glass and press the [fire alarm].|看到火災時，打破玻璃按下火災警報。|eyewash station;assembly point
+When the [fire alarm] rings, leave the building by the stairs, not the elevator.|火災警報響起時，走樓梯離開大樓，不要搭電梯。|doorbell;alarm clock
+Dust from the drilling set off the [fire alarm], and everyone ran outside.|鑽孔的粉塵觸發了火災警報器，大家都跑到外面。|air conditioner;water heater
+We test the [fire alarm] every month to make sure people can hear it on all floors.|我們每個月測試火災警報器，確保每層樓的人都聽得到。|water meter;handrail
 
 @sprinkler|n.|灑水頭；自動灑水系統|2|site
 Keep at least 45 cm of space below each [sprinkler].|每個灑水頭下方至少要保持 45 公分的空間。|fire alarm;smoke detector
@@ -1085,7 +1178,7 @@ The [smoke detector] went off because I burned the toast.|我把吐司烤焦，�
 Every bedroom should have a [smoke detector] on the ceiling in case of fire.|每間臥室的天花板都該裝煙霧偵測器，以防火災。|water heater;range hood
 Press the button on the [smoke detector] once a month to test its alarm.|每個月按一次煙霧偵測器上的按鈕，測試警報。|picture frame;light bulb
 
-@emergency exit|n.|緊急出口；安全門|1|site
+@emergency exit|n.|緊急出口；安全門|1|site,travel
 Keep the [emergency exit] clear at all times.|緊急出口隨時都要保持暢通。|fire drill;first aid
 The green sign above the door shows the [emergency exit].|門上方的綠色標誌指示緊急出口。|fire drill;first aid
 The [emergency exit] was locked, which is against the law.|緊急出口被鎖住了，這是違法的。|fire drill;first aid
@@ -1095,8 +1188,11 @@ The [emergency exit] door opens outward so people can get out quickly.|緊急出
 The building code requires an [emergency exit] at both ends of the workshop.|建築法規規定工場兩端都要有緊急出口。|hard hat;respirator
 During the renovation, one [emergency exit] was blocked, so we opened another way out.|整修期間有一個緊急出口被擋住，所以我們另外開了一條出路。|fire alarm;hard hat
 The [emergency exit] opens outward so that a crowd can push through it quickly.|緊急出口的門往外開，人多時才能快速推門出去。|fire alarm;smoke detector
+Find the nearest [emergency exit] in the hotel in case there is a fire.|找出飯店裡最近的緊急出口，以防發生火災。|vending machine;hair dryer
+We sat next to the [emergency exit] and had to learn how to open it if something went wrong.|我們坐在緊急出口旁，必須學會在出狀況時怎麼打開它。|overhead bin;tray table
+Lights on the floor lead passengers to the [emergency exit] when the cabin is full of smoke.|客艙充滿煙霧時，地板上的燈會引導乘客走向緊急出口。|tray table;food court
 
-@evacuate#1|v.|疏散；撤離|2|weather
+@evacuate#1|v.|疏散；撤離|2|weather,world
 [Evacuate] the building when the fire alarm sounds.|火災警報響起時，要疏散離開建築物。|inhale;rinse
 All staff were [evacuated] after the gas leak.|瓦斯外洩後，所有員工都被疏散了。|inhale;rinse
 It took six minutes to [evacuate] the whole factory during the drill.|演練時，全廠疏散花了六分鐘。|inhale;rinse
@@ -1106,6 +1202,9 @@ Do not use the elevator when you [evacuate].|疏散時不要搭電梯。|inhale;
 Three villages were [evacuated] because the river was about to overflow.|因為河水快要溢出，三個村莊的居民都撤離了。|rebuild;visit
 Police went door to door and asked people to [evacuate] before the tsunami arrived.|警察挨家挨戶請民眾在海嘯來之前撤離。|return;celebrate
 Thousands of tourists had to [evacuate] the island when the volcano began to smoke.|火山開始冒煙時，數千名遊客必須撤離該島。|rebuild;visit
+Soldiers helped [evacuate] the villagers by boat before the flood reached their homes.|洪水淹到家園之前，士兵協助用船疏散村民。|arrest;elect
+The embassy was [evacuated] when fighting broke out in the capital, and all staff flew home.|首都爆發戰鬥時，大使館人員全數撤離，搭機返國。|decorate;expand
+Police [evacuated] the station after a bomb threat, and everyone left within five minutes.|車站接到炸彈威脅後，警方進行疏散，所有人五分鐘內離開。|open;fill
 
 @fire drill|n.|消防演練|1
 We have a [fire drill] twice a year.|我們每年舉行兩次消防演練。|first aid;hot work
@@ -1123,7 +1222,7 @@ The [assembly point] is marked with a green sign.|集合點用綠色標誌標示
 Visitors should follow their host to the [assembly point].|訪客應該跟著接待人員到集合點。|eyewash station;fire alarm
 The [assembly point] must be far enough from the building to be safe.|集合點必須離建築物夠遠才安全。|eyewash station;fire alarm
 
-@emergency|n.|緊急狀況；緊急事件|1|med,weather
+@emergency|n.|緊急狀況；緊急事件|1|med,weather,service
 In an [emergency], call 119 first and then tell your supervisor.|發生緊急狀況時，先打 119，再通知主管。|precaution;hygiene
 The machine has a big red button for use in an [emergency].|機器有一個大紅色按鈕，供緊急時使用。|precaution;exposure
 This side door is for [emergency] use only and must not be locked.|這扇側門僅供緊急狀況使用，不可上鎖。|precaution;posture
@@ -1138,6 +1237,7 @@ Write down the number to call in a medical [emergency] before you travel.|旅行
 Keep a bag with water and medicine ready for an [emergency] like an earthquake.|準備一個放了水和藥的包包，以備地震等緊急狀況。|holiday;season
 In a weather [emergency], the radio will tell you where to go.|遇到天氣緊急狀況時，廣播會告訴你該往哪裡去。|forecast;holiday
 The mayor declared an [emergency] after the river flooded the city center.|河水淹沒市中心後，市長宣布進入緊急狀態。|holiday;vacancy
+In an [emergency], press the red button to stop the machine at once.|發生緊急狀況時，按下紅色按鈕可以立刻停機。|appointment;interview
 
 @emergency response|n.|緊急應變|2
 Our [emergency response] plan covers fire, chemical spills, and earthquakes.|我們的緊急應變計畫涵蓋火災、化學品溢漏和地震。|fire drill;first aid
@@ -1171,7 +1271,7 @@ The oil caught fire and the [flames] reached the ceiling.|油著火了，火焰�
 Always use a [flame]-resistant jacket when welding or cutting steel.|焊接或切割鋼材時一定要穿防焰外套。|bruise;posture
 He saw a small [flame] inside the control cabinet and cut the power.|他看到電箱內有小火苗，就切斷了電源。|bruise;earmuffs
 
-@smoke|n.|煙|1|env
+@smoke|n.|煙|1|env,med,car
 Thick black [smoke] came out of the motor.|馬達冒出濃濃的黑煙。|bandage;ladder
 If there is [smoke], stay low and cover your mouth.|如果有煙，就壓低身體並遮住口鼻。|bandage;posture
 The welding [smoke] is pulled out by the exhaust fan.|焊接的煙被排風扇抽走。|bandage;hygiene
@@ -1181,6 +1281,12 @@ The [smoke] set off the alarm in the warehouse.|煙觸發了倉庫的警報。|s
 Black [smoke] from the chimney means the fuel is not burning well.|煙囪冒黑煙，表示燃料燃燒不完全。|sewage;sludge
 The neighbors sent us a photo of the [smoke] coming out of our stack.|鄰居寄給我們一張照片，是我們煙囪冒出來的煙。|groundwater;sewage
 Burning trash outdoors is illegal because the [smoke] is harmful.|露天燃燒垃圾是違法的，因為產生的煙有害。|leachate;rainwater
+Stay low and cover your nose if the room fills with [smoke] from a fire.|如果房間因火災充滿濃煙，要壓低身體並遮住鼻子。|blood;sweat
+His lungs were hurt by breathing in [smoke] from the burning house.|他吸入房屋起火的濃煙，傷到了肺部。|oxygen;sunlight
+The [smoke] from the barbecue made my eyes red and watery.|烤肉的煙把我的眼睛燻得又紅又流淚。|sauce;music
+White [smoke] was rising from under the hood, so we pulled over and got out.|引擎蓋下冒出白煙，所以我們靠邊停車下了車。|oil;ice
+Black [smoke] poured out of the truck's exhaust pipe every time it climbed a hill.|那輛卡車每次爬坡，排氣管都冒出黑煙。|noise;ice
+The tunnel was full of [smoke] from the burning car, and nobody could see the exit.|隧道裡滿是燒車冒出的濃煙，沒有人看得到出口。|noise;rain
 
 @put out|phr. v.|撲滅；熄滅|1|phv
 It took the firefighters two hours to [put out] the warehouse fire.|消防員花了兩個小時才撲滅倉庫的火。|tip over;watch out
@@ -1221,7 +1327,7 @@ The basement needs mechanical [ventilation], because it has no windows.|地下�
 Without [ventilation], the smell of the floor paint stayed for a week.|沒有通風，地坪漆的味道一個星期都散不掉。|evacuation;protection
 Openings near the roof give the workshop natural [ventilation].|靠近屋頂的開口讓工場自然通風。|housekeeping;supervision
 
-@gas leak|n.|瓦斯外洩；氣體洩漏|1|home
+@gas leak|n.|瓦斯外洩；氣體洩漏|1|home,chem
 If you smell a [gas leak], do not turn on any switches.|如果聞到瓦斯外洩，不要開任何開關。|fire drill;first aid
 The [gas leak] was caused by a loose fitting on the pipe.|瓦斯外洩是管路接頭鬆脫造成的。|fire drill;first aid
 A detector sounds an alarm when there is a [gas leak].|有氣體洩漏時，偵測器會發出警報。|fire drill;first aid
@@ -1231,14 +1337,23 @@ After the [gas leak] was fixed, the area was checked again.|瓦斯外洩修好�
 If you think there is a [gas leak], open the windows and don't touch any switch.|如果懷疑瓦斯外洩，要打開窗戶，不要碰任何開關。|water bill;house key
 We smelled something like rotten eggs in the kitchen; it was a [gas leak].|我們在廚房聞到像臭雞蛋的味道，原來是瓦斯外洩。|short circuit;power outage
 Because of a [gas leak] on the second floor, everyone had to leave the building.|因為二樓瓦斯外洩，所有人都必須離開大樓。|housewarming;floor plan
+If you smell rotten eggs, there may be a [gas leak], so do not touch any switch.|如果聞到臭雞蛋味，可能是瓦斯外洩，不要碰任何開關。|power outage;flat tire
+The sensor next to the ammonia tank sounds an alarm when there is a [gas leak].|氨氣槽旁的感測器在氣體洩漏時會發出警報。|traffic jam;power outage
+We found the [gas leak] by putting soapy water on the joints and looking for bubbles.|我們在接頭上塗肥皂水、看有沒有氣泡，找到了漏氣的地方。|short circuit;flat tire
 
-@chemical|n./adj.|化學品；化學的|1|chem
+@chemical|n./adj.|化學品；化學的|1|chem,semi,env
 Store each [chemical] in its own labeled container.|每種化學品都要存放在貼有標籤的專用容器裡。|fire drill;posture
 Never mix two different cleaning [chemicals] together in one bucket.|絕對不要把兩種不同的清潔化學品混在同一個桶子裡。|bandage;padlock
 The [chemical] storage room must have good ventilation.|化學品倉庫必須通風良好。|posture;precaution
 He got a [chemical] burn on his hand from the cleaning acid.|他的手被清洗用的酸液化學灼傷了。|posture;ladder
 Read the label before you use any [chemical] in the workshop.|在工廠使用任何化學品之前，先看標籤。|posture;near miss
 All [chemicals] must be listed in the factory's chemical inventory.|所有化學品都必須列在工廠的化學品清冊裡。|bandage;padlock
+This [chemical] dissolves the oxide layer, so wear gloves and a face shield.|這種化學品會溶解氧化層，所以要戴手套和面罩。|wafer;microscope
+The slurry removes metal by [chemical] action as well as by rubbing.|研磨液除了摩擦之外，也靠化學作用去除金屬。|optical;magnetic
+Each bottle of [chemical] has a label that shows its name, purity, and dangers.|每瓶化學品都有標籤，標示名稱、純度和危險性。|wafer;electricity
+The label on the drum warns that the [chemical] inside can burn your skin.|桶子上的標籤警告，裡面的化學品會灼傷皮膚。|vegetable;paper
+Never pour [chemicals] down the sink, because they will poison the river.|千萬不要把化學品倒進水槽，因為會毒害河川。|rainwater;ice
+A strong [chemical] in the tank kills the bacteria in the water.|水槽裡的一種強效化學品會殺死水中的細菌。|noise;vegetable
 
 @safety data sheet|n.|安全資料表（SDS）|3|chem
 Read the [safety data sheet] before you use a new chemical.|使用新化學品前，先閱讀安全資料表。|hot work;fire drill
@@ -1248,7 +1363,7 @@ Keep a copy of each [safety data sheet] near the chemical store.|在化學品倉
 Section 8 of the [safety data sheet] lists the protective equipment needed.|安全資料表第 8 節列出需要的防護具。|hot work;first aid
 The [safety data sheet] must be in Chinese for workers in Taiwan.|在台灣，給勞工看的安全資料表必須是中文。|hot work;first aid
 
-@warning sign|n.|警告標誌|1|site
+@warning sign|n.|警告標誌|1|site,chem
 A yellow [warning sign] shows that the floor is wet.|黃色警告標誌表示地板是濕的。|first aid;padlock
 Put up a [warning sign] before you start working on the line.|在線路上作業前先放置警告標誌。|first aid;posture
 Nobody noticed the [warning sign] because it was behind a box.|警告標誌被箱子擋住了，所以沒人注意到。|first aid;hygiene
@@ -1258,6 +1373,9 @@ Workers often ignore a [warning sign] if it has been there for years.|如果警�
 Hang a [warning sign] on the fence that says "Danger: Deep Hole."|在圍籬上掛一面警告標誌，寫著「危險：深坑」。|hard hat;first aid kit
 The [warning sign] tells drivers that trucks are coming out of the site.|警告標誌提醒駕駛有卡車從工地開出來。|safety harness;fire extinguisher
 Workers forgot to put up a [warning sign], and someone walked on the wet concrete.|工人忘了放警告標誌，結果有人踩到未乾的混凝土。|safety data sheet;fire extinguisher
+The [warning sign] on the tank shows a skull, so the chemical must be toxic.|槽上的警告標誌畫著骷髏頭，所以那種化學品一定有毒。|price tag;fuel gauge
+Put up a [warning sign] so that people know there is acid on the floor.|立一個警告標誌，讓大家知道地上有酸液。|price tag;first aid kit
+The orange [warning sign] on the truck tells you that it carries flammable liquids.|卡車上的橘色警告標誌表示它載運易燃液體。|speed limit;spare tire
 
 @caution|n.|小心；謹慎；注意|2
 Use [caution] when you open the valve; the oil may be hot.|打開閥門時要小心，油可能很燙。|posture;exposure
@@ -1308,7 +1426,7 @@ He told the new worker to [watch out] for the hot surfaces.|他提醒新進作�
 [Watch out] for bicycles when you cross this street.|過這條街時，要小心腳踏車。|sell out;hand out
 The guide told us to [watch out] for thieves in the market.|導遊提醒我們，在市場要小心扒手。|wear out;sum up
 
-@warn|v.|警告；提醒|1|world
+@warn|v.|警告；提醒|1|world,verb
 The sign [warns] people about the high voltage.|這個標誌警告大家有高壓電。|inhale;rinse
 I [warned] him not to touch the hot mold.|我警告過他不要碰高溫的模具。|inhale;rinse
 The alarm [warns] the operator when the oil level is low.|油位低時，警報會提醒操作員。|inhale;rinse
@@ -1318,6 +1436,9 @@ Please [warn] the visitors before they enter the noisy area.|訪客進入吵雜�
 The president [warned] that the country could face an attack within days.|總統警告，國家可能在幾天內遭到攻擊。|accuse;condemn
 Police are [warning] people about a new phone scam.|警方正在警告民眾小心新的電話詐騙。|accuse;arrest
 Aid groups have [warned] the world that food in the camps will run out by Friday.|援助團體警告全世界，難民營的糧食星期五前就會用完。|deny;forbid
+My mother [warned] me not to touch the hot stove.|媽媽警告我不要碰熱爐子。|suggest;forbid
+The radio [warned] drivers of ice on the mountain road.|廣播提醒駕駛人山路結冰。|suggest;slip
+I [warned] him that the dog might bite, but he didn't listen.|我警告過他那隻狗可能會咬人，但他不聽。|say;bite
 
 @occupational safety and health|n.|職業安全衛生（職安衛）|3
 Taiwan's [Occupational Safety and Health] Act sets the basic rules for every workplace.|台灣的《職業安全衛生法》訂定了每個工作場所的基本規範。|lockout/tagout;personal protective equipment
@@ -1518,13 +1639,16 @@ Check your [fall protection] equipment before each use.|每次使用前檢查你
 The training covers how to choose the right [fall protection] for the job.|訓練內容包括如何為工作選擇合適的墜落防護。|hot work;stored energy
 Without [fall protection], a slip on the platform can be fatal.|沒有墜落防護的話，在平台上一滑就可能致命。|hot work;stored energy
 
-@anchor point|n.|錨點（安全帶掛點）|3
+@anchor point|n.|錨點（安全帶掛點）|3|site
 Hook your harness to an [anchor point] above your head.|把安全帶掛在你頭頂上方的錨點上。|assembly point;eyewash station
 A pipe is not a safe [anchor point] unless it has been tested.|除非經過測試，否則管子不是安全的錨點。|assembly point;eyewash station
 We installed fixed [anchor points] on the roof for maintenance work.|我們在屋頂上裝設固定錨點，供保養作業使用。|assembly point;eyewash station
 Each [anchor point] must hold at least 2,300 kg.|每個錨點至少要能承受 2,300 公斤。|assembly point;eyewash station
 There was no [anchor point] near the edge, so the work was stopped.|邊緣附近沒有錨點，所以作業被叫停。|assembly point;eyewash station
 Mark each [anchor point] with a yellow tag so workers can find it.|每個錨點都用黃色吊牌標示，方便作業員找到。|assembly point;eyewash station
+Before you walk on the roof, clip your safety line to an [anchor point].|走上屋頂之前，先把安全繩扣在錨點上。|air vent;exhaust fan
+The engineer pulled on each [anchor point] to prove that it can hold a falling worker.|工程師對每個錨點做拉力測試，證明它能承受墜落的工人。|air vent;light fixture
+If you fall, the [anchor point] takes your full weight through the rope.|如果你墜落，錨點會透過繩索承受你的全部重量。|safety sign;doorbell
 
 @housekeeping#2|n.|整理整頓；環境整潔|3
 Good [housekeeping] in the workshop prevents many slips and trips.|工廠裡做好整理整頓，可以預防很多滑倒和絆倒。|ventilation;smoke
@@ -1594,3 +1718,398 @@ The doctor put the [fracture] in a cast.|醫生替骨折處打上石膏。|postu
 It's a small [fracture], but you'll still need a cast for four weeks.|骨折不嚴重，但還是得打四個星期的石膏。|bruise;cavity
 The scan showed a [fracture] in her hip after the fall.|她跌倒後，掃描顯示髖骨骨折。|cough;fever
 A [fracture] takes longer to heal than a sprain, because the bone is broken.|骨折比扭傷更久才會好，因為骨頭斷了。|bruise;toothache
+
+@safety|n.|安全|1
+For your own [safety], hold the handrail and do not run on the stairs.|為了您自身的安全，請扶好扶手，不要在樓梯上奔跑。|efficiency;salary
+The guard was put there for [safety], so nobody can touch the moving gears.|護罩是為了安全而裝的，讓人碰不到轉動的齒輪。|decoration;storage
+Everyone was led out of the burning building to [safety].|每個人都被帶離失火的大樓，到了安全的地方。|danger;emergency
+The number one goal of our [safety] team is zero accidents.|我們安全小組的首要目標是零事故。|sales;design
+Parents are worried about the [safety] of toys with small parts that children could swallow.|家長擔心那些帶有小零件、可能被孩子吞下的玩具的安全性。|speed;storage
+Never trade [safety] for speed; a few saved minutes are not worth a lost finger.|絕對不要為了速度犧牲安全，省下幾分鐘並不值得賠上一根手指。|risk;injury
+
+@electrocution|n.|觸電（致死）|1
+The power must be locked out before wiring work to prevent [electrocution].|接線作業前必須斷電上鎖，以防觸電。|suffocation;dehydration
+Using a metal ladder near overhead power lines can lead to [electrocution].|在架空電線附近使用金屬梯，可能導致觸電死亡。|drowning;sunburn
+The report gave [electrocution] as the cause of death, because he had touched a live wire.|報告指出死因是觸電，因為他碰到了帶電的電線。|heatstroke;drowning
+A ground-fault breaker cuts the current quickly and reduces the risk of [electrocution].|漏電斷路器能迅速切斷電流，降低觸電的風險。|frostbite;suffocation
+[Electrocution] is one of the main causes of death among workers who repair power lines.|觸電是電線維修人員的主要死因之一。|sunburn;overload
+Wet floors and damaged power cords together create a real danger of [electrocution].|地面潮濕加上電線破損，真的會有觸電的危險。|dehydration;amputation
+
+@no smoking|phr.|禁止吸菸|1
+The sign says "[No smoking]," so please put out your cigarette.|標示寫著「禁止吸菸」，請把香菸熄掉。|no entry;no parking
+There is strictly [no smoking] near the paint store, because a lit cigarette could start a fire.|塗料倉庫附近嚴禁吸菸，因為點燃的香菸可能引發火災。|no parking;no swimming
+"[No smoking]" signs were put up after someone found cigarette ends beside the solvent drums.|有人在溶劑桶旁發現菸蒂後，就貼上了「禁止吸菸」的標示。|no parking;no entry
+We asked for a [no smoking] room because my wife hates the smell of cigarettes.|我們要了一間禁菸房，因為我太太討厭菸味。|no entry;no parking
+This is a [no smoking] area; please use the ashtrays outside the gate.|這裡是禁菸區，請使用大門外的菸灰缸。|no littering;no entry
+The pilot turned on the [no smoking] light, so no one could light a cigarette.|機長打開了禁止吸菸的燈號，所以誰都不能點菸。|no entry;no swimming
+
+@no entry|phr.|禁止進入|1
+The red sign on the gate says "[No entry]," so we have to go around the building.|大門上的紅色標示寫著「禁止進入」，所以我們得繞過這棟樓。|no smoking;no parking
+"[No entry]" tape was put across the doorway to keep people out of the room.|門口拉起了「禁止進入」的封鎖帶，不讓人進到房間裡。|no smoking;no swimming
+There is [no entry] to the robot cell while the machine is running, so stay outside the fence.|機器運轉時禁止進入機器人作業區，請待在圍欄外。|no smoking;no parking
+He ignored the "[No entry]" sign and walked straight into the blasting area.|他無視「禁止進入」的標示，直接走進了爆破區。|no smoking;no parking
+There is [no entry] without a badge; the guard will turn you back at the door.|沒有識別證禁止進入，警衛會在門口請你回去。|no littering;no swimming
+Drivers saw the "[No entry]" sign and turned into another street.|駕駛看到「禁止進入」的標誌，就轉進了另一條街。|no smoking;no swimming
+
+@dead|adj.|死的；（電池、電路）沒電的|1
+The flashlight won't turn on because the batteries are [dead].|手電筒打不開，因為電池沒電了。|dim;tired
+Test the circuit with a meter to make sure it is [dead] before you touch any wire.|碰任何電線之前，先用電錶測試，確認電路沒電。|live;loud
+Workers found several [dead] fish in the river after the chemical spill.|化學品洩漏後，工人在河裡發現好幾條死魚。|alive;dizzy
+My phone was [dead] by noon because I forgot to charge it last night.|我昨晚忘了充電，手機中午就沒電了。|asleep;live
+The plants in the office were [dead] after two months without water.|辦公室的植物兩個月沒澆水，都死了。|fresh;asleep
+Two people were found [dead] in the building after the fire, and three others survived.|火災後，大樓裡發現兩人死亡，另外三人生還。|alive;asleep
+
+@warning label|n.|警告標籤|2
+Read the [warning label] on the bottle before you open the solvent.|打開溶劑前，請先看瓶身上的警告標籤。|safety meeting;fire drill
+The [warning label] on the press shows a hand being crushed.|壓床上的警告標籤畫著一隻被壓傷的手。|siren;toolbox talk
+We stuck a new [warning label] on the cover because the old one had faded.|舊的警告標籤已經褪色，所以我們在蓋子上貼了一張新的。|smoke detector;padlock
+Machines for Europe need the [warning labels] printed in the local language.|銷往歐洲的機器，警告標籤需要以當地語言印製。|emergency exit;safety net
+Do not peel off the [warning label]; it tells people that the surface is hot.|不要撕掉警告標籤，它提醒大家這個表面是燙的。|bandage;barcode
+The [warning label] says "High voltage," so only an electrician may open the cabinet.|警告標籤寫著「高壓電」，所以只有電工可以打開電箱。|fire alarm;backup alarm
+
+@safety sign|n.|安全標示|2
+A yellow [safety sign] with a triangle tells people to be careful.|黃色三角形的安全標示是提醒大家小心。|safety net;first aid kit
+We hung a [safety sign] at the entrance telling everyone to wear a helmet.|我們在入口掛了一面安全標示，提醒大家戴安全帽。|fire hose;safety belt
+The [safety sign] was hidden behind some boxes, so visitors could not read it.|安全標示被箱子擋住，訪客看不到上面的內容。|safety shoes;siren
+Many [safety signs] use pictures so that foreign workers can understand them too.|許多安全標示使用圖案，讓外籍移工也看得懂。|safety belt;ladder
+On a [safety sign], a blue circle means something you must do, such as wear goggles.|在安全標示上，藍色圓形代表必須做到的事，例如戴護目鏡。|safety vest;fire blanket
+The paint on the [safety sign] has faded, and nobody can read the words now.|安全標示上的漆已經褪色，現在沒人看得清楚上面的字。|earplug;safety meeting
+
+@toolbox talk|n.|（開工前的）工具箱會議；勤前安全宣導|2
+The foreman gives a ten-minute [toolbox talk] to the crew before work starts.|開工前，領班會對組員進行十分鐘的勤前安全宣導。|safety net;tool cabinet
+Today's [toolbox talk] was about using ladders safely.|今天的工具箱會議主題是安全使用梯子。|tool holder;warning label
+After the [toolbox talk], each worker signed a sheet to show that they had listened.|工具箱會議結束後，每位作業員都在表單上簽名，表示有聽過宣導。|tool change;lunch box
+During the [toolbox talk], one worker asked how to report a broken guard.|在工具箱會議中，有位作業員問護罩壞了該怎麼通報。|safety sign;tool holder
+We hold a short [toolbox talk] every morning to discuss the dangers of the day's job.|我們每天早上都開個簡短的工具箱會議，討論當天工作的危險。|tool cabinet;first aid kit
+He missed the [toolbox talk], so he did not hear about the crane work that day.|他錯過了工具箱會議，所以沒聽到當天有吊車作業。|tool change;safety belt
+
+@dust mask|n.|防塵口罩|2
+Put on a [dust mask] before you sweep the grinding area, or you will breathe in the powder.|打掃研磨區前要戴上防塵口罩，不然會吸進粉塵。|safety belt;face shield
+A [dust mask] covers your nose and mouth but does not stop gas.|防塵口罩能遮住口鼻，但擋不住氣體。|safety vest;helmet
+The [dust mask] was too loose, so wood powder got into his nose.|防塵口罩戴得太鬆，木屑粉跑進了他的鼻子。|safety shoes;earplug
+A simple [dust mask] will not protect you from paint vapor.|單純的防塵口罩沒辦法保護你不吸入油漆蒸氣。|safety net;fire door
+He pulled down his [dust mask] to speak and started coughing in the dusty air.|他拉下防塵口罩說話，結果在滿是粉塵的空氣中咳了起來。|safety belt;safety shoes
+Throw away the [dust mask] when it becomes hard to breathe through.|防塵口罩戴到呼吸困難時，就要丟掉換新的。|fire hose;goggles
+
+@fire hazard|n.|火災危險；易燃隱患|2
+Oily rags in an open box are a [fire hazard] because they can heat up by themselves.|把沾油的抹布放在開口的箱子裡有火災危險，因為它們會自行發熱。|fire exit;fire drill
+Too many plugs in one socket can become a [fire hazard].|一個插座插太多插頭，可能造成火災危險。|fire alarm;fire station
+The inspector said the stacks of cardboard near the heater were a [fire hazard].|檢查員說，暖氣旁堆放的紙箱是火災隱患。|fire door;fire drill
+Dry grass around the gas tank is a [fire hazard], so we cut it every month.|瓦斯槽周圍的乾草是火災隱患，所以我們每個月都會割草。|fire hydrant;fire escape
+To remove the [fire hazard], we moved the paint cans away from the welding area.|為了排除火災隱患，我們把油漆罐搬離了焊接區。|fire alarm;fire exit
+Sparks from the grinder create a [fire hazard] when there is solvent nearby.|附近有溶劑時，砂輪機的火花會造成火災危險。|fire drill;fire extinguisher
+
+@fire escape|n.|逃生梯|2
+The [fire escape] is on the outside of the building and leads down to the parking lot.|逃生梯在大樓外側，往下通到停車場。|fire extinguisher;smoke detector
+When smoke filled the hallway, they climbed down the [fire escape].|走廊充滿濃煙時，他們爬下了逃生梯。|fire alarm;fire blanket
+Do not put plants or bicycles on the [fire escape], because people need the steps to get out.|不要在逃生梯上放植物或腳踏車，因為大家逃生時需要用到這些階梯。|fire engine;fire hydrant
+The metal steps of the old [fire escape] have started to rust.|老舊逃生梯的金屬台階已經開始生鏽了。|fire hose;fire alarm
+There are two ways down from this floor: the main stairs and the [fire escape].|從這層樓下去有兩條路：主樓梯和逃生梯。|fire hydrant;fire drill
+A window in each room opens onto the [fire escape], so guests can climb out.|每個房間都有一扇窗通往逃生梯，房客可以從那裡爬出去。|fire engine;fire blanket
+
+@suffocate|v.|窒息|2
+Without fresh air, a person can [suffocate] inside a closed tank.|沒有新鮮空氣，人可能會在密閉的槽體內窒息。|starve;drown
+Keep plastic bags away from babies so they do not [suffocate].|塑膠袋要遠離嬰兒，以免他們窒息。|sneeze;freeze
+Leaking nitrogen pushed out the oxygen, and two workers nearly [suffocated].|外洩的氮氣把氧氣擠出，兩名作業員差點窒息。|sweat;starve
+The workers were buried in grain and [suffocated] before help could arrive.|工人被穀物掩埋，在救援抵達前就窒息了。|slip;sneeze
+It was so hot and crowded in the elevator that I felt I was [suffocating].|電梯裡又熱又擠，我覺得自己快要窒息了。|freeze;starve
+Thick smoke can [suffocate] people long before the flames reach them.|在火焰燒到人之前，濃煙早就能使人窒息。|freeze;drown
+
+@gas detector|n.|氣體偵測器|2
+The [gas detector] started beeping when it found methane in the pit.|氣體偵測器在坑內偵測到甲烷，開始發出嗶嗶聲。|gas cylinder;gas station
+Lower a [gas detector] into the tank to check the air before anyone goes in.|任何人進入之前，先把氣體偵測器垂降到槽內檢測空氣。|gas mask;smoke
+Clip the [gas detector] to your collar so that it measures the air you breathe.|把氣體偵測器夾在衣領上，才能測到你所呼吸的空氣。|gas cylinder;gas pump
+The [gas detector] showed that the oxygen level was too low.|氣體偵測器顯示氧氣濃度過低。|gas mask;fire extinguisher
+We calibrate each [gas detector] regularly so that its readings can be trusted.|我們定期校正每一台氣體偵測器，確保讀數可靠。|gas station;gas mask
+A wall-mounted [gas detector] will sound an alarm if hydrogen leaks in this room.|如果這個房間有氫氣外洩，壁掛式的氣體偵測器會發出警報。|gas cylinder;safety vest
+
+@poison|n./v.|毒藥；使中毒|2|med
+Rat [poison] must be kept away from food and children.|老鼠藥必須遠離食物和孩童。|medicine;perfume
+The skull on the bottle means that it contains [poison].|瓶子上的骷髏頭代表裡面裝的是毒藥。|juice;vitamin
+Carbon monoxide can [poison] people without any smell to warn them.|一氧化碳會使人中毒，而且沒有任何氣味可以示警。|heal;feed
+Someone had put [poison] in the food, and two dogs died.|有人在食物裡下毒，兩隻狗因此死亡。|vitamin;sugar
+The chemicals from the old mine [poisoned] the river and killed the fish.|舊礦場的化學物質毒害了河川，造成魚群死亡。|feed;clean
+If someone swallows [poison], call for medical help at once and keep the bottle.|如果有人吞下毒物，要立刻求助就醫，並保留瓶子。|water;juice
+Call for help at once if a child drinks rat [poison].|如果孩子喝下老鼠藥，要立刻求救。|vitamin;soup
+Some wild mushrooms contain a [poison] that can kill you.|有些野菇含有會致命的毒素。|vitamin;flavor
+The bad oysters [poisoned] six guests, and they were all taken to the hospital.|壞掉的生蠔讓六位客人中毒，全被送到醫院。|cure;vaccinate
+
+@poisonous|adj.|有毒的（生物、物質）|2
+Do not eat wild mushrooms, because many of them are [poisonous].|不要吃野生菇類，因為很多都有毒。|delicious;nutritious
+The snake is [poisonous], so stay back and call the fire department.|這條蛇有毒，請退後並打電話給消防隊。|harmless;friendly
+Mixing bleach with acid produces a [poisonous] gas.|把漂白水和酸混合會產生有毒氣體。|harmless;delicious
+The leaves of this plant are [poisonous] and can make a dog very sick.|這種植物的葉子有毒，可能讓狗病得很重。|nutritious;edible
+The firefighters wore air tanks because the smoke was [poisonous].|因為濃煙有毒，消防員都背著空氣瓶。|fresh;harmless
+Mercury is a [poisonous] metal, so it is no longer used in most thermometers.|水銀是有毒的金屬，所以大多數溫度計已不再使用。|harmless;nutritious
+
+@work-related|adj.|與工作有關的；職業性的|2
+His back pain is [work-related]; it started after he spent months lifting heavy boxes at the factory.|他的背痛與工作有關，是在工廠搬了好幾個月的重箱子後開始的。|inherited;imaginary
+He was hurt on the job, so the company treated it as a [work-related] injury and paid his medical bills.|他是在工作時受傷的，所以公司認定為職業傷害，並支付了他的醫療費用。|sports;childhood
+Hearing loss is a common [work-related] illness in noisy factories.|在吵雜的工廠，聽力受損是常見的職業病。|contagious;inherited
+Please use this phone only for [work-related] calls, not for chatting with friends.|這支電話請只用來打公務電話，不要跟朋友聊天。|personal;funny
+The report counts only [work-related] accidents, not those that happen at home.|這份報告只計算與工作有關的事故，不包括在家發生的。|domestic;childhood
+Is this trip [work-related], or are you just going on vacation?|你這趟是出差，還是純粹去度假？|relaxing;personal
+
+@safety rule|n.|安全規定|1
+The first [safety rule] in our shop is to turn off the machine before cleaning it.|我們工廠的第一條安全規定，就是清潔機器前要先關機。|sales target;safety net
+He broke a [safety rule] by taking off his goggles while grinding.|他在研磨時拿下護目鏡，違反了安全規定。|world record;safety vest
+Every [safety rule] on this list was written after a real accident.|這份清單上的每一條安全規定，都是在真實事故發生後訂的。|fire hose;safety shoes
+Visitors must follow the same [safety rules] as our own workers.|訪客必須和我們自己的員工遵守同樣的安全規定。|safety shoes;fire hose
+There is a strict [safety rule] against using a phone while driving a forklift.|公司有一條嚴格的安全規定，禁止開堆高機時使用手機。|fire alarm;safety belt
+Nobody may ignore the [safety rules], not even the boss.|任何人都不能無視安全規定，連老闆也不例外。|personal life;spare time
+
+@rescue team|n.|救援隊|1
+The [rescue team] pulled two workers out of the collapsed tunnel.|救援隊從坍塌的隧道裡救出兩名工人。|sales team;assembly line
+Call the [rescue team] instead of entering the tank to save him yourself.|請呼叫救援隊，不要自己進入槽體救他。|cleaning staff;sales team
+The [rescue team] used dogs to search for people under the rubble.|救援隊用搜救犬尋找瓦礫下的受困者。|design team;football team
+A mountain [rescue team] carried the injured hiker down on a stretcher.|山區救援隊用擔架把受傷的登山客抬下山。|sales team;assembly line
+Before the confined space job, we made sure a [rescue team] was standing by with ropes and breathing gear.|局限空間作業前，我們確認救援隊已帶著繩索和呼吸裝備待命。|design team;football team
+The [rescue team] reached the trapped miners after digging for two days.|救援隊挖了兩天，才抵達受困礦工的位置。|marketing team;cleaning staff
+
+@fire blanket|n.|滅火毯|2
+Cover the burning pan with a [fire blanket] and turn off the gas.|用滅火毯蓋住起火的鍋子，然後關掉瓦斯。|fire hydrant;fire alarm
+A [fire blanket] works by keeping air away from the flames.|滅火毯的原理是把空氣和火焰隔開。|smoke detector;fire hose
+His clothes caught fire, so a coworker wrapped him in a [fire blanket].|他的衣服著火了，同事便用滅火毯把他裹住。|fire hose;fire exit
+We hang [fire blankets] over nearby machines to stop welding sparks.|我們在附近的機器上披掛滅火毯，擋住焊接火花。|fire extinguisher;smoke detector
+Pull the two tabs to unfold the [fire blanket] quickly.|拉下兩條拉帶，就能快速攤開滅火毯。|fire hydrant;fire door
+Never use water on burning oil; put a [fire blanket] over it instead.|油起火時絕對不要用水，要改用滅火毯蓋住。|fire engine;first aid kit
+
+@unsafe act|n.|不安全行為|2
+Reaching into a running machine is an [unsafe act], even if you do it quickly.|把手伸進運轉中的機器是不安全行為，就算動作很快也一樣。|electrical outlet;emergency exit
+Standing on a chair instead of a ladder is an [unsafe act] we see every week.|不用梯子而站在椅子上，是我們每週都會看到的不安全行為。|emergency exit;evacuation route
+The accident was caused by an [unsafe act]: the worker had removed the guard on purpose.|事故是不安全行為造成的：作業員故意拆掉了護罩。|assembly line;emergency exit
+Correct an [unsafe act] politely, and explain how the person could get hurt.|糾正不安全行為時要有禮貌，並說明對方可能怎麼受傷。|electrical hazard;emergency light
+Horseplay around machines is an [unsafe act], so the supervisor stopped the two workers at once.|在機器旁嬉鬧是不安全行為，所以主管立刻制止了那兩名作業員。|emergency contact;evacuation route
+Not wearing a harness on the roof was clearly an [unsafe act] by the worker.|在屋頂上不繫安全帶，顯然是那名工人的不安全行為。|emergency light;electrical hazard
+
+@unsafe condition|n.|不安全狀態|2
+A wet floor with no warning sign is an [unsafe condition] that must be fixed.|地面濕滑又沒有警告標示，是必須改善的不安全狀態。|unsafe act;emergency exit
+Report any [unsafe condition], such as a broken guard or a loose handrail.|發現護罩損壞、扶手鬆動等不安全狀態，請立即通報。|safety device;unsafe act
+Poor lighting in the stairwell is an [unsafe condition], not a mistake by the worker.|樓梯間照明不足屬於不安全狀態，而不是作業員的過失。|unsafe act;emergency number
+The inspector found one [unsafe condition] in the shop: a power cord with bare wires.|檢查員在廠內發現一項不安全狀態：一條電線裸露的電源線。|safety procedure;safety rule
+We took photos of each [unsafe condition] before and after the repair.|每一項不安全狀態，我們在修復前後都拍了照。|toolbox talk;fire drill
+A missing floor cover created an [unsafe condition] that nobody noticed for days.|地板蓋板不見，造成了不安全狀態，好幾天都沒人注意到。|emergency exit;evacuation route
+
+@safety distance|n.|安全距離|2
+Keep a [safety distance] of at least two meters from the forklift while it is moving.|堆高機移動時，請保持至少兩公尺的安全距離。|safety meeting;safety procedure
+The fence was built too close to the press, so the [safety distance] was not enough.|圍欄離壓床太近，安全距離不足。|safety training;safety belt
+The faster the machine closes, the longer the [safety distance] between the light curtain and the die must be.|機器閉合得越快，光柵與模具之間的安全距離就必須越長。|safety net;safety device
+The [safety distance] was measured from the light curtain to the nearest moving part.|安全距離是從光柵量到最近的可動部件。|safety training;safety sign
+On a wet road, drivers should leave a longer [safety distance] behind the car ahead.|在濕滑的路上，駕駛人應與前車保持更長的安全距離。|safety belt;safety procedure
+A yellow line on the floor marks the [safety distance] around the robot.|地上的黃線標示出機器人周圍的安全距離。|safety training;safety meeting
+
+@safety meeting|n.|安全會議|2
+The monthly [safety meeting] will be held in Room 3 at ten o'clock.|每月的安全會議將於十點在三號會議室舉行。|safety distance;safety net
+At the [safety meeting], we discussed the accident that happened last Friday.|我們在安全會議上討論了上週五發生的事故。|safety distance;safety factor
+Please send me the minutes of yesterday's [safety meeting].|請把昨天安全會議的會議紀錄寄給我。|safety device;safety vest
+All department heads must attend the [safety meeting] every month.|所有部門主管每個月都必須出席安全會議。|safety rule;safety distance
+The workers raised three problems during the [safety meeting], and all were solved within a week.|員工在安全會議中提出三個問題，全都在一週內解決了。|safety sign;safety shoes
+The [safety meeting] was postponed because the plant manager was abroad.|因為廠長人在國外，安全會議延期了。|safety distance;safety belt
+
+@safe work procedure|n.|安全作業程序|2
+Read the [safe work procedure] step by step before you change the grinding wheel.|更換砂輪前，請逐步閱讀安全作業程序。|high-visibility vest;lockout device
+We wrote a [safe work procedure] for lifting the mold, with photos of every step.|我們為吊模作業編寫了安全作業程序，每個步驟都附上照片。|near miss;safety device
+The [safe work procedure] says to lock out the power first and then test it.|安全作業程序規定要先斷電上鎖，然後進行測試。|safety distance;lockout device
+When the machine was changed, the [safe work procedure] had to be rewritten too.|機器改造後，安全作業程序也必須重新撰寫。|emergency exit;spare part
+New workers must follow the [safe work procedure] and not take shortcuts.|新進人員必須遵照安全作業程序，不可以走捷徑。|high-visibility vest;personal opinion
+Each [safe work procedure] lists the tools, the dangers, and the correct order of the steps.|每份安全作業程序都會列出工具、危險以及正確的步驟順序。|safety device;fire drill
+
+@job hazard analysis|n.|作業危害分析|2
+A [job hazard analysis] breaks a task into steps and lists what could go wrong in each one.|作業危害分析會把工作拆成幾個步驟，列出每一步可能出錯的地方。|job interview;job description
+We did a [job hazard analysis] before the roof work and found that falls were the main danger.|屋頂作業前我們做了作業危害分析，發現主要的危險是墜落。|job interview;job offer
+The [job hazard analysis] showed that workers' hands could be crushed in step three.|作業危害分析顯示，作業員的手在第三步驟可能被壓傷。|job application;payroll
+After the accident, the team updated the [job hazard analysis] to include the risk of burns.|事故後，小組更新了作業危害分析，把燒燙傷的風險納入。|job offer;business card
+Ask the operators to help with the [job hazard analysis], because they know the dangers of the work best.|請操作員協助進行作業危害分析，因為他們最了解這項工作的危險。|job interview;performance review
+No crane lift may start until the [job hazard analysis] has been signed by the supervisor.|作業危害分析未經主管簽名前，不得開始吊掛作業。|job application;job advertisement
+
+@steel-toe boots|n.|鋼頭鞋|2
+A heavy bar fell on his foot, but his [steel-toe boots] saved his toes.|一根重鐵棒掉到他腳上，還好鋼頭鞋保住了他的腳趾。|safety glasses;leather gloves
+Put on [steel-toe boots] instead of sneakers before you enter the warehouse.|進入倉庫前，請把運動鞋換成鋼頭鞋。|earmuffs;safety glasses
+My feet hurt because my new [steel-toe boots] are one size too small.|我的腳很痛，因為新的鋼頭鞋小了一號。|leather gloves;ear protection
+[Steel-toe boots] protect your feet when you handle heavy castings.|搬運沉重的鑄件時，鋼頭鞋能保護你的腳。|earmuffs;goggles
+He tied the laces of his [steel-toe boots] tightly before work.|上工前他把鋼頭鞋的鞋帶綁緊。|leather gloves;earmuffs
+We lend [steel-toe boots] in several sizes to visitors who come in sandals.|訪客若穿涼鞋來，我們會借他們各種尺寸的鋼頭鞋。|safety glasses;ear protection
+
+@cut-resistant gloves|n.|防割手套|2
+Keep your palms safe with [cut-resistant gloves] when you carry sheet metal with sharp edges.|搬運邊緣銳利的鈑金時，請戴上防割手套保護手掌。|safety shoes;ear protection
+The knife slipped, but his [cut-resistant gloves] saved his fingers.|刀子滑掉了，幸好防割手套保住了他的手指。|safety glasses;steel-toe boots
+[Cut-resistant gloves] protect your hands from blades, but not from chemicals.|防割手套能保護雙手不被刀刃割傷，但不能防化學品。|goggles;steel-toe boots
+Do not use [cut-resistant gloves] near a rotating drill, because they can catch and pull your hand in.|不要在旋轉的鑽頭附近戴防割手套，因為手套可能被勾住，把手捲進去。|safety shoes;safety glasses
+She put on [cut-resistant gloves] before picking up the broken glass.|她戴上防割手套後才撿起碎玻璃。|earmuffs;sunglasses
+After a worker cut his palm, the company bought [cut-resistant gloves] for the whole packing team.|有作業員割傷手掌後，公司幫整個包裝組買了防割手套。|earmuffs;safety glasses
+
+@welding mask|n.|電焊面罩|2
+Lower your [welding mask] before you strike the arc.|起弧前先把電焊面罩放下來。|safety belt;earplug
+The dark glass in the [welding mask] protects your eyes from the bright arc.|電焊面罩上的深色玻璃能保護眼睛不受強烈弧光傷害。|dust mask;earplug
+He looked at the arc without a [welding mask], and his eyes hurt all night.|他沒戴電焊面罩就看著電弧，眼睛痛了一整晚。|safety belt;dust mask
+The lens of this [welding mask] turns dark by itself as soon as the arc starts.|這款電焊面罩的鏡片在起弧瞬間會自動變暗。|safety harness;gas mask
+Anyone helping the welder should also wear a [welding mask] to avoid eye burns.|協助焊工的人也應該戴電焊面罩，以免眼睛灼傷。|safety harness;dust mask
+She lifted her [welding mask] to check the finished bead.|她掀起電焊面罩，檢查焊好的焊道。|fire blanket;safety belt
+
+@electrical hazard|n.|電氣危害；觸電危險|2
+A damaged power cord is an [electrical hazard] and must be replaced at once.|破損的電源線有觸電危險，必須立刻更換。|electrical outlet;electric motor
+Water near the control cabinet creates an [electrical hazard].|控制箱附近有水會造成電氣危害。|electric motor;emergency exit
+The lightning symbol on the door warns of an [electrical hazard].|門上的閃電符號是在警告有觸電危險。|earthquake;emergency exit
+Only a trained electrician should work where there is an [electrical hazard].|有觸電危險的地方，只能由受過訓練的電工作業。|emergency exit;assembly line
+Bare wires hanging from the ceiling are a serious [electrical hazard].|從天花板垂下的裸露電線是嚴重的電氣危害。|electrical outlet;chemical burn
+Grounding the machine frame reduces the [electrical hazard] to the operator.|機架接地可以降低操作員觸電的危險。|electric motor;power supply
+
+@biohazard|n.|生物危害|2
+Used needles are a [biohazard] and must go into a special yellow box.|用過的針頭屬於生物危害，必須丟進專用的黃色盒子。|fire hazard;souvenir
+The [biohazard] symbol on the bag means that it may contain germs.|袋子上的生物危害標誌表示裡面可能有病菌。|electrical hazard;laser
+Treat any spilled blood as a [biohazard] and clean it up with gloves on.|任何濺出的血液都要當成生物危害處理，戴上手套清理。|fire hazard;first aid
+The lab keeps virus samples behind a door marked "[Biohazard]."|實驗室把病毒樣本放在標有「生物危害」的門後。|souvenir;no parking
+Waste from the hospital's infection ward is collected separately as a [biohazard].|醫院感染病房的廢棄物被列為生物危害，分開收集。|fire hazard;spare part
+Workers who clean sewers may face a [biohazard] from bacteria in the dirty water.|清理下水道的工人可能面臨髒水中細菌的生物危害。|laser;fire hazard
+
+@chemical burn|n.|化學性灼傷|2
+The acid splashed on his arm and caused a [chemical burn].|酸液濺到他的手臂，造成化學性灼傷。|sunburn;hearing loss
+Rinse a [chemical burn] with plenty of running water right away.|遇到化學性灼傷，要立刻用大量清水沖洗。|broken bone;hearing loss
+Long gloves prevent [chemical burns] when you handle strong cleaners.|處理強力清潔劑時，長手套可以防止化學性灼傷。|heatstroke;sunburn
+Wet cement can cause a [chemical burn] if it stays on your skin for hours.|濕水泥如果在皮膚上停留好幾小時，可能造成化學性灼傷。|broken bone;fever
+She got a [chemical burn] on her hand from a leaking battery.|漏液的電池讓她的手受到化學性灼傷。|sunburn;splinter
+The doctor treated the [chemical burn] that the worker got from a caustic soda leak.|醫生治療了作業員因燒鹼外洩而受的化學性灼傷。|sunburn;food poisoning
+
+@evacuation route|n.|疏散路線|2
+The map on the wall shows the [evacuation route] from this room to the parking lot.|牆上的地圖標示了從這個房間到停車場的疏散路線。|fire extinguisher;tour group
+Keep the [evacuation route] clear, so people can get out quickly in an emergency.|疏散路線要保持暢通，緊急時大家才能迅速離開。|emergency contact;speed limit
+Green arrows on the floor mark the [evacuation route] to the exit.|地上的綠色箭頭標示出通往出口的疏散路線。|fire drill;fire alarm
+The main [evacuation route] was blocked by smoke, so they used the back stairs.|主要疏散路線被濃煙擋住，所以他們改走後面的樓梯。|emergency light;fire drill
+Learn two [evacuation routes] in case one of the doors cannot be opened.|要記住兩條疏散路線，以防其中一扇門打不開。|emergency number;fire alarm
+On the first day, new employees walk the [evacuation route] all the way to the meeting point outside.|報到第一天，新進員工要沿著疏散路線走一遍，一路走到室外集合點。|delivery truck;fire drill
+
+@oxygen deficiency|n.|缺氧|2
+[Oxygen deficiency] in the tank made him pass out within seconds.|槽內缺氧，讓他幾秒內就昏倒了。|sunburn;overtime
+A nitrogen leak can cause [oxygen deficiency] in a small closed room.|氮氣外洩可能造成密閉小房間缺氧。|overexertion;high voltage
+Rust uses up air, so [oxygen deficiency] is a hidden danger in old steel tanks.|生鏽會消耗空氣中的氧，所以缺氧是舊鋼槽裡看不見的危險。|high voltage;hearing loss
+The detector warned of [oxygen deficiency], so nobody was allowed into the pit.|偵測器發出缺氧警告，因此不准任何人進入坑內。|noise;overtime
+Blow fresh air into the manhole to prevent [oxygen deficiency].|把新鮮空氣吹進人孔，以防缺氧。|electric shock;noise
+Under Taiwan's rules, air with less than 18 percent oxygen is treated as [oxygen deficiency].|依台灣的規定，空氣中氧氣濃度未滿 18% 就視為缺氧。|overexertion;overload
+
+@backup alarm|n.|倒車警示音|2
+The forklift's [backup alarm] beeps whenever it moves in reverse.|堆高機只要倒退，倒車警示音就會響。|smoke detector;seat belt
+He did not hear the [backup alarm] and was almost hit by the truck behind him.|他沒聽到倒車警示音，差點被後方的卡車撞到。|traffic light;brake light
+The driver put the truck in reverse, but the [backup alarm] made no sound.|駕駛打了倒車檔，但倒車警示音沒有響。|rear mirror;headlight
+Walk away from the vehicle when you hear its [backup alarm].|聽到車輛的倒車警示音時，請離開車旁。|parking space;warning label
+The [backup alarm] is so loud that neighbors complain about the trucks reversing at night.|倒車警示音太大聲，鄰居抱怨卡車在夜裡倒車。|headlight;driver's license
+Our daily forklift check includes the horn, the lights, and the [backup alarm].|我們每天的堆高機檢查包括喇叭、車燈和倒車警示音。|driver's license;fire drill
+
+@overexertion|n.|用力過度|2
+He hurt his back from [overexertion] while trying to lift a motor by himself.|他想獨自抬起馬達，結果用力過度傷了背。|electric shock;laziness
+Use a hoist for heavy parts to avoid injuries from [overexertion].|搬重物要使用吊具，以免用力過度而受傷。|noise;radiation
+[Overexertion] on a hot day can quickly lead to heatstroke.|大熱天用力過度，很快就可能中暑。|relaxation;ventilation
+Pushing a heavy cart up a ramp all day is a typical cause of [overexertion].|整天把沉重的推車推上斜坡，是用力過度的典型原因。|electrocution;poisoning
+The doctor said it was only [overexertion] and told the runner to rest for a few days.|醫生說只是用力過度，要那位跑者休息幾天。|laziness;electrocution
+Team lifting prevents [overexertion] by sharing the load among several people.|多人搬運由幾個人分擔重量，可以避免用力過度。|radiation;corrosion
+
+@repetitive strain injury|n.|重複性勞損|2
+Turning the same screwdriver thousands of times a day gave her a [repetitive strain injury].|每天轉動同一把螺絲起子幾千次，讓她得了重複性勞損。|chemical burn;sunburn
+Rotating workers between stations lowers the risk of [repetitive strain injury].|讓作業員在不同站別輪調，可以降低重複性勞損的風險。|chemical burn;food poisoning
+Typing all day without breaks may cause a [repetitive strain injury] in your wrist.|整天打字不休息，可能造成手腕的重複性勞損。|sunburn;chemical burn
+A [repetitive strain injury] develops slowly, from doing the same movement over and over.|重複性勞損是因為一再重複同樣的動作而慢慢形成的。|broken bone;chemical burn
+An electric driver with a better grip reduced [repetitive strain injuries] on the assembly line.|換用握把更好的電動起子後，組裝線上的重複性勞損減少了。|food poisoning;hearing loss
+Her [repetitive strain injury] came from ten years of the same hand motion at the packing station.|她的重複性勞損，是十年來在包裝站重複同一個手部動作造成的。|food poisoning;sunburn
+
+@amputation|n.|截肢；斷指|2
+A press without a guard can cause the [amputation] of a finger.|沒有護罩的壓床可能造成手指截斷。|vaccination;recovery
+After the [amputation], he learned to walk with an artificial leg.|截肢之後，他學會用義肢走路。|inspection;vaccination
+His leg was so badly crushed that [amputation] was the only way to save his life.|他的腿被壓得太嚴重，截肢是保住性命的唯一辦法。|exercise;vaccination
+The company must report any [amputation], even if only a fingertip was cut off.|任何斷指事故公司都必須通報，就算只截斷一小段指尖也一樣。|sunburn;sprain
+Doctors hope to avoid [amputation] by treating the infected foot early.|醫生希望及早治療感染的腳，避免截肢。|recovery;vaccination
+The saw blade caused the [amputation] of two of his fingers.|鋸片造成他兩根手指截斷。|dehydration;recovery
+
+@safety culture|n.|安全文化|2
+In a strong [safety culture], workers speak up when they see danger, and managers listen.|在良好的安全文化中，員工看到危險會說出來，主管也願意聆聽。|safety net;safety factor
+Punishing people who report mistakes will destroy the [safety culture].|處罰通報錯誤的人，會破壞安全文化。|safety distance;safety valve
+Building a [safety culture] takes years, because habits and attitudes change slowly.|建立安全文化需要好幾年，因為習慣和態度改變得很慢。|safety fence;safety vest
+Our [safety culture] improved after the bosses began to follow the rules themselves.|老闆們開始以身作則遵守規定後，我們的安全文化改善了。|safety distance;safety glasses
+A poster alone cannot create a [safety culture]; people must believe that safety matters.|光靠海報無法建立安全文化，大家必須真心相信安全很重要。|safety sign;safety belt
+The survey asked workers what they think about the company's [safety culture].|這份問卷詢問員工對公司安全文化的看法。|safety pin;safety distance
+
+@near-miss report|n.|虛驚事件通報|2
+Nobody was hurt when the box fell, but he still wrote a [near-miss report].|箱子掉下來時沒有人受傷，但他還是寫了虛驚事件通報。|sick note;resignation letter
+A [near-miss report] tells us about an accident that almost happened.|虛驚事件通報讓我們知道一件差點發生的事故。|sales report;cover letter
+We received a [near-miss report] about a forklift that stopped just before hitting a worker.|我們收到一份虛驚事件通報，說有台堆高機在快撞到作業員前才停住。|financial report;weather report
+The number of [near-miss reports] went up because workers were no longer afraid to speak out.|虛驚事件通報的件數增加了，因為員工不再害怕說出來。|weather report;business card
+Each [near-miss report] helps us fix a danger before someone really gets hurt.|每一份虛驚事件通報，都能幫我們在真的有人受傷前排除危險。|sales report;pay slip
+You can send a [near-miss report] without your name if you are worried about being blamed.|如果擔心被責怪，你可以匿名提出虛驚事件通報。|job application;cover letter
+
+@emergency shower|n.|緊急沖淋設備|2
+Acid splashed all over his body, so he ran to the [emergency shower] and pulled the handle.|酸液濺得他全身都是，他趕緊跑到緊急沖淋設備拉下拉桿。|emergency light;emergency contact
+Stand under the [emergency shower] for at least 15 minutes after a large chemical splash.|身上大面積濺到化學品後，要在緊急沖淋設備下沖洗至少 15 分鐘。|emergency light;first aid kit
+We test the water flow of the [emergency shower] every week.|我們每週都會測試緊急沖淋設備的出水量。|emergency exit;fire blanket
+Take off the wet clothes while you are under the [emergency shower].|在緊急沖淋設備下沖水時，要同時脫掉沾濕的衣服。|emergency exit;fire extinguisher
+The [emergency shower] must be close to the place where the acid is handled.|緊急沖淋設備必須設在靠近處理酸液的地方。|emergency number;emergency contact
+The floor around the [emergency shower] was wet after the monthly test.|每月測試之後，緊急沖淋設備周圍的地板都是濕的。|emergency light;fire alarm
+
+@lone worker|n.|單獨作業人員|2
+A [lone worker] must call the control room every hour to say that everything is fine.|單獨作業人員必須每小時打電話給控制室回報平安。|rescue team;tour guide
+If a [lone worker] faints, no one is there to help.|單獨作業人員如果昏倒，旁邊沒有人能幫忙。|team leader;security camera
+The alarm on his belt goes off when a [lone worker] stops moving for too long.|單獨作業人員太久沒有動作時，腰帶上的警報器就會響。|stray dog;rescue team
+The night guard is a [lone worker], because nobody else stays in the building after ten.|夜間警衛是單獨作業人員，因為十點後大樓裡沒有其他人。|team leader;day shift
+The company does not let a [lone worker] enter a tank; there must always be a watcher outside.|公司不允許單獨作業人員進入槽體，外面一定要有監視人員。|gas detector;fire engine
+We gave each [lone worker] a radio, since they work far from everyone else.|我們發給每位單獨作業人員一台無線電，因為他們工作的地方離大家很遠。|office clerk;day shift
+
+@lockout device|n.|上鎖裝置|2
+Put a [lockout device] on the breaker so that nobody can turn the power back on.|在斷路器上裝上鎖裝置，讓別人無法重新送電。|light switch;smoke detector
+The red [lockout device] fits over the valve handle and is held shut with a padlock.|紅色的上鎖裝置套在閥門把手上，再用掛鎖鎖住。|safety vest;gas detector
+Only the person who put on the [lockout device] may take it off.|只有裝上這個上鎖裝置的人，才能把它拆下來。|safety net;fire alarm
+Each mechanic has his own [lockout device] with his name and photo on the tag.|每位技工都有自己的上鎖裝置，吊牌上有姓名和照片。|warning light;fire door
+The maintenance team forgot the [lockout device], and someone started the machine during the repair.|維修小組忘了裝上鎖裝置，結果維修期間有人啟動了機器。|spill kit;smoke detector
+This [lockout device] covers the plug, so it cannot be pushed into the socket.|這個上鎖裝置會包住插頭，讓它無法插進插座。|warning label;backup alarm
+
+@defibrillator|n.|電擊器（AED）|2
+His heart stopped, so she used the [defibrillator] on the wall to give him a shock.|他的心跳停了，她就用牆上的電擊器對他電擊。|fire extinguisher;stretcher
+Follow the voice of the [defibrillator] and place the two pads on the bare chest.|依照電擊器的語音指示，把兩片貼片貼在裸露的胸部。|bandage;thermometer
+Stand back and do not touch the patient while the [defibrillator] is giving a shock.|電擊器放電時要退開，不要碰觸病患。|stretcher;wheelchair
+The [defibrillator] checks the heart rhythm and decides whether a shock is needed.|電擊器會分析心律，判斷是否需要電擊。|stretcher;thermometer
+Check the battery and the pads of the [defibrillator] every month.|每個月都要檢查電擊器的電池和貼片。|bandage;stretcher
+Start CPR while someone else runs to get the [defibrillator].|先開始做心肺復甦術，請另一個人跑去拿電擊器。|thermometer;wheelchair
+
+@spill kit|n.|洩漏處理組|2
+Use the [spill kit] to soak up the oil before it reaches the drain.|在油流到排水口之前，用洩漏處理組把油吸起來。|first aid kit;fire alarm
+The [spill kit] contains absorbent pads, gloves, and waste bags.|洩漏處理組裡有吸附墊、手套和廢棄物袋。|fire hydrant;tool cabinet
+A drum of coolant fell over, so we grabbed the [spill kit] to soak it up.|一桶切削液翻倒了，我們趕緊拿洩漏處理組來吸。|first aid kit;fire extinguisher
+Keep a [spill kit] near the place where chemicals are poured.|在倒化學品的地方附近放一套洩漏處理組。|lunch box;suggestion box
+After cleaning up the leak, refill the [spill kit] with new absorbent pads.|清理完洩漏後，要補充洩漏處理組裡的吸附墊。|fire extinguisher;first aid kit
+The driver put a [spill kit] in the truck in case the acid drums leaked.|司機在卡車上放了一套洩漏處理組，以防酸液桶外漏。|smoke detector;job application
+
+@buddy system|n.|兩人同行制|2
+With the [buddy system], two people always work together and watch out for each other.|採用兩人同行制，就是兩個人一定一起工作、互相照應。|night shift;warning light
+We use the [buddy system] for work at night, so that no one is ever alone.|夜間作業我們採用兩人同行制，這樣就不會有人落單。|fire alarm;suggestion box
+On hot days, the [buddy system] helps workers notice signs of heatstroke in their partner.|天氣熱的時候，兩人同行制能幫作業員注意到夥伴的中暑徵兆。|air conditioner;emergency light
+Under the [buddy system], your partner stays with you from the start to the end of the job.|在兩人同行制之下，夥伴從作業開始到結束都會跟你在一起。|weather forecast;dress code
+The [buddy system] saved him, because his partner called for help when he passed out.|兩人同行制救了他，因為他昏倒時夥伴馬上求救。|dress code;fire alarm
+Divers follow the [buddy system] and never go underwater alone.|潛水員遵行兩人同行制，絕不單獨下水。|traffic light;fire drill
+
+@fire brigade|n.|消防隊；自衛消防編組|2
+The [fire brigade] arrived in ten minutes and put out the flames.|消防隊十分鐘內抵達，並撲滅了火勢。|cleaning staff;fire station
+Leave the building first, and then call the [fire brigade].|先離開大樓，再打電話給消防隊。|fire escape;fire alarm
+Our factory has its own [fire brigade], and its members practice with hoses every month.|我們工廠有自己的消防編組，成員每個月都會練習使用消防水帶。|fire hydrant;fire insurance
+Because the ladder was too short, the [fire brigade] could not reach the top floor.|因為梯子太短，消防隊搆不到頂樓。|fire station;security camera
+Three workers joined the plant's [fire brigade] and learned to use breathing equipment.|三名員工加入了工廠的自衛消防編組，學習使用呼吸裝備。|fire escape;football team
+We gave the [fire brigade] a map showing where the solvents are stored.|我們給了消防隊一張地圖，標示溶劑存放的位置。|fire blanket;fire hydrant
+
+@hot surface|n.|高溫表面|2
+Wear thick gloves, because you may touch a [hot surface] near the oven.|請戴厚手套，因為你可能會碰到烤爐附近的高溫表面。|wet floor;low ceiling
+Paper left on a [hot surface] can catch fire.|紙張放在高溫表面上可能會起火。|wet floor;smooth road
+The label shows wavy lines over a hand to warn of a [hot surface].|標籤上畫著手和波浪線，警告有高溫表面。|slippery floor;low ceiling
+He burned his palm on a [hot surface] while changing the mold.|他換模時手掌碰到高溫表面而燙傷。|sharp edge;wet floor
+The exhaust pipe is a [hot surface], so we wrapped it with insulation.|排氣管是高溫表面，所以我們用隔熱材包起來。|flat roof;sharp edge
+Oil dripping on a [hot surface] will start to smoke.|油滴在高溫表面上會開始冒煙。|cold floor;sharp edge
+
+@fire#2|n.|火；火災|1
+The [fire] started in the kitchen and burned down half of the building.|火災從廚房開始，燒毀了半棟大樓。|flood;earthquake
+Use the extinguisher only when the [fire] is still small.|只有在火勢還小的時候才能使用滅火器。|smell;noise
+Sparks from the welder set the cardboard on [fire].|焊接的火花讓紙箱著火了。|smoke;display
+In case of [fire], leave the building by the stairs and call 119.|發生火災時，請走樓梯離開大樓並撥打 119。|boredom;shortage
+Never pour water on an oil [fire], because the flames will spread.|油類起火時絕對不要潑水，因為火焰會蔓延。|leak;stain
+It took firefighters six hours to put out the warehouse [fire].|消防員花了六小時才撲滅倉庫的大火。|robbery;alarm
+
+@exit#3|n.|出口；安全門|1
+Follow the green signs to the nearest [exit] when the alarm sounds.|警報響起時，請跟著綠色標示走到最近的出口。|ceiling;shelf
+Boxes were blocking the [exit], so people could not get out of the room.|箱子擋住了出口，大家都出不去。|sink;chimney
+Each floor must have at least two [exits] in case one is blocked by fire.|每層樓至少要有兩個出口，以防其中一個被火擋住。|toilet;roof
+Do not lock the emergency [exit] while people are still working inside.|裡面還有人在工作時，不可以把緊急出口鎖上。|contact;number
+She sat in the seat closest to the [exit] so that she could leave quickly.|她坐在離出口最近的位子，這樣就能快點離開。|screen;stage
+All the workers left through the back [exit], because the front door was full of smoke.|因為前門濃煙密布，所有員工都從後方出口離開。|wall;ceiling

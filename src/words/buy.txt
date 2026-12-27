@@ -1,5 +1,5 @@
 # 報價與採購
-@quote#1|n./v.|報價（單）；報價|1
+@quote#1|n./v.|報價（單）；報價|1|confuse
 Could you give us a [quote] for 50 units? We are comparing suppliers.|可以給我們 50 台的報價嗎？我們在比較供應商。|receipt;deadline
 The [quote] is valid for 30 days, so please place your order before May 1.|這份報價 30 天內有效，所以請在 5 月 1 日前下單。|invoice;sample
 We received three [quotes], and yours is the lowest.|我們收到三份報價，你們的最低。|deposit;catalog
@@ -8,8 +8,11 @@ Please include shipping costs in the [quote] so we can compare the total price.|
 We cannot place the order until the [quote] is approved by our manager.|報價經主管核准之前，我們不能下單。|catalog;receipt
 Their [quote] was 20% higher than last year's price.|他們的報價比去年的價格高了 20%。|deadline;sample
 We will [quote] you the new price once the steel cost is confirmed.|鋼材成本確認後，我們就會報新價格給你。|negotiate;approve
+I asked three painters for a [quote], and the cheapest was twenty thousand.|我請三位油漆師傅報價，最便宜的是兩萬元。|quota;quarter
+The moving company [quoted] us a price of eight thousand dollars.|搬家公司報給我們的價格是八千元。|quota;quit
+Before we fix your roof, we'll send you a written [quote] with all the costs.|修理屋頂之前，我們會寄給您一份列出所有費用的書面報價單。|quota;quiet
 
-@inquiry|n.|詢價；詢問|2|expo
+@inquiry|n.|詢價；詢問|2|expo,mail
 Thank you for your [inquiry]. Please find our quote attached.|感謝您的詢價，附件是我們的報價。|invoice;storage
 A customer in Germany sent an [inquiry] about our new press.|一位德國客戶詢問了我們的新壓床。|invoice;estimate
 Please reply to this [inquiry] by Friday, because the customer is waiting.|請在星期五前回覆這份詢價，因為客戶在等。|receipt;deposit
@@ -19,16 +22,25 @@ The [inquiry] asked for prices on three sizes of cylinders.|這份詢價要的�
 We received more than 80 [inquiries] during the four-day show.|四天的展期中，我們收到 80 多筆詢問。|anniversary;pavilion
 Most [inquiries] at the booth were about price and delivery time.|攤位上大部分的詢問都是關於價格和交期。|carpet;badge
 I wrote each [inquiry] in my notebook with the visitor's name.|我把每筆詢問連同參觀者的名字記在筆記本上。|handshake;spotlight
+Thank you for your [inquiry] about our hydraulic presses.|感謝您詢問我們的油壓機。|signature;recipient
+We received an [inquiry] from a new customer asking for the price of 50 valves.|我們收到一位新客戶的詢價，想知道 50 個閥的價格。|invoice;apology
+In reply to your [inquiry] of May 6, yes, we do ship to Canada.|回覆您五月六日的詢問：是的，我們可以出貨到加拿大。|payment;signature
 
-@purchase order|n.|採購單；訂單（PO）|1
+@purchase order|n.|採購單；訂單（PO）|1|mail,ship
 Please send us a [purchase order] to confirm the order.|請寄採購單給我們以確認訂單。|receipt;catalog
 The [purchase order] number is PO-2045; please put it on every invoice.|採購單號碼是 PO-2045，請在每張請款單上註明。|sample;catalog
 We cannot start production without a signed [purchase order].|沒有簽好的採購單，我們無法開始生產。|receipt;catalog
 The buyer issued a [purchase order] for 200 valves.|採購員開了 200 個閥的採購單。|catalog;deadline
 Please check the quantity on the [purchase order] before shipping.|出貨前請確認採購單上的數量。|catalog;budget
 Our [purchase order] was sent on March 3, but we have not received a confirmation.|我們的採購單 3 月 3 日就寄出了，但還沒收到確認。|sample;budget
+We will start production as soon as we receive your signed [purchase order].|一收到您簽署的採購單，我們就會開始生產。|price list;user manual
+Attached is our [purchase order] for 200 valves; please confirm the delivery date.|附上我們 200 個閥的採購單，請確認交期。|bank account;credit card
+The price on your [purchase order] does not match the one in our quotation.|您採購單上的價格與我們報價單上的不符。|phone number;job title
+Write the [purchase order] number on each box, so the buyer knows which order it belongs to.|在每個箱子上寫上採購單號碼，買方才知道是哪張訂單的貨。|flight;license plate
+We received the customer's [purchase order] for 200 valves and will ship them in June.|我們收到客戶 200 個閥的採購單，會在六月出貨。|driver's license;bill of lading
+The parts in the box don't match what the buyer ordered on the [purchase order].|箱子裡的零件和買方在採購單上訂的不一樣。|bill of lading;road map
 
-@lead time|n.|交期；前置時間|1|ship
+@lead time|n.|交期；前置時間|1|ship,service,expo
 The [lead time] for this valve is six weeks.|這個閥的交期是六週。|budget;discount
 The [lead time] is too long. We need the parts next week.|交期太長了，我們下週就需要零件。|budget;deposit
 Can you shorten the [lead time] to three weeks?|可以把交期縮短到三週嗎？|signature;discount
@@ -37,6 +49,12 @@ Because of high demand, [lead times] have increased to 12 weeks.|由於需求高
 What is the [lead time] from order to delivery?|從下單到交貨的交期是多久？|discount;deposit
 We chose this supplier because its [lead time] is only ten days.|我們選這家供應商，是因為它的交期只要十天。|budget;clause
 The long [lead time] of the bearings is delaying our whole project.|軸承交期太長，拖累了我們整個專案。|signature;deposit
+The [lead time] for this valve is eight weeks, so order a spare one now.|這個閥的交期是八週，所以現在就先訂一個備品。|serial number;oil change
+Parts from Germany have a longer [lead time] than parts made here in Taiwan.|德國來的零件，交期比台灣本地製造的長。|nameplate;error code
+Can the supplier cut the [lead time] from six weeks to four?|供應商能把交期從六週縮短到四週嗎？|parts list;exchange rate
+The visitor asked about the [lead time], and I said we could ship in six weeks.|參觀者問到交期，我說我們六週就能出貨。|dress code;floor plan
+Standard models have a [lead time] of ten days, but special ones take two months.|標準機型的交期是十天，特殊機型則要兩個月。|booth number;product demo
+If you need the machine before June, a twelve-week [lead time] is too long.|如果您六月前就需要機器，十二週的交期就太長了。|price list;target market
 
 @unit price|n.|單價|1
 The [unit price] is $25, and the total is $2,500.|單價是 25 美元，總價是 2,500 美元。|lead time;catalog
@@ -46,7 +64,7 @@ The [unit price] went up because steel is more expensive.|因為鋼材變貴，�
 Does this [unit price] include tax, or do we need to add 5%?|這個單價含稅嗎？還是要另外加 5%？|lead time;deadline
 We pay a [unit price] of NT$180 for each bearing.|我們每個軸承的單價是新台幣 180 元。|lead time;catalog
 
-@discount|n./v.|折扣|1|shop,food
+@discount|n./v.|折扣|1|shop,food,travel
 Can you give us a 5% [discount] for a large order?|大量訂購可以給我們 5% 折扣嗎？|obligation;budget
 We offer a [discount] if you pay within 10 days.|10 天內付款我們就提供折扣。|deposit;sample
 After the [discount], the price is $900 instead of $1,000.|折扣後價格是 900 美元，而不是 1,000 美元。|lead time;sample
@@ -61,6 +79,7 @@ Members get a birthday [discount], so I waited until May to buy the coat.|會員
 The restaurant gives a 10% [discount] if you bring your own lunch box.|自備便當盒，這家餐廳就打九折。|deposit;menu
 Students get a [discount] on the buffet from Monday to Thursday.|學生週一到週四吃自助餐有折扣。|deadline;tip
 Sushi at the supermarket has a 50% [discount] after nine in the evening.|超市的壽司晚上九點後打五折。|budget;recipe
+Students get a 20 percent [discount] on train tickets, so show your student card.|學生買火車票可享八折優惠，所以請出示學生證。|delay;tax
 
 @payment terms|n.|付款條件|2
 Our [payment terms] are 30 days after delivery.|我們的付款條件是交貨後 30 天。|specification;budget
@@ -84,7 +103,7 @@ The rental company holds a [deposit] on your credit card until you bring back th
 You get the full [deposit] back if there are no new scratches on the car.|如果車子沒有新刮痕，押金會全額退還。|license plate;fare
 I paid a small [deposit] so the dealer would hold the car for me until Monday.|我付了一點訂金，請車商幫我把車保留到星期一。|toll;parking fee
 
-@invoice|n./v.|發票；請款單|1|news
+@invoice|n./v.|發票；請款單|1|news,mail,ship,service,expo,shop
 We will send the [invoice] by email after the goods are shipped.|貨出了之後，我們會用 email 寄請款單。|quote;inquiry
 Please pay the [invoice] within 30 days to avoid a late fee.|請在 30 天內支付這張請款單，以免產生滯納金。|quote;sample
 Accounting needs the original [invoice] for tax purposes.|會計因報稅需要發票正本。|catalog;sample
@@ -96,8 +115,12 @@ Our accounting department pays all [invoices] on the 25th of each month.|我們�
 Book each [invoice] in the month when the goods arrive, not when we pay it.|每張發票要在貨到的那個月入帳，而不是付款的時候。|dividend;salary
 The tax office found that the company had used fake [invoices] to hide its profit.|國稅局發現這家公司用假發票來隱藏獲利。|quota;shareholder
 Accounting cannot close the month, because three supplier [invoices] are still missing.|會計無法結帳，因為還缺三張供應商發票。|dividend;asset
+Your [invoice] says 120 pieces, but we ordered and received only 100.|貴公司的請款單寫 120 件，但我們只訂了、也只收到 100 件。|signature;budget
+Customs needs a commercial [invoice] that shows the price of every item in the box.|海關需要一張商業發票，上面要列出箱內每個品項的價格。|forklift;envelope
+The [invoice] shows $300 for labor and $120 for two new seals.|請款單上列出工資 300 美元，以及兩個新油封 120 美元。|appointment;warranty
+The organizer sent us an [invoice] for the booth, and we must pay it by May 1.|主辦單位寄來攤位費的請款單，我們必須在五月一日前付款。|applause;banner
 
-@supplier|n.|供應商|1|env
+@supplier|n.|供應商|1|env,ship,expo,qc
 We need to find a new [supplier] for hydraulic hoses.|我們需要找新的液壓軟管供應商。|invoice;sample
 Our main [supplier] in Taichung makes all our cylinders.|我們在台中的主要供應商生產所有的油壓缸。|budget;catalog
 The [supplier] raised prices by 8% because of higher steel costs.|因為鋼材成本上漲，供應商漲價 8%。|catalog;budget
@@ -107,8 +130,14 @@ We visited the [supplier]'s factory to check their quality system.|我們去供�
 We asked each [supplier] for the carbon footprint of its material.|我們向每家供應商索取其材料的碳足跡。|pollutant;regulator
 A [supplier] that breaks environmental laws may be removed from our list.|違反環保法規的供應商可能會從我們的名單中剔除。|permit;pollutant
 Our largest steel [supplier] now uses electric furnaces to cut emissions.|我們最大的鋼材供應商現在使用電爐來減少排放。|investor;inspector
+Our [supplier] in Japan ships the bearings to us by air every Friday.|我們在日本的供應商每週五把軸承空運給我們。|customer;tourist
+The [supplier] packed the parts badly, so we asked them to pay for the damage.|供應商包裝得很差，所以我們要求他們賠償損壞。|patient;tourist
+We came to the show to find a new [supplier] of steel, because ours raised its prices.|我們來看展是要找新的鋼材供應商，因為原本那家漲價了。|visitor;journalist
+Our seal [supplier] promised to deliver 5,000 pieces to us every month.|我們的油封供應商答應每個月交 5,000 件給我們。|competitor;sponsor
+We sent the cracked castings back to the [supplier] and asked for new ones.|我們把有裂痕的鑄件退給供應商，要求換新的。|auditor;trainee
+A [supplier] with three rejected lots in a row will get an extra audit.|連續三批被退的供應商，會多接受一次稽核。|certificate;trainee
 
-@negotiate|v.|談判；議價；協商|2|hr,world
+@negotiate|v.|談判；議價；協商|2|hr,world,meeting,verb
 We need to [negotiate] a better price with the supplier.|我們需要跟供應商談出更好的價格。|approve;estimate
 Sorry, the price is fixed, so there is nothing to [negotiate].|抱歉，價格是固定的，沒有議價空間。|approve;deliver
 She [negotiated] the payment terms with the customer.|她跟客戶談妥了付款條件。|estimate;budget
@@ -121,16 +150,25 @@ She [negotiated] two extra weeks of leave before she signed the contract.|她在
 The government always refuses to [negotiate] with terrorists.|政府一向拒絕和恐怖分子談判。|extradite;elect
 Diplomats from both sides spent months [negotiating] the peace treaty.|雙方外交官花了數個月協商這項和平條約。|violate;accuse
 The police are [negotiating] with the gunman for the release of the hostages.|警方正和槍手談判，要求釋放人質。|surrender;condemn
+The two departments had to [negotiate] before they could agree on how to share the budget.|兩個部門必須先協商，才能就預算分配達成共識。|celebrate;resign
+Neither side would change its position, so there was no way to [negotiate] in that meeting.|雙方都不肯改變立場，所以那場會議根本沒辦法談判。|breathe;applaud
+My parents and I [negotiated] a later bedtime for weekends.|我和爸媽協商後，週末可以晚一點睡。|sleep;wake
 
-@minimum order quantity|n.|最小訂購量（MOQ）|2
+@minimum order quantity|n.|最小訂購量（MOQ）|2|ship,expo
 The [minimum order quantity] for this part is 500 pieces.|這個零件的最小訂購量是 500 個。|unit price;lead time
 We only need 50, but their [minimum order quantity] is 200.|我們只需要 50 個，但他們的最小訂購量是 200 個。|lead time;unit price
 If you order less than the [minimum order quantity], there is an extra charge.|訂量低於最小訂購量時要加收費用。|unit price;deposit
 Can you lower the [minimum order quantity] for our first order?|我們第一次下單，可以降低最小訂購量嗎？|catalog;receipt
 Small companies often have problems with a high [minimum order quantity].|小公司常常被過高的最小訂購量困擾。|deadline;catalog
 This supplier has no [minimum order quantity], so we can buy just ten pieces.|這家供應商沒有最小訂購量，所以我們可以只買十個。|unit price;lead time
+Their [minimum order quantity] is one full pallet, so we can't buy just two boxes.|他們的最小訂購量是一整個棧板，所以我們不能只買兩箱。|delivery date;gross weight
+Can you lower the [minimum order quantity] from 500 to 100 pieces for our first order?|我們第一次下單，可以把最小訂購量從 500 個降到 100 個嗎？|transit time;tracking number
+We ordered 80 pieces, but the supplier refused because the [minimum order quantity] is 100.|我們訂 80 個，但供應商拒絕了，因為最小訂購量是 100 個。|safety stock;gross weight
+Our [minimum order quantity] is 100 pieces, so we can't sell you just ten.|我們的最小訂購量是 100 件，所以沒辦法只賣您十件。|booth number;opening hours
+The buyer only needs twenty valves and asked us to lower the [minimum order quantity].|買家只需要二十個閥，請我們降低最小訂購量。|floor space;company profile
+Is there a [minimum order quantity], or can I buy a single unit first?|有最小訂購量的限制嗎？還是我可以先買一台？|exchange rate;dress code
 
-@delivery|n.|交貨；送貨|1|ship,food
+@delivery|n.|交貨；送貨|1|ship,food,mail,shop
 We need [delivery] to our factory, not to the port.|我們需要送到工廠，而不是港口。|discount;clause
 We offer free [delivery] for orders over $1,000 in Taiwan.|在台灣，訂單超過 1,000 美元我們提供免費送貨。|receipt;commitment
 Please confirm the [delivery] address before we send the machine.|我們寄送機器前，請確認送貨地址。|deposit;discount
@@ -140,8 +178,14 @@ We can promise [delivery] within two weeks of your order.|下單後兩週內，�
 It's raining, so let's order [delivery] and eat pizza at home.|下雨了，我們叫外送在家吃披薩吧。|discount;recipe
 The [delivery] man left our noodles at the door and sent me a photo.|外送員把我們的麵放在門口，還傳了照片給我。|receipt;recipe
 [Delivery] is free if your food order is over 300 dollars.|餐點滿 300 元免外送費。|budget;appetite
+Please confirm the [delivery] date so that we can prepare space in the warehouse.|請確認交貨日期，我們才能在倉庫準備空間。|birth;payment
+We are sorry for the late [delivery]; the truck broke down on the way.|很抱歉送貨延誤，貨車在半路拋錨了。|payment;complaint
+The price includes [delivery] to your door.|這個價格包含送貨到府。|discount;storage
+[Delivery] takes three days, so the sofa will reach your home on Friday.|送貨要三天，所以沙發星期五會送到你家。|payment;discount
+The store charges 100 dollars for [delivery], unless you pick up the table yourself.|除非你自己來取桌子，否則店家會收 100 元送貨費。|parking;repair
+Nobody was home, so the driver left a note about the missed [delivery].|家裡沒人，所以司機留了一張未送達的通知單。|refund;auction
 
-@deadline|n.|截止期限|1|campus
+@deadline|n.|截止期限|1|campus,meeting,mail,site
 The [deadline] for the proposal is Friday at 5 p.m.|提案的截止期限是星期五下午五點。|budget;catalog
 We missed the [deadline] by two days because the parts arrived late.|零件晚到，我們錯過期限兩天。|budget;discount
 Can we extend the [deadline]? We need one more week.|可以延長期限嗎？我們需要再一週。|budget;discount
@@ -153,8 +197,12 @@ We set a [deadline] of two weeks for the redesign.|我們給重新設計訂了�
 The [deadline] for the assignment is midnight on Sunday, so submit it before then.|作業的截止期限是星期日半夜，請在那之前繳交。|semester;grade
 He sent his scholarship application one day after the [deadline], so it was not accepted.|他在截止期限後一天才寄出獎學金申請，所以沒被受理。|interview;exam
 Ask the professor before the [deadline] if you need more time for your paper.|如果報告需要更多時間，請在截止期限前告訴教授。|graduation;diploma
+Every action item needs an owner and a [deadline], such as "Amy, by June 5."|每個行動項目都需要負責人和截止期限，例如「Amy，6 月 5 日前」。|microphone;venue
+The team agreed to move the [deadline] from Friday to the following Tuesday.|團隊同意把截止期限從星期五延到下星期二。|whiteboard;majority
+We need two more days. Could you please extend the [deadline] to Friday?|我們還需要兩天，可以請您把截止期限延到星期五嗎？|priority;reminder
+The [deadline] for the new workshop is June 30, so the crew works on weekends too.|新廠房的截止期限是 6 月 30 日，所以工班週末也在趕工。|budget;address
 
-@budget|n.|預算|1|rd,world,film
+@budget|n.|預算|1|rd,world,film,expo,site,shop
 This machine is over our [budget], so we need a cheaper model.|這台機器超出我們的預算，所以我們需要便宜一點的機型。|deadline;deposit
 We have a [budget] of $50,000 for new equipment.|我們有 5 萬美元的新設備預算。|deadline;catalog
 The project went $5,000 over [budget] because of extra machining.|因為多了加工，專案超支 5,000 美元。|deadline;discount
@@ -171,7 +219,7 @@ The defense [budget] will grow by 8% so that the army can buy new weapons.|國�
 The opposition says that the [budget] spends too little on education.|反對黨表示，這份預算在教育上花得太少。|ballot;constitution
 The film ran over [budget] because the storm destroyed the set twice.|暴風雨兩度摧毀布景，電影因此超出預算。|script;audience
 
-@estimate|n./v.|估計；估價|2|service,env,car
+@estimate|n./v.|估計；估價|2|service,env,car,meeting,math,verb
 Can you give me a rough [estimate] of the cost?|可以給我一個大概的成本估計嗎？|deposit;receipt
 We [estimate] that the repair will take three days.|我們估計修理要三天。|approve;negotiate
 This is only an [estimate], not a final price.|這只是估價，不是最終價格。|invoice;inquiry
@@ -188,7 +236,7 @@ Get a written [estimate] from the garage before they start the repair.|修車廠
 The [estimate] for fixing the door and painting it was 12,000 dollars.|修車門加烤漆的估價是 12,000 元。|mileage;speed limit
 The mechanic [estimated] that the repair would take two days.|技師估計修車要兩天。|refuel;honk
 
-@approve|v.|核准；批准|1|verb,world
+@approve|v.|核准；批准|1|verb,world,drawing,qc
 The manager must [approve] all orders over $10,000.|超過一萬美元的訂單都需要主管核准。|estimate;deliver
 The customer [approved] the drawings yesterday, so we can start production.|客戶昨天核准了圖面，所以我們可以開始生產。|estimate;negotiate
 We are waiting for the budget to be [approved].|我們在等預算核准。|deliver;sample
@@ -198,6 +246,12 @@ Engineering must [approve] any change to the material.|材料有任何變更都�
 Parliament [approved] the budget by 180 votes to 120.|國會以 180 比 120 票通過預算。|elect;convict
 The senate must [approve] the president's choice before the judge can start work.|參議院必須同意總統提名的人選，這位法官才能上任。|impeach;overthrow
 More than 60% of voters [approved] the plan in the referendum, so it will go ahead.|超過六成選民在公投中同意這項計畫，所以它將付諸實行。|reject;condemn
+The manager will [approve] the drawing once the two wrong dimensions are corrected.|那兩個錯誤的尺寸改好後，經理就會核准圖面。|erase;fold
+The customer [approved] the design, so we can start making the mold.|客戶核准了設計，所以我們可以開始做模具。|reject;ignore
+Please do not cut any material until the ECN has been [approved].|ECN 核准之前，請不要裁切任何材料。|refuse;delay
+The quality manager must [approve] every waiver before the parts can be shipped.|品質經理必須核准每張特採單，零件才能出貨。|scratch;measure
+The customer checked the first sample and [approved] it, so mass production can begin.|客戶檢查第一件樣品後核准了，所以可以開始量產。|reject;scrap
+A new inspection method may not be used until the engineer has [approved] it in writing.|新的檢驗方法在工程師書面核准之前不能使用。|violate;segregate
 
 @valid|adj.|有效的|2|adj,rd
 This price is [valid] until the end of the month.|這個價格在月底前有效。|urgent;competitive
@@ -210,7 +264,7 @@ The patent is still [valid] for six more years, so we must wait or pay.|這項�
 A test is [valid] only if the sensors were checked before it started.|只有在開始前檢查過感測器，測試才有效。|harmful;proprietary
 The court decided that claim 1 is [valid], so the defendant has to pay.|法院判定請求項 1 有效，所以被告必須賠償。|invalid;fictional
 
-@sample#1|n.|樣品|1|expo,mat
+@sample#1|n.|樣品|1|expo,mat,mail,chem,rd,qc,plastic
 Can you send us a free [sample] before we order?|下單前可以寄免費樣品給我們嗎？|invoice;deposit
 The [sample] passed our test, so we will place an order.|樣品通過我們的測試，所以我們會下單。|catalog;budget
 We need ten [samples] to test before we approve the new supplier.|核准新供應商之前，我們需要十個樣品來測試。|invoice;clause
@@ -223,6 +277,9 @@ The press made a new [sample] every minute during the live show.|現場展示時
 Cut a small [sample] from the broken shaft and check its hardness.|從斷軸上切一小塊試樣，檢查它的硬度。|certificate;furnace
 The foundry takes a [sample] of the molten steel before pouring.|鑄造廠在澆注前會取一個鋼液試樣。|crucible;ladder
 Polish the [sample] and look at its grains under the microscope.|把試樣拋光，在顯微鏡下觀察晶粒。|coolant;atmosphere
+Please send us one [sample] to test before we order 500 pieces.|在我們訂購 500 件之前，請先寄一個樣品讓我們測試。|invoice;catalog
+Take a small [sample] of the plating solution to the lab for analysis.|取一點電鍍液樣品送到實驗室分析。|catalyst;label
+We cut a small [sample] from the metal plate and tested it in the lab.|我們從金屬板切下一小塊樣品，拿到實驗室測試。|hypothesis;theory
 
 @catalog|n.|型錄；目錄|2|expo
 Can you send me your latest product [catalog]?|可以寄給我你們最新的產品型錄嗎？|invoice;deposit
@@ -267,7 +324,7 @@ The [procurement] team chose a new supplier after comparing five quotes.|採購�
 Our [procurement] process is now fully online, from requisition to payment.|我們的採購流程現在全面線上化，從請購到付款都是。|sample;subtotal
 Engineers should not discuss prices with suppliers; that is [procurement]'s job.|工程師不該跟供應商談價格，那是採購的工作。|catalog;deposit
 
-@contract#1|n.|合約|1|hr
+@contract#1|n.|合約|1|hr,site,confuse
 Both companies signed the [contract] yesterday in our Taichung office.|兩家公司昨天在我們台中辦公室簽了合約。|catalog;sample
 The [contract] is for two years and can be renewed.|合約為期兩年，可以續約。|catalog;deposit
 According to the [contract], late delivery costs 1% per day.|依合約，延遲交貨每天罰 1%。|catalog;warehouse
@@ -277,8 +334,14 @@ Any change to the price must be written into the [contract].|任何價格變更�
 Your [contract] says that you must give one month's notice before you leave.|你的合約上寫明，離職前必須提前一個月通知。|résumé;payslip
 He is on a one-year [contract], so his job may end next summer.|他簽的是一年期合約，所以工作可能到明年夏天就結束。|pension;payroll
 Don't start work until you have signed the [contract] and received a copy.|在簽好合約並拿到一份副本之前，先不要開始上班。|payslip;résumé
+Both sides signed the [contract] before the builder started work on the foundation.|承包商開始做基礎之前，雙方簽了合約。|skylight;scaffolding
+Under the [contract], the builder pays 10,000 dollars for each day the work is late.|依照合約，工程每延誤一天，承包商要賠 10,000 元。|weather report;floor plan
+Read the [contract] carefully, because after you sign it, you can't change the price.|仔細看合約，因為簽了之後就不能改價格。|map;safety sign
+Read the [contract] carefully before you sign it.|簽約前請仔細閱讀合約。|contact;contrast
+The player signed a three-year [contract] with a new team.|這位球員和新球隊簽了三年合約。|contact;contest
+Our rental [contract] ends in June, so we need a new apartment.|我們的租約六月到期，所以需要找新公寓。|contact;content
 
-@in stock|phr.|有現貨|2|shop
+@in stock|phr.|有現貨|2|shop,service
 Is this valve [in stock]? We need it today.|這個閥有現貨嗎？我們今天就要。|valid;competitive
 We have 300 pieces [in stock], so we can ship them today.|我們有 300 個現貨，今天就能出貨。|valid;urgent
 Sorry, this item is not [in stock] right now.|抱歉，這個品項目前沒有現貨。|urgent;competitive
@@ -288,6 +351,9 @@ If the motor is not [in stock], the lead time is eight weeks.|如果馬達沒有
 Do you have this jacket [in stock] in a medium, or only in a large?|這件外套有中號的現貨嗎？還是只有大號？|overdue;out of stock
 The website says there is only one lamp left [in stock], so order it quickly.|網站寫著這盞燈只剩一個現貨，趕快訂。|out of stock;overdue
 We don't have that color [in stock], but we can order it for you.|那個顏色我們沒有現貨，但可以幫您訂。|on time;overdue
+The seal is [in stock], so we can ship it this afternoon.|這個油封有現貨，所以我們今天下午就能出貨。|out of order;on call
+We always keep ten of these filters [in stock], so you never have to wait.|這種濾芯我們隨時備有十個現貨，所以你永遠不用等。|on time;out of order
+Do you have this motor [in stock], or do you need to order it from Japan?|這顆馬達你們有現貨嗎？還是要從日本訂？|on time;on schedule
 
 @backorder|n./v.|缺貨待補；延後交貨的訂單|3|ship
 This item is on [backorder] and will ship in three weeks.|這個品項缺貨待補，三週後出貨。|budget;sample
@@ -297,15 +363,18 @@ Do you want us to ship what we have and [backorder] the rest?|要我們先出現
 Our [backorder] list is getting longer every week.|我們的缺貨待補清單每週都在變長。|discount;signature
 We will ship the [backorder] as soon as the new parts arrive.|新零件一到，我們就會把缺貨待補的那批出掉。|budget;deposit
 
-@revise|v.|修改；修訂|2|verb
+@revise|v.|修改；修訂|2|verb,mail
 Please [revise] the quote and remove the shipping cost.|請修改報價，把運費拿掉。|approve;estimate
 We [revised] the drawing three times before the customer was happy with it.|這張圖我們改了三次，客戶才滿意。|approve;deliver
 The customer asked us to [revise] the delivery date.|客戶要求我們修改交期。|deliver;budget
 This is the [revised] version of the contract; the old one is no longer valid.|這是合約的修訂版，舊版已經失效。|deliver;estimate
 Prices changed, so we need to [revise] our quotation.|價格變動，所以我們需要修改報價。|deliver;sample
 The supplier [revised] its price list after the steel price went up.|鋼價上漲後，供應商修改了價目表。|approve;deliver
+The customer didn't like the first draft, so I [revised] it and sent it again.|客戶不喜歡初稿，所以我修改後再寄了一次。|copy;print
+Please [revise] the quotation to show the new quantity of 300 pieces.|請修改報價單，改成新的數量 300 件。|sign;delete
+After reading your comments, we [revised] two paragraphs of the contract.|看過您的意見後，我們修改了合約中的兩段。|memorize;ignore
 
-@receipt#1|n.|收據|2|travel,shop,med
+@receipt#1|n.|收據|2|travel,shop,med,confuse
 Please keep the [receipt] for your records in case you need to return it.|請保留收據備查，以防需要退貨。|deposit;discount
 I lost the [receipt], so I can't get my money back.|我把收據弄丟了，所以沒辦法退錢。|quote;sample
 Did the shop give you a [receipt] for the tools?|店家有給你買工具的收據嗎？|inquiry;deposit
@@ -318,6 +387,9 @@ In Taiwan, the number on your [receipt] may win you a prize every two months.|�
 Keep the [receipt] from the clinic, because the insurance company will ask for it.|診所的收據要留著，因為保險公司會跟你要。|symptom;stethoscope
 The hospital [receipt] shows how much I paid for the X-ray and the medicine.|醫院收據上寫著我付了多少 X 光和藥品的費用。|diagnosis;blood type
 Ask the pharmacy for a [receipt] in English, so you can get your money back at home.|請藥局開一張英文收據，回國後才能申請退費。|blood type;recipe
+The cashier put the [receipt] in the bag with my change.|收銀員把收據和找的零錢一起放進袋子裡。|recipe;recent
+You can't return the shoes without the [receipt] that shows when you paid.|沒有顯示付款時間的收據，就不能退這雙鞋。|recipe;receive
+Check the [receipt]; I think they charged us twice for the soup.|檢查一下收據，我覺得他們湯收了我們兩次錢。|recipe;recent
 
 @receipt#2|n.|收到（正式用語）|3|mail,ship
 We confirm [receipt] of your payment and will ship the goods tomorrow.|我們確認已收到您的款項，明天會出貨。|invoice;sample
@@ -327,7 +399,7 @@ We will inspect the parts upon [receipt] and report any damage.|零件一收到�
 On [receipt] of your order, we will start production.|一收到您的訂單，我們就會開始生產。|deposit;discount
 Goods must be checked within seven days of [receipt].|貨物須在收到後七天內檢查。|budget;discount
 
-@urgent|adj.|緊急的|1|mail,adj,med
+@urgent|adj.|緊急的|1|mail,adj,med,ship,service
 This is an [urgent] order. Please ship today.|這是急單，請今天出貨。|competitive;valid
 Please reply as soon as possible. It's [urgent].|請盡快回覆，這很緊急。|valid;competitive
 We have an [urgent] problem with the main pump.|主泵浦有緊急問題。|valid;competitive
@@ -337,14 +409,29 @@ We have an [urgent] need for 20 seals; the line has stopped.|我們急需 20 個
 Her case is not [urgent], so she can wait until the clinic opens tomorrow.|她的情況不緊急，所以可以等到明天診所開門再去。|routine;minor
 He needs [urgent] surgery, because he is losing a lot of blood.|他大量失血，需要緊急動手術。|optional;regular
 The nurse sees the most [urgent] patients first, not the ones who came earliest.|護理師會先處理最緊急的病人，而不是最早到的。|comfortable;healthy
+These parts are [urgent], because the customer's line has stopped; send them by air tonight.|這些零件很急，因為客戶的產線停了，今晚就用空運寄出。|optional;outdated
+It is not [urgent], so you can use slow and cheap sea freight.|這不急，所以可以用又慢又便宜的海運。|optional;legal
+For [urgent] shipments, call the night desk instead of waiting until morning.|緊急出貨請打給夜間櫃台，不要等到早上。|canceled;completed
+The whole line has stopped, so this repair is [urgent]; please come right away.|整條產線都停了，這次維修很緊急，請馬上過來。|routine;optional
+This isn't [urgent], so you can fix the light when you have time next week.|這不急，你下週有空再修燈就好。|optional;broken
+Mark the order "[urgent]" because the hospital needs the part tonight.|在訂單上標註「緊急」，因為醫院今晚就需要這個零件。|optional;annual
 
-@quotation|n.|報價單；報價|2
+@quotation|n.|報價單；報價|2|mail,service,expo,site
 Please send us a formal [quotation] with prices and lead times.|請寄一份正式報價單給我們，列出價格和交期。|deposit;receipt
 Our [quotation] is based on an order of 100 units.|我們的報價是以訂購 100 台為基礎。|catalog;receipt
 The [quotation] does not include installation or training at your site.|報價不含現場安裝和教育訓練。|deadline;deposit
 We prepared the [quotation] in US dollars as you requested.|我們依您的要求以美元報價。|deadline;sample
 After comparing four [quotations], we chose the second supplier.|比較四份報價後，我們選了第二家供應商。|receipt;deadline
 Please quote the [quotation] number when you place your order.|下單時請註明報價單號碼。|deadline;budget
+Could you send us a [quotation] for 200 pieces of the attached part?|可以請您就附件的零件，提供 200 件的報價嗎？|complaint;password
+Thank you for your [quotation], but the price is higher than our budget.|謝謝您的報價，但價格超出我們的預算。|payment;complaint
+This [quotation] is valid for 30 days; after that, prices may change.|這份報價有效期限為 30 天，之後價格可能會調整。|signature;deadline
+Before we start the repair, we will send you a [quotation] with the price of each part.|開始維修前，我們會寄給您一份報價單，列出每個零件的價格。|apology;sample
+The [quotation] for the new motor is $900, and the price is good for 30 days.|新馬達的報價是 900 美元，價格 30 天內有效。|checklist;nameplate
+A visitor liked our pump and asked for a [quotation] for fifty units.|有位參觀者喜歡我們的泵浦，要求我們報五十台的價格。|handshake;badge
+We promised to send her a [quotation] with prices and delivery dates after the show.|我們答應展覽後寄給她一份附有價格和交貨日期的報價單。|souvenir;banner
+We asked three contractors for a [quotation] and chose the lowest price for the new roof.|我們請三家承包商報價，選了新屋頂價格最低的那家。|building permit;blueprint
+The [quotation] lists the price of the pipes, the labor, and the crane rental.|報價單列出了管材、工資和吊車租金的價格。|floor plan;safety sign
 
 @request for quotation|n.|詢價單（RFQ）|3
 We sent a [request for quotation] to five suppliers to compare prices.|我們寄了詢價單給五家供應商比價。|purchase order;proforma invoice
@@ -354,13 +441,16 @@ Every [request for quotation] must include the latest drawing revision.|每份�
 We received your [request for quotation] and will send prices within three days.|我們已收到您的詢價單，三天內會提供價格。|invoice;credit note
 Before issuing a [request for quotation], make sure the specifications are final.|發出詢價單前，請先確定規格已定案。|delivery note;receipt
 
-@offer|n./v.|報價；提議；提供|1
+@offer|n./v.|報價；提議；提供|1|verb
 They [offered] us a 5% discount if we order before June.|他們提出如果六月前下單就給我們 5% 折扣。|negotiate;approve
 We accepted their [offer] because the lead time was the shortest.|我們接受了他們的報價，因為交期最短。|invoice;deposit
 Our final [offer] is $8,500 per unit, including shipping to Bangkok.|我們最後的報價是每台 8,500 美元，含運到曼谷的運費。|receipt;warehouse
 The supplier [offers] free delivery for orders over NT$50,000.|供應商對超過新台幣 5 萬元的訂單提供免運。|approve;estimate
 Their [offer] is valid until the end of this week.|他們的報價本週末前有效。|deadline;budget
 We need to make a better [offer] to win this order.|我們要提出更好的報價才能拿下這張單。|deposit;deadline
+A young man [offered] his seat to the old woman on the bus.|公車上有個年輕人把座位讓給老太太。|sit;accept
+I [offered] to drive him home, but he said he would rather walk.|我提議開車送他回家，但他說寧願走路。|suggest;refuse
+The hotel [offers] free breakfast to all its guests.|這家飯店為所有房客提供免費早餐。|eat;ask
 
 @bid|n./v.|投標；出價|2|site
 Five companies submitted a [bid] for the new production line.|五家公司為新產線投標。|deposit;receipt
@@ -384,13 +474,16 @@ The [tender] for the new plant includes the drawings and a list of quantities.|�
 Three construction companies took part in the [tender] for the bridge.|三家營造公司參加了這座橋的招標。|warranty;inventory
 The [tender] was canceled because every price was above the budget.|因為每家報價都超出預算，這次招標取消了。|receipt;stock
 
-@price list|n.|價目表|1
+@price list|n.|價目表|1|expo
 Please send us your latest [price list] for hydraulic fittings.|請寄給我們最新的液壓接頭價目表。|budget;lead time
 The new [price list] takes effect on January 1.|新價目表 1 月 1 日起生效。|deadline;deposit
 All prices on the [price list] are in NT dollars and do not include tax.|價目表上的價格都是新台幣，未稅。|deadline;budget
 The [price list] shows a 10% increase for all hydraulic hoses.|價目表顯示所有液壓軟管漲價 10%。|deadline;warehouse
 Prices for custom parts are not on the [price list]; please ask for a quote.|客製件的價格不在價目表上，請另行詢價。|deadline;budget
 We give distributors a 20% discount off the [price list].|我們給經銷商的價格是價目表打八折。|signature;deadline
+Every model and its cost are on this [price list], but we can give you a discount.|每個機型和價格都在這張價目表上，不過我們可以給您折扣。|floor plan;name tag
+Don't leave the [price list] on the counter, or our competitors will see what we charge.|別把價目表留在櫃檯上，不然競爭對手會看到我們的收費。|key ring;welcome sign
+According to the [price list], the small pump is $450 and the large one is $800.|根據價目表，小泵浦是 450 美元，大的是 800 美元。|seating plan;dress code
 
 @list price|n.|定價；牌價|2
 The [list price] is $1,200, but we can give you 15% off.|定價是 1,200 美元，但我們可以給你 85 折。|lead time;deadline
@@ -489,7 +582,7 @@ Standard parts are more [cost-effective] than custom parts.|標準件比客製�
 Is it [cost-effective] to repair the old pump, or should we buy a new one?|修舊泵浦划算嗎？還是該買新的？|itemized;overpriced
 The cheapest supplier is not always the most [cost-effective] choice.|最便宜的供應商不一定是最划算的選擇。|overpriced;itemized
 
-@bargain|n./v.|划算的交易；討價還價|2|shop
+@bargain|n./v.|划算的交易；討價還價|2|shop,travel
 At $500, this used drill press is a real [bargain].|這台二手鑽床才 500 美元，真的很划算。|deposit;surcharge
 We tried to [bargain] with the supplier, but the price didn't change.|我們試著跟供應商講價，但價格沒變。|approve;deliver
 Don't expect a [bargain]; their prices are fixed.|別指望撿便宜，他們的價格是固定的。|subtotal;receipt
@@ -499,6 +592,9 @@ Buying the demo machine after the show was a real [bargain].|展覽結束後買�
 I got these boots for 600 instead of 2,000. What a [bargain]!|這雙靴子原價 2,000，我 600 元就買到了，真划算！|penalty;shortage
 At the flea market, you can [bargain] with the sellers if you buy several things.|在跳蚤市場，如果買好幾樣，可以跟賣家討價還價。|expire;invoice
 She gets up early on sale days to find the best [bargains].|特賣日她都很早起床，去搶最划算的東西。|deadline;contract
+At 300 dollars a night with breakfast, the room was a real [bargain].|一晚 300 元還含早餐，這個房間真是划算。|debt;mistake
+You can [bargain] at the night market; I got the price down from 500 to 300.|在夜市可以殺價，我把價錢從 500 殺到 300。|sleep;apologize
+She [bargained] with the taxi driver until he agreed to a lower price.|她跟計程車司機討價還價，直到對方同意降價。|travel;race
 
 @concession|n.|讓步|3
 The supplier made a small [concession] on price to keep our business.|供應商在價格上小小讓步，好留住我們的生意。|surcharge;catalog
@@ -524,13 +620,16 @@ Marriage is full of [compromise]: he wants the beach, I want the mountains, so w
 We [compromised] on the baby's name: my choice for the first name and hers for the middle name.|我們對寶寶的名字各退一步：名字由我選，中間名由她選。|quarrel;retire
 After a week of arguing about the wedding, both families reached a [compromise].|為婚禮爭論一個星期後，雙方家人達成了妥協。|divorce;honeymoon
 
-@lower|v./adj.|降低；較低的|1
+@lower|v./adj.|降低；較低的|1|verb
 Can you [lower] the price if we order 500 pieces?|如果我們訂 500 個，可以降價嗎？|deliver;compromise
 The supplier agreed to [lower] the MOQ to 100.|供應商同意把最小訂購量降到 100。|approve;deliver
 We chose them because their price was [lower].|我們選他們，因為他們的價格比較低。|urgent;itemized
 Using a standard motor will [lower] the cost by 15%.|用標準馬達可以把成本降低 15%。|approve;deliver
 Steel prices are [lower] this quarter, so we asked for a new quote.|這一季鋼價比較低，所以我們要求重新報價。|urgent;itemized
 Sorry, we cannot [lower] the price any further this time.|抱歉，這次價格沒辦法再降了。|approve;deliver
+Please [lower] your voice; the baby is sleeping in the next room.|請小聲一點，寶寶在隔壁房間睡覺。|raise;shout
+The crane slowly [lowered] the machine onto its new foundation.|起重機慢慢把機器放到新的地基上。|fall;stand
+Eating less salt can help [lower] your blood pressure.|少吃鹽有助於降低血壓。|raise;fall
 
 @volume discount|n.|數量折扣|2
 We get a 10% [volume discount] for orders over 1,000 pieces.|訂單超過 1,000 個，我們可以拿到 10% 的數量折扣。|surcharge;deposit
@@ -676,13 +775,16 @@ Reducing the number of [SKUs] makes inventory easier to manage.|減少品項數�
 The same seal is sold under two different [SKUs].|同一個油封用兩個不同的 SKU 在賣。|surcharge;deadline
 Every new [SKU] must be set up in the ERP system before we can order it.|每個新品項都要先在 ERP 系統建立，才能下單。|rebate;subtotal
 
-@purchase|v./n.|購買；採購（品）|1
+@purchase|v./n.|購買；採購（品）|1|ship
 We [purchased] two new CNC machines last year.|我們去年購買了兩台新的 CNC 機器。|bargain;lower
 All [purchases] over NT$50,000 need the manager's approval.|超過新台幣 5 萬元的採購都需要主管核准。|concession;lead time
 Where did you [purchase] this valve, and how much did it cost?|這個閥你在哪裡買的？花了多少錢？|lower;bargain
 This is our biggest [purchase] of the year.|這是我們今年最大的一筆採購。|subtotal;surcharge
 The machine can be [purchased] or leased for three years.|這台機器可以購買，也可以租三年。|lower;bargain
 Please keep the receipt as proof of [purchase].|請保留收據作為購買證明。|concession;deadline
+We [purchased] a second forklift, because one was not enough for the new warehouse.|我們購買了第二台堆高機，因為新倉庫只有一台不夠用。|sell;load
+It is cheaper to [purchase] pallets in large numbers than to buy them one by one.|大量購買棧板，比一個一個買便宜。|sell;stack
+Keep the receipt for your [purchase], or you can't return the goods.|購買的收據要留著，不然不能退貨。|route;arrival
 
 @buyer|n.|採購人員；買方|1
 The [buyer] asked us to lower the price by 5%.|採購要求我們降價 5%。|warehouse;subtotal
@@ -708,29 +810,41 @@ The [requisition] must show the part number, quantity and reason.|請購單要�
 Engineering creates the [requisition], and purchasing turns it into a PO.|工程部開請購單，採購再轉成採購單。|rebate;concession
 Each [requisition] over NT$100,000 needs the general manager's signature.|每張超過新台幣 10 萬元的請購單都要總經理簽名。|lead time;storage
 
-@authorize|v.|授權；核准|2|verb
+@authorize|v.|授權；核准|2|verb,it
 Only the general manager can [authorize] payments over $50,000.|只有總經理能核准超過 5 萬美元的付款。|acknowledge;amend
 We are not [authorized] to change the price.|我們無權更改價格。|acknowledge;expedite
 Who [authorized] this purchase? It was not in the budget.|這筆採購是誰核准的？預算裡沒有這一項。|bargain;lower
 Our agent is [authorized] to sign contracts on our behalf.|我們的代理商有權代表我們簽約。|acknowledge;expedite
 Please [authorize] the extra cost so we can continue the repair.|請核准這筆額外費用，我們才能繼續維修。|expedite;bargain
 Overtime work must be [authorized] in advance by your manager.|加班必須事先經主管核准。|bargain;lower
+Only the IT manager can [authorize] the use of new software.|只有資訊部經理可以核准使用新軟體。|download;format
+Please [authorize] this app to use your camera and microphone.|請授權這個 app 使用你的相機和麥克風。|format;delete
+The payment was not [authorized] by the bank, so the system canceled the order.|銀行沒有授權這筆付款，所以系統取消了訂單。|download;install
 
-@rush order|n.|急單|2
+@rush order|n.|急單|2|ship
 This is a [rush order]; we need the parts by Thursday.|這是急單，我們星期四就要零件。|blanket order;trial order
 [Rush orders] have a 30% surcharge and must be paid in advance.|急單加收 30% 附加費，而且要預付。|trial order;blanket order
 We can't accept any more [rush orders] this month.|這個月我們不能再接急單了。|blanket order;counteroffer
 The machine broke down, so we placed a [rush order] for a new pump.|機器壞了，所以我們下了一張新泵浦的急單。|blanket order;trial order
 Too many [rush orders] usually mean poor planning in the factory.|急單太多通常代表工廠計畫做得不好。|trial order;repeat order
 A [rush order] is usually shipped by air.|急單通常走空運。|blanket order;trial order
+This is a [rush order]: the customer wants it in two days, not the usual three weeks.|這是急單，客戶兩天內就要，而不是平常的三週。|free sample;blanket order
+For a [rush order], we use air freight, because the customer cannot wait for a ship.|急單我們會用空運，因為客戶等不了船運。|wrong number;price list
+The [rush order] pushed all the other jobs back, because it had to leave the same day.|這張急單讓其他工作全部延後，因為它必須當天出貨。|coffee break;blanket order
 
-@expedite|v.|加急；催趕（交期）|3|ship
+@expedite|v.|加急；催趕（交期）|3|ship,service,mfg
 Can you [expedite] the order? The customer moved the date forward.|這張單可以加急嗎？客戶把日期提前了。|acknowledge;bargain
 We paid an extra NT$5,000 to [expedite] the shipping.|我們多付了新台幣 5,000 元讓運送加急。|acknowledge;reconcile
 Please [expedite] the machining of these five parts.|請加快這五個零件的加工。|acknowledge;bargain
 The buyer called the supplier twice a day to [expedite] the delivery.|採購一天打兩次電話給供應商催交期。|acknowledge;authorize
 We had to [expedite] the bearings because otherwise the line would stop.|我們只好催軸承，不然產線會停。|acknowledge;bargain
 Air freight can [expedite] delivery by two weeks.|空運可以讓交貨提早兩週。|acknowledge;authorize
+The customer's line is down, so please [expedite] the order and ship it today.|客戶的產線停擺了，請加急處理這張訂單，今天就出貨。|cancel;postpone
+We paid extra to [expedite] the delivery, and the motor arrived two days early.|我們多付錢加急運送，馬達提早兩天到了。|delay;cancel
+Can you [expedite] the repair? We need the machine before Friday's big order.|維修可以加急嗎？星期五有大訂單，在那之前我們需要這台機器。|recall;delay
+The customer needs the parts by Friday, so please [expedite] this order.|客戶星期五前就要零件，請加急處理這張訂單。|cancel;postpone
+We paid extra to [expedite] the heat treatment and got the parts back in one day.|我們多付了錢加急熱處理，一天就拿回零件。|slow down;skip
+To [expedite] the delivery, the supplier sent the castings by air instead of by sea.|為了趕交期，供應商把鑄件從海運改成空運。|delay;refuse
 
 @vendor|n.|供應商；廠商|2
 We have more than 200 [vendors] in our system.|我們系統裡有兩百多家供應商。|concession;rebate
@@ -759,21 +873,30 @@ We signed an [agent] agreement with a company in Thailand last month.|我們上�
 The [agent] does not buy the goods; we ship directly to the customer.|代理商不進貨，我們直接出貨給客戶。|requisition;rebate
 A good [agent] understands the local market and language.|好的代理商了解當地市場和語言。|SKU;warehouse
 
-@manufacturer|n.|製造商；原廠|1
+@manufacturer|n.|製造商；原廠|1|expo,news
 Please ask the [manufacturer] for the original drawing.|請向原廠索取原始圖面。|SKU;deadline
 We are a [manufacturer] of hydraulic presses based in central Taiwan.|我們是位於台灣中部的液壓壓床製造商。|rebate;warehouse
 Buy spare parts from the [manufacturer], not from a copy maker.|備品要跟原廠買，不要跟仿製廠買。|requisition;SKU
 The [manufacturer]'s warranty covers parts for two years.|原廠保固涵蓋零件兩年。|requisition;deadline
 Most bearing [manufacturers] have raised prices this year.|大多數軸承製造商今年都漲價了。|requisition;rebate
 Check the [manufacturer]'s recommended oil before you change it.|換油前先查原廠建議的油品。|requisition;SKU
+We are a [manufacturer], not a trading company, so every pump is made in our own factory.|我們是製造商，不是貿易公司，所以每台泵浦都在自己的工廠生產。|retailer;visitor
+The biggest [manufacturer] of bicycles in the city has 2,000 workers and three plants.|這座城市最大的腳踏車製造商有 2,000 名員工和三座工廠。|tourist;interpreter
+If you buy directly from the [manufacturer], you don't pay extra to a shop.|直接跟製造商買，就不用多付錢給店家。|retailer;audience
+The toy [manufacturer] will close one of its three factories.|那家玩具製造商將關閉三座工廠中的一座。|customer;collector
+The [manufacturer] recalled 40,000 fans because the motors it made could catch fire.|製造商召回 4 萬台電風扇，因為它生產的馬達可能起火。|passenger;customer
+Drone [manufacturers] cannot build machines fast enough to fill their orders.|無人機製造商生產的速度趕不上訂單。|pilot;passenger
 
-@wholesale|adj./n.|批發（的）|2
+@wholesale|adj./n.|批發（的）|2|shop
 We buy screws at [wholesale] prices from a local dealer.|我們用批發價向當地商家買螺絲。|itemized;overpriced
 [Wholesale] customers must order at least 100 pieces.|批發客戶至少要訂 100 個。|itemized;overpriced
 The [wholesale] price is about half of the retail price.|批發價大約是零售價的一半。|itemized;overpriced
 They sell only [wholesale], not to individual buyers.|他們只做批發，不賣給個人。|itemized;affordable
 Our [wholesale] business grew 15% last year, mainly in Southeast Asia.|我們的批發業務去年成長了 15%，主要在東南亞。|itemized;overpriced
 Can we get the [wholesale] price if we buy a full box?|買整箱的話可以用批發價嗎？|itemized;overpriced
+The shop buys [wholesale], in boxes of 1,000, and then sells the pens one by one.|這家店批發進貨，一箱 1,000 支，再把筆一支一支賣出去。|retail;handmade
+The [wholesale] price is much lower, but you must order at least 500 pieces.|批發價低很多，但至少要訂 500 件。|retail;full
+Shop owners go to the [wholesale] market at dawn to buy vegetables in large amounts.|店家清晨會到批發市場大量採購蔬菜。|stock;retail
 
 @OEM|n./adj.|代工；原廠（OEM）|3
 We make pumps as an [OEM] for a German brand.|我們幫一個德國品牌代工生產泵浦。|SKU;requisition
@@ -794,13 +917,16 @@ The main contractor hired a [subcontractor] to do only the painting.|主承包�
 Each [subcontractor] on the building site does one trade, such as plumbing or tiling.|工地上每家小包各做一種工程，例如水管或貼磚。|customer;distributor
 The [subcontractor] that builds the scaffolding reports to the main contractor, not to us.|搭鷹架的下包是對總承包商負責，不是對我們。|client;landlord
 
-@outsource|v.|外包|2|mfg
+@outsource|v.|外包|2|mfg,pack
 We [outsource] all the painting to another company.|我們把所有噴漆都外包給別家公司。|acknowledge;expedite
 Should we make this part ourselves or [outsource] it?|這個零件要自己做還是外包？|acknowledge;bargain
 [Outsourcing] the machining saved us 20% in labor costs.|把加工外包後，我們省了 20% 的人工成本。|acknowledge;amend
 The company decided to [outsource] its IT support.|公司決定把資訊支援外包出去。|acknowledge;bargain
 If we [outsource] too much, we lose control of quality.|外包太多的話，我們會失去品質控管。|acknowledge;bargain
 Most of the welding is [outsourced] to small local shops.|大部分焊接都外包給當地小工廠。|acknowledge;authorize
+Many chip companies [outsource] their packaging to a specialist in Taiwan.|許多晶片公司把封裝外包給台灣的專業廠商。|solder;inspect
+We do the wafer test ourselves but [outsource] the final test to another company.|晶圓測試我們自己做，但最終測試外包給另一家公司。|overheat;solder
+To save money, the startup [outsourced] assembly instead of building its own plant.|為了省錢，這家新創公司把封裝外包，而沒有自己蓋廠。|weld;contaminate
 
 @sourcing|n.|尋找貨源；採購開發|3
 Our [sourcing] team found a cheaper supplier in Vietnam.|我們的採購開發團隊在越南找到更便宜的供應商。|rebate;deadline
@@ -888,13 +1014,16 @@ The supplier lost our business because of poor [on-time delivery].|那家供應�
 Bonus payments depend on [on-time delivery] and quality.|獎金取決於準時交貨率和品質。|subtotal;cost breakdown
 To improve [on-time delivery], they hired two more machinists.|為了提高準時交貨率，他們多請了兩位加工師傅。|cost breakdown;subtotal
 
-@sales representative|n.|業務代表|2
+@sales representative|n.|業務代表|2|expo
 Our [sales representative] will visit you next Tuesday.|我們的業務代表下週二會去拜訪您。|requisition;subtotal
 Please contact your local [sales representative] for prices.|價格請洽您當地的業務代表。|requisition;SKU
 The [sales representative] promised a discount, but it wasn't in the quote.|業務代表答應給折扣，但報價單上沒有。|requisition;rebate
 She is the [sales representative] for southern Taiwan.|她是負責南台灣的業務代表。|SKU;lead time
 A good [sales representative] understands the customer's technical needs.|好的業務代表了解客戶的技術需求。|requisition;rebate
 The [sales representative] brought samples and a new catalog.|業務代表帶了樣品和新型錄來。|deadline;warehouse
+Our [sales representative] in Vietnam visits customers there and takes their orders.|我們在越南的業務代表會拜訪當地客戶並接訂單。|tour guide;security guard
+Ask the [sales representative] for a better price if you plan to buy ten units.|如果您打算買十台，可以請業務代表給更好的價格。|bus driver;security guard
+A good [sales representative] knows the product well and sells it without pushing the buyer.|好的業務代表很了解產品，不必逼迫買家也能賣出去。|tour guide;flight attendant
 
 @exclusive|adj.|獨家的；專屬的|3|adj,rd
 They are our [exclusive] distributor in Japan, so we don't sell there directly.|他們是我們在日本的獨家經銷商，所以我們不在那裡直接銷售。|itemized;overpriced
@@ -1024,7 +1153,7 @@ The [remittance] was sent to the wrong account.|匯款匯到錯的帳戶了。|r
 We check every [remittance] against the open invoices.|我們會把每筆匯款和未結請款單核對。|requisition;SKU
 International [remittances] can take three to five days.|國際匯款可能要三到五天。|requisition;concession
 
-@refund|n./v.|退款；退還|2|shop
+@refund|n./v.|退款；退還|2|shop,travel
 We returned the broken parts and asked for a full [refund].|我們退回壞掉的零件，要求全額退款。|surcharge;commission
 The supplier agreed to [refund] the shipping cost.|供應商同意退還運費。|acknowledge;outsource
 You will get a [refund] within ten working days.|您會在十個工作天內收到退款。|lead time;signature
@@ -1034,6 +1163,9 @@ We are still waiting for the [refund] for the overpayment.|我們還在等溢付
 The shoes were too small, so I sent them back and got a full [refund].|鞋子太小，所以我寄回去，拿到全額退款。|invoice;surcharge
 The shop does not give [refunds] on sale items, but you can change the size.|這家店的特價商品不退款，但可以換尺寸。|quote;order
 They [refunded] the money to my credit card three days after I returned the bag.|我退回包包三天後，他們把錢退到我的信用卡。|purchase;negotiate
+If you cancel 24 hours ahead, the hotel will give you a full [refund].|如果提前 24 小時取消，飯店會全額退款。|bill;souvenir
+The show was canceled, and they [refunded] our tickets the next day.|表演取消了，他們隔天就退了我們的票錢。|print;board
+I asked for a [refund] because the tour never took place.|因為行程根本沒有成行，我要求退款。|souvenir;receipt
 
 @credit note|n.|折讓單；貸項通知單|3
 The supplier issued a [credit note] for the damaged parts.|供應商為受損零件開了折讓單。|purchase order;request for quotation
@@ -1184,7 +1316,7 @@ The contract price is a [lump sum] of $250,000.|合約總價是一次性的 25 �
 They received a [lump sum] payment when the project ended.|專案結束時他們收到一筆整筆款項。|surcharge;SKU
 A [lump sum] quote makes it hard to see the cost of each item.|總價報價讓人看不出每個品項的成本。|SKU;deadline
 
-@agreement|n.|協議；合約|1|world
+@agreement|n.|協議；合約|1|world,meeting,news
 We signed a three-year supply [agreement] with them.|我們和他們簽了三年的供貨協議。|requisition;surcharge
 Both sides reached an [agreement] on the price.|雙方在價格上達成協議。|concession;requisition
 According to the [agreement], we must buy at least 500 units a year.|根據協議，我們每年至少要買 500 台。|requisition;surcharge
@@ -1194,6 +1326,12 @@ There is no written [agreement], only an email.|沒有書面協議，只有一�
 The two leaders signed a historic peace [agreement] in front of the cameras.|兩位領袖在鏡頭前簽署歷史性的和平協議。|conflict;ballot
 Under the [agreement], both armies will leave the area within ninety days.|根據協議，兩軍將在九十天內離開該地區。|invasion;census
 Seventy countries have joined the [agreement] to cut emissions.|已有七十個國家加入這項減排協議。|election;embassy
+After a long meeting, the two companies signed an [agreement] to share the patent.|漫長的會議後，兩家公司簽了共用專利的協議。|insult;agenda
+The union and the company reached an [agreement], so the strike ended that night.|工會和公司達成協議，所以罷工在當晚結束。|argument;exit
+Under the new [agreement], each partner pays half of the development cost.|根據新協議，雙方各付一半的開發費用。|whiteboard;presenter
+The two countries signed a trade [agreement] that removes tariffs on food.|兩國簽署貿易協議，取消食品關稅。|deficit;war
+After ten hours of talks, the union and the company reached an [agreement] and the strike ended.|經過十小時的協商，工會和公司達成協議，罷工結束。|accident;argument
+Under the [agreement], the supplier must deliver chips at a fixed price for five years.|根據協議，供應商五年內必須以固定價格交付晶片。|bridge;strike
 
 @clause|n.|條款|3|rd
 The contract has a [clause] about late delivery penalties.|合約裡有一條延遲交貨罰款的條款。|requisition;warehouse
@@ -1206,7 +1344,7 @@ Check the [clause] that says who owns the inventions made during the project.|�
 The license has a [clause] that lets us inspect the partner's sales records.|授權合約有一項條款，讓我們可以查核合作夥伴的銷售紀錄。|curve;prototype
 One [clause] in my job contract says that my inventions belong to the company.|我的工作合約有一項條款，規定我的發明屬於公司。|equation;hypothesis
 
-@signature|n.|簽名|2|ship
+@signature|n.|簽名|2|ship,mail
 The contract is not valid without the manager's [signature].|沒有主管的簽名，合約無效。|requisition;surcharge
 Please put your [signature] at the bottom of page 3.|請在第 3 頁底部簽名。|subtotal;warehouse
 We need two [signatures] for payments over $10,000.|超過一萬美元的付款需要兩個人簽名。|requisition;surcharge
@@ -1215,6 +1353,9 @@ The [signature] on the delivery note proves that we received the goods.|送貨�
 Is this the director's real [signature], or did someone else sign?|這是處長本人的簽名嗎？還是別人代簽的？|requisition;SKU
 The courier won't leave the box without a [signature].|沒有簽名，快遞不會把箱子留下。|typhoon;vessel
 Your [signature] on this form shows that all ten boxes arrived.|您在這張單子上簽名，表示十箱都收到了。|surcharge;depot
+Please return the contract with your [signature] at the bottom of the last page.|請在合約最後一頁下方簽名後寄回。|salutation;deadline
+The form is not valid without the manager's [signature].|這份表格沒有經理簽名就無效。|accent;curiosity
+Your email [signature] should show your name, job title, and phone number.|你的郵件簽名檔應該包含姓名、職稱和電話號碼。|inbox;password
 
 @breach|n./v.|違約；違反|3|rd
 Under this agreement, late delivery is a [breach] of contract.|依照這份協議，延遲交貨構成違約。|concession;rebate
@@ -1227,7 +1368,7 @@ Showing the prototype to a rival is a [breach] of the confidentiality agreement.
 The licensee [breached] the agreement by selling outside the agreed countries.|被授權方在約定以外的國家銷售，違反了協議。|sign;renew
 The engineer was sued for [breach] of contract after he took the test data with him.|這位工程師帶走測試數據後，被控違約。|renewal;approval
 
-@terminate|v.|終止|3|hr,home
+@terminate|v.|終止|3|hr,home,verb
 We decided to [terminate] the contract because of poor quality.|因為品質差，我們決定終止合約。|waive;deduct
 Either side can [terminate] the agreement with 90 days' notice.|任何一方都可以提前 90 天通知終止協議。|waive;deduct
 The contract was [terminated] after the supplier went bankrupt.|供應商破產後，合約就終止了。|waive;deduct
@@ -1240,6 +1381,9 @@ The worker cried when HR [terminated] his contract and asked him to leave.|人�
 The tenant wants to [terminate] the lease early because he found a job in another city.|房客在別的城市找到工作，所以想提早終止租約。|renew;frame
 If you [terminate] the lease before one year, you lose one month's deposit.|如果未滿一年就終止租約，會被扣一個月押金。|sign;extend
 The owner may [terminate] the lease if the rent is two months late.|如果房租遲繳兩個月，屋主可以終止租約。|decorate;extend
+This train [terminates] at the next station, so all passengers must get off.|本列車在下一站終止行駛，所有乘客都必須下車。|begin;pass
+Either party may [terminate] the agreement with sixty days' written notice.|任一方均可於六十天前以書面通知終止合約。|expire;depend
+The program was [terminated] because the money had run out.|這項計畫因為經費用完而終止。|launch;expand
 
 @non-disclosure agreement|n.|保密協議（NDA）|3|rd,hr
 Please sign this [non-disclosure agreement] before we send the drawings.|我們寄圖面之前，請先簽這份保密協議。|purchase order;letter of credit
@@ -1329,7 +1473,7 @@ The cylinders will be shipped from [stock] tomorrow.|油壓缸明天會從庫存
 Too much [stock] ties up our cash and takes up space.|庫存太多會積壓資金，也佔空間。|transaction;deadline
 Please check the [stock] before you promise a delivery date.|答應交期之前，請先查一下庫存。|rebate;transaction
 
-@out of stock|phr.|缺貨|1|shop
+@out of stock|phr.|缺貨|1|shop,service
 Sorry, this valve is [out of stock], but we have a similar model.|抱歉，這個閥缺貨，但我們有類似的型號。|free of charge;itemized
 The motor is [out of stock] until April.|這款馬達缺貨到四月。|free of charge;itemized
 If an item is [out of stock], we will tell you the new delivery date.|如果品項缺貨，我們會告訴您新的交期。|free of charge;itemized
@@ -1339,6 +1483,9 @@ The website shows that this model is [out of stock].|網站上顯示這個型號
 Your size is [out of stock] here, but our other shop still has two pairs.|這裡沒有您的尺寸，不過我們另一家店還有兩雙。|on time;affordable
 The toy was [out of stock] everywhere before Christmas, so I couldn't find one.|耶誕節前那款玩具到處都缺貨，所以我找不到。|in stock;negotiable
 Face masks were [out of stock] for weeks, and people lined up when new ones came.|口罩缺貨好幾週，新貨一到大家就去排隊。|affordable;overpriced
+The seal is [out of stock], so you will have to wait three weeks for it.|這個油封缺貨，所以你得等三週。|in stock;up and running
+I wanted the black model, but it was [out of stock], so I bought the white one.|我想要黑色那款，可是缺貨，所以買了白色的。|in stock;on time
+We can't repair your phone today because the battery is [out of stock].|我們今天沒辦法修您的手機，因為電池缺貨。|in stock;on schedule
 
 @safety stock|n.|安全庫存|3
 We keep a [safety stock] of 100 filters.|我們保有 100 個濾芯的安全庫存。|lump sum;subtotal
@@ -1389,7 +1536,7 @@ Rain [replenishes] the groundwater that the town pumps out.|雨水會補充鎮�
 We take fish faster than the ocean can [replenish] them.|我們捕魚的速度，比海洋補充的速度還快。|violate;emit
 The heavy rain in June [replenished] the reservoirs after the drought.|六月的大雨在乾旱之後補足了水庫的水量。|insulate;violate
 
-@shelf life|n.|保存期限；儲存壽命|2|chem,food
+@shelf life|n.|保存期限；儲存壽命|2|chem,food,hyd
 This sealant has a [shelf life] of 12 months.|這種密封膠的保存期限是 12 個月。|lump sum;subtotal
 Rubber seals have a limited [shelf life], so don't order too many.|橡膠油封的儲存壽命有限，所以不要訂太多。|lump sum;subtotal
 Please check the [shelf life] before you use the glue.|使用膠水前請先確認保存期限。|lump sum;subtotal
@@ -1399,8 +1546,11 @@ The supplier must print the [shelf life] on each container.|供應商必須在�
 Fresh milk has a [shelf life] of about ten days in the fridge.|鮮奶放冰箱大約可保存十天。|lump sum;set meal
 Canned food has a long [shelf life], so people keep it for typhoon days.|罐頭食品的保存期限很長，所以大家會存著颱風天吃。|side dish;subtotal
 This bread has no preservatives, so its [shelf life] is only three days.|這麵包沒加防腐劑，所以保存期限只有三天。|lump sum;service charge
+Rubber seals have a [shelf life] of about five years if you store them in the dark.|橡膠油封如果避光存放，保存期限大約是五年。|cycle time;flow rate
+Use the older seal kits first, before their [shelf life] ends.|先用比較舊的油封組，不要等到超過保存期限。|lead time;stroke length
+Heat and sunlight shorten the [shelf life] of hoses in the warehouse.|高溫和陽光會縮短倉庫裡軟管的儲存壽命。|bend radius;delivery date
 
-@storage|n.|存放；儲存|2|ship,it,home
+@storage|n.|存放；儲存|2|ship,it,home,chem,safety
 The parts need dry [storage] to prevent rust.|零件要存放在乾燥處以防生鏽。|transaction;remittance
 [Storage] in the rented warehouse costs us NT$20,000 a month.|租來的倉庫每個月存放費用要新台幣 2 萬元。|transaction;requisition
 We don't have enough [storage] space for a large order.|我們沒有足夠的存放空間放大訂單的貨。|transaction;requisition
@@ -1413,6 +1563,9 @@ Videos take up a lot of [storage] on the server.|影片會占用伺服器很多�
 There is extra [storage] under the bed for blankets and winter clothes.|床底下有額外的收納空間，可以放毯子和冬衣。|laundry;light
 We need more [storage] in this kitchen; the pots have no place to go.|這個廚房需要更多收納空間，鍋子都沒地方放。|clutter;noise
 I use plastic boxes for the [storage] of old photos and letters.|我用塑膠箱存放舊照片和信件。|cooking;cleaning
+This locked cabinet is only for the [storage] of flammable liquids.|這個上鎖的櫃子只能用來存放易燃液體。|synthesis;combustion
+For long-term [storage], keep the chemical in a cool, dark room.|長期存放時，要把化學品放在陰涼的暗房裡。|delivery;evaporation
+Flammable liquids need [storage] in a cool metal cabinet, away from heat.|易燃液體需要存放在陰涼的金屬櫃裡，遠離熱源。|disposal;delivery
 
 @consignment|n.|寄售；寄賣（貨品）|3
 The supplier keeps [consignment] stock in our warehouse.|供應商在我們倉庫放寄售庫存。|remittance;requisition
@@ -1471,7 +1624,7 @@ Thank you for the invitation, but I must [decline].|謝謝邀請，但我必須�
 Our bank [declined] the payment because the account details were wrong.|帳戶資料有誤，所以我們的銀行拒絕了這筆付款。|replenish;terminate
 They politely [declined] to give us a cost breakdown.|他們客氣地拒絕提供成本明細。|replenish;terminate
 
-@reject|v.|拒收；拒絕；退件|2|verb,qc,confuse,rd,hr
+@reject|v.|拒收；拒絕；退件|2|verb,qc,confuse,rd,hr,ship,drawing
 We [rejected] the shipment because half of the parts were rusty.|一半的零件生鏽了，所以我們拒收這批貨。|replenish;reconcile
 The customer [rejected] our price and chose another supplier.|客戶拒絕了我們的價格，選了別的供應商。|replenish;reconcile
 [Rejected] parts must be returned within seven days.|被退的零件必須在七天內退回。|replenish;reconcile
@@ -1534,13 +1687,19 @@ From sixty résumés, HR made a [shortlist] of five people to interview.|人資�
 I'm happy to tell you that you are on our [shortlist] for the manager position.|很高興通知您，您已進入經理職位的候選名單。|pension;floor plan
 Only the candidates on the [shortlist] will meet the director.|只有候選名單上的應徵者才會見到董事。|payslip;floor plan
 
-@partnership|n.|合作關係；夥伴關係|2
+@partnership|n.|合作關係；夥伴關係|2|expo,news
 We have a long-term [partnership] with our main steel supplier.|我們和主要鋼材供應商有長期合作關係。|deadline;subtotal
 The two companies formed a [partnership] to develop a new pump.|兩家公司合作開發新泵浦。|remittance;requisition
 A good [partnership] is based on trust, not only on price.|好的合作關係建立在信任上，而不只是價格。|remittance;catalog
 Our [partnership] with the distributor has lasted 15 years.|我們和這家經銷商的合作已經持續 15 年。|remittance;transaction
 They want a [partnership], not just a buyer-seller relationship.|他們想要的是合作夥伴關係，不只是買賣關係。|remittance;transaction
 The [partnership] agreement shares the development cost 50-50.|合作協議規定開發費用雙方各負擔一半。|remittance;requisition
+Our [partnership] with the German company has lasted for twenty years.|我們和這家德國公司的合作關係已經維持二十年。|brochure;souvenir
+The two companies signed a [partnership] agreement and will develop a new motor together.|兩家公司簽了合作協議，將共同開發新馬達。|farewell;souvenir
+A strong [partnership] needs trust on both sides, not just a low price.|穩固的合作關係需要雙方互信，而不只是低價。|costume;souvenir
+The carmaker formed a [partnership] with a battery firm to share research costs.|那家車廠和一家電池公司建立合作關係，分攤研發費用。|lawsuit;bankruptcy
+Their ten-year [partnership] ended when each company began to make its own chips.|兩家公司各自開始生產自己的晶片後，十年的合作關係結束了。|mortgage;recession
+The bank is working in [partnership] with a software company to build the app.|那家銀行與一家軟體公司合作開發這個應用程式。|bankruptcy;competition
 
 @retail|adj./n.|零售（的）|2
 The [retail] price is NT$1,500, but distributors pay NT$900.|零售價是新台幣 1,500 元，但經銷商的進價是 900 元。|wholesale;overdue
@@ -1617,13 +1776,16 @@ Large customers get a bigger [allocation] during a shortage.|缺貨時大客戶�
 We asked the distributor to increase our [allocation] for next quarter.|我們請經銷商提高我們下一季的配額。|remittance;validity
 [Allocation] will continue until the new factory starts production.|新工廠開始生產前，都會持續配貨。|remittance;validity
 
-@cost reduction|n.|降低成本|2
+@cost reduction|n.|降低成本|2|rd
 Our [cost reduction] target this year is 5%.|我們今年的降成本目標是 5%。|price range;shelf life
 Using standard screws is an easy [cost reduction].|改用標準螺絲是很容易的降成本方法。|price range;shelf life
 The customer asks for a 3% [cost reduction] every year.|客戶每年都要求降價 3%。|price range;shelf life
 We saved NT$2 million through [cost reduction] projects.|我們透過降成本專案省了新台幣 200 萬元。|price range;shelf life
 [Cost reduction] is important, but it should not lower the quality.|降低成本很重要，但不應該犧牲品質。|price range;shelf life
 The engineers suggested ten ideas for [cost reduction].|工程師提出了十個降低成本的點子。|price range;shelf life
+For [cost reduction], we replaced five small parts with one molded part.|為了降低成本，我們用一個射出件取代五個小零件。|price increase;patent search
+The manager's goal is a [cost reduction] of ten percent, from 500 to 450 dollars.|主管的目標是降低成本 10%，從 500 美元降到 450 美元。|price increase;market share
+Using standard screws led to a [cost reduction], because special ones are expensive.|改用標準螺絲後成本降低了，因為特殊螺絲很貴。|price increase;patent application
 
 @landed cost|n.|落地成本（含運費、關稅等）|3
 The [landed cost] includes the price, freight, insurance and duty.|落地成本包含價格、運費、保險和關稅。|list price;shelf life
@@ -1671,7 +1833,7 @@ We keep a list of [long-lead] components for each machine.|我們為每台機器
 The motor is a [long-lead] item with a 16-week lead time.|馬達是長交期品項，交期 16 週。|overdue;binding
 Please mark all [long-lead] parts in the BOM.|請在 BOM 上標出所有長交期零件。|overdue;binding
 
-@backlog|n.|未出貨訂單量；積壓的工作|3|meeting
+@backlog|n.|未出貨訂單量；積壓的工作|3|meeting,mfg
 We have a [backlog] of six months of orders.|我們積壓了六個月的訂單量。|validity;allocation
 The supplier's [backlog] is so big that new orders take 20 weeks.|供應商積壓的訂單太多，新訂單要等 20 週。|validity;allocation
 Our order [backlog] fell because customers are waiting for prices to drop.|因為客戶在等降價，我們的待出貨訂單減少了。|validity;allocation
@@ -1681,6 +1843,9 @@ A large [backlog] is good news, but it means longer lead times.|待出貨訂單�
 Every two weeks, the team picks the most important tasks from the [backlog].|團隊每兩週從待辦清單中挑出最重要的工作。|venue;minutes
 New requests go into the [backlog], and we decide later which ones to do first.|新的需求會放進待辦清單，之後再決定先做哪些。|quorum;projector
 With one person on leave, our [backlog] of unfinished tasks grew to 60.|有一個人請假，我們積壓的未完成工作增加到 60 件。|majority;attendance
+We have a [backlog] of 60 unfinished orders, so new customers must wait until June.|我們還積壓著 60 張未完成的訂單，新客戶必須等到六月。|refund;sample
+The grinding department worked overtime to clear its [backlog] of waiting parts.|研磨部門加班趕工，消化積壓的待加工零件。|profit;invoice
+The [backlog] grew after two machines broke down and jobs began to pile up.|兩台機器故障、工作開始堆積後，積壓的工作量越來越多。|output;salary
 
 @MRP|n.|物料需求規劃（MRP）|3
 The [MRP] system tells us what to order and when.|MRP 系統會告訴我們要訂什麼、什麼時候訂。|SKU;credit note
@@ -1770,13 +1935,16 @@ An [attorney] charges by the hour, so prepare your questions before you ask for 
 You need an [attorney] who knows US contract law, not just someone who speaks English.|你需要的是懂美國合約法的律師，而不只是會說英文的人。|architect;electrician
 The other side's [attorney] sent us a letter that threatened a lawsuit.|對方的律師寄了一封信，威脅要提告。|surgeon;courier
 
-@legal|adj.|法律的；合法的|1|world,rd
+@legal|adj.|法律的；合法的|1|world,rd,adj
 We need [legal] advice before we sign this contract with a foreign partner.|和外國夥伴簽這份合約之前，我們需要法律建議。|medical;musical
 Is it [legal] to import this chemical, or is it banned?|進口這種化學品合法嗎？還是被禁止？|cheap;delicious
 Our [legal] department checks every contract and handles lawsuits.|我們的法務部門會審查每份合約，並處理訴訟。|medical;technical
 The company spent $2 million on [legal] fees during the court case.|打官司期間，這家公司花了兩百萬美元的律師費。|musical;postal
 In some countries, gambling is [legal], so casinos are open to everyone.|在某些國家賭博是合法的，所以賭場對所有人開放。|secret;legendary
 If you do not pay by Friday, we will take [legal] action and see you in court.|如果你星期五之前不付款，我們就會採取法律行動，法院見。|medical;gradual
+The [legal] age for driving is eighteen, so she must wait another year.|合法駕駛年齡是十八歲，所以她還得再等一年。|illegal;medical
+Is it [legal] to park here, or will I get a ticket?|這裡可以合法停車嗎？還是我會被開單？|illegal;guilty
+A lawyer explained the [legal] terms in the contract to us in plain words.|律師用淺白的話向我們解釋合約裡的法律用語。|medical;musical
 
 @renewal|n.|更新；續約|2|hr,home
 The contract is up for [renewal] in March, so let's discuss new prices now.|合約三月要續約，所以現在就來談新的價格吧。|refund;delivery
@@ -1866,13 +2034,16 @@ Nobody read the [fine print], so we did not notice the cancellation fee.|沒有�
 The [fine print] is in tiny gray letters, because the seller hopes you will miss it.|小字條款用又小又灰的字印刷，因為賣方希望你不會注意到。|business card;phone number
 The salesman promised a full refund, but the [fine print] had many exceptions.|業務員承諾全額退款，但小字條款裡有很多例外。|business card;shopping cart
 
-@disclaimer|n.|免責聲明|3|it
+@disclaimer|n.|免責聲明|3|it,mail
 The website has a [disclaimer] saying that it is not responsible for wrong information.|這個網站有一則免責聲明，表示對錯誤資訊不負責任。|discount;password
 A [disclaimer] at the end of the email says that the message is not a legal offer.|郵件最後的免責聲明表示，這封信不構成法律上的要約。|password;discount
 The supplier added a [disclaimer]: "We accept no responsibility for damage during use."|供應商加了一則免責聲明：「使用中造成的損壞，本公司概不負責。」|discount;compliment
 Even with a [disclaimer], a shop is still responsible if it sells dangerous goods.|就算有免責聲明，店家賣危險商品還是要負責。|cashier;coupon
 The [disclaimer] on the drawing says, "For reference only; use at your own risk."|圖面上的免責聲明寫著：「僅供參考，使用風險自負。」|dimension;scale
 Our lawyer told us to put a [disclaimer] on the test report to limit our liability.|律師要我們在測試報告上加註免責聲明，限制我們的賠償責任。|discount;coupon
+The [disclaimer] at the bottom of the email says that the company is not responsible for viruses.|信件底部的免責聲明寫著，公司對病毒不負任何責任。|salutation;postscript
+Our lawyer added a [disclaimer] saying that the drawings are only for reference.|我們的律師加了一段免責聲明，說明圖面僅供參考。|salary;greeting
+Nobody reads the long legal [disclaimer] under each email, but it protects the company.|沒有人會看每封信下面那段冗長的法律免責聲明，但它能保護公司。|deadline;salutation
 
 @appendix|n.|附錄；附件|2|campus,rd
 The price list is in the [appendix] at the end of the contract.|價格表在合約最後的附錄裡。|signature;preface
@@ -1913,3 +2084,184 @@ In case of [default], the unpaid amount becomes due at once.|如果違約，未�
 The company could not pay its bonds and fell into [default].|這家公司付不出債券款項，陷入違約。|growth;profit
 Investors fear that the country will [default] on its debt, because it has run out of cash.|投資人擔心該國會債務違約，因為它已經沒有現金了。|insist;profit
 A supplier that fails to deliver is in [default] and must pay for our losses.|供應商沒有交貨就是違約，必須賠償我們的損失。|charge;stock
+
+@buy|v.|買；購買|1|shop,news,verb,confuse
+I went to the store to [buy] some milk, but I forgot my wallet.|我去店裡買牛奶，卻忘了帶錢包。|cook;sell
+We [buy] our bearings from a dealer in Japan and pay him every month.|我們向日本一家經銷商買軸承，每個月付款給他。|sell;teach
+If you [buy] two shirts, you get the third one free.|買兩件襯衫，第三件免費。|tear;fold
+She saved money for three years to [buy] her first car.|她存了三年的錢，買下她的第一輛車。|park;return
+My father [bought] this watch for only fifty dollars at a night market.|我爸爸在夜市只花五十塊錢買了這支錶。|lend;drop
+You can't [buy] tickets at the door, so pay for them online before you come.|門口買不到票，所以來之前請先上網付款。|forget;lose
+I want to [buy] this jacket, but I don't have enough money with me.|我想買這件外套，但身上的錢不夠。|sell;sew
+She [bought] three apples and paid the farmer with coins.|她買了三顆蘋果，用硬幣付錢給農夫。|sell;grow
+Are you going to [buy] a new phone, or can the shop fix your old one?|你要買新手機，還是店家可以修好舊的？|lend;sell
+Investors rushed to [buy] gold, and its price jumped to a new record.|投資人搶買黃金，金價躍升到新紀錄。|sell;ban
+The retailer will [buy] its smaller rival for 900 million dollars in cash.|那家零售商將以 9 億美元現金買下較小的競爭對手。|borrow;copy
+We can't afford to [buy] a house, so we rent a small apartment.|我們買不起房子，所以租了一間小公寓。|pay;live
+My grandfather [bought] this land fifty years ago for very little money.|我爺爺五十年前用很少的錢買下這塊地。|pay;spend
+How much did you pay when you [bought] this bike?|你買這輛腳踏車時付了多少錢？|by;sell
+I need to [buy] milk and eggs at the supermarket.|我需要去超市買牛奶和雞蛋。|by;pay
+
+@sign#1|v.|簽名；簽署|1|hr
+Please [sign] your name at the bottom of the page.|請在這一頁的下方簽名。|call;hear
+Both companies [signed] the contract, so the price is now fixed for a year.|兩家公司簽了合約，所以價格現在固定一年。|refuse;lose
+Read every page carefully before you [sign] it, because you can't change your mind later.|簽名前每一頁都要仔細看，因為之後不能反悔。|print;copy
+The driver asked me to [sign] for the package when he delivered it.|送貨員送包裹來時，請我簽收。|wrap;weigh
+The purchase order is not valid until the manager has [signed] it with a pen.|採購單要經理用筆簽名後才有效。|fold;read
+I forgot to [sign] the check, so the bank sent it back.|我忘了在支票上簽名，所以銀行把它退回來。|cook;erase
+Both you and the employer must [sign] the employment contract before your first day.|你和雇主都必須在你上班第一天之前簽署僱用合約。|fire;burn
+My supervisor has to [sign] my leave form, or I can't take Friday off.|主管必須在我的假單上簽名，否則我星期五不能請假。|lose;hide
+Don't [sign] the resignation letter if you still want to keep the job.|如果你還想保住工作，就不要簽那封辭職信。|refuse;forget
+
+@client|n.|客戶|1|call
+Our biggest [client] buys half of all the valves we make.|我們最大的客戶買走我們一半的閥。|supplier;invoice
+The lawyer advised her [client] not to sign the contract.|律師建議她的客戶不要簽這份合約。|judge;office
+We lost an important [client] because our deliveries were always late.|我們因為交貨老是延遲，失去了一個重要客戶。|warehouse;competitor
+The agency asked its [client] to approve the design and pay the first half of the fee.|廣告公司請客戶核准設計，並支付前半的費用。|intern;competitor
+He took a new [client] to dinner, hoping to get a large order.|他請一位新客戶吃晚餐，希望能拿到大訂單。|thief;vendor
+Every [client] who pays on time will get a two percent discount next year.|準時付款的客戶明年都能享有 2% 的折扣。|supplier;cashier
+The [client] called to ask when we would finish his order.|客戶打電話來問，我們什麼時候會完成他的訂單。|supplier;burglar
+Use a polite voice when you talk to a [client] on the phone, because they pay for our services.|跟客戶講電話時語氣要有禮貌，因為他們付費使用我們的服務。|robot;neighbor
+Our [client] in Germany wants a video call to see the machine before he pays.|我們德國的客戶想在付款前，用視訊看看機器。|colleague;supplier
+
+@bank|n.|銀行|1|news
+I need to go to the [bank] to take out some cash.|我得去銀行領一點現金。|bakery;library
+The [bank] lent the company two million dollars to build a new plant.|銀行借給公司兩百萬美元蓋新廠。|museum;gym
+She keeps most of her savings in the [bank] and only a little money at home.|她把大部分的積蓄存在銀行，家裡只放一點錢。|post;office
+Our [bank] charges fifteen dollars for sending money to a supplier abroad.|我們的銀行匯款給國外供應商要收十五美元。|hospital;airport
+Banknotes are counted by a machine behind the counter at the [bank].|在銀行櫃台後面，鈔票是用機器點數的。|clinic;gym
+The [bank] called me because someone had tried to use my credit card.|銀行打電話給我，因為有人想盜用我的信用卡。|library;bakery
+The [bank] raised the interest rate on its home loans to 6%.|那家銀行把房貸利率調高到 6%。|airline;hospital
+Worried customers lined up outside the [bank] to take out their deposits.|擔心的客戶在銀行外排隊提領存款。|bakery;museum
+The [bank] lost millions because many borrowers could not repay their loans.|那家銀行損失數百萬，因為許多借款人還不出貸款。|hotel;library
+
+@bank account|n.|銀行帳戶|1
+Please send the payment to our [bank account] by Friday.|請在星期五前把款項匯到我們的銀行帳戶。|calendar;receipt
+My salary goes straight into my [bank account] on the fifth of every month.|我的薪水每個月五號直接匯進我的銀行帳戶。|tax form;piggy bank
+You need an ID card and some money to open a [bank account].|開銀行帳戶需要身分證和一些錢。|calendar;gift box
+There is only twenty dollars left in my [bank account], so I can't pay the rent.|我的銀行帳戶只剩二十塊錢，所以付不出房租。|invoice;shopping list
+Call to check before you pay if a supplier suddenly changes its [bank account] number.|如果供應商突然更改銀行帳號，付款前要打電話確認。|room;serial
+He closed his old [bank account] and moved all the money to another one.|他關掉舊的銀行帳戶，把錢全部轉到另一個。|credit check;receipt
+
+@target price|n.|目標價|1
+Our [target price] is 80 dollars, so please try to bring your quote down to that level.|我們的目標價是 80 美元，請盡量把報價降到那個水準。|tax rate;order number
+The quote is still 10% above our [target price], so we have to keep negotiating.|報價仍比我們的目標價高出 10%，所以必須繼續議價。|order quantity;delivery date
+Before the talks, the buyer set a [target price] that she hoped the supplier would accept.|議價前，採購訂了一個她希望供應商會接受的目標價。|tax rate;signature
+If you can meet our [target price] of nine dollars each, we will order today.|如果你們能達到每個九美元的目標價，我們今天就下單。|delivery date;exchange rate
+The team designs the product to a [target price], removing features until the cost is low enough.|團隊依目標價設計產品，不斷刪減功能，直到成本夠低。|delivery date;serial number
+Don't tell the seller your [target price] too early, or he will never offer less than that.|不要太早告訴賣方你的目標價，否則他絕不會開出更低的價格。|phone number;job title
+
+@purchase price|n.|購買價格|1
+The [purchase price] of the machine was $50,000, but repairs have cost us just as much.|這台機器的購買價格是五萬美元，但修理費也花了我們一樣多的錢。|delivery date;serial number
+Shipping is not included in the [purchase price], so you must pay for it separately.|運費不包含在購買價格內，所以必須另外付。|lead time;serial number
+We paid 30% of the [purchase price] when we ordered and the rest on delivery.|我們下單時付了購買價格的 30%，其餘在交貨時付清。|lead time;loading dock
+You will get the full [purchase price] back if you return the item within a week.|一週內退貨，可退回全部的購買價格。|exchange rate;packing list
+The house sold for twice its original [purchase price] ten years later.|這間房子十年後以原購買價格的兩倍賣出。|floor plan;interest rate
+A low [purchase price] is not everything; the pump also uses electricity every day.|購買價格低不代表一切，這台泵浦每天還要耗電。|salary;water level
+
+@price increase|n.|漲價|1
+The supplier announced a [price increase] of 5%, so we ordered more before it took effect.|供應商宣布漲價 5%，所以我們在生效前多訂了一些。|discount;refund
+Customers complained about the [price increase], because they now pay two dollars more per box.|顧客抱怨漲價，因為現在每盒要多付兩塊錢。|refund;free sample
+Steel became more expensive, and that led to a [price increase] for all our products.|鋼材變貴，導致我們所有的產品都漲價。|price cut;warranty
+We cannot accept another [price increase]; our costs have already gone up twice this year.|我們無法再接受一次漲價，今年成本已經上升兩次了。|rebate;discount
+After the [price increase], a cup of coffee costs 80 dollars instead of 70.|漲價後，一杯咖啡從 70 元變成 80 元。|price cut;refund
+The buyer asked the supplier to explain the [price increase] and show how much more materials cost now.|採購請供應商解釋漲價的原因，並說明現在材料貴了多少。|free sample;rebate
+
+@procure|v.|採購；取得|1
+It is hard to [procure] these chips now, because only one company still sells them.|現在很難採購到這些晶片，因為只剩一家公司在賣。|discard;reject
+The hospital [procured] five hundred new beds from a local manufacturer.|醫院向一家本地製造商採購了五百張新病床。|discard;export
+Our job is to [procure] parts from suppliers at the right price and on time.|我們的工作是以合理的價格，準時向供應商採購零件。|hide;borrow
+The army will [procure] trucks from two makers after comparing their bids.|軍方比較投標後，會向兩家車廠採購卡車。|sell;export
+We could not [procure] enough steel, so production stopped for a week.|我們採購不到足夠的鋼材，所以停產一週。|waste;weigh
+The government [procures] most of its computers through public tenders.|政府大部分的電腦是透過公開招標採購的。|repair;invent
+
+@win-win|adj.|雙贏的|1|idiom
+It is a [win-win] deal: we pay less, and the supplier gets a bigger order.|這是雙贏的交易：我們付得少，供應商拿到更大的訂單。|one-sided;harmful
+Let's look for a [win-win] solution that is good for both the buyer and the seller.|我們來找一個對買賣雙方都好的雙贏方案。|one-sided;risky
+Sharing the savings creates a [win-win] situation, because both companies earn more.|共享省下的成本能創造雙贏局面，因為兩家公司都賺更多。|hopeless;costly
+Working from home can be [win-win]: staff save travel time, and the company saves rent.|在家工作可以是雙贏：員工省下通勤時間，公司省下租金。|wasteful;harmful
+The contract was not [win-win] at all, because only the buyer made money.|這份合約一點也不雙贏，因為只有買方賺到錢。|one-sided;unfair
+Both sides smiled after signing, because they saw the agreement as [win-win].|雙方簽約後都露出笑容，因為他們認為這是雙贏的協議。|worthless;unfair
+Sharing a taxi is a [win-win] solution: we both get home, and each of us pays half.|共乘計程車是雙贏的做法：兩個人都能到家，又各付一半。|worst-case scenario;out of date
+My neighbor gives me eggs and I fix his computer; it's a [win-win] deal.|鄰居給我雞蛋，我幫他修電腦，真是雙贏的交易。|time-consuming;worn out
+The students get experience and the shop gets help, so it's a [win-win] situation.|學生得到經驗，店家得到幫手，所以是雙贏的局面。|vacant;faulty
+
+@value-added tax|n.|加值型營業稅|2
+The price is 1,000 euros plus 20% [value-added tax], so you pay 1,200 in total.|價格是 1,000 歐元外加 20% 的加值稅，所以總共要付 1,200。|discount;weight
+In Taiwan, a 5% [value-added tax] is added to most goods and services sold.|在台灣，大部分銷售的商品和服務都要加 5% 的加值型營業稅。|income tax;exchange rate
+Tourists can get the [value-added tax] back at the airport on goods they take home.|觀光客把商品帶回國時，可以在機場退加值稅。|income tax;insurance
+Each company in the chain pays [value-added tax] only on the value that it adds.|供應鏈上的每家公司只就自己增加的價值繳加值型營業稅。|minimum wage;tuition
+Does your quote include [value-added tax], or will the 5% be added on the invoice?|你們的報價含營業稅嗎？還是 5% 會另外加在發票上？|raw material;import license
+The shop must collect [value-added tax] from its customers and hand it over to the government.|商店必須向顧客收取加值稅，再上繳給政府。|net profit;minimum wage
+
+@in bulk|phr.|大量地（購買）|2
+Rice is much cheaper per kilo when you buy it [in bulk].|大量購買時，米每公斤便宜很多。|on time;by mistake
+We buy screws [in bulk], ten thousand at a time, to get a discount.|我們大量採購螺絲，一次一萬支，以取得折扣。|one by one;in secret
+The restaurant buys cooking oil [in bulk] because it uses fifty liters a day.|這家餐廳大量購買食用油，因為每天要用五十公升。|by mistake;in secret
+Don't order these labels [in bulk]; the design may change, and hundreds would be wasted.|這些標籤不要大量訂購，設計可能會改，到時會浪費好幾百張。|one by one;in person
+If you purchase [in bulk], you need a large warehouse to store everything.|如果大量採購，就需要大倉庫來存放所有東西。|in cash;by hand
+Buying masks [in bulk] saved us money, but it took a year to use all of them.|大量購買口罩讓我們省了錢，但花了一年才用完。|on foot;on credit
+
+@stockout|n.|缺貨；庫存用完|2
+A [stockout] of seals stopped the assembly line, because there was not one left on the shelf.|油封缺貨導致組裝線停擺，因為架上一個也不剩。|discount;surplus
+To avoid a [stockout], reorder when only fifty pieces are left.|為避免缺貨，剩下五十個時就要再訂。|refund;surplus
+Safety stock protects us from a [stockout] when a delivery is late.|交貨延遲時，安全庫存能保護我們不會斷貨。|tax increase;price cut
+During the [stockout], customers went to other shops because our shelves were empty.|缺貨期間，我們的架上空空的，顧客都跑去別家店。|clearance sale;opening hours
+The system warns the buyer of a possible [stockout] when demand rises faster than supply.|需求成長比供應快時，系統會警告採購可能發生缺貨。|surplus;refund
+Last month's [stockout] cost us three orders, since we had nothing to sell.|上個月的缺貨讓我們損失三筆訂單，因為沒有東西可賣。|overstock;trade show
+
+@on order|phr.|已下單、還沒到貨|2
+The new pump is [on order], but it will not arrive until March.|新泵浦已經下單，但要到三月才會到。|on display;in use
+We have ten valves in stock and fifty more [on order] from the factory.|我們有十個閥的庫存，另外五十個已向工廠下單，還沒到貨。|on display;in use
+Don't buy more filters; there are already two hundred [on order], arriving next week.|不要再買濾芯了，已經訂了兩百個，下星期到貨。|on fire;in use
+The book is out of stock at the moment, but it is [on order] and should be here soon.|這本書目前缺貨，但已經訂了，應該很快就到。|on display;out of print
+The screen shows zero in the warehouse and thirty [on order] with the supplier.|畫面顯示倉庫裡是零，已向供應商下單的有三十個。|on foot;in hand
+Are the spare parts still [on order], or have they been delivered?|那些備品還在等到貨，還是已經送到了？|on vacation;by accident
+
+@credit limit|n.|信用額度|2
+My card was refused because I had spent more than my [credit limit].|我的卡被拒刷，因為我刷超過信用額度了。|phone number;home address
+The bank raised her [credit limit] from $2,000 to $5,000.|銀行把她的信用額度從兩千美元提高到五千美元。|signature;due date
+This customer owes us almost as much as his [credit limit], so he must pay before ordering again.|這位客戶欠我們的錢快達到信用額度了，所以必須先付款才能再下單。|tax form;delivery date
+New customers get a small [credit limit], so they cannot buy much without paying first.|新客戶的信用額度很小，所以沒先付款就買不了多少。|speed limit;catalog
+The system blocks any order that would take the buyer over the [credit limit].|訂單只要會讓買方超過信用額度，系統就會擋下來。|speed limit;home address
+We sell to him on account, up to a [credit limit] of $10,000.|我們讓他記帳購買，信用額度上限是一萬美元。|lead time;serial number
+
+@hidden cost|n.|隱藏成本|2
+The price looked low, but a [hidden cost] appeared later: we had to pay for installation.|價格看起來很低，但後來出現一筆隱藏成本：我們得付安裝費。|free gift;discount
+Ask about every fee now, so that there is no [hidden cost] after you sign.|現在就把每項費用問清楚，簽約後才不會有隱藏成本。|free sample;coffee break
+Training new staff is a [hidden cost] that many managers forget to add to the budget.|訓練新員工是一種隱藏成本，很多主管忘了編進預算。|tax refund;profit
+The cheap flight had a [hidden cost]: you must pay extra for a bag and a seat.|這班廉價航班有隱藏成本：行李和選位都要另外付費。|window seat;discount
+Poor quality has a [hidden cost], such as rework and lost customers.|品質不良有隱藏成本，例如重工和流失客戶。|bonus;profit
+Our quote shows every charge clearly, so you will never find a [hidden cost] on the bill.|我們的報價清楚列出每項費用，帳單上絕不會有隱藏成本。|holiday;free gift
+
+@preferred supplier|n.|優先往來的供應商|2
+As our [preferred supplier], they are always the first company we ask for a quote.|他們是我們的優先供應商，每次詢價都先找他們。|biggest customer;competitor
+They became a [preferred supplier] after three years of selling us good parts on time.|他們三年來準時賣給我們好零件，因而成為優先供應商。|biggest customer;final consumer
+Buyers must order from a [preferred supplier] on this list unless none of them has the part.|採購必須向名單上的優先供應商訂購，除非他們都沒有這個零件。|job applicant;competitor
+We send most of our orders to one [preferred supplier], which gives us better prices in return.|我們大部分訂單都給一家優先供應商，他們也因此給我們更好的價格。|loyal customer;tax office
+The steel mill lost its place as a [preferred supplier] because too many of its deliveries were late.|這家鋼廠因為太多次交貨延遲，失去了優先供應商的地位。|loyal customer;landlord
+To be our [preferred supplier], you must pass an audit and ship parts to us within two weeks.|要成為我們的優先供應商，必須通過稽核，並在兩週內出貨給我們。|biggest customer;tenant
+
+@tiered pricing|n.|階梯式定價（買越多越便宜）|2
+With [tiered pricing], you pay $5 each for 100 pieces and only $4 each for 1,000.|採階梯式定價時，買 100 個每個 5 美元，買 1,000 個每個只要 4 美元。|cash on delivery;flat rate
+The [tiered pricing] table shows a lower unit price for each larger quantity.|階梯式定價表顯示，數量級距越大，單價越低。|safety stock;delivery schedule
+[Tiered pricing] encourages customers to order more, because the next level is cheaper per unit.|階梯式定價鼓勵客戶多訂，因為下一個級距的單價更便宜。|late payment;import duty
+Our software uses [tiered pricing]: the first ten users cost more per person than the next fifty.|我們的軟體採階梯式定價：前十位使用者每人的費用比後面五十位高。|flat rate;cash on delivery
+Under [tiered pricing], the price drops at 500, 1,000 and 5,000 pieces.|依照階梯式定價，數量到 500、1,000 和 5,000 個時價格會往下降。|warranty;late payment
+Instead of one fixed price, they offered [tiered pricing] with four quantity levels.|他們不是提供單一固定價格，而是分四個數量級距的階梯式定價。|flat rate;technical support
+
+@price match|n.|比照最低價；跟價|2
+I showed the shop a lower price from another store and asked for a [price match].|我拿別家店更低的價格給這家店看，要求比照該價格。|price increase;gift receipt
+With our [price match], if you find it cheaper elsewhere, we will charge the same low price.|我們有比價保證，如果您在別處找到更便宜的，我們就算一樣的低價。|handling fee;price increase
+The supplier agreed to a [price match], so we paid the same as their rival's quote.|供應商同意跟價，所以我們付的錢和他們對手的報價一樣。|late fee;trade show
+To get a [price match], bring an ad that shows the same item at a lower price.|想要比照最低價，請帶上顯示同款商品更低價格的廣告。|job offer;price increase
+The store refused the [price match], because the cheaper TV was a different model.|這家店不同意跟價，因為那台較便宜的電視是不同型號。|late fee;tax form
+Thanks to the [price match], I didn't have to drive to the cheaper store across town.|多虧店家跟價，我不必開車到城市另一頭比較便宜的店。|price increase;late fee
+
+@supplier audit|n.|供應商稽核|2
+During the [supplier audit], we walked through their factory and checked their quality records.|供應商稽核時，我們走訪他們的工廠並檢查品質紀錄。|trade show;job interview
+The [supplier audit] found that the foundry had not calibrated its gauges for two years.|供應商稽核發現，這家鑄造廠已經兩年沒有校正量具。|purchase order;blood test
+We do a [supplier audit] at the plant before we buy parts from a new company.|向新公司購買零件前，我們會到廠進行供應商稽核。|customer complaint;job interview
+Two of our quality engineers will visit the plating shop for a yearly [supplier audit].|我們兩位品質工程師會到電鍍廠做年度供應商稽核。|tax return;customer complaint
+They failed the [supplier audit], so we cannot order from them until the problems are fixed.|他們沒通過供應商稽核，所以問題改善之前，我們不能向他們下單。|eye exam;driving test
+After the [supplier audit], the vendor received a list of ten things to improve in its process.|供應商稽核後，廠商收到一份製程需改善的十項清單。|trade show;credit check

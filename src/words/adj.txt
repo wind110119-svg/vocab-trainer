@@ -9,7 +9,7 @@ We are not [ready] to sign the contract; our lawyer is still reading it.|我們�
 The new production line will be [ready] for use next month.|新的生產線下個月就可以啟用。|capable;busy
 Is the quotation [ready]? The customer has called twice to ask for it.|報價單好了嗎？客戶已經打兩次電話來要了。|tired;absent
 
-@busy|adj.|忙碌的|1|food
+@busy|adj.|忙碌的|1|food,call
 I'm too [busy] to join you for lunch; I have three reports to finish.|我太忙了，沒辦法跟你去吃午餐，我有三份報告要完成。|ready;empty
 The technicians are [busy] repairing the press, so nobody can help us now.|技師們正忙著修壓床，所以現在沒人能幫我們。|idle;ready
 Her line was [busy], so I sent her a text message instead.|她的電話忙線中，所以我改傳簡訊給她。|full;heavy
@@ -19,14 +19,23 @@ He keeps himself [busy] with gardening now that he has retired.|他退休後，�
 The kitchen is very [busy] on Friday nights, so the food may take an hour.|週五晚上廚房很忙，餐點可能要等一小時。|empty;idle
 The waiters were too [busy] to notice that our glasses were empty.|服務生忙到沒注意到我們的杯子空了。|idle;ready
 Call the restaurant at three, when they are less [busy], to book a table.|三點打電話去餐廳訂位，那時他們比較不忙。|absent;delicious
+She's [busy] with a customer right now; can she call you back?|她現在正忙著接待客戶，可以請她回電給您嗎？|free;absent
+I'm too [busy] to talk now, so let's speak after work.|我現在太忙不能講電話，下班後再聊吧。|empty;available
+Monday morning is a [busy] time for our phones; about fifty people call before ten.|星期一早上是我們電話最忙的時候，十點前大約有五十個人打來。|silent;lazy
 
-@free#1|adj.|免費的|1
+@free#1|adj.|免費的|1|travel,shop
 Shipping is [free] for orders over NT$1,000; smaller orders pay NT$80.|訂單滿一千元免運費，未滿的要付八十元。|expensive;due
 The museum is [free] on Sundays, so you don't need to buy a ticket.|博物館星期天免費，所以不用買票。|expensive;overpriced
 We will send you a [free] sample, so there is nothing to pay.|我們會寄免費樣品給你，你不用付任何費用。|expensive;overpriced
 The repair is [free] because the machine is still under warranty.|這次維修免費，因為機器還在保固期內。|expensive;overdue
 The software is [free] to download, but the full version costs $50.|這個軟體可以免費下載，但完整版要五十美元。|expensive;overpriced
 Buy two bottles and get one [free] this week only.|只限本週，買兩瓶送一瓶。|expensive;due
+The hotel offers a [free] shuttle to the airport, so you don't need to pay for a taxi.|飯店提供免費接駁車到機場，所以你不用花錢搭計程車。|expensive;crowded
+Children under six ride [free], but adults have to buy a ticket.|六歲以下兒童免費搭乘，大人則要買票。|late;expensive
+Is the Wi-Fi [free], or do guests have to pay for it?|Wi-Fi 是免費的嗎？還是房客要付費？|overpriced;slow
+These cookie samples are [free], so you can try one without paying.|這些餅乾試吃品是免費的，不用付錢就可以吃吃看。|expensive;sold out
+Parking is [free] for shoppers, so you don't need any coins.|購物的客人停車免費，所以不需要硬幣。|expensive;crowded
+Delivery is [free] if you spend over 1,000 dollars; if not, it costs 80.|消費滿 1,000 元免運費，沒滿的話運費是 80 元。|slow;expensive
 
 @free#2|adj.|有空的；自由的；不受限制的|1
 Are you [free] this afternoon? I'd like to talk about the new design.|你今天下午有空嗎？我想談談新的設計。|busy;missing
@@ -36,21 +45,27 @@ You are [free] to choose any color you like; we have all of them.|你可以自�
 Leave one hand [free] so you can hold the ladder.|空出一隻手，這樣才能扶住梯子。|busy;broken
 Is this seat [free], or is someone sitting here?|這個位子有人坐嗎？還是空的？|occupied;busy
 
-@full#1|adj.|滿的；完整的|1
+@full#1|adj.|滿的；完整的|1|ship
 The oil tank is [full], so stop the pump before it runs over.|油箱滿了，在溢出來之前把泵浦停掉。|empty;shallow
 The parking lot was [full], so we had to park on the street.|停車場滿了，所以我們只好停在路邊。|empty;flat
 No more cake for me, thanks. I'm really [full].|我不用再吃蛋糕了，謝謝，我真的很飽。|empty;busy
 Please write your [full] name, not just your initials.|請寫你的全名，不要只寫縮寫。|empty;brief
 The warehouse is [full] of old parts that nobody uses anymore.|倉庫裡堆滿了沒人在用的舊零件。|empty;heavy
 The flight is [full], so we can only put you on standby.|這班飛機客滿了，所以我們只能讓你候補。|empty;ready
+The container is [full], so the last two pallets must wait for the next ship.|貨櫃滿了，所以最後兩個棧板得等下一班船。|empty;wide
+A [full] container costs less per box than one that is half empty.|裝滿的貨櫃，平均每箱的費用比半空的便宜。|empty;leaky
+Please give the driver your [full] address, including the street number and the zip code.|請給司機完整的地址，包含門牌號碼和郵遞區號。|empty;fast
 
-@empty|adj.|空的|1
+@empty|adj.|空的|1|ship
 The box was [empty]; someone had already taken all the screws.|盒子是空的，有人已經把螺絲全拿走了。|full;heavy
 The coolant tank is almost [empty], so please fill it before the next shift.|切削液槽快空了，請在下一班之前補滿。|full;ready
 Put the [empty] pallets outside; everything on them has already been unloaded.|把空棧板放到外面，上面的東西都已經卸完了。|full;busy
 On Sundays the factory is [empty] because nobody comes to work.|星期天工廠空無一人，因為沒有人來上班。|crowded;busy
 Never run the pump with an [empty] tank, or it will be damaged.|絕對不要在油箱沒油時運轉泵浦，不然會損壞。|full;deep
 Please throw [empty] bottles into the recycling bin, not the trash.|空瓶請丟到資源回收桶，不要丟垃圾桶。|ready;busy
+The truck came back [empty], because it had delivered everything to the customer.|卡車是空車回來的，因為貨全都送到客戶那裡了。|full;loaded
+Return the [empty] container to the port after you take all the goods out.|把貨全部取出後，要把空貨櫃還到港口。|full;sealed
+If you leave [empty] space in the box, the parts will move around and get damaged.|箱子裡如果留有空隙，零件就會晃動而受損。|narrow;heavy
 
 @complete#2|adj.|完整的；完成的|1
 Please send us a [complete] list of parts, with nothing left out.|請寄一份完整的零件清單給我們，不要有任何遺漏。|incomplete;partial
@@ -78,7 +93,7 @@ She has been in her [current] job since 2020 and still enjoys it.|她從 2020 �
 The [current] design has two weak points, so we will change it in the next version.|目前的設計有兩個弱點，所以我們下一版會改。|former;currently
 Your [current] password is about to expire; please choose a new one.|你目前的密碼快要過期了，請設定新的密碼。|former;currently
 
-@temporary|adj.|暫時的；臨時的|2|hr,site
+@temporary|adj.|暫時的；臨時的|2|hr,site,qc
 This is only a [temporary] fix; we will replace the pump next week.|這只是暫時的處理，我們下週會更換泵浦。|permanent;final
 We hired ten [temporary] workers just for the busy season.|我們只為了旺季請了十位臨時工。|permanent;temporarily
 The road is closed, but the change is [temporary]; it opens again on Monday.|道路封閉了，不過這是暫時的，星期一就會重新開放。|permanent;constant
@@ -91,8 +106,11 @@ This position is only [temporary]: the contract ends in December.|這個職位�
 The contractor put in a [temporary] power line that will be removed after construction.|承包商拉了臨時電，施工後會拆掉。|permanent;former
 A [temporary] wall of plastic keeps the dust out until the work is finished.|完工之前，先用塑膠布做的臨時隔牆擋住粉塵。|permanent;former
 These wooden stairs are only [temporary]; steel ones will replace them next month.|這些木樓梯只是臨時的，下個月會換成鋼的。|ideal;permanent
+As a [temporary] measure, we will check every part by hand until the new sensor arrives.|作為暫時措施，新感測器到貨前，我們會用人工檢查每件零件。|permanent;defective
+The waiver is only [temporary] and ends on June 30.|這張特採單只是暫時的，六月三十日就失效。|permanent;defective
+Put a [temporary] label on the box now, and print the real one tomorrow.|現在先在箱子上貼臨時標籤，明天再印正式的。|permanent;defective
 
-@permanent|adj.|永久的；固定的|2|hr
+@permanent|adj.|永久的；固定的|2|hr,qc
 After six months as a trainee, he was offered a [permanent] job.|當了六個月的實習生後，他得到了正職工作。|temporary;former
 The accident caused [permanent] damage to his hand; it will never recover.|那場意外對他的手造成永久傷害，再也不會復原。|temporary;slight
 Tape will not last, so we need a [permanent] solution.|膠帶撐不久，我們需要一個永久的解決方案。|temporary;permanently
@@ -102,6 +120,9 @@ Taiwan has been his [permanent] home since he retired in 2010.|他 2010 年退�
 If you pass your probation, you will become a [permanent] employee.|如果通過試用期，你就會成為正式員工。|temporary;unemployed
 She turned down a one-year contract because she wanted a [permanent] position.|她婉拒了一年期的約聘工作，因為她想要長期的正職。|temporary;unemployed
 The bank gives loans more easily to people with a [permanent] job than to temporary workers.|比起臨時工，銀行比較願意貸款給有固定工作的人。|part-time;temporary
+Sorting is just a quick fix; the [permanent] solution is to redesign the fixture.|挑選只是應急，永久的解決方法是重新設計夾具。|temporary;defective
+Engrave the number, because the mark must be [permanent] and survive ten years of use.|編號要用刻的，因為記號必須是永久的，經得起十年使用。|temporary;random
+The dent is [permanent], so no amount of polishing will remove it.|這個凹痕是永久性的，再怎麼拋光也去不掉。|temporary;acceptable
 
 @occupied|adj.|使用中的；有人占用的|3
 The meeting room is [occupied] until three, so let's use the small one.|會議室到三點前都有人用，我們用小間的吧。|empty;available
@@ -122,13 +143,16 @@ My grandmother is 85 but still very [active]; she swims every morning.|我奶奶
 We had an [active] holiday, with hiking, cycling, and rafting.|我們度了一個動態的假期，健行、騎車、泛舟都有。|sedentary;boring
 Try to stay [active] in winter, even if you only walk indoors.|冬天也要盡量保持活動，就算只是在室內走走也好。|lazy;asleep
 
-@unstable|adj.|不穩定的|2
+@unstable|adj.|不穩定的|2|safety
 The table is [unstable]; one leg is shorter than the others.|這張桌子不穩，有一支腳比較短。|stable;flat
 The Wi-Fi is [unstable] here, so the call keeps dropping.|這裡的無線網路不穩，所以電話一直斷線。|stable;reliable
 The machine is [unstable] at high speed and starts to shake.|這台機器高速運轉時不穩定，會開始晃動。|stable;smooth
 Don't stand on that box; it's [unstable] and you could fall.|不要站在那個箱子上，它不穩，你可能會摔倒。|stable;secure
 An [unstable] power supply can damage the controller.|不穩定的電源會損壞控制器。|stable;steady
 Oil prices have been [unstable] this year, going up and down every week.|今年油價一直不穩，每週漲漲跌跌。|stable;fixed
+The boxes were stacked too high and became [unstable], so they fell over.|箱子堆得太高，變得不穩，結果就倒了。|secure;flammable
+Get off the ladder if it feels [unstable] or starts to shake.|如果覺得梯子不穩或開始晃動，就趕快下來。|firm;solid
+The soft ground made the crane [unstable], and it began to lean to one side.|鬆軟的地面讓吊車站不穩，開始往一側傾斜。|level;upright
 
 @normal#1|adj.|正常的|1|med
 The temperature is [normal]; there is nothing to worry about.|溫度正常，不用擔心。|abnormal;excessive
@@ -152,7 +176,7 @@ The scan showed something [abnormal] in her liver, so she needs more tests.|掃�
 An [abnormal] heartbeat can make you dizzy, so the doctor checked his heart twice.|心跳異常可能會讓人頭暈，所以醫生幫他檢查了兩次心臟。|normal;healthy
 Only one number on my health report was [abnormal]; the rest were fine.|我的健檢報告只有一個數值異常，其他都沒問題。|normal;perfect
 
-@broken|adj.|壞掉的；破損的；斷掉的|1|home
+@broken|adj.|壞掉的；破損的；斷掉的|1|home,service,qc,shop,weather
 The elevator is [broken], so we have to take the stairs.|電梯壞了，所以我們只好走樓梯。|empty;ready
 Be careful! There is [broken] glass on the floor.|小心！地上有碎玻璃。|smooth;clean
 We found a [broken] bolt inside the gearbox; both pieces are here.|我們在齒輪箱裡找到一支斷掉的螺栓，兩截都在這裡。|loose;tight
@@ -162,24 +186,48 @@ Put the [broken] tools in this box; we will repair them later.|壞掉的工具�
 The doorbell is [broken], so please knock on the door.|門鈴壞了，所以請敲門。|noisy;brand-new
 Wear shoes in the kitchen; there is [broken] glass on the floor.|在廚房要穿鞋，地上有碎玻璃。|spotless;dusty
 The washing machine is [broken], and we have to wash clothes by hand.|洗衣機壞了，我們只好用手洗衣服。|brand-new;sturdy
+The key is [broken]; half of it is still inside the lock.|鑰匙斷了，有一半還卡在鎖裡。|loose;empty
+We can't use the [broken] printer until the repairman comes on Friday.|壞掉的印表機要等星期五維修人員來才能用。|brand-new;empty
+Every part had the same mark, because the drill had a [broken] tip.|每件都有相同的痕跡，因為鑽頭尖端斷了。|clean;sharp
+The customer returned a [broken] handle and asked us why it had snapped.|客戶退回一支斷掉的把手，問我們為什麼會斷。|consistent;missing
+The zipper is [broken], so I can't close my jacket.|拉鍊壞了，所以我的外套拉不起來。|fixed;smooth
+The storm left [broken] branches and glass all over the street.|暴風雨過後，滿街都是斷掉的樹枝和碎玻璃。|clean;frozen
 
-@damaged|adj.|受損的；損壞的|1
+@damaged|adj.|受損的；損壞的|1|ship,qc,shop
 The box arrived [damaged], with a big hole in one side.|箱子送到時已經損壞，有一側破了個大洞。|ready;clean
 Please replace the [damaged] seal, because oil is leaking from it.|請更換損壞的油封，油正從那裡漏出來。|spare;proper
 Take photos of the [damaged] goods and send them to the insurance company.|把受損的貨品拍照，寄給保險公司。|excellent;useful
 The cable is [damaged], so do not turn on the power.|電纜破損了，所以不要開電源。|ready;safe
 We will send a new part for free if yours was [damaged] in transit.|如果你的零件在運送途中受損，我們會免費寄新的給你。|adequate;polite
 The roof was badly [damaged] by the typhoon last night.|屋頂昨晚被颱風吹得嚴重受損。|skilled;permanent
+Don't sign for the box if it looks [damaged]; take a picture of the hole first.|如果箱子看起來受損就不要簽收，先把破洞拍下來。|sealed;new
+The [damaged] crate had two broken boards and could no longer protect the machine.|受損的木箱有兩塊板子斷了，已經無法保護機器。|sturdy;brand-new
+Water got into the container, and forty boxes were [damaged].|水滲進貨櫃，有四十箱受損。|dry;cheap
+Separate the [damaged] parts from the good ones before you count the lot.|清點這批貨之前，先把受損的零件和良品分開。|traceable;certified
+The thread was [damaged] when the shaft fell on the floor, so the nut won't turn.|軸掉到地上時螺紋受損了，所以螺帽轉不動。|calibrated;lubricated
+Do not use a caliper with [damaged] jaws, because the reading will be wrong.|不要用量爪受損的卡尺，因為讀值會錯。|clean;certified
+The parcel arrived [damaged]; one corner was crushed, and two plates inside were in pieces.|包裹送到時已經受損，一個角被壓扁，裡面兩個盤子也碎了。|intact;sealed
+The screen was [damaged] when I opened the parcel, so I asked for a refund.|我打開包裹時螢幕已經損壞，所以我要求退款。|perfect;brand-new
+The shop sells slightly [damaged] furniture at a low price because of the scratches.|那家店低價出售因刮痕而略有損傷的家具。|flawless;expensive
 
-@clean|adj.|乾淨的|1
+@clean|adj.|乾淨的|1|service,hyd,chem,mfg,qc,travel,food,med,home
 The oil must be [clean]; even tiny particles can damage the valve.|油必須乾淨，連微小的顆粒都可能損壞閥件。|dirty;thick
 Wash your hands and use a [clean] towel to dry them.|洗好手，用乾淨的毛巾擦乾。|dirty;wet
 The hotel room was [clean] and quiet, so we slept well.|飯店房間乾淨又安靜，所以我們睡得很好。|dirty;noisy
 Keep your work area [clean] so nobody slips on oil.|保持工作區乾淨，才不會有人踩到油滑倒。|dirty;wet
 These gloves are not [clean]; please take a new pair.|這雙手套不乾淨，請拿一雙新的。|dirty;empty
 Assemble the pump in a [clean] room, away from dust and metal chips.|在乾淨的房間裡組裝泵浦，遠離灰塵和鐵屑。|dirty;noisy
+Wipe the lens with a soft, [clean] cloth, because dirt will scratch it.|用柔軟乾淨的布擦鏡片，因為髒東西會刮傷它。|rough;rusty
+Cover the open ports with caps to keep the inside of the valve [clean].|用蓋子封住打開的油口，讓閥內部保持乾淨。|dirty;wet
+The beaker must be [clean], or old residue will change the test result.|燒杯必須是乾淨的，否則舊的殘留物會影響測試結果。|dirty;cracked
+The surface must be [clean] and free of oil before you paint it.|噴漆前，表面必須乾淨、沒有油污。|greasy;rusty
+Dirt changes the reading, so make sure that both faces are [clean] before you measure.|髒污會影響讀值，所以量測前要確定兩個面都是乾淨的。|greasy;rusty
+The room was small but [clean], with fresh sheets and no dust anywhere.|房間雖小但很乾淨，床單是新換的，到處都沒有灰塵。|dirty;dark
+This fork isn't [clean]; there's still some egg on it.|這支叉子不乾淨，上面還有蛋。|dirty;sharp
+Cover the cut with a [clean] bandage so dirt doesn't get in.|用乾淨的繃帶蓋住傷口，以免髒東西跑進去。|dirty;used
+Put [clean] sheets on the bed, because the old ones have coffee stains.|床上換乾淨的床單吧，舊的沾到咖啡漬了。|dirty;wet
 
-@dirty|adj.|髒的|1|home
+@dirty|adj.|髒的|1|home,hyd,qc,travel,food
 The filter is [dirty], so the oil cannot flow through it.|濾芯髒了，所以油流不過去。|clean;empty
 My shoes got [dirty] when I walked through the mud.|我走過泥巴時，鞋子弄髒了。|clean;dry
 Don't touch the white cover with [dirty] hands.|不要用髒手碰白色的外蓋。|clean;careful
@@ -189,8 +237,14 @@ The sensor lens was [dirty], so it could not detect the part.|感測器的鏡頭
 Put the [dirty] dishes in the dishwasher, and I'll start it.|把髒碗盤放進洗碗機，我來啟動。|spotless;broken
 The windows are so [dirty] that we can hardly see out.|窗戶髒到我們幾乎看不到外面。|spotless;crooked
 Don't sit on the bed in your [dirty] work clothes.|不要穿著髒工作服坐在床上。|brand-new;spotless
+[Dirty] oil is the most common reason why valves get stuck.|油髒是閥卡住最常見的原因。|clean;fresh
+The filter indicator turned red, so the element must be [dirty].|過濾器的指示器變紅了，所以濾芯一定髒了。|clean;new
+A [dirty] gauge block gives a false height, so wipe it before use.|髒的塊規會讓高度不準，所以使用前要擦乾淨。|certified;clean
+The camera rejected good parts because its lens was [dirty].|相機把良品判退了，因為鏡頭髒了。|spotless;traceable
+The towels were [dirty], so we asked the front desk to bring fresh ones.|毛巾是髒的，所以我們請櫃檯送乾淨的來。|clean;soft
+The waiter took the [dirty] plates away and washed them in the kitchen.|服務生把髒盤子收走，拿到廚房洗。|spotless;fresh
 
-@tight|adj.|緊的；緊湊的；緊繃的|1|shop
+@tight|adj.|緊的；緊湊的；緊繃的|1|shop,qc
 These shoes are too [tight]; my toes have no room to move.|這雙鞋太緊了，我的腳趾頭完全沒有空間動。|loose;wide
 Make sure all the bolts are [tight] so nothing comes loose.|確認所有螺栓都鎖緊，才不會有東西鬆脫。|loose;flexible
 Our schedule is very [tight]: we have only two days for testing.|我們的時程很緊，只有兩天可以測試。|loose;flexible
@@ -200,6 +254,9 @@ The belt is not [tight] enough, so it slips on the pulley.|皮帶不夠緊，所
 These jeans are so [tight] that I can't sit down in them.|這條牛仔褲緊到我穿著沒辦法坐下。|loose;cheap
 The collar is too [tight]; do you have the shirt in a larger size?|領口太緊了，這件襯衫有大一號的嗎？|loose;bright
 Don't buy [tight] shoes and hope that they will get bigger later.|不要買太緊的鞋子，還指望它之後會變大。|loose;spare
+The plug gauge feels [tight] and needs a hard push, so the hole is near the lower limit.|塞規感覺很緊，要用力推，所以孔徑接近下限。|loose;magnetic
+A tolerance of 0.002 mm is very [tight], and few machines can hold it.|0.002 mm 的公差非常嚴，很少有機器能達到。|loose;wide
+Check that every cap is [tight], because a bottle leaked in the last shipment.|檢查每個蓋子都有鎖緊，因為上次出貨有一瓶漏了。|loose;colorful
 
 @smooth|adj.|平滑的；順利的；平穩的|1
 The rod surface must be [smooth], or it will damage the seal.|活塞桿表面必須光滑，不然會損傷油封。|rough;sharp
@@ -208,7 +265,8 @@ The start-up was [smooth], and we had no problems at all.|開機過程很順利�
 Add oil slowly and stir until the sauce is [smooth], with no lumps.|慢慢加油攪拌，直到醬汁滑順、沒有結塊。|rough;solid
 The flight was [smooth], so I slept the whole way.|飛行很平穩，所以我一路睡到底。|rough;noisy
 We need a [smooth] movement here, without any shaking or sudden stops.|這裡需要平順的動作，不能有晃動或突然停頓。|sudden;smoothly
-@rough#1|adj.|粗糙的；不平的|2
+
+@rough#1|adj.|粗糙的；不平的|2|mfg
 The casting surface is too [rough]; please grind it until it is smooth.|鑄件表面太粗糙，請研磨到平滑為止。|flat;clean
 A [rough] rod surface will wear out the seal in a few days.|粗糙的活塞桿表面幾天內就會把油封磨壞。|smooth;roughly
 The road was so [rough] that my coffee spilled all over the car.|路面太顛簸，我的咖啡灑得整車都是。|smooth;flat
@@ -217,6 +275,9 @@ Use [rough] sandpaper first, then finish with a smooth one.|先用粗砂紙，�
 The sea was too [rough] for the small boat, so the trip was canceled.|海浪對小船來說太大，所以行程取消了。|shallow;flat
 Hold the part by its [rough] side; the polished side scratches easily.|拿零件粗糙的那一面，拋光面很容易刮傷。|smooth;roughly
 The edge feels [rough], so please remove the burrs.|邊緣摸起來粗粗的，請去除毛邊。|smooth;roughly
+The sawn end is [rough], so mill it smooth before you measure the length.|鋸切的端面很粗糙，要先銑平再量長度。|shiny;flat
+Sand castings have a [rough] skin that feels like sandpaper.|砂模鑄件的表皮很粗糙，摸起來像砂紙。|polished;slippery
+This surface is still too [rough] to seal oil, so grind it again until it shines.|這個表面還太粗糙，封不住油，所以要再研磨到發亮。|smooth;shiny
 
 @rough#2|adj.|大致的；粗略的|2
 I don't need the exact cost, just a [rough] number for now.|我不需要精確的成本，先給我大概的數字就好。|precise;final
@@ -228,15 +289,18 @@ We made a [rough] calculation first, and the software gave us the exact force la
 He wrote a [rough] draft in ten minutes and corrected the mistakes the next day.|他十分鐘就寫好草稿，隔天再修改錯誤。|final;roughly
 The table below gives only a [rough] comparison; ask the supplier for exact data.|下表只提供粗略的比較，精確資料請問供應商。|precise;detailed
 
-@flat|adj.|平的；平坦的；（輪胎）沒氣的|1
+@flat|adj.|平的；平坦的；（輪胎）沒氣的|1|drawing
 Put the machine on a [flat] floor, or it will not be level.|把機器放在平坦的地面上，不然會不平。|rough;narrow
 The plate must be [flat] within 0.05 mm, with no bending at all.|這塊板的平面度必須在 0.05 mm 以內，完全不能彎曲。|hollow;heavy
 We had a [flat] tire on the highway and had to call for help.|我們在高速公路上爆胎，只好打電話求助。|smooth;empty
 Put the box on a [flat] surface so it does not tip over.|把箱子放在平坦的地方，才不會翻倒。|deep;tight
 The land here is so [flat] that you can see for miles.|這裡的地勢很平坦，可以看到好幾哩遠。|narrow;deep
 The furniture is shipped in a [flat] box and put together at home.|這家具用扁平的箱子運送，在家自己組裝。|flatness;wet
+The bottom of the base must be [flat], or the machine will rock on the floor.|底座的底面必須是平的，不然機器會在地板上搖晃。|round;curved
+Before bending, the bracket is just a [flat] sheet of metal.|折彎之前，這個支架只是一片平的金屬板。|curved;hollow
+The gasket leaked because the surface was not [flat] and had a high point in the middle.|墊片漏了，因為表面不平，中間有一個高點。|round;curved
 
-@solid|adj.|實心的；堅固的；固體的|2|math
+@solid|adj.|實心的；堅固的；固體的|2|math,drawing
 The shaft is [solid], not hollow, so it is quite heavy.|這支軸是實心的，不是中空的，所以相當重。|empty;light
 Water becomes [solid] when the temperature drops below zero.|溫度降到零度以下時，水會變成固體。|hollow;wet
 The house was built on [solid] rock, so the earthquake did not damage it.|房子蓋在堅固的岩盤上，所以地震沒造成損壞。|hollow;loose
@@ -246,8 +310,11 @@ Bolt the machine to a [solid] concrete floor to reduce vibration.|把機器鎖�
 The three common states of matter are [solid], liquid, and gas.|物質常見的三種狀態是固體、液體和氣體。|hollow;flat
 Ice is the [solid] form of water.|冰是水的固態。|liquid;hollow
 In a [solid] metal, the atoms stay in fixed places and only vibrate.|在固態金屬裡，原子待在固定的位置，只會振動。|liquid;empty
+There is no hole inside; the pin is [solid] steel all the way through.|裡面沒有孔，這支銷整支都是實心鋼。|hollow;liquid
+A [solid] bar is heavier than a tube with the same outer diameter.|實心棒比相同外徑的管子重。|hollow;empty
+The section is completely covered with hatching, so this part is [solid].|剖面整個都畫滿剖面線，所以這個零件是實心的。|hollow;transparent
 
-@hollow|adj.|中空的|3|plastic
+@hollow|adj.|中空的|3|plastic,mech,drawing
 The rod is [hollow], so the oil can flow through the middle.|這支桿是中空的，所以油可以從中間流過。|solid;flat
 A [hollow] shaft is lighter than a solid one of the same size.|同尺寸的中空軸比實心軸輕。|solid;full
 Birds can fly easily because their bones are [hollow] and light.|鳥類的骨頭中空又輕，所以飛起來很輕鬆。|solid;heavy
@@ -257,8 +324,14 @@ Because the part is [hollow], we can run the cables inside it.|因為這個零�
 Bottles are [hollow], so they are blown with air and not simply injected.|瓶子是中空的，所以用空氣吹製，而不是單純射出。|frozen;outdated
 Gas pushes the melt out of the thick handle and makes it [hollow] and light.|氣體把熔膠從厚把手裡推開，讓它變成中空又輕巧。|heavy;noisy
 The plastic leg is [hollow] inside, so water can collect in it.|塑膠腳內部是中空的，所以裡面可能會積水。|solid;noisy
+The spindle is [hollow], so a long bar can be fed through it.|主軸是中空的，所以長棒料可以從中間送進去。|solid;brittle
+We made the roller [hollow] to save weight, leaving a wall only 5 mm thick.|我們把滾筒做成中空的以減輕重量，壁厚只留 5 mm。|solid;magnetic
+A [hollow] pin with a slit can be squeezed into the hole like a spring.|有開縫的中空銷，可以像彈簧一樣壓縮塞進孔裡。|solid;conical
+The shaft is [hollow], so the cables can run through the middle of it.|這支軸是中空的，所以電纜可以從中間穿過去。|solid;flat
+The section view shows that the rod is [hollow], with a 12 mm hole along its center.|剖視圖顯示這支桿是中空的，中心有一個 12 mm 的孔。|solid;square
+A [hollow] tube weighs much less than a full bar of the same size.|中空的管子比同尺寸的實心棒輕很多。|solid;magnetic
 
-@heavy|adj.|重的；大量的|1|weather
+@heavy|adj.|重的；大量的|1|weather,safety
 The mold is too [heavy] to lift by hand; use the crane.|這副模具太重，不能用手搬，請用天車。|light;shallow
 Traffic was [heavy] this morning, so I was an hour late.|今天早上車流量很大，所以我遲到一小時。|light;tight
 The [heavy] rain caused flooding in several towns.|豪雨造成好幾個鄉鎮淹水。|light;heavily
@@ -268,6 +341,9 @@ The machine is [heavy], so please check that the floor can support it.|這台機
 [Heavy] rain is forecast, so the outdoor concert has been canceled.|預報有大雨，所以戶外音樂會取消了。|light;occasional
 The [heavy] snow broke branches and closed the mountain roads.|大雪壓斷樹枝，山區道路也封閉了。|light;gentle
 Rivers can rise quickly after [heavy] rain in the mountains.|山區下大雨後，河水可能很快暴漲。|light;slight
+This motor is too [heavy] for one person to lift, so use the hoist.|這顆馬達太重，一個人抬不動，請使用吊具。|light;cheap
+Ask for help with [heavy] boxes to avoid hurting your back.|搬重箱子時要找人幫忙，以免傷到背。|empty;tiny
+Do not put [heavy] parts on the top shelf, because they could crush someone if they fall.|不要把重的零件放在最上層，否則掉下來可能會壓傷人。|soft;light
 
 @light#1|adj.|輕的；淺色的；少量的|1|weather
 The new frame is [light] enough for one person to carry.|新的機架很輕，一個人就搬得動。|heavy;wide
@@ -280,7 +356,7 @@ Only [light] rain is expected, so you won't need boots.|預計只會下小雨，
 A [light] wind moved the leaves, but the lake stayed calm.|微風輕拂樹葉，湖面依然平靜。|strong;violent
 There was a [light] snowfall last night, just enough to turn the grass white.|昨晚下了一場小雪，剛好讓草地變白。|heavy;fierce
 
-@thick|adj.|厚的；濃稠的|1|weather
+@thick|adj.|厚的；濃稠的|1|weather,plastic,shop,food
 The plate is 20 mm [thick], so it will take longer to cut.|這塊板厚 20 mm，所以要切比較久。|thickness;heavy
 In winter the oil becomes [thick] and flows slowly.|冬天油會變濃稠，流動變慢。|thin;clean
 Wear a [thick] coat; it's below zero outside.|穿厚外套，外面零度以下。|thin;light
@@ -290,14 +366,26 @@ We couldn't drive fast because of the [thick] fog.|因為濃霧，我們不能�
 [Thick] fog closed the airport because pilots couldn't see the runway.|濃霧使機場關閉，因為飛行員看不到跑道。|thin;light
 [Thick] black smoke from the wildfire hid the sun.|野火冒出的濃濃黑煙遮住了太陽。|thin;clear
 The ice on the lake is [thick] enough to drive on, about 40 centimeters.|湖上的冰夠厚，大約 40 公分，車子都能開上去。|thin;soft
+The wall is too [thick] here, so the center cools slowly and a sink mark forms.|這裡的肉厚太厚，中間冷卻慢，就產生縮水痕。|cold;transparent
+Cold melt is [thick] like honey and needs more pressure to flow.|冷的熔膠像蜂蜜一樣濃稠，需要更大的壓力才能流動。|brittle;hollow
+This [thick] wool coat will keep you warm even in the snow.|這件厚羊毛大衣就算在雪地裡也能讓你保暖。|thin;torn
+The book is so [thick] that it has over a thousand pages.|這本書很厚，有一千多頁。|thin;short
+The milkshake is so [thick] that it won't go up the straw.|奶昔濃到用吸管都吸不上來。|thin;bitter
+Add flour to the sauce if it's too watery and you want it [thick].|醬汁太稀、想要濃稠一點的話，就加麵粉。|sour;thin
 
-@thin|adj.|薄的；瘦的；稀的|1
+@thin|adj.|薄的；瘦的；稀的|1|plastic,shop
 The sheet metal is so [thin] that you can bend it by hand.|這塊鈑金很薄，用手就能折彎。|thick;heavy
 Cut the meat into [thin] slices so it cooks quickly.|把肉切成薄片，這樣熟得快。|thick;heavy
 He became very [thin] after his illness; all his clothes are too big now.|他生病後變得很瘦，衣服現在全都太大了。|thick;heavy
 The soup is too [thin]; add some flour to make it thicker.|湯太稀了，加點麵粉讓它濃一點。|thick;deep
 If the wall is too [thin], the part will break under pressure.|如果壁厚太薄，零件受壓時會破裂。|thick;solid
 Only a [thin] layer of paint is needed; two coats would be too much.|只需要薄薄一層漆，塗兩層就太多了。|thick;deep
+The wall is so [thin] that the plastic freezes before it reaches the far end.|壁太薄了，塑膠還沒流到末端就凝固了。|smooth;heavy
+Flash is a [thin] layer of extra plastic that forms along the parting line.|毛邊是沿著分模線形成的一層薄薄的多餘塑膠。|deep;hollow
+At high temperature the melt becomes as [thin] as water and leaks into tiny gaps.|高溫下熔膠變得像水一樣稀，會滲進小縫隙。|stiff;dry
+The plastic bag was too [thin], and it tore under the weight of the bottles.|塑膠袋太薄了，被瓶子的重量撐破。|thick;strong
+This white shirt is so [thin] that you can see my skin through it.|這件白襯衫薄到可以看見我的皮膚。|thick;heavy
+Cut the cheese into [thin] slices that you can almost see through.|把乳酪切成幾乎透光的薄片。|thick;round
 
 @narrow|adj.|窄的|1|car,site
 The door is too [narrow], so the machine cannot go through it.|門太窄了，機器過不去。|wide;shallow
@@ -340,7 +428,7 @@ Children should stay at the [shallow] end of the pool, where they can stand.|小
 The water is too [shallow] for diving; you'll hit your head.|這裡水太淺不能跳水，會撞到頭。|deep;warm
 We crossed the river at a [shallow] spot, and only our ankles got wet.|我們從水淺的地方過河，只有腳踝弄濕。|deep;steep
 
-@wet|adj.|濕的|1|home,weather
+@wet|adj.|濕的|1|home,weather,chem,safety
 The floor is [wet], so walk slowly or you may slip.|地板是濕的，走慢一點，不然會滑倒。|dry;rough
 I forgot my umbrella and got completely [wet] on the way home.|我忘了帶傘，回家路上全身都濕了。|dry;clean
 Never touch the switch with [wet] hands.|絕對不要用濕的手碰開關。|dry;empty
@@ -353,8 +441,11 @@ Hang up your [wet] raincoat in the bathroom so it doesn't drip on the carpet.|�
 My shoes got [wet] when I walked through the puddle.|我走過水窪時鞋子弄濕了。|dry;dusty
 Change out of those [wet] clothes, or you'll catch a cold.|把那些濕衣服換掉，不然會感冒。|dry;clean
 We had a [wet] summer this year; it rained almost every day.|今年夏天很多雨，幾乎天天下雨。|dry;arid
+Fresh cement must stay [wet] for several days, so spray it with water.|剛鋪好的水泥要保持濕潤好幾天，所以要灑水。|dry;hot
+Your gloves are [wet] with solvent; change them before it soaks through.|你的手套被溶劑弄濕了，在滲透之前趕快換掉。|dry;empty
+The floor is still [wet] from cleaning, so walk carefully or you will slip.|地板剛清潔完還是濕的，走路小心，不然會滑倒。|dry;rough
 
-@dry|adj.|乾的；乾燥的|1|home,weather
+@dry|adj.|乾的；乾燥的|1|home,weather,chem,food
 Store the electronic parts in a [dry] place to prevent rust.|電子零件要存放在乾燥的地方，以免生鏽。|wet;dirty
 Wait until the paint is [dry] before you touch the cover.|等油漆乾了再碰外蓋。|wet;shallow
 It hasn't rained for months, and the ground is very [dry].|已經好幾個月沒下雨，地面非常乾。|wet;deep
@@ -367,8 +458,11 @@ Use a [dry] towel; this one is still damp from last night.|用乾的毛巾，這
 The air is so [dry] in winter that my lips crack.|冬天空氣乾燥到我的嘴唇都裂了。|humid;damp
 It will be [dry] and sunny all weekend, with no chance of rain.|整個週末都是乾爽的晴天，不會下雨。|rainy;stormy
 The river bed is [dry] because it hasn't rained since last year.|河床都乾了，因為去年到現在都沒下雨。|wet;damp
+Keep the calcium metal [dry], because it reacts with water.|鈣金屬要保持乾燥，因為它會與水反應。|wet;dusty
+The paint is [dry] now, so you can touch it without leaving a mark.|油漆現在乾了，摸了也不會留下痕跡。|wet;sticky
+The cake was so [dry] that I needed a glass of milk to swallow it.|蛋糕乾到我得配一杯牛奶才吞得下去。|moist;juicy
 
-@bright|adj.|明亮的；鮮豔的|1|weather,optic
+@bright|adj.|明亮的；鮮豔的|1|weather,optic,home
 The light is too [bright]; could you turn it down a little?|燈光太亮了，可以調暗一點嗎？|quiet;deep
 Safety vests have [bright] colors so drivers can see workers easily.|安全背心顏色鮮豔，司機才容易看到工人。|invisible;hidden
 The room is [bright] because it has big windows on two sides.|這房間很明亮，因為兩面都有大窗戶。|wet;narrow
@@ -381,6 +475,9 @@ The morning was [bright] and sunny, but it was dark and raining by noon.|早上�
 The middle of the image is too [bright], because the lamp is reflected straight into the lens.|影像中間太亮，因為燈光直接反射進鏡頭。|dim;blurry
 On the infrared picture, hot areas look [bright] and cold areas look dark.|在紅外線影像上，熱的區域看起來亮，冷的區域看起來暗。|invisible;opaque
 Laser light is so [bright] that even its reflection can harm your eyes.|雷射光非常亮，連反射光都可能傷害眼睛。|dim;transparent
+The living room is [bright] in the morning because the sun comes straight in.|客廳早上很明亮，因為陽光會直接照進來。|dark;quiet
+This lamp is too [bright] for a bedroom at night; it hurts my eyes.|這盞燈晚上放在臥室太亮了，刺得我眼睛痛。|dark;silent
+She painted the kids' room in [bright] colors like orange and yellow.|她把孩子房間漆成橘色、黃色這類鮮豔的顏色。|dull;loud
 
 @reliable|adj.|可靠的|2|mood
 We need a [reliable] supplier who always delivers on time.|我們需要一個總是準時交貨的可靠供應商。|careless;late
@@ -430,7 +527,8 @@ Those were his [exact] words; I wrote them down.|這就是他的原話，我有�
 The [exact] value of 1/4 is 0.25.|1/4 的精確值是 0.25。|approximate;average
 You can't write the [exact] value of pi as a short decimal; 3.14 is only close.|圓周率的精確值沒辦法用簡短的小數寫出來，3.14 只是接近。|approximate;positive
 The [exact] answer is 1/3, and 0.33 is only an approximation.|精確的答案是 1/3，0.33 只是近似值。|approximate;negative
-@flexible|adj.|有彈性的；可彎曲的；靈活的|2|plastic,hr,mood
+
+@flexible|adj.|有彈性的；可彎曲的；靈活的|2|plastic,hr,mood,hyd
 My working hours are [flexible]; I can start any time between eight and ten.|我的上班時間有彈性，八點到十點之間都可以開始。|rigid;fixed
 Use a [flexible] hose here, because the arm moves up and down.|這裡要用軟管，因為手臂會上下移動。|rigid;solid
 We can be [flexible] on the delivery date: any day in May is fine.|交貨日期我們可以彈性安排，五月哪一天都行。|strict;fixed
@@ -472,7 +570,7 @@ The team said that finishing by June was not [feasible] with only three people.|
 After the meeting, we kept the two [feasible] options and dropped the one that could not be built.|會後我們保留兩個可行的方案，刪掉那個做不出來的。|absent;hopeless
 The schedule looks good on paper, but is it [feasible] during the holidays?|這份時程紙上看起來不錯，但假期期間真的可行嗎？|colorful;punctual
 
-@suitable|adj.|適合的；合適的|2
+@suitable|adj.|適合的；合適的|2|film
 This oil is not [suitable] for low temperatures; it becomes too thick.|這種油不適合低溫，會變得太稠。|dangerous;responsible
 The movie is [suitable] for children of all ages.|這部電影適合各年齡層的小朋友看。|harmful;capable
 We need to find a [suitable] place for the new machine, with enough power and space.|我們要幫新機器找個合適的位置，要有足夠的電力和空間。|narrow;wrong
@@ -481,6 +579,9 @@ Sandals are not [suitable] for working in a factory.|涼鞋不適合在工廠工
 Choose a seal material that is [suitable] for hot water.|選擇適合熱水的油封材料。|harmful;similar
 Is Tuesday morning [suitable] for you, or would you prefer another day?|星期二早上你方便嗎？還是想改別天？|able;willing
 None of the applicants were [suitable], so we advertised the job again.|沒有一位應徵者合適，所以我們又刊登了一次職缺。|unqualified;vague
+This film has no violence or bad language, so it's [suitable] for young children.|這部片沒有暴力或粗話，所以適合幼童觀賞。|harmful;dangerous
+We need a [suitable] place for the concert, with good sound and at least 500 seats.|我們需要一個適合辦音樂會的場地，音響要好，至少有五百個座位。|noisy;crowded
+Shorts aren't [suitable] for an evening at the opera; wear a jacket or a dress.|去歌劇院看晚場不適合穿短褲，要穿西裝外套或洋裝。|rude;illegal
 
 @appropriate|adj.|適當的；得體的|2
 Jeans are not [appropriate] for a formal dinner; please wear a suit.|牛仔褲不適合正式晚宴，請穿西裝。|affordable;appropriately
@@ -538,13 +639,16 @@ The food was [excellent], and we will definitely come back.|餐點非常美味�
 His English is [excellent]; many people think he grew up in America.|他的英文非常好，很多人以為他在美國長大。|poor;limited
 The hotel is in an [excellent] location, right next to the train station.|飯店位置絕佳，就在火車站旁邊。|inconvenient;poor
 
-@poor|adj.|差的；貧窮的|1
+@poor|adj.|差的；貧窮的|1|world
 The quality was so [poor] that we returned all the parts.|品質實在太差，我們把零件全部退回。|excellent;acceptable
 [Poor] lighting makes it hard to read the gauge.|照明不良讓壓力錶很難判讀。|adequate;bright
 Many [poor] families cannot afford a computer for their children.|許多貧窮家庭買不起電腦給孩子。|valuable;expensive
 The connection is [poor], and I can only hear half of what you say.|連線品質很差，我只聽得到你一半的話。|excellent;clear
 Sales were [poor] last year, so nobody received a bonus.|去年業績很差，所以沒有人拿到獎金。|excellent;impressive
 He has [poor] eyesight and can't drive without glasses.|他視力很差，不戴眼鏡就不能開車。|excellent;sharp
+The program gives cash to [poor] families who can't afford enough food.|這項計畫發放現金給買不起足夠食物的貧窮家庭。|wealthy;famous
+[Poor] countries say that rich ones should pay more to fight climate change.|貧窮國家認為，富裕國家應該為對抗氣候變遷付出更多。|wealthy;ancient
+The road was in such [poor] condition that the aid trucks kept breaking down.|道路狀況太差，援助卡車一直拋錨。|excellent;perfect
 
 @unacceptable|adj.|不能接受的|2
 A delay of three months is [unacceptable]; we will cancel the order.|延誤三個月無法接受，我們會取消訂單。|acceptable;reasonable
@@ -607,13 +711,16 @@ We made a [decent] profit this year, so the boss is satisfied.|我們今年獲�
 The hotel isn't luxurious, but the beds are [decent] and the rooms are clean.|這家飯店不豪華，但床鋪還不錯，房間也乾淨。|unacceptable;empty
 I haven't had a [decent] night's sleep since the baby was born.|自從寶寶出生後，我就沒好好睡過一覺。|poor;brief
 
-@safe|adj.|安全的|1
+@safe#1|adj.|安全的|1|car
 It is not [safe] to work under a hanging load.|在吊掛的重物底下工作並不安全。|dangerous;safety
 The water here is [safe] to drink, so you don't need bottled water.|這裡的水可以安全飲用，所以不需要買瓶裝水。|harmful;safely
 Stand at a [safe] distance while the crane is moving.|天車移動時，請站在安全距離外。|safety;safely
 Keep your passport in a [safe] place so it won't be stolen.|把護照放在安全的地方，才不會被偷。|dangerous;public
 Everyone got out of the building, and they are all [safe] now.|所有人都離開了大樓，現在都平安。|dangerous;absent
 We must make the machine [safe] before anyone opens the guard.|任何人打開護罩前，我們必須先確保機器安全。|dangerous;safely
+It isn't [safe] to use your phone while you are driving.|開車時使用手機並不安全。|dangerous;risky
+Keep a [safe] distance from the car ahead so that you have time to brake.|和前車保持安全距離，才有時間煞車。|dangerous;short
+My daughter always wears a helmet and rides slowly; she is a [safe] rider.|我女兒總是戴安全帽、騎得很慢，她騎車很安全。|careless;dangerous
 
 @secure#3|adj.|牢固的；安全的；安心的|2
 Check that the ladder is [secure] before you climb up.|爬上去之前，先確認梯子牢固。|loose;unstable
@@ -631,13 +738,16 @@ Climbing alone in winter is [risky]; many people have been hurt here.|冬天獨�
 The surgery is [risky], so the doctors want to try medicine first.|手術有風險，所以醫生想先試試藥物。|necessary;safe
 Running the pump above its rated pressure is [risky] and could burst the hose.|讓泵浦在額定壓力以上運轉有風險，可能會讓軟管爆裂。|normal;safe
 
-@useful|adj.|有用的|1
+@useful|adj.|有用的|1|shop
 This app is very [useful]; I use it every day to learn new words.|這個 app 很有用，我每天都用它學新單字。|useless;harmful
 Thank you for the [useful] advice. It solved our problem.|謝謝你寶貴的建議，解決了我們的問題。|useless;usefully
 A flashlight is [useful] when the power goes out.|停電時手電筒很有用。|useless;harmful
 Keep the old jig; it may be [useful] for another job.|舊治具留著，之後別的案子可能用得到。|useless;willing
 The meeting was [useful], because we finally found the cause of the leak.|這次會議很有收穫，因為我們終於找到漏油的原因。|useless;harmful
 Learning a second language is [useful] if you want to work abroad.|如果你想到國外工作，學第二語言很有用。|useless;usually
+A shopping list is [useful], because it helps me remember what I need.|購物清單很有用，因為能幫我記得要買什麼。|useless;dangerous
+Don't buy me another toy; I want something [useful], like an umbrella.|別再買玩具給我了，我想要有用的東西，像是雨傘。|useless;funny
+This light bag is [useful] on trips, because it folds up very small.|這個輕便的包包旅行時很有用，因為可以摺得很小。|awkward;harmful
 
 @useless|adj.|沒有用的|2
 Without a battery, the remote control is [useless].|沒有電池，遙控器就沒用了。|useful;ready
@@ -685,7 +795,7 @@ I bought a small [portable] speaker to use at the beach.|我買了一個小型�
 The old computer was not really [portable]; it weighed twelve kilograms.|那台舊電腦其實不好攜帶，重達十二公斤。|heavy;expensive
 Take this [portable] tester with you when you visit the site.|去現場時，把這台手提式測試儀帶著。|broken;fixed
 
-@lightweight|adj.|輕量的|2|mat
+@lightweight|adj.|輕量的|2|mat,mech,rd
 The [lightweight] frame is made of aluminum and is easy to carry.|這個輕量化機架是鋁製的，容易搬運。|heavy;solid
 I need a [lightweight] jacket for hiking in summer.|我需要一件輕薄的外套，夏天健行穿。|thick;heavy
 Drones must be [lightweight], so the parts are made of plastic.|無人機必須輕量，所以零件是塑膠做的。|heavy;heavy-duty
@@ -695,14 +805,23 @@ Racing bikes are very [lightweight]; you can lift one with one finger.|競賽用
 Magnesium is a [lightweight] metal with only a quarter of the density of steel.|鎂是一種輕量金屬，密度只有鋼的四分之一。|dense;liquid
 Aluminum honeycomb makes the panel stiff but [lightweight].|鋁蜂巢讓板子既有剛性又輕量。|molten;brittle
 Aircraft need [lightweight] materials, so they use titanium and composites.|飛機需要輕量材料，所以使用鈦和複合材料。|dense;rusty
+The robot is slow, so we designed a [lightweight] arm to replace the thick steel one.|機器人動作太慢，所以我們設計了輕量手臂，取代厚重的鋼製手臂。|rusty;heavy
+Holes in the gear body make it [lightweight] without making the teeth weaker.|在齒輪本體上開孔能讓它變輕，又不會減弱輪齒。|heavy;magnetic
+One worker can lift this [lightweight] cover with one hand.|一個工人單手就能拿起這個輕量的蓋子。|heavy;broken
+We used carbon fiber to make a [lightweight] arm that one person can lift.|我們用碳纖維做出輕量的手臂，一個人就能抬起來。|bulky;magnetic
+The [lightweight] prototype weighs only 2 kg, half as much as the old tool.|這台輕量樣機只有 2 公斤，是舊工具的一半重。|bulky;outdated
+Aluminum is a good choice for the [lightweight] parts of a fast-moving robot.|要做快速移動機器人的輕量零件，鋁是很好的選擇。|magnetic;fragile
 
-@heavy-duty|adj.|重型的；耐操的|3
+@heavy-duty|adj.|重型的；耐操的|3|mech
 Use a [heavy-duty] cart for the molds; this small one will break.|搬模具請用重型推車，這台小的會壞掉。|lightweight;fragile
 We need [heavy-duty] gloves to handle hot metal parts.|我們需要耐用的厚手套來拿高溫的金屬件。|thin;light
 This is a [heavy-duty] press designed to run 24 hours a day.|這是為二十四小時運轉而設計的重型壓床。|fragile;portable
 The boxes are 40 kg each, so please use [heavy-duty] tape to close them.|每箱四十公斤，請用強力膠帶封箱。|thin;weak
 A [heavy-duty] truck is needed to carry the 20-ton machine.|需要重型卡車來運送這台二十噸的機器。|portable;lightweight
 For high loads, choose the [heavy-duty] bearing, not the standard one.|高負載請選重負荷型軸承，不要選標準型。|lightweight;fragile
+The gate weighs two tons, so it hangs on [heavy-duty] hinges.|這扇大門重兩噸，所以用重型鉸鏈吊掛。|lightweight;disposable
+Choose a [heavy-duty] chain for this conveyor, because it carries steel blocks all day.|這條輸送帶要選重型鏈條，因為它整天都在搬運鋼塊。|lightweight;decorative
+Normal casters broke under the 800 kg machine, so we fitted [heavy-duty] ones.|一般腳輪在 800 公斤的機器底下壞掉了，所以我們裝了重型腳輪。|lightweight;fragile
 
 @sturdy|adj.|堅固的；結實的|3|home
 The table is [sturdy] enough to hold a 200 kg machine.|這張桌子夠堅固，承受得了兩百公斤的機器。|fragile;hollow
@@ -715,7 +834,7 @@ Buy a [sturdy] table, because the kids climb on everything.|買張堅固的桌�
 The bookshelf is [sturdy] enough to hold two hundred heavy books.|這個書架夠堅固，放得下兩百本厚重的書。|shabby;wobbly
 Pack the plates in a [sturdy] box that won't break when you lift it.|盤子要裝在堅固的箱子裡，搬的時候才不會破。|damp;worn out
 
-@fragile|adj.|易碎的；脆弱的|2|ship
+@fragile|adj.|易碎的；脆弱的|2|ship,optic,safety
 The box is marked "[Fragile]" because there is glass inside.|箱子上標著「易碎」，因為裡面有玻璃。|empty;sturdy
 Handle the sensor with care; it is very [fragile].|感測器請小心拿取，它非常脆弱。|sturdy;heavy-duty
 Old photos are [fragile], so don't touch them with your fingers.|老照片很脆弱，不要用手指碰。|sturdy;durable
@@ -726,6 +845,12 @@ Put a "[Fragile]" label on the box so that workers carry it carefully.|在箱子
 The ceramic parts are too [fragile] to ship without foam.|陶瓷零件太容易碎，沒有泡棉不能寄。|prepaid;overseas
 Don't stack anything on top of the [fragile] boxes, or they will break.|易碎的箱子上面不要堆東西，不然會破。|overdue;estimated
 [Fragile] items must be wrapped one by one in bubble wrap.|易碎物品必須一個一個用氣泡布包好。|overdue;estimated
+Optical glass is [fragile], so wrap each lens in soft paper before shipping.|光學玻璃易碎，所以出貨前每片鏡片都要用軟紙包好。|waterproof;flexible
+The thin fiber is [fragile] and will break if you bend it too much.|這條細光纖很脆弱，彎太多就會斷。|elastic;strong
+Mark the box "[Fragile]", because the mirrors inside can break easily.|在箱子上標明「易碎」，因為裡面的鏡子很容易破。|empty;edible
+The glass acid bottles are [fragile], so do not drop them.|裝酸液的玻璃瓶很容易碎，不要掉到地上。|unbreakable;flexible
+Mark the box "[Fragile]" because the gas detector inside breaks easily.|在箱子上標示「易碎」，因為裡面的氣體偵測器很容易壞。|flammable;waterproof
+
 @essential|adj.|必要的；不可或缺的|2
 Water is [essential] for life; nobody can live without it.|水是生命不可或缺的，沒有人能沒有水而活。|optional;harmful
 It is [essential] to turn off the power before you open the cabinet.|打開電控箱之前，一定要先關掉電源。|unnecessary;optional
@@ -795,13 +920,19 @@ The new seal gave a [significant] improvement: its life went from 100 to 300 hou
 With so few samples, the difference is not statistically [significant].|樣品這麼少，這個差異在統計上並不顯著。|hollow;patented
 Leaving out this fact in a patent application is a [significant] mistake that could cost us the patent.|在專利申請中漏掉這個事實是重大錯誤，可能讓我們失去專利。|harmless;hollow
 
-@minor#1|adj.|輕微的；次要的|2
+@minor#1|adj.|輕微的；次要的|2|safety,med
 It is only a [minor] scratch, and it does not affect the function.|這只是輕微刮傷，不影響功能。|major;severe
 We made a few [minor] changes to the text, mostly spelling.|我們對文字做了一些小修改，大多是拼字。|major;crucial
 He was lucky: he had only [minor] injuries after the crash.|他很幸運，車禍後只受了輕傷。|fatal;serious
 Don't stop the line for such a [minor] problem; we can fix it tonight.|不要為了這種小問題停線，我們今晚修就好。|major;critical
 The two versions are almost the same, with only [minor] differences.|兩個版本幾乎一樣，只有細微的差別。|major;significant
 The price is a [minor] issue; what really matters is the delivery date.|價格是次要問題，真正重要的是交期。|major;crucial
+It was only a [minor] cut, so he put on a bandage and went back to work.|那只是小割傷，他貼上繃帶就回去工作了。|fatal;severe
+The fire was [minor], and one extinguisher was enough to put it out.|火勢輕微，一支滅火器就足以撲滅。|huge;deadly
+Report every injury, even a [minor] one like a small scratch.|每一次受傷都要通報，就算是小擦傷這樣的輕傷也一樣。|serious;fatal
+It's only a [minor] cut; a bandage is enough, and you can go home.|只是輕微的割傷，貼個繃帶就可以回家了。|fatal;severe
+She had [minor] surgery on her toe and went back to work the same day.|她的腳趾動了小手術，當天就回去上班。|major;emergency
+Luckily, everyone in the crash had only [minor] injuries, and no one stayed overnight.|幸好車禍中的每個人都只受輕傷，沒有人需要住院過夜。|serious;fatal
 
 @major#1|adj.|主要的；重大的|1
 The fire caused [major] damage, and the factory was closed for a year.|火災造成重大損害，工廠關閉了一年。|minor;slight
@@ -811,7 +942,7 @@ Tokyo, London, and New York are [major] cities in the world of finance.|東京�
 The machine gets a [major] overhaul every five years, which takes a whole month.|這台機器每五年大修一次，要花整整一個月。|minor;majority
 Moving to another country was a [major] decision, and she needed two years to make it.|搬到另一個國家是重大決定，她花了兩年才下定決心。|minor;slight
 
-@severe|adj.|嚴重的；劇烈的|2|med,weather
+@severe|adj.|嚴重的；劇烈的|2|med,weather,world
 The [severe] storm knocked down trees and cut the power for three days.|強烈暴風雨吹倒樹木，停電三天。|slight;minor
 He felt a [severe] pain in his chest and was taken to the hospital at once.|他胸口劇烈疼痛，立刻被送往醫院。|mild;strict
 There is [severe] wear on the gear; half of each tooth is gone.|齒輪磨損嚴重，每顆齒都磨掉了一半。|slight;severely
@@ -826,6 +957,7 @@ He was in the hospital for a month because of a [severe] infection.|他因為嚴
 The [severe] storm knocked out power to half the city.|劇烈的暴風雨造成半個城市停電。|gentle;mild
 [Severe] drought has turned the farmland into dust.|嚴重的乾旱讓農地變成塵土。|slight;gentle
 Flooding was [severe] in the south, where whole villages were under water.|南部淹水嚴重，整個村莊都泡在水裡。|slight;mild
+The region faces a [severe] food shortage, and thousands of people have already starved.|該地區面臨嚴重糧荒，已有數千人餓死。|minor;slight
 
 @slight|adj.|輕微的；些微的|2
 There is a [slight] difference in color, but you can hardly see it.|顏色有些微差異，不過幾乎看不出來。|huge;slightly
@@ -1041,29 +1173,39 @@ We need a more [detailed] schedule; this one only shows the months.|我們需要
 The instructions are very [detailed], with a picture for every step.|說明書非常詳細，每個步驟都有圖。|vague;brief
 After a [detailed] study of 400 cases, the team found the root cause.|仔細研究了四百個案例後，團隊找到了根本原因。|careless;vague
 
-@correct|adj.|正確的|1
+@correct|adj.|正確的|1|campus
 Please check that your phone number is [correct], so we can call you.|請確認你的電話號碼正確，我們才能打給你。|incorrect;correctly
 Only one of the four answers is [correct]; the other three are wrong.|四個答案裡只有一個正確，其他三個都錯。|incorrect;correctly
 Is this the [correct] way to install the seal, or is it upside down?|油封這樣裝對嗎？還是裝反了？|incorrect;correctly
 Make sure the motor turns in the [correct] direction, or the pump will be damaged.|確認馬達轉向正確，不然泵浦會損壞。|incorrect;correctly
 You are [correct]; I made a mistake in the calculation.|你說得對，是我算錯了。|wrong;correctly
 Use the [correct] torque: 50 Nm, as shown in the table.|請用正確的扭力，如表格所示為 50 Nm。|excessive;wrong
+Your answer is [correct], so you get one point.|你的答案正確，所以得一分。|wrong;blank
+Choose the [correct] word; only one of the three fits the sentence.|選出正確的字，三個裡面只有一個適合這個句子。|incorrect;missing
+Every answer on her test was [correct], and she got 100.|她考卷上每一題都答對，得了一百分。|false;blank
 
-@incorrect|adj.|不正確的；錯誤的|2
+@incorrect|adj.|不正確的；錯誤的|2|campus
 The address was [incorrect], so the package came back to us.|地址不正確，所以包裹退回來了。|correct;incorrectly
 Two of my ten answers were [incorrect], so I got 80 points.|我十題答錯兩題，所以得了八十分。|correct;incorrectly
 An [incorrect] setting made the machine cut every part 2 mm too short.|設定錯誤讓機器把每個零件都切短了 2 mm。|accurate;incorrectly
 The system locks your account after three [incorrect] passwords.|密碼連錯三次，系統就會鎖住你的帳號。|correct;incorrectly
 It is [incorrect] to say that all steel rusts; stainless steel usually doesn't.|說所有鋼都會生鏽是不正確的，不鏽鋼通常不會。|accurate;correct
 We shipped the wrong parts because of [incorrect] information in the system.|因為系統裡的資訊錯誤，我們出錯了零件。|reliable;accurate
+Two of your answers were [incorrect], so your score is 80, not 100.|你有兩題答錯，所以是 80 分，不是 100 分。|accurate;right
+The computer says my password is [incorrect], and it won't let me in.|電腦說我的密碼不正確，不讓我登入。|valid;correct
+Saying "he go" is [incorrect]; you should say "he goes."|說 he go 是不正確的，應該說 he goes。|proper;correct
 
-@wrong|adj.|錯誤的；不對勁的|1
+@wrong|adj.|錯誤的；不對勁的|1|qc
 I took the [wrong] bus and ended up on the other side of town.|我搭錯公車，結果跑到城市的另一頭。|correct;badly
 Something is [wrong] with the pump; it is making a strange noise.|泵浦有點不對勁，一直發出怪聲。|normal;correct
 You sent us the [wrong] parts: we ordered M8, not M10.|你們寄錯零件了，我們訂的是 M8，不是 M10。|proper;correct
 Sorry, you have the [wrong] number. There is no Mr. Chen here.|抱歉，你打錯電話了，這裡沒有陳先生。|correct;busy
 It is [wrong] to steal, even if nobody sees you.|偷竊是不對的，就算沒有人看到。|fair;correct
 If the wires are in the [wrong] order, the motor will turn backwards.|如果電線接錯順序，馬達就會反轉。|proper;correct
+The operator used the [wrong] drill, so all the holes are 1 mm too big.|作業員用錯鑽頭，所以所有的孔都大了 1 mm。|right;proper
+A master gauge reads 25.10 instead of 25.00, so something is [wrong] with this micrometer.|標準規讀出來是 25.10，不是 25.00，所以這支分厘卡有問題。|stable;traceable
+The label shows the [wrong] part number, so please print a new one.|標籤上的料號錯了，所以請重新印一張。|correct;certified
+
 @possible|adj.|可能的；可行的|1
 Is it [possible] to deliver the parts by Friday?|有可能在星期五前交貨嗎？|possibly;able
 Please reply as soon as [possible]; the customer is waiting on the phone.|請儘快回覆，客戶正在電話上等。|possibly;available
@@ -1333,7 +1475,7 @@ We'd like [separate] bills, please, because we are paying for our own meals.|我
 Please put the soup in a [separate] container, so the noodles don't get soft.|湯請用另外的容器裝，麵才不會泡爛。|same;separately
 The restaurant has a [separate] room for people who smoke.|這家餐廳有獨立的吸菸室。|similar;separately
 
-@independent|adj.|獨立的|2|mood,family
+@independent|adj.|獨立的|2|mood,family,hr
 The two circuits are [independent]: if one fails, the other still works.|兩個迴路是獨立的，一個故障，另一個還是能運作。|related;independently
 We asked an [independent] lab to test the steel, not the supplier's own.|我們請獨立實驗室測試鋼材，而不是供應商自己的。|independently;internal
 She became [independent] at eighteen and paid for her own studies.|她十八歲就獨立，自己付學費。|independently;reluctant
@@ -1346,6 +1488,9 @@ Cats are more [independent] than dogs and are happy to be left alone.|貓比狗�
 My three-year-old is very [independent] and wants to put on her shoes by herself.|我三歲的女兒很獨立，想自己穿鞋子。|dependent;obedient
 Living alone at college made my daughter more [independent]; now she cooks and pays her own bills.|大學時一個人住讓我女兒更獨立，現在她會自己煮飯、付帳單。|spoiled;homesick
 At eighty-five, Grandma is still [independent] and doesn't want anyone's help.|奶奶八十五歲了還是很獨立，不想要別人幫忙。|dependent;pregnant
+After three months of training, she became [independent] and no longer needed help from her mentor.|受訓三個月後，她能獨立作業，不再需要導師協助。|nervous;helpless
+An [independent] worker solves problems alone instead of asking the boss at every step.|能獨立作業的員工會自己解決問題，而不是每一步都問老闆。|inexperienced;anxious
+An [independent] consultant from outside the company looked into the complaint, so no one could call it unfair.|由公司外部的獨立顧問調查這件申訴，所以沒人能說不公平。|unqualified;internal
 
 @typical|adj.|典型的；一般的|2
 On a [typical] day, I answer about thirty emails.|平常一天，我大約要回三十封郵件。|typically;unusual
@@ -1416,6 +1561,7 @@ The contract was ended by [mutual] agreement; both sides wanted to stop.|合約�
 The two teams have great [mutual] respect; each admires the other's work.|兩個團隊非常互相尊重，都欣賞對方的成果。|mutually;similar
 Finding a cheaper material is in our [mutual] interest: we both save money.|找到更便宜的材料符合我們共同的利益，雙方都能省錢。|private;mutually
 "I'm glad I met you." "The feeling is [mutual]."|「很高興認識你。」「我也有同感。」|mutually;similarly
+
 @capable|adj.|有能力的；能夠的|3|hr
 This crane is [capable] of lifting 20 tons.|這台天車能吊起二十噸。|able;possible
 She is a very [capable] engineer who can solve almost any problem.|她是非常能幹的工程師，幾乎任何問題都能解決。|careless;possible
@@ -1455,13 +1601,19 @@ She was [reluctant] to talk about her feelings and kept looking at the floor.|�
 He was [reluctant] to say goodbye and wouldn't let go of her hand.|他捨不得道別，不肯放開她的手。|ready;impatient
 The shy boy was [reluctant] to join the game, so we asked him twice.|害羞的男孩不太願意加入遊戲，所以我們問了他兩次。|eager;proud
 
-@careful|adj.|小心的；仔細的|1
+@careful|adj.|小心的；仔細的|1|qc,car
 Be [careful] with that knife; it's very sharp.|小心那把刀，它非常鋒利。|careless;carefully
 You must be [careful] not to touch the hot mold.|你必須小心，不要碰到高溫的模具。|careless;carefully
 She is a [careful] driver and has never had an accident.|她開車很小心，從來沒出過意外。|careless;carefully
 After [careful] checking, we found a tiny crack in the weld.|經過仔細檢查，我們在焊道上發現一條細小裂縫。|careless;carefully
 He is [careful] with money and writes down everything he spends.|他用錢很謹慎，每筆花費都會記下來。|careless;afraid
 Making a watch needs steady hands and [careful] work.|製作手錶需要穩定的雙手和細心的工作。|careless;carefully
+Be [careful] with the master gauge; if you drop it, we must calibrate it again.|小心使用標準規，摔到的話就得重新校正。|careless;angry
+A [careful] inspector looks at both sides of the part and misses nothing.|仔細的檢驗員會檢查零件的兩面，什麼都不會漏掉。|careless;lazy
+Only a [careful] look under the lamp showed the thin line of the crack.|只有在燈下仔細看，才看得到那條細細的裂痕。|careless;defective
+Be [careful] when you open the car door; a scooter may be coming from behind.|開車門時要小心，後面可能有機車過來。|careless;sleepy
+The road is icy tonight, so be [careful] and drive slowly.|今晚路面結冰，要小心，慢慢開。|careless;reckless
+She is a [careful] driver who always checks her mirrors twice before changing lanes.|她開車很小心，變換車道前總會看兩次後照鏡。|careless;reckless
 
 @cautious|adj.|謹慎的|3|mood
 Investors are [cautious] this year and are keeping more cash.|投資人今年很謹慎，手上保留更多現金。|careless;cautiously
@@ -1474,7 +1626,7 @@ He was hurt before, so he's [cautious] about falling in love again.|他以前受
 My [cautious] mother always locks the door twice and never opens it to strangers.|我那謹慎的媽媽總是把門鎖兩道，從不幫陌生人開門。|careless;adventurous
 She's a [cautious] person who never tells secrets to someone she has just met.|她是個謹慎的人，從不跟剛認識的人說祕密。|impulsive;talkative
 
-@polite|adj.|有禮貌的|1|hr,mood,family
+@polite|adj.|有禮貌的|1|hr,mood,family,mail,expo
 It is [polite] to say "please" and "thank you."|說「請」和「謝謝」是有禮貌的。|rude;politely
 The new receptionist is very [polite] and always greets visitors with a smile.|新來的接待人員很有禮貌，總是微笑迎接訪客。|rude;strange
 Even though the customer was angry, she stayed [polite] and spoke softly.|雖然客戶很生氣，她仍然保持禮貌，輕聲說話。|rude;politely
@@ -1491,7 +1643,7 @@ We teach our children to be [polite] and say "thank you" after every meal.|我�
 It isn't [polite] to ask a relative how much money he makes.|問親戚賺多少錢很不禮貌。|jealous;mischievous
 Her new boyfriend was very [polite]; he stood up when her grandmother entered the room.|她的新男友很有禮貌，她奶奶進門時他還站起來。|rebellious;estranged
 
-@friendly|adj.|友善的|1|hr,mood
+@friendly|adj.|友善的|1|hr,mood,expo
 The people here are very [friendly]; everyone says hello to you.|這裡的人非常友善，每個人都會跟你打招呼。|rude;strange
 Our dog is [friendly] and never bites anyone.|我們家的狗很友善，從來不咬人。|dangerous;lonely
 We have a [friendly] relationship with this supplier and often have dinner together.|我們和這家供應商關係很好，常一起吃飯。|formal;rude
@@ -1504,6 +1656,9 @@ The interviewer's [friendly] voice made me feel less nervous.|面試官親切的
 He looks scary with all those tattoos, but he's really [friendly].|他身上那麼多刺青看起來很可怕，其實人很友善。|hostile;dangerous
 She was [friendly] yesterday, but today she is cold and won't even look at me.|她昨天很友善，今天卻很冷淡，連看都不看我一眼。|rude;hostile
 Be [friendly] to the new student and show her around.|對新同學友善一點，帶她四處看看。|jealous;mean
+The staff were so [friendly] that they smiled and helped everyone who asked.|工作人員非常友善，總是面帶微笑，有人詢問就幫忙。|rude;nervous
+People in this town are [friendly] and often invite strangers in for tea.|這個小鎮的人很友善，常請陌生人進屋喝茶。|jealous;selfish
+Give visitors a [friendly] smile, even when you have been standing for eight hours.|就算已經站了八小時，也要給參觀者一個友善的微笑。|bitter;hostile
 
 @professional|adj./n.|專業的；專業人士|1|hr,sport
 The repair was quick and [professional], and the customer was impressed.|維修又快又專業，客戶印象深刻。|careless;professionally
@@ -1659,7 +1814,7 @@ It isn't [fair] that my brother can stay up late and I can't.|我哥可以晚睡
 Mom was always [fair] and cut the cake into equal pieces.|媽媽總是很公平，把蛋糕切成一樣大塊。|greedy;selfish
 Be [fair]: listen to both of them before you decide who is wrong.|公平一點，先聽他們兩個人說，再決定誰錯。|quick;selfish
 
-@eligible|adj.|有資格的；符合條件的|3|hr,world,campus
+@eligible|adj.|有資格的；符合條件的|3|hr,world,campus,confuse
 Employees are [eligible] for a bonus after one year of service.|員工服務滿一年後，就有資格領獎金。|suitable;able
 Is this machine still [eligible] for free repair, or has the warranty ended?|這台機器還符合免費維修的資格嗎？還是保固已經結束了？|able;capable
 Only people over 18 are [eligible] to vote in this country.|在這個國家，只有年滿十八歲的人才有資格投票。|possible;suitable
@@ -1676,7 +1831,7 @@ Only students with a GPA above 3.5 are [eligible] for this scholarship.|只有 G
 You are not [eligible] to graduate until you have earned all the credits.|修滿所有學分前，你還不符合畢業資格。|fluent;reluctant
 Is an exchange student [eligible] for the student discount on trains?|交換學生可以享有火車的學生優惠嗎？|famous;late
 
-@noisy|adj.|吵雜的|1|food,home
+@noisy|adj.|吵雜的|1|food,home,call,travel
 The compressor is so [noisy] that we have to wear earplugs.|空壓機非常吵，我們必須戴耳塞。|quiet;noise
 It's too [noisy] here to talk; let's go outside.|這裡太吵了，沒辦法講話，我們去外面吧。|quiet;noise
 Our [noisy] neighbors play music until two in the morning.|我們的吵鬧鄰居放音樂放到凌晨兩點。|quiet;noise
@@ -1689,6 +1844,9 @@ The beer house gets [noisy] after nine, when everyone starts singing.|九點過�
 The people upstairs are so [noisy] that I sleep with earplugs.|樓上的人很吵，我得戴耳塞睡覺。|messy;quiet
 Our old refrigerator is [noisy], and you can hear it from the bedroom.|我們的舊冰箱很吵，從臥室都聽得到。|cold;spotless
 The apartment is cheap because it faces a [noisy] road.|這間公寓很便宜，因為面對一條很吵的馬路。|quiet;furnished
+It's very [noisy] in the factory, so I'll go outside and call you back.|工廠裡很吵，我到外面再回電給你。|healthy;modern
+Please mute yourself if you are in a [noisy] place such as a train station.|如果你在火車站之類吵雜的地方，請把自己靜音。|peaceful;fragile
+Our room faced a [noisy] street, so I slept with earplugs.|我們房間面對吵雜的街道，所以我戴著耳塞睡覺。|quiet;narrow
 
 @visible|adj.|看得見的|2
 The crack is [visible] without a microscope; just look closely.|這條裂縫不用顯微鏡就看得見，仔細看就好。|invisible;view
@@ -1717,7 +1875,7 @@ The cable is [hidden] inside the frame, so you can't see it from outside.|電纜
 The crack was [hidden] under the paint, so nobody saw it.|裂縫藏在油漆底下，所以沒有人看到。|obvious;visible
 Everyone has some [hidden] talent that others don't know about.|每個人都有別人不知道的潛藏才能。|obvious;public
 
-@automatic|adj.|自動的|2|car
+@automatic|adj.|自動的|2|car,it,mfg
 The door is [automatic]; it opens when you walk toward it.|這扇門是自動的，你走過去它就會開。|manual;automatically
 In [automatic] mode, the machine loads the parts without an operator.|在自動模式下，機器不需要操作員就能上料。|manual;automatically
 My car is [automatic], so I don't need to change gears by hand.|我的車是自排的，所以不需要手動換檔。|manual;automatically
@@ -1727,6 +1885,12 @@ The [automatic] lubrication pump adds grease every hour, so nobody has to rememb
 She only knows how to drive an [automatic] car, because she never learned to use a clutch.|她只會開自排車，因為從沒學過用離合器。|manual;electric
 The [automatic] headlights come on by themselves when it gets dark.|天色變暗時，自動大燈會自己亮起來。|manual;broken
 With an [automatic] transmission, you just put it in D and press the gas.|自排變速箱只要打到 D 檔、踩油門就好。|manual;overloaded
+Because [automatic] updates are on, the software updates itself at night.|因為開啟了自動更新，軟體會在夜間自行更新。|manual;offline
+Turn on [automatic] backup so you don't have to save copies by hand.|開啟自動備份，就不必手動存副本。|manual;illegal
+The report is [automatic]; the system sends it every Monday without any help.|這份報告是自動的，系統每週一會自行寄出，不需要人幫忙。|manual;empty
+The door is [automatic], so it opens by itself when the machine finishes.|門是自動的，機器加工完就會自行打開。|manual;wooden
+An [automatic] loader feeds the bars, so no one has to stand by the lathe.|自動送料機會送入棒材，所以不需要有人站在車床旁。|empty;idle
+With [automatic] tool change, the machine works all night without an operator.|有了自動換刀，機器整晚不用操作員也能運作。|manual;broken
 
 @optional|adj.|選配的；非必須的|2
 The cooler is [optional]; you can order the machine without it.|冷卻器是選配，訂購機器時可以不加。|required;mandatory
@@ -1807,7 +1971,7 @@ He is afraid of speaking in [public], in front of many people.|他害怕在公�
 The factory is not open to the [public]; only staff may enter.|工廠不對外開放，只有員工可以進入。|private;publicly
 January 1 is a [public] holiday, so all the banks are closed.|一月一日是國定假日，所以銀行都休息。|private;publicly
 
-@cheap|adj.|便宜的|1|shop
+@cheap|adj.|便宜的|1|shop,buy,travel,food
 These gloves are [cheap]: only two dollars for a pack of twenty.|這些手套很便宜，一包二十雙只要兩美元。|expensive;overpriced
 We bought a [cheap] printer, and we regret it now.|我們買了一台便宜的印表機，現在很後悔。|excellent;cheaply
 The bus is [cheaper] than the train; you save about ten dollars.|搭公車比火車便宜，大約省十美元。|cheaply;expensive
@@ -1817,8 +1981,14 @@ It is [cheaper] to repair the pump than to buy a new one.|修理泵浦比買新�
 T-shirts at the night market are [cheap]: three for 500 NT dollars.|夜市的 T 恤很便宜，三件 500 元。|expensive;formal
 The shoes were [cheap], but they fell apart after two weeks.|這雙鞋很便宜，但兩週就解體了。|durable;formal
 It's [cheaper] to buy one big bottle of shampoo than three small ones.|買一大瓶洗髮精比買三小瓶便宜。|rare;lonely
+The [cheapest] quote was only $300; no other supplier offered a price that low.|最便宜的報價只要 300 美元，沒有其他供應商開出這麼低的價格。|long;heavy
+At one dollar a pair, these gloves are [cheap], but they tear so fast that we spend more in the end.|這些手套一雙一塊錢，很便宜，但很快就破，最後反而花更多錢。|expensive;difficult
+The room was [cheap], only 600 dollars a night, but it had no window.|房間很便宜，一晚只要 600 元，但是沒有窗戶。|expensive;full
+We found [cheap] tickets, half the usual price, by flying on a Tuesday.|我們選在星期二搭機，找到只要平常半價的便宜機票。|expensive;fake
+The noodle stall is [cheap]: a big bowl costs only 40.|這個麵攤很便宜，一大碗只要 40 元。|expensive;empty
+Students love this place because the food is [cheap] and the portions are large.|學生很愛這家店，因為東西便宜、份量又大。|expensive;stale
 
-@expensive|adj.|昂貴的|1|shop
+@expensive|adj.|昂貴的|1|shop,buy,travel,food
 The machine is too [expensive]; our budget is only half of that.|這台機器太貴了，我們的預算只有一半。|cheap;affordable
 Air freight is fast but [expensive], so we usually ship by sea.|空運快但是貴，所以我們通常走海運。|cheap;slow
 That was an [expensive] mistake: it cost us $50,000.|那是代價高昂的錯誤，花了我們五萬美元。|cheap;expense
@@ -1828,3 +1998,765 @@ Living in Tokyo is [expensive]; a small room can cost $1,000 a month.|住在東�
 The bag was too [expensive] for me, so I bought a similar one at half the price.|那個包包對我來說太貴，所以我用一半的價錢買了類似的。|affordable;cheap
 Wedding dresses are so [expensive] that many people rent one instead.|婚紗太貴了，所以很多人改用租的。|cheap;frequent
 Things at the airport shop are [expensive]; a bottle of water costs three times the normal price.|機場商店的東西很貴，一瓶水是平常價格的三倍。|cheap;empty
+Titanium bolts are too [expensive] for us; steel ones cost a tenth of the price.|鈦螺栓對我們來說太貴了，鋼螺栓的價格只要十分之一。|cheap;light
+Rush orders are more [expensive], because the factory adds a 20% fee.|急單比較貴，因為工廠會加收 20% 的費用。|affordable;popular
+Hotels near the beach are so [expensive] in summer that we stayed in a cheap hostel.|海灘附近的飯店夏天太貴了，所以我們住便宜的青年旅舍。|cheap;empty
+Taxis are [expensive] here, so take the bus if you want to save money.|這裡的計程車很貴，想省錢就搭公車。|cheap;free
+The lobster was too [expensive] for us, so we ordered fried rice instead.|龍蝦對我們來說太貴了，所以改點炒飯。|cheap;tasty
+It's an [expensive] restaurant, and even a glass of water costs 200.|這是家很貴的餐廳，連一杯水都要 200 元。|affordable;self-service
+
+@old|adj.|老的；舊的|1|family
+The [old] press was built in 1985, so spare parts are hard to find.|那台舊壓床是 1985 年製造的，所以備品很難找。|new;young
+"How [old] is your son?" "He turned six in May."|「你兒子幾歲？」「他五月滿六歲。」|tall;long
+She is too [old] for kindergarten; she's already nine.|她已經九歲了，年紀太大，不能上幼稚園。|young;short
+My grandfather is ninety years [old] but still rides a bike every morning.|我爺爺九十歲了，但每天早上還是會騎腳踏車。|long;late
+We are [old] friends; we met in primary school thirty years ago.|我們是老朋友了，三十年前在小學認識的。|new;recent
+Please don't use the [old] drawing; revision C replaced it last week.|請不要用舊圖，上星期已經被 C 版取代了。|latest;current
+"How [old] is your daughter?" "She'll be five in June."|「你女兒幾歲了？」「六月就滿五歲。」|tall;young
+Grandma is too [old] to live alone now, so she is moving in with us.|奶奶年紀太大不能獨居了，所以要搬來跟我們住。|young;healthy
+We found [old] letters from the 1940s in my grandparents' attic.|我們在爺爺奶奶的閣樓找到一九四〇年代的舊信。|recent;modern
+
+@young|adj.|年輕的|1|family
+He is too [young] to drive; he won't be eighteen until next year.|他年紀太小不能開車，明年才滿十八歲。|old;tall
+She looks [young] for her age; nobody believes she is fifty.|她看起來比實際年齡年輕，沒人相信她五十歲了。|old;elderly
+When my father was [young], he walked to school without any shoes.|我爸爸年輕的時候，都光著腳走路上學。|retired;new
+The company is quite [young]; it was founded only two years ago.|這家公司很年輕，兩年前才成立。|old;traditional
+Our newest engineer is [young], just twenty-three, but he learns very quickly.|我們最新來的工程師很年輕，才二十三歲，但學得很快。|old;senior
+Eat well and exercise while you are still [young], not after you turn sixty.|趁年輕時就要吃得健康、多運動，不要等到六十歲以後。|elderly;late
+My parents got married very [young]; my mom was only nineteen.|我爸媽很年輕就結婚了，我媽那時才十九歲。|old;late
+My little sister is too [young] to go to school; she's only three.|我妹妹年紀太小還不能上學，她才三歲。|mature;tall
+In this photo, Grandpa is still [young], with thick black hair and no wrinkles.|這張照片裡爺爺還很年輕，頭髮又黑又濃，也沒有皺紋。|bald;old
+
+@slow|adj.|慢的|1|car,sport
+The internet is so [slow] today that one drawing takes ten minutes to open.|今天網路好慢，一張圖要十分鐘才打得開。|quick;late
+The [slow] truck in front of us was doing only 30 on the highway.|我們前面那輛很慢的卡車在高速公路上只開 30。|rapid;low
+My watch is five minutes [slow], so I missed the start of the meeting.|我的手錶慢了五分鐘，所以沒趕上會議開頭。|short;fast
+Turtles are [slow] on land, but they can swim quite fast.|烏龜在陸地上很慢，但游泳可以游得滿快的。|quick;late
+Business is [slow] in February because most customers are on holiday.|二月生意清淡，因為大部分客戶都在放假。|busy;quick
+Set a [slow] speed first, and increase it only after the test cut.|先設定慢速，試切之後才提高。|high;long
+We got stuck behind a [slow] truck that was climbing the hill at 20 kilometers per hour.|我們卡在一輛慢吞吞的卡車後面，它以時速二十公里爬坡。|fast;parked
+The bus is cheap but [slow]; it takes three hours, while the train takes only one.|公車便宜但很慢，要三個小時，火車只要一個小時。|fast;expensive
+Traffic is [slow] this morning, and we have moved only one kilometer in twenty minutes.|今天早上車流很慢，二十分鐘才前進一公里。|fast;smooth
+I'm a [slow] runner, so I always finish near the end.|我跑得很慢，所以總是最後幾個跑完。|fast;quick
+The hike took all day because our pace was very [slow].|這趟健行花了一整天，因為我們的步調很慢。|quick;loud
+Start with [slow], gentle stretches, and speed up later.|先做緩慢溫和的伸展，之後再加快。|rapid;violent
+
+@fast|adj./adv.|快的；快速地|1|car,sport,adv
+Don't drive so [fast]; the speed limit here is only 40.|別開這麼快，這裡速限只有 40。|slowly;early
+The new laser is so [fast] that it cuts a plate in ten seconds.|新的雷射很快，十秒就能切好一片板子。|slow;late
+He speaks too [fast], so I can't write down everything he says.|他講話太快，我沒辦法把他說的全部記下來。|slowly;quietly
+The [fastest] runner finished the race a full minute before anyone else.|最快的跑者比其他人整整早一分鐘跑完。|slow;late
+The clock on the wall is ten minutes [fast]; it's really only 8:50.|牆上的鐘快了十分鐘，現在其實才八點五十分。|slow;early
+Take the [fast] train if you need to be there within an hour.|如果你一小時內要到，就搭快車。|slow;late
+You are driving too [fast]; the speed limit here is only fifty.|你開太快了，這裡速限只有五十。|slowly;safely
+The sports car is so [fast] that it reaches 100 kilometers per hour in three seconds.|這輛跑車非常快，三秒就能加速到時速一百公里。|slow;quiet
+Don't brake too late, because a [fast] car needs a much longer distance to stop.|不要太晚煞車，因為高速行駛的車需要更長的距離才停得下來。|slow;parked
+She's the [fastest] runner in our school; nobody can catch her.|她是我們學校跑最快的人，沒有人追得上。|slow;old
+He ran so [fast] that he won the race by ten meters.|他跑得好快，領先十公尺贏得比賽。|late;badly
+Don't start too [fast] in a marathon, or you'll have no energy left at the end.|跑馬拉松一開始不要太快，不然最後會沒力。|late;slow
+He ran so [fast] that nobody could catch him.|他跑得好快，沒有人追得上。|slowly;soon
+A [fast] train takes two hours, while the slow one needs five.|快車要兩小時，慢車要五小時。|quickly;soon
+Don't eat so [fast]; you'll get a stomachache.|別吃那麼快，會肚子痛。|slowly;far
+
+@loud|adj.|大聲的；吵的|1|call
+The music was so [loud] that we had to shout to each other.|音樂太大聲，我們得用吼的才能講話。|quiet;high
+The machine is very [loud], so wear ear protection when you stand near it.|這台機器很吵，站在旁邊時要戴耳罩。|silent;heavy
+Speak in a [loud] voice so that people in the back row can hear you.|講話大聲一點，這樣後排的人才聽得到。|soft;low
+We heard a [loud] bang, and then the lights went out.|我們聽到砰的一聲巨響，接著燈就熄了。|quiet;bright
+Is my microphone [loud] enough, or should I turn up the volume?|我的麥克風夠大聲嗎？還是我該調高音量？|quiet;low
+Our neighbor's TV is so [loud] at midnight that it wakes the baby.|鄰居的電視半夜開得很大聲，把寶寶都吵醒了。|quiet;bright
+The music in this café is too [loud]; can you move somewhere quiet and call me again?|這家咖啡廳的音樂太吵了，你可以換個安靜的地方再打給我嗎？|weak;silent
+Your microphone is too [loud], and it hurts my ears. Please turn it down.|你的麥克風太大聲，我耳朵好痛，請調小一點。|quiet;blurry
+She has such a [loud] voice that I have to hold the phone away from my ear.|她嗓門太大了，我得把手機拿離耳朵遠一點。|soft;silent
+
+@good|adj.|好的|1
+Vegetables are [good] for you, so eat some every day.|蔬菜對你有益，所以每天都要吃一些。|harmful;bad
+She is [good] at math and always gets the highest score in class.|她數學很好，總是考全班最高分。|bad;weak
+I have [good] news: the customer accepted our price!|我有好消息：客戶接受我們的報價了！|bad;sad
+The milk is still [good]; it doesn't expire until Friday.|牛奶還是好的，星期五才過期。|bad;sour
+The weather was [good] all week, so we finished the roof early.|整個星期天氣都很好，所以我們提早完成了屋頂。|terrible;bad
+He did such a [good] job that his manager gave him a bonus.|他做得很好，主管還給了他獎金。|poor;bad
+This supplier has a [good] reputation; everyone recommends it.|這家供應商名聲很好，大家都推薦。|poor;terrible
+
+@bad|adj.|壞的；不好的|1
+Smoking is [bad] for your lungs, so my doctor told me to quit.|抽菸對肺不好，所以醫生叫我戒掉。|good;sick
+The fish smells [bad]; it must have been out of the fridge all night.|這條魚聞起來壞掉了，一定是整晚沒放冰箱。|fresh;delicious
+I'm so [bad] at singing that my friends cover their ears.|我唱歌很難聽，朋友都會摀住耳朵。|good;loud
+The traffic was so [bad] that a ten-minute trip took an hour.|交通太糟了，十分鐘的路程花了一小時。|light;good
+Skipping breakfast is a [bad] habit that I'm trying to break.|不吃早餐是我正努力戒掉的壞習慣。|good;healthy
+Sorry, the line is [bad], and I can only hear every second word.|抱歉，線路不好，你說的話我只聽得到一半。|clear;good
+
+@big|adj.|大的|1|confuse
+These shoes are too [big]; my feet slide around inside them.|這雙鞋太大了，我的腳在裡面滑來滑去。|small;tight
+The box is too [big] to go through the door, so open it outside.|箱子太大過不了門，所以在外面拆吧。|small;narrow
+Our kitchen isn't [big] enough for a table, so we eat in the living room.|我們的廚房放不下餐桌，所以在客廳吃飯。|small;tiny
+Which city is [bigger], one with two million people or one with six?|哪個城市比較大？兩百萬人口的還是六百萬人口的？|long;tall
+They need a [big] house because they have six children and two dogs.|他們需要大房子，因為有六個小孩和兩隻狗。|tiny;small
+Moving to another country was a [big] decision, and it took us a year.|搬到另一個國家是重大的決定，我們考慮了一年。|small;minor
+My [big] brother is three years older than I am.|我哥哥大我三歲。|large;bag
+It was a [big] mistake to trust him, and I lost all my money.|相信他是個天大的錯誤，我賠光了所有的錢。|high;tall
+I'm a [big] fan of jazz, and I go to concerts every month.|我是爵士樂的超級樂迷，每個月都去聽音樂會。|large;bag
+
+@great|adj.|很棒的；巨大的|1
+We had a [great] time at the party and didn't want to go home.|我們在派對上玩得很開心，都不想回家。|terrible;boring
+"I got the job!" "That's [great]! Let's celebrate tonight."|「我錄取了！」「太棒了！今晚來慶祝吧。」|awful;sad
+He is a [great] teacher; all his students love his class.|他是很棒的老師，學生都很喜歡他的課。|poor;terrible
+The new coating was a [great] success and doubled the life of the tool.|新鍍層非常成功，讓刀具壽命多了一倍。|minor;poor
+I feel [great] after eight hours of sleep, with plenty of energy.|睡了八小時後我感覺很棒，精力充沛。|awful;tired
+The show was a [great] success; every ticket was sold in ten minutes.|演出非常成功，票十分鐘就賣光了。|slight;little
+
+@new|adj.|新的|1|confuse
+My shoes are worn out, so I need to buy a [new] pair.|我的鞋子磨壞了，得買雙新的。|used;long
+Mia is [new] here; today is her first day at the company.|Mia 是新來的，今天是她到公司的第一天。|old;familiar
+The [new] model comes out next month and will replace this one.|新機型下個月上市，會取代這一款。|previous;old
+Is this printer [new], or did you get it second-hand?|這台印表機是新的，還是你買二手的？|used;worn
+I have a [new] phone number, so please delete the previous one.|我換了新的電話號碼，請把之前那個刪掉。|former;long
+After forty years in the same house, they moved to a [new] one.|他們在同一間房子住了四十年後，搬進了新家。|same;former
+My phone is broken, so I have to get a [new] one.|我的手機壞了，所以得換一支新的。|knew;now
+Happy [New] Year! I hope we can see each other more often.|新年快樂！希望我們能更常見面。|knew;now
+We have a [new] neighbor; she moved in yesterday.|我們有個新鄰居，她昨天剛搬進來。|knew;near
+
+@high|adj.|高的|1|confuse
+The pressure is too [high], so open the valve and let some out.|壓力太高了，所以打開閥門洩掉一些。|low;tall
+The shelf is too [high] for me to reach without a ladder.|架子太高，我沒有梯子就搆不到。|low;deep
+Prices are so [high] in this city that many young people move away.|這個城市物價太高，很多年輕人都搬走了。|low;tall
+He has a [high] fever of 39.5 degrees and needs to see a doctor.|他發高燒到 39.5 度，需要看醫生。|low;tall
+This steel melts only at a [high] temperature, above 1,400 degrees.|這種鋼要在 1,400 度以上的高溫才會熔化。|low;tall
+How [high] is that mountain? Is the top over 3,000 meters above sea level?|那座山有多高？山頂海拔超過三千公尺嗎？|long;wide
+We rejected the lot because the defect rate was too [high].|我們退了這批貨，因為不良率太高。|low;big
+The fever is too [high]; we should take him to the hospital.|燒得太高了，我們應該帶他去醫院。|tall;height
+House prices are so [high] here that young people can't afford them.|這裡房價高到年輕人買不起。|tall;height
+Drivers should not travel at such [high] speed near a school.|駕駛在學校附近不該開這麼快。|tall;height
+
+@low|adj.|低的|1
+The oil level is [low], so add two liters before you start.|油位偏低，所以啟動前先加兩公升。|high;short
+Watch your head, because the ceiling is very [low] here.|小心頭，因為這裡的天花板很低。|high;short
+I bought it because the price was so [low], only half of the usual.|我會買是因為價格很低，只有平常的一半。|high;short
+My phone battery is [low], so I need to charge it soon.|我手機快沒電了，得趕快充電。|full;short
+Cook the soup over [low] heat so that it doesn't boil over.|用小火煮湯，才不會滾出來。|high;short
+Her salary is so [low] that she can hardly pay her rent.|她的薪水太低，幾乎付不起房租。|high;cheap
+
+@long|adj.|長的|1
+Her hair is so [long] that it reaches her waist.|她的頭髮很長，長到腰部。|short;tall
+It was a [long] flight, almost fourteen hours without a stop.|這趟飛行很久，中途不停，將近十四小時。|brief;tall
+How [long] is the shaft? The drawing says 450 millimeters from end to end.|這根軸多長？圖面上寫從一端到另一端 450 公釐。|heavy;deep
+These pants are too [long]; I keep stepping on them.|這條褲子太長，我一直踩到褲管。|short;tight
+There was a [long] line outside the shop, so we waited for an hour.|店外排了很長的隊伍，所以我們等了一小時。|short;tall
+The cable isn't [long] enough to reach the socket on the other wall.|電線不夠長，接不到另一面牆的插座。|short;thick
+His speech was so [long] that some people fell asleep.|他的演講太長，有些人都睡著了。|brief;short
+
+@short|adj.|短的；矮的|1
+The rope is too [short]; we need another two meters.|繩子太短了，我們還需要兩公尺。|long;low
+He is too [short] to reach the top shelf without a chair.|他太矮，沒有椅子就搆不到最上層架子。|tall;long
+It's a [short] walk, only two minutes from the station.|走路很近，離車站只要兩分鐘。|long;low
+Winter days are [short] here, and the sun sets at four.|這裡冬天白天很短，四點太陽就下山了。|long;low
+Keep your email [short]; nobody wants to read three pages.|電子郵件要簡短，沒人想看三頁。|long;small
+She cut her hair [short] because long hair is dangerous near machines.|她把頭髮剪短，因為長髮在機器旁邊很危險。|long;low
+
+@tall|adj.|（身材、建築）高的|1|confuse
+My brother is 190 centimeters [tall] and hits his head on doorways.|我哥身高 190 公分，常撞到門框。|long;heavy
+That [tall] building has 60 floors and can be seen from far away.|那棟高樓有 60 層，從很遠就看得到。|low;long
+Is he [tall] enough to play basketball? He's only 160 centimeters.|他身高夠打籃球嗎？他只有 160 公分。|short;long
+Tina is two meters tall, [taller] than anyone else in her family.|Tina 有兩百公分高，比家裡其他人都高。|short;long
+The trees are so [tall] that they block the sun from our garden.|這些樹太高，擋住了院子的陽光。|low;short
+A [tall] woman in the front row blocked my view of the whole stage.|前排有位高個子女士，把我看舞台的視線全擋住了。|short;high
+You've grown so [tall] that your old pants don't cover your ankles!|你長高好多，舊褲子都蓋不住腳踝了！|short;high
+My son is already as [tall] as I am, and he is only thirteen.|我兒子已經跟我一樣高了，而他才十三歲。|high;tail
+How [tall] are you? You could be a basketball player.|你多高？你可以去當籃球員了。|high;tell
+A [tall] man in front of me blocked my view of the stage.|前面一個高個子男人擋住了我看舞台的視線。|high;tail
+
+@important|adj.|重要的|1
+This meeting is very [important], so please don't miss it.|這場會議很重要，所以請不要缺席。|useless;optional
+Keep this paper safe; it's an [important] document that we can't replace.|這張紙要收好，這是沒辦法補發的重要文件。|empty;ordinary
+Sleep is as [important] to your health as food and exercise.|睡眠對健康來說和飲食、運動一樣重要。|harmful;useless
+Family is more [important] to him than money, so he turned down the job abroad.|家庭對他來說比錢重要，所以他拒絕了國外的工作。|expensive;boring
+The most [important] thing is safety, so stop the machine if you're not sure.|最重要的是安全，所以不確定就把機器停下來。|dangerous;trivial
+It is [important] to read the manual first, or you may damage the unit.|先看手冊很重要，不然可能會弄壞設備。|pointless;impossible
+
+@different|adj.|不同的|1
+The two parts look alike, but they are made of [different] materials.|這兩個零件看起來很像，但材料不同。|same;equal
+My sister and I are very [different]: she loves parties, and I hate them.|我和妹妹很不一樣：她愛參加派對，我討厭。|similar;same
+This color is [different] from the sample; the sample was much darker.|這個顏色跟樣品不同，樣品深很多。|identical;same
+Each country uses a [different] plug, so bring an adapter with you.|每個國家的插頭都不一樣，所以帶個轉接頭。|same;similar
+Let's try a [different] restaurant; I'm tired of eating here every day.|我們換家餐廳試試吧，我天天在這裡吃都膩了。|same;similar
+He looks so [different] without his beard that I didn't recognize him.|他沒留鬍子看起來差好多，我都認不出來了。|alike;familiar
+
+@same|adj.|相同的|1
+We were born on the [same] day, so we celebrate our birthdays together.|我們同一天出生，所以一起慶生。|different;equal
+She ordered fish, and I had the [same] thing because it looked so good.|她點了魚，我也點了一樣的，因為看起來很好吃。|different;opposite
+Both machines use the [same] filter, so we only stock one type.|兩台機器用同一種濾芯，所以我們只備一種。|different;similar
+Oh no, you're wearing the [same] shirt as me! We look like twins.|糟糕，你跟我穿一樣的襯衫！我們像雙胞胎。|different;equal
+He has worked for the [same] company all his life and never changed jobs.|他一輩子都在同一家公司工作，從沒換過工作。|different;new
+Don't make the [same] mistake twice; write down what went wrong.|不要犯同樣的錯兩次，把哪裡出錯記下來。|different;opposite
+
+@true|adj.|真的；真實的|1
+Is it [true] that you're leaving, or is it just a rumor?|你真的要離職嗎？還是只是傳言？|false;honest
+The story sounds crazy, but it is [true]; I saw it happen myself.|這故事聽起來很誇張，但是真的，我親眼看到的。|untrue;impossible
+The film is based on a [true] story about a pilot who lost his memory.|這部電影改編自真實故事，講一位失去記憶的飛行員。|fake;wrong
+Is this sentence [true] or false? Circle the correct answer.|這個句子是對的還是錯的？把正確答案圈起來。|same;honest
+What he told the police wasn't [true]; he lied about where he was that night.|他對警察說的不是真的，他謊報了自己那天晚上在哪裡。|false;fake
+It's [true] that the machine is old, but it still works perfectly.|機器舊是事實，但運作得非常好。|false;doubtful
+
+@false|adj.|假的；錯誤的|1
+The rumor about the factory closing is [false]; we are actually hiring more people.|工廠要關的傳言是假的，我們其實還在增聘人手。|true;honest
+Is it true or [false] that water boils at 100 degrees at sea level?|水在海平面的沸點是一百度，這是對的還是錯的？|real;correct
+He gave the police a [false] name because he didn't want to be found.|他不想被找到，所以給警察假名。|real;true
+It was a [false] alarm; someone had burned toast, and there was no real fire.|那是假警報，有人把吐司烤焦了，並沒有真的失火。|true;honest
+The sensor gave a [false] reading of 90 degrees, although the oil was cold.|油明明是冷的，感測器卻給出 90 度的錯誤讀數。|correct;true
+Giving [false] information on this form is a crime, so tell the truth.|在這張表上填不實資訊是犯罪，所以要據實填寫。|accurate;true
+
+@real|adj.|真正的；真實的|1
+Those flowers are [real], not plastic; look, a bee is sitting on one.|那些花是真的，不是塑膠的，你看，有隻蜜蜂停在上面。|fake;true
+Everyone calls him Ace, but his [real] name is Albert.|大家都叫他 Ace，但他的本名是 Albert。|false;correct
+Unicorns are not [real]; they exist only in stories.|獨角獸不是真的，只存在故事裡。|imaginary;correct
+The bag is made of [real] leather, not plastic that looks like it.|這個包是真皮做的，不是看起來像皮的塑膠。|fake;artificial
+He said he was busy, but the [real] reason was that he had no money.|他說他很忙，但真正的原因是他沒錢。|false;fake
+The test used a model; now we need to try it on a [real] machine.|測試用的是模型，現在我們得在真正的機器上試。|false;fake
+
+@perfect|adj.|完美的|1
+She got a [perfect] score, 100 out of 100, on the test.|她考試拿滿分，一百分。|poor;low
+Nobody is [perfect]; we all make mistakes sometimes.|沒有人是完美的，我們有時都會犯錯。|human;wrong
+These shoes are a [perfect] fit, not too tight and not too loose.|這雙鞋非常合腳，不會太緊也不會太鬆。|poor;bad
+Your English doesn't have to be [perfect]; the customer only needs to understand you.|你的英文不必完美，客戶聽得懂就好。|broken;terrible
+The sky is clear and there's no wind, a [perfect] day for a picnic.|天空晴朗又沒有風，是野餐的完美日子。|terrible;gloomy
+The surface must be [perfect]; even one tiny scratch means the part is rejected.|表面必須完美無瑕，連一道小刮痕都會被退貨。|rough;dirty
+
+@weak|adj.|弱的；薄弱的|1|confuse
+He was so [weak] after the illness that he couldn't stand up.|他病後很虛弱，連站都站不起來。|strong;healthy
+The Wi-Fi signal is [weak] in this room, so the video keeps stopping.|這個房間的 Wi-Fi 訊號很弱，影片一直停。|strong;low
+This tea is too [weak]; it tastes almost like hot water.|這茶太淡了，喝起來幾乎像熱開水。|strong;bitter
+The old bridge is too [weak] to carry heavy trucks.|舊橋太脆弱，承受不了大卡車。|sturdy;short
+The corner is the [weakest] point, so that is where the bracket always breaks.|轉角是最弱的地方，所以支架總是從那裡斷。|strong;safe
+Math is my [weak] subject; I nearly failed it last year.|數學是我比較弱的科目，去年差點不及格。|easy;strong
+She still felt [weak] after two weeks in the hospital.|住院兩週後，她還是覺得很虛弱。|week;wake
+His English is good, but his math is [weak].|他英文很好，但數學很弱。|week;strong
+The phone signal is too [weak] here, so I can't call you.|這裡的手機訊號太弱，我沒辦法打電話給你。|week;walk
+
+@huge|adj.|巨大的|1
+The ship is [huge]; it can carry more than twenty thousand containers.|這艘船非常巨大，可以載兩萬多個貨櫃。|tiny;narrow
+They live in a [huge] house with twelve bedrooms and two pools.|他們住在一棟有十二間臥室、兩座泳池的大豪宅。|small;tiny
+An elephant is [huge] compared with a mouse.|大象跟老鼠比起來非常巨大。|tiny;light
+The company lost a [huge] amount of money and had to close six factories.|公司虧了一大筆錢，不得不關掉六座工廠。|small;modest
+The project was a [huge] success, and sales grew by ten times.|這個專案非常成功，業績成長了十倍。|slight;minor
+There is a [huge] difference between $10 and $10,000.|十美元和一萬美元差很多。|slight;tiny
+
+@tiny|adj.|極小的|1
+The screw is so [tiny] that I need a magnifying glass to see it.|這顆螺絲小到我要用放大鏡才看得到。|huge;thick
+The baby's hands are [tiny]; her whole hand can hold only one of my fingers.|寶寶的手好小，整隻手只握得住我一根手指。|huge;wide
+A [tiny] hole, thinner than a hair, was enough to cause the leak.|一個比頭髮還細的小洞就足以造成漏油。|huge;massive
+His apartment is [tiny], with just enough space for a bed.|他的公寓很小，剛好只放得下一張床。|spacious;huge
+Just add a [tiny] bit of salt, or the soup will be too salty.|加一點點鹽就好，不然湯會太鹹。|big;huge
+Dust is [tiny], but it can still ruin a wafer.|灰塵很微小，但還是可能毀掉一片晶圓。|clean;huge
+
+@wonderful|adj.|很棒的；美好的|1
+Thank you for a [wonderful] evening; we enjoyed every minute of it.|謝謝你們給我們這麼美好的夜晚，我們每分鐘都很享受。|terrible;boring
+The soup smells [wonderful]! I can't wait to taste it.|湯聞起來好香！我等不及想嚐嚐看。|awful;bland
+What a [wonderful] surprise! I never thought all my friends would come.|真是美好的驚喜！我沒想到朋友們全都會來。|terrible;nasty
+She is a [wonderful] cook, so everybody wants to be invited to dinner.|她廚藝很棒，所以大家都想受邀去吃晚餐。|terrible;clumsy
+It was [wonderful] to see you again after all these years.|這麼多年後再見到你，真是太好了。|awful;painful
+The hotel staff were [wonderful]; they even found my lost wallet.|飯店員工超好的，還幫我找到遺失的皮夾。|rude;careless
+
+@terrible|adj.|糟糕的；可怕的|1|confuse
+The food was [terrible], so we left most of it on our plates.|食物很難吃，所以我們大部分都剩在盤子裡。|delicious;tasty
+My headache was so [terrible] that I couldn't even open my eyes.|我頭痛得很厲害，連眼睛都睜不開。|slight;pleasant
+Three people died in a [terrible] accident on the highway last night.|昨晚高速公路上發生嚴重車禍，造成三人死亡。|minor;lucky
+His handwriting is [terrible]; even he can't read his own notes.|他的字很醜，連他自己都看不懂自己的筆記。|neat;beautiful
+I feel [terrible] about breaking your cup; please let me buy a new one.|打破你的杯子我很過意不去，讓我買個新的給你。|happy;proud
+The hotel was [terrible]: dirty sheets, no hot water, and loud neighbors.|那家飯店很糟：床單髒、沒熱水，隔壁又吵。|wonderful;clean
+The service was [terrible]; we waited an hour and got the wrong food.|服務糟透了，我們等了一個小時，餐點還送錯。|terrific;terrified
+I had a [terrible] headache and couldn't get out of bed.|我頭痛得要命，下不了床。|terrific;terrified
+What a [terrible] accident! I hope nobody was killed.|好可怕的車禍！希望沒有人喪命。|terrific;portable
+
+@powerful|adj.|強大的；有力的|1
+This motor is [powerful] enough to lift a ten-ton truck.|這顆馬達的動力足以吊起十噸的卡車。|weak;quiet
+You need a more [powerful] computer to run this simulation; yours is too slow.|跑這個模擬需要更強大的電腦，你的太慢了。|colorful;fashionable
+The president is the most [powerful] person in the company and makes every big decision.|總裁是公司裡最有權力的人，所有重大決定都由他做。|junior;helpless
+A [powerful] explosion broke windows two kilometers away.|一場威力強大的爆炸震破了兩公里外的窗戶。|weak;minor
+The laser is so [powerful] that it can cut through thick steel.|這支雷射功率很大，可以切穿厚鋼板。|dim;weak
+Her speech was so [powerful] that the whole room stood up and clapped.|她的演講很有感染力，全場都起立鼓掌。|dull;boring
+
+@modern|adj.|現代的|2
+We replaced the sixty-year-old machines with [modern] ones that a computer controls.|我們把用了六十年的機器換成電腦控制的現代化機器。|ancient;antique
+The old temple stands between two [modern] glass office buildings.|這座古廟夾在兩棟現代玻璃帷幕辦公大樓中間。|ancient;historic
+In [modern] life, almost everyone carries a smartphone.|在現代生活中，幾乎人人都帶著智慧型手機。|ancient;former
+My grandmother doesn't trust [modern] technology and still writes letters by hand.|我奶奶不信任現代科技，還是用手寫信。|traditional;old-fashioned
+The museum shows both ancient tools and [modern] art made in the last ten years.|博物館同時展出古代工具和近十年創作的現代藝術。|historical;ancient
+Thanks to [modern] medicine, few people die of this disease anymore.|多虧現代醫學，現在很少有人死於這種病。|ancient;outdated
+
+@natural|adj.|天然的；自然的|2
+Wood is a [natural] material, but plastic is made in a factory.|木頭是天然材料，塑膠則是工廠製造的。|synthetic;chemical
+The drink has no artificial colors; everything in it is [natural].|這款飲料不含人工色素，成分全都是天然的。|synthetic;fake
+It's [natural] to feel nervous before a big presentation; everybody does.|大型簡報前會緊張是很自然的，每個人都這樣。|strange;abnormal
+Earthquakes and floods are [natural] disasters, not caused by people directly.|地震和洪水是天災，不是人直接造成的。|industrial;chemical
+Is that your [natural] hair color, or do you dye it?|那是你天生的髮色嗎？還是染的？|artificial;fake
+Open the curtains and work in [natural] light instead of using the lamp.|把窗簾打開，用自然光工作，不要開檯燈。|artificial;electric
+
+@illegal|adj.|違法的|2
+It is [illegal] to drive without a license; you could be fined.|無照駕駛是違法的，可能會被罰款。|legal;allowed
+Police arrested him for selling [illegal] drugs near a school.|他在學校附近販賣違禁毒品，被警方逮捕。|legal;medical
+Copying this software without paying is [illegal], and you may be sued.|沒付錢就複製這套軟體是違法的，你可能會被告。|legal;free
+The factory was closed for the [illegal] dumping of waste into the river.|這家工廠因為違法傾倒廢棄物到河裡而被勒令關閉。|proper;legal
+In Taiwan, it is [illegal] to sell alcohol to anyone under eighteen.|在台灣，賣酒給未滿十八歲的人是違法的。|legal;necessary
+They moved the [illegal] goods at night so that customs wouldn't find them.|他們在晚上搬運違法貨物，免得被海關發現。|legal;harmless
+
+@closed|adj.|關閉的；沒營業的|2
+The bank is [closed] on Sundays, so come back tomorrow morning.|銀行星期天沒營業，所以明天早上再來吧。|open;awake
+Keep the door [closed], or the cold air will get out.|門要關好，不然冷氣會跑出去。|open;clean
+The road is [closed] because of a landslide, so we must go another way.|道路因山崩封閉，所以我們得改道。|open;clear
+We arrived at ten at night, and every restaurant was already [closed].|我們晚上十點到，所有餐廳都已經打烊了。|open;asleep
+With his eyes [closed], he can tell which machine is running by the sound.|他閉著眼睛，光聽聲音就知道是哪台機器在運轉。|open;bright
+Check that the valve is fully [closed] so that no oil can flow through.|確認閥門完全關閉，不讓油流過去。|open;empty
+
+@medical|adj.|醫療的|2
+He needs [medical] attention right away, so call an ambulance.|他需要馬上就醫，快叫救護車。|legal;financial
+She went to [medical] school for seven years to become a doctor.|她念了七年醫學院才當上醫生。|technical;musical
+Bring your [medical] records so the new doctor knows your past illnesses.|帶上你的病歷，這樣新醫師才知道你以前生過什麼病。|financial;criminal
+The company pays for a [medical] checkup, including a blood test, every year.|公司每年都會出錢讓員工做健康檢查，包含驗血。|mechanical;legal
+Our insurance covers [medical] costs such as surgery and hospital stays.|我們的保險涵蓋手術、住院等醫療費用。|legal;educational
+These parts are for [medical] devices, such as machines that help patients breathe.|這些零件用在醫療器材上，例如幫助病人呼吸的機器。|musical;agricultural
+
+@actual|adj.|實際的|2
+We estimated 200 hours, but the [actual] time was 350.|我們估計要兩百小時，但實際時間是 350。|estimated;expected
+The photo looks yellow, but the [actual] color of the machine is green.|照片看起來是黃色，但機器的實際顏色是綠色。|imaginary;false
+The budget was $5,000, but the [actual] cost came to $7,200.|預算是五千美元，但實際花費是 7,200 美元。|estimated;planned
+Don't use the size on the drawing; measure the [actual] part.|不要用圖面上的尺寸，要量實際的零件。|imaginary;future
+He looks thirty, but his [actual] age is forty-five.|他看起來三十歲，但實際年齡是四十五。|average;wrong
+The plan says 500 pieces a day, but [actual] output is only 380.|計畫是每天五百件，但實際產量只有 380 件。|expected;ideal
+
+@external|adj.|外部的|2
+Plug an [external] hard drive into the laptop to back up your files.|把外接硬碟插到筆電上，備份你的檔案。|internal;empty
+An [external] auditor from another company checks our accounts once a year.|另一家公司的外部稽核員每年會查一次我們的帳。|internal;annual
+The case protects the machine from [external] damage, such as rain and dust.|外殼保護機器不受雨水、灰塵等外來損害。|internal;mental
+The medicine is for [external] use only: put it on your skin and don't drink it.|這藥只能外用：塗在皮膚上，不要喝下去。|internal;oral
+We need an [external] consultant because nobody in the company knows this subject.|我們需要外部顧問，因為公司裡沒人懂這個主題。|internal;ignorant
+Paint the [external] walls, the ones that face the street, first.|先漆外牆，就是面向馬路的那幾面。|internal;invisible
+
+@internal|adj.|內部的|2
+This memo is for [internal] use only; do not show it to customers.|這份備忘錄僅供內部使用，不要給客戶看。|external;public
+The X-ray showed [internal] cracks that we couldn't see from the outside.|X 光照出從外面看不到的內部裂痕。|external;visible
+The patient had [internal] bleeding in the stomach after the car accident.|車禍後病人的胃有內出血。|external;mental
+The job was filled by an [internal] candidate who already worked in our lab.|這個職缺由原本就在我們實驗室工作的內部人選補上。|external;unemployed
+Measure the [internal] diameter by putting the gauge inside the pipe.|把量規放進管子裡，量內徑。|external;average
+Our own staff do an [internal] audit before the one by the customer.|在客戶稽核之前，我們自己的員工會先做內部稽核。|external;unrelated
+
+@extreme|adj.|極端的；極度的|2
+The grease works in [extreme] cold, even at minus 60 degrees.|這種潤滑脂在極低溫下也能用，連零下六十度都可以。|mild;slight
+Only animals like camels can live in the [extreme] heat of this desert.|只有駱駝這類動物能在這片沙漠的酷熱中生存。|moderate;gentle
+He is an [extreme] case; no other patient has ever slept for 40 hours.|他是極端的案例，沒有其他病人睡過四十個小時。|ordinary;average
+She loves [extreme] sports, such as jumping off cliffs with a parachute.|她熱愛極限運動，例如帶著降落傘從懸崖往下跳。|indoor;gentle
+Closing the whole factory is an [extreme] step; let's try something smaller first.|關掉整座工廠太極端了，我們先試試小一點的做法。|easy;ordinary
+Handle this acid with [extreme] care, because one drop can burn your skin.|處理這種酸要極度小心，因為一滴就會灼傷皮膚。|little;less
+
+@inappropriate|adj.|不適當的|2
+Shorts are [inappropriate] for a formal dinner, so wear a suit.|短褲不適合正式晚宴，所以要穿西裝。|appropriate;necessary
+The film is [inappropriate] for children because it contains a lot of violence.|這部片不適合兒童，因為有很多暴力內容。|suitable;impossible
+He was fired for making [inappropriate] jokes about female coworkers.|他因為對女同事開不當玩笑被開除。|harmless;polite
+It would be [inappropriate] to discuss salaries in front of the customer.|在客戶面前討論薪水很不恰當。|proper;polite
+Laughing loudly at a funeral is considered [inappropriate].|在喪禮上大笑被認為很不得體。|respectful;proper
+Accepting expensive gifts from a supplier is [inappropriate] and against company rules.|收供應商的昂貴禮物並不恰當，也違反公司規定。|acceptable;appropriate
+
+@inconsistent|adj.|不一致的；不穩定的|2
+The quality is [inconsistent]: one box is excellent, and the next is full of defects.|品質不穩定：一箱很好，下一箱卻全是不良品。|consistent;perfect
+His story is [inconsistent]; first he said he was home, then at work.|他的說法前後不一，先說在家，後來又說在上班。|true;convincing
+The two drawings are [inconsistent], with 20 mm on one and 25 mm on the other.|兩張圖不一致，一張寫 20 公釐，另一張寫 25 公釐。|identical;consistent
+The test results were [inconsistent], changing every time we ran the same test.|測試結果不穩定，同樣的測試每次做都不一樣。|stable;reliable
+Your spelling is [inconsistent]: you write "color" here but "colour" there.|你的拼字不一致：這裡寫 color，那裡卻寫 colour。|consistent;identical
+The bus service is [inconsistent]; sometimes it comes in five minutes, sometimes in fifty.|公車班次很不固定，有時五分鐘就來，有時要五十分鐘。|regular;punctual
+
+@inaccurate|adj.|不準確的|2
+The scale is [inaccurate]; it shows 5 kg when there is nothing on it.|這個秤不準，上面什麼都沒有卻顯示 5 公斤。|precise;accurate
+The map was [inaccurate], and the road it showed didn't exist.|那張地圖不準確，上面畫的路根本不存在。|correct;reliable
+The report is [inaccurate]: it says we have 50 workers, but we have 80.|報告不正確，上面寫我們有 50 名員工，但實際有 80 名。|accurate;exact
+An [inaccurate] stock count made us believe we still had parts, but we had none.|庫存盤點不準，讓我們以為還有零件，其實已經沒了。|exact;accurate
+The weather forecast was [inaccurate]; it promised sun, and it rained all day.|天氣預報不準，說會出太陽，結果下了一整天雨。|correct;precise
+Your watch is [inaccurate] because it loses ten minutes every day.|你的手錶不準，因為每天都會慢十分鐘。|punctual;accurate
+
+@long-term|adj.|長期的|2
+They want a [long-term] partner, so the contract runs for ten years.|他們想找長期合作夥伴，所以合約一簽就是十年。|temporary;short-term
+Nobody knows the [long-term] effects yet, because the drug is only a year old.|這種藥才問世一年，所以還沒人知道長期影響。|immediate;instant
+Our [long-term] goal is to become the market leader by 2045.|我們的長期目標是在 2045 年前成為市場龍頭。|weekly;urgent
+Quick repairs don't last; we need a [long-term] solution to this leak.|臨時修補撐不久，這個漏油問題需要長期的解決方案。|temporary;brief
+Buying a house is a [long-term] investment, not a way to get rich by next month.|買房是長期投資，不是下個月就能致富的方法。|short-term;quick
+He has lost his [long-term] memory and can't remember his childhood at all.|他失去了長期記憶，完全想不起童年。|instant;recent
+
+@short-term|adj.|短期的|2
+I need a [short-term] apartment, just for the six weeks of my training.|我需要短期公寓，只住受訓的這六週。|permanent;long-term
+Tape is only a [short-term] fix; it will come off in a few days.|膠帶只是暫時的補救，過幾天就會脫落。|lasting;permanent
+The company took a [short-term] loan that must be paid back in 90 days.|公司借了一筆短期貸款，90 天內必須還清。|yearly;long-term
+The noise is a [short-term] problem; the road work ends this Friday.|噪音只是短期的問題，道路施工這星期五就結束。|chronic;permanent
+We hired three [short-term] workers to help during the two-week holiday rush.|我們請了三位短期工，在兩週的假期旺季幫忙。|full-time;long-term
+Cutting training saves money this month, but such [short-term] thinking hurts us later.|砍掉訓練這個月能省錢，但這種短視的想法以後會害了我們。|careful;long-term
+
+@particular|adj.|特定的；特別的|2
+Are you looking for a [particular] brand, or will any brand do?|你在找特定的品牌嗎？還是什麼牌子都可以？|random;general
+This [particular] screw fits only this model and no other machine.|就這種螺絲只適用這個機型，其他機器都不能用。|universal;common
+I left for no [particular] reason; I just felt like going home.|我離開沒什麼特別的原因，只是想回家。|random;ordinary
+Pay [particular] attention to this corner, because cracks usually start here.|要特別注意這個轉角，因為裂痕通常從這裡開始。|little;equal
+On that [particular] day, I happened to be sick, so I missed the accident.|偏偏就在那一天，我剛好生病，所以沒碰上那場意外。|daily;general
+The problem happens only at one [particular] speed, 1,250 rpm.|這個問題只在某個特定轉速下發生，就是 1,250 rpm。|average;random
+
+@primary|adj.|主要的；首要的|2
+Our [primary] goal is safety; speed and cost come after that.|我們的首要目標是安全，速度和成本都排在後面。|secondary;minor
+The [primary] cause of the failure was dirty oil; heat played only a small part.|故障的主因是油太髒，高溫只占一小部分。|slight;minor
+Rice is the [primary] food in many Asian countries and is eaten every day.|米飯是許多亞洲國家的主食，每天都會吃。|occasional;extra
+If the [primary] pump fails, the backup pump starts by itself.|如果主泵浦故障，備用泵浦會自動啟動。|spare;secondary
+Mia is the [primary] contact, so call her first and me only if she's away.|Mia 是主要聯絡人，所以先打給她，她不在再打給我。|final;former
+His [primary] job is design, which takes 90 percent of his time; sales is extra.|他的主要工作是設計，占他九成的時間，業務只是額外幫忙。|secondary;previous
+
+@productive|adj.|有生產力的；有成效的|2
+It was a [productive] meeting; we solved five problems in half an hour.|這場會議很有成效，半小時就解決了五個問題。|pointless;useless
+I'm most [productive] in the morning, when I can finish twice as much work.|我早上效率最高，可以完成兩倍的工作量。|lazy;sleepy
+The new line is more [productive], making 900 parts a day instead of 600.|新產線的產能更高，一天做 900 件，而不是 600 件。|sluggish;harmful
+With no phone calls all day, I had a very [productive] afternoon and finished the design.|整天沒有電話，我下午效率很高，把設計都做完了。|noisy;wasteful
+Tired workers are less [productive], so give them proper breaks.|疲勞的員工生產力較低，所以要讓他們好好休息。|careless;hungry
+The land here is very [productive] and gives farmers three rice crops a year.|這裡的土地很肥沃高產，讓農民一年收三期稻作。|poor;dry
+
+@unexpected|adj.|意外的|2
+We had an [unexpected] guest; nobody knew that she was coming.|我們有位不速之客，沒人知道她會來。|invited;expected
+The machine's [unexpected] stop caught everyone in the plant by surprise.|機器突然意外停機，讓全廠的人措手不及。|planned;routine
+Keep some money in the bank for [unexpected] costs, such as a sudden repair.|銀行裡要留點錢，應付突然要修東西之類的意外開銷。|regular;fixed
+His death was completely [unexpected]; he had seemed perfectly healthy.|他的過世完全出乎意料，他先前看起來非常健康。|expected;predictable
+The results were so [unexpected] that we repeated the test to be sure.|結果太出乎意料，所以我們重做一次測試來確認。|normal;typical
+The [unexpected] rise in orders used up all our steel within a week.|訂單意外增加，我們的鋼材一週內就全用完了。|gradual;slow
+
+@various|adj.|各種的|2|confuse
+The shirt comes in [various] colors, such as red, blue, and green.|這款襯衫有紅、藍、綠等多種顏色。|constant;identical
+People leave their jobs for [various] reasons: low pay, long hours, or a bad boss.|人們離職的原因各式各樣：薪水低、工時長，或是主管不好。|single;same
+We tested the seal at [various] temperatures, from minus 20 to 150 degrees.|我們在零下 20 到 150 度之間的各種溫度下測試了這個油封。|constant;equal
+The fair attracted visitors from [various] countries, including Japan, Brazil, and Kenya.|展覽吸引了來自日本、巴西、肯亞等各國的訪客。|nearby;equal
+The tool can do [various] jobs, including cutting, drilling, and polishing.|這個工具可以做各種工作，包括切割、鑽孔和拋光。|single;identical
+Over the years he has held [various] positions, from driver to sales manager.|這些年來他做過各種職位，從司機到業務經理都有。|equal;permanent
+The shop sells [various] kinds of tea from all over Asia.|這家店販售來自亞洲各地的各種茶葉。|variable;serious
+People came to the class for [various] reasons: health, fun, or new friends.|大家來上課的原因各不相同：健康、樂趣或是交新朋友。|variety;serious
+This shirt comes in [various] colors, such as red, blue, and green.|這款襯衫有多種顏色，例如紅色、藍色和綠色。|variety;vain
+
+@uncertain|adj.|不確定的|2
+I'm [uncertain] which button to press, so could you show me?|我不確定要按哪個按鈕，你可以示範給我看嗎？|confident;certain
+The delivery date is still [uncertain]; it could be May or as late as August.|交貨日期還不確定，可能是五月，也可能晚到八月。|definite;fixed
+With so few orders, the future of the factory looks [uncertain].|訂單這麼少，這家工廠的前景難以預料。|secure;bright
+She was [uncertain] about the job offer and asked for a week to decide.|她對這份工作邀約拿不定主意，要求一週的時間考慮。|unaware;sure
+It is [uncertain] whether the boss will come, so save a seat just in case.|不確定老闆會不會來，所以留個位子以防萬一。|clear;known
+The cause of the fire remains [uncertain], and experts still have three different theories.|火災原因仍不明確，專家還有三種不同的推論。|obvious;clear
+
+@artificial|adj.|人造的；人工的|2
+The flowers look fresh, but they are [artificial] and never need water.|這些花看起來很新鮮，但其實是人造的，不用澆水。|natural;thirsty
+After losing his leg, he learned to walk with an [artificial] one.|他失去一條腿後，學會用義肢走路。|injured;invisible
+The candy contains [artificial] flavors made in a lab, not real fruit.|這糖果含有實驗室做的人工香料，不是真水果。|natural;fresh
+The lake is [artificial]; workers dug a huge hole and filled it with water.|他們挖了大坑注滿水，造出一座人工湖。|ancient;natural
+There are no windows here, so we work under [artificial] light all day.|這裡沒有窗戶，所以我們整天都在人工照明下工作。|natural;outdoor
+The team plays on [artificial] grass, which is made of green plastic.|球隊在人工草皮上比賽，那是用綠色塑膠做的。|real;natural
+
+@physical|adj.|實體的；身體的；物理的|2
+Moving boxes all day is hard [physical] work, and my back hurts.|整天搬箱子是很吃力的體力活，我背都痛了。|mental;creative
+The company has no [physical] store; you can only buy from its website.|這家公司沒有實體店面，只能從網站購買。|digital;online
+Doctors say children need [physical] activity, such as running or swimming, every day.|醫生說小孩每天都需要跑步、游泳之類的身體活動。|quiet;mental
+We have a digital model, but the customer wants a [physical] sample to hold.|我們有數位模型，但客戶想要可以拿在手上的實體樣品。|virtual;digital
+Football is a very [physical] sport, and players often crash into each other.|美式足球是肢體碰撞很激烈的運動，球員常常互撞。|peaceful;gentle
+Melting is a [physical] change, not a chemical one, because ice and water are both H2O.|融化是物理變化，不是化學變化，因為冰和水都是 H2O。|chemical;political
+
+@mechanical|adj.|機械的|2
+The problem is [mechanical], not electrical; a gear tooth has broken.|問題出在機械而不是電氣，有顆齒輪斷了一齒。|electrical;chemical
+He studied [mechanical] engineering and now designs gears and shafts.|他念機械工程，現在設計齒輪和軸。|electrical;medical
+Our flight was canceled because of a [mechanical] fault in the landing gear.|我們的班機因為起落架機械故障而取消。|political;digital
+The old [mechanical] watch has no battery; you must wind it by hand.|這只老機械錶沒有電池，要用手上發條。|digital;electronic
+A [mechanical] stop, a solid steel block, keeps the slide from going too far.|用一塊實心鋼塊做的機械擋塊，防止滑台走過頭。|digital;verbal
+Check all the [mechanical] parts, such as belts, chains, and bearings, for wear.|檢查皮帶、鏈條、軸承等所有機械零件有沒有磨損。|electronic;chemical
+
+@apparent|adj.|明顯的；表面上的|2
+He quit for no [apparent] reason, and we are all still confused.|他不知為何就離職了，我們到現在都還很困惑。|strange;mysterious
+It soon became [apparent] that she had never used the software before.|很快就看得出來，她從沒用過這套軟體。|impossible;invisible
+Despite his [apparent] calm, his hands were shaking under the table.|他表面上很鎮定，手卻在桌子下發抖。|actual;nervous
+The damage was not [apparent] at first, because the crack was under the paint.|損傷一開始看不出來，因為裂痕在漆的底下。|hidden;invisible
+The [apparent] winner lost his medal when the judges found he had cheated.|裁判發現表面上獲勝的那個人作弊後，取消了他的獎牌。|honest;innocent
+From the empty shelves, it was [apparent] that the shop was closing down.|從空蕩蕩的架子看得出來，這家店要收了。|doubtful;unlikely
+
+@convincing|adj.|有說服力的|2
+His excuse wasn't very [convincing], so the teacher didn't believe a word.|他的藉口不太有說服力，老師一個字也不信。|silly;suspicious
+The test data were so [convincing] that the customer ordered at once.|測試數據太有說服力了，客戶馬上就下單。|incomplete;disappointing
+You need a more [convincing] argument if you want the boss to change her mind.|想讓老闆改變主意，你需要更有說服力的論點。|confusing;pointless
+The fake ID was so [convincing] that even the police thought it was real.|那張假證件太逼真，連警察都以為是真的。|suspicious;clumsy
+She gave a [convincing] explanation, and nobody had any more doubts.|她的解釋很有說服力，大家都不再有疑問。|vague;confusing
+The actor was not [convincing] as a doctor; he held the needle like a pen.|那個演員演醫生不太像，拿針的樣子像拿筆。|awkward;clumsy
+
+@comprehensive|adj.|全面的；詳盡的|2
+The [comprehensive] manual covers everything, from installation to repair, in 600 pages.|這本詳盡的手冊有六百頁，從安裝到維修全都涵蓋。|brief;partial
+We did a [comprehensive] check of the whole factory, not just one area.|我們對整座工廠做了全面檢查，不是只查一個區域。|minor;partial
+With [comprehensive] insurance, you're covered for theft, fire, and any other damage.|有全險的話，竊盜、火災和其他任何損壞都有保障。|limited;expired
+Her report was so [comprehensive] that nobody had a single question left.|她的報告非常詳盡，沒有人還有任何疑問。|incomplete;narrow
+We need a [comprehensive] list of all the risks; don't leave anything out.|我們需要一份涵蓋所有風險的完整清單，不要漏掉任何一項。|partial;random
+The doctor gave him a [comprehensive] examination, from his eyes to his feet.|醫生從眼睛到腳，幫他做了全身檢查。|written;narrow
+
+@diverse|adj.|多樣的|2
+Our staff is very [diverse], with people from fifteen different countries.|我們的員工很多元，來自十五個不同的國家。|similar;identical
+The island has a [diverse] range of birds, with over 300 species.|這座島上鳥類多樣，有三百多種。|narrow;limited
+She has [diverse] interests, from boxing to painting to growing roses.|她的興趣很廣泛，從拳擊、畫畫到種玫瑰都有。|narrow;identical
+Our customers are [diverse]: farmers, hospitals, shipyards, and even a circus.|我們的客戶很多樣：農民、醫院、造船廠，甚至還有馬戲團。|uniform;similar
+The team is small but [diverse], and no two members have the same background.|團隊雖小卻很多元，沒有兩個人的背景相同。|uniform;identical
+The city's food is [diverse]; you can eat Thai, Greek, and Mexican on one street.|這座城市的美食很多樣，一條街上就吃得到泰國、希臘和墨西哥菜。|bland;plain
+
+@enormous|adj.|巨大的|2
+The press is [enormous], as tall as a three-story house.|那台壓床非常巨大，有三層樓那麼高。|tiny;compact
+They spent [enormous] sums on the bridge, over five billion dollars in total.|他們花了五十多億美元的巨款蓋這座橋。|modest;tiny
+A blue whale has an [enormous] heart, about the weight of a small motorcycle.|藍鯨有顆巨大的心臟，大約和一台小型機車一樣重。|average;empty
+Her family gave her [enormous] support; they paid for everything and moved house for her.|她的家人給了她極大的支持，不但出錢，還為她搬家。|little;slight
+The pressure on him was [enormous], and he couldn't sleep for weeks.|他承受極大的壓力，好幾個星期都睡不著。|slight;tiny
+The new port is [enormous]; it takes an hour just to drive across it.|新港口非常大，光開車穿越就要一小時。|small;narrow
+
+@evident|adj.|明顯的|2
+It was [evident] from her red eyes that she had been crying.|從她紅紅的眼睛明顯看得出來她哭過。|impossible;unlikely
+His nervousness was [evident] to everyone, because his voice kept shaking.|他的緊張大家都看得出來，因為聲音一直在抖。|hidden;invisible
+From the skid marks, it is [evident] that the driver braked hard.|從煞車痕明顯看得出駕駛踩了緊急煞車。|doubtful;unlikely
+The benefits soon became [evident], as scrap fell by half in one month.|好處很快就顯現出來，一個月內報廢就少了一半。|doubtful;secret
+Her love of animals is [evident]; she has nine cats and three dogs.|她顯然很愛動物，養了九隻貓和三隻狗。|secret;false
+The wear is clearly [evident] when you put the old part beside a new one.|把舊零件放在新的旁邊，磨損就看得很清楚。|invisible;hidden
+
+@extraordinary|adj.|非凡的|2
+She has an [extraordinary] talent; she could play the violin at age three.|她天賦異稟，三歲就會拉小提琴。|ordinary;average
+It takes [extraordinary] courage to run into a burning building to save strangers.|衝進失火的大樓救陌生人，需要非凡的勇氣。|little;normal
+The bridge was an [extraordinary] achievement; nobody had ever built one so long.|這座橋是非凡的成就，從沒有人蓋過這麼長的橋。|everyday;ordinary
+What an [extraordinary] sight! Thousands of whales were swimming past our small boat.|多麼壯觀的景象！數千隻鯨魚從我們的小船旁游過。|usual;ordinary
+He lived an [extraordinary] life as a pilot, a spy, and later a monk.|他的一生很不平凡，當過飛行員、間諜，後來還出家。|average;uneventful
+Finishing a year's work in one week is [extraordinary]; nobody else could do it.|一週做完一年的工作真是了不起，別人都辦不到。|typical;common
+
+@inadequate|adj.|不足的；不適當的|2
+The lighting is [inadequate], so workers can hardly see what they are doing.|照明不足，工人幾乎看不清楚自己在做什麼。|excellent;sufficient
+Two toilets for 300 people is completely [inadequate].|三百個人只有兩間廁所，根本不夠用。|excessive;generous
+The bearing failed early because of [inadequate] lubrication; it was almost dry.|軸承因為潤滑不足而提早損壞，幾乎是乾的。|excessive;adequate
+Their safety training was [inadequate]; nobody even knew where the exits were.|他們的安全訓練不足，竟然沒人知道出口在哪裡。|thorough;enough
+The heating was [inadequate], so we wore our coats in the office all winter.|暖氣不夠，所以我們整個冬天都在辦公室穿著大衣。|adequate;excessive
+His pay was [inadequate] to support a family, so he took a second job.|他的薪水不足以養家，所以又兼了一份工作。|enough;sufficient
+
+@inefficient|adj.|效率低的|2
+The old boiler is [inefficient]; it wastes nearly half of the fuel.|舊鍋爐效率很低，浪費了將近一半的燃料。|economical;efficient
+Typing the same data three times is slow and [inefficient].|同樣的資料打三次，又慢又沒效率。|productive;useful
+Our filing system is so [inefficient] that finding one drawing takes an hour.|我們的歸檔系統效率太差，找一張圖要花一小時。|organized;convenient
+Walking across the plant for every tool is [inefficient], so keep them at your station.|每拿一樣工具都要穿過廠區太沒效率，所以工具放在工作站就好。|productive;convenient
+The layout was [inefficient]: parts traveled two kilometers before they were finished.|原本的動線效率很差，零件要走兩公里才做得完。|compact;ideal
+Old light bulbs are [inefficient] because most of the energy turns into heat.|舊式燈泡效率低，因為大部分能量都變成熱。|economical;cool
+
+@logical|adj.|合邏輯的|2
+If A is bigger than B, and B is bigger than C, the [logical] conclusion is that A is bigger than C.|如果 A 大於 B，B 大於 C，合邏輯的結論就是 A 大於 C。|false;emotional
+Check the power first; that's the [logical] place to start when nothing turns on.|先檢查電源，整台都沒反應時，從那裡查起最合理。|foolish;pointless
+Engineers need [logical] thinking so they can find a cause step by step.|工程師需要邏輯思考，才能一步一步找出原因。|childish;confused
+Your argument isn't [logical]; the second point goes against the first one.|你的論點不合邏輯，第二點和第一點互相矛盾。|confusing;ridiculous
+Put the steps in a [logical] order: clean the part, measure it, then pack it.|把步驟依合理的順序排好：先清潔零件，再量測，然後包裝。|random;messy
+He made a [logical] decision based on facts, not on his feelings.|他根據事實而不是感覺，做出合乎邏輯的決定。|childish;careless
+
+@moderate|adj.|中等的；適度的|2
+Cook the sauce over [moderate] heat, neither too high nor too low.|用中火煮醬汁，不要太大也不要太小。|extreme;intense
+The town is of [moderate] size, not a big city but not a village either.|這個鎮規模中等，不是大城市，但也不是小村莊。|enormous;tiny
+The doctor suggested [moderate] exercise, such as fast walking, but nothing too hard.|醫生建議做適度的運動，例如快走，但不要太激烈。|strenuous;excessive
+Sales showed [moderate] growth of 4 percent, better than last year but not amazing.|業績溫和成長 4%，比去年好，但也不算驚人。|explosive;negative
+Prices here are [moderate], somewhere between the cheap shops and the luxury ones.|這裡的價格中等，介於便宜商店和精品店之間。|outrageous;low
+A [moderate] wind moved the small branches, but it didn't break anything.|中等強度的風吹動小樹枝，但沒有吹斷任何東西。|violent;devastating
+
+@numerous|adj.|許多的|2
+We have warned him [numerous] times, at least twenty, but he never listens.|我們警告過他很多次，至少二十次，但他從來不聽。|few;rare
+[Numerous] customers complained, so the phone rang all day long.|很多客戶抱怨，所以電話響了一整天。|few;single
+The design has [numerous] advantages; I could talk about them for an hour.|這個設計有很多優點，我可以講上一個小時。|single;few
+Her inventions are too [numerous] to list on a single page.|她的發明多到一頁列不完。|few;rare
+The report contained [numerous] errors, with five or six on almost every page.|報告裡有很多錯誤，幾乎每頁都有五、六個。|occasional;few
+He has won [numerous] awards, and his shelf has no space left for more.|他得過很多獎，架子上都沒位子再放了。|single;scarce
+
+@secondary|adj.|次要的；第二的|2
+Safety comes first; the color of the machine is only a [secondary] concern.|安全第一，機器的顏色只是次要的考量。|primary;major
+After the first crack, the falling pieces caused [secondary] damage to the pump.|先是出現裂痕，後來掉落的碎片又對泵浦造成二次損壞。|original;first
+Price was [secondary] to us; what we cared about most was quality.|價格對我們來說是次要的，我們最在意的是品質。|crucial;essential
+The main road was blocked, so we had to use a [secondary] road through the hills.|主要道路封閉，所以我們只好走山間的次要道路。|principal;closed
+Rust was a [secondary] problem; the main one was the broken shaft.|生鏽是次要問題，主要問題是軸斷了。|central;primary
+He plays only a [secondary] role in the film and appears in just two scenes.|他在片中只演配角，只出現在兩場戲裡。|leading;major
+
+@promising|adj.|有前景的；看好的|2
+The first tests look [promising], so the company will invest more money.|初步測試看起來很有希望，所以公司會投入更多資金。|hopeless;disappointing
+She is a [promising] young engineer, and everyone expects her to go far.|她是前途看好的年輕工程師，大家都認為她會很有成就。|lazy;retired
+Our most [promising] lead, a factory ready to order ten machines, called today.|我們最有希望成交的客戶，一家準備訂十台的工廠，今天打來了。|disappointing;hopeless
+The start wasn't [promising]: the machine broke down in the first five minutes.|一開始就不太妙，機器頭五分鐘就故障了。|terrible;disastrous
+He gave up a [promising] career in law, though he could have become a judge.|他放棄了前景看好的法律生涯，他原本有機會當上法官的。|hopeless;failed
+The sky looks [promising]; the clouds are gone, so we may have a dry weekend.|天空看起來很不錯，雲都散了，週末應該不會下雨。|gloomy;threatening
+
+@sophisticated|adj.|精密的；老練的|2
+The robot uses a [sophisticated] vision system with twelve cameras and its own AI.|這台機器人使用精密的視覺系統，有十二台攝影機和自己的 AI。|simple;basic
+Such a [sophisticated] machine can't be repaired by someone without special training.|這麼精密的機器，沒受過專門訓練的人是修不來的。|primitive;plain
+The attack was so [sophisticated] that even security experts took weeks to understand it.|這次攻擊手法非常高明，連資安專家都花了幾週才弄懂。|clumsy;simple
+You don't need [sophisticated] tools for this job; a hammer is enough.|這工作不需要精密的工具，一支鐵鎚就夠了。|simple;ordinary
+After ten years in Paris, she looked elegant and [sophisticated] in any company.|在巴黎住了十年後，她在任何場合都顯得優雅又世故。|childish;clumsy
+Today's phones are far more [sophisticated] than the first ones, which could only make calls.|現在的手機比最早只能打電話的手機精密多了。|primitive;basic
+
+@subtle|adj.|細微的；不明顯的|2
+The difference is so [subtle] that most people don't notice it.|差別非常細微，大多數人都不會注意到。|obvious;striking
+There was a [subtle] change in his voice, and only his wife heard it.|他的聲音有些微的變化，只有他太太聽得出來。|dramatic;loud
+The soup has a [subtle] hint of ginger that you can hardly taste.|湯裡有淡淡的薑味，幾乎嚐不出來。|strong;spicy
+She dropped a [subtle] hint about her birthday, but he didn't get it at all.|她委婉地暗示自己生日快到了，但他完全沒聽懂。|direct;clear
+The twins look the same except for a [subtle] difference in their noses.|這對雙胞胎長得一模一樣，只有鼻子有細微的差別。|huge;massive
+Early signs of bearing wear are [subtle], so you need a sensor to find them.|軸承磨損的早期徵兆很不明顯，所以需要感測器才找得到。|evident;loud
+
+@trivial|adj.|瑣碎的；不重要的|2
+Don't bother the boss with [trivial] matters like the color of the paper clips.|不要拿迴紋針顏色這種瑣事去煩老闆。|serious;crucial
+They had a fight about something [trivial], like who should wash one cup.|他們為了小事吵架，例如誰該去洗一個杯子。|important;tragic
+It seems like a [trivial] mistake, but it cost the company two million dollars.|這看似小小的失誤，卻讓公司損失兩百萬美元。|costly;serious
+The damage was [trivial], just a small scratch, so we didn't file a claim.|損傷很輕微，只有一道小刮痕，所以我們沒有申請理賠。|severe;considerable
+Losing your passport abroad is not a [trivial] problem; call the embassy right away.|在國外遺失護照可不是小問題，要馬上打給大使館。|serious;major
+We wasted an hour on [trivial] details and never discussed the main issue.|我們在瑣碎的細節上浪費了一小時，根本沒討論到主要問題。|essential;vital
+
+@inevitable|adj.|不可避免的|2
+Some wear is [inevitable]; no machine can run for years without it.|有些磨損無法避免，沒有機器運轉多年還完全不磨損的。|avoidable;impossible
+With both cars going that fast on ice, a crash was [inevitable].|兩輛車在冰上開那麼快，撞車是免不了的。|unlikely;avoidable
+Death is [inevitable]; everyone has to face it one day.|死亡無可避免，每個人總有一天要面對。|optional;rare
+After six months without any orders, it was [inevitable] that the shop would close.|六個月沒有任何訂單，這家店關門是必然的。|unlikely;doubtful
+We can't stop change, because change is [inevitable], so let's prepare for it.|我們阻止不了改變，因為改變無可避免，所以做好準備吧。|optional;impossible
+He never studied at all, and the [inevitable] result was that he failed.|他完全沒念書，結果不出所料就是不及格。|surprising;accidental
+
+@unavailable|adj.|無法取得的；沒空的|2
+This model is [unavailable] now, so we can't ship it until next month.|這款機型目前缺貨，所以要到下個月才能出貨。|affordable;ready
+Dr. Lin is [unavailable] this week because she is at a conference abroad.|林醫師這週沒空，因為她在國外開研討會。|free;punctual
+The website is [unavailable] because the server is down.|網站無法使用，因為伺服器當機了。|accessible;popular
+If the part is [unavailable], we will have to make one ourselves.|如果買不到這個零件，我們只好自己做一個。|cheap;common
+The manager was [unavailable] for comment and did not answer our calls.|經理無法受訪回應，也沒接我們的電話。|willing;eager
+Tickets are [unavailable] at the door; you can only buy them online.|現場買不到票，只能在網路上買。|cheap;unlimited
+
+@unfamiliar|adj.|不熟悉的|2
+I got lost because the streets were completely [unfamiliar] to me.|我迷路了，因為那些街道我完全不熟。|familiar;adjacent
+He is [unfamiliar] with this software, so please show him how it works.|他不熟悉這套軟體，所以請示範給他看怎麼用。|experienced;skilled
+Don't answer calls from [unfamiliar] numbers; they are often from scammers.|不要接陌生號碼的電話，常常是詐騙集團打來的。|saved;familiar
+The words on the menu were [unfamiliar] to me, so I had to use a dictionary.|菜單上的字我都不認得，所以得查字典。|clear;familiar
+The new worker is [unfamiliar] with our rules because this is only his first day.|新員工不熟悉我們的規定，因為今天才第一天上班。|satisfied;familiar
+Away from home, I always sleep badly in [unfamiliar] beds.|出門在外，我睡在陌生的床上總是睡不好。|usual;familiar
+
+@unreasonable|adj.|不合理的|2
+Asking for a 70 percent discount on one piece is completely [unreasonable].|只買一件就要求打三折，根本不合理。|fair;generous
+The deadline is [unreasonable]; nobody can design a whole machine in two days.|這個期限不合理，沒有人能在兩天內設計出整台機器。|realistic;flexible
+It's [unreasonable] to expect a new worker to know everything on day one.|期待新人第一天就什麼都懂，太不合理了。|sensible;wise
+We refused because the customer's demands were [unreasonable], like free repairs for life.|我們拒絕了，因為客戶的要求不合理，像是終身免費維修。|modest;fair
+The rent isn't [unreasonable]; in fact, it's lower than for most flats this size.|這個房租不算離譜，其實還比大部分同樣大小的公寓便宜。|fair;reasonable
+He is an [unreasonable] boss who calls at midnight and expects an answer in minutes.|他是個不講理的老闆，半夜打電話來還要人幾分鐘內回覆。|understanding;ideal
+
+@accidental|adj.|意外的；偶然的|2
+The fire was [accidental]; nobody started it on purpose.|這場火是意外，沒有人故意縱火。|intentional;criminal
+A cover over the switch prevents [accidental] starts when someone bumps into it.|開關上的蓋子可以防止有人碰到而誤啟動。|normal;planned
+The discovery was [accidental]; they were looking for something completely different.|這項發現純屬偶然，他們原本在找完全不同的東西。|expected;deliberate
+Back up your files to avoid [accidental] loss, such as deleting the wrong folder.|把檔案備份好，以免意外遺失，例如刪錯資料夾。|deliberate;financial
+Police don't believe the death was [accidental]; they are looking for a killer.|警方不認為這是意外死亡，正在追查兇手。|suspicious;violent
+Our meeting at the airport was purely [accidental]; neither of us knew the other was there.|我們在機場碰面純屬巧合，兩人都不知道對方也在那裡。|scheduled;formal
+
+@dull|adj.|鈍的；乏味的；暗沉的|2
+The knife is so [dull] that it can't even cut a tomato.|這把刀鈍到連番茄都切不動。|sharp;shiny
+A [dull] drill makes rough holes, so replace it with a sharp one.|鈍的鑽頭鑽出來的孔很粗糙，所以要換成銳利的。|sharp;brand-new
+The speech was so [dull] that half the audience fell asleep.|演講太乏味，有一半的聽眾都睡著了。|exciting;funny
+Years of sun had turned the bright red paint [dull] and brownish.|多年日曬讓鮮紅的漆變得暗沉泛褐。|shiny;fresh
+The [dull] surface reflects almost no light, so polish it until it shines.|這個暗沉的表面幾乎不反光，所以要拋光到發亮。|glossy;shiny
+Life in the village was [dull] for teenagers, with no shops, films, or parties.|村裡的生活對青少年來說很無聊，沒有商店、電影，也沒有派對。|lively;thrilling
+
+@minimal|adj.|極少的；最低限度的|2
+The damage was [minimal], and we fixed it in five minutes.|損壞很輕微，我們五分鐘就修好了。|severe;extensive
+The machine runs by itself and needs only [minimal] supervision.|這台機器會自己運轉，只需要極少的看管。|constant;maximum
+Thanks to good planning, the move caused only [minimal] delay, less than ten minutes.|多虧規劃得好，搬遷只造成極短的延誤，不到十分鐘。|serious;endless
+He learned the job with [minimal] help; he asked me only one question.|他幾乎沒靠別人幫忙就學會了工作，只問過我一個問題。|considerable;constant
+The room has [minimal] furniture, just a bed and one chair.|房間裡家具極少，只有一張床和一把椅子。|abundant;excessive
+The new method creates [minimal] waste, only a few grams for each part.|新方法產生的廢料極少，每個零件只有幾公克。|considerable;excessive
+
+@abundant|adj.|豐富的；充足的|2
+Fish are so [abundant] here that you can catch one in a minute.|這裡的魚很多，一分鐘就能釣到一條。|scarce;rare
+The region has [abundant] sunshine, so solar panels work very well.|這個地區日照充足，所以太陽能板效果很好。|little;insufficient
+Water is [abundant] in the north, but people in the dry south need more.|北部水量豐沛，但乾燥的南部居民需要更多水。|scarce;limited
+There is [abundant] evidence against him: videos, fingerprints, and ten witnesses.|對他不利的證據非常充分：影片、指紋，還有十位證人。|insufficient;doubtful
+Iron is cheap because it is so [abundant] in the earth's crust.|鐵很便宜，因為在地殼中的含量很豐富。|scarce;precious
+After weeks of [abundant] rain, all the reservoirs are full again.|下了幾週充沛的雨後，所有水庫都再度滿了。|slight;insufficient
+
+@adverse|adj.|不利的；有害的|2|confuse
+The drug has [adverse] effects, such as headaches and vomiting, in some patients.|這種藥對某些病人有不良反應，例如頭痛和嘔吐。|beneficial;positive
+The flight was delayed because of [adverse] weather, with heavy snow and strong winds.|班機因天候惡劣延誤，下大雪又颳強風。|mild;ideal
+Rising steel prices had an [adverse] effect on profits, which fell by a third.|鋼價上漲對獲利造成不利影響，利潤少了三分之一。|encouraging;exciting
+The machine must keep working even under [adverse] conditions, such as dust and extreme heat.|機器即使在粉塵、高溫等惡劣條件下，也必須持續運轉。|perfect;favorable
+Lack of sleep has an [adverse] impact on your health and memory.|睡眠不足對你的健康和記憶力有不利的影響。|encouraging;amusing
+The company stopped selling the toy after [adverse] publicity about injured children.|有兒童受傷的負面報導後，公司停售了這款玩具。|favorable;positive
+The flight was canceled because of [adverse] weather.|班機因天候不佳而取消。|averse;advanced
+The patient had an [adverse] reaction to the drug and needed help right away.|病人對這種藥產生不良反應，需要立即處置。|averse;average
+Too little sleep has an [adverse] effect on your health.|睡眠太少對健康有不良影響。|averse;active
+
+@compelling|adj.|令人信服的；引人入勝的|2
+The novel was so [compelling] that I read it in one night.|這本小說太引人入勝，我一個晚上就讀完了。|boring;tedious
+The evidence against the driver was so [compelling] that the jury found him guilty within minutes.|對那名駕駛不利的證據太有說服力，陪審團幾分鐘內就判定他有罪。|weak;doubtful
+Give customers a [compelling] reason to switch, because they already like their old supplier.|要給客戶一個有力的理由換廠商，因為他們對原本的供應商已經很滿意。|trivial;vague
+She made a [compelling] case for buying the robot, and everyone voted yes.|她為採購機器人提出很有說服力的理由，大家都投了贊成票。|confusing;pointless
+Without [compelling] proof, the judge will not change the decision.|沒有令人信服的證據，法官不會改變判決。|questionable;false
+The speaker was so [compelling] that nobody looked at their phones for an hour.|講者太有吸引力，整整一小時都沒人看手機。|dull;boring
+
+@imperative|adj.|極重要的；必要的|2
+It is [imperative] that you turn off the power first, or you could be killed.|你務必先切斷電源，否則可能會喪命。|optional;pointless
+With the flood coming, it was [imperative] to move everyone to higher ground at once.|洪水即將來襲，必須立刻把所有人撤到高處。|unwise;unnecessary
+It's [imperative] that this letter arrive today; tomorrow will be too late.|這封信今天一定要送到，明天就來不及了。|trivial;unimportant
+Speed is [imperative] in an emergency, since every second can save a life.|緊急狀況下速度至關重要，因為每一秒都可能救人一命。|optional;harmful
+It is [imperative] that pilots get enough sleep, because hundreds of lives depend on them.|飛行員一定要有充足的睡眠，因為數百條人命都靠他們。|unnecessary;inconvenient
+Secrecy is [imperative]; if our rival learns of this, we will lose the deal.|保密極為重要，要是被競爭對手知道，我們就會丟掉這筆生意。|useless;optional
+
+@meticulous|adj.|一絲不苟的|2
+She is [meticulous] and checks every number three times before sending a report.|她一絲不苟，報告寄出前每個數字都會檢查三遍。|careless;forgetful
+His [meticulous] notes recorded every tiny detail of the test, even the room temperature.|他鉅細靡遺的筆記記下測試的每個小細節，連室溫都有。|messy;brief
+After months of [meticulous] planning, not a single thing went wrong on the day.|經過幾個月的縝密規劃，當天沒有出任何差錯。|sloppy;careless
+Repairing old watches takes [meticulous] work, because one wrong touch can break a part.|修理老錶需要非常細緻的作業，因為一不小心就會弄壞零件。|rough;hasty
+He is [meticulous] about cleaning; you won't find any dust, even behind the fridge.|他打掃非常仔細，連冰箱後面都找不到一點灰塵。|lazy;relaxed
+Thanks to the inspector's [meticulous] work, even hidden cracks were found.|多虧檢驗員一絲不苟，連隱藏的裂痕都找出來了。|careless;clumsy
+
+@negligible|adj.|微不足道的|2
+The cost of one screw is [negligible], so we don't even list it.|一顆螺絲的成本微不足道，所以我們根本不列出來。|considerable;enormous
+The error is [negligible]; 0.001 mm makes no difference for this part.|這個誤差可以忽略，0.001 公釐對這個零件沒有影響。|serious;excessive
+The weight of the paint is [negligible] compared with the ten-ton steel frame.|跟十噸重的鋼架比起來，油漆的重量微乎其微。|massive;crucial
+Moving the factory had a [negligible] effect on sales, which stayed almost exactly the same.|搬廠對業績幾乎沒有影響，業績和原本差不多一樣。|dramatic;major
+The risk is [negligible], about the same as being hit by lightning twice.|風險微乎其微，大約和被雷打到兩次差不多。|considerable;severe
+Leakage was [negligible], just one drop a month, so the seal passed.|洩漏量微不足道，一個月才一滴，所以油封合格。|excessive;severe
+
+@prevalent|adj.|普遍的；盛行的|2
+Flu is most [prevalent] in winter, when clinics are full of patients.|流感在冬天最盛行，診所裡滿滿都是病人。|rare;harmless
+Smoking was once [prevalent] in offices, and there was an ashtray on every desk.|以前辦公室裡抽菸很普遍，每張桌上都有菸灰缸。|prohibited;unusual
+Malaria is [prevalent] in some hot countries, where millions catch it every year.|瘧疾在一些炎熱國家很盛行，每年有數百萬人感染。|scarce;unknown
+Online scams are so [prevalent] now that almost everyone gets a fake message each week.|現在網路詐騙太猖獗，幾乎每個人每週都會收到假訊息。|occasional;rare
+The [prevalent] view, shared by nine out of ten staff, is that the plan will fail.|十個員工有九個都認為計畫會失敗，這是普遍的看法。|secret;unpopular
+English signs are [prevalent] in the capital but hard to find in small villages.|英文標示在首都很普遍，但在小村莊很難找到。|rare;missing
+
+@stringent|adj.|嚴格的（規定、標準）|2
+The airline has [stringent] safety rules, and one small mistake means a plane can't fly.|這家航空公司的安全規定很嚴格，一個小錯就不能起飛。|loose;relaxed
+Medical parts must pass [stringent] tests; nine out of ten samples are rejected.|醫療零件必須通過嚴格的測試，十個樣品有九個會被退。|easy;simple
+After the river was polluted, the government passed more [stringent] laws on waste.|河川遭汙染後，政府通過了更嚴格的廢棄物法規。|lenient;relaxed
+The customer's standards are so [stringent] that only two suppliers in Asia can meet them.|這個客戶的標準太嚴格，全亞洲只有兩家供應商達得到。|low;flexible
+Because of [stringent] controls, not a single visitor can enter without three checks.|因為管制嚴格，訪客沒通過三道檢查都進不去。|loose;weak
+Critics say the rules aren't [stringent] enough, since factories can still pollute freely.|批評者說規定不夠嚴格，因為工廠還是可以任意汙染。|lenient;loose
+
+@tedious|adj.|冗長乏味的|2
+Entering 3,000 part numbers by hand is [tedious], and I nearly fell asleep.|手動輸入三千個料號很枯燥，我差點睡著。|exciting;fun
+The lecture was so [tedious] that students kept looking at the clock.|那堂課太沉悶，學生一直看時鐘。|fascinating;amusing
+A robot now does the [tedious] job of picking up the same part all day.|現在由機器人負責整天拿取同一種零件的乏味工作。|creative;varied
+The film was three hours of [tedious] talk, so we got bored and left.|那部片是三小時的冗長對話，我們看到無聊就離場了。|lively;thrilling
+Filling in the same form twenty times is [tedious] work that nobody enjoys.|同一張表填二十次，是沒人喜歡的枯燥工作。|enjoyable;interesting
+To make the [tedious] drive less boring, we played word games in the car.|為了讓漫長乏味的車程不那麼無聊，我們在車上玩文字遊戲。|exciting;delightful
+
+@tentative|adj.|暫定的|2
+The date is only [tentative]; we will confirm it after the customer replies.|日期只是暫定，等客戶回覆後我們會再確認。|final;definite
+Here is a [tentative] schedule, so please expect some changes later.|這是暫定的時程，之後可能會有些變動。|fixed;permanent
+We reached a [tentative] agreement, but both sides still need to sign the final contract.|我們達成了初步協議，但雙方還得簽正式合約。|binding;permanent
+Please don't book flights yet, because the plan is still [tentative].|計畫還沒定案，所以請先不要訂機票。|definite;official
+I've made a [tentative] booking, which we can cancel for free until Monday.|我先做了暫時的預訂，星期一前都可以免費取消。|final;binding
+The title of the report is [tentative], and we may choose a better one next week.|報告標題是暫定的，下週可能會改成更好的。|permanent;perfect
+
+@main#2|adj.|主要的|1
+The [main] reason we lost the order was price; delivery was only a small issue.|我們丟掉訂單的主因是價格，交期只是小問題。|minor;slight
+Visitors use the [main] entrance, the big doors at the front; staff use a small side door.|訪客走正門，就是前面那道大門，員工則走小側門。|hidden;narrow
+I had soup to start and steak for my [main] course.|我前菜喝湯，主菜吃牛排。|sweet;liquid
+Don't tell me every detail; just give me the [main] points.|不用跟我說每個細節，講重點就好。|minor;extra
+The [main] office is in Taipei, and there are three small branches in other cities.|總公司在台北，其他城市還有三個小分處。|smallest;rural
+Tourism is the island's [main] industry and gives jobs to eight in ten people.|觀光業是這座島的主要產業，每十人就有八人從事。|minor;former
+
+@multiple#2|adj.|多個的；多重的|2
+He had [multiple] injuries, including a broken arm, a broken leg, and a head wound.|他身上有多處受傷，包括手臂骨折、腿骨折和頭部外傷。|slight;single
+I called you [multiple] times, at least five, but you never picked up.|我打給你很多次，至少五次，但你都沒接。|single;few
+The software lets [multiple] users open the same file at once.|這套軟體可以讓多位使用者同時開啟同一個檔案。|single;absent
+Don't rely on one supplier; get quotes from [multiple] companies.|不要只靠一家供應商，要向多家公司詢價。|single;identical
+The part needs [multiple] steps: cutting, bending, welding, and painting.|這個零件需要多道工序：切割、折彎、焊接和塗裝。|single;equal
+She has [multiple] jobs: she teaches, drives a taxi, and sells cakes online.|她身兼多職：教書、開計程車，還在網路上賣蛋糕。|similar;single
+
+@odd#2|adj.|奇怪的|2
+That's [odd]; I locked this door an hour ago, but now it's open.|奇怪，我一小時前鎖了這扇門，現在卻是開的。|normal;typical
+The milk has an [odd] smell, so I don't think we should drink it.|這牛奶有股怪味，我覺得不要喝比較好。|ordinary;attractive
+It seems [odd] that he wears a winter coat in this heat.|這麼熱他還穿冬天的大衣，真奇怪。|sensible;usual
+The machine is making an [odd] noise that I have never heard before.|機器發出我從沒聽過的怪聲音。|everyday;ordinary
+My uncle is a bit [odd]; he talks to his plants and sleeps in the bath.|我叔叔有點怪，他會跟植物講話，還睡在浴缸裡。|normal;ordinary
+Nobody else found it [odd] that the shop had no prices on anything.|店裡什麼都沒標價，其他人竟然都不覺得奇怪。|natural;typical

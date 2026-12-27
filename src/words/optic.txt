@@ -1,12 +1,15 @@
 # 光學與雷射
 # ── 光的基本性質 ──
-@light#2|n.|光；光線|1
+@light#2|n.|光；光線|1|home
 [Light] travels about 300,000 kilometers in one second.|光一秒大約前進 30 萬公里。|sound;wind
 Turn off the room lamps, because stray [light] will disturb the measurement.|請關掉室內的燈，因為多餘的光會干擾量測。|dust;vibration
 White [light] is a mix of many different colors.|白光是由許多不同顏色混合而成的。|glass;ink
 A clean window lets more [light] into the room.|乾淨的窗戶能讓更多光線進到房間裡。|noise;shadow
 A solar cell turns [light] into electricity.|太陽能電池把光轉換成電。|coal;gravity
 We saw the lightning before we heard the thunder, because [light] is faster than sound.|我們先看到閃電，後來才聽到雷聲，因為光比聲音快。|rain;wind
+The morning [light] comes through the thin curtains and wakes me up.|早晨的光線透過薄窗簾照進來，把我叫醒。|noise;smell
+Put the plant near the window, where it can get enough [light].|把植物放在窗邊，那裡才有足夠的光線。|noise;soil
+There isn't enough [light] in this corner to read a book.|這個角落光線不夠，沒辦法看書。|heat;noise
 
 @visible light|n.|可見光|2|math
 [Visible light] has wavelengths from about 400 to 700 nm.|可見光的波長大約在 400 到 700 nm 之間。|ultraviolet;infrared
@@ -265,7 +268,7 @@ An [optical] mouse uses a small light and a camera chip instead of a ball.|光�
 An [optical] illusion makes two equal lines look different in length.|視錯覺會讓兩條一樣長的線看起來不一樣長。|acoustic;electrical
 This company makes [optical] glass for camera and microscope lenses.|這家公司生產用於相機和顯微鏡鏡片的光學玻璃。|bulletproof;acoustic
 
-@prism|n.|稜鏡|2
+@prism#1|n.|稜鏡|2
 A [prism] splits white light into the colors of the rainbow.|稜鏡把白光分成彩虹的各種顏色。|mirror;shutter
 A [prism] is a solid piece of glass with flat sides, usually in the shape of a triangle.|稜鏡是有平整側面的實心玻璃，通常是三角形。|lens;pinhole
 Binoculars contain [prisms] that turn the upside-down image the right way up.|雙筒望遠鏡裡有稜鏡，能把上下顛倒的影像轉正。|shutter;diffuser
@@ -492,13 +495,16 @@ Without a [tripod], my hands shook and the night photos were blurry.|沒有三�
 Fold the legs of the [tripod] before you carry it to the next point.|把三腳架搬到下一個點之前，先把腳收起來。|microscope;projector
 We fixed the laser scanner on top of a [tripod] and scanned the whole hall.|我們把雷射掃描儀固定在三腳架上，掃描了整個廠房。|shutter;eyepiece
 
-@magnifying glass|n.|放大鏡|1|home
+@magnifying glass|n.|放大鏡|1|home,qc
 Grandpa uses a [magnifying glass] to read the small print on the medicine box.|爺爺用放大鏡看藥盒上的小字。|telescope;projector
 A [magnifying glass] is a convex lens with a handle.|放大鏡是有握把的凸透鏡。|telescope;microscope
 The boy used a [magnifying glass] to look at an ant on his hand.|小男孩用放大鏡看他手上的螞蟻。|telescope;projector
 Hold the [magnifying glass] close to the board, and you can see the cracked solder joint.|把放大鏡靠近電路板，就能看到裂開的銲點。|telescope;projector
 Do not leave a [magnifying glass] in the sun, because it can focus the light and start a fire.|不要把放大鏡放在太陽下，因為它會聚光而引發火災。|flashlight;tripod
 The jeweler looked at the diamond through a small [magnifying glass].|珠寶商用小型放大鏡看那顆鑽石。|telescope;projector
+Under a 10x [magnifying glass], the inspector saw a tiny crack beside the weld.|用 10 倍放大鏡，檢驗員看到焊道旁邊有一條細小的裂痕。|torque wrench;gauge block
+The mark is hard to read, so hold a [magnifying glass] over it to make it look bigger.|這個記號很難看清楚，所以拿放大鏡放在上面，讓它看起來大一點。|dial indicator;feeler gauge
+Each visual inspector has a lamp and a [magnifying glass] for finding small scratches.|每位目視檢驗員都有一盞燈和一支放大鏡，用來找小刮痕。|torque wrench;pressure gauge
 
 # ── 成像 ──
 @focal length|n.|焦距|2|sport,auto
@@ -857,13 +863,16 @@ Scanning a [shiny] part is difficult, because the light bounces off in one direc
 Birds sometimes steal [shiny] things such as rings and keys.|鳥有時會偷走戒指、鑰匙之類亮晶晶的東西。|invisible;dull
 Spray the [shiny] metal with white powder to get rid of the bright reflections.|在光亮的金屬上噴白粉，以消除明亮的反光。|dull;matte
 
-@dim|adj./v.|昏暗的；調暗|2|home
+@dim|adj./v.|昏暗的；調暗|2|home,safety
 The light in the restaurant was so [dim] that I could not read the menu.|餐廳的燈光太昏暗，我看不清菜單。|dazzling;loud
 Please [dim] the lights before you start the slide show.|開始播放投影片之前，請把燈光調暗。|brighten;polish
 The backlight has become [dim] after five years, so the image is darker than before.|背光用了五年後變暗了，所以影像比以前暗。|dazzling;transparent
 In [dim] light, the camera needs a longer exposure time.|光線昏暗時，相機需要較長的曝光時間。|dazzling;bright
 You can [dim] this lamp with the knob on the wall.|你可以用牆上的旋鈕把這盞燈調暗。|magnify;wipe
 The star was so [dim] that we could hardly see it without a telescope.|那顆星星太暗了，沒有望遠鏡幾乎看不到。|dazzling;concave
+The light in the stairwell is too [dim] to read the exit sign.|樓梯間的燈太暗，看不清楚出口標示。|bright;loud
+In the [dim] light of the warehouse, he did not see the hole in the floor.|在倉庫昏暗的燈光下，他沒看到地上的洞。|blinding;sharp
+Replace that [dim] lamp with a brighter one, so the operator can see the blade.|把那盞昏暗的燈換成亮一點的，操作員才看得清刀片。|powerful;flammable
 
 @dazzling|adj.|耀眼的；刺眼的|3|weather
 The [dazzling] light of the welding arc can hurt your eyes in a second.|焊接電弧的刺眼光芒，一秒就能傷害你的眼睛。|dim;blurry
@@ -1451,10 +1460,113 @@ The laser drills an [array] of 20 by 20 holes with equal spacing.|雷射鑽出 2
 One LED in the [array] is dead, so there is a dark point in the pattern.|陣列中有一顆 LED 壞了，所以圖案上有一個暗點。|spectrum;wavelength
 Solar panels stand in a long [array] on the factory roof.|太陽能板在工廠屋頂上排成長長的陣列。|shadow;ray
 
-@UV curing|n.|紫外線固化|3|chem,pack
+@UV curing|n.|紫外線固化|3|chem,pack,plastic
 [UV curing] turns the liquid glue solid in a few seconds under a lamp.|紫外線固化在燈光照射下，幾秒就能讓液態膠變硬。|air drying;laser cutting
 With [UV curing], we can move the lens to the right place first and then harden the glue at once.|採用紫外線固化，我們可以先把鏡片移到正確位置，再立刻讓膠硬化。|optical inspection;laser marking
 [UV curing] does not work under a black part, because the light cannot reach the glue.|黑色零件底下無法用紫外線固化，因為光照不到膠。|air drying;hot pressing
 The glue is still soft after [UV curing], so the lamp may be too old and weak.|紫外線固化後膠還是軟的，所以燈可能太舊、太弱了。|laser cutting;optical inspection
 The nail salon uses [UV curing] to harden the gel under a small lamp in about a minute.|美甲店用紫外線固化，在小燈下大約一分鐘就能讓凝膠變硬。|air drying;laser cutting
 Wear yellow glasses near the [UV curing] station, because its light can hurt your eyes.|靠近紫外線固化站時要戴黃色護目鏡，因為它的光會傷害眼睛。|packing;assembly
+[UV curing] hardens the clear coating in seconds when the part passes under a special lamp.|零件通過特殊燈管下方時，紫外線固化能在幾秒內讓透明塗層硬化。|pad printing;air drying
+Shadows are a problem in [UV curing], because the glue stays wet where light cannot reach.|陰影是紫外線固化的問題，因為光照不到的地方，膠會一直是濕的。|plastic welding;hot stamping
+Wear dark glasses near the [UV curing] station to protect your eyes from the strong light.|在紫外線固化站附近要戴深色護目鏡，保護眼睛不受強光傷害。|drying;packaging
+
+@picture|n.|圖片；照片|1
+Take a [picture] of the broken part with your phone and send it to me.|用手機拍一張損壞零件的照片傳給我。|shadow;lens
+The [picture] is too dark, so we cannot see the scratch.|這張照片太暗，所以我們看不到刮痕。|sound;weight
+There is a [picture] of a sunset on the wall of the meeting room.|會議室的牆上掛著一張夕陽的圖片。|laser;shadow
+The camera takes one [picture] of each part as it passes on the conveyor.|每個零件在輸送帶上經過時，相機會拍一張照片。|shadow;mirror
+Show me a [picture] of the lens, because I don't know what it looks like.|給我看一張這個鏡片的圖片，因為我不知道它長什麼樣子。|price;speed
+Children often draw [pictures] of their family with crayons.|小孩常常用蠟筆畫家人的圖。|beam;mirror
+
+@photo|n.|照片|1|expo,travel,family
+Hold the camera still, or the [photo] will be blurry.|相機要拿穩，不然照片會模糊。|lens;flash
+We took a group [photo] with the customer in front of the new laser machine.|我們和客戶在新的雷射機前拍了一張團體照。|beam;lens
+The [photo] on my ID card was taken ten years ago.|我證件上的照片是十年前拍的。|fingerprint;address
+Please attach two [photos] of the damaged box to your email.|請在郵件裡附上兩張箱子受損的照片。|lamp;shadow
+In this [photo], my grandfather is standing next to his first car.|在這張照片裡，我祖父站在他的第一輛車旁邊。|lens;mirror
+The [photo] came out too bright because the sun was behind you.|因為太陽在你背後，照片拍出來太亮了。|shutter;tripod
+Please stand closer together so I can take a [photo] of the whole group.|請大家站近一點，我才能拍到全部的人。|speech;gift
+No cameras, please; visitors may not take a [photo] inside the factory.|請勿使用相機，訪客不得在工廠內拍照。|seat;nap
+We framed the [photo] of our guests and hung it on the office wall.|我們把和來賓的合照裱框，掛在辦公室牆上。|video;speech
+Could you take a [photo] of us in front of the tower? Just press this button.|可以幫我們在塔前拍張照嗎？按這個按鈕就好。|map;ticket
+She posted three hundred [photos] of her trip to Italy online.|她在網路上貼了三百張義大利之旅的照片。|suitcase;postage
+I look half asleep in my passport [photo].|我護照上的照片看起來像沒睡醒。|number;cover
+We take a family [photo] every New Year, and everyone smiles at the camera.|我們每年過年都會拍全家福，大家對著鏡頭微笑。|nap;dinner
+There is a [photo] of my parents' wedding in a silver frame on the shelf.|架子上有一張我爸媽結婚的照片，裝在銀色相框裡。|song;speech
+She sends me [photos] of her baby every day, so my phone is full of his face.|她每天都傳寶寶的照片給我，我手機裡全是他的臉。|toy;diaper
+
+@darkness|n.|黑暗|1
+The power went out, and the whole factory was in complete [darkness].|停電了，整座工廠陷入一片黑暗。|brightness;color
+Our eyes need a few minutes to get used to the [darkness] after the lights go off.|關燈之後，我們的眼睛需要幾分鐘才能適應黑暗。|sunlight;noise
+This camera uses infrared light, so it can see even in total [darkness].|這台攝影機用紅外線，所以在完全黑暗中也看得到。|daylight;brightness
+The film must be kept in [darkness], because any light will ruin it.|底片必須保存在黑暗中，因為任何光線都會毀掉它。|sunlight;water
+We could not see the road in the [darkness], so we used a flashlight.|我們在黑暗中看不到路，所以用了手電筒。|sunlight;daylight
+The child is afraid of [darkness] and always sleeps with a small lamp on.|這個孩子怕黑，總是開著一盞小燈睡覺。|brightness;daylight
+
+@light sensor|n.|光感測器|2
+The [light sensor] turns on the street lamps when the sky gets dark.|天色變暗時，光感測器會打開路燈。|pressure sensor;smoke detector
+Your phone has a [light sensor] that makes the screen brighter outdoors.|你的手機有光感測器，會讓螢幕在戶外變得更亮。|temperature sensor;fingerprint
+Cover the [light sensor] with your hand, and the lamp will think it is night.|用手遮住光感測器，燈就會以為現在是晚上。|smoke detector;lens cap
+Dust on the [light sensor] makes the room seem darker than it really is.|光感測器上的灰塵會讓系統以為房間比實際更暗。|temperature sensor;power button
+The machine stops when a hand blocks the beam going to the [light sensor].|當手擋住射向光感測器的光束時，機器就會停止。|pressure sensor;smoke detector
+A [light sensor] by the window lowers the lamps when enough sunlight comes in.|窗邊的光感測器會在陽光充足時把燈光調暗。|pressure sensor;motion sensor
+
+@eye protection|n.|護眼；眼部防護|2
+Wear [eye protection] when you grind metal, because small pieces can fly into your face.|研磨金屬時要做好眼部防護，因為小碎屑可能飛到臉上。|hearing protection;sunscreen
+Safety glasses are the simplest kind of [eye protection].|安全眼鏡是最簡單的眼部防護具。|hearing protection;first aid
+Normal glasses are not proper [eye protection] against a laser beam.|一般眼鏡不能當作防雷射光束的合格護眼裝備。|hearing protection;insurance
+A drop of acid hit the worker's goggles, so the [eye protection] saved his sight.|一滴酸液濺到那名作業員的護目鏡，是眼部防護保住了他的視力。|hearing protection;sunscreen
+The sign at the door says that visitors need [eye protection], so take a pair of goggles.|門口的標示寫著訪客需要眼部防護，所以請拿一副護目鏡。|hearing protection;permission
+Welders need dark [eye protection], since the bright arc can burn the eyes.|焊工需要深色的護眼裝備，因為明亮的電弧會灼傷眼睛。|hearing protection;fire extinguisher
+
+@optical illusion|n.|視錯覺|2
+The two lines are the same length, but this [optical illusion] makes one look longer.|這兩條線一樣長，但這個視錯覺讓其中一條看起來比較長。|magnifying glass;eye test
+The road seems to go uphill, but that is just one famous [optical illusion]; it really goes down.|這條路看似上坡，但那只是一種有名的視錯覺，它其實是下坡。|traffic light;warning sign
+The picture seems to move, but nothing is moving; your eyes are tricked by the [optical illusion].|這張圖看起來在動，但其實什麼都沒動，是視錯覺騙了你的眼睛。|optical fiber;video call
+We measured the circles, and they were equal, so the difference was just our [optical illusion].|我們量了這兩個圓，大小相等，所以看起來的差異只是我們的視錯覺。|focal length;optical fiber
+Because of an [optical illusion], the flat floor looks as if it has a deep hole in it.|因為視錯覺，平坦的地板看起來像有一個深洞。|earthquake;eye test
+Artists can use this [optical illusion] to make a small room look bigger than it is.|藝術家可以利用這種視錯覺，讓小房間看起來比實際更大。|microscope;eye test
+
+@laser cutter|n.|雷射切割機|2
+The [laser cutter] burns through a 10 mm steel plate with a narrow beam.|雷射切割機用細窄的光束燒穿 10 mm 的鋼板。|laser pointer;press brake
+Send the DXF file to the [laser cutter], and it will cut the sheet in ten minutes.|把 DXF 檔傳到雷射切割機，它十分鐘就能把板材切好。|laser pointer;microscope
+Unlike a saw, a [laser cutter] has no blade that touches the material.|和鋸子不同，雷射切割機沒有會接觸材料的刀片。|lathe;milling machine
+The edges have burn marks because the [laser cutter] was moving too slowly.|邊緣有燒痕，因為雷射切割機移動得太慢。|water jet;laser pointer
+A small [laser cutter] can cut shapes out of wood and paper with light.|小型的雷射切割機可以用光在木板和紙上切出各種形狀。|flashlight;printer
+Clean the lens of the [laser cutter] every day, or the beam will get too weak to cut.|雷射切割機的鏡片每天都要清潔，不然光束會弱到切不動。|press brake;drill
+
+@laser safety|n.|雷射安全|2|safety
+The [laser safety] course teaches us how to protect our eyes from the beam.|雷射安全課程教我們如何保護眼睛不受光束傷害。|first aid;food safety
+Good [laser safety] starts with one rule: never look into the beam.|做好雷射安全從一條規則開始：絕對不要直視光束。|food safety;road safety
+For [laser safety], cover shiny tools that could reflect the beam.|為了雷射安全，要把可能反射光束的亮面工具蓋起來。|road safety;food safety
+The [laser safety] officer checks the goggles, the door switch and the beam path.|雷射安全主管會檢查護目鏡、門開關和光束路徑。|food safety;fire safety
+Class 4 machines need strict [laser safety] rules because the beam can burn skin.|第四級的機器需要嚴格的雷射安全規定，因為光束會灼傷皮膚。|food safety;road safety
+Our [laser safety] training covers beam classes, wavelengths and the right goggles.|我們的雷射安全訓練涵蓋光束等級、波長和正確的護目鏡。|fire safety;first aid
+The [laser safety] course teaches you how to protect your eyes from the beam.|雷射安全課程會教你如何保護眼睛不受光束傷害。|fire drill;food safety
+Our [laser safety] officer checks that the beam is fully covered before the cutter starts.|我們的雷射安全負責人員會在切割機啟動前，確認光束已完全遮蔽。|food safety;customs
+[Laser safety] rules say that you must never look into the beam.|雷射安全規定指出，絕對不可以直視光束。|customs;food safety
+
+@lens cleaner|n.|鏡片清潔液|2
+Put a drop of [lens cleaner] on a soft cloth and wipe your glasses.|在軟布上滴一滴鏡片清潔液，擦拭你的眼鏡。|motor oil;lens cap
+There is a fingerprint on the camera, so spray some [lens cleaner] and wipe it gently.|相機鏡頭上有指紋，請噴一點鏡片清潔液，輕輕擦掉。|motor oil;hand cream
+Do not use dish soap on the optics; use proper [lens cleaner] and lens tissue.|光學元件不要用洗碗精，要用專用的鏡片清潔液和拭鏡紙。|cooking oil;motor oil
+This [lens cleaner] dries quickly and leaves no marks on the glass.|這種鏡片清潔液乾得很快，不會在玻璃上留下痕跡。|motor oil;cooking oil
+The bottle of [lens cleaner] is empty, so the oil marks are still on my glasses.|鏡片清潔液用完了，所以我的眼鏡上還有油漬。|hand cream;perfume
+Blow the dust off first and then use [lens cleaner], or you may scratch the surface.|先把灰塵吹掉，再用鏡片清潔液，不然可能會刮傷表面。|cooking oil;hand cream
+
+@refract|v.|（使）折射|2
+Water [refracts] light, so a straw in a glass looks bent.|水會使光折射，所以杯子裡的吸管看起來是彎的。|absorb;reflect
+Light [refracts] when it passes from air into glass and changes direction.|光從空氣進入玻璃時會折射，改變方向。|evaporate;vibrate
+A prism [refracts] each color at a different angle and splits white light into a rainbow.|稜鏡以不同的角度折射每種顏色，把白光分成彩虹。|block;absorb
+A mirror reflects the beam, but a lens [refracts] it as it passes through.|鏡子會反射光束，而透鏡會在光束穿過時使它折射。|block;collide
+Light that enters the glass at a right angle goes straight through and does not [refract].|垂直進入玻璃的光會直直通過，不會折射。|freeze;travel
+The more curved this convex lens is, the more strongly it [refracts] light toward a point.|這個凸透鏡越彎，就越能強烈折射光線，使它聚向一點。|block;reflect
+
+@light pollution|n.|光害|2
+Because of [light pollution], people in big cities can see only a few stars at night.|因為光害，大城市的人晚上只看得到少數幾顆星星。|water pollution;noise pollution
+The town reduced [light pollution] by turning off signs after midnight.|這個小鎮在午夜後關掉招牌，減少了光害。|air pollution;water pollution
+We drove to the mountains to escape the [light pollution] and take photos of the stars.|我們開車到山上避開光害，拍攝星星的照片。|soil pollution;water pollution
+Street lamps that shine only downward cause less [light pollution].|只往下照的路燈造成的光害較少。|water pollution;air pollution
+The bright billboard outside my bedroom keeps me awake; it is a kind of [light pollution].|我臥室外面明亮的看板讓我睡不著，這也是一種光害。|air pollution;water pollution
+Baby sea turtles crawl toward the bright hotels instead of the sea because of [light pollution].|因為光害，小海龜會爬向明亮的飯店，而不是大海。|noise pollution;soil pollution

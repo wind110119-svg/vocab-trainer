@@ -1,6 +1,6 @@
 # 旅行
 # A. 機場與航班
-@flight|n.|班機；航班；飛行|1|weather
+@flight|n.|班機；航班；飛行|1|weather,ship,world
 Our [flight] to Tokyo leaves at 7:40 tomorrow morning.|我們飛東京的班機明天早上 7:40 起飛。|gate;fare
 The [flight] from Taipei to Frankfurt takes about thirteen hours.|從台北飛法蘭克福大約要十三個小時。|terminal;fare
 I booked an early [flight] so I can attend the afternoon meeting.|我訂了早班機，這樣才趕得上下午的會議。|luggage;gate
@@ -10,14 +10,23 @@ This is a long [flight], so wear comfortable clothes and drink plenty of water.|
 My [flight] was canceled because of the typhoon, so I'm still at the airport.|我的班機因為颱風取消了，所以我還在機場。|ferry;tide
 Heavy fog delayed all [flights] until ten o'clock.|濃霧使所有班機延誤到十點。|subway;forecast
 Our [flight] couldn't land in the storm, so the pilot flew to another airport.|我們的班機在暴風雨中無法降落，機師就飛往另一座機場。|ferry;forecast
+The cargo will go on tonight's [flight] and land in Osaka at midnight.|貨物會搭今晚的班機，午夜降落大阪。|voyage;train
+All [flights] were canceled because of fog, so our air freight is still in Taipei.|因為大霧，所有班機都取消了，所以我們的空運貨還在台北。|ferry;taxi
+There is only one direct [flight] a week, and the plane leaves on Sunday.|每週只有一班直飛班機，飛機星期日起飛。|cruise;ferry
+The prime minister's [flight] landed in the capital two hours late because of fog.|因為起霧，總理的班機晚了兩小時才降落在首都。|train;speech
+All [flights] over the war zone have been canceled, so planes must take a longer route.|飛越戰區的航班全部取消，所以飛機必須繞遠路。|voyage;ballot
+Nobody survived when the [flight] crashed into the sea shortly after takeoff.|這架班機起飛不久後墜海，無人生還。|bus;ferry
 
-@airline|n.|航空公司|1
+@airline|n.|航空公司|1|ship
 Which [airline] are you flying with, EVA Air or China Airlines?|你搭哪家航空公司，長榮還是華航？|terminal;passport
 The [airline] lost my suitcase, so I had to buy a new shirt.|航空公司把我的行李箱弄丟了，我只好買件新襯衫。|gate;fare
 Our company only books tickets with two [airlines] to keep costs down.|為了控制成本，公司只跟兩家航空公司訂票。|terminal;visa
 Low-cost [airlines] charge extra for checked bags and meals.|廉價航空的託運行李和餐點都要另外收費。|terminal;gate
 The [airline] gave us meal vouchers because the flight was delayed.|因為班機延誤，航空公司給了我們餐券。|gate;terminal
 Check the [airline]'s website for the latest baggage rules.|請上航空公司的網站查最新的行李規定。|passport;gate
+The [airline] refused the box because lithium batteries may not fly on passenger planes.|這家航空公司拒收這個箱子，因為鋰電池不能放上客機。|railway;harbor
+Two [airlines] fly cargo from Taipei to Frankfurt every night.|有兩家航空公司每晚從台北載貨飛往法蘭克福。|shipyard;port
+The [airline] canceled the cargo flight because of the typhoon.|因為颱風，航空公司取消了那班貨機。|post office;pharmacy
 
 @boarding pass|n.|登機證|1
 Please show your [boarding pass] and passport at the gate.|請在登機門出示登機證和護照。|baggage claim;time zone
@@ -81,7 +90,7 @@ Most passengers can get a visa on [arrival] in this country.|在這個國家，�
 Please inspect the crates on [arrival] and report any damage.|木箱一到請馬上檢查，有損壞就回報。|weight;signature
 The carrier will tell you the [arrival] date of the container.|船公司會告訴你貨櫃的抵達日期。|fragile;moisture
 
-@delay|n./v.|延誤；延遲|1|ship,weather
+@delay|n./v.|延誤；延遲|1|ship,weather,mail,service,call,rd,mfg,site,car,verb
 Sorry for the [delay]. We are waiting for a gate to open.|抱歉延誤了，我們在等空出登機門。|upgrade;fare
 Our flight was [delayed] by two hours because of bad weather.|我們的班機因為天氣不好延誤了兩小時。|cancel;board
 Heavy traffic [delayed] us, and we almost missed the train.|塞車耽誤了我們，我們差點錯過火車。|cancel;upgrade
@@ -95,8 +104,10 @@ The ship was [delayed] by a storm, so the parts will arrive late.|船因為暴�
 Fog caused a two-hour [delay] at the airport this morning.|今天早上濃霧造成機場延誤兩小時。|drizzle;sunrise
 Snow on the tracks [delayed] our train, and we arrived late.|鐵軌積雪讓火車誤點，我們遲到了。|speed up;resume
 The storm will [delay] the shipment by three or four days.|暴風雨會讓出貨延遲三、四天。|resume;speed up
+We apologize for the [delay] in answering your email; our server was down for two days.|很抱歉這麼晚才回信，我們的伺服器當機了兩天。|progress;interest
+The part was held at customs, so there will be a two-day [delay] in the repair.|零件被海關扣住，所以維修會延誤兩天。|discount;warranty
 
-@cancel|v.|取消|1|food,weather,sport
+@cancel|v.|取消|1|food,weather,sport,mail,call,med,verb
 The airline [canceled] our flight because of the typhoon.|航空公司因為颱風取消了我們的班機。|upgrade;queue
 I need to [cancel] my hotel reservation for Friday night.|我需要取消星期五晚上的飯店訂房。|board;expire
 You can [cancel] for free up to 24 hours before check-in.|入住前 24 小時都可以免費取消。|fasten;expire
@@ -113,7 +124,7 @@ The surfing lesson was [canceled] because there were no waves.|因為沒有浪�
 We had to [cancel] our camping trip when the kids got sick.|孩子生病，我們只好取消露營。|enjoy;celebrate
 If you [cancel] your gym membership now, you can't use the gym after Friday.|如果你現在取消會籍，星期五之後就不能使用健身房了。|renew;join
 
-@on time|adv.|準時|1|prep,idiom,ship
+@on time|adv.|準時|1|prep,idiom,ship,adv
 The flight left [on time], even with the rain.|雖然下雨，班機還是準時起飛。|duty-free;one-way
 In Japan, the trains are almost always [on time].|在日本，火車幾乎都很準時。|one-way;duty-free
 Please be [on time] for the tour bus; it won't wait for anyone.|請準時上遊覽車，它不會等任何人。|abroad;one-way
@@ -122,6 +133,9 @@ We arrived [on time] for the factory visit, despite the traffic.|雖然塞車，
 Only 70 percent of flights arrived [on time] last month.|上個月只有七成的航班準時抵達。|abroad;one-way
 The goods will arrive [on time] only if they catch Friday's ship.|貨要趕上星期五的船，才能準時到。|in person;overdue
 The shipment did not leave [on time] because one document was missing.|因為少了一份文件，這批貨沒有準時出發。|in stock;upright
+The train left exactly [on time], at 9:05, just as the ticket said.|火車在 9:05 完全準時發車，跟車票上寫的一樣。|in a row;at least
+He is never late; he always arrives [on time].|他從不遲到，總是準時到。|at last;at random
+Pay your rent [on time], by the fifth, or you will be charged extra.|房租要準時繳，五號之前，不然會加收費用。|so far;at random
 
 @layover|n.|轉機停留；中途停留|2
 We have a three-hour [layover] in Singapore before our flight to London.|我們飛倫敦之前，在新加坡有三小時的轉機停留。|departure;turbulence
@@ -233,13 +247,16 @@ Heavy items should go under the seat, not in the [overhead bin].|重的東西應
 I couldn't reach the [overhead bin], so a flight attendant helped me.|我搆不到上方置物櫃，所以空服員幫了我。|lounge;time zone
 Keep your passport with you, not in the [overhead bin].|護照要帶在身上，不要放在上方置物櫃。|baggage claim;time zone
 
-@passport|n.|護照|1
+@passport|n.|護照|1|expo
 Make sure your [passport] is valid for at least six months.|確認你的護照至少還有六個月效期。|luggage;layover
 Please show your [passport] at the check-in counter.|請在報到櫃台出示護照。|layover;fare
 I left my [passport] in the hotel safe and had to go back.|我把護照忘在飯店保險箱，只好回去拿。|layover;turbulence
 You need a new [passport] because your old one has no empty pages.|你的舊護照沒有空白頁了，需要換新的。|visa;layover
 The officer stamped my [passport] and said, "Welcome to Japan."|官員在我的護照上蓋章，說：「歡迎來到日本。」|luggage;fare
 Never give your [passport] to a stranger, even for a minute.|千萬不要把護照交給陌生人，一分鐘也不行。|layover;turbulence
+Foreign guests need to show a [passport] when they check in at the hotel.|外國客人在飯店辦理入住時需要出示護照。|souvenir;brochure
+My [passport] expires in March, so I must get a new one before the show in Germany.|我的護照三月到期，所以去德國參展前要先換新的。|suitcase;accent
+He left his [passport] in the hotel, and the airline wouldn't let him fly.|他把護照留在飯店，航空公司不讓他登機。|umbrella;suitcase
 
 @visa|n.|簽證|2|world
 Taiwanese citizens don't need a [visa] to visit Japan for up to 90 days.|台灣公民去日本 90 天內不需要簽證。|layover;terminal
@@ -408,7 +425,7 @@ If the 8 a.m. train is full, put me on [standby] for it.|如果早上八點的�
 We flew [standby] and didn't know if we would get seats until the last minute.|我們搭候補，直到最後一刻才知道有沒有位子。|duty-free;layover
 There are twelve people on the [standby] list ahead of you.|候補名單上你前面還有十二個人。|voucher;layover
 
-@compensation#1|n.|賠償；補償|3|ship,world,buy
+@compensation#1|n.|賠償；補償|3|ship,world,buy,safety
 Passengers can get [compensation] if the flight is delayed more than three hours.|班機延誤超過三小時，旅客可以獲得賠償。|turbulence;layover
 The airline offered 200 euros in [compensation] for the canceled flight.|航空公司為取消的班機提供 200 歐元的賠償。|turbulence;customs
 I asked the hotel for [compensation] after they lost my laundry.|飯店弄丟我送洗的衣服後，我要求賠償。|turbulence;layover
@@ -423,6 +440,7 @@ The government paid [compensation] to farmers whose land was taken for the army 
 The contract limits [compensation] for late delivery to 10% of the order value.|合約規定，延遲交貨的賠償以訂單金額的 10% 為上限。|packaging;demand
 We asked for [compensation], because the wrong parts stopped our line for two days.|錯誤的零件害我們停線兩天，所以我們要求賠償。|permission;congratulations
 The supplier offered free spare parts as [compensation] for the delay.|供應商提供免費備品，作為延遲交貨的補償。|permission;evidence
+The injured worker received [compensation] for the wages he lost while he was in the hospital.|受傷的作業員獲得賠償，補回住院期間損失的工資。|punishment;investigation
 
 @voucher|n.|兌換券；抵用券；餐券|3|shop
 The airline gave us a meal [voucher] for 300 NT dollars because of the delay.|因為延誤，航空公司給我們 300 元台幣的餐券。|visa;layover
@@ -465,13 +483,16 @@ The taxi [fare] from the airport to downtown is about 1,200 dollars.|從機場�
 Children under six ride free, and students pay half [fare] on the bus.|六歲以下兒童免費，學生搭公車半價。|speed;toll
 Tap your card when you get off so the right [fare] is taken.|下車時要刷卡，才會扣到正確的車資。|route;fuel
 
-@domestic|adj.|國內的|2
+@domestic|adj.|國內的|2|ship
 [Domestic] flights in Japan leave from Haneda, while many international ones use Narita.|日本的國內線從羽田起飛，很多國際線則用成田。|international;duty-free
 You only need to arrive one hour early for a [domestic] flight.|搭國內線只需要提早一小時到。|international;duty-free
 You don't need a passport for [domestic] travel within Taiwan.|在台灣境內旅行不需要護照。|international;duty-free
 The [domestic] terminal is a five-minute walk from the international terminal.|國內線航廈離國際線航廈走路五分鐘。|international;one-way
 [Domestic] tourists fill the hot springs on long weekends.|連假時溫泉區擠滿國內遊客。|duty-free;one-way
 Taiwan's [domestic] flights mostly go to outer islands like Penghu and Kinmen.|台灣的國內航班大多飛往澎湖、金門等離島。|international;round-trip
+[Domestic] shipments stay inside Taiwan, so they don't need to go through customs.|國內出貨不會離開台灣，所以不需要通關。|international;overseas
+We use trucks for [domestic] orders and ships for orders from other countries.|國內訂單我們用卡車送，其他國家的訂單用船運。|foreign;overseas
+The price for [domestic] delivery is NT$150 to anywhere in the country.|國內配送的價格是 150 元，全國各地都一樣。|foreign;global
 
 @international|adj.|國際的|1|adj,ship,world
 Please arrive three hours early for [international] flights.|搭國際線請提早三小時到。|duty-free;one-way
@@ -532,7 +553,7 @@ The driver waited until all of us had [fastened] our seat belts.|司機等到我
 Did you [fasten] the baby's belt? I heard the click only once.|你有把寶寶的安全帶扣好嗎？我只聽到一聲喀。|loosen;refuel
 We [fastened] the bikes to the roof rack with two straps so they wouldn't fall.|我們用兩條帶子把腳踏車固定在車頂架上，以免掉下來。|loosen;park
 
-@reschedule|v.|改期；重新安排時間|2|call,meeting,ship
+@reschedule|v.|改期；重新安排時間|2|call,meeting,ship,mail,med,verb
 Can we [reschedule] our call to Thursday morning?|我們可以把通話改到週四早上嗎？|disconnect;unmute
 Sorry to [reschedule] again. Something urgent came up.|抱歉又要改期，臨時有急事。|disconnect;unmute
 Can we [reschedule] the factory visit to next Tuesday?|我們可以把工廠參訪改到下週二嗎？|overbook;fasten
@@ -543,6 +564,10 @@ Because of the typhoon, the tour was [rescheduled] for Sunday.|因為颱風，�
 If you need to [reschedule], please tell us 24 hours in advance.|如果需要改期，請提前 24 小時通知我們。|overbook;fasten
 The truck is full, so we have to [reschedule] the pickup for Monday.|卡車滿了，所以我們得把取貨改到星期一。|arrive;exceed
 Please tell us early if you need to [reschedule] the delivery.|如果需要更改送貨時間，請提早告訴我們。|expire;sail
+I can't make it on Monday. Could we [reschedule] our meeting for Thursday?|我星期一沒辦法到，我們可以把會議改到星期四嗎？|record;repeat
+The visit has been [rescheduled] from June 3 to June 10, so please update your calendar.|拜訪已從六月三日改到六月十日，請更新您的行事曆。|complete;record
+I have a fever today; can I [reschedule] my dental cleaning for next week?|我今天發燒，洗牙可以改到下週嗎？|prescribe;repeat
+I have a fever today, so could we [reschedule] our lunch for next week?|我今天發燒，午餐可以改約下週嗎？|eat;remember
 
 # B. 飯店住宿
 @reservation|n.|預約；預訂；訂位|1|food
@@ -558,7 +583,7 @@ Do you have a [reservation], or are you just walking in?|請問有訂位嗎？�
 I'd like to make a [reservation] for six people at seven on Saturday night.|我想訂星期六晚上七點，六位。|recipe;complaint
 We lost our [reservation] because we were thirty minutes late, and they gave the table away.|我們遲到三十分鐘，訂位被取消，桌子讓給別人了。|appetite;portion
 
-@book|v.|預訂；訂（票、房）|1|food
+@book#1|v.|預訂；訂（票、房）|1|food
 I [booked] a hotel near the exhibition center for three nights.|我在展覽中心附近訂了三晚的飯店。|stay;withdraw
 The hotel is fully [booked] this weekend because of the concert.|這週末因為演唱會，飯店全部客滿。|extend;expire
 Can you [book] me a taxi to the airport for 6 a.m.?|可以幫我叫一台早上六點去機場的計程車嗎？|extend;declare
@@ -600,7 +625,7 @@ The [room service] menu is on the desk next to the TV.|客房送餐菜單放在�
 I called [room service] and asked for a sandwich and some tea.|我打給客房送餐，點了一份三明治和一些茶。|lobby;wake-up call
 The [room service] arrived in twenty minutes with our dinner.|客房送餐二十分鐘就把晚餐送來了。|vacancy;lobby
 
-@elevator|n.|電梯|1|home,site
+@elevator|n.|電梯|1|home,site,expo,shop
 Take the [elevator] to the 15th floor for the breakfast restaurant.|搭電梯到 15 樓的早餐餐廳。|lobby;suite
 The [elevator] was broken, so we carried our bags up the stairs.|電梯壞了，所以我們把行李提上樓梯。|lobby;minibar
 You need your key card to use the [elevator] after 10 p.m.|晚上十點以後要用房卡才能搭電梯。|lobby;towel
@@ -613,6 +638,9 @@ The [elevator] smells of dinner because someone took a pizza up to his flat.|電
 The [elevator] carries 1,000 kg, so we moved the parts up in three trips.|電梯載重 1,000 公斤，所以我們分三趟把零件載上去。|escalator;staircase
 Cover the walls of the [elevator] with plywood before you move the equipment in it.|用電梯搬設備之前，先用合板把內壁保護好。|escalator;platform
 Until the [elevator] is installed, workers must carry the tiles up the stairs.|電梯裝好之前，工人只能走樓梯把磁磚搬上去。|lobby;entrance
+Take the [elevator] to the fifth floor, because the machine is too heavy for the stairs.|搭電梯到五樓，因為機器太重，沒辦法走樓梯。|taxi;shuttle bus
+Press the button and wait for the [elevator]; our showroom is on the tenth floor.|按下按鈕等電梯，我們的展示間在十樓。|taxi;ferry
+Take the [elevator] and press 10; children's clothes are on the tenth floor.|搭電梯按 10，童裝在十樓。|corridor;ladder
 
 @guest|n.|房客；客人|1|expo,family
 Breakfast is free for hotel [guests], and the gym is open 24 hours.|飯店房客早餐免費，健身房 24 小時開放。|towel;suite
@@ -659,7 +687,7 @@ It takes eight hours to [charge] the car at home but only thirty minutes at a fa
 The battery is at 5 percent, so we must [charge] it before we get on the highway.|電量只剩 5%，上高速公路之前一定要充電。|park;tow
 Can I [charge] my electric scooter with an ordinary plug?|我的電動機車可以用一般插座充電嗎？|refuel;steer
 
-@towel|n.|毛巾|1|home,sport
+@towel|n.|毛巾|1|home,sport,shop
 Could you send two more [towels] to room 1208, please?|可以再送兩條毛巾到 1208 號房嗎？|lobby;vacancy
 Please hang up your [towel] if you want to use it again.|如果毛巾還要再用，請掛起來。|key card;lobby
 Bring your own [towel] because the hostel doesn't provide one.|自己帶毛巾，因為那家青年旅館不提供。|lobby;vacancy
@@ -672,6 +700,9 @@ We ran out of clean [towels], so I dried my hands on my shirt.|乾淨的毛巾�
 Bring your own [towel] to the pool, because they don't have any to dry off with.|去泳池請自備毛巾，因為那裡沒有可以擦乾身體的。|goggles;whistle
 He wiped the sweat off his face with a [towel] between sets.|組間休息時，他用毛巾擦掉臉上的汗。|racket;net
 She spread her [towel] on the sand and lay down to read.|她把毛巾鋪在沙灘上，躺下來看書。|goggles;racket
+After my shower, I dried myself with a soft [towel].|洗完澡後，我用柔軟的毛巾擦乾身體。|soap;pillow
+The hotel gives you a clean [towel] at the pool to dry off with.|飯店在泳池提供乾淨的毛巾給你擦乾身體。|swimsuit;pillow
+This [towel] is thin, but it dries wet hair very quickly.|這條毛巾很薄，但能很快擦乾濕頭髮。|comb;plastic bag
 
 @accommodation|n.|住宿|2|expo
 The company will pay for your flight and [accommodation].|公司會支付你的機票和住宿。|vacancy;lobby
@@ -727,7 +758,7 @@ All meals and drinks are included at this [resort].|這個度假村包含所有�
 Our company held its annual trip at a hot spring [resort] in Yilan.|公司在宜蘭的溫泉度假村舉辦員工旅遊。|lobby;terminal
 The [resort] is a 20-minute drive from the nearest town.|度假村離最近的小鎮要開車 20 分鐘。|lobby;minibar
 
-@extend#1|v.|延長|2|hr
+@extend#1|v.|延長|2|hr,verb,confuse
 Can I [extend] my stay for two more nights?|我可以多住兩晚嗎？|cancel;declare
 The meeting was [extended] by a day, so I need to change my flight.|會議延長一天，所以我要改機票。|cancel;board
 You can [extend] your visa once for another 30 days.|簽證可以申請延期一次，再多 30 天。|cancel;queue
@@ -737,6 +768,12 @@ If you want to [extend] your checkout time, ask at the front desk.|如果想延�
 We [extended] his probation by one month, because he had been ill for three weeks.|我們把他的試用期延長一個月，因為他病了三個星期。|cancel;shorten
 Can I [extend] my parental leave until my son is two?|我可以把育嬰假延長到兒子滿兩歲嗎？|cancel;reserve
 Her contract was [extended] for another year, so she is staying with us.|她的合約再延長一年，所以她會繼續留在公司。|cancel;expire
+We [extended] our stay by two days because the weather was so beautiful.|天氣實在太好了，我們就多待了兩天。|shorten;last
+The library has [extended] its hours until midnight during exam week.|圖書館在考試週把開放時間延長到半夜。|close;stay
+Could you [extend] the deadline by a week? We need more time for testing.|期限可以延長一週嗎？我們需要更多時間測試。|shorten;meet
+Can I [extend] my stay at the hotel by two nights?|我可以在飯店多住兩晚嗎？|intend;expend
+The library [extended] its opening hours until ten during exam week.|圖書館在考試週把開放時間延長到十點。|intend;attend
+They want to [extend] the subway line to the airport by 2030.|他們希望在 2030 年前把地鐵線延伸到機場。|expend;pretend
 
 @confirmation number|n.|確認編號；訂位代號|2
 Please give me your [confirmation number], and I'll find your reservation.|請給我您的訂位代號，我來查您的預訂。|room rate;wake-up call
@@ -812,7 +849,7 @@ You can leave [valuables] at the front desk if your room has no safe.|如果房�
 Lockers for [valuables] are available near the pool entrance.|泳池入口附近有放貴重物品的置物櫃。|vacancy;amenities
 
 # C. 交通
-@taxi|n.|計程車|1|car
+@taxi|n.|計程車|1|car,expo
 We took a [taxi] from the station because it was raining.|因為下雨，我們從車站搭計程車。|platform;toll
 Can you call a [taxi] for me? I need to be at the airport by six.|可以幫我叫台計程車嗎？我六點前要到機場。|platform;scenery
 [Taxi] drivers in Tokyo wear white gloves and open the door for you.|東京的計程車司機戴白手套，還會幫你開門。|platform;toll
@@ -822,6 +859,9 @@ Ask the [taxi] driver for a receipt so you can get reimbursed.|跟計程車司�
 The meter in the [taxi] kept going up while we sat in traffic.|我們塞在路上時，計程車的跳表一直往上跳。|van;ambulance
 You can recognize a [taxi] in Taiwan by its yellow color.|在台灣，看到黃色的車就知道是計程車。|scooter;ambulance
 I had been drinking, so I left my car there and went home by [taxi].|我喝了酒，所以把車留在那裡，搭計程車回家。|parking lot;tow truck
+Show this address to the [taxi] driver, and he will take you to the exhibition.|把這個地址給計程車司機看，他就會載你到展覽會場。|elevator;ambulance
+It was raining and the last bus had left, so we took a [taxi] back to the hotel.|當時在下雨，末班公車也開走了，所以我們搭計程車回飯店。|bus;elevator
+The [taxi] cost NT$400 from the station, and the driver gave me a receipt.|從車站搭計程車花了 400 元，司機給了我一張收據。|bicycle;elevator
 
 @subway|n.|地鐵；捷運|1|car
 The [subway] is the fastest way to get around Seoul.|地鐵是在首爾移動最快的方式。|toll;crosswalk
@@ -865,7 +905,7 @@ We [rented] two scooters for the weekend and rode around the island.|我們週�
 It's cheaper to [rent] a van for one day than to buy one.|租一天廂型車，比買一輛便宜。|repair;drive
 You must be at least 21 to [rent] a car from this company.|至少要滿 21 歲，才能向這家公司租車。|sell;repair
 
-@traffic|n.|交通；車流|1|car
+@traffic|n.|交通；車流|1|car,weather
 There was heavy [traffic] on the highway, so we were an hour late.|高速公路很塞，所以我們晚了一小時。|toll;detour
 Leave early to avoid [traffic] on the way to the airport.|早點出發，避開去機場路上的車潮。|platform;timetable
 [Traffic] in Bangkok is terrible during rush hour.|曼谷尖峰時段的交通很糟。|detour;platform
@@ -877,6 +917,9 @@ Because of the accident, [traffic] was moving very slowly.|因為車禍，車流
 There's no [traffic] at five in the morning, so the drive takes only twenty minutes.|早上五點路上沒什麼車，所以只要開二十分鐘。|parking;gasoline
 The radio gives [traffic] news every fifteen minutes for people on the road.|電台每十五分鐘播報一次路況，給在路上的人聽。|parking;speeding
 Sorry I'm late; the [traffic] on the bridge wasn't moving at all.|抱歉我遲到了，橋上的車流完全動不了。|roadside;parking
+Heavy rain slowed the [traffic], and my drive home took two hours.|大雨讓車流變慢，我開車回家花了兩個小時。|weather;internet
+The storm knocked out the lights at the crossroads, so police directed the [traffic].|暴風雨讓路口的號誌停擺，所以由警察指揮交通。|wind;flood
+There was almost no [traffic] on the streets during the typhoon, only one or two cars.|颱風期間街上幾乎沒有車流，只有一兩輛車。|rain;wind
 
 @parking|n.|停車；停車位|1|car
 Is [parking] free at the hotel, or do we have to pay?|飯店停車免費嗎，還是要付費？|toll;detour
@@ -964,7 +1007,7 @@ At [rush hour], it takes twice as long to drive across the city.|尖峰時段，
 Avoid [rush hour] and leave after 9:30, when the roads are clear.|避開尖峰時段，九點半以後再出發，那時路上比較不塞。|roadside;rest area
 The bus lane is only for buses during the morning and evening [rush hours].|早晚尖峰時段，公車道只限公車行駛。|parking lot;road trip
 
-@route|n.|路線；航線|2|ship,car,site
+@route|n.|路線；航線|2|ship,car,site,confuse
 What's the fastest [route] from the hotel to the exhibition center?|從飯店到展覽中心最快的路線是哪一條？|toll;platform
 This bus [route] goes past most of the main attractions.|這條公車路線經過大部分的主要景點。|timetable;toll
 We took the coastal [route] because the views are amazing.|我們走海岸路線，因為風景超美。|platform;lobby
@@ -979,6 +1022,7 @@ Bus [route] 12 has changed and no longer stops at the hospital.|12 路公車改�
 Walk the whole [route] from the truck to the installation room before moving day.|搬遷日之前，從卡車到安裝房間的整條路線都要走一遍。|fare;ticket
 The [route] for the crane truck avoids the old bridge because of its weight limit.|因為舊橋限重，吊車的路線要避開它。|fare;schedule
 Clear the moving [route] and lay steel plates over the drain covers.|清空搬運路線，並在排水溝蓋上鋪鋼板。|ticket;luggage
+The shortest [route] to the beach goes through the tunnel.|到海邊最短的路線要穿過隧道。|root;roof
 
 @shuttle|n.|接駁車|2|car
 A free [shuttle] runs between the hotel and the airport every 30 minutes.|飯店和機場之間每 30 分鐘有一班免費接駁車。|platform;scenery
@@ -1055,21 +1099,27 @@ Let's take a taxi [downtown] for dinner tonight.|今晚我們搭計程車去市�
 The [downtown] area is crowded on weekends, so we went early.|市中心週末很擠，所以我們早點去。|one-way;round-trip
 Most of the hotels are [downtown], near the main station.|大部分飯店都在市中心，靠近主要車站。|abroad;on time
 
-@nearby|adj./adv.|附近的；在附近|1|adj
+@nearby|adj./adv.|附近的；在附近|1|adj,adv
 Is there a pharmacy [nearby]? I need some medicine for my cold.|附近有藥局嗎？我需要感冒藥。|abroad;on time
 We had dinner at a [nearby] restaurant after the meeting.|會後我們在附近的餐廳吃晚餐。|one-way;abroad
 The hotel is close to the station, and there are many shops [nearby].|飯店離車站很近，附近有很多商店。|abroad;on time
 Our factory is in Taichung, and our biggest supplier is [nearby].|我們工廠在台中，最大的供應商就在附近。|on time;one-way
 If you get lost, ask someone [nearby] for help.|如果迷路，就向附近的人求助。|on time;one-way
 Several [nearby] villages are famous for their tea.|附近有好幾個村子以茶聞名。|one-way;duty-free
+Is there a pharmacy [nearby], or do we have to drive there?|附近有藥局嗎？還是我們得開車去？|abroad;away
+We had lunch at a [nearby] restaurant, just two minutes from the office.|我們在附近一家餐廳吃午餐，離辦公室只要兩分鐘。|distant;nearly
+She lives [nearby], so she just walks over whenever she wants to talk.|她就住附近，所以想聊天時走過來就行。|abroad;away
 
-@lost|adj.|迷路的；遺失的|1
+@lost|adj.|迷路的；遺失的|1|ship
 We got [lost] in the old town because all the streets look the same.|老城區的街道看起來都一樣，我們迷路了。|opposite;nearby
 My suitcase was [lost] during the flight, and it arrived two days later.|我的行李箱在航程中遺失，兩天後才送到。|crowded;opposite
 If you are [lost], call me and I'll come to find you.|如果迷路了，打給我，我去找你。|opposite;duty-free
 The driver got [lost] because his GPS wasn't working.|司機迷路了，因為他的 GPS 壞了。|opposite;duty-free
 A [lost] tourist asked me how to get to the station.|一位迷路的觀光客問我怎麼去車站。|duty-free;one-way
 Report [lost] passports to the police and your embassy right away.|護照遺失要馬上向警方和大使館報案。|duty-free;domestic
+One box is [lost], and the courier has no idea where it is.|有一個箱子遺失了，快遞公司完全不知道在哪裡。|heavy;sealed
+If the parcel is [lost], we will send you another one for free.|如果包裹遺失，我們會免費再寄一個給您。|early;light
+The truck driver got [lost] and had to call us for directions to the factory.|卡車司機迷路了，只好打電話問我們怎麼到工廠。|paid;hired
 
 @directions|n.|路線指引；方向|2|car
 Could you give me [directions] to the train station?|可以告訴我去火車站怎麼走嗎？|landmark;crosswalk
@@ -1123,7 +1173,7 @@ We like this [neighborhood] because there is a park and a market nearby.|我們�
 There are no convenience stores in our [neighborhood], so we have to drive to one.|我們這一帶沒有便利商店，得開車去才有。|living room;elevator
 Is this a safe [neighborhood] for children to walk to school alone?|這一帶安全嗎？小孩可以自己走路上學嗎？|staircase;apartment
 
-@landmark|n.|地標|2|car
+@landmark|n.|地標|2|car,expo
 Taipei 101 is the city's most famous [landmark].|台北 101 是這座城市最著名的地標。|intersection;platform
 Use the big temple as a [landmark] so you don't get lost.|把那座大廟當地標，就不會迷路。|crosswalk;timetable
 The taxi driver didn't know the address, so I told him a nearby [landmark].|計程車司機不知道地址，所以我告訴他附近的地標。|timetable;toll
@@ -1133,6 +1183,9 @@ Turn left at the red bridge; it's a well-known [landmark] here.|在紅橋那裡�
 Turn right at the big red temple; it's a [landmark] that every driver knows.|看到大紅廟就右轉，那是每個司機都知道的地標。|speed bump;rest area
 Before we had GPS, drivers used [landmarks] such as towers and bridges to find their way.|沒有導航的年代，駕駛靠高塔、橋梁這類地標認路。|speed limit;traffic cone
 The old gas station is a good [landmark]: when you see it, slow down and turn left.|那座舊加油站是很好的地標，看到它就減速左轉。|traffic jam;detour
+The tall white tower is a [landmark] that you can see from anywhere in the city.|那座白色高塔是地標，在市內任何地方都看得到。|souvenir;brochure
+Our booth is easy to find: use the giant robot at the entrance as a [landmark].|我們的攤位很好找，把入口的巨大機器人當地標就行了。|receipt;souvenir
+The guests wanted a photo in front of a [landmark], so we drove them to the old city gate.|客人想在地標前拍照，所以我們開車載他們到古城門。|timetable;receipt
 
 @walking distance|n.|步行可到的距離|2
 The hotel is within [walking distance] of the exhibition center.|飯店到展覽中心走路就到。|time zone;rush hour
@@ -1173,7 +1226,7 @@ The [itinerary] for the delegation includes two factory tours and a dinner.|代�
 We sent the guests a detailed [itinerary] with times, places, and phone numbers.|我們寄給客人一份詳細的行程表，附上時間、地點和電話。|audience;carpet
 There is a free afternoon in the [itinerary] so the guests can rest.|行程中留了一個自由的下午，讓客人可以休息。|slogan;beverage
 
-@destination|n.|目的地|2|ship
+@destination|n.|目的地|2|ship,car
 Japan is the most popular [destination] for Taiwanese tourists.|日本是台灣觀光客最熱門的目的地。|itinerary;admission
 We reached our [destination] after a twelve-hour journey.|經過十二小時的旅程，我們抵達目的地。|souvenir;admission
 Please enter your final [destination] on the form.|請在表格上填寫你的最終目的地。|souvenir;scenery
@@ -1182,8 +1235,11 @@ Bali has been a popular honeymoon [destination] for many years.|峇里島多年�
 Our bags were sent to the wrong [destination].|我們的行李被送到錯的目的地。|scenery;admission
 The final [destination] of this container is our customer's plant in Poland.|這個貨櫃的最終目的地是我們客戶在波蘭的工廠。|weight;signature
 Please write the [destination] port in large letters on every crate.|請在每個木箱上用大字寫上目的港。|moisture;weight
+Enter your [destination] in the navigation system, and it will show the fastest route there.|在導航系統輸入目的地，它就會顯示最快的路線。|license plate;speed limit
+After six hours of driving, we finally reached our [destination], a small town by the sea.|開了六小時的車，我們終於抵達目的地，一個海邊小鎮。|engine;detour
+"You have arrived at your [destination]," the GPS said as we parked in front of the hotel.|我們把車停在飯店前時，GPS 說：「您已抵達目的地。」|speed limit;detour
 
-@business trip|n.|出差|1|hr
+@business trip|n.|出差|1|hr,mail,service
 I'm going on a [business trip] to Germany next week.|我下週要去德國出差。|time zone;jet lag
 My boss is on a [business trip], so he can't join the meeting.|我老闆在出差，所以不能參加會議。|time zone;jet lag
 The company pays for meals and hotels during a [business trip].|出差期間的餐費和住宿由公司支付。|time zone;baggage claim
@@ -1193,6 +1249,12 @@ After the [business trip], I need to write a visit report for the customer.|出�
 You can claim overtime if you travel on a Sunday for a [business trip].|如果在星期日搭車出差，可以報加班。|vacation;honeymoon
 She goes on a [business trip] twice a month to train the staff in our Vietnam plant.|她每個月出差兩次，去訓練我們越南廠的員工。|honeymoon;vacation
 The job includes many [business trips], so candidates must be willing to travel.|這份工作常要出差，所以應徵者必須願意出遠門。|holiday;souvenir
+I will be on a [business trip] to Germany next week, so my replies may be slow.|我下週要去德國出差，回信可能會比較慢。|coffee break;day off
+During his [business trip], he answered emails from his hotel room every night.|他出差期間，每天晚上都在飯店房間回信。|job interview;lunch break
+Mr. Wu is planning a [business trip] to visit three customers in Vietnam.|吳先生正在計畫去越南出差，拜訪三位客戶。|birthday party;video call
+Our technician is on a [business trip] in Thailand, repairing two presses for a customer.|我們的技術員正在泰國出差，替客戶修兩台壓床。|lunch break;service contract
+I packed my tools and safety shoes for a five-day [business trip] to Vietnam.|我打包了工具和安全鞋，要去越南出差五天。|service report;trial run
+After a two-week [business trip], he gave the company his hotel and taxi receipts.|出差兩週後，他把飯店和計程車收據交給公司。|service report;lunch break
 
 @journey|n.|旅程；路程|2|confuse
 The [journey] from Taipei to Hualien by train takes about two hours.|從台北搭火車到花蓮的路程大約兩小時。|souvenir;scenery
@@ -1205,7 +1267,7 @@ After a [journey] of three days, the explorers reached the lake.|經過三天的
 It was a long [journey], so we slept on the bus.|路途很長，所以我們在巴士上睡覺。|travel;tourist
 They wished us a safe [journey] home after the party.|派對結束後，他們祝我們一路平安回家。|travel;tourist
 
-@vacation|n.|假期；度假|1|hr,sport
+@vacation|n.|假期；度假|1|hr,sport,family
 We're going to Okinawa for a five-day [vacation] in July.|我們七月要去沖繩度假五天。|souvenir;admission
 I'm on [vacation] next week, so please contact my colleague.|我下週休假，請聯絡我的同事。|souvenir;scenery
 How was your [vacation]? Did you get any rest?|你的假期過得如何？有好好休息嗎？|souvenir;admission
@@ -1218,8 +1280,11 @@ Please tell your team your [vacation] dates before you book a flight.|訂機票�
 We spent our summer [vacation] hiking in New Zealand.|我們暑假去紐西蘭健行。|tournament;overtime
 He never takes a [vacation] without his golf clubs.|他度假時一定會帶高爾夫球桿。|shower;medal
 A ski [vacation] is expensive, but the kids love the snow.|滑雪度假很貴，但孩子們很愛雪。|score;lane
+Our whole family goes to the beach on [vacation] for a week every August.|我們全家每年八月都會去海邊度假一週。|business;homework
+The children stay with their grandparents during the summer [vacation], when there is no school.|孩子們暑假不用上學時，會去住爺爺奶奶家。|semester;exam
+Our first [vacation] with a baby wasn't restful; we carried diapers everywhere on the island.|第一次帶寶寶度假一點都不輕鬆，我們在島上走到哪都得帶著尿布。|wedding;job
 
-@abroad|adv.|在國外；到國外|2|confuse
+@abroad|adv.|在國外；到國外|2|confuse,campus,adv
 I've never lived [abroad], but I travel for work a lot.|我從沒在國外住過，但常因工作出差。|on time;one-way
 More Taiwanese students now study [abroad] in Europe.|現在有更多台灣學生到歐洲留學。|on time;opposite
 Using your phone [abroad] can be expensive without a local SIM card.|在國外沒有當地 SIM 卡，用手機可能很貴。|on time;opposite
@@ -1229,14 +1294,23 @@ She went [abroad] for the first time when she was 25.|她 25 歲時第一次出�
 She studied [abroad] for two years, mostly in Germany.|她在國外念了兩年書，大部分時間在德國。|board;broad
 Our service team often travels [abroad] to install machines.|我們的服務團隊常出國安裝機器。|board;broad
 Have you ever lived [abroad], for example in Japan or Canada?|你曾經住過國外嗎？例如日本或加拿大。|board;broad
+She wants to study [abroad], maybe in Germany or Canada.|她想出國留學，可能去德國或加拿大。|downstairs;nearby
+He lived [abroad] for three years and came home speaking fluent French.|他在國外住了三年，回國時說得一口流利的法語。|upstairs;alone
+You need a passport to travel [abroad].|出國旅行需要護照。|upstairs;indoors
+She has never traveled [abroad]; she doesn't even have a passport.|她從沒出過國，甚至沒有護照。|upstairs;nearby
+He studied [abroad] for four years and came home speaking fluent German.|他在國外念了四年書，回國時講得一口流利德文。|online;nearby
+Before you go [abroad], check whether you need a visa.|出國之前，先確認是否需要簽證。|outdoors;downstairs
 
-@sightseeing|n.|觀光；遊覽|2
+@sightseeing|n.|觀光；遊覽|2|expo
 We have one free day for [sightseeing] after the trade show.|展覽結束後，我們有一天空檔可以觀光。|admission;souvenir
 Let's do some [sightseeing] before our flight leaves tonight.|今晚的班機起飛前，我們先去觀光一下吧。|souvenir;scenery
 The [sightseeing] bus stops at all the major attractions.|觀光巴士停靠所有主要景點。|admission;souvenir
 I was too tired from the meetings to go [sightseeing].|開完會太累了，沒力氣去觀光。|souvenir;admission
 Most of our [sightseeing] was done on foot.|我們大部分的觀光都是用走的。|scenery;admission
 Kyoto is great for [sightseeing], but it's very crowded in autumn.|京都很適合觀光，但秋天人非常多。|souvenir;admission
+The meetings end on Friday, so the guests can go [sightseeing] on Saturday.|會議星期五結束，所以客人星期六可以去觀光。|registration;marketing
+We hired a bus for a day of [sightseeing] at the lake and the old temples.|我們租了一台巴士，到湖邊和古寺遊覽一天。|advertising;training
+There was no time for [sightseeing]; we saw only the airport, the hotel and the booth.|完全沒時間觀光，我們只看到機場、飯店和攤位。|homework;registration
 
 @tour#1|n./v.|旅遊行程；參觀；導覽|1|expo
 We joined a half-day [tour] of the old city.|我們參加了舊城區的半日遊。|souvenir;scenery
@@ -1249,13 +1323,16 @@ We gave the visitors a short [tour] of the assembly area after lunch.|午餐後�
 The plant [tour] will take an hour, so please wear comfortable shoes.|工廠參觀要一小時，請穿舒適的鞋子。|brochure;accent
 At the end of the [tour], the guests asked to see the test room again.|參觀結束時，客人要求再看一次測試室。|souvenir;badge
 
-@tourist|n.|觀光客；遊客|1
+@tourist|n.|觀光客；遊客|1|expo
 The old town is full of [tourists] in the summer.|夏天老城區擠滿觀光客。|scenery;admission
 As a [tourist], you can stay in Japan for 90 days without a visa.|以觀光客身分，你可以免簽在日本待 90 天。|souvenir;admission
 This restaurant is popular with local people, not just [tourists].|這家餐廳很受當地人歡迎，不只是觀光客。|scenery;admission
 The [tourist] information center has free maps in Chinese.|旅遊服務中心有免費的中文地圖。|souvenir;admission
 Prices near the [tourist] spots are usually higher.|觀光景點附近的價格通常比較高。|scenery;admission
 Millions of foreign [tourists] visit Kyoto every year.|每年有數百萬外國觀光客造訪京都。|souvenir;admission
+The night market is full of [tourists] who come from abroad to try the food.|夜市裡滿是從國外來品嘗美食的觀光客。|receptionist;sponsor
+A [tourist] with a map and a camera asked me the way to the temple.|一位拿著地圖和相機的觀光客問我寺廟怎麼走。|supplier;sponsor
+I went there on business, not as a [tourist], so I never saw the beach or the old town.|我是去出差，不是去觀光的，所以完全沒看到海灘和老城區。|waiter;patient
 
 @attraction|n.|景點；吸引人的地方|2
 The night market is one of Taipei's biggest [attractions].|夜市是台北最熱門的景點之一。|admission;itinerary
@@ -1265,7 +1342,7 @@ We bought a city pass that covers ten [attractions].|我們買了一張涵蓋十
 The zoo is a great [attraction] for families with kids.|動物園是適合有小孩家庭的好去處。|souvenir;admission
 Some popular [attractions] require online booking in advance.|有些熱門景點需要事先線上預約。|souvenir;scenery
 
-@souvenir|n.|紀念品；伴手禮|2|expo,sport
+@souvenir|n.|紀念品；伴手禮|2|expo,sport,shop
 I bought pineapple cakes as [souvenirs] for my colleagues in Germany.|我買了鳳梨酥當作給德國同事的伴手禮。|scenery;admission
 The [souvenir] shops near the temple are very expensive.|寺廟附近的紀念品店很貴。|scenery;admission
 Don't forget to buy a [souvenir] for the kids.|別忘了幫孩子們買個紀念品。|scenery;admission
@@ -1278,6 +1355,9 @@ The guests want to buy [souvenirs] for their families before they fly home.|客�
 I bought a team scarf as a [souvenir] of the match.|我買了一條球隊圍巾，當作這場比賽的紀念品。|penalty;ticket
 The stadium has a shop that sells [souvenirs], such as cups and flags.|體育場有一間賣杯子、旗子等紀念品的商店。|score;seat
 She keeps the race number from her first marathon as a [souvenir].|她把第一次跑馬拉松的號碼布留作紀念。|whistle;rule
+I brought home a small model of the tower as a [souvenir] of my trip.|我帶了一個小塔模型回家，當作這趟旅行的紀念品。|meal;tool
+The shops near the temple sell [souvenirs] such as postcards and key rings to tourists.|寺廟附近的商店賣明信片、鑰匙圈等紀念品給觀光客。|medicine;vegetable
+She buys a magnet as a [souvenir] in every country she visits.|她每去一個國家都會買一個磁鐵當紀念品。|meal;fine
 
 @admission#1|n.|入場（費）|3|expo,film
 [Admission] to the museum is free on the first Sunday of every month.|每月第一個星期日博物館免費入場。|scenery;itinerary
@@ -1326,13 +1406,16 @@ The [local] election will choose mayors and city council members.|地方選舉�
 [Local] police asked the national government for help with the case.|當地警方請求中央政府協助辦理此案。|royal;juvenile
 [Locals] formed a group to patrol their own village at night.|當地居民組成團隊，夜間巡邏自己的村莊。|foreigner;tourist
 
-@explore|v.|探索；到處走走看看|2
+@explore|v.|探索；到處走走看看|2|verb
 We had a free afternoon, so we [explored] the old streets near the river.|我們有一個下午的空檔，所以去河邊老街逛逛。|cancel;expire
 The best way to [explore] the island is by scooter.|探索這座島最好的方式是騎機車。|rent;declare
 I want to [explore] the city on foot instead of taking a tour bus.|我想用走的探索這座城市，而不是搭遊覽車。|miss;declare
 Take some time to [explore] the area around the hotel.|花點時間探索一下飯店周邊。|cancel;withdraw
 Kids love to [explore] the caves on the beach.|孩子們喜歡探索海灘上的洞穴。|declare;cancel
 After the meetings, we had two days to [explore] Prague.|開完會後，我們有兩天可以在布拉格到處走走。|cancel;fasten
+The team is [exploring] new ways to reduce noise in the gearbox.|團隊正在探索降低齒輪箱噪音的新方法。|look;forget
+Astronauts hope to [explore] the surface of Mars one day.|太空人希望有一天能探索火星表面。|land;arrive
+Our cat [explored] every corner of the new apartment on the first day.|我們的貓第一天就把新公寓的每個角落都探索了一遍。|hide;sleep
 
 @scenery|n.|風景；景色|2|sport
 The [scenery] along the east coast is beautiful.|東海岸沿途的風景很美。|souvenir;admission
@@ -1345,7 +1428,7 @@ We rode slowly to enjoy the mountain [scenery].|我們慢慢騎，欣賞山區�
 The hike is long, but the [scenery] at the top makes it worth it.|這條健行路線很長，但山頂的風景讓一切值得。|registration;pain
 He stopped every five minutes to take photos of the [scenery].|他每五分鐘就停下來拍風景照。|speed;weight
 
-@crowded|adj.|擁擠的|1|adj,food
+@crowded|adj.|擁擠的|1|adj,food,expo,shop
 The train was so [crowded] that we had to stand for an hour.|火車太擠了，我們只好站一個小時。|local;complimentary
 Famous temples in Kyoto are very [crowded] on weekends.|京都有名的寺廟週末都很擠。|local;domestic
 Let's go early before the beach gets [crowded].|我們趁海灘人變多之前早點去吧。|local;lost
@@ -1355,6 +1438,12 @@ The museum was less [crowded] than we expected, so we saw everything.|博物館�
 The noodle shop was so [crowded] at noon that we had to share a table.|中午麵店擠到我們得跟別人併桌。|local;delicious
 Let's find a less [crowded] restaurant, where we don't have to wait for seats.|我們找一家人比較少、不用等位子的餐廳吧。|local;hungry
 The night market gets so [crowded] that people can't walk while they hold their food.|夜市擠到大家拿著食物根本走不動。|domestic;ripe
+The hall was so [crowded] on Saturday that we could hardly move.|星期六展館擠得我們幾乎動不了。|spacious;empty
+The aisle in front of our booth gets [crowded] when the product demo begins.|產品示範一開始，我們攤位前的走道就變得很擁擠。|empty;punctual
+Come on Thursday morning if you don't like [crowded] places, because few people visit then.|如果你不喜歡擁擠的地方，星期四早上來吧，那時人很少。|quiet;spacious
+The mall was so [crowded] that we could hardly move.|購物中心擠到我們幾乎動不了。|empty;quiet
+I shop on weekdays, because the stores are too [crowded] on weekends.|我都平日去購物，因為週末店裡太擠了。|empty;cheap
+The bus was [crowded], and I stood all the way with bags against my legs.|公車很擠，我一路站著，腿邊都是別人的袋子。|vacant;spacious
 
 @peak season|n.|旺季|2
 Hotel prices in Okinawa almost double during [peak season].|沖繩的飯店價格在旺季幾乎翻倍。|jet lag;time zone
@@ -1392,7 +1481,7 @@ The [guide] checked our masks before we went snorkeling.|浮潛前，嚮導檢�
 She [guided] us safely through the river rapids.|她帶領我們安全通過河流的急流。|defeat;chase
 
 # F. 行前準備、金錢與出差行政
-@pack|v.|打包（行李、貨物）；裝箱；帶上|1|ship,home
+@pack|v.|打包（行李、貨物）；裝箱；帶上|1|ship,home,expo
 I [packed] my suitcase the night before the flight.|我在搭機前一晚把行李箱打包好。|cancel;expire
 Don't forget to [pack] an umbrella; it rains a lot in Tokyo in June.|別忘了帶雨傘，東京六月常下雨。|declare;cancel
 She [packs] light and only brings a carry-on.|她行李帶得很少，只帶隨身行李。|extend;withdraw
@@ -1404,6 +1493,9 @@ The parts were badly [packed], so some of them broke on the way.|零件沒有包
 We [packed] all our books into ten boxes before the move.|搬家前，我們把書全部裝進十個箱子。|unpack;polish
 It took a week to [pack] everything in the house for the moving truck.|花了一個星期才把家裡所有東西打包好，等搬家公司的車來載。|unpack;decorate
 [Pack] the plates carefully, with paper between them.|盤子要小心打包，中間夾紙。|boil;decorate
+[Pack] comfortable shoes in your suitcase, because you will stand all day at the booth.|行李箱裡要帶一雙好走的鞋，因為你會在攤位站一整天。|greet;translate
+After the show, we [packed] the samples in wooden boxes and sent them home.|展覽結束後，我們把樣品裝進木箱寄回去。|browse;invite
+Our flight leaves at seven tomorrow, so [pack] your bags tonight.|我們的班機明天七點起飛，所以今晚就把行李打包好。|unpack;exhibit
 
 @suitcase|n.|行李箱|1
 My [suitcase] is too heavy; I need to take some things out.|我的行李箱太重了，得拿一些東西出來。|passport;ticket
@@ -1427,29 +1519,50 @@ This noodle shop is [cash] only, so I had to borrow 200 from my friend.|這家�
 Pay for the meal by card, but leave the tip in [cash].|餐費刷卡，但小費請留現金。|scenery;luggage
 Most stalls at the night market take only [cash], but some accept mobile payment now.|夜市大多數攤位只收現金，但現在有些也接受行動支付。|baggage claim;scenery
 
-@adapter|n.|轉接頭|2
+@adapter|n.|轉接頭|2|confuse
 You need a plug [adapter] because the outlets in the UK are different.|你需要插頭轉接頭，因為英國的插座不一樣。|voucher;souvenir
 I forgot my [adapter], so I couldn't charge my laptop in Germany.|我忘了帶轉接頭，所以在德國沒辦法幫筆電充電。|voucher;souvenir
 Most hotels lend [adapters] at the front desk for free.|大部分飯店櫃台可以免費借轉接頭。|voucher;souvenir
 A universal [adapter] works in more than 150 countries.|萬用轉接頭在超過 150 個國家都能用。|voucher;souvenir
 The [adapter] got very hot, so I unplugged it.|轉接頭變得很燙，所以我把它拔掉了。|voucher;souvenir
 Taiwan and Japan use the same plugs, so you won't need any [adapter] there.|台灣和日本用一樣的插頭，所以在那裡不需要轉接頭。|voucher;souvenir
+You need a plug [adapter] to charge your phone in Europe.|在歐洲幫手機充電，你需要插頭轉接頭。|adopter;advisor
+This [adapter] lets you connect old headphones to a new phone.|這個轉接頭可以讓你把舊耳機接到新手機上。|adopter;chapter
+The hotel lent me an [adapter] because my plug didn't fit the wall socket.|因為我的插頭插不進牆上的插座，飯店借了我一個轉接頭。|adopter;advisor
 
-@currency|n.|貨幣|2
+@currency|n.|貨幣|2|buy,shop,news
 The local [currency] in Thailand is the baht.|泰國的當地貨幣是泰銖。|voucher;fare
 You can exchange foreign [currency] at the bank or at the airport.|你可以在銀行或機場兌換外幣。|voucher;fare
 Prices on the menu are in US dollars, not local [currency].|菜單上的價格是美元，不是當地貨幣。|voucher;scenery
 The euro is the [currency] of most countries in the European Union.|歐元是大部分歐盟國家的貨幣。|voucher;fare
 A strong home [currency] makes traveling abroad much cheaper.|本國貨幣強勢，出國旅遊就便宜很多。|voucher;fare
 Some credit cards charge a fee when you pay in a foreign [currency].|有些信用卡用外幣付款時會收手續費。|voucher;fare
+Please state the [currency] of your quote: is it US dollars or euros?|請註明報價的幣別：是美元還是歐元？|quantity;address
+The contract lets us pay in our own [currency], so we don't need to buy dollars.|合約讓我們用本國貨幣付款，所以不需要買美元。|warehouse;language
+The supplier changed the [currency] on the invoice from yen to US dollars.|供應商把發票上的幣別從日圓改成美元。|weight;signature
+The yen is the [currency] of Japan.|日圓是日本的貨幣。|language;capital
+You need local [currency] to pay here, because the stall doesn't take cards.|在這裡付錢需要當地貨幣，因為這攤不收信用卡。|language;map
+I changed my dollars into the local [currency] at the airport.|我在機場把美元換成當地貨幣。|language;souvenir
+The euro is the common [currency] of many European countries.|歐元是許多歐洲國家的共同貨幣。|passport;language
+The country's [currency] lost half its value against the dollar in one year.|該國貨幣一年內對美元貶值一半。|language;population
+The central bank sold dollars to stop its own [currency] from weakening.|央行拋售美元，以阻止本國貨幣走弱。|harvest;factory
 
-@exchange rate|n.|匯率|2
+@exchange rate|n.|匯率|2|buy,expo,shop,news
 The [exchange rate] today is 31.5 NT dollars to one US dollar.|今天的匯率是一美元兌 31.5 元台幣。|per diem;time zone
 Airports usually have a worse [exchange rate] than banks in the city.|機場的匯率通常比市區銀行差。|time zone;per diem
 Check the [exchange rate] before you change money.|換錢前先查一下匯率。|room rate;time zone
 Because of the weak yen, the [exchange rate] makes Japan cheap right now.|因為日圓弱勢，現在的匯率讓日本很便宜。|room rate;time zone
 My credit card used a better [exchange rate] than the currency counter.|我的信用卡匯率比換匯櫃台好。|room rate;time zone
 Expense reports must use the [exchange rate] on the date of the receipt.|出差報帳必須用收據日期當天的匯率。|room rate;time zone
+We quote in US dollars, so a change in the [exchange rate] affects our profit in NT dollars.|我們用美元報價，所以匯率變動會影響我們的台幣利潤。|speed limit;lunch menu
+If the [exchange rate] moves more than 3% from today's 32 NT dollars per US dollar, we will adjust the price.|如果匯率偏離今天的一美元兌 32 元台幣超過 3%，我們就會調整價格。|minimum wage;delivery date
+The yen fell, and the better [exchange rate] made our Japanese bearings ten percent cheaper.|日圓下跌，匯率變好，讓我們的日本軸承便宜了一成。|weather forecast;lead time
+At today's [exchange rate], one US dollar buys about thirty Taiwan dollars.|以今天的匯率，一美元大約可換三十元新台幣。|opening hours;booth number
+Our prices in euros may change if the [exchange rate] moves by more than 3%.|如果匯率變動超過 3%，我們的歐元報價可能會調整。|floor plan;company history
+Today the [exchange rate] is 32 Taiwan dollars to one US dollar.|今天的匯率是 32 元台幣兌 1 美元。|sales tax;regular price
+The airport gives a poor [exchange rate], so change your money at a bank in the city.|機場的匯率不好，所以到市區的銀行換錢吧。|tax refund;boarding pass
+The [exchange rate] moved from 30 to 33 Taiwan dollars for one US dollar.|匯率從 30 元新台幣兌一美元變成 33 元。|interest rate;share price
+A better [exchange rate] makes the country cheaper for tourists who bring dollars.|更有利的匯率讓帶著美元的觀光客覺得該國更便宜。|share price;tax return
 
 @withdraw#1|v.|提領（現金）|2
 I [withdrew] 10,000 yen from an ATM at the convenience store.|我在便利商店的提款機領了一萬日圓。|extend;board
@@ -1459,7 +1572,7 @@ Let's [withdraw] some cash before we go to the night market.|去夜市前我們�
 I tried to [withdraw] money, but the machine kept my card.|我想領錢，但提款機把我的卡吃掉了。|declare;extend
 It's cheaper to [withdraw] local currency than to exchange cash at the airport.|直接領當地貨幣比在機場換現金便宜。|extend;reimburse
 
-@expense|n.|費用；開銷|2|hr,news
+@expense|n.|費用；開銷|2|hr,news,confuse
 The company covers all travel [expenses], including taxis.|公司負擔所有差旅費用，包括計程車。|souvenir;scenery
 Keep your receipts so you can claim your [expenses] later.|保留收據，之後才能申報費用。|souvenir;scenery
 Hotels are the biggest [expense] on a trip to Tokyo.|飯店是去東京旅行最大的開銷。|souvenir;scenery
@@ -1472,8 +1585,11 @@ HR checks every [expense] over $100 before the money is paid back.|超過 100 �
 Rent is the shop's largest [expense], and it eats up a third of sales.|房租是這家店最大的費用，吃掉三分之一的銷售額。|asset;profit
 Do not add the repair to the value of the machine; record it as an [expense] this month.|修理費不要加到機器的價值裡，直接列為這個月的費用。|asset;income tax
 The airline reported a loss, because fuel [expenses] doubled.|這家航空公司出現虧損，因為燃油費用增加了一倍。|earnings;savings
+Rent is our biggest monthly [expense], followed by food.|房租是我們每個月最大的開銷，其次是伙食費。|expand;expanse
+Keep the taxi receipt so you can claim it as a travel [expense].|計程車收據要留著，才能報銷差旅費。|expanse;expand
+We cut down on eating out to reduce our living [expenses].|為了減少生活開銷，我們少吃外食了。|expanse;expert
 
-@insurance|n.|保險|2|ship,hr,med
+@insurance|n.|保險|2|ship,hr,med,expo,safety,family,car
 Buy travel [insurance] in case you get sick abroad.|買旅遊保險，以防在國外生病。|voucher;scenery
 The rental car comes with basic [insurance], but you can pay for more.|租車附基本保險，但你可以加購。|scenery;admission
 My credit card includes free travel [insurance] if I use it to buy the ticket.|如果用信用卡買機票，就附免費旅遊保險。|scenery;admission
@@ -1488,6 +1604,7 @@ Part of your salary goes to [insurance], so you will be paid if you are hurt.|�
 Does your [insurance] pay for the ambulance, or only for the hospital?|你的保險會給付救護車的費用嗎？還是只給付住院？|symptom;surgery
 Show your [insurance] card at the front desk before you see the doctor.|看醫生之前，請先在櫃檯出示健保卡。|birthday;symptom
 Because she had travel [insurance], her broken leg in Italy cost her nothing.|因為有保旅遊險，她在義大利摔斷腿沒有花到半毛錢。|medicine;luggage
+Buy [insurance] for the machine, so we get our money back if it is damaged on the way.|替機器買保險，萬一運送途中受損，我們才能拿到賠償。|lighting;publicity
 
 @pharmacy|n.|藥局；藥妝店|2|med
 Is there a [pharmacy] near the hotel? I need something for a headache.|飯店附近有藥局嗎？我需要頭痛藥。|embassy;lobby
@@ -1500,7 +1617,7 @@ The clinic doesn't sell medicine, so take the prescription to the [pharmacy] nex
 The [pharmacy] in the hospital gives you your medicine after you pay.|付完錢後，醫院的藥局會把藥給你。|ambulance;ward
 Is there a [pharmacy] open at night? My son needs something for his fever.|晚上有藥局開著嗎？我兒子需要退燒藥。|gym;ward
 
-@queue|n./v.|隊伍；排隊|2|shop,food
+@queue|n./v.|隊伍；排隊|2|shop,food,expo
 There was a long [queue] at immigration, so we waited 40 minutes.|入境審查排了很長的隊，我們等了 40 分鐘。|voucher;scenery
 People in Japan [queue] politely for the train.|日本人搭車時會有禮貌地排隊。|cancel;withdraw
 Please join the [queue] on the left if you have an e-ticket.|如果你有電子票，請排左邊的隊伍。|voucher;scenery
@@ -1513,8 +1630,11 @@ Which [queue] is for people who want to pay in cash?|想付現的人要排哪一
 The [queue] for the ramen shop went all the way around the corner.|那家拉麵店的隊伍一直排到轉角。|voucher;recipe
 We [queued] for forty minutes outside the restaurant before we got a table.|我們在餐廳外排了四十分鐘才有位子。|declare;digest
 If you order on the app, you can skip the [queue] and just pick up your drink.|用 app 點餐就不用排隊，直接取飲料就好。|scenery;tray
+The [queue] for tickets was so long that it went out the door and around the corner.|買票的隊伍太長，一路排到門外還轉過街角。|elevator;brochure
+Visitors had to [queue] for half an hour to try the new game.|參觀者得排隊半小時才能試玩新遊戲。|applaud;advertise
+A man jumped the [queue], and the people waiting behind him got angry.|有個男人插隊，在他後面等的人都很生氣。|audience;speech
 
-@expire|v.|到期；失效|2|rd,med,buy
+@expire|v.|到期；失效|2|rd,med,buy,shop
 My passport [expires] in March, so I need to renew it before the trip.|我的護照三月到期，所以出發前要換新。|extend;declare
 The visa [expired] while he was still in the country, so he paid a fine.|他還在那個國家時簽證就過期了，所以繳了罰款。|declare;fasten
 This train pass [expires] seven days after you first use it.|這張火車通票在首次使用後七天失效。|fasten;withdraw
@@ -1548,13 +1668,16 @@ We like this apartment, so we'll [renew] the lease for another year.|我們喜�
 The landlord won't [renew] our lease because his son is going to live here.|房東不跟我們續約，因為他兒子要搬來住。|clean;decorate
 If you don't [renew] the contract by May, you must move out in June.|如果你五月前沒續約，六月就必須搬走。|paint;break
 
-@roaming|n.|（國際）漫遊|3
+@roaming|n.|（國際）漫遊|3|call
 Turn off data [roaming] before you land, or you may get a huge phone bill.|降落前先關掉數據漫遊，不然可能收到很貴的帳單。|insurance;currency
 [Roaming] charges in Japan are high, so I bought a local SIM card.|在日本漫遊費很高，所以我買了當地 SIM 卡。|insurance;currency
 My phone plan includes free [roaming] in 30 countries.|我的手機方案含 30 個國家免費漫遊。|currency;admission
 I forgot about [roaming] and paid 5,000 NT dollars for one week of data.|我忘了漫遊這件事，結果一週的數據付了五千元台幣。|currency;admission
 Buy a [roaming] package from your carrier before you go abroad.|出國前向電信業者購買漫遊方案。|currency;admission
 With an eSIM, you don't need to pay for [roaming] at all.|用 eSIM 的話，就完全不用付漫遊費。|currency;admission
+Turn on [roaming] if you need mobile data in another country.|如果在國外需要行動數據，請打開漫遊。|subtitle;mute
+I turned off [roaming] and used only the hotel Wi-Fi during my trip to Korea.|去韓國旅行時，我關掉漫遊，只用飯店的無線網路。|recording;parking
+Without [roaming], your Taiwanese phone won't work on a foreign network.|沒有漫遊，你的台灣手機就無法使用國外網路。|recording;subtitle
 
 @reimburse|v.|報銷；歸還（代墊費用）|3|hr,med
 The company will [reimburse] you for taxis and meals during the trip.|公司會報銷你出差期間的計程車費和餐費。|declare;extend
@@ -1591,3 +1714,581 @@ The [embassy] can help you if you are arrested or seriously ill abroad.|如果�
 Protesters threw paint at the gate of the foreign [embassy].|抗議者朝外國大使館的大門潑漆。|treaty;ambassador
 The [embassy] was closed when the two countries cut diplomatic ties.|兩國斷交時，大使館關閉了。|territory;ambassador
 The writer ran into the [embassy] and asked for political asylum.|這位作家跑進大使館，請求政治庇護。|ambassador;census
+
+@airport|n.|機場|1|ship,expo,weather
+Her plane lands at nine, so I'll be waiting for her at the [airport].|她的飛機九點降落，所以我會在機場等她。|harbor;campsite
+We got to the [airport] three hours before our flight to check our bags.|我們在班機起飛前三小時就到機場託運行李。|museum;harbor
+The [airport] has two runways, but one is closed for repairs.|這座機場有兩條跑道，但其中一條因整修關閉。|train station;theme park
+How long does it take to get through security at this [airport]?|在這座機場過安檢要花多久時間？|bus stop;village
+Dozens of planes were stuck at the [airport] because of the heavy snow.|因為大雪，數十架飛機困在機場。|harbor;train station
+The new [airport] will have a third terminal and forty more boarding gates.|新機場會有第三航廈，並多出四十個登機門。|castle;department store
+Air cargo must be at the [airport] six hours before the plane takes off.|空運貨物必須在飛機起飛前六小時送到機場。|harbor;railway station
+We drove to the [airport] to pick up the parts that came on this morning's flight.|我們開車去機場，領取今天早上班機運來的零件。|harbor;gas station
+Fog closed the [airport], so no planes could land and our parts came a day late.|大霧讓機場關閉，飛機無法降落，所以我們的零件晚了一天到。|seaport;post office
+I'm going to the [airport] to pick up two customers whose plane lands at five.|我要去機場接兩位客戶，他們的班機五點降落。|harbor;museum
+Get to the [airport] two hours early, because you still have to go through security.|提早兩小時到機場，因為你還要通過安檢。|restaurant;harbor
+Their flight was canceled, so the guests spent the night at the [airport].|班機取消了，客人只好在機場過夜。|factory;restaurant
+The [airport] closed because of strong winds, and all flights were canceled.|因為強風，機場關閉，所有航班都取消了。|harbor;museum
+Snow covered the runways at the [airport] this morning.|今天早上雪蓋住了機場跑道。|train station;harbor
+Our plane couldn't land in the fog, so it flew to another [airport].|因為有霧，我們的飛機無法降落，只好飛到另一座機場。|bus stop;harbor
+
+@hotel|n.|飯店；旅館|1|expo
+Our [hotel] has a front desk that is open all night for guests who arrive late.|我們的飯店櫃檯整晚都開著，方便晚到的房客。|temple;museum
+I left my suitcase in my room at the [hotel] and went out for dinner.|我把行李箱留在飯店房間，然後出去吃晚餐。|airport;theme park
+How many nights are you staying at the [hotel]?|你要在飯店住幾個晚上？|museum;department store
+The [hotel] gave us a room on the tenth floor with two double beds.|飯店給了我們一間在十樓、有兩張雙人床的房間。|airline;temple
+We checked out of the [hotel] at eleven and left our bags at the front desk.|我們十一點從飯店退房，把行李寄放在櫃檯。|museum;airport
+This [hotel] changes the sheets and towels every day.|這家飯店每天都會更換床單和毛巾。|train station;castle
+We booked three rooms at a [hotel] within walking distance of the exhibition.|我們在走路就能到展場的飯店訂了三間房。|temple;parking lot
+The guests will check in at the [hotel] at three and rest before dinner.|客人三點會在飯店辦理入住，晚餐前先休息。|restaurant;night market
+Our [hotel] is so noisy that I couldn't sleep, so I asked for another room.|我們的飯店太吵，我睡不著，所以要求換房間。|factory;restaurant
+
+@fly|v.|飛；搭飛機|1
+We will [fly] from Taipei to Singapore on Sunday evening.|我們星期天晚上會從台北飛新加坡。|hike;pack
+My grandmother is afraid to [fly], so she always takes the train.|我奶奶怕搭飛機，所以總是搭火車。|swim;cook
+It's faster to [fly] to Kinmen than to go by boat.|去金門搭飛機比坐船快。|walk;swim
+Have you ever [flown] in a helicopter over the mountains?|你搭過直升機飛越山區嗎？|sail;hike
+The plane was [flying] at ten thousand meters when we hit some rough air.|飛機在一萬公尺高空飛行時，我們遇到了亂流。|park;sail
+I [flew] to London last week, and the cabin crew were very kind.|我上週搭飛機去倫敦，空服員都很親切。|drive;walk
+
+@traveler|n.|旅客|1
+Many [travelers] slept on the airport floor after their flights were canceled.|班機取消後，許多旅客睡在機場地板上。|thief;villager
+Every [traveler] who enters the country must show a passport to the officer.|每位入境該國的旅客都必須向官員出示護照。|villager;customs officer
+This phone app helps [travelers] find a cheap place to stay in a new city.|這個手機 app 幫旅客在陌生的城市找到便宜住處。|villager;landlord
+The guidebook tells [travelers] what to see and where to stay in Rome.|這本旅遊指南告訴旅客在羅馬該看什麼、該住哪裡。|local;thief
+Smart [travelers] learn a few local words before they leave home for a foreign country.|聰明的旅客會在出國前學幾個當地的單字。|villager;host
+The hostel is popular with young [travelers] who want to meet people from other countries.|這家青年旅舍很受想認識外國人的年輕旅客歡迎。|villager;thief
+
+@passport control|n.|護照查驗；海關護照檢查處|1
+We waited an hour at [passport control] before an officer stamped our passports.|我們在護照查驗處等了一小時，官員才幫我們蓋章。|baggage claim;duty-free shop
+At [passport control], the officer asked how long I planned to stay in the country.|在護照查驗處，官員問我打算在該國停留多久。|baggage claim;currency exchange
+After you land, go through [passport control] first and then pick up your bags.|降落後先通過護照查驗，再去領行李。|takeoff;check-in counter
+The officer at [passport control] compared my face with the photo in my passport.|護照查驗處的官員把我的臉和護照上的照片做比對。|baggage claim;currency exchange
+Citizens can use the fast electronic gates at [passport control].|本國公民可以在護照查驗處使用快速電子通關閘門。|room service;baggage claim
+He was stopped at [passport control] because his visa had expired.|他因為簽證過期，在護照查驗處被攔下。|baggage claim;room service
+
+@single room|n.|單人房|1
+I'm traveling alone, so a [single room] is enough for me.|我一個人旅行，所以單人房就夠了。|double room;conference room
+The [single room] has only one narrow bed and a small desk.|這間單人房只有一張窄床和一張小書桌。|twin room;waiting room
+My boss and I don't want to share, so please book two [single rooms].|我和主管不想共住一間，所以請訂兩間單人房。|twin room;double room
+There were two of us, but the hotel gave us a [single room] by mistake.|我們有兩個人，飯店卻誤給了我們一間單人房。|double room;twin room
+A [single room] is cheaper than a double, but it's only for one guest.|單人房比雙人房便宜，但只能住一位房客。|twin room;lobby
+If your friend comes too, you'll need a bigger room than this [single room].|如果你朋友也來，你就需要比這間單人房更大的房間。|lounge;double room
+
+@double room|n.|雙人房|1
+My wife and I would like a [double room] with one large bed.|我和太太想要一間有一張大床的雙人房。|single room;twin room
+The couple booked a [double room] so they could sleep in the same bed.|那對夫妻訂了雙人房，這樣可以睡同一張床。|twin room;single room
+A [double room] sleeps two people, so three of you won't fit.|雙人房可住兩人，所以你們三個人住不下。|single room;conference room
+The price of a [double room] is the same for one guest or two.|雙人房的價格住一人或兩人都一樣。|waiting room;single room
+We asked for one big bed, and they gave us a lovely [double room].|我們要求一張大床，他們就給了我們一間很棒的雙人房。|twin room;conference room
+Since my husband is joining me, can I change my single to a [double room]?|因為我先生要一起來，我可以把單人房換成雙人房嗎？|single room;fitting room
+
+@non-smoking room|n.|禁菸房|1
+I can't stand the smell of cigarettes, so please give me a [non-smoking room].|我受不了菸味，所以請給我禁菸房。|smoking area;single room
+Guests who light a cigarette in a [non-smoking room] must pay a cleaning fee.|房客若在禁菸房點菸，必須支付清潔費。|smoking area;parking lot
+My son has asthma and smoke makes it worse, so we always ask for a [non-smoking room].|我兒子有氣喘，菸味會讓病情加重，所以我們總是要求禁菸房。|smoking area;twin room
+This is supposed to be a [non-smoking room], but there's an ashtray on the table.|這裡應該是禁菸房，桌上卻有菸灰缸。|smoking area;double room
+All the [non-smoking rooms] were taken, and the one we got smelled of cigarettes.|禁菸房全滿了，我們拿到的那間有菸味。|smoking area;tour bus
+If you want to smoke, go outside, because you are staying in a [non-smoking room].|如果你想抽菸請到外面，因為你住的是禁菸房。|smoking area;single room
+
+@breakfast included|phr.|含早餐|1
+The room is 2,800 dollars a night, [breakfast included], so we can eat before we leave.|房價一晚 2,800 元，含早餐，所以我們可以吃完再出發。|sold out;tax-free
+Is [breakfast included], or do we need to find a café in the morning?|有含早餐嗎？還是我們早上得自己找咖啡廳？|Wi-Fi;sold out
+We chose the plan with [breakfast included] because the buffet here is famous.|我們選了含早餐的方案，因為這裡的自助餐很有名。|late checkout;free parking
+With [breakfast included], you just show your room number at the restaurant at 7 a.m.|方案含早餐的話，早上七點到餐廳報房號就行了。|airport pickup;late checkout
+The website said "[breakfast included]," but they charged us for the eggs and coffee.|網站上寫「含早餐」，他們卻跟我們收蛋和咖啡的錢。|free parking;no vacancy
+If you book a room without [breakfast included], the morning buffet costs extra.|如果你訂的房間不含早餐，早上的自助餐要另外付費。|free parking;late checkout
+
+@window seat|n.|靠窗座位|1
+I like a [window seat] because I can look at the clouds and lean on the wall to sleep.|我喜歡靠窗座位，因為可以看雲，還能靠著機身睡覺。|aisle seat;tray table
+From my [window seat], I could see the whole city as we landed.|降落時，我從靠窗的座位看到了整座城市。|aisle seat;baggage claim
+The trouble with a [window seat] is climbing over two people to reach the restroom.|靠窗座位的麻煩是要跨過兩個人才能去洗手間。|aisle seat;boarding pass
+My daughter wants the [window seat] so she can watch the plane take off.|我女兒想坐靠窗座位，這樣就能看飛機起飛。|aisle seat;overhead bin
+Seat 12A is a [window seat], so you'll get a great view of the mountains.|12A 是靠窗座位，所以你可以好好欣賞山景。|aisle seat;boarding gate
+Whoever has the [window seat] should open the shade during landing.|坐靠窗座位的人在降落時應該打開遮光板。|aisle seat;overhead bin
+
+@aisle seat|n.|走道座位|1
+I have long legs, so I ask for an [aisle seat] and stretch them out into the walkway.|我腿很長，所以會要求走道座位，把腿伸到走道上。|window seat;overhead bin
+With an [aisle seat], you can get up without bothering anyone.|坐走道座位，你起身時就不會打擾到任何人。|window seat;overhead bin
+People in [aisle seats] often get bumped by the food cart as it passes.|坐走道座位的人常被經過的餐車撞到。|window seat;baggage claim
+He chose an [aisle seat] because he goes to the restroom a lot on long flights.|他選了走道座位，因為他搭長途班機時常去洗手間。|window seat;escalator
+You can't see much outside from an [aisle seat], but it's easy to stand up.|從走道座位看不太到外面，但起身很方便。|window seat;exchange rate
+If you're in a hurry, book an [aisle seat] near the front to get off quickly.|如果你趕時間，就訂前排的走道座位，下機比較快。|window seat;exchange rate
+
+@round-trip ticket|n.|來回票|1
+A [round-trip ticket] covers both going there and coming back.|來回票包含去程和回程。|one-way ticket;boarding pass
+I'm coming back on Friday, so I bought a [round-trip ticket].|我星期五會回來，所以買了來回票。|one-way ticket;parking ticket
+Is a [round-trip ticket] cheaper than buying two one-way tickets?|來回票會比買兩張單程票便宜嗎？|speeding ticket;luggage tag
+She moved to Canada for good, so she didn't need a [round-trip ticket].|她是永久搬去加拿大，所以不需要來回票。|one-way ticket;moving company
+With my [round-trip ticket], the return flight is on June 10.|我的來回票回程班機是六月十日。|one-way ticket;parking ticket
+The officer wanted to see my [round-trip ticket] as proof that I would go home.|官員要看我的來回票，證明我會回國。|one-way ticket;luggage tag
+
+@lost luggage|n.|行李遺失|1
+My suitcase never arrived, so I went to the [lost luggage] counter to report it.|我的行李箱一直沒到，所以我去行李遺失櫃檯申報。|duty-free;currency exchange
+The airline paid me for the [lost luggage] after searching for two weeks.|航空公司找了兩週後，賠償了我遺失的行李。|hand luggage;hotel room
+Does your insurance cover [lost luggage] if the airline can't find your bags?|如果航空公司找不到你的行李，你的保險有理賠行李遺失嗎？|motion sickness;hand luggage
+To make a claim for [lost luggage], you need your bag tag and a list of what was inside.|要申請行李遺失理賠，你需要行李條和內容物清單。|jet lag;overtime
+Put your name on your bag, because [lost luggage] without a name is hard to return.|包包要寫上名字，因為遺失的行李沒有名字就很難歸還。|jet lag;legroom
+After hours of phone calls, they found my [lost luggage] at an airport in another country.|打了好幾個小時的電話後，他們在另一個國家的機場找到我遺失的行李。|window seat;jet lag
+
+@train station|n.|火車站|1
+We ran to platform 4 of the [train station], but the train had already left.|我們跑到火車站的第四月台，但火車已經開走了。|airport;department store
+There are lockers in the [train station] next to the platforms.|火車站的月台旁邊有置物櫃。|harbor;airport
+The express from Tainan arrives at the main [train station] at 6:15.|台南來的特快車 6:15 抵達火車總站。|parking lot;airport
+Take me to the [train station], please. I have to catch the 8:30 express to Hualien.|請載我到火車站，我要趕 8:30 往花蓮的特快車。|harbor;airport
+You can buy a boxed lunch at the [train station] and eat it once the train starts moving.|你可以在火車站買便當，等火車開動後再吃。|gas station;harbor
+The tracks behind the old [train station] haven't been used in years.|舊火車站後面的鐵軌已經好幾年沒用了。|police station;airport
+
+@north|n./adj.|北方（的）|1|weather
+Taipei is in the [north] of Taiwan, and Kaohsiung is at the other end.|台北在台灣北部，高雄則在另一端。|south;west
+Bears that live in the far [north] are used to ice and snow.|住在極北之地的熊習慣冰雪。|left;middle
+Japan's biggest cities are on Honshu; Hokkaido is the cold island to the [north].|日本最大的幾個城市都在本州，北海道則是北邊那座寒冷的島。|south;left
+We drove [north] from Italy into Switzerland.|我們從義大利往北開進瑞士。|south;home
+In winter, the cold wind from the [north] brings low temperatures to Taiwan.|冬天時，來自北方的冷風為台灣帶來低溫。|south;inside
+Norway is [north] of Germany, so its summer nights are much shorter.|挪威在德國北方，所以夏天的夜晚短得多。|south;inside
+Cold air is moving down from the [north], so it will be chilly tomorrow.|冷空氣正從北方南下，所以明天會很冷。|equator;south
+The [north] side of the mountain gets less sun, so the snow stays there longer.|山的北面日照比較少，所以雪留得比較久。|south;sunny
+Taipei is in the [north] of Taiwan, so its winters are cooler than Kaohsiung's.|台北在台灣北部，所以冬天比高雄涼。|south;middle
+
+@south|n./adj.|南方（的）|1|weather
+We're going [south] to Kaohsiung this weekend, away from the cold rain in Taipei.|我們這週末要南下高雄，避開台北的冷雨。|north;abroad
+Kenting, with its warm beaches, is in the far [south] of Taiwan.|擁有溫暖海灘的墾丁位於台灣最南端。|north;middle
+Every autumn, birds from Siberia fly [south] to escape the cold.|每年秋天，西伯利亞的鳥會往南飛避寒。|north;upstairs
+Mexico is [south] of the United States, and Canada is on the opposite side.|墨西哥在美國南方，加拿大則在相反的一邊。|north;outside
+If north is behind you, then you are facing [south].|如果北方在你背後，你就是面向南方。|east;west
+Australia is so far [south] that Christmas there comes in summer.|澳洲在很南邊，所以那裡的聖誕節是在夏天。|north;late
+Many birds fly [south] in autumn to escape the cold winter.|許多鳥秋天會往南飛，躲避寒冷的冬天。|north;upward
+Kenting, at the [south] end of Taiwan, is warm even in January.|墾丁在台灣最南端，連一月都很溫暖。|north;middle
+Penguins live near the [South] Pole, not in the Arctic.|企鵝住在南極附近，不是北極。|west;north
+
+@east|n./adj.|東方（的）|1|weather
+The sun rises in the [east], so our balcony gets light early in the morning.|太陽從東方升起，所以我們的陽台一大早就有陽光。|west;north
+Hualien is on the [east] coast of Taiwan, facing the Pacific Ocean.|花蓮位於台灣東海岸，面向太平洋。|west;front
+Fly [east] from Taiwan across the Pacific, and you'll reach North America.|從台灣往東飛越太平洋，就會到北美洲。|west;abroad
+We got up at five to look [east] and watch the sunrise.|我們五點起床，往東看日出。|west;south
+On a normal map, north is at the top and [east] is on the right.|一般地圖上，北方在上方，東方在右邊。|west;south
+New York is in the [east] of the United States, on the Atlantic side.|紐約位於美國東部，靠大西洋那一側。|west;center
+We faced [east] and waited on the beach for the sun to rise.|我們面向東方，在海灘上等太陽升起。|west;upward
+In the morning, sunlight comes in through the [east] window of my room.|早上陽光會從我房間朝東的窗戶照進來。|west;north
+
+@west|n./adj.|西方（的）|1|weather
+We sat on the beach and faced [west] to watch the sun go down.|我們坐在沙灘上，面向西方看夕陽。|east;home
+California is on the [west] coast of the United States, next to the Pacific.|加州位於美國西岸，緊鄰太平洋。|east;top
+The afternoon sun shines straight into rooms that face [west].|午後的陽光會直射進朝西的房間。|east;north
+Taichung is in the [west] of Taiwan, across the mountains from Hualien.|台中在台灣西部，和花蓮隔著山脈相望。|east;sea
+The boat left Taiwan and sailed [west] across the strait to Penghu.|船離開台灣，向西航行越過海峽到澎湖。|east;downstairs
+If you are facing north, [west] is on your left.|如果你面向北方，西方就在你的左邊。|east;south
+The sun went down in the [west], and the sky turned red.|太陽從西邊落下，天空變紅了。|east;north
+Taichung is on the [west] side of Taiwan, facing the Taiwan Strait.|台中在台灣西邊，面向台灣海峽。|east;north
+From the [west] window of my office, I can watch the sunset every evening.|從我辦公室朝西的窗戶，每天傍晚都能看日落。|east;south
+
+@turn left|phr.|左轉|1|car
+The bakery is on the left side of the main road, so [turn left] into its parking lot.|麵包店在大馬路的左邊，所以左轉進它的停車場。|turn right;go straight
+You're heading north and the lake is to the west, so [turn left] here.|你正往北走，湖在西邊，所以在這裡左轉。|turn right;go straight
+At the end of the road, [turn left], because the street on the right is a dead end.|到路底左轉，因為右邊那條街是死巷。|turn right;go straight
+You can't [turn left] here; you can only go straight or right.|這裡不能左轉，只能直走或右轉。|turn right;go straight
+I [turned left] by mistake when the guide told us to go right.|導遊叫我們往右走，我卻不小心左轉了。|turn right;fall asleep
+Move into the left lane now if you want to [turn left] at the light.|如果你要在紅綠燈左轉，現在就切到左車道。|turn right;run out
+Get into the left lane and use your left signal before you [turn left].|左轉之前，先切到左側車道並打左方向燈。|turn right;go straight
+Scooters can't [turn left] directly here; they must stop in the waiting box and go in two steps.|機車在這裡不能直接左轉，必須停在待轉區兩段式左轉。|turn right;speed up
+We are heading north, so [turn left] at the bank if you want to go west.|我們正往北走，如果要往西，就在銀行那裡左轉。|turn right;go straight
+
+@turn right|phr.|右轉|1
+The temple is on the right side of this road, so [turn right] at its red gate.|寺廟在這條路的右邊，所以在它的紅色大門右轉。|turn left;go straight
+You're driving north and the beach is to the east, so [turn right] at the light.|你正往北開，海灘在東邊，所以在紅綠燈右轉。|turn left;go straight
+Don't go left at the bank. [Turn right] and you'll see our hotel.|到銀行不要往左走，右轉就會看到我們的飯店。|turn left;get lost
+Get into the right lane early, because we need to [turn right] soon.|早點切到右車道，因為我們很快就要右轉。|turn left;go straight
+The road on the left is closed, so everyone has to [turn right] at the corner.|左邊那條路封閉了，所以大家都得在轉角右轉。|turn left;break down
+We [turned right] when we should have gone left, and now we're lost.|我們該往左走卻右轉了，現在迷路了。|turn left;speed up
+
+@go straight|phr.|直走|1|car
+Don't turn at the bank; just [go straight] for two blocks.|到銀行不要轉彎，直走兩個街區就好。|turn left;turn right
+Do I turn here, or do I [go straight] through the intersection?|我要在這裡轉彎，還是直走穿過路口？|get lost;turn right
+[Go straight] along this road, without turning, until you reach the river.|沿著這條路直走，不要轉彎，直到河邊。|turn left;turn right
+We [went straight] over the bridge and never left the main road.|我們直直開過橋，一路都沒離開主要道路。|turn right;turn left
+The museum is right in front of you at the end of this street, so [go straight].|博物館就在你正前方、這條街的盡頭，所以直走就對了。|turn left;turn around
+If you [go straight] instead of turning, you'll end up at the harbor.|如果你直走而不轉彎，最後會走到港口。|turn left;turn right
+Don't turn at the first light; [go straight] until you see the gas station.|第一個紅綠燈不要轉，直走到看見加油站為止。|turn left;pull over
+The arrow on the road points forward, so cars in this lane must [go straight].|路面箭頭指向前方，所以這個車道的車必須直行。|make a U-turn;turn right
+[Go straight] through the intersection and keep driving on the same road for two kilometers.|直走穿過路口，沿同一條路繼續開兩公里。|turn left;back up
+
+@mountain|n.|山|1|weather,sport
+It took us six hours to climb the [mountain], but the view from the top was amazing.|我們花了六小時爬上那座山，但山頂的景色令人驚嘆。|valley;river
+Climbers on this [mountain] must turn back if they can't reach the top by noon.|攀登這座山的人若中午前無法登頂，就必須折返。|beach;ocean
+Yushan is the highest [mountain] in Taiwan, at almost four thousand meters.|玉山是台灣最高的山，將近四千公尺。|river;village
+The air gets thinner as you go up the [mountain].|越往山上走，空氣就越稀薄。|river;tunnel
+We took a cable car to the top of the [mountain] because my knees hurt.|因為我膝蓋痛，我們搭纜車到山頂。|valley;ocean
+The road winds up the [mountain], so people often get carsick before the top.|這條路沿山蜿蜒而上，所以還沒到山頂常有人暈車。|island;river
+There is still snow on top of the [mountain] in April.|四月時山頂上還有積雪。|lake;beach
+The clouds were below us when we reached the top of the [mountain].|我們到達山頂時，雲都在我們腳下。|valley;river
+It took them two days to climb the highest [mountain] in the country.|他們花了兩天才爬上全國最高的山。|valley;beach
+We started climbing the [mountain] at 3 a.m. to see the sunrise from the top.|我們凌晨三點開始爬山，為了在山頂看日出。|beach;lake
+She skied down the [mountain] in less than five minutes.|她不到五分鐘就從山上滑雪下來。|lake;forest
+The air was thin near the top of the [mountain], and I had a headache.|接近山頂時空氣稀薄，我頭很痛。|ocean;stadium
+
+@early|adj./adv.|早的；提早|1|adj,adv
+We left [early], at 4 a.m., to see the sunrise from the mountain.|我們凌晨四點就早早出發，去山上看日出。|late;abroad
+Get to the airport [early] so you don't miss your flight.|早點到機場，才不會錯過班機。|late;slowly
+Our train arrived ten minutes [early], so we had time for a coffee.|我們的火車早到十分鐘，所以有時間喝杯咖啡。|late;long
+We arrived too [early] to check in, so we waited three hours in the lobby.|我們太早到，還不能入住，就在大廳等了三小時。|late;far
+If you book [early], months before the trip, the tickets are much cheaper.|如果你在旅行前幾個月就提早訂，票會便宜很多。|late;slowly
+The bus left five minutes [early], so we missed it even though we were on time.|公車早開了五分鐘，所以我們準時到還是沒搭上。|late;far
+We arrived an hour [early], so the shop wasn't open yet.|我們提早一小時到，店都還沒開。|late;slow
+I need an [early] night, because my train leaves at five in the morning.|我得早點睡，因為我的火車早上五點開。|exciting;endless
+In the [early] morning, before sunrise, the market is already full of farmers.|清晨日出前，市場就已經擠滿農民了。|late;recent
+I woke up [early], at four, and couldn't go back to sleep.|我四點就早早醒來，然後再也睡不著。|late;lately
+The meeting finished [early], so we had an extra half hour for lunch.|會議提早結束，所以我們多了半小時吃午餐。|late;soon
+Let's leave [early], before the traffic gets heavy at seven.|我們早點出發，趁七點塞車之前。|late;lately
+
+@city|n.|城市|1|car,world
+Tokyo is a huge [city] with more than ten million people.|東京是擁有超過一千萬人的大城市。|village;hotel
+I grew up on a farm, so the noise and traffic of the big [city] surprised me.|我在農場長大，所以大城市的噪音和車流讓我很驚訝。|village;desert
+I thought Sydney was the capital of Australia, but the capital is another [city], Canberra.|我以為雪梨是澳洲首都，但首都是另一座城市坎培拉。|country;mountain
+The [city] has five subway lines and thousands of tall buildings.|這座城市有五條地鐵線和數千棟高樓。|village;bay
+Paris, Rome, and Berlin are the three [cities] we'll visit on this trip.|巴黎、羅馬和柏林是我們這次要去的三座城市。|country;museum
+Young people leave their villages to find jobs in the [city].|年輕人離開村莊，到城市裡找工作。|desert;castle
+Driving in the [city] is slow because there is a traffic light on almost every corner.|在城市裡開車很慢，因為幾乎每個轉角都有紅綠燈。|desert;countryside
+The [city] has five subway lines and nearly three million people.|這座城市有五條地鐵線，將近三百萬人。|village;farm
+Parking in the center of a big [city] is expensive, so many workers take the subway.|在大城市的市中心停車很貴，所以很多上班族搭地鐵。|village;forest
+Rebels surrounded the [city] and cut off food and power to its two million residents.|叛軍包圍了這座城市，切斷兩百萬居民的糧食和電力。|prison;farm
+The [city] elected its first female mayor in Sunday's local vote.|這座城市在星期日的地方選舉中，選出首位女市長。|army;court
+Young people leave their villages for the [city], where there are more jobs and taller buildings.|年輕人離開村莊到城市去，那裡工作更多、大樓更高。|countryside;desert
+
+@town|n.|城鎮|1
+Only eight thousand people live in this [town], so everyone knows the mayor.|這座小鎮只有八千人，所以大家都認識鎮長。|country;hotel
+We stopped for lunch in a small [town] with one main street and two restaurants.|我們在一個只有一條主街和兩家餐廳的小鎮停下來吃午餐。|continent;airport
+The nearest [town] is ten kilometers away, so buy your food there before camping.|最近的城鎮在十公里外，所以露營前先在那裡買好食物。|continent;waterfall
+The whole [town] came out to the street to welcome the team home.|全鎮的人都走上街頭歡迎球隊回家。|luggage;highway
+He was born in a quiet [town] and moved to a big city at eighteen.|他出生在一個寧靜的小鎮，十八歲時搬到大城市。|taxi;continent
+Every shop in [town] closes by eight, and the streets are empty after that.|鎮上每家店八點前就關門，之後街上空無一人。|person;flight
+
+@foreigner|n.|外國人|1|world
+As a [foreigner], you need a work permit before you can take a job in Taiwan.|身為外國人，你必須先有工作許可才能在台灣就業。|local;citizen
+Few [foreigners] come to this village, so people were curious about where I was from.|很少外國人來這個村子，所以大家很好奇我從哪裡來。|resident;local
+The menu has English and Japanese pages for [foreigners] who can't read Chinese.|菜單有英文和日文頁，給看不懂中文的外國人使用。|waiter;local
+Immigration has two lines: one for citizens and one for [foreigners].|入境查驗分成兩排：一排給本國公民，一排給外國人。|citizen;pilot
+She speaks Taiwanese so well that people forget she is a [foreigner].|她台語說得很好，大家都忘了她是外國人。|local;native speaker
+I felt like a [foreigner] there because I didn't know the language or the customs.|我在那裡覺得自己像個外國人，因為我不懂當地的語言和習俗。|local;host
+The law lets [foreigners] with a work visa buy an apartment in the country.|法律允許持工作簽證的外國人在該國購買公寓。|native;senator
+As a [foreigner], he can't vote here until he becomes a citizen.|他是外國人，在成為公民之前不能在這裡投票。|local;senator
+[Foreigners] must show their passports, while citizens only need an ID card.|外國人必須出示護照，本國公民只需要身分證。|native;local
+
+@boarding time|n.|登機時間|2
+The [boarding time] on my ticket is 9:20, forty minutes before takeoff.|我票上的登機時間是 9:20，在起飛前四十分鐘。|local time;flight number
+We still have an hour until [boarding time], so let's eat something near the gate.|離登機時間還有一小時，我們在登機門附近吃點東西吧。|jet lag;gate number
+Please be at the gate by the [boarding time] printed on your pass.|請在登機證上印的登機時間前到達登機門。|time zone;gate number
+The [boarding time] was pushed back to 10:45 because the plane arrived late.|因為飛機晚到，登機時間延到 10:45。|flight number;opening hours
+Don't confuse the [boarding time] with the departure time, which is usually later.|不要把登機時間和起飛時間搞混，起飛時間通常比較晚。|jet lag;seat number
+It was already [boarding time], and he was still in line at security.|已經到了登機時間，他卻還在排安檢。|time zone;lead time
+
+@hand luggage|n.|手提行李|2
+Your [hand luggage] must fit in the bin above your seat.|你的手提行李必須放得進座位上方的置物櫃。|checked baggage;boarding pass
+Put your medicine in your [hand luggage] so you can reach it during the flight.|把藥放在手提行李，這樣飛行途中才拿得到。|checked baggage;baggage claim
+Liquids over 100 milliliters are not allowed in [hand luggage] on this flight.|這個航班的手提行李不能帶超過 100 毫升的液體。|checked baggage;gas station
+I only had [hand luggage], so I walked straight past the baggage claim and out the door.|我只有手提行李，所以直接走過行李提領區出去了。|checked baggage;turbulence
+She keeps her laptop in her [hand luggage] so it stays with her on the plane.|她把筆電放在手提行李裡，這樣在飛機上就不會離身。|checked baggage;travel insurance
+Each passenger can carry one piece of [hand luggage] into the cabin.|每位旅客可以帶一件手提行李進客艙。|checked baggage;passport control
+
+@checked baggage|n.|託運行李|2
+Power banks are not allowed in [checked baggage]; you must carry them with you.|行動電源不能放在託運行李裡，必須隨身攜帶。|hand luggage;first class
+Hand your [checked baggage] over at the counter, and you'll get it back when you land.|把託運行李交給櫃檯，降落後就能領回。|hand luggage;boarding pass
+The limit for [checked baggage] is 23 kilograms, much more than for a cabin bag.|託運行李上限是 23 公斤，比登機行李多很多。|hand luggage;legroom
+We waited at the belt for our [checked baggage] after we landed.|降落後，我們在行李轉盤旁等託運行李。|hand luggage;excess fare
+Large scissors must go in your [checked baggage] because you can't take them on board.|大剪刀必須放在託運行李裡，因為不能帶上飛機。|hand luggage;overhead bin
+My [checked baggage] went to the wrong city, so I had only the bag I carried on.|我的託運行李被送到別的城市，所以我只剩隨身帶的那個包。|hand luggage;layover
+
+@check-in counter|n.|報到櫃檯|2
+The line at the [check-in counter] was long, so it took an hour to drop off our bags.|報到櫃檯排得很長，所以我們花了一小時才託運完行李。|boarding gate;baggage claim
+The woman at the [check-in counter] weighed my suitcase and printed my boarding pass.|報到櫃檯的小姐量了我的行李箱重量，並印出登機證。|baggage claim;currency exchange
+Go to the airline's [check-in counter] first; you can't go through security without a pass.|先去航空公司的報到櫃檯，沒有登機證不能過安檢。|baggage claim;duty-free shop
+The [check-in counter] closes an hour before departure, and late bags won't be accepted.|報到櫃檯在起飛前一小時關閉，之後就不收行李了。|baggage claim;runway
+At the [check-in counter], I asked for an aisle seat and handed over two bags.|我在報到櫃檯要了走道座位，並交了兩件行李。|baggage claim;emergency exit
+He forgot his passport at home and only noticed at the [check-in counter].|他把護照忘在家裡，到了報到櫃檯才發現。|baggage claim;arrival gate
+
+@hostel|n.|青年旅舍|2
+At the [hostel], I slept in a room with seven strangers for only fifteen dollars.|我在青年旅舍和七個陌生人同住一房，只要十五美元。|hospital;palace
+The [hostel] has bunk beds, shared bathrooms, and a kitchen for guests.|這家青年旅舍有上下鋪、共用浴室和給房客用的廚房。|castle;airline
+Students on a tight budget usually stay in [hostels] instead of hotels.|預算有限的學生通常住青年旅舍而不是飯店。|hospital;suite
+Bring your own towel and lock, because the [hostel] doesn't lend them to guests.|自備毛巾和鎖，因為青年旅舍不外借給房客。|airport;temple
+I met three other backpackers in the shared kitchen of our [hostel].|我在青年旅舍的共用廚房認識了三個背包客。|suite;palace
+We booked two beds in a six-bed room at a [hostel] near the station.|我們在車站附近的青年旅舍訂了六人房的兩個床位。|museum;department store
+
+@travel insurance|n.|旅遊保險|2
+My [travel insurance] paid the hospital bill when I broke my leg in Japan.|我在日本摔斷腿時，旅遊保險付了醫院的帳單。|round-trip ticket;itinerary
+Buy [travel insurance] before you leave in case you get sick or lose your bags abroad.|出發前先買旅遊保險，以防在國外生病或遺失行李。|room service;baggage claim
+Does your [travel insurance] cover skiing accidents?|你的旅遊保險有涵蓋滑雪意外嗎？|driver's license;boarding pass
+We filed a claim with our [travel insurance] after the storm canceled our trip.|暴風雨害我們取消行程後，我們向旅遊保險申請理賠。|tour bus;jet lag
+Some credit cards give you free [travel insurance] that pays for medical care abroad.|有些信用卡附贈旅遊保險，會支付國外的醫療費用。|motion sickness;currency exchange
+Without [travel insurance], he had to pay the doctor himself.|因為沒有旅遊保險，他只好自己付醫生的費用。|jet lag;boarding pass
+
+@aircraft|n.|飛機；航空器|2
+The [aircraft] took off at noon with two hundred passengers on board.|那架飛機中午載著兩百名乘客起飛。|ferry;runway
+Please stay in your seat until the [aircraft] has landed and stopped completely.|請留在座位上，直到飛機降落並完全停妥。|subway;runway
+This [aircraft] can fly for fifteen hours without stopping for fuel.|這架飛機可以連續飛行十五小時，不必停下加油。|cruise ship;terminal
+Engineers checked the wings and engines of the [aircraft] before the flight.|工程師在飛行前檢查了飛機的機翼和引擎。|ferry;terminal
+The [aircraft] dropped suddenly in the air, and drinks flew everywhere.|飛機在空中突然下降，飲料灑得到處都是。|submarine;tour bus
+Two [aircraft] were waiting on the runway for the storm to pass.|兩架飛機在跑道上等暴風雨過去。|ferry;sleeping bag
+
+@pickpocket|n.|扒手|2
+Watch out for [pickpockets] on the subway; my friend's wallet was taken there.|在地鐵上要小心扒手，我朋友的皮夾就是在那裡被偷的。|tour guide;flight attendant
+A [pickpocket] took my phone out of my coat while I was looking at the map.|我在看地圖時，扒手從我的外套裡偷走手機。|tour guide;receptionist
+Keep your bag in front of you, because [pickpockets] love crowded places.|包包要背在前面，因為扒手最愛人多的地方。|tour guide;firefighter
+The [pickpocket] was so skilled that nobody felt him take their wallets.|那名扒手手法高明，沒有人感覺到自己的皮夾被他拿走。|firefighter;tour guide
+One man asked me for directions while his partner, a [pickpocket], opened my backpack.|一名男子向我問路，他的同夥扒手則打開我的背包。|waiter;receptionist
+Never put your wallet in your back pocket; it's too easy for a [pickpocket].|絕對不要把皮夾放在後口袋，那對扒手來說太容易得手了。|tour guide;bus driver
+
+@cruise|n./v.|郵輪旅行；巡航|2
+We went on a ten-day [cruise] and stopped at five ports.|我們參加了十天的郵輪之旅，停靠五個港口。|hike;flight
+On the [cruise], we slept on the ship and visited a new island every morning.|郵輪旅行時我們睡在船上，每天早上造訪一座新的島嶼。|road trip;hike
+My parents get seasick, so a [cruise] is not a good holiday for them.|我爸媽會暈船，所以郵輪旅行不適合他們。|hike;train ride
+Our boat [cruised] slowly along the river while we ate dinner on deck.|我們在甲板上吃晚餐時，船沿著河慢慢航行。|crash;hike
+The [cruise] around the Mediterranean starts from the harbor in Barcelona.|這趟地中海郵輪之旅從巴塞隆納港出發。|flight;hike
+There are three thousand passengers and a pool on the deck of this [cruise] ship.|這艘郵輪上有三千名乘客，甲板上還有泳池。|rocket;cargo
+
+@power bank|n.|行動電源|2
+My phone is almost dead. Can I borrow your [power bank]?|我的手機快沒電了，可以借你的行動電源嗎？|hair dryer;selfie stick
+Carry a [power bank] so you can charge your phone on long hikes.|帶著行動電源，長途健行時就能幫手機充電。|sleeping bag;sunscreen
+Airlines make you carry your [power bank] on board because its battery could catch fire.|航空公司規定行動電源要隨身帶上飛機，因為它的電池可能起火。|suitcase;neck pillow
+Remember to charge the [power bank] tonight, because the campsite has no electricity.|今晚記得把行動電源充飽，因為露營地沒有電。|sleeping bag;neck pillow
+This [power bank] can charge my phone three times before it runs out.|這顆行動電源可以幫我的手機充三次電才會用完。|power outlet;neck pillow
+We plugged both phones into one [power bank] on the bus.|我們在公車上把兩支手機插在同一顆行動電源上充電。|neck pillow;SIM card
+
+@nonrefundable|adj.|不可退款的|2
+This ticket is [nonrefundable], so you won't get your money back if you cancel.|這張票不可退款，所以取消的話錢拿不回來。|refundable;tax-free
+The cheap rate is [nonrefundable], so book it only if you're sure you'll go.|優惠價不可退款，所以確定要去再訂。|flexible;refundable
+We lost all our money because the hotel booking was [nonrefundable].|因為飯店訂房不可退款，我們的錢全沒了。|refundable;on time
+I chose the [nonrefundable] fare, and then I got sick and lost the whole amount.|我選了不可退款的票價，結果生病，整筆錢都沒了。|refundable;last-minute
+The deposit is [nonrefundable], which means the hotel keeps it even if you don't come.|訂金不可退款，也就是說即使你沒來，飯店也不會退。|refundable;unpaid
+Even though the tour was [nonrefundable], they kindly gave our money back because of the typhoon.|雖然這個行程不可退款，但因為颱風，他們還是好心把錢退給我們。|refundable;crowded
+
+@twin room|n.|雙床房|1
+My colleague and I booked a [twin room] so we could each have our own bed.|我和同事訂了雙床房，這樣可以各睡一張床。|double room;single room
+A [twin room] has two separate beds, not one big one.|雙床房有兩張分開的床，不是一張大床。|double room;single room
+We asked for a [twin room], but there was only one large bed for the two of us.|我們要的是雙床房，但房裡只有一張大床給我們兩個人睡。|double room;single room
+My sister kicks in her sleep, so we'd better get a [twin room] with separate beds.|我姊睡覺會踢人，所以我們最好訂有兩張床的雙床房。|double room;single room
+The two beds in our [twin room] were pushed against opposite walls.|我們雙床房裡的兩張床各靠著相對的牆。|single room;waiting room
+Sharing a [twin room] with a coworker is cheaper than booking two rooms.|和同事合住雙床房比訂兩間房便宜。|fitting room;conference room
+
+@exit row|n.|（飛機）逃生口座位排|1
+Passengers in the [exit row] must be ready to open the door in an emergency.|坐在逃生口座位排的乘客必須準備好在緊急時打開艙門。|overhead bin;food court
+Children are not allowed to sit in the [exit row] because they can't open the heavy door.|小孩不能坐逃生口那排，因為他們打不開沉重的艙門。|child seat;waiting room
+Seats in the [exit row] have more legroom, so tall people like them.|逃生口那排的座位腿部空間較大，所以高個子很喜歡。|overhead bin;baggage claim
+The flight attendant asked if I was willing to help people get out, since I was in the [exit row].|因為我坐在逃生口那排，空服員問我是否願意協助大家逃生。|dining room;waiting room
+You can't keep a bag on the floor in the [exit row], as it could block the door.|逃生口那排的地板不能放包包，因為可能會擋住艙門。|overhead bin;locker room
+She paid extra for an [exit row] seat so that she could stretch her legs.|她多付錢選了逃生口那排的座位，這樣可以伸展雙腿。|overhead bin;ice cream
+
+@tour bus|n.|遊覽車|1
+The [tour bus] stopped at four temples, and the guide told us about each one.|遊覽車停了四座寺廟，導遊為我們逐一介紹。|elevator;cargo ship
+Forty of us sat on the [tour bus] while the guide talked about the city.|我們四十個人坐在遊覽車上，聽導遊介紹這座城市。|bicycle;ambulance
+Be back at the [tour bus] by three, or we'll drive to the next sight without you.|三點前回到遊覽車，不然我們就丟下你開往下一個景點。|cable car;boarding gate
+The driver parked the [tour bus] outside the museum and waited for our group.|司機把遊覽車停在博物館外等我們這團。|cruise ship;subway
+A [tour bus] full of visitors pulled into the hotel parking lot.|一輛載滿遊客的遊覽車開進飯店停車場。|cruise ship;fire truck
+We saw the whole city from the open top of a red [tour bus].|我們坐在紅色遊覽車的露天上層看遍整座城市。|subway;fire truck
+
+@village|n.|村莊|1
+Only sixty people live in this [village], and most of them are farmers.|這個村莊只有六十人，大多是農民。|country;capital
+The [village] has no traffic lights and just one small shop.|這個村莊沒有紅綠燈，只有一家小店。|capital;airport
+He left his quiet [village] in the hills to work in the capital.|他離開山丘上寧靜的村莊，到首都工作。|harbor;continent
+We walked past rice fields to a small [village] with about twenty houses.|我們走過稻田，到了一個大約二十戶人家的小村莊。|apartment;continent
+The whole [village] uses one well for water.|整個村莊共用一口井取水。|continent;highway
+In this fishing [village], every family owns a boat.|在這個漁村，家家戶戶都有船。|continent;license
+
+@final call|n.|（登機）最後廣播|2
+This is the [final call] for flight CI 100; the gate is about to close.|這是 CI 100 班機的最後登機廣播，登機門即將關閉。|jet lag;exchange rate
+We heard the [final call] for our flight and ran to the gate.|我們聽到我們班機的最後登機廣播，就趕緊跑向登機門。|wake-up call;boarding pass
+If you miss the [final call], the plane will leave without you.|如果你錯過最後登機廣播，飛機就會丟下你飛走。|time zone;in-flight meal
+The airline made a [final call] for two passengers who were still shopping.|航空公司為兩位還在購物的旅客做了最後登機廣播。|phone number;takeoff
+They said my name in the [final call], and everyone at the gate was waiting for me.|最後登機廣播唸到我的名字，登機門的人都在等我。|time zone;ringtone
+"[Final call] for passengers to Seoul: please go to gate 12 now."|「前往首爾的旅客，最後登機廣播：請立刻前往 12 號登機門。」|room service;collect call
+
+@luggage tag|n.|行李吊牌|2
+Write your name and phone number on the [luggage tag] in case your bag gets lost.|把姓名和電話寫在行李吊牌上，以防行李遺失。|seat belt;neck pillow
+Someone took my suitcase by mistake because it had no [luggage tag].|有人誤拿了我的行李箱，因為上面沒有行李吊牌。|seat belt;tray table
+She tied a bright red [luggage tag] to the handle so she could spot her bag easily.|她在把手上綁了鮮紅色的行李吊牌，這樣很容易認出自己的行李。|life jacket;tray table
+The airline found my address on the [luggage tag] and sent the suitcase to my house.|航空公司在行李吊牌上找到我的地址，把行李箱送到我家。|seat belt;power bank
+Check the name on the [luggage tag] before you take a bag off the belt.|從轉盤上拿行李前，先確認行李吊牌上的名字。|seat belt;price tag
+The hotel gave each guest a paper [luggage tag] to tie on their bags.|飯店發給每位房客一張紙製行李吊牌，綁在行李上。|tray table;exit row
+
+@self-check-in kiosk|n.|自助報到機|2
+I scanned my passport at the [self-check-in kiosk], and it printed my boarding pass.|我在自助報到機掃描護照，它就印出登機證。|vending machine;hair dryer
+The [self-check-in kiosk] lets you choose a seat on the screen without talking to staff.|自助報到機讓你直接在螢幕上選位，不用找工作人員。|baggage claim;metal detector
+Use the [self-check-in kiosk] to print your boarding pass and skip the line at the counter.|用自助報到機印登機證，就不用去櫃檯排隊。|vending machine;elevator
+The [self-check-in kiosk] couldn't read my passport, so I had to see an agent.|自助報到機讀不到我的護照，所以我只好找地勤人員。|tray table;elevator
+A staff member showed my father how to use the [self-check-in kiosk] to get his seat number.|工作人員教我爸怎麼用自助報到機取得座位號碼。|power outlet;metal detector
+The airline replaced half its counters with [self-check-in kiosks].|航空公司把一半的櫃檯換成自助報到機。|flight attendant;tray table
+
+@tray table|n.|（飛機）小桌板|2
+Please fold up your [tray table] before landing.|降落前請收起小桌板。|seat belt;overhead bin
+I put my dinner on the [tray table] and watched a movie on the seat screen.|我把晚餐放在小桌板上，看著座椅螢幕上的電影。|armrest;overhead bin
+The man in front leaned his seat back, and coffee spilled off my [tray table].|前面的人把椅背往後靠，咖啡就從我的小桌板灑下來。|window shade;overhead bin
+My laptop is too big to open on this small [tray table].|我的筆電太大，在這張小桌板上打不開。|seat belt;window shade
+She lowered the [tray table] from the seat in front of her and started to write.|她放下前方座椅的小桌板，開始寫字。|seat belt;life jacket
+The boy drew pictures on paper on his [tray table] during the whole flight.|那個男孩整趟飛行都在小桌板上用紙畫畫。|seat belt;exit row
+
+@emergency landing|n.|緊急降落|2
+The plane made an [emergency landing] after smoke filled the cabin.|機艙充滿煙霧後，飛機緊急降落。|appointment;oil change
+One engine failed, so the pilot asked for permission to make an [emergency landing].|一具引擎故障，所以機師請求允許緊急降落。|online booking;appointment
+A passenger had a heart attack, and the pilot made an [emergency landing] in Guam.|一名乘客心臟病發，機師便在關島緊急降落。|online booking;oil change
+Fire trucks waited by the runway for the [emergency landing].|消防車在跑道旁等待飛機緊急降落。|final call;in-flight meal
+Nobody was hurt in the [emergency landing], but the wheels of the plane were damaged.|緊急降落沒有人受傷，但飛機的輪子受損了。|check-in counter;time zone
+After the [emergency landing], we left the plane by the slides.|緊急降落後，我們用逃生滑梯離開飛機。|final call;wake-up call
+
+@red-eye flight|n.|紅眼班機（深夜航班）|2
+I took the [red-eye flight] at 1 a.m. and arrived in time for breakfast.|我搭凌晨一點的紅眼班機，剛好趕上早餐時間抵達。|day trip;tour bus
+She slept badly on the [red-eye flight] and went to her morning meeting with tired eyes.|她在紅眼班機上沒睡好，早上帶著疲倦的雙眼去開會。|hotel lobby;tray table
+A [red-eye flight] saves you a night in a hotel because you travel while others sleep.|紅眼班機能省一晚飯店錢，因為別人睡覺時你在移動。|morning flight;package tour
+The [red-eye flight] left Los Angeles at 11:30 p.m. and landed in New York at 7:45 a.m.|那班紅眼班機晚上 11:30 從洛杉磯起飛，早上 7:45 降落在紐約。|morning flight;high-speed rail
+I can't sleep on planes, so I avoid [red-eye flights] and fly during the day.|我在飛機上睡不著，所以會避開紅眼班機，白天才搭飛機。|window seat;morning flight
+The airport was dark and almost empty when we got on our [red-eye flight].|我們搭上紅眼班機時，機場一片昏暗，幾乎沒有人。|day trip;escalator
+
+@in-flight meal|n.|飛機餐|2
+The [in-flight meal] was chicken with rice, served two hours after takeoff.|飛機餐是雞肉飯，起飛兩小時後供應。|overhead bin;final call
+She ate half of her [in-flight meal] and gave me the bread and fruit.|她吃了一半的飛機餐，把麵包和水果給了我。|boarding pass;ice cream
+If you don't eat pork, tell the airline to change your [in-flight meal].|如果你不吃豬肉，請告訴航空公司更換你的飛機餐。|emergency landing;boarding time
+The short flight had no [in-flight meal], only a small bag of nuts.|短程班機沒有飛機餐，只有一小包堅果。|legroom;runway
+Food tastes weaker in the air, so [in-flight meals] often have extra salt.|食物在空中嚐起來比較淡，所以飛機餐常會多加鹽。|flight attendant;upgrade
+Lower your tray table; the crew is bringing the [in-flight meals] now.|把小桌板放下來，機組人員正在送飛機餐了。|life jacket;boarding pass
+
+@guesthouse|n.|民宿；小旅館|2
+We stayed at a small [guesthouse] with four rooms, run by a friendly old couple.|我們住在一家只有四個房間的小民宿，由一對親切的老夫婦經營。|museum;airline
+The owner of the [guesthouse] cooked breakfast for all his guests in his own kitchen.|民宿主人在自家廚房為所有房客做早餐。|theme park;airline
+Our [guesthouse] in Jiufen had only three bedrooms, but each one faced the sea.|我們在九份住的民宿只有三間臥房，但每間都面海。|campsite;tour bus
+They turned the empty rooms in their farmhouse into a [guesthouse] for tourists.|他們把農舍的空房間改成給遊客住的民宿。|parking lot;harbor
+There were no hotels on the island, so we slept in a family's [guesthouse].|島上沒有飯店，所以我們住在一戶人家開的民宿。|aquarium;temple
+The [guesthouse] charges 1,500 dollars a night, and the owner lends guests bicycles.|這家民宿一晚收 1,500 元，主人還會借腳踏車給房客。|airline;bakery
+
+@currency exchange|n.|外幣兌換（處）|2
+I changed my dollars into yen at the [currency exchange] in the airport.|我在機場的外幣兌換處把美元換成日圓。|baggage claim;duty-free shop
+The [currency exchange] at the hotel gives you fewer euros than the bank does.|飯店的外幣兌換處換到的歐元比銀行少。|room service;coat check
+You need to show your passport at the [currency exchange] to change large amounts of cash.|在外幣兌換處換大筆現金要出示護照。|vending machine;food court
+All the [currency exchange] counters were closed, so I had no local money for the bus.|所有外幣兌換櫃檯都關了，所以我沒有當地的錢搭公車。|baggage claim;first aid
+Is there a [currency exchange] near here? I only have Taiwan dollars.|這附近有外幣兌換處嗎？我只有台幣。|metal detector;escalator
+The board at the [currency exchange] shows today's rates for twelve kinds of money.|外幣兌換處的看板顯示今天十二種貨幣的匯率。|car rental;metal detector
+
+@frequent flyer|n.|飛行常客|2
+As a [frequent flyer], she takes about fifty flights a year for work.|她是飛行常客，每年因公要搭大約五十趟飛機。|backpacker;bus driver
+The airline gives [frequent flyers] free upgrades after they collect enough miles.|飛行常客累積足夠里程後，航空公司會給他們免費升等。|flight attendant;pickpocket
+He became a [frequent flyer] when his job sent him to a different country every week.|公司每週派他去不同的國家後，他就成了飛行常客。|landlord;swimmer
+Only [frequent flyers] with a gold card can use this airline's lounge.|只有持金卡的飛行常客可以使用這家航空公司的貴賓室。|babysitter;pickpocket
+I'm not a [frequent flyer]; I take a plane once every two or three years.|我不是飛行常客，兩三年才搭一次飛機。|bus driver;roommate
+Join our [frequent flyer] program and earn points every time you fly with us.|加入我們的飛行常客計畫，每次搭乘都能累積點數。|tour guide;pickpocket
+
+@late checkout|n.|延後退房|2
+Our flight isn't until 9 p.m., so we asked for a [late checkout] and kept the room until three.|我們的班機晚上九點才飛，所以要求延後退房，房間用到三點。|wake-up call;single room
+With a [late checkout], you can stay in your room until 2 p.m. instead of 11 a.m.|延後退房的話，你可以在房間待到下午兩點，而不是早上十一點。|wake-up call;room key
+The hotel charges 500 dollars for [late checkout] if you leave after noon.|如果中午過後才離開，飯店會收 500 元延後退房費。|single room;breakfast included
+I wanted to sleep until noon, so I called the front desk about a [late checkout].|我想睡到中午，所以打電話到櫃檯問延後退房的事。|wake-up call;baggage claim
+Sorry, we can't offer [late checkout] today because new guests need the room at noon.|抱歉，今天無法提供延後退房，因為新房客中午就要用房間。|room service;airport pickup
+[Late checkout] lets members keep their rooms for three extra hours on the last day.|延後退房讓會員最後一天可以多用房間三小時。|airport pickup;room service
+
+@no vacancy|phr.|客滿；沒有空房|2
+The sign outside the hotel said "[No Vacancy]," so we had to keep looking for a room.|飯店外的牌子寫著「客滿」，所以我們只好繼續找房間。|breakfast included;free parking
+There was [no vacancy] anywhere in town during the festival, and we slept in the car.|節慶期間鎮上到處都客滿，我們就睡在車上。|no idea;no problem
+Every room was taken, so the owner turned on the "[No Vacancy]" light.|所有房間都住滿了，所以老闆打開「客滿」的燈。|free parking;open
+The hotel had [no vacancy], but the clerk found us two beds at a guesthouse nearby.|那家飯店客滿了，但櫃檯人員幫我們在附近的民宿找到兩個床位。|no idea;no problem
+The clerk said there was [no vacancy] that night because a big tour group had filled every room.|櫃檯人員說當晚客滿，因為有個大旅行團住滿了所有房間。|free parking;no problem
+If a hotel says "[No Vacancy]," don't bother asking for a room.|如果旅館寫著「客滿」，就不用去問有沒有房間了。|free parking;breakfast included
+
+@off the beaten path|phr.|人少的；非熱門路線的|2
+The village is [off the beaten path], so you won't see any tourists there.|那個村莊不在熱門路線上，所以你在那裡看不到觀光客。|on the way;sold out
+I like places that are [off the beaten path], far away from the crowds.|我喜歡遠離人群、比較少人去的地方。|around the clock;all the time
+We found a quiet beach [off the beaten path] that isn't in any guidebook.|我們找到一處人少的安靜沙灘，任何旅遊書都沒寫。|as usual;right away
+Because the temple is [off the beaten path], few visitors ever find it.|因為那座寺廟位置偏僻，很少遊客找得到。|in stock;on sale
+Tired of busy sights, she planned a trip [off the beaten path] to small mountain towns.|她厭倦了擁擠的景點，便規劃了一趟走訪山中小鎮的冷門路線之旅。|by accident;out of stock
+The restaurant is a little [off the beaten path], so only local people know about it.|那家餐廳位置有點偏，所以只有當地人知道。|on time;in a hurry
+
+@harbor|n.|港口；港灣|2
+Dozens of fishing boats came back to the [harbor] before the storm.|暴風雨來臨前，數十艘漁船回到港口。|airport;parking lot
+We ate fresh seafood and watched the ships enter the [harbor].|我們吃著新鮮海產，看著船隻駛進港口。|tunnel;castle
+The ferry to the island leaves from the [harbor] every two hours.|開往那座島的渡輪每兩小時從港口出發。|train station;airport
+The [harbor] is deep enough for large cruise ships to stop there.|這座港口夠深，大型郵輪可以停靠。|highway;swimming pool
+Hundreds of small boats are tied up in the [harbor] for the winter.|數百艘小船停泊在港口過冬。|desert;museum
+From our balcony, we can see the lighthouse and the boats in the [harbor].|從我們的陽台可以看到燈塔和港口裡的船。|valley;airport
+
+@bay|n.|海灣|2
+The [bay] is protected by land on three sides, so its water is always calm.|這個海灣三面有陸地保護，所以水面總是很平靜。|desert;castle
+We rented a kayak and paddled across the [bay].|我們租了一艘獨木舟，划過海灣。|bridge;village
+Dolphins sometimes swim into the [bay] to look for fish.|海豚有時會游進海灣找魚吃。|hill;swimming pool
+Our hotel looks out over the [bay], where small sailing boats float on the water.|我們的飯店俯瞰海灣，小帆船在水面上漂浮。|valley;highway
+At low tide, you can walk along the sand from one side of the [bay] to the other.|退潮時，你可以沿著沙灘從海灣的一邊走到另一邊。|cliff;bridge
+The ship dropped its anchor in the quiet [bay] and waited for morning.|船在平靜的海灣下錨，等待天亮。|desert;tunnel
+
+@castle|n.|城堡|2
+The [castle] has stone walls three meters thick to keep enemies out.|這座城堡有三公尺厚的石牆，用來抵擋敵人。|bridge;tent
+Knights once lived in this [castle] and defended the land around it.|騎士曾經住在這座城堡裡，保衛周圍的土地。|airport;theater
+We climbed the tower of the old [castle], where soldiers once watched for enemies.|我們爬上古城堡的高塔，士兵曾在那裡監看敵人。|hostel;department store
+The [castle] stands on a hill, with deep water around its walls to stop attackers.|城堡矗立在山丘上，城牆外有深水環繞以阻擋攻擊者。|apartment;bakery
+In the children's story, a dragon guards the princess in a dark [castle].|在這個童話故事裡，一條龍在陰暗的城堡裡看守著公主。|office;gas station
+Kings built [castles] with high walls to protect their people in times of war.|國王建造有高牆的城堡，在戰時保護人民。|hostel;theme park
+
+@palace|n.|宮殿|2
+The king and queen live in this [palace] with two hundred rooms.|國王和王后住在這座有兩百個房間的宮殿裡。|guesthouse;tunnel
+Visitors can see the gold throne where the emperor sat inside the [palace].|遊客可以參觀宮殿裡皇帝坐過的黃金寶座。|harbor;hostel
+The guards outside the royal [palace] never smile or move.|皇家宮殿外的衛兵從不微笑，也不動。|campsite;hostel
+After the last emperor left, the [palace] was opened to the public as a museum.|末代皇帝離開後，宮殿以博物館的形式對外開放。|airport;village
+The queen gave a party for eight hundred guests in the garden of her [palace].|女王在宮殿的花園為八百位賓客舉辦派對。|apartment;hostel
+Every room in the [palace] was decorated with gold to show how rich the king was.|宮殿裡每個房間都以黃金裝飾，彰顯國王的富有。|tent;hostel
+
+@local time|n.|當地時間|2
+We will land in London at 6:30 a.m. [local time], which is 2:30 p.m. in Taipei.|我們將在倫敦當地時間早上 6:30 降落，也就是台北下午 2:30。|jet lag;boarding time
+Set your watch to the [local time] when you arrive in a new country.|抵達新的國家時，把手錶調成當地時間。|jet lag;travel time
+The times on your ticket are always in [local time], not Taiwan time.|機票上的時間一律是當地時間，不是台灣時間。|spare time;boarding time
+What's the [local time] in New York now? I don't want to wake my sister up.|紐約現在當地時間是幾點？我不想吵醒我妹。|exchange rate;boarding time
+My phone changes to [local time] automatically as soon as I land.|我一降落，手機就會自動切換成當地時間。|overtime;boarding time
+It's already midnight [local time], but my body thinks it's noon.|當地時間已經是半夜了，但我的身體以為是中午。|boarding time;on time
+
+@customs declaration form|n.|海關申報單|2
+List any food or plants you are bringing in on the [customs declaration form].|把你帶入境的食物或植物列在海關申報單上。|boarding pass;exchange rate
+The crew handed out [customs declaration forms] for us to fill in before landing.|機組人員發海關申報單，讓我們在降落前填寫。|in-flight meal;seat belt
+He was fined for not writing the expensive watch on his [customs declaration form].|他因為沒有在海關申報單上填寫那只昂貴手錶而被罰款。|boarding pass;luggage tag
+If you carry more than 10,000 US dollars in cash, you must report it on the [customs declaration form].|如果你攜帶超過一萬美元現金，就必須在海關申報單上申報。|luggage tag;boarding pass
+One family can fill out a single [customs declaration form] for all the goods they bring in.|一家人可以共用一張海關申報單，填寫帶入境的所有物品。|menu;departure board
+An officer read my [customs declaration form] and asked to see the fruit in my bag.|一名官員看了我的海關申報單，要求檢查我包包裡的水果。|in-flight meal;power bank
+
+@stopover|n.|中途停留（通常較長）|2
+We had a two-day [stopover] in Dubai on the way to Rome, so we saw both cities.|我們去羅馬途中在杜拜停留兩天，所以兩座城市都看了。|takeoff;upgrade
+Instead of flying straight to New York, we made a [stopover] in Tokyo for three nights.|我們沒有直飛紐約，而是在東京停留三晚。|takeoff;refund
+The airline offers a free hotel to passengers with a long [stopover] in Singapore.|航空公司為在新加坡長時間中途停留的旅客提供免費飯店。|runway;seat belt
+A direct flight has no [stopover], so you get there faster.|直飛班機沒有中途停留，所以比較快到。|takeoff;pilot
+During our [stopover] in Istanbul, we left the airport and visited the old town.|在伊斯坦堡中途停留期間，我們離開機場去參觀了老城區。|takeoff;turbulence
+You may need a visa if you leave the airport during your [stopover].|如果中途停留時要離開機場，你可能需要簽證。|final call;safety briefing
+
+@backpacker|n.|背包客|2
+[Backpackers] often stay in cheap hostels and carry everything they own on their shoulders.|背包客常住便宜的青年旅舍，把所有家當背在肩上。|receptionist;frequent flyer
+With only a sleeping bag and a few clothes on her back, the [backpacker] crossed Asia by bus.|那位背包客只背著睡袋和幾件衣服，就搭巴士橫越了亞洲。|receptionist;landlord
+Our hostel was full of [backpackers] sharing stories about cheap travel.|我們的青年旅舍滿是背包客，分享省錢旅行的故事。|firefighter;landlord
+He traveled as a [backpacker] for a year, sleeping in tents and hostels.|他當了一年背包客四處旅行，睡帳篷和青年旅舍。|pilot;landlord
+A [backpacker] by the road asked us for a ride, with a tent tied to his heavy bag.|路邊一位背包客請我們載他一程，他沉重的背包上綁著帳篷。|bellboy;concierge
+The town has cheap dorm beds and laundry shops for [backpackers] on long trips.|這座小鎮有便宜的宿舍床位和洗衣店，服務長途旅行的背包客。|villager;bus driver
+
+@concierge|n.|（飯店）禮賓人員|2
+The [concierge] at our hotel got us tickets to a show that was sold out online.|我們飯店的禮賓人員幫我們弄到網路上已售完的表演門票。|housekeeper;lifeguard
+Ask the [concierge] in the lobby to recommend a restaurant and book a table for you.|請大廳的禮賓人員推薦餐廳，並幫你訂位。|pilot;lifeguard
+The [concierge] arranged a taxi and a city tour for the hotel guests.|禮賓人員為飯店房客安排了計程車和市區導覽。|passenger;chef
+Need a babysitter or theater tickets? The hotel's [concierge] can help you.|需要保母或劇院門票嗎？飯店的禮賓人員可以幫你。|backpacker;plumber
+From his desk in the hotel lobby, the [concierge] answers guests' questions about the city.|禮賓人員在飯店大廳的服務台，回答房客關於這座城市的問題。|chef;flight attendant
+We thanked the [concierge] for planning our whole day in the city.|我們感謝禮賓人員幫我們規劃了整天的市區行程。|pickpocket;dentist
+
+@bellboy|n.|行李員|2
+The [bellboy] carried our suitcases up to our room.|行李員把我們的行李箱提到房間。|chef;lifeguard
+I gave the [bellboy] a small tip for bringing my heavy bags upstairs.|行李員幫我把沉重的行李搬上樓，我給了他一點小費。|flight attendant;tour guide
+A [bellboy] in uniform put our luggage on a cart and took us to the elevator.|一名穿制服的行李員把我們的行李放上推車，帶我們去搭電梯。|chef;bartender
+Our bags are still in the lobby; the [bellboy] will bring them up soon.|我們的行李還在大廳，行李員很快會送上來。|pilot;bartender
+As a [bellboy], he lifted hundreds of guests' suitcases every week.|他當行李員時，每週要搬數百個房客的行李箱。|receptionist;lifeguard
+The hotel is too small to have a [bellboy], so guests carry their own bags.|這家旅館太小，沒有行李員，所以房客得自己提行李。|chef;lifeguard
+
+@sign#3|n.|標誌；告示牌|1
+The [sign] on the beach says "No Swimming," so stay out of the water.|海灘上的告示牌寫著「禁止游泳」，所以不要下水。|umbrella;towel
+Follow the [signs] to Gate 20; they're yellow and hang from the ceiling.|跟著往 20 號登機門的標示走，它們是黃色的，掛在天花板上。|suitcase;passenger
+I can't read the road [sign] because it's only in Korean.|我看不懂那個路標，因為上面只有韓文。|lamp;bridge
+There was no [sign] on the door, so I walked into the wrong restroom.|門上沒有標示，所以我走錯洗手間了。|mirror;towel
+We missed the [sign] for the hotel and drove two kilometers too far.|我們沒看到飯店的指示牌，多開了兩公里。|elevator;breakfast
+Can you translate this [sign]? I think it says the trail is closed.|你可以翻譯這塊告示牌嗎？我想上面寫的是步道封閉。|tent;compass
+
+@safe#2|n.|保險箱|2
+Lock your passport and cash in the [safe] in your hotel room.|把護照和現金鎖在飯店房間的保險箱裡。|bathtub;sink
+I forgot the four-digit code for the [safe], and my passport is inside it.|我忘了保險箱的四位數密碼，護照還在裡面。|pillow;curtain
+The hotel keeps guests' jewelry in a steel [safe] behind the front desk.|飯店把房客的珠寶存放在櫃檯後方的鋼製保險箱。|lobby;ladder
+The [safe] in the closet is big enough for a laptop, and you set your own code.|衣櫃裡的保險箱大到放得下筆電，密碼由你自己設定。|hair dryer;mirror
+Thieves tried to open the [safe], but the thick metal door didn't move.|小偷試圖打開保險箱，但厚重的金屬門紋風不動。|blanket;tent
+We checked out in a hurry and left our money in the [safe].|我們匆忙退房，把錢忘在保險箱裡了。|shower;mirror

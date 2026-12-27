@@ -8,7 +8,7 @@ Please don't change the [subject line] when you reply, or the thread will break.
 I added "Rev. B" to the [subject line] so everyone knows it is the new drawing.|我在主旨加了「Rev. B」，讓大家知道這是新版圖面。|recipient;inbox
 Emails with an empty [subject line] are often sent to the spam folder.|主旨空白的郵件常常會被丟進垃圾郵件匣。|colleague;inbox
 
-@attach|v.|附上（附件）|1
+@attach|v.|附上（附件）|1|verb
 I have [attached] the revised drawing for your review.|我已附上修改後的圖面，請您審閱。|reply;inquire
 Please find the test report for the new cylinder [attached].|附件是新油壓缸的測試報告，請查收。|remind;reply
 Can you [attach] the invoice as a PDF file instead of a photo?|你可以用 PDF 檔附上請款單，而不是用照片嗎？|proceed;reply
@@ -17,14 +17,20 @@ The quotation is [attached] to this email as an Excel file.|報價單以 Excel �
 Files larger than 10 MB cannot be [attached], so I used a download link.|超過 10 MB 的檔案無法夾帶，所以我改用下載連結。|reply;remind
 Please [attach] photos of the damaged parts when you report the problem.|回報問題時，請附上損壞零件的照片。|inquire;reply
 Which version of the manual did you [attach]? I can't open it.|你附的是哪一版手冊？我打不開。|reply;remind
+Please [attach] a recent photo to your application form.|請在申請表附上一張近照。|contain;apply
+A small price tag was [attached] to the back of the chair.|椅背上附著一張小小的價格標籤。|pay;remove
+The instructions are [attached] as a separate file at the end of this message.|說明書以獨立檔案附在這則訊息最後。|contain;follow
 
-@attachment|n.|附件|1
+@attachment|n.|附件|1|it
 I can't open the [attachment]. Could you send it as a PDF?|我打不開附件，你可以用 PDF 寄來嗎？|recipient;subject line
 The [attachment] was too large, so the email was not delivered.|附件太大，所以這封信沒有寄達。|recipient;signature
 Please check the [attachment] for the full price list.|完整價目表請見附件。|recipient;sender
 There are three [attachments]: the drawing, the BOM, and the test report.|共有三個附件：圖面、BOM 和測試報告。|recipient;reminder
 Never open an [attachment] from a sender you don't know.|絕對不要打開陌生寄件人寄來的附件。|recipient;typo
 Your email arrived, but there was no [attachment] in it.|你的信收到了，但裡面沒有附件。|recipient;colleague
+The [attachment] is 40 MB, too big to send by email.|附件有 40 MB，太大了，沒辦法用電子郵件寄。|signature;password
+Don't open the [attachment] if you don't know the sender; it may have a virus.|如果不認識寄件人，就不要打開附件，裡面可能有病毒。|signature;keyboard
+I forgot to add the [attachment], so I sent the drawing in a second email.|我忘了加附件，所以又寄了第二封郵件把圖面補上。|server;signature
 
 @enclose|v.|隨信附上|2
 We have [enclosed] a copy of the warranty certificate with this letter.|我們隨信附上一份保固證書影本。|inquire;reply
@@ -34,15 +40,18 @@ A return label is [enclosed] in the box for your convenience.|箱子裡附有一
 I [enclose] my CV and two letters of recommendation for your consideration.|隨信附上我的履歷和兩封推薦信，請您參考。|inquire;remind
 Please sign the [enclosed] contract and send one copy back to us.|請在隨附的合約上簽名，並寄回一份給我們。|reply;notify
 
-@forward|v.|轉寄|1
+@forward#1|v.|轉寄|1|ship
 Could you [forward] this email to your purchasing manager?|你可以把這封信轉寄給你們的採購經理嗎？|reply;inquire
 I'll [forward] you the customer's complaint so you can see the details.|我會把客戶的抱怨轉寄給你，讓你看看細節。|reply;respond
 The email was [forwarded] to me by mistake, so I'm sending it back to you.|這封信被誤轉給我，所以我把它寄回給你。|apologize;reply
 Please don't [forward] this message outside the company; it is confidential.|請不要把這封訊息轉寄到公司外，它是機密。|reply;inquire
 Sorry, I [forwarded] the wrong file. Here is the correct drawing.|抱歉，我轉錯檔案了，這才是正確的圖面。|appreciate;respond
 He [forwarded] my question to the engineer who designed the valve.|他把我的問題轉給設計這個閥的工程師。|reply;respond
+When the forwarder sends us the tracking number, I will [forward] their email to you.|貨代把追蹤號碼寄給我們之後，我會把那封信轉寄給你。|erase;reply
+Please [forward] the arrival notice you received to our customs broker.|請把你收到的到貨通知轉寄給我們的報關行。|hide;arrive
+She [forwarded] me the message from the shipping line, so I could read it myself.|她把船公司的訊息轉寄給我，讓我可以自己看。|delete;complain
 
-@reply|v./n.|回覆|1
+@reply|v./n.|回覆|1|verb
 Thank you for your quick [reply] to my question about the warranty.|謝謝您這麼快回覆我關於保固的問題。|recipient;attachment
 Please [reply] to this email by Friday so we can book the shipment.|請在週五前回覆這封信，我們才能訂艙。|forward;remind
 I'm still waiting for a [reply] from the supplier.|我還在等供應商的回覆。|typo;spam
@@ -51,6 +60,9 @@ If you click "Reply All," everyone on the list will see your [reply].|如果你�
 Sorry for the late [reply]; I was at a trade show all week.|抱歉這麼晚回覆，我整週都在參展。|attachment;recipient
 The customer never [replied] to our second quotation.|客戶一直沒有回覆我們的第二份報價。|forward;attach
 Please do not [reply] to this message; this mailbox is not monitored.|請勿回覆此訊息，這個信箱沒有人在看。|forward;attach
+I asked him where he was going, but he didn't [reply].|我問他要去哪裡，但他沒有回答。|ask;inform
+We received a quick [reply] to our letter from the city office.|我們寄給市政府的信很快就收到回覆。|question;stamp
+She [replied] to every message from her fans one by one.|她一一回覆粉絲的每則訊息。|receive;ignore
 
 @reply all|v.|全部回覆|2
 Please don't [reply all] if your answer is only for me.|如果你的回答只是要給我的，請不要按全部回覆。|resend;attach
@@ -102,7 +114,7 @@ If you can't find our quotation in your [inbox], please check the spam folder.|�
 Her [inbox] is full, so my email bounced back.|她的收件匣滿了，所以我的信被退回來。|recipient;typo
 Important messages from customers are often lost in a busy [inbox].|客戶的重要訊息常常淹沒在塞滿的收件匣裡。|recipient;sender
 
-@draft|n./v.|草稿；草擬|1|campus
+@draft|n./v.|草稿；草擬|1|campus,meeting
 I've written a [draft] of the reply. Could you check it before I send it?|我寫好回信的草稿了，寄出前你可以幫我看一下嗎？|recipient;inbox
 Please [draft] an email to the customer explaining the delay.|請草擬一封信給客戶，說明延誤的原因。|scan;bcc
 The email is still in my [drafts] folder; I haven't sent it yet.|那封信還在我的草稿匣，我還沒寄出。|inbox;spam
@@ -112,14 +124,20 @@ Can you send me the first [draft] of the manual by Monday?|你可以在週一前
 My advisor read the first [draft] of my thesis and marked almost every page.|指導教授看了我論文的初稿，幾乎每頁都有註記。|diploma;exam
 This is only a [draft]; I will correct the grammar before I hand in the final essay.|這只是草稿，交出正式文章前我會修正文法。|diploma;report card
 She wrote three [drafts] of her personal statement before she was happy with it.|她的自傳寫了三次草稿才滿意。|grade;interview
+This is just a first [draft] of the minutes, so please correct any mistakes you find.|這只是會議記錄的初稿，發現任何錯誤請更正。|attendee;microphone
+I'll [draft] the proposal tonight, and you can edit it tomorrow before we send it.|我今晚草擬提案，你明天可以在寄出前修改。|postpone;attend
+The final policy looks very different from the early [draft] we discussed in March.|最後定案的政策和我們三月討論的初步草稿差很多。|projector;venue
 
-@spam|n.|垃圾郵件|1
+@spam|n.|垃圾郵件|1|it
 Your email went to my [spam] folder, so I didn't see it until today.|你的信被丟到我的垃圾郵件匣，所以我今天才看到。|draft;inbox
 We receive hundreds of [spam] emails every day.|我們每天都收到幾百封垃圾郵件。|draft;recipient
 Do not click any links in [spam] messages.|不要點垃圾郵件裡的任何連結。|draft;recipient
 The new filter stops most [spam] before it reaches our inbox.|新的過濾器會在大部分垃圾郵件進到收件匣之前就擋下來。|draft;reply
 Customers may think our newsletter is [spam] if we send it too often.|電子報寄得太頻繁，客戶可能會把它當成垃圾郵件。|draft;inbox
 Please check your [spam] folder if our quotation hasn't arrived.|如果還沒收到我們的報價，請檢查垃圾郵件匣。|draft;sender
+The filter catches most of the [spam], but a few ads still reach my inbox.|過濾器會攔下大部分的垃圾郵件，但還是有一些廣告跑進收件匣。|software;bandwidth
+An important quotation was marked as [spam], so I never saw it in my inbox.|一份重要的報價被標為垃圾郵件，所以我一直沒在收件匣看到。|antivirus;hardware
+If you post your address online, you will get a lot of [spam].|如果把電子郵件地址公開在網路上，就會收到很多垃圾郵件。|hardware;bandwidth
 
 @bounce back|phr. v.|（郵件）被退回|3|phv
 My email to the supplier [bounced back] because the address was wrong.|我寄給供應商的信因為地址錯誤被退回了。|follow up;fill in
@@ -196,7 +214,7 @@ This [document] is confidential; do not share it outside the company.|這份文�
 Which [document] shows the latest revision of the part?|哪一份文件有這個零件的最新版次？|recipient;sender
 The customer asked for a [document] that explains the test method.|客戶要一份說明測試方法的文件。|recipient;typo
 
-@scan|v./n.|掃描|1|it,med,optic
+@scan|v./n.|掃描|1|it,med,optic,expo
 Please [scan] the signed contract and email it to me.|請把簽好的合約掃描後寄給我。|proceed;reply
 I [scanned] the delivery note, but the copy is not very clear.|我掃描了送貨單，但掃出來不太清楚。|inquire;remind
 Can you send me a [scan] of your passport for the visa application?|你可以寄護照的掃描檔給我辦簽證嗎？|typo;recipient
@@ -209,8 +227,11 @@ The [scan] found a small stone in her kidney.|掃描發現她的腎臟有一顆�
 The mirror [scans] the beam across the surface at 5 meters per second.|反射鏡讓光束以每秒 5 公尺的速度掃過表面。|absorb;weld
 We [scan] the casting with a laser to get its 3D shape.|我們用雷射掃描鑄件，取得它的 3D 形狀。|polish;melt
 One [scan] takes ten seconds and records two million points.|掃描一次要十秒，會記錄兩百萬個點。|weld;prism
+We [scan] each visitor's badge with a phone to save their contact details.|我們用手機掃描每位參觀者的識別證，儲存他們的聯絡資料。|celebrate;pour
+The machine at the gate [scans] the code on your ticket and lets you in.|入口的機器會掃描你票上的條碼，然後讓你進場。|translate;applaud
+Please [scan] these business cards so that we have digital copies.|請把這些名片掃描起來，讓我們有電子檔。|fold;hand out
 
-@fill in|phr. v.|填寫|1|phv
+@fill in|phr. v.|填寫|1|phv,med
 Please [fill in] this form and return it with your order.|請填寫這張表格，跟訂單一起寄回。|bounce back;reach out
 I've [filled in] the customer's address, but the phone number is still missing.|我填好客戶地址了，但電話號碼還沒有。|bounce back;reach out
 You need to [fill in] all the fields marked with a star.|有星號的欄位都必須填寫。|bounce back;loop in
@@ -220,6 +241,9 @@ He [filled in] the wrong part number, so the warehouse picked the wrong item.|�
 [Fill in] your name and flight number on the arrival card.|請在入境卡上填寫姓名和航班號碼。|run into;take off
 You have to [fill in] a long form to open a bank account.|開銀行帳戶要填一張很長的表格。|look after;dress up
 The patient [filled in] his age and address before he saw the doctor.|病人看醫生之前，先填好年齡和地址。|throw away;sell out
+New patients must [fill in] this form with their name and medical history.|初診病人必須填寫這張表格，寫上姓名和病史。|throw up;pick up
+Please [fill in] the date of your last vaccine in this box.|請在這一格填上你最後一次接種疫苗的日期。|calm down;take off
+I [filled in] the insurance form, but I forgot to write my policy number.|我填了保險表格，卻忘了寫保單號碼。|give up;get over
 
 @via#1|prep.|透過；經由|2|prep
 We will send the invoice to your accounting team [via] email.|我們會透過 email 把請款單寄給你們的會計。|upon;below
@@ -260,7 +284,7 @@ I'm going to [introduce] my boyfriend to my parents this Sunday, and he's very n
 My cousin [introduced] me to her friend, and two years later we got married.|我表姊把她朋友介紹給我，兩年後我們就結婚了。|divorce;resemble
 Let me [introduce] my family: this is my wife, Anna, and these are our twins.|讓我介紹我的家人：這是我太太安娜，這是我們的雙胞胎。|raise;inherit
 
-@contact|v./n.|聯絡；聯絡方式|1|expo
+@contact|v./n.|聯絡；聯絡方式|1|expo,call,confuse
 Please [contact] me if you have any questions about the quotation.|對報價有任何問題，請和我聯絡。|resend;attach
 I couldn't find the [contact] details of their purchasing manager.|我找不到他們採購經理的聯絡資料。|typo;spam
 Who is your main [contact] at the steel supplier?|你在鋼材供應商那邊主要的聯絡人是誰？|typo;draft
@@ -270,6 +294,12 @@ Please keep in [contact] with the customer during the installation.|安裝期間
 Please leave your [contact] details, and we'll send you the video.|請留下您的聯絡方式，我們會把影片寄給您。|carpet;accent
 We made over fifty new [contacts] at the show in Hanoi.|我們在河內的展覽上認識了五十多位新的聯絡對象。|farewell;carpet
 A dealer from Chile [contacted] us after seeing our booth.|一位智利的經銷商看過我們的攤位後和我們聯絡。|unveil;celebrate
+Save my number in your [contacts] so that you know it's me when I call.|把我的號碼存到聯絡人裡，我打去時你就知道是我。|photo;recipe
+If the line is busy, you can [contact] me by email.|如果電話忙線，可以用電子郵件聯絡我。|dial;hear
+We tried to [contact] him three times yesterday, but his phone was off.|我們昨天試著聯絡他三次，但他的手機關機。|listen;reply
+Please [contact] me by email if you have any questions.|如果有任何問題，請用電子郵件聯絡我。|contract;contrast
+In an emergency, [contact] the front desk by dialing zero.|緊急時，請撥零聯絡櫃檯。|contract;contain
+I lost [contact] with her after she moved to France.|她搬到法國後，我就和她失去聯絡了。|contract;contrast
 
 @contact person|n.|聯絡人；窗口|2
 Who is the [contact person] for this project at your company?|貴公司這個專案的聯絡窗口是誰？|subject line;typo
@@ -492,7 +522,7 @@ Dear [valued] customer, our office will be closed during the holidays.|親愛的
 Long-term suppliers are [valued] for their stable quality and service.|長期供應商因為品質和服務穩定而受到重視。|pending;previous
 
 # C 指涉與引用
-@with regard to|prep.|關於|2|idiom,prep
+@with regard to|prep.|關於|2|idiom,prep,link
 I am writing [with regard to] your order for 20 cylinders.|來信是關於您訂購的 20 支油壓缸。|in charge of;no later than
 [With regard to] payment, we accept wire transfers only.|關於付款，我們只接受電匯。|no later than;in charge of
 Do you have any questions [with regard to] the installation?|關於安裝，您有任何問題嗎？|no later than;in charge of
@@ -502,6 +532,9 @@ There is no new information [with regard to] the shipping schedule.|關於出貨
 The school has new rules [with regard to] cell phones in class.|關於上課使用手機，學校有新的規定。|in search of;on behalf of
 The doctor gave me some advice [with regard to] my diet.|醫生針對我的飲食給了一些建議。|in search of;in need of
 [With regard to] the wedding, we haven't decided on a date yet.|關於婚禮，我們還沒決定日期。|in search of;on behalf of
+I'm writing [with regard to] the job you advertised last week.|我寫這封信是關於您上週刊登的職缺。|in case of;instead of
+[With regard to] your question about parking, there is a free lot behind the hotel.|關於您詢問的停車問題，飯店後面有免費停車場。|in spite of;in exchange for
+The rules are very strict [with regard to] food in the lab.|關於在實驗室吃東西，規定非常嚴格。|on behalf of;instead of
 
 @in response to|phr.|回覆；針對…|2|idiom,prep
 [In response to] your inquiry, please find our quotation attached.|針對您的詢價，附上我們的報價單。|in charge of;on leave
@@ -584,15 +617,18 @@ Please don't [mention] the price to other customers.|請不要跟其他客戶提
 Did he [mention] when he will be back from Japan?|他有提到什麼時候從日本回來嗎？|notify;remind
 The leak was [mentioned] in the inspection report.|檢驗報告裡有提到漏油的問題。|notify;remind
 
-@following#1|adj.|以下的；下列的；接下來的|1
+@following#1|adj.|以下的；下列的；接下來的|1|link
 Please send us the [following] documents: invoice, packing list, and certificate.|請寄給我們下列文件：請款單、裝箱單和證書。|valued;delighted
 The [following] parts are out of stock until next month.|以下零件到下個月前都缺貨。|valued;formal
 Please answer the [following] questions before we prepare the quote.|在我們準備報價前，請先回答以下問題。|valued;grateful
 The meeting is on Monday, and the [following] day we will visit the factory.|會議在週一，隔天我們會去參觀工廠。|valued;delighted
 Please note the [following] changes to the delivery schedule.|請注意交貨時程的下列變更。|delighted;grateful
 The [following] steps explain how to replace the filter.|以下步驟說明如何更換濾心。|valued;delighted
+Choose one of the [following] answers: A, B, or C.|從下列答案中選一個：A、B 或 C。|previous;daily
+We arrived on Friday and flew home the [following] Monday.|我們星期五抵達，接下來的星期一就飛回家。|previous;recent
+The [following] items are not allowed on the plane: knives, scissors, and lighters.|下列物品不能帶上飛機：刀子、剪刀和打火機。|previous;former
 
-@below|adv./prep.|在下方；如下；低於|1|prep
+@below|adv./prep.|在下方；如下；低於|1|prep,adv
 Please see my comments [below] in red, next to each question.|我的意見用紅字寫在下面每個問題旁邊。|via;upon
 The new price list for 2027 is shown [below].|2027 年的新價目表如下。|via;upon
 Please fill in the form [below] and send it back.|請填寫下方的表格並寄回。|via;upon
@@ -603,6 +639,9 @@ The oil temperature must stay [below] 50 degrees, or the seals will fail.|油溫
 The oil level is [below] the minimum line, so please add more oil.|油位低於最低刻度線，請再加油。|above;over
 Our office is on the third floor, right [below] the meeting room on the fourth.|我們辦公室在三樓，就在四樓會議室的正下方。|above;over
 Sales were 8% [below] the target, so nobody got a bonus.|業績比目標低 8%，所以沒有人拿到獎金。|above;over
+From the plane, we could see tiny houses far [below] us.|從飛機上，我們可以看到遙遠下方的小房子。|above;between
+It was ten degrees [below] zero, and the lake was frozen solid.|當時零下十度，湖面結成厚厚的冰。|above;beyond
+For more details, see the table [below], at the bottom of this page.|更多細節請見下方表格，在這頁最下面。|above;inside
 
 @previous|adj.|先前的；上一個的|1|adj
 As I said in my [previous] email, the price includes shipping.|如我上一封信所說，價格包含運費。|valued;pending
@@ -648,7 +687,7 @@ For legal [matters], please contact our lawyer directly.|法律相關事務，�
 It's a private [matter], so I'd rather not discuss it by email.|這是私事，所以我不想在信裡談。|recipient;attention
 
 # D 確認與澄清
-@confirm|v.|確認|1|verb,food,world
+@confirm|v.|確認|1|verb,food,world,meeting,ship,call,drawing,travel
 Please [confirm] the delivery date by Friday so we can plan production.|請在週五前確認交期，我們才能安排生產。|remind;apologize
 Could you [confirm] that you have received our payment?|可以確認一下你們已經收到我們的付款嗎？|remind;proceed
 We will ship the order as soon as you [confirm] the drawing.|您一確認圖面，我們就會出貨。|remind;introduce
@@ -663,6 +702,7 @@ The waiter repeated our order to [confirm] that he had written it correctly.|服
 The government has [confirmed] the death of two citizens in the bombing.|政府證實有兩名公民在爆炸案中喪生。|prevent;elect
 The report has not been [confirmed], so we cannot say that it is true.|這則報導尚未獲得證實，所以我們不能說它是真的。|ban;prevent
 A spokesperson [confirmed] that the president would visit the region in June.|發言人證實總統將在六月訪問該地區。|accuse;prevent
+Please reply to this invitation to [confirm] that you will attend the meeting.|請回覆這封邀請，確認你會出席會議。|forget;prevent
 
 @confirmation|n.|確認（通知）|2
 We haven't received an order [confirmation] from the supplier yet.|我們還沒收到供應商的訂單確認。|clarification;apology
@@ -672,7 +712,7 @@ You will receive an email [confirmation] within ten minutes.|你會在十分鐘�
 We need your [confirmation] of the drawing before we can start production.|我們需要您確認圖面，才能開始生產。|apology;inconvenience
 The hotel sent a booking [confirmation] with the room rate.|飯店寄來了附上房價的訂房確認。|inconvenience;typo
 
-@clarify|v.|釐清；說明清楚|2|meeting,verb
+@clarify|v.|釐清；說明清楚|2|meeting,verb,call,drawing
 Could you [clarify] what you mean by "urgent"?|可以說明一下你說的「緊急」是指什麼嗎？|apologize;remind
 I'd like to [clarify] a few points in your quotation.|我想釐清您報價中的幾個地方。|notify;proceed
 Let me [clarify]: the price does not include shipping.|讓我說明一下：價格不包含運費。|notify;resend
@@ -681,6 +721,12 @@ Please [clarify] which voltage you need: 220 V or 380 V.|請說明您需要哪�
 I called the supplier to [clarify] the delivery date.|我打電話給供應商，釐清交期。|apologize;reply
 Your drawing is not clear; can you [clarify] the tolerance on this hole?|你的圖不太清楚，可以說明一下這個孔的公差嗎？|apologize;remind
 His email didn't [clarify] anything, so I'm still confused.|他的信什麼都沒說清楚，所以我還是搞不懂。|remind;hesitate
+Your last point was hard to follow. Could you [clarify] it, please?|你最後一點不太好懂，可以說明清楚一點嗎？|hide;forget
+I'm calling to [clarify] one detail: is the price per piece or per box?|我打來是想釐清一個細節：這價格是每件還是每箱？|ignore;celebrate
+He [clarified] that "next Friday" meant May 12, not May 5.|他說明「下週五」指的是五月十二日，不是五月五日。|invite;thank
+The note is confusing, so please [clarify] which surface needs to be ground.|這個註記令人困惑，請說明清楚哪個面需要研磨。|hide;delete
+The supplier asked us to [clarify] the thread size, because "M10" and "M12" both appear.|供應商請我們釐清螺紋規格，因為圖上同時出現「M10」和「M12」。|polish;tighten
+A detail view would [clarify] the shape of the groove, which nobody understands now.|加一張局部放大圖就能把溝槽的形狀說明清楚，現在沒有人看得懂。|lubricate;tighten
 
 @clarification|n.|說明；澄清|3
 We need some [clarification] on the dimensions before we can quote.|報價前，我們需要您說明一下尺寸。|apology;congratulations
@@ -721,7 +767,7 @@ Your concern about the noise has been [noted] and passed to our engineers.|您�
 Your order change is [noted]; the new quantity is 30 pieces.|您的訂單變更已記下，新數量是 30 件。|delighted;formal
 "[Noted]. I'll let the team know," he replied within a minute.|他一分鐘內就回覆：「收到，我會告訴團隊。」|formal;timely
 
-@misunderstanding|n.|誤會|2|mood
+@misunderstanding|n.|誤會|2|mood,call
 Sorry for the [misunderstanding]; I thought you needed 50 pieces, not 15.|抱歉誤會了，我以為你要 50 個，不是 15 個。|invitation;congratulations
 There seems to be a [misunderstanding] about the delivery terms.|交貨條件方面似乎有些誤會。|congratulations;priority
 To avoid any [misunderstanding], please write all prices in US dollars.|為了避免誤會，請把所有價格都用美元寫。|congratulations;signature
@@ -731,6 +777,9 @@ It was just a [misunderstanding]; nobody did anything wrong.|只是誤會一場�
 Their friendship ended over a [misunderstanding]; she thought he had laughed at her.|他們的友誼毀在一場誤會，她以為他嘲笑她。|agreement;reunion
 It was all a [misunderstanding]: the woman he hugged was his sister.|這全是一場誤會，他抱的那個女人是他姊姊。|confession;marriage
 Talk to her before a small [misunderstanding] becomes a real fight.|趁小誤會還沒變成真的吵架，先跟她談談。|compliment;favor
+There was a [misunderstanding] on the phone: I said fifteen, but he heard fifty.|電話中有個誤會：我說十五，他卻聽成五十。|promotion;ceremony
+To avoid any [misunderstanding], I'll repeat the order number slowly.|為了避免誤會，我會把訂單號碼慢慢重複一遍。|discount;introduction
+We thought he was angry, but it was only a [misunderstanding] caused by the bad connection.|我們以為他在生氣，其實只是連線不好造成的誤會。|celebration;solution
 
 @assume|v.|假設；以為|2|verb,rd,math
 I [assumed] the price included shipping, but it didn't.|我以為價格包含運費，結果沒有。|hesitate;notify
@@ -762,13 +811,16 @@ We cannot [overlook] safety, even when the delivery is urgent.|即使交期很�
 This mistake was [overlooked] during the design review.|這個錯誤在設計審查時被忽略了。|inquire;reply
 Please don't [overlook] the note about the oil temperature.|請不要漏看關於油溫的那條註記。|inquire;notify
 
-@elaborate|v.|詳細說明|3
+@elaborate|v.|詳細說明|3|meeting
 Could you [elaborate] on the problem you mentioned in your email?|你可以詳細說明一下你信中提到的問題嗎？|verify;hesitate
 The customer did not [elaborate] on why he canceled the order.|客戶沒有詳細說明為什麼取消訂單。|verify;enclose
 Please [elaborate] on the test conditions in your report.|請在你的報告中詳細說明測試條件。|verify;inquire
 I'd like to [elaborate] on one point from yesterday's meeting.|我想針對昨天會議中的一點詳細說明。|verify;attach
 He [elaborated] on the new design for almost an hour.|他花了將近一小時詳細說明新設計。|notify;attach
 If needed, I can [elaborate] on the cost breakdown in a separate email.|如有需要，我可以另外寫信詳細說明成本明細。|verify;enclose
+Your second point was very short. Could you [elaborate] on it?|你的第二點講得很短，可以詳細說明嗎？|insist;agree
+She only said "There are risks" and refused to [elaborate], so nobody knew what she meant.|她只說「有風險」，不肯詳細說明，所以沒人知道她的意思。|exaggerate;applaud
+I have just one minute left, so I can't [elaborate] on every detail of the plan.|我只剩一分鐘，所以無法詳細說明計畫的每個細節。|vote;depend
 
 @detail|n.|細節|1
 Please send me the [details] of your order.|請把您訂單的細節寄給我。|patience;attention
@@ -801,13 +853,16 @@ Can you [recap] the main points for those who missed the meeting?|你可以幫�
 Let's do a quick [recap] of the action items before we finish.|結束前我們快速回顧一下待辦事項。|quorum;venue
 To [recap], we agreed to test both designs next week.|回顧一下，我們同意下週測試兩個設計。|adjourn;digress
 
-@highlight#1|v.|強調；標示出|2
+@highlight#1|v.|強調；標示出|2|verb
 I have [highlighted] the changes in yellow so you can find them quickly.|我把變更處用黃色標出來了，你可以很快找到。|inquire;apologize
 The report [highlights] three main problems with the old design.|報告點出了舊設計的三個主要問題。|hesitate;notify
 Please [highlight] any parts that are out of stock.|請把缺貨的零件標出來。|inquire;assure
 In his email, he [highlighted] the need for better packaging.|他在信中強調需要更好的包裝。|apologize;inquire
 I'd like to [highlight] one important point about safety.|我想強調一個關於安全的重點。|inquire;remind
 The new features are [highlighted] in red in the brochure.|新功能在型錄裡用紅色標出來。|hesitate;reply
+The accident [highlights] the need for better training.|這起事故凸顯了加強訓練的必要。|train;cure
+I [highlighted] the key words in my textbook with a yellow pen.|我用黃色筆標出課本裡的關鍵字。|erase;pronounce
+The guide [highlighted] three places that we should not miss.|導遊特別點出三個我們不該錯過的地方。|arrive;travel
 
 @brief#1|adj.|簡短的|2|adj
 Please keep your reply [brief]; the manager only reads the first few lines.|請簡短回覆，經理只看前幾行。|valued;delighted
@@ -842,13 +897,16 @@ There will be a [formal] signing ceremony for the contract.|合約會有一場�
 Emails between colleagues don't need to be very [formal].|同事之間的信不需要太正式。|delighted;valued
 
 # E 請求與回覆
-@request|n./v.|請求；要求|1
+@request|n./v.|請求；要求|1|verb
 We received your [request] for a quotation this morning.|我們今天早上收到您的報價請求。|apology;permission
 The customer [requested] a 10% discount on the second order.|客戶要求第二張訂單打九折。|apologize;remind
 As you [requested], we have sent the samples by express.|依照您的要求，我們已用快遞寄出樣品。|apologize;overlook
 Please send all change [requests] to the project manager.|所有變更申請請寄給專案經理。|patience;inbox
 Your [request] for a meeting has been approved.|您的會議申請已獲核准。|attention;patience
 We regret that we cannot accept your [request] to change the delivery address.|很抱歉，我們無法接受您更改送貨地址的要求。|apology;patience
+The pilot [requested] permission to land because a passenger was ill.|因為有乘客身體不適，機長請求准許降落。|give;apply
+Guests are kindly [requested] not to smoke in the rooms.|敬請房客勿在房內吸菸。|suggest;forbid
+At the customer's [request], we painted the machine dark green.|應客戶的要求，我們把機器漆成深綠色。|answer;apology
 
 @inquire|v.|詢問|2
 I'm writing to [inquire] about the price of your 200-ton press.|來信是想詢問貴公司 200 噸壓床的價格。|notify;resend
@@ -879,21 +937,27 @@ I'm [grateful] to my sister, who stayed with me when I was depressed.|我很感�
 He was never [grateful]; he took our help without saying thank you.|他從不懂感恩，接受我們的幫忙卻連聲謝謝都沒說。|selfish;greedy
 She wrote a letter to her old teacher to say how [grateful] she was for his kindness.|她寫信給以前的老師，說她多麼感激他的善意。|ashamed;annoyed
 
-@assist|v.|協助|2|verb
+@assist|v.|協助|2|verb,service
 Our service engineer will [assist] you with the installation.|我們的服務工程師會協助您安裝。|apologize;attach
 Good morning, this is Lisa from customer service. How can I [assist] you?|早安，我是客服的 Lisa，有什麼可以為您服務的嗎？|hesitate;proceed
 Please let us know if we can [assist] in any way.|如果有任何地方我們能協助，請告訴我們。|hesitate;overlook
 A local agent [assisted] us with the customs clearance.|當地代理商協助我們辦理清關。|apologize;overlook
 Two technicians will [assist] the engineer during the test.|測試時會有兩位技術員協助工程師。|apologize;inquire
 I'd be glad to [assist] you in choosing the right pump.|我很樂意協助您挑選合適的泵。|hesitate;respond
+Our hotline can [assist] you 24 hours a day if the machine stops.|如果機器停了，我們的熱線全天 24 小時都能協助你。|repair;accuse
+Two local workers will [assist] the engineer with lifting the heavy motor.|兩名當地工人會協助工程師吊起沉重的馬達。|replace;prevent
+She [assisted] the customer by explaining each step over the phone.|她在電話中說明每個步驟，藉此協助客戶。|disappoint;ignore
 
-@assistance|n.|協助|2
+@assistance|n.|協助|2|confuse
 Thank you for your [assistance] with the customs documents.|感謝您協助處理報關文件。|apology;congratulations
 If you need any [assistance], please call our hotline.|如需任何協助，請撥打我們的專線。|apology;congratulations
 We could not have finished the project without your [assistance].|沒有您的協助，我們不可能完成這個專案。|inconvenience;typo
 The customer asked for technical [assistance] with the new software.|客戶要求提供新軟體的技術協助。|apology;inconvenience
 Our agent provides [assistance] to customers in Thailand.|我們的代理商為泰國客戶提供協助。|apology;congratulations
 Please contact the front desk for [assistance] with your luggage.|行李方面需要協助，請洽櫃檯。|apology;typo
+If you need any [assistance], press the red button and a nurse will come.|如果需要任何協助，請按紅色按鈕，護理師就會過來。|assistant;distance
+With the [assistance] of a neighbor, we got the piano up the stairs.|在鄰居的協助下，我們把鋼琴搬上了樓。|assistant;instance
+The charity offers financial [assistance] to families who lost their homes.|這個慈善團體為失去家園的家庭提供經濟援助。|assistant;resistance
 
 @favor|n.|幫忙；人情|2|family
 Could you do me a [favor] and check the drawing before Friday?|可以幫我個忙，在週五前看一下圖面嗎？|patience;priority
@@ -906,7 +970,7 @@ Could you do me a [favor] and pick up my kids from kindergarten today?|可以幫
 My neighbor asked me for a [favor]: to feed her cat while she visits her mother.|鄰居請我幫個忙：她去看媽媽時幫忙餵貓。|secret;gift
 We do small [favors] for each other all the time; that's what friends are for.|我們常互相幫些小忙，朋友就是這樣嘛。|quarrel;vow
 
-@permission|n.|許可|2|it,campus
+@permission|n.|許可|2|it,campus,drawing
 Do we have [permission] to use your logo in our brochure?|我們可以在型錄上使用貴公司的商標嗎？|patience;attention
 Please ask for [permission] before you share the drawings with a third party.|把圖面給第三方之前，請先取得許可。|attention;priority
 Visitors need [permission] to take photos in the workshop.|訪客要經過許可才能在現場拍照。|patience;priority
@@ -918,6 +982,9 @@ The app asked for [permission] to use my location.|這個 app 要求取得我的
 You need your teacher's [permission] to leave the classroom during the exam.|考試中離開教室需要老師的許可。|homework;attendance
 Students must get [permission] from their parents before they go on the school trip.|學生參加學校旅行前，必須取得家長同意。|punishment;detention
 He asked for [permission] to use the lab at night to finish his thesis.|為了完成論文，他申請晚上使用實驗室的許可。|homework;knowledge
+You need the customer's [permission] before you share their drawings with a supplier.|要把客戶的圖面提供給供應商之前，必須先取得客戶許可。|dimension;complaint
+Without [permission] from the project leader, you cannot change a released drawing.|沒有專案負責人的許可，你不能修改已發行的圖面。|competition;tolerance
+I asked for [permission] to use their 3D model, and they said yes.|我請求允許使用他們的 3D 模型，他們同意了。|proof;punishment
 
 @feedback#1|n.|意見；回饋|1|meeting,hr,campus
 Thank you for your [feedback] on our new manual.|謝謝您對我們新手冊提供意見。|priority;signature
@@ -985,7 +1052,7 @@ The university sent us a [proposal] for a two-year research project on batteries
 To get the grant, write a [proposal] that explains your idea, your plan, and the cost.|要取得補助款，就要寫一份說明構想、計畫和費用的提案。|patent claim;lawsuit
 Our [proposal] for a new test lab was approved, and construction starts in May.|我們新建測試實驗室的提案通過了，五月開工。|hypothesis;infringement
 
-@approval|n.|核准；批准|2|meeting
+@approval|n.|核准；批准|2|meeting,drawing
 The drawing needs the manager's [approval] before it can be released.|圖面需要經理核准才能發行。|apology;patience
 We are still waiting for final [approval] from the customer's engineering team.|我們還在等客戶工程團隊的最終核准。|inconvenience;typo
 Please send the samples for [approval] before mass production.|量產前請先寄樣品給我們承認。|apology;inbox
@@ -995,6 +1062,9 @@ The new supplier received [approval] after the quality audit.|新供應商在品
 We need [approval] from the project board to move to the next phase.|我們需要專案委員會核准，才能進入下一個階段。|attendance;criticism
 The committee gave its [approval], and work started the next day.|委員會核准了，隔天就開始動工。|objection;apology
 Without written [approval], do not add any new features to the plan.|沒有書面核准，不要在計畫中加入任何新功能。|objection;attendance
+The drawing is waiting for the manager's [approval], so it has not been released yet.|圖面還在等經理核准，所以尚未發行。|dimension;complaint
+We changed the material without the customer's [approval], and they rejected the whole lot.|我們沒有經過客戶核准就更換材質，結果整批被他們退貨。|diameter;complaint
+Send Rev. C for [approval] and wait for a signature before you order parts.|把 C 版送核准，等簽名之後再訂零件。|sale;rent
 
 @review#1|v./n.|審閱；檢視|1|verb
 Please [review] the attached contract and let me know if you have any questions.|請審閱附件的合約，有任何問題請告訴我。|apologize;proceed
@@ -1015,7 +1085,7 @@ After the safety check, you may [proceed] to the next step.|安全檢查之後�
 Passengers on flight 208 should [proceed] to gate 12 now.|208 班機的旅客現在請前往 12 號登機門。|precede;process
 We cannot [proceed] with the order without your signature.|沒有您的簽名，我們無法繼續處理這張訂單。|precede;prevent
 
-@no later than|phr.|最遲在…之前|2|idiom
+@no later than|phr.|最遲在…之前|2|idiom,prep
 Please send the drawings [no later than] May 15.|請最遲在 5 月 15 日前寄出圖面。|in advance;in charge of
 Payment must be received [no later than] 30 days after delivery.|款項最遲須在交貨後 30 天內收到。|in advance;on behalf of
 The machine must arrive [no later than] the end of June.|機器最遲要在六月底前到貨。|in advance;in response to
@@ -1025,6 +1095,9 @@ We need your answer [no later than] tomorrow morning.|我們最遲明天早上�
 Be home [no later than] ten o'clock, or I'll lock the door.|最晚十點要到家，不然我就鎖門。|in the middle of;as long as
 Students must hand in their homework [no later than] Monday morning.|學生最遲要在星期一早上交作業。|in favor of;as well as
 Please arrive at the theater [no later than] 7:15; the show starts at 7:30.|請最遲在 7:15 前抵達劇院，表演 7:30 開始。|as long as;in charge of
+Please arrive [no later than] 9 a.m., because the doors close then.|請最遲在早上九點前到，因為那時就關門了。|as of;starting from
+All forms must be returned [no later than] Friday, or they won't be accepted.|所有表格最遲要在星期五前交回，否則不予受理。|since;starting from
+You should check out [no later than] noon, or you'll pay for another day.|你最遲要在中午前退房，否則得多付一天的錢。|after;until
 
 @as soon as possible|phr.|盡快|1|idiom
 Please reply [as soon as possible]; the customer is waiting.|請盡快回覆，客戶在等。|in advance;on behalf of
@@ -1037,7 +1110,7 @@ Please call your mother [as soon as possible]; she sounded worried.|請盡快打
 We need to get him to a hospital [as soon as possible].|我們必須盡快把他送到醫院。|once in a while;so far
 I want to move out of this noisy apartment [as soon as possible].|我想盡快搬離這間吵鬧的公寓。|the other day;so far
 
-@in advance|phr.|事先；提前|2|idiom
+@in advance|phr.|事先；提前|2|idiom,adv
 Thank you [in advance] for your help with the customs documents.|先謝謝您協助處理報關文件。|on leave;on behalf of
 Please tell us two weeks [in advance] if you want to visit the factory.|如果您想參觀工廠，請提前兩週告知。|on leave;in charge of
 We require 30% of the total payment [in advance] for custom machines.|客製機器我們要求預付總額的 30%。|in charge of;further to
@@ -1047,8 +1120,11 @@ Please prepare the documents [in advance] so the meeting goes quickly.|請事先
 Buy your concert tickets [in advance], because they always sell out.|演唱會門票要提前買，因為每次都會賣光。|at the last minute;in vain
 Mom cooked everything a day [in advance], so she could enjoy the party.|媽媽提前一天把菜都煮好，這樣她就能好好享受派對。|at the latest;in a row
 You have to pay two months' rent [in advance] before you move in.|搬進去之前，你必須預付兩個月的房租。|in common;at last
+Tickets sell out fast, so buy yours [in advance], not on the day.|票很快就賣完，所以要提前買，不要當天才買。|at the last minute;in the end
+You must pay for the room [in advance], before you arrive.|你必須在抵達前預付房費。|at last;in the end
+Tell me [in advance] if you can't come, so I have time to find someone else.|如果不能來請事先告訴我，這樣我才有時間找別人。|at the last minute;so far
 
-@priority|n.|優先事項；優先順序|2|meeting
+@priority|n.|優先事項；優先順序|2|meeting,mfg
 Safety is always our top [priority] in the workshop.|在現場，安全永遠是我們的第一要務。|patience;typo
 Please give this order [priority]; the customer's line has stopped.|請優先處理這張訂單，客戶的產線停了。|patience;inbox
 Which job has the highest [priority] this week?|這週哪件工作最優先？|apology;patience
@@ -1057,6 +1133,9 @@ The [priorities] for this project are cost, quality, and delivery time.|這個�
 Mark the email as high [priority] if you need an answer today.|如果今天就需要答覆，請把信標示為高優先。|patience;signature
 Let's put the safety issue at the top of the agenda; it's our first [priority].|我們把安全問題排在議程最前面，那是我們的第一優先。|quorum;venue
 The meeting decided that customer complaints have [priority] over new projects.|會議決定客訴優先於新專案。|quorum;attendance
+This urgent order has [priority], so run it before all the others.|這張急單優先，要排在其他訂單之前先做。|warranty;tolerance
+Our top [priority] this week is to get the broken furnace working again.|我們這週的首要任務，是讓故障的爐子恢復運轉。|shelf;speed
+The planner gives [priority] to jobs with the earliest due date.|生管會優先安排交期最早的工作。|damage;vacation
 
 @respond|v.|回應；回覆|2|verb
 Please [respond] to this email by Friday, even if the answer is no.|即使答案是不行，也請在週五前回覆這封信。|inquire;overlook
@@ -1130,7 +1209,7 @@ Thank you for the [reminder]; I almost forgot about the deadline.|謝謝你提�
 A [reminder] email will be sent to anyone who hasn't filled in the form.|還沒填表的人會收到一封提醒信。|apology;wording
 Please treat this as a final [reminder] before we stop the shipment.|請把這封信視為我們停止出貨前的最後提醒。|apology;priority
 
-@remind|v.|提醒|1|confuse
+@remind|v.|提醒|1|confuse,verb
 Please [remind] me to send the samples on Monday.|請提醒我週一寄樣品。|notify;assume
 I'm writing to [remind] you that the payment is due tomorrow.|來信提醒您款項明天到期。|assume;apologize
 Could you [remind] the customer about the meeting on Thursday?|你可以提醒客戶週四要開會嗎？|hesitate;reply
@@ -1143,6 +1222,9 @@ Please [remind] me to call the supplier tomorrow.|請提醒我明天要打給供
 This song [reminds] me of my school days.|這首歌讓我想起學生時代。|remember;reminder
 She [reminded] us that the meeting was moved to Tuesday.|她提醒我們會議改到星期二了。|remember;reminder
 Do I have to [remind] you again to wear your helmet?|還要我再提醒你戴安全帽嗎？|remember;reminder
+Please [remind] me to take my medicine after dinner.|請提醒我晚餐後吃藥。|remember;forget
+A sign on the door [reminds] visitors to wash their hands.|門上的告示提醒訪客要洗手。|remember;suggest
+I set an alarm to [remind] myself of the meeting.|我設了鬧鐘提醒自己要開會。|remember;forget
 
 @pending#1|adj.|待處理的；尚未決定的|2|adj
 The order is [pending] until we receive your payment.|收到您的付款之前，這張訂單會暫緩處理。|valued;delighted
@@ -1152,15 +1234,21 @@ The decision is still [pending], so we can't give you a price yet.|決定還沒�
 Please send me a list of all [pending] orders.|請寄給我所有待處理訂單的清單。|valued;formal
 The patent is [pending], so we cannot show the design in public.|專利還在申請中，所以我們不能公開展示這個設計。|valued;delighted
 
-@status|n.|狀態；進度|1
+@status|n.|狀態；進度|1|elec,confuse
 Could you give me an update on the [status] of my order?|可以告訴我訂單目前的狀態嗎？|patience;attention
 According to the website, the [status] of the shipment is "in transit."|根據網站，這批貨的狀態是「運送中」。|priority;signature
 Please check the payment [status] in the system.|請在系統裡查一下付款狀態。|patience;apology
 We have weekly [status] meetings with the customer.|我們每週和客戶開進度會議。|attention;signature
 The [status] of the repair has changed to "completed."|維修狀態已改為「已完成」。|patience;recipient
 I'll send you a [status] report every Friday.|我每週五會寄一份進度報告給你。|patience;apology
+The green light shows the [status] of the power supply: on or off.|綠燈顯示電源供應器的狀態：開或關。|polarity;frequency
+You can check the [status] of every motor on this screen, such as running, stopped, or alarm.|你可以在這個畫面查看每顆馬達的狀態，例如運轉、停止或警報。|resistance;insulation
+The drive sends its [status] to the PLC every second, so we know at once if it stops.|驅動器每秒把狀態傳給 PLC，所以它一停我們就會知道。|insulation;warranty
+You can check the [status] of your order on our website.|您可以在我們的網站上查詢訂單的狀態。|statue;statute
+The board shows the [status] of each flight: on time, delayed, or canceled.|看板會顯示每個航班的狀態：準時、延誤或取消。|statue;statute
+Please write your marital [status] on the form: single or married.|請在表格上填寫您的婚姻狀況：單身或已婚。|statue;station
 
-@progress|n.|進度；進展|1|site,meeting
+@progress|n.|進度；進展|1|site,meeting,campus
 We are making good [progress] on the new design.|新設計進展得很順利。|status;patience
 Please send me a [progress] report every two weeks.|請每兩週寄一份進度報告給我。|patience;inbox
 There has been no [progress] on the payment issue.|付款問題一直沒有進展。|apology;typo
@@ -1173,6 +1261,9 @@ At the weekly site meeting, the contractor reports his [progress] to the owner.|
 Each team leader reports the [progress] of the project on Monday morning.|每位組長在星期一早上報告專案的進度。|venue;absence
 We made little [progress] this week, because two engineers were sick.|這週進展不多，因為有兩位工程師請病假。|attendance;patience
 The chart compares our real [progress] with the plan, and we are 10% behind.|這張圖把實際進度和計畫作比較，我們落後了 10%。|opinion;mood
+She has made great [progress] in math; last year she failed, and now she gets 90.|她的數學進步很多，去年不及格，現在考 90 分。|damage;noise
+The tutor sends the parents a report on their son's [progress] every month.|家教每個月都會寄報告給家長，說明孩子的學習進展。|dictionary;classroom
+My thesis is making slow [progress]; I have finished only one chapter in six months.|我的論文進展緩慢，六個月只寫完一章。|noise;permission
 
 @on track|phr.|進度正常|2|idiom,meeting
 The project is [on track] to finish by the end of June.|專案進度正常，預計六月底完成。|on leave;in advance
@@ -1203,7 +1294,7 @@ The building work is three weeks [behind schedule] because of the rain.|因為�
 We added a night shift, because the foundation was [behind schedule].|因為地基工程進度落後，我們加了夜班。|free of charge;in advance
 If the roof is [behind schedule], the machines cannot move in on time.|如果屋頂進度落後，機台就沒辦法準時進場。|in person;free of charge
 
-@in the meantime|phr.|在這段期間；同時|2|idiom
+@in the meantime|phr.|在這段期間；同時|2|idiom,link
 The new parts will arrive next week. [In the meantime], please use the old ones.|新零件下週到，這段期間請先用舊的。|on behalf of;in charge of
 I'll check with the factory; [in the meantime], could you send me the serial number?|我跟工廠確認一下，同時可以請你把序號寄給我嗎？|on behalf of;in charge of
 The engineer arrives on Friday, and [in the meantime] the machine should not be used.|工程師週五到，在那之前機器不應該使用。|on behalf of;in charge of
@@ -1213,6 +1304,9 @@ I'll be on leave until May 3. [In the meantime], please contact Amy.|我休假�
 Dinner will be ready in an hour. [In the meantime], have some fruit.|晚餐再一個小時就好，這段時間先吃點水果吧。|at last;so far
 My new glasses come on Friday; [in the meantime], I'm wearing my old ones.|我的新眼鏡星期五才到，這段期間先戴舊的。|in the end;at first
 The doctor will call you tomorrow. [In the meantime], try to rest.|醫生明天會打給你，這段期間盡量休息。|the other day;so far
+Your table will be ready soon. [In the meantime], would you like a drink?|您的桌子很快就好。在這段期間，要不要喝點什麼？|otherwise;since then
+The new part will come on Friday; [in the meantime], we'll use a spare one.|新零件星期五到，在這段期間我們先用備品。|since then;afterwards
+I'll book the hotel. [In the meantime], you can look for flights.|我來訂飯店，同時你可以找機票。|otherwise;in contrast
 
 @notify|v.|通知|2|verb,ship
 Please [notify] us immediately if the goods arrive damaged.|貨物送達時如有損壞，請立即通知我們。|assume;overlook
@@ -1222,7 +1316,7 @@ You must [notify] the supplier within seven days of finding a defect.|發現瑕�
 The system [notifies] the manager when stock is too low.|庫存太低時，系統會通知主管。|hesitate;attach
 Please [notify] the front desk if you will check out late.|如果您會晚退房，請通知櫃檯。|assume;hesitate
 
-@notification|n.|通知|2|it
+@notification|n.|通知|2|it,call
 You will receive a [notification] when your package is delivered.|包裹送達時，您會收到通知。|priority;permission
 I turned off email [notifications] because I got too many.|因為收到太多，我把郵件通知關掉了。|priority;signature
 We received official [notification] that the port will be closed for two days.|我們收到正式通知，港口將關閉兩天。|apology;priority
@@ -1230,6 +1324,9 @@ Did you get a [notification] about the system update tonight?|你有收到今晚
 The app sends a [notification] when the machine stops.|機器停止運轉時，app 會發出通知。|patience;priority
 Please send written [notification] if you want to cancel the contract.|如果要解除合約，請以書面通知。|priority;attention
 A [notification] appears on my phone when the backup is finished.|備份完成時，我的手機會跳出通知。|username;hard copy
+A [notification] popped up on my screen to say that the meeting had started.|我的螢幕上跳出通知，說會議已經開始。|webcam;keyboard
+Please turn off your chat [notifications] before you share your screen.|分享螢幕前，請先關掉聊天通知。|whiteboard;participant
+I got a [notification] that you called, but my phone never rang.|我收到你來電的通知，但手機一直沒響。|battery;webcam
 
 @inform|v.|通知；告知|1|verb
 We are pleased to [inform] you that your order has been shipped.|很高興通知您，您的訂單已經出貨。|assume;resolve
@@ -1276,13 +1373,16 @@ There is a [notice] in the elevator about tomorrow's water cut.|電梯裡有張�
 The tenant must give one month's [notice] before leaving.|房客搬走前必須在一個月前通知。|laundry;furniture
 The landlord raised the rent without [notice], and we were surprised.|房東沒有事先通知就漲房租，我們嚇了一跳。|insurance;furniture
 
-@notice#2|v.|注意到|1
+@notice#2|v.|注意到|1|verb
 Did you [notice] any noise when the pump was running?|泵運轉的時候，你有注意到任何噪音嗎？|remind;inquire
 I [noticed] a small mistake in the part number.|我注意到料號有個小錯誤。|inquire;reply
 The operator [noticed] oil on the floor and stopped the machine.|操作員發現地上有油，就把機器停下來。|remind;apologize
 Nobody [noticed] the crack until the customer complained.|一直到客戶抱怨，才有人注意到那道裂痕。|inquire;remind
 If you [notice] any damage, please take photos immediately.|如果發現任何損壞，請立即拍照。|inquire;hesitate
 I [noticed] that the invoice does not include the discount.|我注意到請款單沒有算進折扣。|inquire;remind
+She didn't [notice] the step and nearly fell.|她沒注意到有階梯，差點跌倒。|look;listen
+Did you [notice] that the boss was wearing two different shoes?|你有沒有注意到老闆腳上的兩隻鞋不一樣？|look;watch
+After driving for an hour, I [noticed] that the fuel was almost empty.|開了一小時後，我才發現油快沒了。|look;persuade
 
 @keep in mind|phr.|記住；留意|2|idiom
 Please [keep in mind] that the price does not include shipping.|請記得，價格不包含運費。|in charge of;look forward to
@@ -1303,7 +1403,7 @@ Please [arrange] the shipment after the payment is received.|收到款項後，�
 The customer asked us to [arrange] training for his operators.|客戶要求我們為他的操作員安排教育訓練。|inquire;overlook
 Our agent [arranged] everything, from the flights to the factory visits.|從機票到工廠參訪，全都是我們的代理商安排的。|hesitate;overlook
 
-@schedule|n./v.|時程；安排時間|1|site
+@schedule|n./v.|時程；安排時間|1|site,service,expo,rd,mfg,campus
 Can we [schedule] a call for Thursday afternoon?|我們可以約週四下午通個電話嗎？|inquire;overlook
 Please send me the production [schedule] for next month.|請把下個月的生產排程寄給我。|patience;wording
 The delivery [schedule] has changed because of the typhoon.|因為颱風，交貨時程改了。|patience;apology
@@ -1313,14 +1413,23 @@ We have [scheduled] the training for 20 operators next Tuesday.|我們已經把 
 The construction [schedule] shows that the roof must be finished by May 20.|施工進度表顯示屋頂必須在 5 月 20 日前完成。|signature;subject line
 Rain put us five days behind the building [schedule].|下雨讓我們比施工進度落後五天。|signature;subject line
 The crane is [scheduled] for Tuesday morning, so clear the yard on Monday.|吊車排在星期二早上，所以星期一要把場地清空。|attach;forward
+Can we [schedule] the repair for next Tuesday at 9 a.m.?|我們可以把維修安排在下星期二早上九點嗎？|recover;inspect
+The technician's [schedule] is full this week, so he can't come until Monday.|技術員這週的行程都滿了，星期一才能過來。|toolbox;warranty
+The guests' [schedule] is tight: a factory tour at ten, lunch at twelve and a flight at three.|客人的行程很緊湊：十點參觀工廠、十二點午餐、三點搭機。|luggage;handshake
+The project [schedule] gives us three months to build the prototype.|專案時程給我們三個月來製作樣機。|royalty;hypothesis
+The job is two days behind [schedule], so we will work on Saturday to catch up.|這項工作比預定時程落後兩天，所以我們星期六會加班趕上進度。|budget;tolerance
+My class [schedule] shows that I have math at nine and history at ten.|我的課表上寫著九點上數學、十點上歷史。|diploma;yearbook
 
-@available#1|adj.|有空的|1|adj
+@available#1|adj.|有空的|1|adj,call
 Are you [available] for a short call tomorrow morning?|你明天早上有空簡短通個電話嗎？|valued;overdue
 I'm not [available] next week because I'll be at the trade show.|我下週沒空，因為要去參展。|pending;valued
 Our engineer will be [available] to visit your site on Thursday.|我們的工程師週四可以去您的現場。|pending;valued
 Please let me know when you are [available] to discuss the drawing.|請告訴我你什麼時候有空討論圖面。|pending;valued
 The manager is not [available] right now; can I take a message?|經理現在不方便，需要幫您留言嗎？|pending;delighted
 I'll be [available] all afternoon if you want to call.|如果你想打電話，我整個下午都有空。|pending;valued
+I'm in meetings all morning, but I'm [available] for a call after two.|我整個早上都在開會，但兩點以後有空通話。|busy;late
+Is Ms. Lin [available]? I'd like to speak with her for five minutes.|林小姐有空嗎？我想跟她談五分鐘。|convenient;punctual
+Sorry, Mr. Wu is not [available] now; he is on another call.|抱歉，吳先生現在沒空，他在接另一通電話。|busy;necessary
 
 @available#2|adj.|可取得的；可供應的|1|adj,food
 This cylinder model is [available] in three different stroke lengths.|這款油壓缸有三種不同的行程可選。|pending;valued
@@ -1333,7 +1442,7 @@ Breakfast is [available] only until 10:30, so we have to hurry.|早餐只供應�
 Is this dish [available] without meat? My wife is a vegetarian.|這道菜可以做成不加肉的嗎？我太太吃素。|pending;hungry
 Fresh crab is [available] only in autumn at this restaurant.|這家餐廳只有秋天才供應新鮮螃蟹。|pending;delighted
 
-@invitation|n.|邀請（函）|2|expo,family
+@invitation|n.|邀請（函）|2|expo,family,call
 Thank you for the [invitation] to visit your new factory.|謝謝您邀請我們參觀新工廠。|patience;priority
 We would like to send you an [invitation] to our 30th anniversary dinner.|我們想寄給您 30 週年晚宴的邀請函。|apology;inbox
 I'm afraid I have to decline your kind [invitation].|恐怕我得婉拒您的好意邀請。|recipient;typo
@@ -1346,8 +1455,11 @@ Only people with an [invitation] can attend the opening night.|只有持邀請�
 We mailed 150 wedding [invitations], each with a small photo of the two of us.|我們寄出一百五十張喜帖，每張都有我們倆的小照片。|bouquet;gift
 I got an [invitation] to my cousin's wedding, so I have to buy a suit.|我收到表弟的喜帖，所以得去買套西裝。|obituary;allowance
 My daughter made her own birthday party [invitations] and wrote the time and place on them.|我女兒自己做生日派對邀請卡，寫上時間和地點。|candle;balloon
+I sent you an [invitation] to the video call; please click "Accept."|我傳了視訊通話的邀請給你，請點「接受」。|apology;invoice
+The meeting [invitation] shows the time, the link, and the dial-in number.|會議邀請上有時間、連結和撥入號碼。|microphone;background
+I didn't get the [invitation], so I didn't know there was a call today.|我沒收到邀請，所以不知道今天有電話會議。|headset;signal
 
-@accept|v.|接受|1|confuse
+@accept|v.|接受|1|confuse,ship,qc,verb
 We cannot [accept] orders of fewer than 10 pieces.|少於 10 件的訂單我們無法接受。|inquire;assure
 The customer [accepted] our offer, so we can start production.|客戶接受了我們的報價，所以可以開始生產了。|notify;hesitate
 Thank you; I'm happy to [accept] your invitation.|謝謝，我很樂意接受您的邀請。|hesitate;remind
@@ -1358,6 +1470,11 @@ The customer [accepted] the parts after reading the inspection report.|客戶看
 Do you [accept] credit cards here, or only cash?|你們這裡收信用卡，還是只收現金？|except;expect
 Please [accept] our apology for the late reply.|回覆得晚，請接受我們的道歉。|except;expect
 She was happy to [accept] the job offer.|她很高興地接受了那份工作邀約。|except;expect
+The warehouse cannot [accept] deliveries after five, because nobody is there to unload them.|倉庫五點以後不收貨，因為沒有人可以卸貨。|send;arrive
+The buyer [accepted] the goods and signed the delivery note without any complaint.|買方收下貨物並簽了送貨單，沒有任何抱怨。|return;lose
+We cannot [accept] this lot, because five of the twenty samples are out of tolerance.|我們不能允收這批貨，因為二十件抽樣中有五件超出公差。|calibrate;reject
+The customer agreed to [accept] the scratched covers if we gave a 10% discount.|客戶同意，如果我們給九折，就接受有刮痕的蓋子。|recur;recall
+The machine only [accepts] coins, so I had to get some change.|這台機器只收硬幣，所以我得去換些零錢。|agree;spend
 
 @RSVP|abbr.|敬請回覆是否出席|3|family
 Please [RSVP] by May 10 so we can book enough seats.|請在 5 月 10 日前回覆是否出席，我們才能訂足座位。|cc;bcc
@@ -1371,7 +1488,7 @@ The birthday invitation says "[RSVP] to Amy's mom," so I called her to say we'd 
 Half of our relatives never [RSVP], so we don't know how much food to order.|我們有一半的親戚從不回覆是否出席，所以不知道該訂多少餐點。|quarrel;retire
 
 # G 道歉與問題處理
-@apologize|v.|道歉|1|food,mood,family
+@apologize|v.|道歉|1|food,mood,family,service,verb
 We [apologize] for the delay in shipping your order.|您的訂單延遲出貨，我們深感抱歉。|hesitate;assist
 I [apologize] for not replying sooner; I was traveling all week.|很抱歉沒早點回覆，我整週都在出差。|assume;assure
 The supplier [apologized] and promised to replace the damaged parts.|供應商道了歉，並承諾更換損壞的零件。|assume;enclose
@@ -1415,7 +1532,7 @@ The supplier [regrets] that it cannot meet the delivery date.|供應商很遺憾
 You won't [regret] choosing our machine; it will last for twenty years.|您不會後悔選擇我們的機器，它可以用二十年。|assume;inquire
 We [regret] that we are unable to accept your order at this price.|很遺憾，以這個價格我們無法接受您的訂單。|hesitate;proceed
 
-@patience|n.|耐心|2|confuse,mood
+@patience|n.|耐心|2|confuse,mood,family
 Thank you for your [patience] while we fix the problem.|在我們處理問題期間，謝謝您耐心等候。|apology;priority
 We appreciate your [patience] during the system upgrade.|系統升級期間，感謝您耐心等候。|apology;congratulations
 Training new operators takes a lot of [patience].|訓練新操作員需要很大的耐心。|apology;recipient
@@ -1428,6 +1545,9 @@ The customer is losing [patience] with the long delay.|客戶對長時間的延�
 I lost my [patience] and shouted when he asked me the same thing for the tenth time.|同一件事他問了第十次，我失去耐心就大吼了。|curiosity;courage
 My grandmother has endless [patience] and never gets tired of our questions.|我奶奶有無限的耐心，從不嫌我們問題多。|anger;jealousy
 Raising a stubborn child takes love and a lot of [patience].|養育固執的孩子需要愛和很大的耐心。|jealousy;anger
+Teaching a toddler to use a spoon takes [patience], since most of the food ends up on the floor.|教幼兒用湯匙需要耐心，因為食物大多會掉在地上。|courage;money
+My dad has no [patience] in traffic and shouts at every slow driver.|我爸塞車時很沒耐心，看到開得慢的車就吼。|anger;license
+She answered her son's hundredth "why" with great [patience] and a smile.|她帶著微笑，很有耐心地回答兒子的第一百個「為什麼」。|anger;boredom
 
 @understanding|n.|體諒；理解|2
 Thank you for your [understanding] about the delay.|感謝您體諒延誤的情況。|typo;priority
@@ -1483,13 +1603,16 @@ The problem [concerns] only the machines made before 2020.|這個問題只涉及
 Please forward this to anyone it may [concern].|請把這封信轉給任何相關的人。|apologize;clarify
 The meeting [concerned] the budget for next year's trade shows.|那場會議談的是明年參展的預算。|apologize;proceed
 
-@address#1|n.|地址|1|ship
+@address#1|n.|地址|1|ship,shop
 Please send the samples to the [address] below.|請把樣品寄到下方的地址。|priority;attention
 Our office has moved; please update our [address] in your system.|我們辦公室搬家了，請在系統中更新我們的地址。|patience;apology
 The email bounced back because the email [address] had a typo.|信被退回了，因為信箱地址打錯了。|priority;permission
 What is the delivery [address] for this order?|這張訂單的送貨地址是哪裡？|permission;priority
 Please write your name and [address] clearly on the form.|請在表格上清楚寫下姓名和地址。|patience;status
 The billing [address] is different from the shipping address.|請款地址和送貨地址不同。|patience;permission
+Check that your [address] has the right street and floor before we send the parcel.|寄出包裹前，請確認你地址的街道和樓層正確。|password;receipt
+The parcel went to my old [address], because I moved last month.|包裹寄到我的舊地址了，因為我上個月搬家。|password;credit card
+The driver couldn't find our house, because the [address] had the wrong street number.|司機找不到我們家，因為地址的門牌號碼寫錯了。|price tag;barcode
 
 @address#2|v.|處理（問題）|2|verb
 We will [address] your concerns at the meeting tomorrow.|我們明天開會時會處理您的疑慮。|assume;apologize
@@ -1559,3 +1682,362 @@ The customer noticed the extra [effort] we put into the packaging.|客戶注意�
 It takes a lot of [effort] to climb this hill on a bike.|騎單車爬上這座坡要費很大的力氣。|scenery;score
 The coach praised the team for its [effort], even though we lost.|雖然我們輸了，教練還是稱讚球隊的努力。|defeat;mistake
 With one last [effort], he pulled himself onto the top of the wall.|他使出最後一股力氣，把自己拉上牆頂。|score;rest
+
+@email|n./v.|電子郵件；寄電子郵件|1|it
+Please [email] me the drawing tonight so I can print it tomorrow.|請今晚把圖面用電子郵件寄給我，我明天才能印出來。|attach;reply
+His [email] arrived at 2 a.m. with two files attached to it.|他的電子郵件凌晨兩點寄到，裡面附了兩個檔案。|inbox;password
+I get about eighty [emails] a day, and half of them are ads.|我一天大約收到八十封電子郵件，一半都是廣告。|inbox;signature
+She [emailed] the whole team to say that the server was down.|她寄電子郵件給整個團隊，說伺服器當機了。|reply;download
+My [email] to the supplier bounced back because I spelled the address wrong.|我寄給供應商的電子郵件被退回來了，因為我把地址拼錯了。|recipient;typo
+Did you call the customer or send an [email]?|你是打電話給客戶，還是寄了電子郵件？|inbox;outlet
+I'll [email] you the link right after this call.|這通電話一講完，我就把連結寄到你的信箱。|subscribe;respond
+Please [email] me the log file so I can check the error.|請把記錄檔用電子郵件寄給我，我來檢查錯誤。|restart;install
+The server sends an automatic [email] when the disk is almost full.|磁碟快滿時，伺服器會自動寄出電子郵件。|barcode;cursor
+I can't read my [email] because the mail server is down.|郵件伺服器當機，所以我沒辦法看電子郵件。|keyboard;font
+
+@letter#1|n.|信；信件|1
+My grandmother still writes a [letter] by hand and mails it to me every month.|我奶奶還是每個月親手寫一封信寄給我。|mailbox;stamp
+The bank sent us a [letter] three pages long about the new fees.|銀行寄給我們一封三頁長的信，說明新的手續費。|parcel;stamp
+Please sign the [letter] at the bottom, fold it, and put it in the envelope.|請在信的最下面簽名，折好後放進信封。|mailbox;postage
+We received a [letter] of apology from the shipping company.|我們收到運輸公司寄來的道歉信。|mailbox;signature
+This [letter] was mailed in March but didn't reach our office until June.|這封信三月就寄出了，六月才送到我們辦公室。|postage;font
+The first line of the [letter] says "Dear Customer."|這封信的第一行寫著「親愛的客戶」。|postcode;stamp
+
+@message|n.|訊息|1|call,it
+I left a [message] on her voicemail because she didn't pick up.|她沒接電話，所以我在她的語音信箱留了訊息。|ringtone;password
+There's a [message] on your desk from Mr. Lin; he wants you to call him.|你桌上有一則林先生留的訊息，他要你打電話給他。|signal;ringtone
+Please read the [message] again; he wrote Tuesday, not Thursday.|請再看一次訊息，他寫的是星期二，不是星期四。|recipient;keyboard
+Your [message] is too long for one text; please cut it in half.|你的訊息太長，一則簡訊放不下，請刪掉一半。|mailbox;recipient
+An error [message] appeared on the screen when I tried to log in.|我想登入時，螢幕上出現錯誤訊息。|keyboard;sender
+He sent the same [message] to ten suppliers and got only two answers.|他把同一則訊息傳給十家供應商，只得到兩個回覆。|inbox;sender
+He's not here now. Would you like to leave a [message]?|他現在不在，您要留言嗎？|ringtone;signal
+Type your [message] in the chat if your microphone doesn't work.|如果麥克風壞了，請在聊天欄輸入你的訊息。|voice;webcam
+I got your [message], but the voice was so choppy that I couldn't understand it.|我收到你的留言了，但聲音斷斷續續，我聽不懂。|signature;password
+An error [message] says that the disk is full.|有一則錯誤訊息說磁碟已滿。|printer;folder
+He sent me a [message] in the group chat to say the server was back.|他在群組聊天室傳訊息給我，說伺服器恢復了。|barcode;browser
+Please read the [message] on the screen before you click OK.|按「確定」之前，請先看清楚畫面上的訊息。|cursor;folder
+
+@email address|n.|電子郵件地址|1
+Your [email address] must have an @ sign in it.|你的電子郵件地址裡一定要有 @ 符號。|phone number;postcode
+She left the company, so messages to her old [email address] come back.|她離職了，所以寄到她舊電子郵件地址的信都會被退回。|subject line;attachment
+I typed the wrong [email address], and the message went to a stranger.|我打錯電子郵件地址，結果訊息寄給了陌生人。|subject line;signature
+Write your [email address] here, and we will send the receipt to your inbox.|請在這裡寫下您的電子郵件地址，我們會把收據寄到您的收件匣。|job title;signature
+Our shared [email address] starts with "sales@", and all five of us read what comes in.|我們共用的電子郵件地址以「sales@」開頭，五個人都會看寄來的信。|phone number;meeting room
+Is there a dot between the first and last name in your [email address]?|你的電子郵件地址裡，名字和姓氏中間有一個點嗎？|phone number;due date
+
+@phone number|n.|電話號碼|1|call
+Our [phone number] has ten digits and starts with 04.|我們的電話號碼有十碼，開頭是 04。|email address;subject line
+Can you give me your [phone number]? I'd like to call you tonight.|可以給我你的電話號碼嗎？我今晚想打給你。|email address;postcode
+Dial this [phone number] if the machine stops during the night.|如果機器半夜停了，請撥這個電話號碼。|website;signature
+He wrote his [phone number] on a napkin, but I can't read the last three digits.|他把電話號碼寫在餐巾紙上，但最後三個數字我看不懂。|signature;job title
+The [phone number] on the card is wrong; a pizza shop answered when I tried it.|名片上的電話號碼是錯的，我打過去，結果是披薩店接的。|job title;website
+Add the country code to your [phone number] so that overseas customers can reach you.|請在你的電話號碼前加上國碼，海外客戶才聯絡得到你。|signature;email address
+Please say your [phone number] slowly, one digit at a time.|請慢慢說出您的電話號碼，一個數字一個數字說。|first name;job title
+I saved her [phone number], so her name appears when she calls.|我存了她的電話號碼，所以她打來時會顯示名字。|ringtone;email address
+A [phone number] in Taiwan that starts with 09 is a cell phone.|在台灣，09 開頭的電話號碼是手機。|postcode;job title
+
+@Dear|adj.|親愛的；敬愛的（信件開頭稱呼）|1
+[Dear] Ms. Brown, thank you for your order of March 3.|親愛的布朗女士，感謝您三月三日的訂單。|sincerely;polite
+Begin the letter with "[Dear] Mr. Lee," and put a comma after his name.|信的開頭寫「敬愛的李先生」，名字後面加逗號。|best wishes;goodbye
+[Dear] Sir or Madam, I am writing to ask about your new valve.|敬啟者：我想詢問貴公司的新款閥。|formal;sincerely
+If you don't know the person's name, start with "[Dear] Sir or Madam."|如果不知道對方的名字，就用「Dear Sir or Madam」開頭。|expensive;goodbye
+"[Dear] all," the email began, "the office will be closed on Monday."|信的開頭寫著：「各位同仁：辦公室星期一休息。」|polite;fond
+[Dear] Hiring Manager, I would like to apply for the position of design engineer.|敬愛的招募主管：我想應徵設計工程師一職。|formal;honest
+
+@best regards|phr.|（信末）敬上；祝好|1
+I look forward to hearing from you. [Best regards], Kevin Lin|期待您的回覆。林凱文 敬上|to whom it may concern;as follows
+She ends every email with "[Best regards]" and her full name.|她每封信的結尾都寫「敬上」和自己的全名。|Dear;to whom it may concern
+"[Best regards]" goes just above your name, not at the top of the email.|「敬上」要放在你的名字正上方，不是放在信的最上面。|to whom it may concern;good morning
+Thank you again for your help with the test. [Best regards], Amy Wu|再次感謝您在測試上的協助。吳艾美 敬上|good morning;please note that
+Is "[Best regards]" too formal as an ending for an email to a coworker?|寫給同事的信，用「敬上」結尾會太正式嗎？|as follows;good morning
+Please tell me if Friday works for you. [Best regards], Tom Chen, Sales Department|請告訴我星期五是否方便。業務部 陳湯姆 敬上|as mentioned;Dear
+
+@best wishes|phr.|（信末）祝福您|1
+Please give your parents my [best wishes] for the New Year.|請代我向您的父母致上新年祝福。|contact information;bad news
+The card said, "With [best wishes] for a long and happy marriage."|卡片上寫著：「祝你們婚姻幸福長久。」|bad luck;bullet point
+The whole team signed the card and sent her their [best wishes] for her new job.|整個團隊在卡片上簽名，祝福她的新工作順利。|travel expenses;fake news
+[Best wishes] for a quick recovery from all of us in the design department.|設計部全體同仁祝您早日康復。|bad news;gentle reminder
+Good luck with the opening of your new factory! [Best wishes], Linda|祝你們新工廠開幕順利！琳達 祝福您|to whom it may concern;Dear
+He couldn't come to the party, but he sent his [best wishes] to the birthday girl.|他沒辦法來派對，但向壽星送上了祝福。|poor health;junk mail
+
+@contact information|n.|聯絡資料|1
+Your [contact information] should include your phone number and your email address.|你的聯絡資料應該包含電話號碼和電子郵件地址。|bullet point;tracking number
+I have his name but no [contact information], so I can't reach him.|我只有他的名字，沒有聯絡資料，所以聯絡不到他。|business hours;junk mail
+Please update your [contact information] if you move or change your phone number.|如果您搬家或換電話號碼，請更新您的聯絡資料。|opening hours;unit price
+The [contact information] on the website is old; nobody answers at that number.|網站上的聯絡資料是舊的，那個號碼沒有人接。|price list;delivery date
+Don't give strangers your [contact information], or they may call you every day.|不要把聯絡資料給陌生人，不然他們可能每天打給你。|first name;user manual
+You can find the [contact information] for our Japan office at the bottom of this email.|日本辦公室的聯絡資料在這封信的最下面。|travel expenses;meeting room
+
+@unread|adj.|未讀的|1
+I came back from vacation and found 300 [unread] emails.|我休假回來，發現有 300 封未讀郵件。|unpaid;unborn
+The [unread] messages are shown in bold until you open them.|未讀的訊息會以粗體顯示，直到你打開為止。|undeliverable;deleted
+Your report is still [unread] because the manager has been traveling all week.|你的報告還沒有人看，因為經理整週都在出差。|unhurt;unemployed
+Mark the email as [unread] if you want to look at it again later.|如果你之後想再看一次，就把郵件標成未讀。|unpaid;unsafe
+A small red number shows how many [unread] messages you have.|紅色小數字表示你有幾則未讀訊息。|unborn;printed
+Why is my email still [unread]? I sent it to him three days ago.|為什麼我的信還是未讀？我三天前就寄給他了。|unskilled;unlocked
+
+@bullet point|n.|項目符號；條列重點|1
+Put each action item on its own line with a [bullet point] in front of it.|把每個待辦事項各寫一行，前面加上項目符號。|shopping cart;page number
+A long paragraph is hard to read, so I changed it into five short [bullet points].|長段落很難讀，所以我把它改成五個簡短的條列重點。|page number;phone number
+Each slide should have no more than four [bullet points] of about six words.|每張投影片的條列重點不要超過四點，每點大約六個字。|cover page;due date
+The third [bullet point] in your email says "free shipping." Is that correct?|你信中的第三個條列重點寫「免運費」，這樣對嗎？|subject line;email address
+I used [bullet points] instead of numbers because the order doesn't matter.|我用項目符號而不用數字，因為順序不重要。|page number;question mark
+Please list the main problems as [bullet points], not in full paragraphs.|請把主要問題條列出來，不要寫成整段文字。|contact information;question mark
+
+@at your earliest convenience|phr.|請您方便時儘早|2|idiom
+Please sign the contract and return it to us [at your earliest convenience].|請您在合約上簽名，並儘早寄回給我們。|as well as;in the loop
+Would you call me back [at your earliest convenience]? I have some questions about the order.|可以請您方便時儘早回電嗎？我對訂單有些問題。|in the loop;as follows
+We would appreciate a reply [at your earliest convenience].|如蒙您儘早回覆，我們將非常感激。|in the first place;as follows
+There is no rush, but please send us your comments [at your earliest convenience].|不用趕，但請您方便時儘早給我們意見。|the other day;so far
+Please let us know your decision [at your earliest convenience] so that we can book the room.|請您儘早告知決定，我們才能預訂場地。|the other day;for your information
+Kindly confirm the delivery address [at your earliest convenience].|請您方便時儘早確認送貨地址。|in the long run;so far
+Your library book is overdue; please return it [at your earliest convenience].|您借的圖書已逾期，請儘早歸還。|under no circumstances;in the first place
+We found your umbrella at the hotel; please tell us [at your earliest convenience] where to send it.|我們在飯店找到您的雨傘，請您方便時儘早告訴我們要寄到哪裡。|once in a blue moon;so far
+Please call the clinic [at your earliest convenience] to choose a new time for your visit.|請您方便時儘早致電診所，另選看診時間。|in the first place;by accident
+
+@please find attached|phr.|附上…請查收|2
+[Please find attached] our quotation in PDF format.|附上我們的報價單（PDF 檔），請查收。|as follows;please note that
+[Please find attached] the photos of the damaged box that you asked for.|附上您要的箱子損壞照片，請查收。|as discussed;thanks in advance
+Dear Mr. Ito, [please find attached] a copy of the signed contract.|伊藤先生您好，附上已簽署的合約副本，請查收。|for your information;to whom it may concern
+[Please find attached] two files: the test report and the parts list.|附上兩個檔案：測試報告和零件清單，請查收。|please note that;going forward
+As you requested, [please find attached] my resume and cover letter.|依照您的要求，附上我的履歷和求職信，請查收。|for your information;as stated
+[Please find attached] the invoice for October; I scanned it this morning.|附上十月份的請款單，請查收；我今天早上掃描的。|as agreed;on behalf of
+
+@as follows|phr.|如下|2|idiom
+The three steps are [as follows]: clean the surface, apply the oil, and wipe it dry.|三個步驟如下：清潔表面、上油、擦乾。|in a row;so far
+Our bank details are [as follows]:|我們的銀行資料如下：|so far;by hand
+The results were [as follows]: 48 parts passed and 2 failed.|結果如下：48 件合格，2 件不合格。|in the loop;going forward
+The new office hours are [as follows]: Monday to Friday, 8:30 to 5:30.|新的辦公時間如下：星期一到星期五，8:30 到 5:30。|on duty;as well as
+Please change the text on page 2 [as follows]: "Do not open the cover."|請把第二頁的文字改成如下：「請勿打開蓋子。」|by heart;in a row
+The agenda for Tuesday is [as follows]: first a factory tour, then lunch, then a meeting.|星期二的議程如下：先參觀工廠，接著午餐，然後開會。|on display;as well as
+The bus times are [as follows]: 8:00, 10:30 and 15:00.|公車時刻如下：8:00、10:30 和 15:00。|as usual;as well as
+The rules of the game are [as follows]: each player takes five cards, and the youngest starts.|遊戲規則如下：每人拿五張牌，由最年輕的先開始。|so far;as if
+My address is [as follows]: 25 Lake Road, third floor.|我的地址如下：湖路 25 號三樓。|as soon as;at last
+
+@as mentioned|phr.|如前所述|2
+[As mentioned] in my last email, the office will be closed on Friday.|如我上一封信所說，辦公室星期五休息。|as follows;as well as
+[As mentioned] earlier, we need the drawings before we can start.|如先前所述，我們要先有圖面才能開始。|as soon as possible;as follows
+The price, [as mentioned] on page 3, does not include shipping.|如第三頁所述，這個價格不含運費。|as usual;as well as
+[As mentioned] during our call, I will visit your factory in May.|如我們在電話中所說，我五月會去拜訪你們工廠。|as if;as long as
+The motor, [as mentioned] above, runs on 220 volts.|如上文所述，這個馬達使用 220 伏特。|as if;as usual
+[As mentioned] by Mr. Kim at the meeting, the test will take two weeks.|如金先生在會議上所說，測試需要兩週。|as well as;instead of
+
+@as promised|phr.|依照先前答應的|2
+I told you I would send the photos today, and here they are, [as promised].|我說過今天會寄照片，現在依照約定寄給你了。|as follows;by mistake
+[As promised], I am sending you the report I told you about yesterday.|依照先前答應的，我把昨天跟你提的報告寄給你。|as follows;on second thought
+He said he would pay on Friday, and he did, exactly [as promised].|他說星期五會付款，也確實照承諾付了。|by accident;in vain
+The supplier did not deliver on time [as promised], so we had to stop the line.|供應商沒有照先前承諾準時交貨，我們只好停線。|in advance;all of a sudden
+She gave me her word, and she called me back at three, [as promised].|她向我保證過，也照約定在三點回電給我。|by chance;as if
+[As promised] in our advertisement, every customer gets a free gift.|依照我們廣告中的承諾，每位顧客都會得到一份免費贈品。|except for;in spite of
+
+@as agreed|phr.|依照雙方同意的|2
+Both sides signed the contract, and we will pay 30% in advance, [as agreed].|雙方已簽約，我們會依約預付 30%。|by accident;as follows
+[As agreed] with your sales manager, the price will stay the same until June.|依照與貴公司業務經理的協議，價格到六月前維持不變。|as follows;as well as
+We set the price at 50 dollars last week, so please invoice us for that amount, [as agreed].|我們上週已把價格談定為 50 元，請依約以該金額請款。|at random;by chance
+The two companies shared the cost equally, [as agreed] in the contract.|兩家公司依照合約約定平均分攤費用。|as if;in vain
+[As agreed] by everyone at the meeting, we will use the new design.|依照會議上所有人的共識，我們會採用新設計。|in spite of;as follows
+You shipped only 80 pieces, not 100 [as agreed].|你們只出了 80 件，而不是約定的 100 件。|by hand;so far
+
+@for your reference|phr.|供您參考|2
+I have attached last year's drawing [for your reference]; you don't need to change it.|附上去年的圖面供您參考，不需要修改。|in the loop;at the latest
+A list of common error codes is included on the last page [for your reference].|最後一頁附有常見錯誤代碼表，供您參考。|in the end;at your own risk
+[For your reference], here is the price we paid last time.|這是我們上次付的價格，供您參考。|as soon as possible;at the latest
+We are sending a sample along with the drawing [for your reference].|我們會隨圖面寄一個樣品供您參考。|at the latest;in the loop
+[For your reference], a size M fits people who are about 170 cm tall.|供您參考，M 號適合身高約 170 公分的人。|by mistake;at the latest
+Please keep a copy of this email [for your reference] in case you have questions later.|請保留這封信的副本供您參考，以免之後有疑問。|in vain;all of a sudden
+
+@for your information|phr.|供您知悉（FYI）|2|idiom
+"FYI" at the top of an email means "[for your information]."|信件開頭的「FYI」意思是「供您知悉」。|for the time being;at your earliest convenience
+[For your information], the parking lot will be closed tomorrow.|跟您說一聲，停車場明天關閉。|as well as;at the latest
+No reply is needed; I am sending this only [for your information].|不需要回覆，寄這封信只是供您知悉。|in a row;at your earliest convenience
+[For your information], Mr. Park no longer works at our company.|供您知悉，朴先生已經不在我們公司了。|in spite of;as well as
+This email is [for your information] only, so you don't have to do anything.|這封信僅供您知悉，您不需要做任何事。|in the way;out of order
+[For your information], our office hours will change next month.|供您知悉，我們的辦公時間下個月會更改。|on behalf of;at the latest
+[For your information], the pool closes at nine tonight, not ten.|提供您參考，游泳池今晚九點關閉，不是十點。|in return;for lack of
+I'm not lazy. [For your information], I got up at five and cleaned the whole house!|我才不懶。告訴你，我五點就起床，把整間房子都打掃好了！|for the sake of;in return
+I've added the bus map to this message [for your information]; you don't need to reply.|我在這則訊息附上公車路線圖供你參考，不用回覆。|for good;for sale
+
+@please note that|phr.|請注意|2
+[Please note that] our office will be closed from May 1 to May 3.|請注意，我們辦公室 5 月 1 日到 3 日休息。|please find attached;in order to
+[Please note that] the price does not include tax.|請注意，此價格不含稅。|as a result of;thanks in advance
+[Please note that] you cannot return the goods after thirty days.|請注意，超過三十天就不能退貨。|please find attached;in case of
+We can ship on Friday, but [please note that] the freight cost has gone up.|我們星期五可以出貨，但請注意運費已經上漲。|please find attached;because of
+[Please note that] this door is locked after 6 p.m.|請注意，這扇門晚上六點後會上鎖。|please turn on;in spite of
+Before you order, [please note that] each box holds only ten pieces.|下單前請注意，每箱只裝十件。|please find attached;instead of
+
+@going forward|phr.|今後；往後|2
+We made a mistake this time, but [going forward], two people will check every order.|這次我們出了錯，但今後每張訂單都會由兩個人檢查。|so far;the other day
+[Going forward], please send all invoices to our new address.|往後請把所有請款單寄到我們的新地址。|so far;as follows
+The old rule ends today; [going forward], visitors must sign in at the front desk.|舊規定到今天為止，今後訪客必須在櫃檯登記。|up to now;the other day
+[Going forward], we will hold this meeting every Monday instead of every Friday.|今後這個會議會從每週五改到每週一舉行。|last time;in the past
+We cannot change what happened, but we can do better [going forward].|過去的事無法改變，但我們往後可以做得更好。|last week;so far
+Mr. Lin has left the company, so [going forward], Amy will be your contact person.|林先生已經離職，所以今後由艾美擔任您的聯絡窗口。|until now;the other day
+
+@thanks in advance|phr.|先謝謝您|2
+Could you send me the file by noon? [Thanks in advance] for your help.|你可以在中午前把檔案寄給我嗎？先謝謝你的幫忙。|sorry to hear;as well as
+[Thanks in advance] for any advice you can give me.|如果您能給我任何建議，先謝謝您。|please note that;in case of
+I know you are busy this week, so [thanks in advance] for checking the drawing.|我知道你這週很忙，所以先謝謝你幫忙檢查圖面。|as a result;in charge of
+Please reply by Friday. [Thanks in advance], David|請在星期五前回覆。先謝謝您。大衛|to whom it may concern;as if
+Some people think "[thanks in advance]" is a little pushy because the reader has not said yes yet.|有些人覺得「先謝謝您」有點強人所難，因為對方還沒答應。|sorry for the delay;long time no see
+I haven't received the sample yet. Please check on it for me; [thanks in advance]!|我還沒收到樣品，請幫我查一下，先謝謝你！|you're welcome;as follows
+
+@concise|adj.|簡潔的|2
+Keep your email [concise]; three short sentences are enough.|信要寫得簡潔，三個短句就夠了。|lengthy;blank
+Your report is ten pages long. Please make it more [concise].|你的報告有十頁，請寫得簡潔一點。|lengthy;repetitive
+She gave a [concise] answer of only five words.|她只用五個字簡潔地回答。|lengthy;repetitive
+A [concise] summary tells the reader the main point in one or two lines.|簡潔的摘要用一兩行就能讓讀者知道重點。|lengthy;blurry
+His writing is [concise]: he never uses two words when one will do.|他的文筆很簡潔：能用一個字就不會用兩個字。|repetitive;handwritten
+Cut the extra words so that the message is clear and [concise].|把多餘的字刪掉，讓訊息清楚又簡潔。|vague;lengthy
+
+@in the loop|phr.|（讓人）掌握最新狀況|2
+Please copy me on every email so that I stay [in the loop].|請每封信都副本給我，讓我能掌握最新狀況。|on hold;out of stock
+Nobody told me about the change; I was not kept [in the loop].|沒有人告訴我有變更，我沒有被告知最新狀況。|on time;in line
+Keep the sales team [in the loop], because the customer asks them for news every day.|要讓業務團隊掌握最新狀況，因為客戶每天都會問他們消息。|in the way;in the dark
+Thanks for keeping me [in the loop] with your weekly updates.|謝謝你每週更新，讓我掌握最新狀況。|on hold;in the dark
+I'm on vacation next week, but I still want to be [in the loop], so call me if anything changes.|我下週休假，但還是想掌握狀況，有變動就打給我。|out of reach;on duty
+He was removed from the mailing list, so he is no longer [in the loop].|他被移出郵寄名單，所以不再掌握最新狀況。|in the mail;on strike
+
+@action required|phr.|需要處理（主旨常用）|2
+The subject line said "[Action required]: please sign by Friday," so I opened it at once.|主旨寫著「需要處理：請於星期五前簽名」，所以我馬上打開。|for your information;out of the office
+Put "[Action required]" in the subject line only if the reader must do something.|只有在收件人必須做某件事時，才在主旨寫「需要處理」。|for your information;best regards
+[Action required]: your password will expire in two days, so please change it now.|需要處理：您的密碼兩天後到期，請立即更改。|no need to reply;good news
+No [action required]; this email is only for your information.|無須處理，這封信僅供您知悉。|common sense;cover page
+He missed the email marked "[Action Required]" and forgot to approve the order.|他漏看了標示「需要處理」的郵件，忘了核准訂單。|no need to reply;best regards
+"[Action required]" tells people that they cannot just read the email and forget it.|「需要處理」是告訴大家，不能看過這封信就忘了。|for your information;kind regards
+
+@to whom it may concern|phr.|敬啟者|2
+I don't know the manager's name, so I started the letter with "[To Whom It May Concern]."|我不知道經理的名字，所以信的開頭寫「敬啟者」。|best regards;please find attached
+[To Whom It May Concern]: This letter is to confirm that Amy Wu works at our company.|敬啟者：茲證明吳艾美任職於本公司。|best wishes;as promised
+Don't write "[To Whom It May Concern]" if you know who will read the letter.|如果你知道誰會讀這封信，就不要寫「敬啟者」。|best regards;yours sincerely
+"[To Whom It May Concern]" is a formal greeting that sounds cold to a customer you know.|「敬啟者」是正式的稱呼，對認識的客戶來說聽起來很冷淡。|best wishes;thanks in advance
+The letter began "[To Whom It May Concern]" because it could go to any office.|這封信以「敬啟者」開頭，因為它可能會寄到任何一間辦公室。|sincerely;as agreed
+[To Whom It May Concern]: I would like to report a problem with one of your products.|敬啟者：我想反映貴公司一項產品的問題。|with best regards;as a result
+
+@out-of-office message|n.|不在辦公室的自動回覆訊息|2
+Before you go on vacation, set up an [out-of-office message] with the date you'll be back.|休假前，請設定不在辦公室的自動回覆，並寫上你回來的日期。|action item;error message
+I emailed Mr. Sato and got an [out-of-office message] saying he is away until Monday.|我寄信給佐藤先生，收到他的自動回覆，說他星期一才回來。|order confirmation;error message
+Your [out-of-office message] should say who can help while you are away.|你的不在辦公室自動回覆應該寫明你不在時誰可以協助。|subject line;tracking number
+She forgot to turn off her [out-of-office message] after she came back to work.|她回來上班後，忘了關掉不在辦公室的自動回覆。|email address;job title
+His [out-of-office message] says that he is on a business trip this week.|他的自動回覆說他這週出差。|tracking number;price list
+The [out-of-office message] gave me the phone number of a coworker to call instead.|那則自動回覆給了我一位同事的電話，讓我改打給他。|meeting room;junk mail
+
+@tone|n.|語氣|2
+The [tone] of his email sounded angry, although the words were polite.|他信裡的語氣聽起來很生氣，雖然用字很客氣。|font;date
+Read the email aloud to check whether the [tone] is friendly.|把信大聲唸出來，確認語氣是否友善。|spelling;font
+Use a more polite [tone] when you write to a customer.|寫信給客戶時，語氣要更客氣一點。|typo;date
+Her words were fine, but her cold [tone] hurt his feelings.|她說的話沒問題，但冷淡的語氣傷了他的心。|topic;accent
+Too many exclamation marks can make the [tone] of a business letter less serious.|太多驚嘆號會讓商業書信的語氣顯得不夠嚴肅。|deadline;envelope
+Don't speak to me in that [tone] of voice!|別用那種語氣跟我說話！|language;topic
+
+@unsubscribe|v.|取消訂閱|2|it,shop
+Click the link at the bottom of the newsletter to [unsubscribe].|點電子報最下面的連結就可以取消訂閱。|proofread;attach
+I [unsubscribed] from the store's mailing list because it sent me ads every day.|我取消訂閱那家店的郵件，因為它每天都寄廣告給我。|forward;apologize
+If you no longer want these emails, you can [unsubscribe] at any time.|如果您不想再收到這些郵件，可以隨時取消訂閱。|sign up;reply all
+She [unsubscribed] from ten newsletters, and now her inbox is much emptier.|她取消訂閱了十份電子報，現在收件匣空多了。|benefit;translate
+I tried to [unsubscribe], but the company still keeps sending me advertisements.|我試過取消訂閱，但那家公司還是一直寄廣告給我。|sign up;proofread
+It took me five clicks to [unsubscribe] from their weekly email.|我點了五次才取消訂閱他們的每週郵件。|recover;attach
+To stop getting these emails, click [unsubscribe] at the bottom.|如果不想再收到這些郵件，請點最下面的「取消訂閱」。|reply;forward
+I [unsubscribed] from the newsletter, but they still send it every week.|我已經取消訂閱這份電子報，但他們還是每週寄來。|download;attach
+If you no longer want our news, you can [unsubscribe] at any time.|如果您不想再收到我們的消息，可以隨時取消訂閱。|register;reply
+I get too many emails from this store, so I'm going to [unsubscribe].|這家店寄太多信給我了，所以我要取消訂閱。|register;sign up
+Click [unsubscribe] at the bottom if you no longer want our newsletter.|如果不想再收到我們的電子報，請點最下面的「取消訂閱」。|add to cart;reply
+I [unsubscribed] from their emails last month, but the ads keep coming.|我上個月就取消訂閱他們的電子郵件了，但廣告還是一直來。|graduate;benefit
+
+@junk mail|n.|垃圾郵件|2|it
+My mailbox is full of [junk mail] from stores I have never visited.|我的信箱塞滿了垃圾郵件，都是我從沒去過的店寄來的。|pocket money;common sense
+Your message went into my [junk mail] folder, so I didn't see it until today.|你的信跑到我的垃圾郵件資料夾，所以我今天才看到。|price tag;pocket money
+I throw all the [junk mail] away without even opening it.|所有垃圾郵件我連拆都不拆就丟掉。|pocket money;love letter
+A good filter stops [junk mail] before it reaches your inbox.|好的過濾器會在垃圾郵件進到收件匣之前就擋下來。|order confirmation;screen time
+Most [junk mail] is advertising that nobody asked for.|大部分的垃圾郵件都是沒人要的廣告。|contact information;purchase order
+If you give your address to every website, you will get more [junk mail].|如果每個網站你都留地址，就會收到更多垃圾郵件。|common sense;sick leave
+The server moves [junk mail] to a separate folder, so ads don't fill your inbox.|伺服器會把垃圾郵件移到另一個資料夾，廣告才不會塞滿你的收件匣。|source code;login details
+I get fifty ads a day, and most of this [junk mail] comes from online shops.|我一天收到五十封廣告，這些垃圾郵件大部分來自網路商店。|source code;error log
+Check your [junk mail] folder; the filter may have blocked our reply.|請檢查垃圾郵件資料夾，過濾器可能擋掉了我們的回覆。|source code;training data
+
+@gentle reminder|n.|溫馨提醒|2
+This is a [gentle reminder] that your report is due on Friday.|溫馨提醒您，報告星期五要交。|formal apology;typing error
+He didn't answer my first email, so I sent him a [gentle reminder] after a week.|他沒有回我的第一封信，所以一週後我寄了一則溫馨提醒。|birthday cake;warm welcome
+Just a [gentle reminder]: please turn off the lights when you leave.|溫馨提醒：離開時請關燈。|frequent flyer;long story
+A [gentle reminder] works better than an angry email when a customer pays late.|客戶晚付款時，溫馨提醒比生氣的信更有效。|typing error;bank loan
+I almost forgot the meeting, but your [gentle reminder] this morning saved me.|我差點忘了開會，還好你今天早上的溫馨提醒救了我。|warm welcome;long silence
+She stuck a note on the fridge as a [gentle reminder] to buy milk.|她在冰箱上貼了一張紙條，溫馨提醒要買牛奶。|formal apology;last resort
+
+@much appreciated|phr.|非常感謝|2
+Your quick help with the broken pump was [much appreciated].|您這麼快就來協助處理故障的泵浦，我們非常感謝。|in advance;out of order
+Any suggestions you may have would be [much appreciated].|如果您有任何建議，我們會非常感謝。|as follows;highly unlikely
+Thank you for staying late last night; it was [much appreciated].|謝謝你昨晚加班到那麼晚，非常感謝。|much regretted;sold out
+If you could reply by noon, that would be [much appreciated].|如果您能在中午前回覆，我們會非常感謝。|at the latest;badly damaged
+Your patience during the delay is [much appreciated].|延誤期間感謝您的耐心等候。|sold out;out of date
+"[Much appreciated]!" she said when I carried the heavy box for her.|我幫她搬那個重箱子時，她說：「太感謝了！」|never mind;bad luck
+
+@as stated|phr.|如所述|2
+[As stated] in the contract, payment is due within 30 days.|如合約所述，款項須在 30 天內支付。|as well as;in charge of
+The warranty lasts two years, [as stated] on page 5 of the manual.|如手冊第 5 頁所述，保固期為兩年。|as follows;as if
+[As stated] above, the machine must be switched off before cleaning.|如上所述，清潔前必須先關閉機器電源。|as soon as;instead of
+If the size is not [as stated] on the drawing, we will reject the part.|如果尺寸與圖面所述不符，我們會退回零件。|as follows;as well
+[As stated] in our quotation, the price is valid until June 30.|如我們報價單所述，價格有效期限到 6 月 30 日。|in spite of;as far as
+The rules, [as stated] in the handbook, apply to all employees.|手冊中所述的規定適用於所有員工。|as if;in addition
+
+@bring to your attention|phr.|提請您注意|2
+I would like to [bring to your attention] a mistake in the invoice.|我想提請您注意請款單上的一個錯誤。|look forward to;get rid of
+This was [brought to my attention] by a customer who found rust on the parts.|有位客戶發現零件生鏽，向我反映了這件事。|take for granted;put off
+We must [bring to your attention] that the payment is now two weeks late.|我們必須提請您注意，款項已逾期兩週。|look forward to;keep up with
+Let me [bring to your attention] the safety rules on page 3.|請您留意第三頁的安全規定。|run out of;come down with
+The missing labels were [brought to our attention] by the truck driver.|貨車司機告訴我們標籤不見了，我們才注意到這件事。|take for granted;call it a day
+I am writing to [bring to your attention] a problem with last week's delivery.|我寫這封信，是要提請您注意上週交貨的一個問題。|look forward to;run out of
+
+@postscript|n.|附筆（P.S.）|2
+"P.S." stands for "[postscript]," a short note added after your signature.|「P.S.」是「postscript」的縮寫，指加在簽名後面的簡短附筆。|greeting;subject line
+She had already signed the letter, so she added a [postscript] about the party.|她已經在信上簽了名，所以加了一段關於派對的附筆。|headline;subject line
+In a [postscript] below his name, he wrote, "Don't forget the photos!"|他在名字下方的附筆寫著：「別忘了照片！」|headline;salutation
+The most interesting news came last, in the [postscript] at the very end of the letter.|最有趣的消息放在最後，寫在信末的附筆裡。|salutation;preface
+Formal business emails rarely need a [postscript]; just put everything in the body.|正式的商務郵件很少需要附筆，把內容都寫在正文就好。|recipient;subject line
+He forgot to mention the date, so he put it in a [postscript] after "Best regards, Tom."|他忘了提日期，所以寫在「湯姆 敬上」後面的附筆裡。|salutation;headline
+
+@salutation|n.|（信件開頭的）稱呼|2
+"Dear Ms. Lin" is a common [salutation] at the start of a letter.|「親愛的林女士」是信件開頭常見的稱呼。|postscript;signature
+The [salutation] was wrong: he wrote "Dear Mr. Chen" to a woman.|稱呼寫錯了：他對一位女士寫「陳先生您好」。|attachment;postscript
+After the [salutation], leave one blank line and begin the first paragraph.|稱呼後面空一行，再開始寫第一段。|signature;postscript
+Use a [salutation] such as "Dear Sir or Madam" when you don't know the name.|不知道對方名字時，可以用「敬啟者」之類的稱呼。|deadline;closing
+In American business letters, a colon often follows the [salutation].|在美式商業書信中，稱呼後面常用冒號。|postage;signature
+Her email had no [salutation]; it just started with "Send me the file."|她的信沒有稱呼，一開頭就是「把檔案寄給我」。|attachment;postscript
+
+@courteous|adj.|有禮貌的|2
+The [courteous] driver smiled, held the door open for us, and thanked us warmly.|那位有禮貌的司機面帶微笑，幫我們扶著門，還親切地向我們道謝。|rude;angry
+Even when a customer is angry, stay [courteous] and never raise your voice.|就算客戶生氣，也要保持禮貌，絕對不要提高音量。|unavailable;anxious
+It is [courteous] to reply within a day, even if you don't have an answer yet.|就算還沒有答案，在一天內回覆也是一種禮貌。|illegal;careless
+Our staff are trained to be [courteous], so they always say "please" and "thank you."|我們的員工受過訓練，待人有禮，總是會說「請」和「謝謝」。|punctual;ambitious
+He wrote a [courteous] letter to say no, and nobody felt hurt.|他寫了一封有禮貌的信婉拒，沒有人覺得受傷。|sarcastic;rude
+The clerk was not very [courteous]; she threw my change on the counter.|那位店員不太有禮貌，把找的零錢丟在櫃檯上。|careless;nervous
+
+@undeliverable|adj.|無法投遞的|2
+The email was [undeliverable] because the address no longer exists.|這封郵件無法投遞，因為該地址已經不存在。|confidential;formal
+[Undeliverable] letters are sent back because the post office cannot find the address.|無法投遞的信件會被退回，因為郵局找不到地址。|confidential;overweight
+The package was marked "[undeliverable]" because nobody lives at that house.|包裹被標示為「無法投遞」，因為那間房子沒有人住。|fragile;prepaid
+I got a notice saying my message was [undeliverable]; the customer's mailbox is full.|我收到通知說我的信無法投遞，客戶的信箱滿了。|confidential;encrypted
+If you write the wrong postal code, your parcel may be [undeliverable].|如果郵遞區號寫錯，你的包裹可能會無法投遞。|waterproof;overweight
+Half of the emails were [undeliverable], so we need a new customer list.|一半的郵件都無法投遞，所以我們需要新的客戶名單。|formal;polite
+
+@nudge|v./n.|輕輕提醒；輕推|2
+Could you give Tom a gentle [nudge]? He still hasn't replied to my email.|你可以稍微提醒一下湯姆嗎？他還沒回我的信。|signature;refund
+She [nudged] me with her elbow when the boss started looking at us.|老闆開始看我們時，她用手肘輕輕推了我一下。|email;whisper
+If they don't answer by Wednesday, I'll [nudge] them again.|如果他們星期三前還沒回覆，我會再提醒他們一次。|attach;congratulate
+A friendly [nudge] is often enough to get a late payment.|一個友善的提醒，通常就足以讓對方付清遲繳的款項。|typo;mistake
+He needed a [nudge] from his wife to finally see the doctor.|他需要太太推他一把，才終於去看醫生。|sample;secret
+The baby elephant [nudged] its mother with its head to wake her.|小象用頭輕輕推媽媽，想把牠叫醒。|remind;bite
+
+@flag|v.|標示（提醒注意）|2
+[Flag] the important emails with a red mark so you can find them later.|把重要郵件加上紅色標示，之後才容易找到。|delete;unsubscribe
+The system [flags] any order over one million dollars so that a manager can check it.|系統會標示任何超過一百萬元的訂單，讓主管檢查。|ship;hide
+I [flagged] your message as important, and it now appears at the top of my inbox.|我把你的信標示為重要，現在它會出現在收件匣最上面。|delete;unsubscribe
+The inspector [flagged] two problems in the report that we had not noticed.|檢驗員在報告中標出兩個我們沒注意到的問題。|attach;unsubscribe
+Please [flag] any mistakes in the drawing before we send it to the customer.|在我們把圖面寄給客戶之前，請標出任何錯誤。|attach;repeat
+Her email was [flagged] as spam because it had too many links in it.|她的信被標示為垃圾郵件，因為裡面連結太多。|attach;translate
+
+@chase#2|v.|催（回覆、進度）|2
+I have to [chase] the supplier every week for the delivery date.|我每週都得向供應商催交期。|invoice;apologize
+The payment is a month late, so the accountant is [chasing] the customer for it.|款項晚了一個月，所以會計正在向客戶催款。|praise;refund
+She is still [chasing] a reply to the email she sent two weeks ago.|她兩週前寄的信還在催回覆。|attach;remind
+Sorry to [chase] you on this, but we need your answer today.|抱歉一直催你這件事，但我們今天就需要你的答覆。|congratulate;introduce
+If I don't [chase] them, they never send the test report on time.|如果我不催他們，他們從來不會準時交測試報告。|greet;trust
+He spent the morning [chasing] people for their signatures.|他整個早上都在催大家簽名。|introduce;apologize

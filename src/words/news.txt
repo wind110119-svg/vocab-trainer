@@ -1,6 +1,5 @@
 # 財經新聞
-
-@rise|v./n.|上升；上漲|1|confuse,weather
+@rise|v./n.|上升；上漲|1|confuse,weather,verb
 Consumer prices [rose] 2.8% in November from a year earlier.|11 月消費者物價比去年同期上漲 2.8%。|momentum;percentage point
 The unemployment rate [rose] to 4.5%, its highest level since 2021.|失業率升至 4.5%，是 2021 年以來的最高水準。|robust;trillion
 Oil prices have [risen] for five straight days on supply concerns.|由於供應疑慮，油價已經連續五天上漲。|sluggish;billion
@@ -27,7 +26,7 @@ Home sales [fell] to their lowest level in more than ten years.|房屋銷售量�
 The yen [fell] past 160 per dollar, raising concerns about government intervention.|日圓跌破一美元兌 160 日圓，引發外界對政府干預的擔憂。|momentum;sluggish
 Profits are expected to [fall] this year as costs keep rising.|由於成本持續上升，今年獲利預計會下滑。|robust;billion
 
-@decline#1|v./n.|下滑；減少|1
+@decline#1|v./n.|下滑；減少|1|verb
 Factory orders [declined] for the second month in a row.|工廠訂單連續第二個月下滑。|robust;sharp
 The company reported a 12% [decline] in quarterly revenue.|公司公布季營收衰退 12%。|trillion;sluggish
 Sales of new cars have [declined] since the tax break ended.|自從減稅措施結束後，新車銷量就一直下滑。|modest;momentum
@@ -36,6 +35,9 @@ A steady [decline] in birth rates is changing the labor market.|出生率持續�
 Smartphone shipments [declined] 5% last year but are expected to recover.|智慧型手機出貨量去年減少 5%，但預計會回升。|robust;uncertainty
 Shares have [declined] by nearly a third since their peak in March.|股價從 3 月的高點以來已經下跌將近三分之一。|momentum;modest
 The bank warned of a further [decline] in loan demand next year.|那家銀行警告明年貸款需求會進一步下滑。|billion;robust
+The number of farmers in the area has [declined] from 500 to only 60.|這個地區的農民人數從 500 人減少到只剩 60 人。|rise;lose
+His health began to [decline] after he turned eighty.|他過了八十歲以後，健康開始走下坡。|cure;lose
+We saw a sharp [decline] in complaints after we changed the seal supplier.|換了油封供應商之後，客訴大幅減少。|height;answer
 
 @surge|v./n.|飆升；激增|2
 Demand for AI chips has [surged] over the past two years.|過去兩年 AI 晶片需求暴增。|sluggish;billion
@@ -102,7 +104,7 @@ The [peak] of the curve is at x = 3, and it falls on both sides.|曲線的最高
 The wave has a [peak] every 2 seconds, so its frequency is 0.5 Hz.|這個波每 2 秒出現一個波峰，所以頻率是 0.5 Hz。|slope;radius
 In a 110 V AC supply, the voltage reaches a [peak] of about 155 V.|110 V 的交流電，電壓的峰值大約是 155 V。|average;minimum
 
-@trend|n.|趨勢|2|rd
+@trend|n.|趨勢|2|rd,qc
 The [trend] toward electric vehicles is changing the auto parts industry.|電動車的趨勢正在改變汽車零件產業。|billion;robust
 Analysts see the recent price jump as a short-term [trend], not a lasting one.|分析師認為最近的價格上漲是短期趨勢，不會持久。|billion;sluggish
 Online shopping is a [trend] that will not go away.|網購是一個不會消失的趨勢。|percentage point;sluggish
@@ -112,14 +114,20 @@ Rising labor costs are a global [trend], not just a problem in Taiwan.|勞動成
 The [trend] in the data is clear: the higher the speed, the shorter the life.|數據中的趨勢很清楚：速度越高，壽命越短。|patent;inventor
 Patent databases show a [trend] toward electric drives in our industry.|專利資料庫顯示，我們的產業有走向電動驅動的趨勢。|lawsuit;royalty
 Two points can't show a [trend]; we need more measurements.|兩個點看不出趨勢，我們需要更多量測值。|warranty;prototype
+Seven points going up in a row show a [trend], even if all are still within the limits.|連續七點上升就表示有趨勢，即使全部都還在界限內。|burr;caliper
+The hole size shows a slow downward [trend] as the drill wears.|隨著鑽頭磨損，孔徑呈現緩慢下降的趨勢。|audit;tolerance
+Watch the [trend], not just today's value, because complaints have risen for three months.|不要只看今天的數值，要注意趨勢，因為客訴已經連續三個月增加了。|gauge;certificate
 
-@boost|v./n.|提振；推升；助力|2
+@boost|v./n.|提振；推升；助力|2|verb
 The government cut taxes to [boost] consumer spending.|政府減稅以提振消費支出。|weigh on;sluggish
 Lower oil prices will [boost] profits at airlines.|油價下跌將推升航空公司的獲利。|sluggish;trend
 The weak yen has given a big [boost] to Japanese exporters.|日圓疲弱給日本出口商帶來很大的助力。|trillion;sluggish
 The new order should [boost] sales by about 10% next year.|這筆新訂單應該能讓明年銷售額提升約 10%。|weigh on;robust
 Rate cuts are expected to [boost] the housing market.|降息預計會提振房市。|sluggish;momentum
 The stock got a [boost] after a top analyst raised her target price.|一位知名分析師調高目標價後，這檔股票獲得提振。|percentage point;uncertainty
+A few kind words from the boss can [boost] morale.|老闆幾句好話就能提振士氣。|lower;praise
+Winning the prize gave her confidence a big [boost].|得獎讓她信心大增。|loss;mistake
+We need a larger pump to [boost] the pressure in the system.|我們需要更大的泵浦來提高系統的壓力。|pour;leak
 
 @impact|n./v.|衝擊；影響|2|env,sport,meeting
 Economists are studying the [impact] of the new tariffs on prices.|經濟學家正在研究新關稅對物價的影響。|momentum;billion
@@ -138,7 +146,7 @@ What [impact] will this change have on the schedule and the budget?|這項變更
 Before we say yes to the request, the team must study its [impact] on the deadline.|答應這個要求之前，團隊必須先評估它對期限的影響。|attendance;handout
 Moving the meeting by a day has no [impact] on the project, so don't worry.|會議改期一天對專案沒有影響，所以別擔心。|consensus;vote
 
-@uncertainty|n.|不確定性|2|env,math
+@uncertainty|n.|不確定性|2|env,math,qc
 [Uncertainty] about trade policy is making companies delay investment.|貿易政策的不確定性讓企業延後投資。|momentum;trillion
 Investors dislike [uncertainty], so markets often fall before big elections.|投資人不喜歡不確定性，所以重大選舉前市場常會下跌。|robust;trillion
 The war has created a lot of [uncertainty] for exporters.|戰爭給出口商帶來很多不確定性。|billion;modest
@@ -151,6 +159,9 @@ There is some [uncertainty] about when the new carbon rules will start.|新的�
 We write the length as 25.0 ± 0.1 mm, where 0.1 mm is the [uncertainty].|我們把長度寫成 25.0 ± 0.1 mm，其中 0.1 mm 是不確定度。|average;remainder
 The [uncertainty] of a measurement shows how sure we are of the value.|量測的不確定度表示我們對數值有多大把握。|angle;unit
 Repeat the measurement ten times and take the average to lower the [uncertainty].|重複量測十次再取平均，可以降低不確定度。|angle;volume
+The certificate lists the length of the gauge block and the [uncertainty] of that value.|證書上列出塊規的長度，以及該數值的不確定度。|color;hardness
+A shaking table adds [uncertainty] to our readings, so we moved the scale to a solid floor.|會晃的桌子增加讀值的不確定性，所以我們把秤移到穩固的地板上。|accuracy;hardness
+Because of the [uncertainty] about the cause, we checked both the machine and the material.|因為不確定原因是什麼，機器和材料我們都檢查了。|agreement;traceability
 
 @sharp#1|adj.|急劇的；大幅的|2
 The company reported a [sharp] drop in profit last quarter.|公司公布上一季獲利大幅下滑。|robust;trillion
@@ -449,7 +460,7 @@ The dot-com [bubble] of 2000 is a lesson for today's investors.|2000 年的網�
 Many people lost their savings when the [bubble] burst.|泡沫破滅時，許多人失去了積蓄。|benchmark;stimulus
 Regulators are trying to stop a [bubble] from forming in the stock market.|主管機關正努力防止股市形成泡沫。|broker;benchmark
 
-@benchmark|n.|基準；指標|3|rd,env,it
+@benchmark|n.|基準；指標|3|rd,env,it,qc
 The [benchmark] stock index rose 0.8% on Tuesday afternoon.|指標股價指數週二下午上漲 0.8%。|broker;bubble
 The central bank kept its [benchmark] interest rate at 2%.|央行把基準利率維持在 2%。|broker;portfolio
 The fund beat its [benchmark] for the fifth year in a row.|這檔基金連續第五年打敗它的比較基準。|bubble;sentiment
@@ -542,7 +553,7 @@ Investors took [profits] after the stock's 50% rise.|這檔股票上漲 50% 後�
 Banks earned record [profits] thanks to high interest rates.|拜高利率之賜，銀行賺進創紀錄的獲利。|liability;sanction
 The company turned a [profit] for the first time since it was founded.|公司成立以來首度轉虧為盈。|liability;shareholder
 
-@loss|n.|虧損；損失|1|confuse
+@loss|n.|虧損；損失|1|confuse,ship
 The airline reported a [loss] of $500 million for the quarter.|那家航空公司公布本季虧損 5 億美元。|analyst;shareholder
 The company has made [losses] for three years in a row.|公司已經連續三年虧損。|analyst;economist
 Stocks recovered their early [losses] to close higher.|股市收復早盤跌幅，收盤走高。|gain;analyst
@@ -553,6 +564,9 @@ The factory fire caused a [loss] of two million dollars.|工廠火災造成兩�
 A small leak can lead to a [loss] of pressure.|小小的洩漏就可能導致壓力流失。|lose;loose
 We are sorry for the [loss] of your luggage.|很抱歉遺失了您的行李。|lose;loose
 The [loss] of our biggest customer was a shock.|失去最大的客戶對我們是個打擊。|lose;loose
+The insurance company paid for the [loss] after the ship sank with our goods.|船載著我們的貨沉沒後，保險公司賠償了損失。|profit;arrival
+Goods left on the dock without a guard can lead to theft and heavy [losses].|貨物沒有人看守就放在碼頭，可能被偷而造成重大損失。|gain;discount
+We sold the late goods at half price and took a [loss] of US$5,000.|我們把遲到的貨半價賣掉，虧了 5,000 美元。|profit;deposit
 
 @sales|n.|銷售額；銷量；業績|1
 [Sales] of electric cars rose 40% last year.|電動車銷量去年成長 40%。|stimulus;shareholder
@@ -564,7 +578,7 @@ Home [sales] fell for the sixth month as mortgage rates stayed high.|房貸利�
 The drop in [sales] forced the company to cut prices.|銷售下滑迫使公司降價。|analyst;shareholder
 Chip [sales] to China were hit hard by the new export rules.|對中國的晶片銷售受到新出口規定的重創。|analyst;dividend
 
-@cost|n./v.|成本；花費|1|confuse
+@cost|n./v.|成本；花費|1|confuse,buy,mfg,plastic,site,shop
 Rising labor [costs] have pushed some factories to move abroad.|勞動成本上升迫使部分工廠外移。|analyst;dividend
 The company cut [costs] by closing two of its plants.|公司關閉兩座工廠來削減成本。|analyst;dividend
 The new factory will [cost] about $20 billion to build.|新工廠的建造成本約 200 億美元。|analyst;shareholder
@@ -575,6 +589,11 @@ The total [cost] of the repair was higher than we expected.|維修的總費用�
 How much does it [cost] to ship this box to Japan?|把這個箱子寄到日本要多少錢？|price;worth
 The concert tickets [cost] us fifty dollars each last night.|昨晚的演唱會門票每張花了我們五十美元。|price;worth
 A new mold will [cost] about three million dollars.|一副新模具大約要花三百萬元。|price;worth
+Each bracket [costs] us three dollars to make, and we sell it for five.|每個支架的製造成本是三美元，我們賣五美元。|earn;weigh
+A cheaper grade of steel lowered the [cost] of each part by two dollars.|改用較便宜的鋼種，讓每個零件的成本降低了兩美元。|weight;strength
+Mixing regrind with virgin resin cuts the material [cost] by two dollars per kilogram.|在新料中混入回收料，每公斤的材料成本可以少兩塊錢。|hardness;thickness
+The [cost] of the new roof is 2 million dollars, half of which is labor.|新屋頂的成本是 200 萬元，其中一半是工資。|slope;height
+The total [cost] of our weekend trip was 9,000 dollars, including food and gifts.|我們週末旅行的總花費是 9,000 元，包含食物和禮物。|distance;weight
 
 @quarter#1|n.|季；季度|1
 The company's revenue rose 12% in the third [quarter].|公司第三季營收成長 12%。|stimulus;dividend
@@ -731,7 +750,7 @@ The airline expects to become [profitable] again next year.|那家航空公司�
 Selling directly online is more [profitable] than selling through stores.|直接在網路上販售比透過實體店面更賺錢。|annual;year-on-year
 Only the most [profitable] factories will stay open after the restructuring.|重整後，只有最賺錢的工廠會繼續營運。|annual;sluggish
 
-@inventory#1|n.|庫存；存貨|2|ship
+@inventory#1|n.|庫存；存貨|2|ship,buy,service,mfg
 Chipmakers are cutting [inventory] after a year of weak demand.|經過一年需求疲弱後，晶片廠正在去化庫存。|dividend;analyst
 High [inventory] forced the retailer to offer big discounts.|庫存過高迫使那家零售商大打折扣。|analyst;dividend
 Customers built up [inventory] ahead of the new tariffs.|客戶在新關稅上路前囤積庫存。|analyst;dividend
@@ -740,6 +759,13 @@ Analysts expect the [inventory] correction to end by mid-year.|分析師預期�
 Rising [inventories] are often a sign that demand is slowing.|庫存上升往往是需求放緩的跡象。|dividend;shareholder
 Slow shipping means that we must keep more [inventory] in the warehouse.|運送速度慢，我們就必須在倉庫放更多庫存。|congestion;signature
 The warehouse checks its [inventory] against the system every month.|倉庫每個月都會拿實際庫存和系統核對。|typhoon;border
+Our [inventory] is too high; the warehouse is full of valves that nobody has ordered.|我們的庫存太高了，倉庫裡堆滿沒人訂的閥。|salary;demand
+We count the [inventory] at the end of the year to see what is left in the warehouse.|我們年底會盤點庫存，看倉庫裡還剩什麼。|vacation;deadline
+The system updates the [inventory] each time a part is taken from the shelf.|每次從架上取走零件，系統就會更新庫存。|exchange rate;contract
+Check the [inventory] to see how many spare filters are left in the warehouse.|查一下庫存，看倉庫裡還剩幾個備用濾芯。|warranty;appointment
+We count our [inventory] of spare parts at the end of each year.|我們每年年底都會盤點備品庫存。|customer;permit
+Our [inventory] of steel bars is low, so please order more before we run out.|我們的鋼棒庫存偏低，請在用完之前再訂一些。|speed;quality
+Lean production cuts [inventory] by making parts only when they are needed.|精實生產只在需要時才製造零件，藉此降低庫存。|safety;profit
 
 @earnings per share|n.|每股盈餘（EPS）|3
 [Earnings per share] rose to NT$12 for the year.|全年每股盈餘升至 12 元。|shareholder;analyst
@@ -862,7 +888,7 @@ The [expansion] of the plant will add 2,000 square meters of floor area.|這次�
 We bought the land next door for future [expansion].|我們買下隔壁的土地，供未來擴廠用。|recession;bankruptcy
 Construction noise from the [expansion] of our factory bothers the office staff.|我們擴廠的施工噪音影響到辦公室同仁。|dividend;recession
 
-@semiconductor|n.|半導體|2|semi,it
+@semiconductor|n.|半導體|2|semi,it,elec,pack
 Taiwan is a world leader in [semiconductor] manufacturing.|台灣是半導體製造的全球領導者。|pension;mortgage
 [Semiconductor] stocks rose sharply on strong AI demand.|在 AI 需求強勁帶動下，半導體股大漲。|pension;penalty
 The government is offering subsidies to attract [semiconductor] factories.|政府提供補貼來吸引半導體工廠進駐。|pension;lawsuit
@@ -875,6 +901,9 @@ Every [semiconductor] fab needs a cleanroom, because one dust particle can ruin 
 AI companies buy so many chips that the [semiconductor] industry cannot keep up.|AI 公司買的晶片太多，半導體產業的供應跟不上。|travel;textile
 Without advanced [semiconductors], a phone could not run AI features by itself.|沒有先進的半導體，手機就無法自己執行 AI 功能。|password;magnet
 The laptop uses a new kind of [semiconductor] that wastes less power as heat.|這台筆電採用新型半導體，較少電力變成熱浪費掉。|keyboard;password
+A [semiconductor] conducts better than glass but not as well as copper.|半導體的導電性比玻璃好，但不如銅。|superconductor;insulator
+A diode is made of [semiconductor] material and lets current flow in only one direction.|二極體由半導體材料製成，只讓電流往一個方向流。|insulator;rubber
+Taiwan packages and tests many of the world's [semiconductors].|世界上很多半導體都是在台灣封裝和測試的。|reel;blade
 
 @chipmaker|n.|晶片製造商；晶片廠|2|semi
 The [chipmaker] reported record revenue thanks to strong AI demand.|那家晶片製造商拜 AI 需求強勁之賜，營收創新高。|pension;mortgage
@@ -1007,15 +1036,18 @@ Easy [credit] in the early 2000s helped fuel the housing bubble.|2000 年代初�
 Small firms say it is hard to get [credit] from banks.|小型企業表示很難從銀行取得融資。|valuation;penalty
 Higher interest rates have slowed [credit] growth across Asia.|利率上升讓亞洲各地的信貸成長放緩。|pension;stake
 
-@savings|n.|儲蓄；存款；積蓄|2
+@savings|n.|儲蓄；存款；積蓄|2|family
 Many families have used up their [savings] during the downturn.|景氣低迷期間，許多家庭已經用光了積蓄。|mortgage;valuation
 Higher interest rates mean better returns on [savings].|利率上升代表存款的報酬更好。|penalty;lawsuit
 Japanese households keep most of their [savings] in bank accounts.|日本家庭把大部分的儲蓄放在銀行帳戶裡。|mortgage;lawsuit
 The [savings] rate in Taiwan is among the highest in the world.|台灣的儲蓄率名列全球最高之列。|lawsuit;stake
 High inflation is slowly eating away at people's [savings].|高通膨正在慢慢侵蝕人們的儲蓄。|lawsuit;stake
 Many young people use their [savings] to invest in stocks.|許多年輕人用積蓄投資股票。|mortgage;penalty
+We used all our [savings] to pay for the wedding, so our bank account is empty.|我們把積蓄全拿去付婚禮費用，所以銀行帳戶空空如也。|debt;recipe
+My parents live on their pension and the [savings] they put away over forty years.|我爸媽靠退休金和四十年來存下的積蓄過活。|bill;debt
+She puts part of her pay into [savings] every month for her daughter's education.|她每個月把部分薪水存起來，當作女兒的教育基金。|debt;tax
 
-@mortgage|n.|房貸；抵押貸款|3|home
+@mortgage|n.|房貸；抵押貸款|3|home,family
 [Mortgage] rates rose to their highest level in 20 years.|房貸利率升至 20 年來最高。|lawsuit;subsidiary
 They took out a 30-year [mortgage] to buy their first home.|他們申請了 30 年期房貸，買下第一間房子。|pension;savings
 Higher monthly [mortgage] payments are squeezing many household budgets.|房貸月付金增加，讓許多家庭預算吃緊。|lawsuit;stake
@@ -1025,6 +1057,9 @@ The central bank limited the size of [mortgages] for luxury homes.|央行限制�
 They took out a [mortgage] from the bank to buy their first home.|他們向銀行貸款，買了第一間房子。|lease;warranty
 We will finish paying the [mortgage] on this house in twenty years.|這間房子的房貸我們二十年後才會還完。|management fee;repair
 Half of his salary goes to the [mortgage], but at least the house will be his.|他一半的薪水都拿去繳房貸，但至少房子以後是他的。|rent;deposit
+We'll be paying the [mortgage] on our home until our son finishes college.|我們家的房貸要繳到兒子大學畢業。|tuition;allowance
+My parents paid off their [mortgage] last year, so the house is finally theirs.|我爸媽去年還清房貸，房子終於是他們的了。|tuition;savings
+They need two incomes to pay the [mortgage] on the house they bought after the wedding.|他們婚後買了房子，需要兩份收入才繳得起房貸。|allowance;tuition
 
 @pension|n.|退休金；年金|3|hr,world
 The government plans to raise the age at which people can receive a [pension].|政府計畫提高民眾可以領取退休金的年齡。|mortgage;stake
@@ -1098,13 +1133,16 @@ The two leaders signed an agreement on [economic] cooperation, including trade a
 [Economic] sanctions stopped the country from selling its oil.|經濟制裁使這個國家無法出售石油。|religious;ethnic
 Many migrants leave home for [economic] reasons, hoping to find better-paid work.|許多移民因為經濟因素離鄉，希望找到薪水更好的工作。|religious;medical
 
-@inflation|n.|通貨膨脹；通膨|1
+@inflation|n.|通貨膨脹；通膨|1|world
 [Inflation] rose to 3.2% in October, above the central bank's target.|10 月通膨升至 3.2%，高於央行目標。|deflation;stimulus
 Higher food and energy prices pushed up [inflation].|食物和能源價格上漲推升了通膨。|deflation;unemployment
 The central bank raised rates to fight [inflation].|央行升息來對抗通膨。|deflation;recession
 [Inflation] has eaten into workers' real wages over the past two years.|過去兩年，通膨侵蝕了勞工的實質薪資。|recovery;stimulus
 Many economists expect [inflation] to return to 2% by next year.|許多經濟學家預期通膨明年會回到 2%。|recession;stimulus
 In many cities, rents are rising faster than overall [inflation].|在許多城市，租金上漲得比整體通膨還快。|recession;deficit
+High [inflation] means that the same amount of money buys less food than last year.|高通膨代表同樣的錢能買到的食物比去年少。|employment;turnout
+[Inflation] reached 9 percent as the prices of fuel and bread went up sharply.|燃料和麵包價格急漲，通膨達到百分之九。|illiteracy;democracy
+Workers want higher pay because [inflation] has made everything in the shops more expensive.|勞工要求加薪，因為通膨讓店裡的每樣東西都變貴了。|equality;unemployment
 
 @deflation|n.|通貨緊縮；通縮|3
 Japan struggled with [deflation] for nearly 20 years.|日本與通貨緊縮奮戰了將近 20 年。|stimulus;boom
@@ -1114,13 +1152,16 @@ The central bank cut rates to zero to fight [deflation].|央行把利率降到�
 [Deflation] can be just as harmful as high inflation.|通貨緊縮的傷害可能和高通膨一樣大。|recovery;surplus
 Consumer prices fell for the fourth month, deepening concerns about [deflation].|消費者物價連續第四個月下跌，加深了外界對通縮的擔憂。|inflation;boom
 
-@interest rate|n.|利率|1
+@interest rate|n.|利率|1|world
 The central bank kept its key [interest rate] unchanged at 2%.|央行把關鍵利率維持在 2% 不變。|deficit;unemployment
 Higher [interest rates] make it more expensive to buy a home.|利率上升讓買房的成本變高。|stimulus;surplus
 Several banks raised [interest rates] on savings accounts this month.|幾家銀行這個月調高了儲蓄帳戶的利率。|stimulus;deficit
 Low [interest rates] encouraged companies to borrow more.|低利率鼓勵企業借更多錢。|deficit;recession
 Markets expect two cuts in [interest rates] next year.|市場預期明年會降息兩次。|stimulus;GDP
 The [interest rate] on the loan is fixed for five years.|這筆貸款的利率固定五年。|deficit;surplus
+The central bank raised its [interest rate] to 4 percent, making loans more expensive.|央行把利率調高到百分之四，貸款因此變貴。|birth rate;crime rate
+With the [interest rate] so low, many young couples are borrowing money to buy homes.|利率這麼低，許多年輕夫妻都在貸款買房。|divorce rate;approval rating
+Savers earn less on their bank deposits when the [interest rate] falls.|利率下降時，存款人從銀行存款得到的收益會變少。|birth rate;exchange program
 
 @central bank|n.|中央銀行；央行|2
 The [central bank] raised interest rates for the third time this year.|央行今年第三度升息。|stimulus;deficit
@@ -1186,7 +1227,7 @@ The economic [boom] of the 1980s made Taiwan one of Asia's richest economies.|19
 Some analysts fear the [boom] will end in a crash.|一些分析師擔心這波榮景最終會以崩盤收場。|GDP;deficit
 The shipping [boom] during the pandemic brought record profits.|疫情期間的航運熱潮帶來創紀錄的獲利。|recession;slowdown
 
-@crisis|n.|危機|2|world
+@crisis|n.|危機|2|world,weather
 The 2008 financial [crisis] started in the US housing market.|2008 年金融危機始於美國房市。|boom;surplus
 Many banks needed government help during the [crisis].|危機期間，許多銀行需要政府援助。|boom;surplus
 The country is facing a debt [crisis] and may not be able to repay its loans.|該國正面臨債務危機，可能無法償還貸款。|boom;recovery
@@ -1196,6 +1237,9 @@ The company has survived several [crises] in its 50-year history.|公司在 50 �
 The prime minister's sudden death led to a political [crisis].|總理驟逝引發政治危機。|treaty;census
 The UN says that the refugee [crisis] is the worst in seventy years.|聯合國表示，這場難民危機是七十年來最嚴重的。|summit;victory
 Leaders held an emergency meeting to deal with the [crisis] on the border.|各國領袖召開緊急會議，處理邊境危機。|celebration;harmony
+With the reservoirs almost empty, the island is facing a water [crisis].|水庫幾乎見底，這座島正面臨缺水危機。|celebration;surplus
+The flood left 10,000 people homeless and created a housing [crisis].|洪水讓一萬人無家可歸，造成住房危機。|festival;success
+In a [crisis] such as a major earthquake, people need clear information quickly.|遇到大地震這類危機時，大家需要盡快得到清楚的資訊。|vacation;festival
 
 @growth|n.|成長|1
 Economic [growth] slowed to 2% last year as exports weakened.|隨著出口轉弱，去年經濟成長放緩至 2%。|deficit;crisis
@@ -1271,23 +1315,38 @@ The new tariffs will hurt American [consumers] the most.|新關稅對美國消�
 [Consumer] confidence rose for the third month in a row.|消費者信心連續第三個月上升。|tariff;subsidy
 Online shopping has changed the way [consumers] buy everyday goods.|網購改變了消費者購買日常用品的方式。|tariff;productivity
 
-@demand|n./v.|需求；要求|1
+@demand|n./v.|需求；要求|1|buy,mfg,semi
 [Demand] for AI servers is far greater than supply.|AI 伺服器的需求遠大於供給。|supply;tariff
 Weak [demand] from China has hurt exporters across the region.|中國需求疲弱已經衝擊了整個區域的出口商。|tariff;sanction
 Prices rose because [demand] grew faster than supply.|由於需求成長得比供給快，價格上漲。|supply;tariff
 Airlines expect strong travel [demand] during the Lunar New Year holiday.|航空公司預期農曆年假期間旅遊需求強勁。|surplus;tariff
 Lower interest rates are expected to boost [demand] for new homes.|降息預計將提振新屋需求。|supply;sanction
 The factory cannot keep up with [demand], so customers must wait months.|工廠趕不上需求，所以客戶得等好幾個月。|supply;tariff
+[Demand] for fans jumps in summer, so we order extra stock in April.|夏天風扇的需求會暴增，所以我們四月就多訂庫存。|warranty;payment
+The supplier can raise prices because [demand] is strong and few others make this part.|供應商能漲價，因為需求強勁，而且很少有別家做這種零件。|signature;packaging
+The buyer [demanded] a full refund, because every piece in the box was broken.|買方要求全額退款，因為箱子裡每一件都破了。|refuse;pay
+[Demand] for our pumps is so strong that we cannot make them fast enough.|我們的泵浦需求非常強勁，做都來不及做。|supply;warranty
+When [demand] falls and orders slow down, we stop the night shift.|需求下滑、訂單變少時，我們就會停掉夜班。|temperature;roughness
+We added a third line to meet the growing [demand] from customers in India.|我們增設了第三條產線，以滿足印度客戶不斷成長的需求。|complaint;discount
+[Demand] for AI chips is so strong that the fab can't make enough of them.|AI 晶片的需求強到晶圓廠做不及。|damage;storage
+When [demand] for phones fell, phone makers ordered fewer chips.|手機需求下滑時，手機廠商訂的晶片就變少。|repair;gravity
+The foundry is building two more fabs to meet growing [demand] from customers.|晶圓代工廠正再蓋兩座晶圓廠，以滿足客戶成長的需求。|criticism;payment
 
-@supply|n./v.|供給；供應|1
+@supply|n./v.|供給；供應|1|buy,verb
 Oil prices fell because [supply] was greater than demand.|由於供給大於需求，油價下跌。|demand;sanction
 The war disrupted the [supply] of natural gas to Europe.|戰爭打亂了對歐洲的天然氣供應。|demand;subsidy
 A short [supply] of eggs has pushed prices higher.|雞蛋供應短缺推高了價格。|demand;tariff
 The company [supplies] chips to most of the world's phone makers.|公司供應晶片給全球大多數的手機製造商。|demand;subsidy
 Housing [supply] has not kept up with population growth.|住宅供給跟不上人口成長。|subsidy;tariff
 Producers plan to cut [supply] to support prices.|生產者計畫減少供給以撐住價格。|demand;tariff
+Only one mill can [supply] this special steel, so we cannot buy it anywhere else.|只有一家鋼廠能供應這種特殊鋼材，所以我們在別處買不到。|weigh;reject
+The factory fire cut off our [supply] of motors, and we had none for two weeks.|工廠火災切斷了我們的馬達供應，我們兩個星期都沒有馬達可用。|demand;invoice
+We signed a contract with a farm for a steady [supply] of fresh eggs.|我們和一家農場簽約，以取得穩定的新鮮雞蛋供應。|receipt;refund
+This lake [supplies] drinking water to the whole city.|這座湖供應全市的飲用水。|drink;depend
+The army [supplied] the villagers with food and blankets after the flood.|水災過後，軍隊提供食物和毛毯給村民。|give;donate
+Our [supply] of clean gloves is running low, so please order more.|我們的乾淨手套庫存快用完了，請再訂一些。|size;color
 
-@supply chain|n.|供應鏈|2|ship,semi,env
+@supply chain|n.|供應鏈|2|ship,semi,env,buy,mfg
 The pandemic exposed weaknesses in global [supply chains].|疫情暴露了全球供應鏈的弱點。|subsidy;cost of living
 Many companies are moving their [supply chains] out of China.|許多公司正把供應鏈移出中國。|benchmark;tariff
 Taiwan plays a key role in the global chip [supply chain].|台灣在全球晶片供應鏈中扮演關鍵角色。|subsidy;cost of living
@@ -1302,8 +1361,9 @@ One photoresist factory stopped, and the whole chip [supply chain] was affected.
 Most of our emissions come from the [supply chain], not from our own plant.|我們大部分的排放來自供應鏈，而不是自己的工廠。|ozone layer;life cycle
 The brand checks its whole [supply chain] for child labor and pollution.|這個品牌檢查整條供應鏈有沒有童工和污染問題。|water shortage;ozone layer
 Floods in Thailand cut our [supply chain], and parts arrived six weeks late.|泰國水災使我們的供應鏈中斷，零件晚了六星期才到。|fossil fuel;ozone layer
+Our [supply chain] has three links: a steel mill, a foundry and a machine shop.|我們的供應鏈有三個環節：鋼廠、鑄造廠和加工廠。|price list;bank account
 
-@shortage|n.|短缺；不足|2|world
+@shortage|n.|短缺；不足|2|world,buy,mfg,semi
 A [shortage] of chips forced carmakers to stop production lines.|晶片短缺迫使車廠停下生產線。|surplus;subsidy
 The country faces a serious labor [shortage] as its population ages.|隨著人口老化，該國面臨嚴重的勞動力短缺。|surplus;tariff
 Water [shortages] could hurt chip production in southern Taiwan.|缺水可能衝擊南台灣的晶片生產。|surplus;benchmark
@@ -1313,6 +1373,12 @@ The power [shortage] forced factories to cut working hours.|電力短缺迫使�
 The siege has caused a serious [shortage] of food and medicine in the city.|圍城造成市內食物和藥品嚴重短缺。|supply;turnout
 Because of a [shortage] of teachers, some rural schools have closed.|由於教師短缺，有些偏鄉學校關閉了。|majority;variety
 The country faces a labor [shortage] as its population gets older.|隨著人口老化，這個國家面臨勞動力短缺。|union;victory
+There is a [shortage] of this chip, so we have to wait forty weeks for a small order.|這種晶片短缺，所以小量訂單也得等四十週。|discount;surplus
+Because of a paper [shortage], our packaging supplier cannot make enough boxes.|因為紙張短缺，我們的包材供應商做不出足夠的箱子。|surplus;sample
+A [shortage] of bearings stopped the line, and we waited a week for more to arrive.|軸承短缺讓產線停擺，我們等了一個禮拜才等到貨。|drawing;pile
+There is a [shortage] of skilled welders, so it is hard to fill the job.|熟練的焊工短缺，所以這個職缺很難補人。|crowd;surplus
+Because of a chip [shortage], car makers had to stop their lines and wait for parts.|由於晶片短缺，車廠不得不停線等零件。|surplus;design
+A [shortage] of neon gas could stop the lasers, so we keep three months of stock.|氖氣短缺可能讓雷射停擺，所以我們備有三個月的存量。|surplus;discount
 
 @industry|n.|產業；行業|1
 The chip [industry] is Taiwan's most important source of exports.|晶片產業是台灣最重要的出口來源。|subsidy;sanction
@@ -1330,13 +1396,16 @@ The government plans to sell parts of the energy [sector] to private investors.|
 Private-[sector] wages rose 3% last year, slower than inflation.|民間部門薪資去年上漲 3%，低於通膨。|tariff;subsidy
 Investors are moving money from tech to the healthcare [sector].|投資人正把資金從科技股移向醫療保健類股。|tariff;inventory
 
-@output#1|n.|產出；產量|2
+@output#1|n.|產出；產量|2|mfg
 Factory [output] fell for the third month in a row.|工廠產出連續第三個月下滑。|subsidy;tariff
 Oil producers agreed to cut [output] to support prices.|產油國同意減產以撐住價格。|consumer;sector
 Rice [output] dropped because of the dry weather.|由於天候乾旱，稻米產量下降。|subsidy;tariff
 The new plant will double the company's [output] of electric car batteries.|新廠將使公司的電動車電池產量翻倍。|subsidy;tariff
 Economic [output] is still below its level before the pandemic.|經濟產出仍低於疫情前的水準。|subsidy;tariff
 Steel [output] in China hit a record high last year.|中國的鋼鐵產量去年創新高。|subsidy;sanction
+The second robot doubled the [output] of the line to 800 parts a day.|第二台機器人讓這條線的產量加倍，達到每天 800 件。|noise;price
+[Output] dropped on Friday because three workers were sick and fewer parts were made.|星期五有三位作業員生病，做的零件變少，產量下滑。|temperature;demand
+The board shows the target and the actual [output] for each hour.|看板上會顯示每小時的目標產量和實際產量。|address;color
 
 @productivity|n.|生產力|3|hr
 New machines have raised [productivity] at the factory by 20%.|新機器讓工廠的生產力提高了 20%。|pension;tariff
@@ -1363,7 +1432,7 @@ The new government will change the country's foreign [policy] toward its neighbo
 Voters asked the candidates about their [policies] on housing and health.|選民詢問候選人在住房和醫療方面的政策。|ballot;verdict
 The country's immigration [policy] became stricter after the election.|選後，這個國家的移民政策變得更嚴格。|population;turnout
 
-@tax|n./v.|稅；課稅|1|world
+@tax|n./v.|稅；課稅|1|world,buy,hr,shop,car
 The government plans to raise [taxes] on cigarettes.|政府計畫提高菸稅。|wage;productivity
 Companies pay a 20% [tax] on their profits in Taiwan.|在台灣，企業要為獲利繳納 20% 的稅。|wage;subsidy
 The [tax] cut will leave families with more money to spend.|減稅會讓家庭有更多錢可以花。|inventory;wage
@@ -1373,6 +1442,12 @@ Many rich people move to countries with lower [taxes].|許多有錢人搬到稅�
 The candidate promised to cut [taxes] for families with children.|這位候選人承諾替有小孩的家庭減稅。|pension;crime
 Protesters say that the new [tax] on fuel hurts poor people the most.|抗議者表示，新的燃料稅對窮人傷害最大。|ballot;prize
 The government uses [tax] money to pay for schools, roads and the police.|政府用稅收支付學校、道路和警察的費用。|prize;bail
+The total comes to $105: $100 for the goods and $5 in [tax] for the government.|總額是 105 美元：貨款 100 美元，加上繳給政府的 5 美元稅金。|weight;interest
+The country [taxes] imported cars heavily, so they cost much more than local ones.|這個國家對進口車課重稅，所以比國產車貴很多。|repair;trust
+The company takes the [tax] out of your salary and pays it to the government.|公司會從你的薪水扣稅，再繳給政府。|bonus;rent
+Year-end bonuses are [taxed] too, so you will receive a little less than the full amount.|年終獎金也要課稅，所以你實際拿到的會比全額少一點。|double;praise
+With 5 percent [tax] added, the 200-dollar shirt costs 210 dollars.|加上 5% 的稅，200 元的襯衫要 210 元。|discount;refund
+Car owners pay a yearly [tax] to the government based on the size of the engine.|車主每年要依引擎排氣量向政府繳稅。|rent;salary
 
 @subsidy|n.|補貼；補助|3|semi,rd,env
 The government offers [subsidies] to people who buy electric cars.|政府補貼購買電動車的民眾。|tariff;sanction
@@ -1458,7 +1533,7 @@ Machine tool makers [export] about 80% of their products.|工具機業者約 80%
 We [export] about 30 presses a year to Southeast Asia.|我們每年外銷大約 30 台壓床到東南亞。|arrive;sail
 Wooden boxes for [export] must have a heat-treatment stamp.|外銷用的木箱必須有熱處理章。|signature;moisture
 
-@import#1|n./v.|進口|1|ship
+@import#1|n./v.|進口|1|ship,buy
 Taiwan [imports] almost all of the energy it uses.|台灣使用的能源幾乎全部仰賴進口。|subsidy;tariff
 The government raised tariffs on steel [imports] to protect local producers.|政府提高鋼鐵進口關稅，以保護本國業者。|export;subsidy
 [Imports] of luxury cars fell after the new tax took effect.|新稅上路後，豪華車進口量下滑。|subsidy;sanction
@@ -1467,8 +1542,11 @@ Cheap [imports] from China have hurt local factories.|來自中國的廉價進�
 Higher oil [import] costs have widened the trade deficit.|石油進口成本上升，擴大了貿易逆差。|export;subsidy
 You need a license to [import] this chemical into Taiwan.|這種化學品要有許可證才能進口到台灣。|sail;stack
 The [import] papers for the motors are still at customs.|這批馬達的進口文件還在海關。|fragile;upright
+We [import] these bearings from Germany because no local company makes them.|我們從德國進口這些軸承，因為本地沒有公司生產。|return;design
+You need a license to [import] this chemical into the country.|要把這種化學品進口到國內，需要許可證。|dissolve;pour
+The [import] of used machines into the country is not allowed without a permit.|沒有許可證，不得將二手機器進口到國內。|repair;disposal
 
-@tariff|n.|關稅|2|ship,world
+@tariff|n.|關稅|2|ship,world,buy
 The US raised [tariffs] on Chinese electric cars to 100%.|美國把中國電動車的關稅提高到 100%。|subsidy;sanction
 Importers will pass the cost of the [tariffs] on to consumers.|進口商會把關稅成本轉嫁給消費者。|subsidy;productivity
 The two countries agreed to remove [tariffs] on farm products.|兩國同意取消農產品關稅。|productivity;wage
@@ -1480,6 +1558,9 @@ Because of the new [tariff], our customer now pays 15% more to import our machin
 The two countries agreed to lower [tariffs] on each other's farm products.|兩國同意降低對彼此農產品的關稅。|visa;ballot
 In the trade dispute, both governments raised [tariffs] on imported steel.|在這場貿易爭端中，兩國政府都提高進口鋼鐵的關稅。|bribe;treaty
 The president threatened to put a 25% [tariff] on foreign cars.|總統威脅要對外國汽車課徵百分之二十五的關稅。|embargo;referendum
+A 10% [tariff] is charged at customs when these valves enter the country.|這些閥進入該國時，海關會課 10% 的關稅。|rent;salary
+Who will pay the [tariff] on the imported motors, the buyer or the seller?|進口馬達的關稅由誰付，買方還是賣方？|wage;tuition
+We now buy the part locally, because the [tariff] on foreign ones rose to 25%.|我們現在在本地採購這個零件，因為進口品的關稅漲到 25%。|quality;wage
 
 @trade war|n.|貿易戰|2
 The [trade war] between the US and China has lasted for years.|美中貿易戰已經持續多年。|subsidy;productivity
@@ -1489,7 +1570,7 @@ Both sides raised tariffs again, deepening the [trade war].|雙方再度提高�
 Some Taiwanese companies benefited from the [trade war] as orders moved away from China.|隨著訂單從中國轉出，一些台灣企業從貿易戰中受惠。|subsidy;productivity
 Talks to end the [trade war] broke down last week.|結束貿易戰的談判上週破局。|pension;productivity
 
-@strengthen|v.|走強；強化；加強|2|weather
+@strengthen|v.|走強；強化；加強|2|weather,verb
 The New Taiwan dollar [strengthened] to 29.5 against the US dollar.|新台幣兌美元升值至 29.5。|pension;tariff
 The US dollar [strengthened] after the central bank signaled more rate hikes.|央行暗示將進一步升息後，美元走強。|subsidy;sanction
 The government wants to [strengthen] ties with trading partners in Europe.|政府希望加強與歐洲貿易夥伴的關係。|weaken;subsidy
@@ -1499,8 +1580,11 @@ The yen [strengthened] sharply when investors looked for safe assets.|投資人�
 The tropical storm will [strengthen] into a typhoon by tomorrow night.|熱帶風暴明晚前會增強為颱風。|weaken;subside
 After the 1999 earthquake, many schools were [strengthened] with steel frames.|1999 年地震後，許多學校用鋼架補強。|weaken;submerge
 The wind [strengthened] during the night and broke several windows.|夜裡風勢增強，吹破了好幾扇窗戶。|ease;subside
+These exercises will [strengthen] your back and reduce the pain.|這些運動能強化你的背部，減輕疼痛。|injure;weigh
+We added two ribs to [strengthen] the bracket.|我們加了兩條補強肋來強化這個支架。|weaken;grow
+Eating dinner together every day can [strengthen] family ties.|每天一起吃晚餐可以增進家人間的感情。|cut;tie
 
-@weaken|v.|走弱；削弱|2|weather
+@weaken|v.|走弱；削弱|2|weather,verb
 The yen [weakened] past 155 per dollar, its lowest level in months.|日圓走弱，跌破 155 兌 1 美元，創數月來低點。|strengthen;subsidy
 Demand for smartphones has [weakened] this year as prices rose.|由於價格上漲，今年智慧型手機需求轉弱。|subsidy;tariff
 A [weakening] economy has forced the central bank to cut rates.|經濟走弱迫使央行降息。|strengthen;sanction
@@ -1510,8 +1594,11 @@ Exporters usually benefit when the local currency [weakens].|本國貨幣走弱�
 The typhoon [weakened] after it hit the high mountains, and the wind became lighter.|颱風碰到高山後減弱，風也變小了。|intensify;strengthen
 As the storm moves over cold water, it will [weaken] and lose its shape.|暴風移到較冷的海面上時會減弱，結構也會散掉。|intensify;strengthen
 Years of small earthquakes have [weakened] the walls, and now they may fall.|多年來的小地震使牆壁變得脆弱，現在可能會倒塌。|protect;strengthen
+The long illness [weakened] him so much that he could hardly stand.|長期生病使他虛弱到幾乎站不起來。|recover;cure
+Drilling too many holes will [weaken] the plate.|鑽太多孔會使板子的強度變弱。|strengthen;grow
+Losing its best player has [weakened] the team.|失去最好的球員，使這支球隊的實力變弱。|lose;improve
 
-@sanction|n./v.|制裁|3|world
+@sanction|n./v.|制裁|3|world,ship
 The US imposed new [sanctions] on Russian banks.|美國對俄羅斯的銀行實施新的制裁。|subsidy;productivity
 [Sanctions] have cut the country off from the global financial system.|制裁讓該國與全球金融體系隔絕。|subsidy;productivity
 The company was fined for breaking [sanctions] against Iran.|那家公司因違反對伊朗的制裁而被罰款。|subsidy;tariff
@@ -1521,14 +1608,20 @@ The government may [sanction] foreign companies that help the military.|政府�
 The UN placed [sanctions] on the country after it tested a nuclear weapon.|這個國家試爆核武後，聯合國對它實施制裁。|donation;alliance
 Because of the [sanctions], the country cannot sell its oil abroad.|因為受到制裁，這個國家無法把石油賣到國外。|subsidy;election
 The government asked for the [sanctions] to be lifted in return for stopping its nuclear program.|該國政府要求解除制裁，以換取停止核武計畫。|treaty;donation
+Because of the [sanctions], banks refuse payments from that country and we cannot ship there.|因為制裁，銀行拒收來自該國的付款，我們也不能出貨到那裡。|festival;discount
+Check if the buyer is on the [sanctions] list before you ship; trade with those companies is illegal.|出貨前要確認買方是否在制裁名單上，和那些公司交易是違法的。|guest;shopping
+When the [sanctions] ended, ships were allowed to enter the country's ports again.|制裁結束後，船隻又獲准進入該國港口。|holiday;peace
 
-@geopolitical|adj.|地緣政治的|3
+@geopolitical|adj.|地緣政治的|3|semi
 [Geopolitical] tensions in the Middle East pushed oil prices higher.|中東地緣政治緊張推升油價。|profitable;annual
 Investors are worried about [geopolitical] risks in Asia.|投資人擔心亞洲的地緣政治風險。|profitable;sluggish
 The company is moving some production for [geopolitical] reasons.|公司基於地緣政治考量，正在移轉部分產能。|profitable;sluggish
 Rising [geopolitical] uncertainty has made gold more popular.|地緣政治的不確定性升高，讓黃金更受歡迎。|profitable;annual
 Taiwan's chip industry is at the center of [geopolitical] competition between the US and China.|台灣的晶片產業處在美中地緣政治競爭的核心。|profitable;sluggish
 Analysts say [geopolitical] events are hard to predict but can move markets quickly.|分析師說，地緣政治事件難以預測，卻能迅速牽動市場。|profitable;annual
+Because of [geopolitical] tension between large countries, some chip tools can't be exported.|由於大國之間的地緣政治緊張，有些晶片設備不能出口。|thermal;seasonal
+Building fabs in several countries lowers the [geopolitical] risk of relying on one region.|在好幾個國家建晶圓廠，可以降低依賴單一地區的地緣政治風險。|optical;dental
+Chips have become a [geopolitical] issue, since governments see them as key to national security.|晶片已成為地緣政治議題，因為各國政府視之為國家安全的關鍵。|medical;musical
 
 @depreciate#1|v.|貶值|3
 The currency has [depreciated] 10% against the dollar this year.|該貨幣今年對美元貶值了 10%。|subsidy;sanction
@@ -1546,13 +1639,16 @@ The yen tends to [appreciate] when investors look for safe assets.|投資人尋�
 An [appreciating] currency makes overseas travel cheaper for local tourists.|貨幣升值讓本地旅客出國旅遊更便宜。|depreciate;tariff
 Some analysts expect the currency to [appreciate] as foreign money flows in.|一些分析師預期，隨著外資流入，該貨幣將升值。|depreciate;subsidy
 
-@accelerator#2|n.|（AI 運算的）加速器；加速晶片|3|it,semi
+@accelerator#2|n.|（AI 運算的）加速器；加速晶片|3|it,semi,pack
 Demand for AI [accelerators] is so strong that the chips are sold out until next year.|AI 加速晶片需求非常強勁，晶片到明年都已售完。|chatbot;website
 An [accelerator] is a chip that does AI calculations much faster than a normal processor.|加速器是一種晶片，做 AI 運算比一般處理器快得多。|ecosystem;operating system
 The cloud giant has designed its own [accelerator] to rely less on outside chips.|這家雲端巨頭自行設計加速晶片，減少對外購晶片的依賴。|subscription;chatbot
 Each server holds eight [accelerators], which do most of the work in training AI models.|每台伺服器裝有八顆加速器，訓練 AI 模型的工作大多由它們完成。|browser;regulator
 The US has limited exports of its most powerful AI [accelerators].|美國限制最強大的 AI 加速晶片出口。|influencer;subscription
 High-bandwidth memory is placed right next to the [accelerator] so that data moves quickly.|高頻寬記憶體就放在加速器旁邊，讓資料能快速傳輸。|power plant;chipmaker
+The AI [accelerator] combines logic chips and memory to train large models faster.|這款 AI 加速器結合邏輯晶片和記憶體，能更快訓練大型模型。|substrate;handler
+The server has eight [accelerators] that do the heavy AI calculations.|這台伺服器有八顆加速晶片，負責繁重的 AI 運算。|stiffener;reel
+This [accelerator] runs AI software ten times faster than a normal processor.|這顆加速晶片執行 AI 軟體的速度，是一般處理器的十倍。|connector;interposer
 
 @venture capital|n.|創業投資；創投資金|3|rd
 The startup raised $30 million in [venture capital] to build its first product.|這家新創公司募得三千萬美元創投資金，用來打造第一款產品。|income tax;market share
@@ -1849,3 +1945,346 @@ The carmaker's [turnaround] is complete: it has reported a profit for four quart
 Investors are betting on a [turnaround], so the loss-making retailer's shares jumped 12%.|投資人押寶這家虧損的零售商會好轉，股價因此大漲 12%。|bankruptcy;downturn
 The [turnaround] plan includes closing weak stores and selling more goods online to return to profit.|這項重整計畫包括關閉業績差的門市，以及增加網路銷售，以恢復獲利。|pension;inflation
 The chief executive was praised for the [turnaround], since the firm had been close to bankruptcy.|這位執行長因為帶領公司起死回生而受到讚揚，因為公司原本已經瀕臨破產。|loss;slowdown
+
+@market|n.|市場|1|rd
+The [market] for electric cars grew 20% last year as more people bought them.|隨著越來越多人購買，電動車市場去年成長 20%。|wage;tax
+The phone maker is trying to enter the Indian [market], where 700 million people own phones.|那家手機製造商正試圖進入擁有 7 億手機用戶的印度市場。|currency;population
+Asian [markets] closed lower on Monday after weak data from the United States.|美國公布疲弱數據後，亞洲股市週一收低。|wage;pension
+There is almost no [market] for used machines this old, so nobody will buy it.|這麼舊的二手機器幾乎沒有市場，所以沒人會買。|subsidy;deadline
+The company will bring its new drug to [market] next spring.|公司將在明年春天把新藥推上市場。|bankruptcy;prison
+Cheap imports have flooded the local [market], and domestic producers cannot compete.|廉價進口貨湧入當地市場，國內業者無法競爭。|budget;salary
+Our goal is to bring the new clamp to [market] by next spring.|我們的目標是在明年春天前讓新夾具上市。|court;laboratory
+There is a large [market] for small robots, because many factories need more workers.|小型機器人的市場很大，因為很多工廠缺工。|equation;trademark
+We studied the [market] and found that nobody sells a battery-powered version.|我們研究了市場，發現沒有人在賣電池供電的版本。|equation;hypothesis
+
+@money|n.|錢|1
+The startup ran out of [money] and closed its office in June.|那家新創公司把錢燒光了，6 月關閉了辦公室。|news;growth
+Families are saving more [money] because they worry about losing their jobs.|許多家庭擔心失業，所以存更多錢。|traffic;news
+The government will spend the [money] from the new tax on roads and schools.|政府會把新稅收來的錢花在道路和學校上。|weather;demand
+The airline is losing [money] on every flight because fuel costs so much.|由於燃油太貴，那家航空公司每飛一班就賠錢。|growth;luggage
+Police said the gang stole [money] from hundreds of bank accounts.|警方表示，那個集團從數百個銀行帳戶偷走了錢。|inflation;interest rate
+The film cost a lot of [money] to make, but few people went to see it.|這部電影花了很多錢拍攝，卻沒什麼人去看。|audience;growth
+
+@business|n.|生意；商業；企業|1
+Many small [businesses] closed last year because rents were too high.|去年許多小型企業因租金太高而歇業。|wage;customer
+Hotel owners say [business] is slow because few tourists are coming.|飯店業者說，因為觀光客很少，生意清淡。|inflation;luggage
+The two brothers started the [business] in a garage and now employ 3,000 people.|這對兄弟在車庫創業，現在雇用了 3,000 名員工。|loan;tax
+The bank plans to sell its insurance [business] to a foreign rival.|那家銀行計畫把保險事業賣給一家外國對手。|interest rate;inflation
+The new law makes it easier for foreigners to do [business] in the country.|新法讓外國人更容易在該國做生意。|damage;homework
+After 40 years in [business], the family restaurant will serve its last meal on Friday.|這家家庭餐廳營業 40 年，將在週五供應最後一餐。|court;prison
+Bad weather is good for [business] at umbrella shops.|壞天氣對雨傘店的生意來說是好事。|unemployment;inflation
+
+@financial|adj.|財務的；金融的|1|adj
+The company is in [financial] trouble and cannot pay its workers.|公司陷入財務困境，付不出員工薪水。|medical;cultural
+The 2008 [financial] crisis began with bad home loans and spread to banks everywhere.|2008 年的金融危機始於不良房貸，隨後蔓延到各地的銀行。|environmental;medical
+London is a major [financial] center, with hundreds of banks and funds.|倫敦是重要的金融中心，有數百家銀行和基金公司。|agricultural;religious
+She works as a [financial] adviser and helps people plan their savings.|她是理財顧問，協助人們規劃儲蓄。|medical;technical
+The family received [financial] help from the state after the father lost his job.|父親失業後，這個家庭獲得政府的經濟補助。|spelling;musical
+Investors check the [financial] results to see how much the firm earned.|投資人查看財務業績，看看那家公司賺了多少錢。|medical;chemical
+The company is in [financial] trouble and can't pay its workers this month.|公司陷入財務困難，這個月付不出薪水。|romantic;musical
+Her parents gave her [financial] help by paying half of her rent.|她爸媽幫她付一半房租，給她經濟上的支援。|medical;emotional
+The bank's [financial] advisor told me how to invest my savings.|銀行的理財顧問告訴我該怎麼用存款投資。|medical;military
+
+@finance|n./v.|財務；金融；提供資金|1
+The city will [finance] the new subway line with a 30-year loan.|市政府將以 30 年期貸款為新地鐵線籌措資金。|cancel;delay
+Students who study [finance] often look for jobs at banks and investment funds.|念金融的學生常到銀行和投資基金公司找工作。|biology;geography
+The [finance] minister presented next year's budget and new tax plan.|財政部長提出明年的預算和新的稅務計畫。|defense;health
+The company borrowed two billion dollars to [finance] the purchase of its rival.|公司借了 20 億美元，為收購對手提供資金。|reject;delay
+She moved from engineering to [finance] and now manages the company's cash.|她從工程部轉到財務部，現在負責管理公司的現金。|security;cleaning
+Wind farms are often [financed] by selling bonds to investors.|風力發電場常靠賣債券給投資人來籌資。|repair;damage
+
+@news|n.|新聞；消息|1
+The stock jumped after the good [news] about the new drug was announced.|新藥的好消息公布後，股價大漲。|stock;weather
+I watch the evening [news] on TV to learn what happened during the day.|我看晚間電視新聞，了解當天發生的事。|cartoon;song
+Bad [news] travels fast; investors sold the stock within minutes.|壞消息傳得很快，投資人幾分鐘內就把股票賣掉。|wage;product
+The [news] of the merger surprised even the company's own staff.|合併的消息連公司自己的員工都感到驚訝。|ledger;salary
+There is no [news] yet on whether the strike will end tomorrow.|罷工明天是否會結束，目前還沒有消息。|wage;money
+Most young people now get their [news] from their phones instead of from TV.|現在大多數年輕人從手機而不是電視看新聞。|wage;pension
+
+@newspaper|n.|報紙|1
+My grandfather still reads a printed [newspaper] at breakfast every morning.|我爺爺每天早上吃早餐時，還是會看一份紙本報紙。|radio;website
+The story was on the front page of every [newspaper] in the country.|這則報導登上全國每份報紙的頭版。|broadcast;podcast
+The [newspaper] said it will stop printing and move fully online.|那家報紙表示將停止印刷，全面轉為網路版。|bakery;TV station
+Sales of printed [newspapers] have fallen as readers move to their phones.|隨著讀者改用手機，紙本報紙的銷量下滑。|television;vehicle
+He cut the article out of the [newspaper] and kept it in a box.|他把那篇文章從報紙上剪下來，收在盒子裡。|broadcast;website
+The company bought a full-page ad in a local [newspaper] to apologize.|公司在當地報紙買了全版廣告道歉。|podcast;bus
+
+@invest|v.|投資|1
+The chipmaker will [invest] five billion dollars in a new factory.|那家晶片製造商將投資 50 億美元興建新廠。|earn;lose
+Do not [invest] money that you cannot afford to lose.|不要拿輸不起的錢去投資。|earn;receive
+She [invested] her savings in stocks and lost half of them in a year.|她把積蓄投資在股票上，一年內賠了一半。|withdraw;borrow
+The fund [invests] mainly in young technology companies.|這檔基金主要投資年輕的科技公司。|compete;consist
+Foreign firms are afraid to [invest] in a country with so much political risk.|外國企業不敢在政治風險這麼高的國家投資。|depend;agree
+The government wants people to [invest] in bonds instead of keeping cash at home.|政府希望民眾投資債券，而不是把現金放在家裡。|borrow;complain
+
+@job market|n.|就業市場|1
+The [job market] is strong, and most graduates find work within a month.|就業市場很熱絡，大多數畢業生一個月內就找到工作。|housing market;stock market
+With 50,000 layoffs this month, the [job market] is getting tougher for workers.|這個月有 5 萬人被裁員，就業市場對勞工來說越來越艱難。|housing market;exchange rate
+Employers have to raise wages when the [job market] is tight and workers are hard to find.|就業市場吃緊、人手難找時，雇主就必須加薪。|stock market;exchange rate
+AI skills give young people an advantage in the [job market].|AI 技能讓年輕人在就業市場占有優勢。|crude oil;housing market
+The unemployment rate rose again, a sign that the [job market] is cooling.|失業率再度上升，顯示就業市場正在降溫。|stock exchange;bond
+Many parents returning to the [job market] cannot find part-time work.|許多想重返就業市場的父母找不到兼職工作。|trade war;stock exchange
+
+@wealth|n.|財富|1
+Most of the country's [wealth] is in the hands of a few rich families.|該國大部分的財富掌握在少數富有家族手中。|poverty;unemployment
+She built her [wealth] by buying land when it was cheap.|她在土地便宜時買進，因而累積了財富。|poverty;tax
+Oil brought great [wealth] to the desert country, which had been very poor.|石油為那個原本非常貧窮的沙漠國家帶來巨大的財富。|debt;hunger
+The founder's [wealth] rose by two billion dollars when the share price jumped.|股價大漲時，創辦人的財富增加了 20 億美元。|age;poverty
+The report says the gap in [wealth] between rich and poor is growing.|報告指出，貧富之間的財富差距正在擴大。|weather;unemployment
+He gave half of his [wealth] to hospitals and schools before he died.|他在過世前把一半的財富捐給醫院和學校。|debt;illness
+
+@wealthy|adj.|富裕的|1
+The new tax affects only [wealthy] people who earn over one million dollars a year.|新稅只影響年收入超過一百萬美元的富裕人士。|poor;homeless
+Her family was so [wealthy] that they owned three private planes.|她家非常富裕，擁有三架私人飛機。|poor;ordinary
+[Wealthy] investors bought the most expensive apartments in the building with cash.|富有的投資人用現金買下大樓裡最貴的公寓。|bankrupt;homeless
+Even [wealthy] countries, with all their money, cannot fully protect themselves from the crisis.|即使是富裕的國家，有那麼多錢，也無法完全抵擋這場危機。|poor;tiny
+The luxury brand sells handbags to [wealthy] customers who do not worry about price.|這個精品品牌把手提包賣給不在意價格的富裕顧客。|unemployed;poor
+He became [wealthy] after he sold his software company for 300 million dollars.|他以三億美元賣掉軟體公司後，變得很富有。|homeless;bankrupt
+
+@bankrupt|adj.|破產的|2
+The airline went [bankrupt] because it could not pay its debts.|那家航空公司因為無法償還債務而破產。|profitable;wealthy
+A court declared the store chain [bankrupt], and all its shops will close.|法院宣告那家連鎖商店破產，所有門市都將關閉。|successful;profitable
+The company was nearly [bankrupt] until a new investor saved it with fresh cash.|公司差點破產，直到新投資人注入現金才得救。|wealthy;stable
+If the bank goes [bankrupt], customers could lose part of their deposits.|如果銀行破產，客戶可能會損失部分存款。|public;online
+Lenders will get back only 20% of their money from the [bankrupt] builder.|債權人只能從那家破產的建商拿回 20% 的錢。|robust;wealthy
+Three failed restaurants left him [bankrupt], and he had to sell his house.|三家失敗的餐廳讓他破產，只好把房子賣掉。|famous;rich
+
+@double-digit|adj.|兩位數的|2
+The company reported [double-digit] growth, with sales up 14%.|公司公布兩位數成長，營收增加 14%。|single-digit;negative
+Inflation reached [double-digit] levels, peaking at 11% in October.|通膨達到兩位數，在 10 月攀升至 11% 的高點。|modest;negative
+A 3% raise is far below the [double-digit] increase that the workers wanted.|3% 的加薪遠低於工人想要的兩位數調幅。|tiny;single-digit
+After five years of [double-digit] growth above 15%, sales rose only 4% this year.|連續五年超過 15% 的兩位數成長後，今年營收只增加 4%。|sluggish;negative
+Three firms saw [double-digit] losses, with their shares falling between 12% and 18%.|三家公司股價出現兩位數跌幅，下跌 12% 到 18%。|modest;single-digit
+Unemployment is still in the [double-digit] range at 10.5%.|失業率仍處於兩位數，為 10.5%。|negative;single-digit
+
+@all-time high|n.|歷史新高|2
+Gold reached an [all-time high], breaking the record it set in 2020.|金價創下歷史新高，打破 2020 年的紀錄。|economic crisis;all-time low
+The stock index hit an [all-time high] after rising for ten straight days.|股價指數連漲十天後，創下歷史新高。|all-time low;income tax
+Demand for the chips is at an [all-time high], and the plants cannot keep up.|晶片需求處於歷史新高，工廠根本來不及生產。|all-time low;interest rate
+Consumer debt rose to an [all-time high] of 18 trillion dollars.|消費者債務升到 18 兆美元的歷史新高。|exchange rate;income tax
+The share price has never been higher; it closed at an [all-time high] yesterday.|股價從來沒有這麼高過，昨天以歷史新高收盤。|all-time low;interest rate
+Ticket prices are at an [all-time high], so fewer fans can afford to go.|票價處於歷史新高，所以買得起票的粉絲變少了。|opening ceremony;interest rate
+
+@sell-off|n.|（股市）拋售|2
+Fear of a recession caused a [sell-off], and stocks lost 5% in one day.|對經濟衰退的恐懼引發拋售，股市一天跌掉 5%。|rally;dividend
+The [sell-off] in tech shares wiped out 200 billion dollars of market value.|科技股的拋售潮讓 2,000 億美元市值蒸發。|rebound;boom
+Investors rushed to get rid of bank stocks in a sudden [sell-off].|投資人在突然的拋售潮中急著脫手銀行股。|rally;boom
+After three days of heavy [sell-off], some investors began to buy again.|經過三天的大量拋售後，有些投資人又開始買進。|stimulus;dividend
+The [sell-off] began in New York and pulled down Asian markets the next morning.|拋售潮從紐約開始，隔天早上拖累亞洲股市下跌。|rally;boom
+Bond prices dropped sharply during the global [sell-off].|在全球拋售潮中，債券價格大幅下跌。|rally;recovery
+
+@share price|n.|股價|2
+The company's [share price] fell 9% after the CEO resigned.|執行長辭職後，公司股價下跌 9%。|board of directors;annual report
+The [share price] doubled in six months, making early investors in the firm rich.|股價在六個月內翻倍，讓早期投資人大賺一筆。|fiscal year;exchange rate
+Buying back its own stock helped the firm lift its [share price].|買回自家股票幫助那家公司拉抬股價。|crude oil;fiscal year
+At today's [share price] of 40 dollars, the whole company is worth 8 billion dollars.|以今天 40 美元的股價計算，整家公司市值 80 億美元。|trading volume;interest rate
+Bad earnings pushed the [share price] below ten dollars for the first time.|糟糕的獲利讓股價首次跌破 10 美元。|market share;fiscal year
+The CEO's bonus depends on the [share price] at the end of trading on December 31.|執行長的獎金取決於 12 月 31 日收盤時的股價。|fiscal year;trade war
+
+@consumer price index|n.|消費者物價指數（CPI）|2
+The [consumer price index] rose 3.1% as food and rent became more expensive.|由於食物和房租變貴，消費者物價指數上升 3.1%。|central bank;trade war
+CPI stands for [consumer price index], a common measure of inflation.|CPI 代表消費者物價指數，是衡量通膨的常用指標。|central bank;gross margin
+The [consumer price index] tracks the cost of everyday goods such as bread and gas.|消費者物價指數追蹤麵包、汽油等日常商品的價格。|exchange rate;stock exchange
+Pensions are adjusted every year in line with the [consumer price index].|退休金每年依消費者物價指數調整。|trade war;board of directors
+Cheaper gasoline and food pulled the [consumer price index] down in March.|汽油和食品變便宜，使 3 月的消費者物價指數下降。|dividend;central bank
+The [consumer price index] is based on the prices of hundreds of items that families buy.|消費者物價指數以家庭購買的數百種商品價格為基礎。|annual report;trade war
+
+@purchasing power|n.|購買力|2
+Prices rose faster than wages, so workers lost [purchasing power].|物價漲得比薪資快，所以勞工的購買力下降。|market share;overtime
+When inflation is high, the [purchasing power] of your savings falls every year.|通膨高的時候，存款的購買力會逐年下降。|stock exchange;trading volume
+A weak currency cuts the [purchasing power] of tourists who travel abroad.|貨幣疲弱會削弱出國旅客的購買力。|market share;trading volume
+With stronger [purchasing power], Asian families are buying more cars and trips.|隨著購買力增強，亞洲家庭購買更多汽車和旅遊行程。|inflation;trade war
+One hundred dollars had much more [purchasing power] in 1970 than it does today.|1970 年的一百美元，購買力比今天高得多。|market share;fiscal year
+The pay rise restored the [purchasing power] that nurses had lost to inflation.|這次加薪恢復了護理師因通膨而失去的購買力。|trading volume;market share
+
+@interest|n.|利息|2
+The bank pays 2% [interest] on savings accounts.|那家銀行的儲蓄帳戶付 2% 的利息。|discount;wage
+The country spends more on [interest] on its debt than on schools.|該國花在債務利息上的錢比花在學校上的還多。|dividend;wage
+If you borrow 10,000 dollars at 5% [interest], you owe 500 dollars more after a year.|如果以 5% 的利息借一萬美元，一年後就要多還 500 美元。|discount;tariff
+The credit card company charges high [interest] if you do not pay on time.|如果沒有準時繳款，信用卡公司會收取高額利息。|salary;dividend
+Deposits now earn so little [interest] that savers are moving to bonds.|現在存款的利息太少，存戶紛紛轉向債券。|rent;debt
+The company must repay the loan with [interest] by 2030.|公司必須在 2030 年前連本帶利償還貸款。|wage;unemployment
+
+@foreign exchange|n.|外匯|2
+The central bank used its [foreign exchange] reserves to support the falling currency.|央行動用外匯存底來支撐下跌的貨幣。|real estate;public transport
+In the [foreign exchange] market, traders buy and sell dollars, euros and yen.|在外匯市場，交易員買賣美元、歐元和日圓。|real estate;crude oil
+The exporter lost 3 million dollars on [foreign exchange] when the dollar weakened.|美元走弱時，那家出口商在外匯上損失了 300 萬美元。|tax return;board of directors
+Tourism brings in [foreign exchange], because visitors spend dollars and euros.|觀光能賺取外匯，因為旅客會花美元和歐元。|crude oil;public debt
+The government limited [foreign exchange], so firms could not buy dollars freely.|政府限制外匯，所以企業無法自由購買美元。|real estate;annual leave
+Our bank's [foreign exchange] desk can change your yen into US dollars.|我們銀行的外匯櫃檯可以把您的日圓換成美元。|home loan;car insurance
+
+@takeover|n.|收購；接管|2
+Shareholders approved the [takeover], so the two companies will have one owner.|股東同意收購案，兩家公司將歸同一個東家。|bankruptcy;strike
+The board rejected a [takeover] offer of 50 dollars per share from its rival.|董事會拒絕了競爭對手每股 50 美元的收購提議。|refund;loan
+After the [takeover], the new owner replaced the whole management team.|收購之後，新東家換掉了整個經營團隊。|dividend;tax return
+Regulators blocked the [takeover] because the merged firm would control 70% of the market.|主管機關擋下收購案，因為合併後的公司會掌控 70% 的市場。|recession;lawsuit
+The company bought more of its own shares to defend itself against a hostile [takeover].|公司買進更多自家股票，以抵禦敵意收購。|recession;dividend
+Shares of the smaller firm jumped 30% on rumors of a [takeover] by a larger rival.|傳出將被較大的對手收購後，那家較小公司的股價大漲 30%。|bankruptcy;boycott
+
+@tax cut|n.|減稅|2
+The [tax cut] will leave the average family with 900 dollars more each year.|減稅將讓一般家庭每年多出 900 美元。|rate hike;trade war
+Critics say the [tax cut] will reduce government income and increase the deficit.|批評者表示，減稅會讓政府收入減少、赤字增加。|tax increase;trade surplus
+The [tax cut] lowers the rate for companies from 25% to 20%.|這項減稅把企業稅率從 25% 降到 20%。|rate hike;pay raise
+To help drivers, the government announced a [tax cut] on gasoline.|為了幫助駕駛人，政府宣布對汽油減稅。|pay raise;price war
+Workers will take home more pay in January thanks to the [tax cut].|因為減稅，勞工 1 月實領的薪水會變多。|rate hike;layoff
+The minister promised a [tax cut] for small firms so that they can keep more of their profits.|部長承諾為小型企業減稅，讓他們保留更多獲利。|trade war;rate hike
+
+@high-tech|adj.|高科技的|2
+The park is full of [high-tech] companies that make chips and robots.|園區裡滿是製造晶片和機器人的高科技公司。|agricultural;traditional
+The government limits exports of [high-tech] equipment such as chip-making machines.|政府限制晶片製造機台等高科技設備的出口。|old-fashioned;wooden
+Farmers now use [high-tech] tools, including drones and AI, to watch their crops.|農民現在用無人機、AI 等高科技工具來監看作物。|traditional;handmade
+The hospital opened a [high-tech] operating room with robot arms and 3D screens.|醫院啟用了配備機械手臂和 3D 螢幕的高科技手術室。|wooden;old-fashioned
+Taiwan's [high-tech] sector, led by chipmakers, drives most of its export growth.|由晶片廠領軍的台灣高科技產業，帶動了大部分的出口成長。|agricultural;public
+The region wants to move from low-cost factories to [high-tech] industries.|該地區希望從低成本工廠轉型為高科技產業。|outdated;low-wage
+
+@tech giant|n.|科技巨頭|2
+The [tech giant] sells phones and software in more than 150 countries.|那家科技巨頭在 150 多個國家銷售手機和軟體。|airline;central bank
+The [tech giant] will spend 80 billion dollars on data centers this year.|那家科技巨頭今年將在資料中心上投資 800 億美元。|trade union;bakery
+A small startup sued the [tech giant] for copying its search software.|一家小型新創公司控告那家科技巨頭抄襲其搜尋軟體。|stock exchange;board of directors
+The [tech giant] unveiled an AI assistant that runs on its own chips.|那家科技巨頭發表了在自家晶片上運作的 AI 助理。|airline;bakery
+Regulators say the [tech giant] uses its app store to block smaller rivals.|主管機關表示，那家科技巨頭利用自家應用程式商店阻擋較小的對手。|central bank;oil company
+Founded in a garage, the software firm is now a [tech giant] with 200,000 employees.|這家軟體公司在車庫創立，如今是擁有 20 萬名員工的科技巨頭。|small startup;labor union
+
+@consumer confidence|n.|消費者信心|2
+[Consumer confidence] fell, and shoppers put off buying cars and furniture.|消費者信心下滑，民眾延後購買汽車和家具。|crude oil;monetary policy
+In the survey, families were asked about jobs and prices to measure [consumer confidence].|這項調查詢問家庭對工作和物價的看法，以衡量消費者信心。|gross margin;trading volume
+Layoff news hurt [consumer confidence], so people are spending less at stores.|裁員消息打擊消費者信心，所以民眾減少在商店消費。|gross margin;crude oil
+When [consumer confidence] is high, people feel safe enough to make big purchases.|消費者信心高的時候，人們有足夠的安全感進行大筆消費。|unemployment;public debt
+Rising wages improved [consumer confidence], and people felt better about the future.|薪資上漲提升了消費者信心，民眾對未來感到比較樂觀。|public debt;supply chain
+The index of [consumer confidence] shows how people feel about their own money and jobs.|消費者信心指數顯示民眾對自己的財務和工作有什麼感受。|industrial output;crude oil
+
+@exchange-traded fund|n.|指數股票型基金（ETF）|2
+An [exchange-traded fund] can be bought and sold like a single stock.|指數股票型基金可以像單一股票一樣買賣。|income tax;interest rate
+ETF is short for [exchange-traded fund].|ETF 是指數股票型基金的簡稱。|exchange rate;stock exchange
+This [exchange-traded fund] holds shares in all 500 companies in the index.|這檔指數股票型基金持有該指數全部 500 家公司的股票。|central bank;savings account
+Instead of picking stocks one by one, she bought an [exchange-traded fund].|她沒有一檔一檔挑股票，而是買了一檔指數股票型基金。|income tax;insurance claim
+The [exchange-traded fund] follows the price of gold and charges a very low fee.|這檔指數股票型基金追蹤金價，收取的費用非常低。|tax return;stock exchange
+Money poured into the new [exchange-traded fund] on its first day of trading.|新的指數股票型基金上市首日，就有大量資金湧入。|fiscal year;exchange rate
+
+@blue-chip|adj.|績優（股）的|2
+Nervous investors moved their money into [blue-chip] stocks of large, stable companies.|不安的投資人把錢轉進大型穩定公司的績優股。|risky;bankrupt
+The fund buys only [blue-chip] shares and avoids young startups that may fail.|這檔基金只買績優股，避開可能倒閉的年輕新創公司。|worthless;risky
+The index follows 30 [blue-chip] companies, all of them large and profitable for decades.|這個指數追蹤 30 家績優公司，全都規模龐大且獲利數十年。|bankrupt;tiny
+Even [blue-chip] firms with very strong balance sheets had to cut jobs during the recession.|即使是資產負債表非常健全的績優企業，在衰退期間也得裁員。|weak;bankrupt
+My father trusts [blue-chip] stocks because they have paid dividends every year.|我爸爸信賴績優股，因為它們每年都配發股利。|volatile;worthless
+The bank is called a [blue-chip] stock because it has been safe and profitable for a century.|這家銀行被稱為績優股，因為它一百年來既安全又賺錢。|volatile;cheap
+
+@bailout|n.|紓困|2
+The government gave the airline a five-billion-dollar [bailout] to save it from bankruptcy.|政府提供那家航空公司 50 億美元紓困，讓它免於破產。|penalty;tariff
+Without a [bailout] from the state, the bank will collapse by Friday.|如果沒有政府紓困，那家銀行會在週五前倒閉。|lawsuit;strike
+Taxpayers are angry that public money paid for the [bailout] of rich banks.|納稅人很生氣，因為公帑被拿去紓困有錢的銀行。|robbery;strike
+The country asked for an emergency [bailout] because it could not repay its foreign loans.|該國因為無法償還外債，請求緊急紓困。|election;tariff
+In return for the [bailout], the carmaker must repay the state within ten years.|作為紓困的條件，那家車廠必須在十年內還錢給政府。|lawsuit;recession
+Lawmakers voted against a [bailout], so the failing steelmaker got no public money.|議員投票反對紓困，因此那家瀕臨倒閉的鋼鐵廠沒拿到公帑。|dividend;strike
+
+@inflationary|adj.|通貨膨脹的|2
+Higher wages and oil prices add to [inflationary] pressure, so prices keep climbing.|薪資和油價上漲增加了通膨壓力，使物價持續攀升。|deflationary;political
+The central bank raised rates to stop [inflationary] trends before prices got out of control.|央行升息，在物價失控之前遏止通膨趨勢。|seasonal;cultural
+Printing too much money is [inflationary], because it makes prices rise.|印太多鈔票會造成通膨，因為它會讓物價上漲。|harmless;peaceful
+The tax cut could be [inflationary], pushing prices up even faster.|減稅可能造成通膨，讓物價漲得更快。|deflationary;harmless
+Cheap imports have eased [inflationary] pressure, and food prices are stable again.|便宜的進口品減輕了通膨壓力，食品價格再度穩定。|military;political
+During the [inflationary] 1970s, the price of bread doubled in a few years.|在通膨嚴重的 1970 年代，麵包價格幾年內就翻倍。|deflationary;peaceful
+
+@soft landing|n.|（經濟）軟著陸|2
+The economy made a [soft landing]: inflation fell without a recession.|經濟成功軟著陸：通膨下降，卻沒有發生衰退。|bull market;tax return
+The central bank hopes for a [soft landing], with slower growth but no recession.|央行希望經濟軟著陸，成長放緩但不陷入衰退。|financial crisis;sell-off
+Unemployment stayed low while prices cooled, so a [soft landing] now looks possible.|物價降溫而失業率維持低檔，所以軟著陸現在看來有可能。|financial crisis;hiring freeze
+Hopes of a [soft landing] faded when millions of people lost their jobs.|數百萬人失業後，經濟軟著陸的希望就破滅了。|trade war;rate hike
+Economists call it a [soft landing] when growth slows gently without big job losses.|成長和緩放慢而沒有大量失業，經濟學家稱之為軟著陸。|bear market;trade war
+Instead of a [soft landing], the economy crashed and fell into a deep recession.|經濟沒有軟著陸，反而急速崩跌，陷入嚴重衰退。|crisis;bear market
+
+@insider trading|n.|內線交易|2
+He bought shares before the secret merger was announced and was charged with [insider trading].|他在祕密合併案宣布前買進股票，因此被控內線交易。|tax evasion;drunk driving
+Using secret company information to buy stock is called [insider trading].|利用公司的機密資訊買股票叫做內線交易。|tax evasion;short selling
+The lawyer went to jail for [insider trading] after he bought stock using a client's secrets.|那名律師利用客戶的機密買股票，因內線交易入獄。|identity theft;tax evasion
+To prevent [insider trading], staff may not sell company shares before the results are announced.|為了防止內線交易，員工在財報公布前不得賣出公司股票。|online shopping;tax evasion
+Someone bought a huge number of shares one day before the takeover news, so regulators suspect [insider trading].|有人在收購消息公布前一天買進大量股票，主管機關懷疑是內線交易。|identity theft;layoff
+[Insider trading] is unfair because a few people profit from facts that other investors do not know.|內線交易不公平，因為少數人靠其他投資人不知道的事實獲利。|foreign exchange;venture capital
+
+@tax evasion|n.|逃漏稅|2
+The singer hid his income in foreign accounts and was found guilty of [tax evasion].|那名歌手把收入藏在國外帳戶，被判逃漏稅有罪。|drunk driving;insider trading
+The restaurant hid half of its sales from the tax office, which is [tax evasion].|那家餐廳對稅務機關隱瞞一半的營業額，這就是逃漏稅。|identity theft;insider trading
+Paying less tax by legal means is allowed, but [tax evasion] is a crime.|用合法方式節稅是允許的，但逃漏稅是犯罪。|tax return;tax cut
+The state loses billions to [tax evasion] by people who do not report their income.|有人不申報所得而逃漏稅，讓國家損失數十億。|short selling;insider trading
+Banks now share data across borders to stop [tax evasion] by people who hide income abroad.|銀行現在跨國共享資料，以遏止把收入藏在海外的人逃漏稅。|unemployment;insider trading
+She was charged with [tax evasion] for failing to report three million dollars of income.|她因為沒有申報三百萬美元的所得，被控逃漏稅。|identity theft;drunk driving
+
+@billionaire|n.|億萬富翁|2
+With a fortune of three billion dollars, she is the country's youngest [billionaire].|她擁有 30 億美元的財產，是該國最年輕的億萬富翁。|millionaire;accountant
+The [billionaire] gave one billion dollars of his own money to hospitals.|那位億萬富翁把自己的十億美元捐給醫院。|intern;millionaire
+He became a [billionaire] when the value of his shares reached 1.2 billion dollars.|持股價值達到 12 億美元時，他成了億萬富翁。|millionaire;broker
+The list includes every [billionaire] in the world, from 1 billion dollars up to hundreds of billions.|這份名單列出全世界所有億萬富翁，財產從 10 億到數千億美元。|economist;millionaire
+The new tax would hit only [billionaires], not people with just a few million dollars.|新稅只會影響億萬富翁，不影響只有幾百萬美元的人。|student;millionaire
+The young [billionaire] bought a football club for two billion dollars in cash.|那位年輕的億萬富翁用 20 億美元現金買下一支足球隊。|tenant;intern
+
+@millionaire|n.|百萬富翁|2
+He became a [millionaire] when he won two million dollars in the lottery.|他中了兩百萬美元的樂透，成了百萬富翁。|billionaire;politician
+Each early worker got shares worth about three million dollars, so they are all [millionaires] now.|每位早期員工都拿到約值三百萬美元的股票，所以現在都是百萬富翁。|billionaire;intern
+Rising house prices have turned many ordinary homeowners into [millionaires].|房價上漲讓許多普通屋主變成百萬富翁。|tenant;billionaire
+A [millionaire] has at least one million dollars, but a billionaire has a thousand times more.|百萬富翁至少有一百萬美元，但億萬富翁的財產是一千倍。|taxpayer;broker
+She saved for 40 years and retired as a [millionaire] with 1.5 million dollars.|她存了 40 年的錢，退休時擁有 150 萬美元，成為百萬富翁。|billionaire;beginner
+The city has 5,000 [millionaires], people who own between one and two million dollars.|這座城市有 5,000 名百萬富翁，財產在一百萬到兩百萬美元之間。|tourist;billionaire
+
+@multinational|n./adj.|跨國公司；跨國的|2
+The [multinational] has offices and factories in 60 countries.|那家跨國公司在 60 個國家設有辦公室和工廠。|startup;bakery
+[Multinational] companies must pay tax in every country where they operate.|跨國公司必須在每個營運所在的國家繳稅。|local;bankrupt
+She left a small local firm to join a [multinational] with staff on five continents.|她離開一家本地小公司，加入員工遍布五大洲的跨國公司。|startup;farm
+The food [multinational] sells the same snacks in Asia, Europe and Africa.|那家食品跨國公司在亞洲、歐洲和非洲販售同樣的零食。|farmer;shortage
+Small village shops cannot compete with the low prices of huge [multinational] retailers.|鄉下小店敵不過大型跨國零售商的低價。|bankrupt;tiny
+The treaty makes [multinational] firms report their profits in each country separately.|這項條約要求跨國企業分別申報在各國的獲利。|domestic;bankrupt
+
+@manufacturing sector|n.|製造業|2
+The [manufacturing sector] lost 20,000 jobs as factories moved abroad.|隨著工廠外移，製造業流失了兩萬個工作。|housing market;stock exchange
+New orders for machines and car parts lifted the [manufacturing sector] in May.|機械和汽車零件的新訂單在 5 月帶動了製造業。|housing market;central bank
+The [manufacturing sector] shrank for a third month as factory output fell again.|工廠產量再度下滑，製造業連續第三個月萎縮。|board of directors;housing market
+High power prices hurt the [manufacturing sector], especially steel and glass plants.|高電價衝擊製造業，特別是鋼鐵廠和玻璃廠。|stock exchange;central bank
+Robots are replacing assembly workers in the [manufacturing sector].|製造業的組裝工人正逐漸被機器人取代。|stock market;housing market
+The country wants to bring factories home and rebuild its [manufacturing sector].|該國希望讓工廠回流，重建製造業。|fiscal year;stock exchange
+
+@hawkish|adj.|（貨幣政策）鷹派的|2
+The [hawkish] central banker called for two more rate hikes this year.|那位鷹派的央行官員呼籲今年再升息兩次。|dovish;bankrupt
+The dollar rose after the bank's [hawkish] statement hinted at higher interest rates.|央行的鷹派聲明暗示將升息，美元隨之走強。|dovish;cheerful
+Worried about inflation, the bank took a more [hawkish] tone and said rates must stay high.|央行擔心通膨，語氣轉趨鷹派，表示利率必須維持高檔。|friendly;dovish
+Stocks fell because the chairman sounded more [hawkish] than expected and ruled out rate cuts.|主席的談話比預期更鷹派，並排除降息可能，股市因此下跌。|dovish;optimistic
+[Hawkish] members of the committee want to raise rates even if growth slows.|委員會中的鷹派成員希望升息，即使經濟成長放緩。|retired;dovish
+The minutes were surprisingly [hawkish], showing strong support for tighter policy.|會議紀錄出乎意料地鷹派，顯示強烈支持緊縮政策。|dovish;generous
+
+@dovish|adj.|（貨幣政策）鴿派的|2
+The bank's [dovish] statement raised hopes that it will cut rates in March.|央行的鴿派聲明讓外界期待 3 月會降息。|hawkish;threatening
+Stocks rallied after the chairman sounded [dovish] and said the rate hikes were over.|主席語氣偏鴿派並表示升息已結束，股市隨之大漲。|hawkish;angry
+[Dovish] policymakers prefer low interest rates because they want to support jobs.|鴿派決策者偏好低利率，因為他們想支持就業。|hawkish;greedy
+The yen weakened when the bank's [dovish] tone suggested that rates would stay near zero.|央行的鴿派語氣暗示利率會維持在接近零的水準，日圓因此走弱。|hawkish;hostile
+As growth slowed, the bank turned more [dovish] and lowered rates twice.|隨著成長放緩，央行轉趨鴿派，兩度降息。|hawkish;aggressive
+She is the most [dovish] member of the board and has never voted for a rate hike.|她是理事會中最鴿派的成員，從未投票支持升息。|hawkish;strict
+
+@hedge|v./n.|避險|2
+Airlines [hedge] against rising fuel prices by fixing the price months ahead.|航空公司提前幾個月鎖定價格，以規避油價上漲的風險。|complain;protest
+Many investors buy gold as a [hedge] against inflation.|許多投資人買黃金作為對抗通膨的避險工具。|protest;debt
+The exporter had [hedged] its dollar income, so the weaker dollar did not hurt its profits.|那家出口商已為美元收入做避險，所以美元走弱沒有影響獲利。|spend;lose
+Without a [hedge], the company would have lost ten million dollars when the currency fell.|如果沒有避險，匯率下跌時公司就會損失一千萬美元。|loss;tariff
+The fund uses options to [hedge] its risk in case the market falls.|這檔基金利用選擇權避險，以防市場下跌。|double;ignore
+Owning both oil and airline stocks is a natural [hedge], because one gains when the other loses.|同時持有石油股和航空股是天然的避險，因為一方跌時另一方會漲。|bubble;loss
+
+@short selling|n.|放空；賣空|2
+In [short selling], an investor sells borrowed shares and hopes to buy them back at a lower price.|放空時，投資人賣出借來的股票，希望之後以更低價買回。|venture capital;insider trading
+Regulators banned [short selling] for a month to stop traders from betting on falling bank stocks.|主管機關禁止放空一個月，以阻止交易員押注銀行股下跌。|real estate;online banking
+[Short selling] makes money only when the price of a stock goes down.|放空只有在股價下跌時才會賺錢。|venture capital;crude oil
+[Short selling] is risky, because your losses have no limit if the stock keeps rising.|放空的風險很高，因為股價一直漲的話，虧損沒有上限。|tax evasion;online banking
+The fund made millions by [short selling] the retailer's stock before it collapsed.|那檔基金在零售商股票崩跌前放空，賺了數百萬。|foreign exchange;tax evasion
+Heavy [short selling] pushed the price down as traders sold shares they did not own.|交易員賣出自己並未持有的股票，大量放空壓低了股價。|consumer confidence;venture capital
+
+@stagflation|n.|停滯性通膨|2
+Prices are rising while the economy is not growing, a condition called [stagflation].|物價上漲而經濟卻沒有成長，這種狀況稱為停滯性通膨。|deflation;boom
+In the 1970s, oil shocks led to [stagflation], with high inflation and high unemployment at once.|1970 年代的石油危機導致停滯性通膨，高通膨和高失業同時發生。|deflation;recovery
+[Stagflation] is hard to fix, because higher rates slow inflation but hurt weak growth even more.|停滯性通膨很難解決，因為升息能抑制通膨，卻會進一步傷害疲弱的成長。|deflation;boom
+With zero growth and 8% inflation, the country is facing [stagflation].|經濟零成長而通膨達 8%，該國正面臨停滯性通膨。|surplus;deflation
+Economists fear [stagflation]: weak growth, job losses and rising prices all together.|經濟學家擔心停滯性通膨：成長疲弱、失業和物價上漲同時出現。|recovery;deflation
+The data show falling output but higher prices, raising the risk of [stagflation].|數據顯示產出下滑但物價上漲，提高了停滯性通膨的風險。|deflation;surplus
+
+@rich#2|adj.|有錢的；富有的|1
+The [rich] businessman owns five houses and a private jet.|那位有錢的商人擁有五棟房子和一架私人飛機。|poor;unemployed
+The new tax takes more from [rich] families and gives the money to poor ones.|新稅向富有家庭多收一些錢，再分給貧窮家庭。|homeless;hungry
+The app made its founder [rich], and he retired at the age of 30.|那個應用程式讓創辦人變得很有錢，他 30 歲就退休了。|bankrupt;poor
+The gap between [rich] and poor is getting wider, the report says.|報告指出，貧富差距正在擴大。|young;sick
+Some of the [richest] people in the world pay very little tax on their billions.|世界上有些最富有的人，坐擁數十億卻只繳很少的稅。|poor;weak
+Oil turned the poor fishing country into one of the [richest] nations on earth.|石油讓那個貧窮的漁業國家變成全世界最富有的國家之一。|hungry;poor

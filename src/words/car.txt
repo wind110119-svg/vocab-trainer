@@ -1,28 +1,40 @@
 # 汽車與交通
 # ── 車輛種類 ──
-@car|n.|汽車；轎車|1
+@car|n.|汽車；轎車|1|travel
 Our family [car] has five seats and room for two suitcases in the back.|我們家的汽車有五個座位，後面還放得下兩個行李箱。|bicycle;scooter
 He got his license last month, and now he wants to buy a [car] with four doors.|他上個月考到駕照，現在想買一輛四門的汽車。|motorcycle;scooter
 It started raining, but we stayed dry inside the [car] with the windows closed.|下雨了，不過我們關著車窗坐在車裡，沒有淋濕。|motorcycle;bicycle
 A two-wheeled scooter is cheap, but a [car] is safer in a crash.|兩輪機車便宜，但發生碰撞時汽車比較安全。|bicycle;motorcycle
 She put the baby in the back seat of the [car] and drove to her mother's house.|她把寶寶放在汽車後座，開車去她媽媽家。|scooter;tram
 I left my jacket in the trunk of your [car] last night.|我昨晚把外套忘在你的後車廂裡了。|motorcycle;train
+We rented a [car] at the airport and drove along the coast for a week.|我們在機場租了一輛車，沿著海岸開了一星期。|bicycle;cabin
+There's no parking near the old town, so leave your [car] at the hotel and walk.|老城區附近沒有停車位，所以把車留在飯店，用走的吧。|ferry;shoe
+Four adults and their suitcases won't fit in such a small [car].|四個大人加上行李箱，這麼小的車塞不下。|scooter;purse
 
-@vehicle|n.|車輛；交通工具|2
+@vehicle|n.|車輛；交通工具|2|ship
 Any [vehicle] over 3.5 tons, such as a truck or a bus, must use the other gate.|超過 3.5 噸的車輛，例如卡車或巴士，必須走另一個大門。|pedestrian;motorcycle
 Cars, buses, and motorcycles are all [vehicles], so this rule applies to them.|汽車、巴士和機車都是車輛，所以這條規定都適用。|sedan;bicycle
 No [vehicles] are allowed on this street on Sundays, so people can walk freely.|這條街星期天禁止車輛進入，民眾可以自由步行。|pedestrian;passenger
 Please write down the plate number and the type of [vehicle], such as car or van.|請寫下車牌號碼和車輛種類，例如汽車或廂型車。|sedan;license
 The factory has twelve company [vehicles]: eight cars, three vans, and a truck.|工廠有十二輛公務車：八輛汽車、三輛廂型車和一輛卡車。|sedan;trailer
 An electric [vehicle] doesn't need gasoline, but it has to be charged.|電動車不需要汽油，但必須充電。|engine;gas station
+The driver must turn off the engine of the [vehicle] while we load it.|我們裝貨時，司機必須把車輛的引擎熄火。|pallet;warehouse
+Each delivery [vehicle] carries a GPS unit, so we can see where the driver is.|每輛送貨車都裝有 GPS，所以我們看得到司機在哪裡。|address;note
+No [vehicle] may park in front of the loading dock except trucks that are unloading.|除了正在卸貨的卡車，任何車輛都不能停在卸貨平台前面。|parcel;invoice
 
-@van|n.|廂型車|1
+@van|n.|廂型車|1|ship,travel
 We rented a nine-seat [van] so the whole team could travel together.|我們租了一輛九人座的廂型車，整個團隊可以一起移動。|sedan;motorcycle
 The plumber keeps all his tools and pipes in the back of his white [van].|那位水電師傅把工具和管子都放在他那輛白色廂型車後面。|scooter;convertible
 A delivery [van] stopped outside, and a man slid open the side door to take out boxes.|一輛送貨廂型車停在外面，一名男子拉開側門搬出箱子。|convertible;motorcycle
 The band put their drums and speakers in a [van] and drove to the next city.|樂團把鼓和喇叭搬上廂型車，開往下一個城市。|motorcycle;sports car
 A [van] is taller than a car, so check the height limit before you enter the garage.|廂型車比轎車高，所以進停車場前要先看高度限制。|sedan;sports car
 We don't need a truck for four small crates; one [van] will be enough.|四個小木箱不需要用到卡車，一輛廂型車就夠了。|bicycle;scooter
+The courier's [van] is small enough for the narrow lanes near our office.|快遞的廂型車夠小，開得進我們辦公室附近的窄巷。|crane;barge
+Ten small boxes fit easily in the back of the [van], so we don't need a truck.|十個小箱子輕鬆就能放進廂型車後面，所以不需要卡車。|motorcycle;tractor
+Close the sliding door of the [van] before you drive off with the parcels.|載著包裹開走之前，要先關上廂型車的滑門。|bicycle;scooter
+There are eight of us with luggage, so we need a [van], not a small car.|我們有八個人還有行李，所以需要廂型車，不是小車。|motorcycle;bicycle
+They turned an old [van] into a home with a bed and drove it around Australia.|他們把一輛舊廂型車改造成有床的家，開著它環遊澳洲。|scooter;ferry
+The driver opened the back of the [van] and loaded our ten suitcases.|司機打開廂型車後門，把我們的十個行李箱裝上去。|scooter;taxi meter
 
 @sedan|n.|轎車（四門房車）|2
 A [sedan] has four doors and a separate trunk at the back.|轎車有四個門，後面有獨立的行李廂。|motorcycle;van
@@ -80,13 +92,16 @@ The last row of the [minivan] folds flat, so there's room for a stroller and toy
 Six of us shared a [minivan] to the wedding instead of taking two sedans.|我們六個人共乘一輛七人座廂型車去婚禮，不用開兩輛轎車。|bicycle;sports car
 A [minivan] is smaller than a bus but holds more people than a sedan.|七人座廂型車比巴士小，但比轎車能坐更多人。|coach;scooter
 
-@trailer#1|n.|拖車（被拉的車廂）|2
+@trailer#1|n.|拖車（被拉的車廂）|2|ship
 He pulls his small boat to the lake on a [trailer] behind his truck.|他用卡車後面的拖車，把小船拉到湖邊。|sedan;taxi
 A [trailer] has no engine of its own, so another vehicle must pull it.|拖車本身沒有引擎，必須由其他車輛拉動。|motorcycle;pickup truck
 Check that the lights on the [trailer] work after you connect it to the car.|把拖車接到車子後面之後，要檢查它的燈會不會亮。|bicycle;ambulance
 Backing up with a [trailer] is hard, because it turns the opposite way.|拉著拖車倒車很難，因為它會往相反方向轉。|dash cam;child seat
 The driver unhooked the [trailer] at the dock and left with only the front part of the truck.|司機在碼頭把拖車卸下，只開著車頭離開。|headlight;engine
 The [trailer] came loose from the car that was pulling it and rolled into a field.|那輛拖車從拉它的車子後面脫落，滾進了田裡。|motorcycle;scooter
+The container sits on a [trailer] that is pulled by a truck.|貨櫃放在一台由卡車拉的拖車上。|motorcycle;sedan
+Unhook the [trailer] from the truck and leave it at the dock until we unload it.|把拖車從卡車上卸開，留在卸貨平台，等我們卸貨。|steering wheel;driver
+Because it is so long, the [trailer] swings wide behind the truck in a sharp turn.|拖車很長，所以急轉彎時會在卡車後面甩得很開。|headlight;bicycle
 
 @tow truck|n.|拖吊車|2
 My car won't move at all, so please send a [tow truck] to take it to the garage.|我的車完全動不了，請派拖吊車把它拖到修車廠。|ambulance;fire engine
@@ -112,7 +127,7 @@ You don't have to change gears on a [scooter]; just turn the handle and go.|騎�
 Hundreds of [scooters] waited at the red light, with their riders in helmets.|好幾百輛機車在等紅燈，騎士都戴著安全帽。|sedan;bus
 He parked his [scooter] on the sidewalk by lifting it onto its stand.|他把機車立起中柱，停在人行道上。|van;pickup truck
 
-@bicycle|n.|腳踏車；自行車|1|sport
+@bicycle|n.|腳踏車；自行車|1|sport,travel
 A [bicycle] has no engine, so riding it to work is good exercise.|腳踏車沒有引擎，騎它上班是很好的運動。|scooter;motorcycle
 My daughter fell off her [bicycle] while she was learning to pedal.|我女兒學踩腳踏車時摔了下來。|tram;van
 He pumped up the tires of his [bicycle] by hand and rode off along the river.|他用手動打氣筒把腳踏車輪胎打飽，沿著河邊騎走了。|truck;tram
@@ -122,14 +137,20 @@ She carried her light [bicycle] up the stairs to the third floor.|她扛著輕�
 He put a basket and a bell on his [bicycle] for weekend rides along the river.|他在自己的腳踏車上裝了籃子和鈴鐺，週末沿河騎車用。|surfboard;kayak
 Pump up both tires of your [bicycle] before a long ride.|長途騎車前，要把腳踏車的兩個輪胎打飽氣。|skateboard;kayak
 You can take a folding [bicycle] on the train and ride it when you arrive.|你可以帶折疊腳踏車上火車，到了再騎。|surfboard;tent
+We rented [bicycles] and pedaled around the lake.|我們租了腳踏車，繞著湖騎。|car;van
+Always lock your [bicycle] to the rack, and check that both tires have air.|腳踏車一定要鎖在車架上，並檢查兩個輪胎都有氣。|suitcase;taxi
+My legs were tired after riding a [bicycle] up the hill without a motor.|騎著沒有馬達的腳踏車上坡後，我的雙腿好累。|scooter;bus
 
-@bus|n.|公車；巴士|1
+@bus|n.|公車；巴士|1|travel
 The [bus] was so full that twenty people had to stand all the way.|公車太擠了，有二十個人全程都得站著。|taxi;van
 I missed the last [bus], and the next one doesn't come until six in the morning.|我錯過了末班公車，下一班要到早上六點才來。|scooter;bicycle
 Press the button to tell the driver of the [bus] you want to get off at the next stop.|按下車鈴，讓公車司機知道你要在下一站下車。|bicycle;motorcycle
 It's cheaper to take the [bus] than a taxi, but it stops every few minutes.|搭公車比計程車便宜，但每隔幾分鐘就會停一次。|scooter;motorcycle
 The number 88 [bus] goes past the hospital every fifteen minutes.|88 路公車每十五分鐘會經過醫院一班。|tow truck;ambulance
 There is a lane on this road that only the [bus] may use, so forty people can arrive on time.|這條路有一條公車專用道，讓四十名乘客可以準時抵達。|sedan;motorcycle
+The last [bus] back to our hotel leaves this stop at 11 p.m.|回我們飯店的末班公車晚上十一點從這一站開出。|elevator;bicycle
+Tell the driver where you're going when you get on the [bus].|上公車時，告訴司機你要去哪裡。|elevator;airplane
+The [bus] was so full that forty people had to stand all the way to the beach.|公車擠滿了人，四十個人一路站到海邊。|taxi;bicycle
 
 @coach#2|n.|長途客車；遊覽車|2
 The tour group traveled from London to Oxford in a [coach] with fifty seats.|旅行團搭一輛五十人座的遊覽車，從倫敦到牛津。|sedan;minivan
@@ -147,29 +168,42 @@ Keep this lane clear so that a [fire truck] can get in if the plant burns.|請�
 Six firefighters climbed into the [fire truck] less than a minute after the call.|接到電話不到一分鐘，六名消防員就上了消防車。|ambulance;school bus
 The hose on the [fire truck] was long enough to spray water on the tenth floor.|消防車上的水管夠長，可以把水噴到十樓。|tow truck;ambulance
 
-@train#1|n.|火車；列車|1
+@train#1|n.|火車；列車|1|ship,travel
 The [train] to Kaohsiung leaves from platform 4 at 9:20.|往高雄的列車 9 點 20 分從第四月台開出。|taxi;ferry
 We heard the [train] coming down the tracks and stepped back from the edge.|我們聽到火車沿著鐵軌開來，就從月台邊往後退。|bus;truck
 The [train] has twelve cars, and ours is number seven.|這班列車有十二節車廂，我們的是第七車。|taxi;coach
 Wait behind the gate until the [train] has crossed the road.|請在柵欄後面等，直到火車通過道路。|taxi;scooter
 A freight [train] can pull as much as a hundred trucks can carry.|一列貨運火車的載運量相當於一百輛卡車。|bicycle;taxi
 He sleeps on the [train] every morning because it runs smoothly on its rails.|他每天早上都在火車上睡覺，因為列車在軌道上跑得很平穩。|motorcycle;bicycle
+The [train] pulls sixty containers along the tracks from the port to the city.|火車拉著六十個貨櫃，沿著鐵軌從港口開到市區。|truck;plane
+Sending the crates by [train] is slow, because the nearest railway station is 80 km away.|用火車運木箱很慢，因為最近的火車站在 80 公里外。|ship;plane
+The [train] stopped because a tree had fallen across the railway.|因為有棵樹倒在鐵軌上，火車停了下來。|ferry;plane
+Our [train] leaves from platform 6, so let's find the right track.|我們的火車從第六月台開出，所以去找正確的軌道吧。|taxi;ferry
+The night [train] to Hanoi has beds, and it stops at eight stations on the way.|開往河內的夜車有臥鋪，途中停靠八個車站。|ferry;taxi
+I fell asleep on the [train] and missed my station by three stops.|我在火車上睡著，坐過頭三站。|escalator;ship
 
-@high-speed rail|n.|高鐵；高速鐵路|1
+@high-speed rail|n.|高鐵；高速鐵路|1|travel
 The [high-speed rail] takes only 90 minutes from Taipei to Kaohsiung at up to 300 km/h.|高鐵時速最高 300 公里，從台北到高雄只要 90 分鐘。|coach;ferry
 By car the trip takes four hours, but by [high-speed rail] it takes one and a half.|開車要四小時，搭高鐵只要一個半小時。|bus;bicycle
 Our customer will take the [high-speed rail] to Taichung, so pick him up at the station.|我們客戶會搭高鐵到台中，請到車站接他。|ferry;ambulance
 Trains on the [high-speed rail] run on their own tracks and never meet road traffic.|高鐵列車有專用軌道，不會和路上的車輛交會。|ferry;coach
 [High-speed rail] competes with airlines on trips of less than 800 kilometers.|在 800 公里以內的路線，高鐵和航空公司互相競爭。|subway;taxi
 The nearest [high-speed rail] station is in Zuoying, where you can change to the subway.|最近的高鐵站在左營，你可以在那裡轉乘地鐵。|ferry;taxi
+The [high-speed rail] takes you from Taipei to Kaohsiung in about ninety minutes.|搭高鐵從台北到高雄大約九十分鐘。|bicycle;cable car
+Running at 300 kilometers an hour, the [high-speed rail] is faster than any car on the road.|高鐵時速三百公里，比路上任何汽車都快。|cable car;ferry
+Take the [high-speed rail] to Taichung Station, and I'll meet you on the platform.|你搭高鐵到台中站，我會在月台等你。|taxi;escalator
+
 # ── 汽車構造：外觀 ──
-@engine|n.|引擎；發動機|1
+@engine|n.|引擎；發動機|1|mech
 Turn off the [engine] while you wait, so you don't waste gas.|等待時請把引擎熄火，免得浪費汽油。|headlight;radio
 The [engine] burns fuel to make the power that moves the car.|引擎燃燒燃料，產生推動汽車的動力。|battery;brake
 White smoke came out from under the hood because the [engine] was too hot.|引擎過熱，白煙從引擎蓋下冒出來。|trunk;tire
 A bigger [engine] gives you more horsepower but also uses more gas.|引擎越大馬力越大，但也越耗油。|trunk;bumper
 My old car's [engine] won't start on cold mornings.|我那輛舊車的引擎在寒冷的早晨發不動。|windshield;bumper
 Without enough oil, the pistons inside the [engine] rub against metal and wear out.|如果機油不足，引擎裡的活塞會和金屬摩擦而磨損。|battery;tire
+The diesel [engine] burns fuel to drive the generator when the power fails.|停電時，柴油引擎會燃燒燃料來帶動發電機。|gearbox;battery
+A flywheel smooths the power strokes of the [engine] between one explosion and the next.|飛輪能讓引擎在前後兩次爆發之間的動力輸出更平順。|spring;bracket
+Mount the [engine] on rubber blocks, because its pistons make it shake.|把引擎裝在橡膠塊上，因為活塞會讓它震動。|toolbox;enclosure
 
 @tire|n.|輪胎|1
 A nail went into my front [tire], and all the air came out.|一根釘子刺進我的前輪胎，氣全漏光了。|bumper;headlight
@@ -338,6 +372,7 @@ We washed only the [exterior], so the floor mats are still dirty.|我們只洗�
 Walk around the rental car and take photos of any [exterior] damage, such as dents.|繞著租來的車走一圈，把凹痕之類的外觀損傷拍下來。|interior;internal
 The designers changed the [exterior], giving it a new front bumper and lights.|設計師改了外觀，換上新的前保險桿和車燈。|seat belt;engine
 Birds left marks all over the [exterior] of my car while it was under the tree.|我的車停在樹下，外面到處都是鳥屎。|headrest;chassis
+
 # ── 汽車構造：車內 ──
 @steering wheel|n.|方向盤|1
 Keep both hands on the [steering wheel] while you are driving.|開車時雙手要握著方向盤。|gas pedal;rearview mirror
@@ -531,13 +566,16 @@ The memory card in the [dash cam] is full, so nothing was saved.|行車記錄器
 He put a [dash cam] on the windshield after someone lied about a crash.|有人在車禍後說謊，他就在擋風玻璃上裝了行車記錄器。|floor mat;child seat
 Thanks to the [dash cam], the police could read the plate of the car that drove away.|多虧行車記錄器，警察才看得到逃逸車輛的車牌。|cruise control;sunroof
 
-@GPS|n.|衛星導航；全球定位系統|1
+@GPS|n.|衛星導航；全球定位系統|1|sport
 The [GPS] told us to turn left, but there was no road there.|導航叫我們左轉，可是那裡根本沒有路。|speedometer;horn
 We lost the [GPS] signal in the tunnel, so the map stopped moving.|我們在隧道裡收不到 GPS 訊號，地圖就停住不動了。|turn signal;brake
 Type the address into the [GPS] before you start driving.|開車之前，先把地址輸入導航。|odometer;speedometer
 Without [GPS], I would get lost in my own city.|沒有導航的話，我在自己住的城市都會迷路。|horsepower;airbag
 The [GPS] uses satellites to find where your car is.|GPS 利用衛星找出你車子的位置。|dash cam;odometer
 Follow the [GPS], and it will give you the fastest route home.|跟著導航走，它會帶你走最快的路線回家。|horn;speed limit
+My watch uses [GPS] satellites to record how far I run.|我的手錶用 GPS 衛星記錄我跑了多遠。|Bluetooth;flashlight
+We got lost on the trail, but the [GPS] on my phone showed our exact location.|我們在步道上迷路，但手機的 GPS 顯示了我們的精確位置。|calculator;camera
+The [GPS] signal is weak in the deep valley, so the map can't find us.|深谷裡 GPS 訊號很弱，所以地圖找不到我們的位置。|traffic;television
 
 @navigation|n.|導航|2
 Turn on the [navigation] if you don't know how to get to the hotel.|如果你不知道怎麼去飯店，就把導航打開。|air conditioning;cruise control
@@ -562,6 +600,7 @@ Keep the [key fob] in your pocket, and the car will start with a button.|把遙�
 I couldn't find my car, so I pressed the [key fob] and listened for the horn.|我找不到車，就按遙控鑰匙，聽喇叭聲在哪裡。|gas pedal;turn signal
 A new [key fob] costs a lot because it has to be programmed for your car.|新的遙控鑰匙很貴，因為要針對你的車重新設定。|license plate;floor mat
 He dropped the [key fob] in water, and now it won't lock the car.|他把遙控鑰匙掉進水裡，現在沒辦法鎖車了。|brake pedal;child seat
+
 # ── 汽車構造：機構與保養零件 ──
 @muffler|n.|消音器（排氣管）|3
 The [muffler] makes the sound of the exhaust much quieter.|消音器能讓排氣聲小很多。|radiator;air filter
@@ -611,13 +650,16 @@ The rental car must come back with a full [fuel tank].|租來的車還車時，�
 Dirt at the bottom of the [fuel tank] can block the line to the engine.|油箱底部的髒東西，可能會堵住通往引擎的油管。|sunroof;floor mat
 On a motorcycle, the [fuel tank] is usually between the seat and the handlebar.|機車的油箱通常在座椅和把手之間。|muffler;headrest
 
-@gasoline|n.|汽油|1
+@gasoline|n.|汽油|1|chem
 A liter of [gasoline] now costs more than thirty NT dollars at the pump.|現在加油站一公升汽油要三十多元。|coolant;brake fluid
 Electric cars don't burn [gasoline], so they don't produce any exhaust gas.|電動車不燒汽油，所以不會產生廢氣。|electricity;coolant
 Don't smoke here, because [gasoline] vapor can catch fire easily.|這裡不要抽菸，因為汽油蒸氣很容易起火。|coolant;antifreeze
 We ran out of [gasoline] and had to push the scooter to a station.|我們汽油用光了，只好把機車推到加油站。|engine oil;coolant
 The generator needs [gasoline], so fill its tank before the power goes out.|發電機需要汽油，停電前先把油箱加滿。|brake fluid;electricity
 When the price of [gasoline] goes up, more people take the bus.|汽油漲價時，搭公車的人就會變多。|brake fluid;antifreeze
+[Gasoline] evaporates quickly and burns easily, so never store it near a heater.|汽油揮發快又易燃，絕對不要放在暖爐附近。|vinegar;water
+The spilled [gasoline] floated on the river because it is lighter than water.|漏出來的汽油浮在河面上，因為它比水輕。|cement;mercury
+Most cars burn [gasoline], which is refined from crude oil.|大多數汽車燃燒由原油煉製的汽油。|urea;ammonia
 
 @engine oil|n.|機油|1
 [Engine oil] keeps the moving metal parts from rubbing against each other.|機油能防止金屬運動件互相摩擦。|gasoline;brake fluid
@@ -635,7 +677,7 @@ We drove on sandy roads all week, so the [air filter] is full of dust.|我們整
 Change the cabin [air filter] once a year if the air from the vents smells bad.|如果出風口的味道不好聞，車內空氣濾網就要每年更換。|spare tire;cup holder
 The paper in the [air filter] was gray with dust, though it used to be white.|空氣濾清器的濾紙原本是白的，現在被灰塵染成灰色。|brake disc;engine oil
 
-@suspension|n.|懸吊系統|2
+@suspension#1|n.|懸吊系統|2
 The car has a soft [suspension], so you hardly feel the holes in the road.|這輛車的懸吊偏軟，幾乎感覺不到路面的坑洞。|ignition;steering wheel
 Springs and shock absorbers are the main parts of the [suspension].|彈簧和避震器是懸吊系統的主要零件。|horn;dashboard
 The old truck has a stiff [suspension], and every bump shakes the driver.|那輛舊卡車的懸吊很硬，每次顛簸都會震到司機。|ignition;exhaust
@@ -643,13 +685,16 @@ Carrying too much weight for years ruined the [suspension], and now the car sits
 A sports car has a hard [suspension] so that it doesn't lean in corners.|跑車的懸吊比較硬，過彎時車身才不會傾斜。|navigation;muffler
 The [suspension] knocks whenever a wheel drops into a hole.|只要車輪掉進坑洞，懸吊就會叩叩作響。|navigation;sunroof
 
-@axle|n.|車軸；輪軸|3
+@axle|n.|車軸；輪軸|3|mech
 The two rear wheels of the truck are joined by the [axle], a strong steel bar.|卡車的兩個後輪由車軸相連，那是一根堅固的鋼桿。|dashboard;windshield
 The heavy load broke the rear [axle], and both wheels bent outward.|沉重的貨物把後車軸壓斷，兩個輪子都往外歪。|taillight;windshield
 A big truck has more [axles] so that its weight is spread over more wheels.|大卡車的車軸比較多，重量才能分散到更多輪子上。|sunroof;gear
 Tolls for trucks depend on the number of [axles], not only on weight.|卡車的通行費看的是軸數，不只是看重量。|headlight;spare tire
 Put some grease on the [axle] so the wheel can turn freely.|在輪軸上塗點潤滑脂，讓輪子轉得順。|brake pad;tread
 The wheel hub fits over the end of the [axle] and is held by a large nut.|輪轂套在車軸末端，用一個大螺帽固定。|bumper;handlebar
+The two wheels of the cart turn on a fixed [axle] that carries the load.|台車的兩個輪子在固定的輪軸上轉動，由輪軸承受負載。|handle;gasket
+An [axle] only holds the wheels up, while a drive shaft also carries torque.|輪軸只負責支撐輪子，傳動軸則還要傳遞扭矩。|enclosure;adhesive
+The trolley pulled to one side because its rear [axle] was bent.|手推車會偏向一邊，因為後輪軸彎了。|label;handle
 
 @brake pad|n.|煞車片；來令片|2
 The [brake pads] are only 2 mm thick now, so replace them soon.|煞車片現在只剩 2 公釐厚，要盡快更換。|windshield;airbag
@@ -823,7 +868,7 @@ In heavy rain, bald tires have almost no [traction], so the car slides.|大雨�
 Snow chains give the tires better [traction] on icy mountain roads.|雪鏈能讓輪胎在結冰的山路上有更好的抓地力。|visibility;fuel efficiency
 The empty truck had poor [traction], because there was no weight on the rear wheels.|空車的抓地力很差，因為後輪上沒有重量。|legroom;visibility
 
-@jack|n.|千斤頂|2|site
+@jack|n.|千斤頂|2|site,mech
 Use the [jack] to lift the car before you take off the wheel.|拆輪子之前，先用千斤頂把車子頂起來。|wrench;pedal
 Never go under a car that is held up only by a [jack].|千萬不要鑽到只靠千斤頂撐著的車子底下。|wrench;hose
 The [jack] sank into the soft ground, and the car came down again.|千斤頂陷進鬆軟的地面，車子又降了下來。|headrest;wrench
@@ -833,6 +878,9 @@ A hydraulic [jack] can raise a two-ton car with little effort.|油壓千斤頂�
 Raise one corner of the machine with a [jack] and slide a steel plate under it.|用千斤頂把機台一角頂高，塞一塊鋼板進去。|bumper;clutch
 Four [jacks] lifted the old wooden house while a new foundation was built.|四個千斤頂把老木屋頂起來，好在下面做新的地基。|headlight;spare tire
 Put the [jack] on solid ground, or it will sink into the soil under the load.|千斤頂要放在堅實的地面上，不然受力後會陷進土裡。|windshield;seat belt
+Turn the screw of the [jack] to raise the machine frame a few millimeters.|轉動千斤頂的螺桿，把機架頂高幾公釐。|bearing;caliper
+We put a [jack] under the press and lifted it to slide in a new rubber pad.|我們把千斤頂放在壓床底下頂起來，塞進新的橡膠墊。|label;gasket
+One person can lift two tons with this [jack], just by pumping its handle.|一個人只要壓動把手，就能用這台千斤頂舉起兩噸。|wrench;caliper
 
 @lug nut|n.|輪胎螺帽|3
 Loosen the five [lug nuts] a little before you lift the car.|把車頂起來之前，先稍微鬆開五顆輪胎螺帽。|spark plug;brake pad
@@ -851,7 +899,7 @@ These [jumper cables] are too short to reach from my battery to yours.|這組救
 The metal clips of the two [jumper cables] must not touch each other.|兩條救車線的金屬夾不可以互相碰到。|seat belt;headlight
 
 # ── 機車與自行車 ──
-@helmet|n.|安全帽|1|sport
+@helmet|n.|安全帽|1|sport,safety
 Put on your [helmet] before you get on the scooter.|騎上機車前先戴好安全帽。|handlebar;headrest
 The [helmet] cracked in the fall, but it saved his head.|安全帽在摔車時裂了，卻保住了他的頭。|raincoat;kickstand
 A full-face [helmet] protects your chin as well as the top of your head.|全罩式安全帽除了頭頂，連下巴也能保護到。|airbag;raincoat
@@ -861,6 +909,9 @@ Fasten the strap of the [helmet] under your chin, or it could fly off.|要把安
 Climbers wear a [helmet] in case rocks fall from above.|攀登者會戴頭盔，以防落石從上方掉下。|goggles;glove
 You can't join the bike race without a [helmet] on your head.|沒戴安全帽就不能參加單車賽。|backpack;jersey
 His [helmet] cracked when he fell off his bike, but his head was fine.|他從單車上摔下來時安全帽裂了，但頭沒事。|sneakers;ticket
+A tool fell from above and hit his [helmet], so his head was not hurt.|工具從上方掉下來砸到他的安全帽，所以頭沒有受傷。|earmuffs;safety belt
+Fasten the strap under your chin so the [helmet] stays on your head.|把下巴的帶子扣好，安全帽才會牢牢戴在頭上。|goggles;safety vest
+Replace your [helmet] if it has a crack or has taken a hard hit.|安全帽如果有裂痕或受過強力撞擊，就要更換。|bandage;blood
 
 @handlebar|n.|（機車、腳踏車）把手；龍頭|2
 Hold the [handlebar] with both hands when you ride over a rough road.|騎過崎嶇路面時，雙手要握住把手。|kickstand;pedal
@@ -949,7 +1000,7 @@ He [steered] the van around the corner with one hand and held his coffee in the 
 If the car starts to slide, [steer] in the direction you want to go.|如果車子開始打滑，把方向盤打向你想去的方向。|inflate;refuel
 The boat is hard to [steer] in strong wind, because it keeps turning left.|強風中這艘船很難掌舵，一直往左偏。|refuel;inflate
 
-@park|v.|停（車）|1
+@park#1|v.|停（車）|1
 Where can I [park] my car near the station for the whole day?|車站附近哪裡可以讓我停一整天的車？|steer;honk
 You can't [park] here; this space is only for ambulances.|這裡不能停車，這是救護車專用車位。|ride;honk
 He [parked] in front of our gate, and now we can't get our truck out.|他把車停在我們大門口，現在我們的卡車出不去。|ride;steer
@@ -957,7 +1008,7 @@ It took me ten minutes to [park] in that tiny space between two cars.|我花了�
 Remember which floor you [parked] on, or you'll never find your car.|記得你停在哪一層，不然會找不到車。|ride;tow
 Please [park] your scooter inside the white lines and turn off the engine.|請把機車停在白線內，然後熄火。|steer;ride
 
-@start|v.|發動；啟動|1
+@start#1|v.|發動；啟動|1
 The car won't [start] because the battery is dead.|電瓶沒電了，所以車子發不動。|steer;stop
 Press the brake and push this button to [start] the engine.|踩住煞車，按這個按鈕就能發動引擎。|refuel;tow
 It was so cold that the old truck didn't [start] until the tenth try.|天氣太冷，那輛舊卡車試到第十次才發動。|steer;park
@@ -980,6 +1031,7 @@ He made a sudden [U-turn] and drove back toward the airport.|他突然迴轉，�
 The road is too narrow for a truck to make a [U-turn] in one try.|這條路太窄，卡車沒辦法一次就迴轉過去。|traffic jam;crosswalk
 After the [U-turn], the hotel will be on your right instead of your left.|迴轉之後，飯店會變成在你的右手邊，而不是左手邊。|speed limit;car wash
 Making a [U-turn] on a highway is illegal and could kill someone.|在高速公路上迴轉是違法的，還可能鬧出人命。|road sign;rest area
+
 # ── 開車動作 ──
 @overtake|v.|超車；趕上|2
 It is dangerous to [overtake] a truck on a curve, because you can't see what's coming.|在彎道超卡車很危險，因為你看不到對向來車。|tow;refuel
@@ -1013,29 +1065,38 @@ You may not [change lanes] in the tunnel, because the line between them is solid
 The truck [changed lanes] without a signal and pushed us toward the guardrail.|那輛卡車沒打方向燈就變換車道，把我們逼向護欄。|fill up;break down
 The middle lane is blocked by an accident, so we all have to [change lanes].|中間車道被車禍擋住，所以大家都得變換車道。|warm up;fill up
 
-@pull out|v. phr.|（車）駛出；開出來|2
+@pull out|v. phr.|（車）駛出；開出來|2|phv
 Look both ways before you [pull out] of the parking space.|從停車格開出來之前，要先看左右兩邊。|break down;fill up
 A taxi [pulled out] in front of me without looking, and I had to brake hard.|一輛計程車沒看路就開出來擋在我前面，我只好急煞。|warm up;fill up
 The train was already [pulling out] of the station when we reached the platform.|我們到月台時，火車已經正要開出車站了。|break down;fill up
 Wait until the bus [pulls out] from the stop, and then drive on.|等公車從站牌開走，你再往前開。|fill up;buckle up
 He [pulled out] of the driveway too fast and almost hit the mailbox.|他從車道開出來太快，差點撞到信箱。|warm up;break down
 When a gap appears in the traffic, [pull out] and turn left.|車流出現空檔時，就開出去左轉。|warm up;break down
+A van suddenly [pulled out] in front of me, and I had to brake.|一輛廂型車突然在我前面開出來，我只好煞車。|sell out;log out
+The train was just [pulling out] of the station when we reached the platform.|我們到月台時，火車正好駛離車站。|run out;fill up
+The driver checked his mirror before he [pulled out] into the traffic.|駕駛先看了後照鏡，才把車開出來匯入車流。|print out;throw up
 
-@pull up|v. phr.|（車）停下來；開到…前停下|2
+@pull up|v. phr.|（車）停下來；開到…前停下|2|phv
 A black car [pulled up] outside the hotel, and the guests got in.|一輛黑色汽車在飯店外停下，客人就上車了。|run over;speed up
 [Pull up] to the window and pay for your burgers there.|把車開到窗口前停下，在那裡付漢堡的錢。|break down;buckle up
 The taxi [pulled up] next to us, and the driver asked where we were going.|計程車在我們旁邊停下，司機問我們要去哪裡。|speed up;cut off
 He [pulled up] at the red light and rolled down his window.|他在紅燈前停下，把車窗搖下來。|speed up;fill up
 I heard a truck [pull up] at the gate, so I went out to sign for the delivery.|我聽到卡車停在大門口，就出去簽收貨物。|buckle up;speed up
 Please [pull up] a bit closer to the ticket machine so I can reach it.|請再開近一點停，我才搆得到取票機。|break down;fill up
+A black car [pulled up] in front of the hotel, and two men got out.|一輛黑色轎車在飯店前停下，兩個男人下了車。|speed up;sign up
+The taxi [pulled up] at the gate just as I was locking the door.|我正在鎖門時，計程車剛好在大門口停下。|give up;clean up
+The school bus [pulls up] outside our house at seven every morning.|校車每天早上七點會停在我們家外面。|add up;take over
 
-@cut in|v. phr.|（開車）切入；插隊|2
+@cut in|v. phr.|（開車）切入；插隊|2|phv
 A scooter [cut in] right in front of me, and I almost hit it.|一輛機車突然切到我正前方，我差點撞上。|break down;fill up
 Leave less space, and somebody will [cut in]; leave more, and two people will.|距離留得小會有人切進來，留得大就會有兩台切進來。|warm up;fill up
 We had waited an hour to exit when a taxi [cut in] at the front of the line.|我們為了下交流道排了一小時，結果一輛計程車在最前面插隊。|buckle up;break down
 Don't [cut in] so close to a truck; it needs more distance to stop.|不要貼這麼近切到卡車前面，它需要更長的距離才能停下。|warm up;speed up
 The bus driver shouted when a car [cut in] ahead of him without a signal.|有車沒打方向燈就切到公車前面，公車司機大罵了起來。|fill up;break down
 She was angry because a man [cut in] before her in the ticket line.|有個男的在買票隊伍插到她前面，她很生氣。|break down;warm up
+A red car [cut in] right in front of me without a signal.|一輛紅色轎車沒打方向燈就直接切到我前面。|fill in;log in
+Don't [cut in]; we have all been waiting in line for an hour.|不要插隊，我們大家都排了一個小時了。|line up;plug in
+He tried to [cut in] near the front of the line, but the guard sent him to the back.|他想在隊伍前面插隊，但警衛叫他到後面去排。|sleep in;pass away
 
 @swerve|v.|突然轉向；急轉閃避|3
 He [swerved] to the left to avoid a dog that ran into the road.|有隻狗衝到路上，他急忙往左閃避。|park;honk
@@ -1125,13 +1186,16 @@ The mechanic [revved] the engine up to 4,000 rpm and listened for strange sounds
 You'll waste gas if you [rev] the engine while the car isn't moving.|車子沒動時猛催引擎，只會浪費汽油。|steer;merge
 The racing drivers [revved] their engines as they waited for the start.|賽車手等待起跑時，不停催著引擎。|inflate;merge
 
-@run over#2|v. phr.|（車）輾過|2
+@run over#2|v. phr.|（車）輾過|2|phv
 The truck [ran over] a nail, and its tire went flat.|卡車輾過一根釘子，輪胎就沒氣了。|pull over;drop off
 Be careful not to [run over] the cat sleeping behind your car.|小心別輾到睡在你車子後面的貓。|fill up;drop off
 I left my bag behind the car, and my dad [ran over] it when he backed up.|我把包包放在車子後面，我爸倒車時就輾過去了。|fill up;drop off
 A bus [ran over] his foot, but luckily it only broke one toe.|公車輾過他的腳，還好只斷了一根腳趾。|drop off;pull over
 Don't [run over] the hose with the forklift, or it will burst.|不要開堆高機輾過軟管，不然它會爆掉。|warm up;pull over
 The dog was almost [run over] when it chased a ball into the street.|那隻狗追球追到馬路上，差點被車輾過。|fill up;break down
+A truck [ran over] my bicycle and broke the front wheel.|一輛卡車輾過我的腳踏車，把前輪壓壞了。|get on;pay for
+Be careful when you back the car out, or you'll [run over] the kids' toys.|倒車出來時要小心，不然會輾到小孩的玩具。|run out of;put away
+The driver stopped in time and didn't [run over] the dog.|駕駛及時煞住，沒有輾到那隻狗。|look after;belong to
 
 @run a red light|v. phr.|闖紅燈|2
 He was fined because he [ran a red light] instead of stopping.|他沒停車直接闖紅燈，所以被罰款。|change lanes;buckle up
@@ -1277,14 +1341,18 @@ Wait for a gap in the [oncoming] traffic before you turn left.|左轉前，要�
 On this narrow road, you have to stop to let [oncoming] cars go by.|在這條窄路上，你得停下來讓對向來車通過。|parked;abandoned
 Lower your high beams when you see [oncoming] vehicles.|看到對向來車時，要把遠光燈切成近光燈。|abandoned;parked
 Riding against traffic is dangerous because you face [oncoming] cars.|逆向騎車很危險，因為會迎面遇上來車。|parked;brand-new
+
 # ── 道路種類與設施 ──
-@road|n.|道路；馬路|1
+@road|n.|道路；馬路|1|weather
 The [road] to the village is narrow, so two trucks can't pass each other.|通往村子的路很窄，兩輛卡車沒辦法會車。|traffic light;parking lot
 Drive carefully; the [road] is wet and there are many curves ahead.|小心開車，路面濕滑，前面還有很多彎道。|traffic;engine
 They are building a new [road] between the port and the industrial park.|他們正在港口和工業區之間蓋一條新的道路。|parking lot;traffic light
 A cow was standing in the middle of the [road], and all the cars had to stop.|一頭牛站在馬路中央，所有車子都只好停下來。|sidewalk;garage
 This [road] goes along the coast all the way to Taitung.|這條路沿著海岸一直通到台東。|crosswalk;roundabout
 Look left and right before you cross the [road].|過馬路之前要看左右兩邊。|parking space;traffic light
+A landslide covered the only [road] to the village, so no cars could get in.|山崩蓋住了通往村子的唯一道路，車子都進不去。|river;roof
+The [road] is wet and slippery, so drive slowly.|路面又濕又滑，開車要慢。|sky;cloud
+Thick fog covered the mountain [road], and drivers turned on their lights.|濃霧籠罩山路，駕駛都打開車燈。|sea;roof
 
 @street|n.|街道；街|1
 There are many small shops and cafés on both sides of this [street].|這條街的兩邊有很多小店和咖啡館。|highway;tunnel
@@ -1294,13 +1362,19 @@ Walk down this [street] for two blocks, and the bank is on the corner.|沿著這
 The night market fills the whole [street], so cars can't get through after five.|夜市佔滿整條街，所以五點以後車子過不去。|parking meter;tunnel
 Our [street] is quiet at night because only neighbors park here.|我們這條街晚上很安靜，因為只有鄰居在這裡停車。|highway;traffic
 
-@highway|n.|高速公路；公路|1
+@highway|n.|高速公路；公路|1|ship,travel
 You can drive 110 km/h on the [highway], but only 50 in the city.|高速公路可以開到 110，但市區只能開 50。|alley;street
 Take the [highway] from Taipei to Taichung; there are no traffic lights on it.|從台北到台中走高速公路，路上沒有紅綠燈。|crosswalk;sidewalk
 Scooters are not allowed on the [highway], where cars go over 100 km/h.|機車不能上高速公路，那裡的車都開超過 100 公里。|alley;driveway
 We missed our exit and had to stay on the [highway] for ten more kilometers.|我們錯過交流道出口，只好在高速公路上多開十公里。|sidewalk;alley
 There's a rest area every 50 kilometers along the [highway].|高速公路沿線每 50 公里就有一個休息站。|street;driveway
 A ramp takes you from the city street up to the [highway].|走這條匝道，可以從市區道路上高速公路。|crosswalk;alley
+An accident closed two lanes of the [highway], and our truck was stuck for an hour.|一場事故封閉了高速公路的兩個車道，我們的卡車塞了一小時。|railway;harbor
+The warehouse is close to the [highway], so trucks can get on it in five minutes.|倉庫離高速公路很近，卡車五分鐘就能開上去。|railway;river
+Trucks over 40 tons may not use this [highway], because its bridges are too weak.|超過 40 噸的卡車不能走這條公路，因為橋梁承受不住。|runway;canal
+The speed limit on this [highway] is 110 kilometers per hour, and there are no traffic lights.|這條高速公路速限 110 公里，而且沒有紅綠燈。|sidewalk;alley
+We drove on the [highway] for three hours and stopped at two rest areas.|我們在高速公路上開了三小時，中途停了兩個休息站。|river;runway
+Bicycles are not allowed on the [highway] because cars go too fast.|因為車速太快，腳踏車不能上高速公路。|bike lane;trail
 
 @lane#1|n.|車道|1
 Stay in the right [lane], because we have to exit soon.|保持在右側車道，因為我們很快就要下交流道了。|sidewalk;exit
@@ -1385,13 +1459,16 @@ There's a two-kilometer line of cars waiting to leave the highway at this [inter
 From above, the [interchange] looks like a flower with four round leaves.|從空中看，這個交流道像一朵有四片圓葉子的花。|tunnel;lane
 Which [interchange] should I take to reach the science park from Freeway 1?|從國道一號到科學園區，我應該走哪個交流道？|driveway;crosswalk
 
-@exit#2|n.|出口；（高速公路）出口|1
+@exit#2|n.|出口；（高速公路）出口|1|travel
 Take [Exit] 95 to leave the highway, and then turn left.|從 95 號出口下高速公路，然後左轉。|lane;toll
 We missed our [exit] and had to drive 15 kilometers to the next one.|我們錯過出口，只好開 15 公里到下一個。|traffic;lane
 Meet me at [exit] 3 of the subway station, next to the bookstore.|在地鐵站三號出口、書店旁邊跟我碰面。|train;ticket
 The [exit] from the parking lot is on the first basement floor.|停車場的出口在地下一樓。|spare tire;speed limit
 The parking garage has one entrance and two [exits], so leaving is quick.|這個停車場有一個入口、兩個出口，所以離開很快。|corner;fare
 A line of cars was waiting to pay at the [exit] of the garage.|一排車子在停車場出口等著付錢。|traffic;bumper
+Take [Exit] 3 from the subway station, and you'll come up right in front of the museum.|從地鐵站 3 號出口出去，上來就在博物館正前方。|platform;track
+We missed our [exit] on the highway and had to drive ten more kilometers to turn back.|我們錯過高速公路出口，得多開十公里才能掉頭。|toll;gas
+After baggage claim, follow the signs to the [exit], where a driver will meet you outside.|領完行李後，跟著標示走到出口，司機會在外面接你。|aisle;runway
 
 @overpass|n.|天橋；高架橋|3
 The new [overpass] carries cars above the railway, so nobody waits for trains.|新的高架橋讓車子從鐵路上方通過，不用再等火車。|tunnel;crosswalk
@@ -1409,21 +1486,30 @@ The lights in the [underpass] are broken, so it's dark down there even at noon.|
 Go down the steps into the [underpass], and you'll come up across the road.|走樓梯下到地下道，上來就在馬路對面了。|overpass;crosswalk
 A car was trapped in deep water in the [underpass] beneath the railway.|一輛車受困在鐵路下方地下道的深水中。|overpass;sidewalk
 
-@bridge|n.|橋；橋梁|1
+@bridge|n.|橋；橋梁|1|travel,weather
 We crossed the river by a long [bridge] with a view of the sea.|我們走一座看得到海的長橋過河。|tunnel;crosswalk
 The old [bridge] is only strong enough for cars, so trucks must go around.|那座舊橋只承受得了汽車，卡車必須繞道。|headlight;traffic light
 Without a [bridge], people have to take a boat to the island.|沒有橋的話，大家得搭船才能到島上。|parking lot;sidewalk
 The wind is strong high up on the [bridge] over the harbor.|跨越港口的橋上位置很高，風很大。|tunnel;underpass
 Engineers check the [bridge] for cracks every year, because hundreds of trucks cross the river on it.|工程師每年檢查那座橋有沒有裂縫，因為有好幾百輛卡車會從橋上過河。|tire;traffic
 Boats pass under the [bridge] on their way to the sea.|船隻從橋下通過，開往大海。|intersection;roundabout
+We walked across the [bridge] and watched the boats pass under it.|我們走過橋，看著船隻從橋下經過。|tunnel;beach
+The old [bridge] over the river is only wide enough for one car.|河上那座舊橋只夠一輛車通過。|tunnel;harbor
+I'm afraid of heights, so I ran over the hanging [bridge] without looking down.|我怕高，所以我沒往下看，直接跑過吊橋。|garden;ladder
+The flood washed away the [bridge], so nobody could cross the river.|洪水沖走了橋，所以沒有人能過河。|roof;forest
+Police closed the [bridge] because the water was almost touching the bottom of it.|水快碰到橋底了，所以警察把橋封閉。|sky;tunnel
+We walked across the old stone [bridge] and looked down at the river.|我們走過古老的石橋，往下看著河水。|ocean;tunnel
 
-@tunnel|n.|隧道|1
+@tunnel|n.|隧道|1|travel
 The highway goes through the mountain in a 13-kilometer [tunnel].|高速公路經由一條 13 公里長的隧道穿過山區。|bridge;roundabout
 Turn on your lights before you enter the [tunnel], because it's dark inside.|進隧道之前先開燈，因為裡面很暗。|bridge;fast lane
 My phone lost its signal in the middle of the [tunnel] under the sea.|在海底隧道中間，我的手機收不到訊號了。|bridge;overpass
 Before the [tunnel] was built, people had to drive over the mountain for two hours.|隧道蓋好之前，大家得花兩小時開車翻過那座山。|parking lot;crosswalk
 Big fans blow the exhaust gas out of the [tunnel], where there are no windows.|大型風扇把廢氣吹出沒有窗戶的隧道。|bridge;sidewalk
 We could see a small circle of daylight at the end of the [tunnel].|我們看得到隧道盡頭有一小圈日光。|overpass;crosswalk
+The train went into a long [tunnel] under the mountain, and everything went dark.|火車開進山下的長隧道，四周一片漆黑。|bridge;station
+Turn on your headlights before you drive into the [tunnel].|開進隧道前要打開車燈。|garage;river
+I lose my phone signal whenever the car goes through a [tunnel].|車子一穿過隧道，我的手機就沒訊號。|toll booth;crosswalk
 
 @shoulder#3|n.|路肩|2
 Pull over onto the [shoulder] if your car breaks down on the highway.|車子在高速公路上拋錨時，請靠到路肩。|fast lane;traffic jam
@@ -1521,13 +1607,16 @@ Pick up the [traffic cones] and stack them in the truck when the work is done.|�
 A line of [traffic cones] guides the cars from three lanes into one.|一排三角錐引導車子從三線道併成一線。|headlight;license plate
 The plastic [traffic cones] are light, so the wind blew them across the road.|塑膠三角錐很輕，被風吹到馬路另一邊去了。|speed bump;guardrail
 
-@bus stop|n.|公車站牌|1
+@bus stop|n.|公車站牌|1|travel
 Wait at the [bus stop] across the street; number 307 comes every ten minutes.|在對街的公車站牌等，307 路每十分鐘一班。|traffic light;speed bump
 The nearest [bus stop] is a five-minute walk from our office.|最近的公車站牌，從我們辦公室走路五分鐘。|speed limit;windshield
 Ten people were standing at the [bus stop] in the rain.|有十個人在公車站牌淋著雨等車。|traffic jam;speed limit
 The screen at the [bus stop] says the next one will arrive in three minutes.|公車站牌的螢幕顯示，下一班三分鐘後到。|parking garage;car wash
 Get off at the third [bus stop] from here, right in front of the hospital.|從這裡搭到第三個公車站牌下車，就在醫院正前方。|traffic light;crosswalk
 Cars may not park within ten meters of a [bus stop], or passengers can't get on safely.|公車站牌十公尺內不能停車，不然乘客無法安全上車。|garage;gas station
+We waited at the [bus stop] for half an hour, but the number 12 bus never came.|我們在公車站等了半小時，但 12 號公車一直沒來。|harbor;gas station
+Is this the right [bus stop] for the number 20 to the museum?|往博物館的 20 號公車是在這個站牌等嗎？|gate number;parking lot
+Get off at the third [bus stop], and the hotel is across the street.|在第三個公車站下車，飯店就在對面。|elevator;parking space
 
 @railroad crossing|n.|平交道|3
 Stop at the [railroad crossing] when the bell rings and the gates come down.|平交道警鈴響、柵欄放下時，要停下來。|toll booth;gas station
@@ -1544,8 +1633,9 @@ Do you know a good [garage] where the mechanics are honest?|你知道哪裡有�
 The [garage] called and said they had found another oil leak in the engine.|修車廠打電話來說，他們又發現引擎有一處漏油。|car wash;parking lot
 Take it to a [garage] and have a mechanic look at that noise.|把車開去修車廠，請技師看看那個異音。|rest area;gas station
 This [garage] only fixes German cars, so all its mechanics know them well.|這家修車廠只修德國車，所以技師都很熟悉。|car wash;parking garage
+
 # ── 停車 ──
-@parking lot|n.|（平面）停車場|1|site
+@parking lot#1|n.|（平面）停車場|1|site,expo,shop,food
 The supermarket has a big [parking lot] with space for 300 cars.|那家超市有個大停車場，可以停 300 輛車。|crosswalk;tunnel
 I walked around the [parking lot] for ten minutes trying to find my car.|我在停車場裡走了十分鐘找我的車。|highway;speed limit
 The [parking lot] is full, so we'll have to leave the car on the street.|停車場滿了，我們只好把車停在路邊。|speed limit;roundabout
@@ -1555,6 +1645,12 @@ He taught his daughter to drive in an empty [parking lot] on Sunday morning.|星
 The new plant has a [parking lot] for 200 cars and 300 motorcycles.|新廠有一座可停 200 輛車和 300 輛機車的停車場。|tunnel;sidewalk
 They put the construction materials in the [parking lot], so employees had to park on the street.|他們把建材堆在停車場，員工只好把車停在路邊。|tunnel;highway
 The [parking lot] will be paved with asphalt and marked with white lines for each car.|停車場會鋪上柏油，並用白線畫出每個車位。|bridge;tunnel
+The [parking lot] beside the hall has space for 800 cars.|展館旁的停車場可以停 800 輛車。|restroom;elevator
+I drove around the [parking lot] for twenty minutes to find an empty space.|我在停車場繞了二十分鐘才找到空位。|showroom;restroom
+The supermarket has a [parking lot] with space for 300 cars.|那家超市有可停 300 輛車的停車場。|checkout;fitting room
+I forgot where I left my car in the huge [parking lot].|我忘了把車停在那個大停車場的哪裡。|food court;elevator
+The restaurant has a [parking lot] with space for forty cars.|這家餐廳有個可以停四十輛車的停車場。|dining room;kitchen
+He left the restaurant and couldn't find his car in the [parking lot].|他走出餐廳，在停車場找不到自己的車。|restroom;kitchen
 
 @parking garage|n.|（室內、立體）停車場|2
 The [parking garage] has six floors, and we're on the fourth.|這座立體停車場有六層樓，我們停在四樓。|crosswalk;bus stop
@@ -1691,13 +1787,22 @@ The GPS doesn't know this [shortcut], but local taxi drivers use it to save time
 If you're in a hurry, take the [shortcut] behind the hospital.|如果你趕時間，就走醫院後面那條近路。|detour;stop sign
 This road is a [shortcut] to the airport: 12 kilometers instead of 20.|這條路是到機場的捷徑，只要 12 公里，不用走 20 公里。|landmark;detour
 
-@distance|n.|距離|1
+@distance|n.|距離|1|ship,math,optic,travel
 The [distance] from Taipei to Kaohsiung is about 350 kilometers.|台北到高雄的距離大約是 350 公里。|speed;direction
 Keep a safe [distance] from the car in front so you have time to stop.|和前車保持安全距離，才來得及停車。|speed limit;direction
 What's the [distance] between the hotel and the station? Can we walk?|飯店和車站之間的距離有多遠？走得到嗎？|speed;fare
 We drove a long [distance] today, over 600 kilometers.|我們今天開了很長的距離，超過 600 公里。|speed;highway
 I could see the lights of the city in the [distance], but it took an hour to get there.|我看得到遠方城市的燈光，但還要一小時才會到。|traffic;direction
 The taxi fare depends on the [distance] you travel and the time you wait.|計程車資是看行駛距離和等待時間計算。|direction;landmark
+The [distance] from our factory to the port is only 30 km.|從我們工廠到港口的距離只有 30 公里。|speed;weight
+For a short [distance] like 20 km, a truck is cheaper than a train.|像 20 公里這樣的短距離，用卡車比火車便宜。|weight;height
+The freight rate depends on the weight of the goods and the [distance] they travel.|運費費率取決於貨物的重量和運送的距離。|color;language
+To find the average speed, divide the [distance] by the time.|要求平均速率，就把距離除以時間。|weight;temperature
+The [distance] between the centers of the two holes is 80 mm.|兩孔中心之間的距離是 80 mm。|angle;weight
+The [distance] between the lens and the part must be 100 mm, or the image will be blurry.|鏡頭和零件的距離必須是 100 mm，不然影像會模糊。|color;brightness
+The laser sensor measures the [distance] to the wall by timing how long the light takes to return.|雷射感測器藉由計算光返回所需的時間，量出到牆壁的距離。|weight;color
+The [distance] from the airport to our hotel is about forty kilometers.|從機場到我們飯店的距離大約四十公里。|weight;height
+The two temples are only a short [distance] apart, so we can walk.|兩座寺廟距離很近，所以我們可以走路過去。|temperature;height
 
 @direction|n.|方向|1
 You're going in the wrong [direction]; the airport is behind us.|你走錯方向了，機場在我們後面。|distance;speed
@@ -1707,7 +1812,7 @@ The sign points in the [direction] of the harbor.|路標指向港口的方向。
 On a one-way street, all cars travel in the same [direction].|在單行道上，所有車子都朝同一個方向走。|distance;traffic
 He has no sense of [direction] and gets lost even with a map.|他沒有方向感，拿著地圖也會迷路。|distance;speed
 
-@map|n.|地圖|1|sport
+@map|n.|地圖|1|sport,travel
 We had no signal, so we used an old paper [map] to find the way.|我們收不到訊號，只好用一張舊的紙本地圖找路。|ticket;headlight
 According to the [map], the next town is 15 kilometers north.|根據地圖，下一個城鎮在北邊 15 公里。|speedometer;fuel gauge
 Zoom in on the [map] and you'll see the entrance to our factory.|把地圖放大，就能看到我們工廠的入口。|license plate;timetable
@@ -1717,8 +1822,11 @@ He looked at the subway [map] on the wall to see where to change lines.|他看�
 The [map] shows two trails to the summit, and the red one is shorter.|地圖上有兩條登頂步道，紅色那條比較短。|compass;flashlight
 There's no phone signal in the mountains, so bring a paper [map].|山上沒有手機訊號，所以要帶紙本地圖。|ticket;towel
 We looked at the trail [map] and saw that the waterfall was only 500 meters away.|我們看了步道地圖，發現瀑布就在五百公尺外。|whistle;mirror
+According to this [map], the museum is two blocks north of the station.|根據這張地圖，博物館在車站北邊兩個街區。|receipt;menu
+There was no signal in the mountains, so we used a paper [map] to find the trail.|山裡沒有訊號，所以我們用紙本地圖找步道。|ticket;cup
+Can you show me on the [map] where we are now?|你可以在地圖上指給我看我們現在的位置嗎？|menu;clock
 
-@road trip|n.|公路旅行；開車旅行|2|family
+@road trip|n.|公路旅行；開車旅行|2|family,travel
 We're going on a [road trip] around Taiwan and will drive 1,000 kilometers in a week.|我們要開車環島旅行，一星期要開一千公里。|test drive;parking ticket
 Check the tires and oil before a long [road trip].|長途開車旅行前，要檢查輪胎和機油。|traffic jam;parking space
 On our [road trip], we slept in the van and stopped wherever we liked.|公路旅行時，我們睡在廂型車上，想停哪就停哪。|test drive;driver's license
@@ -1728,15 +1836,21 @@ They planned a [road trip] from Los Angeles to New York, crossing eleven states.
 We took the kids on a [road trip] around the island, and they asked "Are we there yet?" all day.|我們開車帶孩子環島旅行，他們整天問「到了沒？」|sleepover;blind date
 A ten-hour [road trip] with my in-laws in one car taught me to be patient.|和岳父母同車開十個小時的公路旅行，讓我學會有耐心。|baby shower;lullaby
 Every summer, Dad packed the car, and we went on a family [road trip] to Kenting.|每年夏天爸爸都會把行李裝上車，全家開車去墾丁玩。|reunion;curfew
+We went on a [road trip] across the US and drove four thousand kilometers in two weeks.|我們橫越美國公路旅行，兩週內開了四千公里。|cruise;flight
+Bring music and snacks for the [road trip], since we'll be in the car all day.|公路旅行要帶音樂和零食，因為我們整天都會在車上。|hike;cruise
+On our [road trip], we slept in motels and stopped wherever the scenery looked nice.|公路旅行時我們住汽車旅館，看到漂亮的風景就停下來。|flight;cruise
 
 # ── 塞車與管制 ──
-@traffic jam|n.|塞車|1
+@traffic jam|n.|塞車|1|travel
 I was late because I was stuck in a [traffic jam] for an hour.|我遲到是因為塞車塞了一個小時。|speed limit;road trip
 Leave before seven to avoid the morning [traffic jam].|七點前出發，才能避開早上的塞車。|traffic light;tune-up
 An accident on the bridge caused a five-kilometer [traffic jam].|橋上發生車禍，造成五公里的塞車。|speed limit;parking lot
 Nothing was moving; it was the worst [traffic jam] I've ever seen.|車子全都動不了，那是我見過最嚴重的塞車。|speed limit;test drive
 Scooters can get through a [traffic jam] by riding between the cars.|機車可以從車陣中鑽過去，不怕塞車。|car wash;flat tire
 Sorry, we're still in a [traffic jam]; the cars ahead haven't moved in twenty minutes.|抱歉，我們還塞在路上，前面的車二十分鐘都沒動。|driveway;car wash
+We sat in a [traffic jam] for an hour and nearly missed our flight.|我們塞車塞了一小時，差點錯過班機。|departure lounge;tour group
+Take the subway at rush hour so you don't get stuck in a [traffic jam].|尖峰時間請搭地鐵，才不會被塞在車陣裡。|bus stop;parking ticket
+The accident on the bridge caused a five-kilometer [traffic jam] behind it.|橋上的事故造成後方塞車五公里。|speed limit;crosswalk
 
 @congested|adj.|壅塞的；擁擠的|3
 The roads near the station are [congested] every evening, with cars hardly moving.|車站附近的路每天傍晚都很塞，車子幾乎動不了。|deserted;slippery
@@ -1785,6 +1899,7 @@ During the race, all buses will be [diverted] around the city center.|路跑期�
 The company [diverted] money from advertising to research.|公司把廣告的經費轉移到研發上。|honk;drive
 A sign tells truck drivers that they will be [diverted] because of the low tunnel.|標誌提醒卡車司機，因為隧道高度不足，他們必須改道。|inflate;overtake
 They dug a channel to [divert] the river away from the building site.|他們挖了一條水道，把河水引離工地。|refuel;park
+
 # ── 事故與違規 ──
 @rear-end|v.|從後面追撞|2
 A taxi [rear-ended] me while I was waiting at the red light.|我在等紅燈時，被一輛計程車從後面追撞。|overtake;tow
@@ -1850,21 +1965,27 @@ Three speeding [tickets] in a year, and you could lose your license.|一年內�
 He threw away the [ticket], and later the fine was doubled.|他把罰單丟掉，後來罰款就加倍了。|seat belt;license plate
 The officer let her go with a warning instead of a [ticket].|警察只給她口頭警告就放行，沒有開罰單。|lift;mirror
 
-@driver's license|n.|駕照|1
+@driver's license|n.|駕照|1|travel
 You must be 18 to get a [driver's license] in Taiwan.|在台灣要滿 18 歲才能考駕照。|license plate;parking space
 The police officer asked to see my [driver's license] and the car's papers.|警察要求看我的駕照和行照。|speed limit;license plate
 She passed the road test and got her [driver's license] last week.|她上星期路考過關，拿到了駕照。|dash cam;parking ticket
 He drove for years without a [driver's license], and nobody knew he had never taken the test.|他無照駕駛好幾年，沒有人知道他根本沒考過駕照。|parking meter;steering wheel
 The photo on my [driver's license] is ten years old and doesn't look like me.|我駕照上的照片是十年前拍的，看起來不像我。|license plate;odometer
 Without a valid [driver's license], you can't rent a car from us.|沒有有效的駕照，就不能向我們租車。|license plate;speed camera
+You can't rent a car without a valid [driver's license].|沒有有效的駕照就不能租車。|boarding pass;parking ticket
+The police officer asked to see my [driver's license] because I was speeding.|因為我超速，警察要求看我的駕照。|room key;luggage tag
+He is only sixteen, so he can't get a [driver's license] yet and rides the bus.|他才十六歲，還不能考駕照，所以搭公車。|student card;bus stop
 
-@international driving permit|n.|國際駕照|3
+@international driving permit|n.|國際駕照|3|travel
 Get an [international driving permit] before your trip if you want to rent a car abroad.|想在國外租車，出國前要先辦國際駕照。|license plate;parking meter
 My [international driving permit] is valid for only one year outside my country.|我的國際駕照在國外只有一年有效。|toll booth;speed limit
 The clerk in Osaka asked for my passport, my license, and an [international driving permit].|大阪的店員要看我的護照、駕照和國際駕照。|parking ticket;number plate
 An [international driving permit] translates your license into several languages for foreign police.|國際駕照把你的駕照翻成好幾種語言，方便外國警察查看。|stop sign;license plate
 You can apply for an [international driving permit] with your license and two photos.|帶著駕照和兩張照片，就可以申請國際駕照。|parking space;speed camera
 We forgot our [international driving permit], so we had to use trains in Italy.|我們忘了帶國際駕照，所以在義大利只能搭火車。|spare tire;traffic light
+To rent a car in many countries, you need an [international driving permit] with your own license.|在許多國家租車，除了本國駕照還需要國際駕照。|emergency exit;exchange rate
+My [international driving permit] shows the police abroad that I'm allowed to drive.|我的國際駕照可以向國外警察證明我有資格開車。|work permit;boarding pass
+Get an [international driving permit] before your trip if you plan to drive overseas.|如果打算在國外開車，出發前要先申請國際駕照。|entrance ticket;aisle seat
 
 @breathalyzer|n.|酒測器；酒精測試器|3
 The police officer asked him to blow into a [breathalyzer] to check for alcohol.|警察要他對著酒測器吹氣，檢測有沒有喝酒。|speedometer;horn
@@ -1891,13 +2012,16 @@ Every car older than ten years is tested twice a year to make sure it's still [r
 We spent a month repairing the old jeep to make it [roadworthy] again.|我們花了一個月修理那輛舊吉普車，讓它又能安全上路。|abandoned;oncoming
 
 # ── 租車、買車 ──
-@rental|n./adj.|租賃（的）；租來的車|2
+@rental|n./adj.|租賃（的）；租來的車|2|travel
 We returned the [rental] car to the airport with a full tank.|我們把租來的車加滿油，開回機場還。|stolen;oncoming
 The [rental] costs 1,800 dollars a day, including basic insurance.|租車一天 1,800 元，含基本保險。|parking ticket;road sign
 Is there a car [rental] office near the station? We only need one for two days.|車站附近有租車行嗎？我們只需要租兩天。|wash;crash
 Take photos of the [rental] before you drive it away, so they can't blame you for old scratches.|把租來的車開走之前先拍照，免得舊刮痕算在你頭上。|driver's license;traffic light
 Our own car is being repaired, so I'm driving a [rental] this week.|我們自己的車送修了，所以這星期我開租來的車。|wreck;trailer
 The [rental] agreement says that only the person who signed may drive.|租車合約上寫著，只有簽約人可以駕駛。|peace;oncoming
+Let's pick up our [rental] car at the airport and return it on Sunday.|我們在機場取租來的車，星期天再歸還。|police;racing
+The shop has ski [rentals], so you don't need to buy your own equipment.|這家店有滑雪用具出租，所以你不用自己買裝備。|race;accident
+Fill up the [rental] before you give it back, or the company will charge you for gas.|還車前先把租來的車加滿油，不然租車公司會跟你收油錢。|passport;suite
 
 @test drive|n.|試駕|2
 Take the car for a [test drive] before you decide to buy it.|決定買車之前，先去試駕看看。|car wash;tune-up
@@ -2038,3 +2162,222 @@ You can't [hail] a taxi on this street; use the app or go to the taxi stand.|這
 We [hailed] a cab outside the station and reached the hotel in ten minutes.|我們在車站外攔了計程車，十分鐘就到飯店。|tow;inflate
 He [hailed] a passing taxi, but the driver didn't see him wave.|他向一輛經過的計程車招手，但司機沒看到。|steer;tow
 In some cities, drivers won't stop if you [hail] them from across the road.|在某些城市，你隔著馬路招手，司機是不會停的。|overtake;tow
+
+@car accident|n.|車禍|1
+Two people were hurt in a [car accident] at the intersection this morning.|今天早上那個路口發生車禍，有兩個人受傷。|road sign;driver's license
+He broke his leg in a [car accident] when a truck ran a red light.|一輛卡車闖紅燈，他在那場車禍中摔斷了腿。|parking ticket;traffic light
+Call the police right away if you see a serious [car accident] on the highway.|在高速公路上看到嚴重車禍時，請馬上報警。|gas station;toll booth
+Heavy rain and high speed caused the [car accident], according to the police report.|根據警方報告，這起車禍是大雨和車速過快造成的。|parking ticket;gas station
+My neck still hurts from the [car accident] we had last month.|上個月我們出了車禍，我的脖子到現在還在痛。|parking ticket;driver's license
+Nobody was injured in the [car accident], but both front bumpers were badly damaged.|這起車禍沒有人受傷，但兩輛車的前保險桿都嚴重損壞。|traffic light;speed limit
+
+@walk|v./n.|走路；步行|1
+The station is only five minutes away, so let's [walk] instead of taking a taxi.|車站只要五分鐘就到，我們走路去，不要搭計程車。|park;tow
+My car is in the garage, so I have to [walk] to work this week, and my feet hurt.|我的車在修車廠，這星期得走路上班，走得腳很痛。|refuel;tow
+Please don't [walk] in the bike lane; use the sidewalk like the other pedestrians.|請不要走在自行車道上，和其他行人一樣走人行道。|refuel;honk
+It's a ten-minute [walk] from the parking lot to the office, so wear comfortable shoes.|從停車場到辦公室要走十分鐘，所以穿雙舒服的鞋子。|toll;fuel
+She hurt her knee and can't [walk] up the stairs without help.|她膝蓋受傷，沒有人幫忙就走不上樓梯。|steer;overtake
+We ran out of gas and [walked] two kilometers along the road to the nearest gas station.|我們車子沒油了，沿著路走了兩公里才到最近的加油站。|park;brake
+
+@stop|v./n.|停止；停下；站牌|1|verb
+You must [stop] when the light turns red, even if no other car is coming.|紅燈亮了就必須停車，就算沒有其他車過來也一樣。|accelerate;overtake
+The bus didn't [stop] for us; it just drove past while we were waving.|公車沒有停下來載我們，我們揮手時它就直接開過去了。|start;crash
+Get off at the next [stop] and walk back one block to the museum.|請在下一站下車，再往回走一個街口就到博物館。|lane;highway
+Suddenly a dog ran into the road, and I had to [stop] the car quickly.|突然有隻狗跑到馬路上，我只好趕快把車停下來。|rent;wash
+There is a bus [stop] with a small bench and a timetable outside our building.|我們大樓外面有個公車站牌，旁邊有一張小長椅和時刻表。|driver;engine
+The brakes failed, so the driver couldn't [stop] and hit the wall.|煞車失靈，司機停不下來，撞上了牆。|start;honk
+He [stopped] smoking ten years ago and has been much healthier since then.|他十年前戒了菸，從此健康多了。|begin;continue
+We [stopped] at a small café on the way to buy some sandwiches.|我們途中在一家小咖啡館停下來買三明治。|reach;visit
+The rain has [stopped], so we can go out without an umbrella.|雨停了，我們可以不帶傘出門。|start;fall
+
+@left|n./adj.|左邊（的）|1
+Don't turn right here; the hospital is on the [left], next to the school.|這裡不要右轉，醫院在左邊，學校旁邊。|right;top
+In Taiwan, the driver sits on the [left] side of the car.|在台灣，駕駛座在車子的左側。|right;rear
+In the UK, people drive on the [left], so be careful when you cross the street.|英國是靠左行駛，所以過馬路時要小心。|right;bottom
+My right hand was on the gear lever, and my [left] hand was on the wheel.|我的右手放在排檔桿上，左手握著方向盤。|front;back
+The clutch is the pedal on the far [left], beside the brake.|離合器是最左邊那個踏板，就在煞車旁邊。|right;top
+To let faster cars pass on your [left], move over into the right lane.|要讓較快的車從左邊超車，就移到右側車道。|right;bottom
+
+@right#1|n./adj.|右邊（的）|1
+The bank isn't on the left; it's the tall building on the [right].|銀行不在左邊，是右邊那棟高樓。|left;top
+In most countries, people drive on the [right], but in Japan they drive on the left.|大多數國家靠右行駛，但日本是靠左。|left;top
+Use your [right] foot for both the gas pedal and the brake in an automatic car.|開自排車時，油門和煞車都用右腳踩。|left;rear
+The exit is on the [right], so move out of the left lane now.|出口在右邊，所以現在就離開左側車道。|left;bottom
+In Taiwan, the passenger in front sits on the [right], next to the driver.|在台灣，前座乘客坐在駕駛右邊。|left;rear
+The left mirror is fine, but someone hit the [right] one in the parking lot.|左邊的後照鏡沒事，但右邊那支在停車場被人撞了。|left;upper
+
+@red light|n.|紅燈|2
+He got a ticket because he drove through a [red light] without stopping.|他沒停車就闖紅燈，被開了罰單。|green light;gas station
+You have to wait at the [red light] until it turns green.|你必須在紅燈前等到變綠燈。|green light;toll booth
+The camera at this corner takes a photo of any car that runs a [red light].|這個路口的攝影機會拍下所有闖紅燈的車。|seat belt;green light
+While we were stopped at a [red light], a scooter hit us from behind.|我們在等紅燈時，一台機車從後面撞上來。|green light;speed limit
+The [red light] at this intersection lasts ninety seconds, so many drivers turn off their engines.|這個路口的紅燈長達九十秒，所以很多駕駛會熄火。|speed limit;green light
+Turning right on a [red light] is illegal in Taiwan unless a sign allows it.|在台灣，除非有標誌許可，否則紅燈右轉是違法的。|green light;seat belt
+
+@passenger seat|n.|副駕駛座；乘客座|2
+My wife sat in the [passenger seat] and read the map while I drove.|我開車時，太太坐在副駕駛座看地圖。|driver's seat;trunk
+Small children should ride in the back, not in the front [passenger seat].|小孩應該坐後座，不要坐前面的副駕駛座。|driver's license;steering wheel
+I put my bag on the empty [passenger seat] beside me and started the engine.|我把包包放在旁邊空著的副駕駛座上，然後發動引擎。|driver's seat;windshield
+Can you adjust the [passenger seat]? Your legs are touching the glove box in front of you.|你能調一下副駕駛座嗎？你的腿都碰到前面的置物箱了。|driver's seat;rearview mirror
+He opened the door on the other side, got into the [passenger seat], and told me to drive.|他打開另一側的門，坐進副駕駛座，叫我開車。|driver's seat;glove box
+An airbag in the dashboard protects whoever sits in the front [passenger seat].|儀表板裡的安全氣囊會保護坐在副駕駛座的人。|roof rack;spare tire
+
+@car sick|adj.|暈車的|2
+I get [car sick] on mountain roads, so I need to sit in the front.|我走山路會暈車，所以得坐前面。|locked out;fuel-efficient
+Don't read on your phone during the ride, or you will feel [car sick].|搭車時不要看手機，不然會暈車。|fuel-efficient;second-hand
+Our son was [car sick] and threw up in the back seat twice.|我們兒子暈車，在後座吐了兩次。|second-hand;speeding
+Open the window a little if you're [car sick]; fresh air helps your stomach settle.|如果你暈車，把窗戶打開一點，新鮮空氣會讓胃舒服些。|jet-lagged;speeding
+She never gets [car sick] when she drives, only when she is a passenger.|她自己開車時從不暈車，只有當乘客時才會。|jet-lagged;homesick
+The road had so many turns that half the people on the bus got [car sick].|這條路彎道太多，車上有一半的人都暈車了。|jet-lagged;homesick
+
+@no parking|phr.|禁止停車|2
+The sign says "[No parking]," so leave your car in the garage across the street.|牌子上寫「禁止停車」，所以把車停到對面的停車場吧。|no smoking;for rent
+There is [no parking] in front of the fire station; cars left there will be towed.|消防局前面禁止停車，停在那裡的車會被拖走。|no smoking;no entry
+A red line along the curb means [no parking] at any time.|路邊畫紅線表示任何時間都禁止停車。|for sale;keep right
+He ignored the "[No parking]" sign and came back to find his car had been towed.|他不理會「禁止停車」的牌子，回來時發現車被拖走了。|for rent;no smoking
+It's a [no parking] zone, so you can drive through but you can't leave the car here.|這裡是禁止停車區，可以開過去，但不能把車留在這裡。|no entry;duty-free
+On market days, the whole street is [no parking] so that trucks can unload along the curb.|市集日整條街禁止停車，讓貨車可以在路邊卸貨。|no entry;for sale
+
+@out of gas|phr.|沒油了|2
+We ran [out of gas] because nobody checked the fuel gauge before the trip.|我們車子沒油了，因為出發前沒人看油表。|out of date;out of focus
+The scooter is [out of gas], so I have to push it to the gas station.|機車沒油了，我得把它推到加油站。|out of stock;out of date
+The needle is on E; we'll be [out of gas] in a few kilometers.|指針已經到 E 了，再幾公里我們就會沒油。|out of stock;out of focus
+The engine isn't broken; the car is just [out of gas], so fill the tank.|引擎沒壞，車子只是沒油了，把油箱加滿就好。|out of order;out of control
+If you run [out of gas] on the freeway, you can call for a small can of fuel.|如果在高速公路上沒油，你可以打電話請人送一小桶油來。|out of tune;out of stock
+Their truck was [out of gas], and the next place to refuel was fifty kilometers away.|他們的卡車沒油了，而下一個加油的地方在五十公里外。|out of date;out of tune
+
+@green light|n.|綠燈；許可|2
+Wait for the [green light] before you cross; the red one is still on.|過馬路前要等綠燈，現在還是紅燈。|red light;traffic jam
+When you get a [green light], check both sides and then drive on.|綠燈時，先看看左右兩邊再往前開。|red light;parking ticket
+The manager gave us the [green light], so we can start building the prototype today.|經理准許了，所以我們今天就可以開始做原型機。|red light;speed limit
+The driver ahead was looking at his phone and didn't notice the [green light], so I honked.|前面的駕駛在看手機，沒注意到綠燈，所以我按了喇叭。|red light;spare tire
+We can't sign the contract until the legal team gives it the [green light].|法務團隊還沒點頭之前，我們不能簽這份合約。|red light;flat tire
+I had a [green light], but the other car ran a red one and hit my door.|我是綠燈，但另一輛車闖紅燈撞上我的車門。|red light;detour
+
+@heavy traffic|n.|車流量大|2
+We were stuck in [heavy traffic] for an hour and missed the start of the meeting.|我們在車陣裡塞了一小時，錯過了會議開頭。|car wash;detour
+Leave before seven to avoid the [heavy traffic] around the bridge at rush hour.|七點前出發，避開尖峰時間橋附近的大量車潮。|spare tire;driver's license
+It normally takes twenty minutes, but in [heavy traffic] it can take over an hour.|平常只要二十分鐘，但車多時可能要一個多小時。|street light;car insurance
+The road surface is worn out because of [heavy traffic], mostly trucks from the port.|這條路因為車流量大而磨損，大多是港口來的卡車。|road sign;street light
+I don't like driving in [heavy traffic], with cars moving slowly on every side.|我不喜歡在車多的時候開車，四面八方都是緩慢移動的車。|empty road;road sign
+Expect [heavy traffic] on the freeway this weekend, as everyone is going home for the holiday.|這個週末大家都要返鄉過節，高速公路預計車流量很大。|driving test;flat tire
+
+@traffic police|n.|交通警察|2
+The [traffic police] stopped him and gave him a ticket for speeding.|交通警察把他攔下來，因為超速開了罰單。|taxi driver;mechanic
+When the signals failed, the [traffic police] stood in the intersection and directed the cars.|號誌故障時，交通警察站在路口指揮車輛。|car dealer;mechanic
+The [traffic police] will check drivers for alcohol on this road tonight.|今晚交通警察會在這條路上對駕駛做酒測。|mechanic;car dealer
+Show your license to the [traffic police] when they pull you over.|交通警察攔下你時，要出示駕照。|passenger;pedestrian
+After the crash, the [traffic police] measured the skid marks and took our statements.|車禍後，交通警察量了煞車痕，並幫我們做筆錄。|taxi driver;pedestrian
+The [traffic police] had his car towed because it was blocking the fire lane.|交通警察把他的車拖走，因為車子擋住了消防通道。|passenger;tour guide
+
+@traffic violation|n.|交通違規|2
+Running a red light is a serious [traffic violation] and can cost you a lot.|闖紅燈是嚴重的交通違規，可能要罰很多錢。|traffic jam;traffic light
+He was fined for three [traffic violations] last year, including speeding twice.|他去年因為三次交通違規被罰，其中兩次是超速。|road sign;traffic jam
+Using a phone while you are driving is a [traffic violation] in most countries.|在大多數國家，開車時使用手機是交通違規。|driving test;speed limit
+You can pay the fine for a [traffic violation] online or at a convenience store.|交通違規的罰款可以上網繳，也可以到便利商店繳。|traffic light;driving lesson
+Too many [traffic violations] within a year, and you may lose your license.|一年內交通違規太多次，駕照可能會被吊銷。|road sign;traffic cone
+The camera recorded the [traffic violation]: a truck making an illegal U-turn.|攝影機錄下了這起交通違規：一輛卡車違規迴轉。|road sign;traffic jam
+
+@diesel engine|n.|柴油引擎|2
+A [diesel engine] has no spark plugs; it burns fuel by compressing hot air.|柴油引擎沒有火星塞，它是靠壓縮熱空氣來點燃燃料。|gasoline engine;brake pad
+Most large trucks use a [diesel engine] because it gives strong torque at low speed.|大型卡車多半用柴油引擎，因為低轉速時扭力大。|roof rack;spark plug
+Never put gasoline in a [diesel engine], or you may damage the fuel system.|絕對不要把汽油加進柴油引擎，否則可能損壞供油系統。|gasoline engine;child seat
+The [diesel engine] in this excavator also drives the hydraulic pump.|這台挖土機的柴油引擎也負責帶動液壓泵。|parking brake;side mirror
+Black smoke from a [diesel engine] often means that too much fuel is being injected.|柴油引擎冒黑煙，通常表示噴油量過多。|car battery;tire
+The backup generator runs on a [diesel engine], so check its fuel tank every month.|備用發電機用柴油引擎運轉，所以每個月要檢查油箱。|solar panel;car battery
+
+@electric scooter|n.|電動機車；電動滑板車|2
+My [electric scooter] needs no gas; I just plug it in at home every night.|我的電動機車不用加油，每天晚上在家插電就好。|diesel engine;gas station
+You can swap the battery of your [electric scooter] at a station in less than a minute.|你可以在換電站幫電動機車換電池，不到一分鐘就好。|gasoline engine;escalator
+He folds up his [electric scooter] and takes it with him on the train.|他把電動滑板車折起來，帶著上火車。|pickup truck;charging station
+Wear a helmet when you ride an [electric scooter], even for a short trip.|騎電動機車時要戴安全帽，短程也一樣。|electric motor;escalator
+The [electric scooter] is so quiet that people often don't hear it coming behind them.|電動機車非常安靜，人們常常沒聽到它從後面過來。|sports car;speed bump
+She rides her [electric scooter] to work and charges it under her desk.|她騎電動滑板車上班，在辦公桌下充電。|minivan;pickup truck
+
+@bus driver|n.|公車司機|2
+The [bus driver] waited for the old man to sit down before he drove away.|公車司機等老先生坐好才開車。|bus stop;pedestrian
+Ask the [bus driver] to tell you when we reach the museum stop.|請公車司機在到博物館站時告訴你。|pedestrian;car dealer
+The [bus driver] closed the doors and announced the next stop to the passengers.|公車司機關上車門，向乘客廣播下一站。|bus lane;traffic police
+Forty passengers were safe because the [bus driver] braked in time.|公車司機及時煞車，四十名乘客平安無事。|bus stop;bus lane
+You need a special license to become a [bus driver], since you carry so many passengers.|當公車司機需要專門的駕照，因為要載很多乘客。|passenger;mechanic
+As I got off at my stop, I thanked the [bus driver] through the front door.|我到站下車時，從前門向公車司機說謝謝。|mechanic;bus lane
+
+@seat cover|n.|椅套|2
+Coffee got on the [seat cover], so I took it off and washed it.|咖啡灑到椅套上，所以我把它拆下來洗。|seat belt;side mirror
+I bought a leather [seat cover] to protect the driver's seat from dirt.|我買了一個皮革椅套，保護駕駛座不被弄髒。|car key;floor mat
+The [seat covers] are too small, so they don't fit over the headrests.|這些椅套太小，套不住頭枕。|seat belt;tire
+Our dog's hair is all over the back seat, so we need a waterproof [seat cover].|後座都是我們家狗的毛，所以需要一個防水椅套。|dashcam;hubcap
+In summer, a cotton [seat cover] feels much cooler on your legs than leather.|夏天時，棉質椅套貼著腿比皮革涼爽多了。|sun visor;roof rack
+Choose [seat covers] with an opening on the side so that the airbag can still work.|選側邊有開口的椅套，安全氣囊才能正常作用。|floor mat;license plate
+
+@windshield washer fluid|n.|雨刷水|2
+The spray nozzles are dry, so we need to add [windshield washer fluid].|噴嘴噴不出水了，我們需要補充雨刷水。|brake fluid;engine oil
+Pour [windshield washer fluid] into the tank with the blue cap to clean the glass.|把雨刷水倒進藍色蓋子的水箱，用來清潔玻璃。|engine oil;coolant
+In cold countries, use [windshield washer fluid] that won't freeze when you spray it on the glass.|在寒冷的國家，要用噴到玻璃上不會結冰的雨刷水。|power steering fluid;engine oil
+Insects were stuck on the glass, so I used the wipers and plenty of [windshield washer fluid].|玻璃上黏了很多蟲，所以我開雨刷，噴了很多雨刷水。|brake fluid;gasoline
+I pulled the wiper lever to spray, but there was no [windshield washer fluid] left.|我拉雨刷撥桿要噴水，但雨刷水已經沒了。|coolant;diesel
+Plain water can replace [windshield washer fluid] for a day, but it won't remove oily dirt from the glass.|清水可以暫時代替雨刷水一天，但去不掉玻璃上的油垢。|brake fluid;diesel
+
+@dead battery|n.|（汽車）沒電的電池|2
+The car won't start because of a [dead battery]; can you bring the jumper cables?|車子因為電池沒電發不動，你能把跨接線拿來嗎？|flat tire;full tank
+I left the headlights on all night and woke up to a [dead battery].|我的大燈整晚沒關，早上起來電瓶就沒電了。|flat tire;parking ticket
+You can start a car with a [dead battery] by connecting it to another car's battery.|把沒電的電瓶接到另一輛車的電瓶上，就能發動車子。|broken windshield;flat tire
+When I turned the key, I heard only a click, a typical sign of a [dead battery].|我轉動鑰匙時只聽到喀一聲，這是電池沒電的典型徵兆。|full tank;worn tire
+The mechanic tested the [dead battery] and said it could no longer hold a charge.|技師檢測了那顆沒電的電池，說它已經蓄不了電。|flat tire;broken windshield
+If you don't drive for months, you may come back to a [dead battery] and no lights at all.|如果幾個月不開車，回來時可能會發現電瓶沒電，燈全都不亮。|full tank;flat tire
+
+@lane departure warning|n.|車道偏離警示|2
+The [lane departure warning] beeps when you cross the white line without signaling.|沒打方向燈就跨越白線時，車道偏離警示會發出嗶聲。|parking brake;fuel gauge
+I was falling asleep and drifting to the left when the [lane departure warning] woke me up.|我快睡著、車子往左偏時，車道偏離警示把我叫醒了。|fuel gauge;cruise control
+A camera behind the windshield reads the road markings for the [lane departure warning].|擋風玻璃後方的攝影機會讀取路面標線，供車道偏離警示使用。|low-fuel warning;child lock
+On narrow roads the [lane departure warning] goes off constantly because the tires keep touching the lines.|在窄路上輪胎一直壓到線，所以車道偏離警示響個不停。|low-fuel warning;seat belt reminder
+The [lane departure warning] doesn't work well when snow covers the painted lines.|標線被雪蓋住時，車道偏離警示就不太管用。|seat belt reminder;parking brake
+Use your turn signal before changing lanes, and the [lane departure warning] will stay silent.|變換車道前先打方向燈，車道偏離警示就不會響。|low-fuel warning;seat belt reminder
+
+@adaptive cruise control|n.|主動式定速；自適應巡航|2
+With [adaptive cruise control], the car slows down by itself when the vehicle ahead slows down.|有了主動式定速，前車減速時，車子會自動跟著減速。|power steering;child lock
+I set the speed to 100, and [adaptive cruise control] kept a safe distance from the truck ahead.|我把速度設在 100，自適應巡航會和前面的卡車保持安全距離。|parking assistance;power steering
+[Adaptive cruise control] uses radar to measure the distance to the car in front.|自適應巡航用雷達測量和前車的距離。|central locking;power steering
+On long highway trips, [adaptive cruise control] gives my right foot a rest from the gas pedal.|長途開高速公路時，自適應巡航讓我的右腳不用一直踩油門。|navigation;central locking
+Turn on [adaptive cruise control] and the car will speed up again once the lane is clear.|開啟主動式定速，前方車道淨空後車子就會再加速。|air conditioning;central locking
+Mud on the front radar sensor can make [adaptive cruise control] stop following the car ahead.|前方雷達感測器沾到泥巴，可能會讓自適應巡航無法跟著前車。|power steering;air conditioning
+
+@kilometers per hour|phr.|時速…公里|2
+The speed limit near the school is thirty [kilometers per hour].|學校附近的速限是時速三十公里。|beats per minute;liters per minute
+He was driving at 140 [kilometers per hour] when the police camera caught him.|他以時速 140 公里行駛時，被警方的測速照相拍到。|miles per gallon;liters per minute
+At one hundred [kilometers per hour], it takes about half an hour to travel fifty kilometers.|時速一百公里的話，開五十公里大約要半小時。|meters per second;miles per gallon
+The typhoon is moving north at fifteen [kilometers per hour], about as fast as a bicycle.|颱風以時速十五公里往北移動，大約和腳踏車一樣快。|liters per minute;miles per gallon
+An American car may show miles instead of [kilometers per hour] on the speedometer.|美國車的時速表上可能顯示英里，而不是時速公里。|liters per minute;beats per minute
+The electric scooter has a top speed of 45 [kilometers per hour], so it's not allowed on the freeway.|這台電動機車最高時速 45 公里，所以不能上高速公路。|miles per gallon;meters per second
+
+@keep right|phr.|靠右（行駛）|2
+In Taiwan, drivers [keep right], so the steering wheel is on the left side.|台灣是靠右行駛，所以方向盤在左邊。|keep left;pull over
+Slower traffic should [keep right] so that faster cars can pass on the left.|慢車應該靠右，讓快車從左邊超車。|keep left;speed up
+The road narrows ahead: there is a hole on the left side, so [keep right].|前方道路變窄，左側有坑洞，請靠右行駛。|keep left;turn left
+The arrow on the sign points to the right of the island, telling drivers to [keep right].|標誌上的箭頭指向分隔島右側，告訴駕駛要靠右行駛。|keep left;pull over
+If you come from Japan, where people drive on the left, remember to [keep right] here.|如果你來自靠左行駛的日本，記得在這裡要靠右。|keep left;back up
+Your exit is on the right, so [keep right] when the highway divides into two.|你的出口在右邊，所以高速公路分岔時請靠右。|keep left;make a U-turn
+
+@electronic toll collection|n.|電子收費（ETC）|2
+With [electronic toll collection], drivers pay for the freeway without stopping at a booth.|有了電子收費，駕駛不用在收費站停車就能付高速公路通行費。|parking assistance;roadside assistance
+[Electronic toll collection] reads a small tag on your windshield and charges your account.|電子收費系統會讀取擋風玻璃上的小標籤，從你的帳戶扣款。|car insurance;roadside assistance
+Toll booths were removed after [electronic toll collection] was introduced on all freeways.|所有國道實施電子收費後，收費站就拆除了。|public transportation;roadside assistance
+Rental cars here use [electronic toll collection], and the freeway charges are added to your bill.|這裡的租車使用電子收費，高速公路的費用會加到你的帳單上。|parking assistance;emergency braking
+Since [electronic toll collection] began, cars no longer line up to hand cash to toll workers.|電子收費上路後，車輛不必再排隊把現金交給收費員。|driver education;emergency braking
+The gantry above the road photographs license plates for [electronic toll collection].|道路上方的門架會拍下車牌，用於電子收費。|driver education;parking assistance
+
+@fuel injector|n.|噴油嘴|2
+A [fuel injector] sprays a fine mist of gasoline into the engine.|噴油嘴把汽油以細霧噴進引擎。|spark plug;brake disc
+One [fuel injector] is clogged, so that cylinder isn't getting enough gasoline.|有一支噴油嘴堵住了，所以那個汽缸得不到足夠的汽油。|spark plug;brake pad
+Dirty fuel can block the tiny holes in a [fuel injector].|髒的燃油會堵住噴油嘴上的小孔。|timing belt;spark plug
+The engine computer decides how long each [fuel injector] stays open to spray.|引擎電腦決定每支噴油嘴開啟噴油的時間。|timing belt;dipstick
+A leaking [fuel injector] lets extra diesel drip into the cylinder.|漏油的噴油嘴會讓多餘的柴油滴進汽缸。|radiator;brake disc
+The mechanic cleaned each [fuel injector] with ultrasound until the spray pattern was even.|技師用超音波清洗每支噴油嘴，直到噴霧形狀均勻。|brake pad;timing belt
+
+@dipstick|n.|油尺|2
+Pull out the [dipstick], wipe it clean, and put it back in to check the oil level.|拔出油尺擦乾淨再插回去，檢查機油量。|spark plug;seat belt
+The oil should be between the two marks on the [dipstick].|機油應該在油尺的兩條刻度之間。|air filter;license plate
+Only the tip of the [dipstick] was wet, so we added half a liter of oil.|只有油尺尖端沾到油，所以我們加了半公升機油。|steering wheel;brake pad
+Park on flat ground before you read the [dipstick], or the oil level will look wrong.|看油尺前要停在平地上，否則油位會看不準。|speedometer;road sign
+Many new cars have no [dipstick]; an electronic sensor measures the oil instead.|很多新車沒有油尺，改用電子感測器量機油。|side mirror;brake pedal
+The oil on the [dipstick] looked black and thick, so it was time to change it.|油尺上的機油又黑又稠，該換油了。|gas pedal;headlight

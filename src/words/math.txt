@@ -56,21 +56,27 @@ The bottom number of a fraction is called the [denominator].|分數下面的數�
 To add 1/2 and 1/3, change them to a common [denominator] of 6.|要把 1/2 和 1/3 相加，先把分母通分成 6。|numerator;average
 If the [denominator] gets bigger and the top stays the same, the value gets smaller.|如果分母變大、分子不變，數值就會變小。|numerator;product
 
-@percentage|n.|百分比|1
+@percentage|n.|百分比|1|qc
 What [percentage] of the parts passed the test, 90 or 95?|通過測試的零件占百分之幾，90 還是 95？|average;quotient
 Multiply the fraction by 100 to get the [percentage].|把分數乘以 100，就得到百分比。|denominator;square root
 Show the scrap as a [percentage], such as 2.5%, not as a number of parts.|報廢請用百分比表示，例如 2.5%，不要用件數。|fraction;sum
 Only a small [percentage] of customers, about 3%, asked for a refund.|只有一小部分的顧客，大約 3%，要求退款。|majority;multiple
 The [percentage] of carbon in this steel is 0.45%.|這種鋼的含碳百分比是 0.45%。|remainder;average
 When you write 0.6 as a [percentage], you get 60%.|把 0.6 寫成百分比，就是 60%。|decimal;fraction
+A large [percentage] of the rejects, nearly 80%, came from one old machine.|很大比例的退件，將近 80%，來自同一台舊機器。|caliper;tolerance
+Divide the number of bad parts by the total and multiply by 100 to get a [percentage].|把不良品數除以總數，再乘以 100，就得到百分比。|diameter;checklist
+Report the defects as a [percentage], because 5 bad parts out of 10 is not like 5 out of 10,000.|不良要用百分比回報，因為 10 件中有 5 件不良，跟 10,000 件中有 5 件不一樣。|weight;certificate
 
-@percent|n./adv.|百分之…|1
+@percent|n./adv.|百分之…|1|news
 Ten [percent] of 200 is 20.|200 的百分之十是 20。|times;degree
 With a 25 [percent] discount, you pay 75 dollars for a 100-dollar item.|打七五折的話，100 元的東西只要付 75 元。|degree;times
 The pump had lost 30 [percent] of its flow, so we replaced it.|泵浦的流量少了百分之三十，所以我們把它換掉了。|degree;kilogram
 Half of something is the same as 50 [percent] of it.|某個東西的一半，就等於它的百分之五十。|times;dozen
 The efficiency of a machine can never be more than 100 [percent].|機器的效率絕對不可能超過百分之百。|watt;degree
 Sales rose from 100 to 120 units, an increase of 20 [percent].|銷量從 100 台增加到 120 台，成長了百分之二十。|percentage point;times
+Inflation slowed to 2.5 [percent], close to the central bank's goal.|通膨放緩到百分之 2.5，接近央行的目標。|dollar;ton
+More than 60 [percent] of the firm's sales come from Europe, and the rest from Asia.|公司超過百分之 60 的營收來自歐洲，其餘來自亞洲。|dollar;kilogram
+Shares closed eight [percent] lower after the lawsuit was announced.|訴訟消息公布後，股價收盤下跌百分之八。|kilometer;ton
 
 @sum|n.|總和；和|1
 The [sum] of 8 and 5 is 13.|8 和 5 的和是 13。|product;difference
@@ -184,13 +190,16 @@ This one costs $50, five [times] as much as the $10 one.|這個要 50 元，是 
 For the same volume, steel is about three [times] as heavy as aluminum.|體積相同時，鋼的重量大約是鋁的三倍。|percent;half
 The safety factor is 4, so the rope can hold four [times] the rated load.|安全係數是 4，所以這條繩索能承受額定負載的四倍。|percent;minus
 
-@twice|adv.|兩倍；兩次|1
+@twice|adv.|兩倍；兩次|1|adv
 A 40 mm pipe is [twice] as wide as a 20 mm one.|40 mm 的管子是 20 mm 管子的兩倍寬。|half;triple
 The 10 kg block is [twice] as heavy as the 5 kg one.|10 公斤的鐵塊是 5 公斤那塊的兩倍重。|equally;half
 Measure each part [twice], once at the top and once at the bottom.|每個零件量兩次，上面一次、下面一次。|half;double
 At [twice] the speed, the kinetic energy is four times higher.|速度變成兩倍時，動能會變成四倍。|half;percent
 200 is [twice] 100.|200 是 100 的兩倍。|half;triple
 If you drive [twice] as fast, the same trip takes half the time.|如果開快一倍，同樣的路程只要一半的時間。|half;equally
+I've seen that movie [twice]: once with my sister and once by myself.|那部電影我看過兩次，一次跟我姊姊，一次自己看。|once;half
+The bus comes [twice] an hour, at ten past and at twenty to.|公車一小時來兩班，十分一班，四十分一班。|once;often
+Rent here is [twice] as high as in my hometown: 20,000 instead of 10,000.|這裡的房租是我老家的兩倍，兩萬元比一萬元。|equally;once
 
 @double|v./adj.|變成兩倍；雙倍的|1
 If you [double] the radius, the area becomes four times larger.|如果半徑變成兩倍，面積就變成四倍。|halve;triple
@@ -437,13 +446,16 @@ The two lines are parallel, so they have the same slope but a different [interce
 The sensor reads 0.3 V with no load, so the line has an [intercept] of 0.3 V.|感測器沒有負載時讀到 0.3 V，所以這條線的截距是 0.3 V。|slope;axis
 You need only the slope and the [intercept] to draw a straight line.|只要有斜率和截距，就能畫出一條直線。|radius;average
 
-@graph|n.|圖；曲線圖|1
+@graph|n.|圖；曲線圖|1|campus
 The [graph] shows a line that rises as the temperature goes up.|圖上有一條線，隨溫度升高而上升。|decimal;unit
 Put time on the horizontal axis of the [graph].|把時間放在圖的橫軸。|equation;formula
 The line on the [graph] goes up, so the pressure is rising.|圖上的線往上走，所以壓力正在上升。|formula;unit
 Draw a [graph] of force against distance.|畫一張力對距離的曲線圖。|sum;unit
 It's easier to see the trend on a [graph] than in a list of numbers.|看圖比看一串數字更容易看出趨勢。|formula;decimal
 The two lines on the [graph] cross at 50°C.|圖上的兩條線在 50°C 相交。|equation;digit
+The [graph] shows how the number of students rose from 2010 to 2020.|這張曲線圖顯示學生人數從 2010 年到 2020 年如何增加。|novel;diploma
+Draw a [graph] with time on the x-axis and temperature on the y-axis.|畫一張圖，x 軸是時間，y 軸是溫度。|map;paragraph
+The line on the [graph] goes up and then becomes flat.|圖上的線先往上升，然後變平。|calculator;essay
 
 @plot#1|v./n.|描點；繪製（圖）；圖|2
 [Plot] the five points on the graph and join them with a line.|把五個點描在圖上，再用線連起來。|solve;weigh
@@ -566,13 +578,16 @@ A number times its [reciprocal] is always 1.|一個數乘以它的倒數，一�
 The [reciprocal] of 0.5 is 2.|0.5 的倒數是 2。|square;percentage
 Zero has no [reciprocal], because you can't divide by zero.|零沒有倒數，因為不能除以零。|square;square root
 
-@inversely|adv.|成反比地；反向地|3
+@inversely|adv.|成反比地；反向地|3|adv
 At a fixed temperature, the gas pressure is [inversely] proportional to the volume.|溫度固定時，氣體壓力和體積成反比。|directly;equally
 At constant power, speed and torque are [inversely] related: one goes up as the other goes down.|功率固定時，轉速和扭矩成反比：一個上升，另一個就下降。|directly;equally
 When x doubles, y falls to half, so y is [inversely] proportional to x.|x 變成兩倍時，y 降為一半，所以 y 和 x 成反比。|directly;slightly
 The travel time is [inversely] proportional to the speed, so going faster takes less time.|行駛時間和速度成反比，所以開越快花的時間越少。|directly;equally
 Price and demand usually move [inversely]: a higher price means fewer sales.|價格和需求通常呈反向變動：價格越高，賣得越少。|together;equally
 The period is [inversely] proportional to the frequency, so a higher frequency has a shorter period.|週期和頻率成反比，所以頻率越高，週期越短。|directly;slightly
+Price and demand often move [inversely]: when one goes up, the other goes down.|價格和需求常呈反向變動，一個上升，另一個就下降。|equally;directly
+Travel time varies [inversely] with speed: drive twice as fast, and it takes half as long.|行車時間和速度成反比：開快一倍，時間就減半。|directly;randomly
+Bond prices are [inversely] linked to interest rates, falling whenever rates rise.|債券價格和利率成反比，利率一升，債券價格就跌。|directly;barely
 
 @absolute value|n.|絕對值|3
 The [absolute value] of −5 is 5.|−5 的絕對值是 5。|reciprocal;square root
@@ -583,13 +598,16 @@ Use the [absolute value] of the error, because plus or minus does not matter her
 The distance of a number from zero is called its [absolute value].|一個數到零的距離叫做它的絕對值。|remainder;square root
 
 # ── 單位 ──
-@unit#1|n.|單位|1
+@unit#1|n.|單位|1|drawing
 The [unit] of force is the newton.|力的單位是牛頓。|formula;sum
 Always write the [unit] after the number, for example 25 mm.|數字後面一定要寫單位，例如 25 mm。|equation;remainder
 What [unit] is this length in, inches or millimeters?|這個長度用的是什麼單位，英吋還是公釐？|angle;formula
 The bar is a common [unit] of pressure in hydraulics.|bar 是液壓常用的壓力單位。|formula;angle
 Both values must be in the same [unit] before you add them.|兩個數值要先換成相同的單位才能相加。|graph;exponent
 A ratio of two lengths has no [unit], because they cancel out.|兩個長度的比沒有單位，因為單位會互相抵消。|numerator;value
+The [unit] on this drawing is the millimeter, so 25 means 25 mm.|這張圖的單位是公釐，所以 25 就是 25 mm。|datum;scale
+The part came out 25.4 times too large because the file used the wrong [unit].|零件大了 25.4 倍，因為檔案用錯了單位。|material;font
+Always write the [unit] after the number, such as mm, kg or MPa.|數字後面一定要寫單位，例如 mm、kg 或 MPa。|name;datum
 
 @conversion|n.|換算；轉換|2
 The [conversion] from inches to millimeters is easy: multiply by 25.4.|英吋換算成公釐很簡單：乘以 25.4。|addition;distance
@@ -599,23 +617,29 @@ After [conversion] to metric, 2 inches becomes 50.8 mm.|換算成公制後，2 �
 Check the [conversion] again: 100°F is about 38°C, not 48°C.|再檢查一次換算：100°F 大約是 38°C，不是 48°C。|percentage;symmetry
 The app does currency [conversion], so I can see the price in Taiwan dollars.|這個 App 可以換算貨幣，所以我能看到台幣價格。|division;subtraction
 
-@imperial|adj.|英制的|3
+@imperial|adj.|英制的|3|drawing
 Feet and pounds are [imperial] units.|英尺和磅是英制單位。|metric;decimal
 The American customer sent an [imperial] drawing, with all sizes in inches.|美國客戶寄來一張英制圖面，所有尺寸都是英吋。|metric;digital
 We need [imperial] wrenches, such as 1/2 inch and 9/16 inch.|我們需要英制扳手，例如 1/2 吋和 9/16 吋。|metric;electric
 The old gauge is [imperial]: it reads in psi, not in bar.|這個舊錶是英制的，讀數是 psi，不是 bar。|metric;negative
 Convert the [imperial] sizes to metric before you order the steel.|訂鋼材之前，先把英制尺寸換算成公制。|decimal;metric
 One mile is an [imperial] unit equal to about 1.6 kilometers.|英里是英制單位，一英里大約等於 1.6 公里。|metric;cubic
+This old American drawing uses [imperial] units, such as inches and pounds.|這張舊的美國圖面使用英制單位，例如英吋和磅。|metric;electrical
+A 1/4-20 UNC screw comes in [imperial] sizes, so it will not fit an M6 hole.|1/4-20 UNC 螺絲屬於英制尺寸，所以配不上 M6 的孔。|metric;digital
+Convert the [imperial] dimensions to millimeters before you send the drawing to our shop.|把圖面交給我們工廠之前，請先將英制尺寸換算成公釐。|metric;angular
 
-@inch|n.|英吋|1
+@inch|n.|英吋|1|drawing
 One [inch] is exactly 25.4 millimeters.|一英吋正好是 25.4 公釐。|foot;centimeter
 A foot has twelve [inches].|一英尺有十二英吋。|meter;centimeter
 My monitor is 27 [inches], measured along the diagonal.|我的螢幕是 27 吋，沿著對角線量。|meter;foot
 The bolt is half an [inch] thick, about 12.7 mm.|這支螺栓粗半英吋，大約 12.7 mm。|meter;foot
 A 10-[inch] pipe is about 25 centimeters across.|10 吋的管子直徑大約 25 公分。|foot;meter
 The drawing says 2 [inches], which is about 5 cm.|圖面上寫 2 英吋，大約是 5 公分。|foot;mile
+One [inch] equals 25.4 mm, so a half is 12.7 mm.|一英吋等於 25.4 mm，所以半英吋是 12.7 mm。|foot;centimeter
+The American drawing is in [inches], so multiply every number by 25.4 to get millimeters.|這張美國圖面以英吋為單位，所以每個數字都要乘以 25.4 才是公釐。|meter;centimeter
+A 3/8-[inch] bolt will not fit an M10 nut, because one is imperial and the other is metric.|3/8 英吋的螺栓配不上 M10 螺帽，因為一個是英制，一個是公制。|kilogram;meter
 
-@millimeter|n.|公釐；毫米|1|weather
+@millimeter|n.|公釐；毫米|1|weather,drawing
 There are ten [millimeters] in one centimeter.|一公分有十公釐。|meter;inch
 One inch is 25.4 [millimeters].|一英吋是 25.4 公釐。|centimeter;meter
 A thousand [millimeters] make one meter.|一千公釐是一公尺。|centimeter;inch
@@ -625,6 +649,9 @@ This coin is about 2 [millimeters] thick, so use it to check the gap.|這枚硬�
 The typhoon brought 600 [millimeters] of rain to the mountains in one day.|颱風一天內為山區帶來 600 毫米的雨量。|degree;percent
 Rainfall is measured in [millimeters], not in liters.|雨量是用毫米計算，不是公升。|degree;percent
 Only two [millimeters] of rain fell last month, so the ground is very dry.|上個月只下了兩毫米的雨，所以地面非常乾燥。|degree;percent
+One [millimeter] is one tenth of a centimeter.|1 公釐是十分之一公分。|kilometer;inch
+Dimensions are in [millimeters], so 1,000 on the drawing equals one meter.|尺寸以公釐為單位，所以圖面上的 1,000 等於一公尺。|inch;kilometer
+There are exactly 25.4 [millimeters] in one inch.|一英吋正好是 25.4 公釐。|meter;gram
 
 @gram|n.|公克|1
 One kilogram is 1,000 [grams].|一公斤是 1,000 公克。|ton;meter
@@ -682,7 +709,7 @@ The frame shakes at a frequency of 35 [hertz].|這個機架以 35 赫茲的頻�
 A 120-[hertz] screen updates the picture 120 times a second.|120 赫茲的螢幕每秒更新畫面 120 次。|decibel;watt
 A wheel that makes 10 turns every second has a frequency of 10 [hertz].|每秒轉 10 圈的輪子，頻率就是 10 赫茲。|newton;kilogram
 
-@rpm|n.|每分鐘轉數（轉速單位）|2|car
+@rpm|n.|每分鐘轉數（轉速單位）|2|car,mech
 The motor turns at 1,450 [rpm].|這顆馬達的轉速是 1,450 rpm。|newton;degree
 At 60 [rpm], the shaft makes exactly one turn every second.|轉速 60 rpm 時，軸正好每秒轉一圈。|hertz;watt
 The spindle speed is 3,000 [rpm], or 50 turns per second.|主軸轉速是 3,000 rpm，也就是每秒 50 轉。|hertz;newton
@@ -692,8 +719,11 @@ The gearbox cuts the motor speed from 1,500 to 300 [rpm].|齒輪箱把馬達轉�
 Shift to a higher gear when the engine reaches 2,500 [rpm].|引擎達到 2,500 轉時，就換到高一檔。|horsepower;gallon
 When the car is stopped, the engine turns at about 800 [rpm].|車子停著時，引擎轉速大約 800 轉。|horsepower;mile
 This motorcycle engine is loud, because it spins at up to 12,000 [rpm].|這顆機車引擎很吵，因為轉速最高可達一萬兩千轉。|kilometer;horsepower
+This bearing may run at up to 12,000 [rpm] with grease.|這顆軸承用潤滑脂時，轉速最高可達 12,000 rpm。|newton;kilogram
+A 30-tooth gear at 600 [rpm] drives a 60-tooth gear at 300.|30 齒的齒輪以 600 rpm 轉動，帶動 60 齒的齒輪以 300 rpm 轉動。|degree;millimeter
+The fan spins at 2,800 [rpm], almost 47 turns every second.|風扇轉速是 2,800 rpm，每秒將近 47 轉。|liter;kilogram
 
-@horsepower|n.|馬力|2|car
+@horsepower|n.|馬力|2|car,mech
 The motor is rated at 10 [horsepower], about 7.5 kilowatts.|這顆馬達的額定功率是 10 馬力，大約 7.5 千瓦。|newton;joule
 One [horsepower] is about 746 watts.|一馬力大約是 746 瓦。|pascal;newton
 This car engine has 150 [horsepower].|這具汽車引擎有 150 馬力。|joule;degree
@@ -703,6 +733,9 @@ We replaced the engine with one that has more [horsepower], so the boat is faste
 This sports car has 500 [horsepower], five times as much as my old hatchback.|這輛跑車有 500 匹馬力，是我那輛舊掀背車的五倍。|legroom;mileage
 A scooter with only eight [horsepower] struggles uphill with two people on it.|只有八匹馬力的機車，載兩個人上坡會很吃力。|rpm;mileage
 More [horsepower] means a higher top speed but usually a bigger fuel bill.|馬力越大極速越高，但油錢通常也越多。|legroom;tread
+We need a motor with more [horsepower], since the 2 hp one stalls under full load.|我們需要馬力更大的馬達，因為 2 hp 那顆在滿載時會停轉。|backlash;noise
+The nameplate gives the output in [horsepower], so multiply by 0.746 to get kilowatts.|銘牌上的輸出是用馬力標示，所以要乘以 0.746 換算成千瓦。|millimeter;kilogram
+This old lathe has a 5-[horsepower] motor, strong enough for heavy cuts in steel.|這台老車床有 5 馬力的馬達，夠力重切削鋼材。|inch;gram
 
 @Celsius|n.|攝氏|1|weather
 Water boils at 100 degrees [Celsius] at sea level.|在海平面，水在攝氏 100 度沸騰。|Fahrenheit;kelvin
@@ -770,45 +803,60 @@ At four o'clock, the hands of a clock make an [obtuse angle].|四點鐘時，時
 A triangle cannot have two [obtuse angles], because their sum would be more than 180 degrees.|三角形不可能有兩個鈍角，因為它們的和會超過 180 度。|acute angle;midpoint
 Open the laptop past 90 degrees, and the screen and keyboard form an [obtuse angle].|把筆電打開超過 90 度，螢幕和鍵盤就形成鈍角。|right angle;acute angle
 
-@triangle|n.|三角形|1
+@triangle|n.|三角形|1|drawing
 A [triangle] has three sides and three angles.|三角形有三個邊和三個角。|rectangle;hexagon
 The sum of the angles in a [triangle] is 180 degrees.|三角形的內角和是 180 度。|square;circle
 Add a diagonal bar to turn the square frame into two [triangles], which are much stiffer.|加一根斜桿，把方框變成兩個三角形，剛性會好很多。|circle;hexagon
 The area of a [triangle] is half the base times the height.|三角形的面積是底乘以高的一半。|rectangle;circle
 The three support points form a [triangle], so the table does not rock.|三個支撐點形成一個三角形，所以桌子不會搖晃。|square;circle
 The warning sign is a yellow [triangle] with three rounded corners.|警告標誌是黃色三角形，三個角是圓的。|circle;square
+A [triangle] has three sides, and its angles add up to 180 degrees.|三角形有三個邊，三個角加起來是 180 度。|rectangle;circle
+The small [triangle] next to the dimension has three corners and shows the revision letter.|尺寸旁邊的小三角形有三個角，裡面標示版次字母。|circle;square
+The rib looks like a [triangle], with one side on the wall, one on the base and one sloping.|這條肋看起來像三角形，一邊靠牆、一邊在底座上、一邊是斜的。|circle;sphere
 
-@rectangle|n.|長方形|1
+@rectangle|n.|長方形|1|drawing
 A [rectangle] has four right angles and two pairs of equal sides.|長方形有四個直角和兩對相等的邊。|triangle;trapezoid
 The sheet is a [rectangle], 1,200 mm long and 800 mm wide.|這張板材是長方形，長 1,200 mm，寬 800 mm。|circle;square
 Multiply the length by the width to get the area of the [rectangle].|把長乘以寬，就得到長方形的面積。|triangle;circle
 An A4 page is a [rectangle], not a square.|A4 紙是長方形，不是正方形。|circle;triangle
 If you unroll the curved side of a cylinder, you get a flat [rectangle].|把圓柱的側面攤開，就是一個平的長方形。|sphere;triangle
 The machine needs a floor space shaped like a [rectangle], 4 m by 2 m.|這台機器需要一塊長方形的地面，4 公尺乘 2 公尺。|circle;square
+Sketch a [rectangle] 80 mm long and 50 mm wide, and then extrude it.|畫一個長 80 mm、寬 50 mm 的長方形，然後擠出。|circle;square
+From the side, a cylinder looks like a [rectangle].|從側面看，圓柱體像一個長方形。|circle;triangle
+The title block is a [rectangle], much wider than it is high.|標題欄是一個長方形，寬度比高度大很多。|circle;square
 
-@rectangular|adj.|長方形的|2
+@rectangular|adj.|長方形的|2|drawing
 The plate is [rectangular], 300 mm by 200 mm.|這塊板子是長方形的，300 mm 乘 200 mm。|circular;triangular
 A normal door is [rectangular], taller than it is wide.|一般的門是長方形的，高比寬大。|spherical;circular
 The oil tank is [rectangular], with flat sides and square corners.|油箱是長方體，側面平整，角是方的。|spherical;conical
 The beam has a [rectangular] cross section, 100 mm high and 50 mm wide.|這根樑的截面是長方形，高 100 mm，寬 50 mm。|circular;triangular
 A [rectangular] table seats six: two on each long side and one at each end.|長方形桌子可以坐六個人：兩個長邊各兩位，兩端各一位。|circular;triangular
 The slot is not round; it is [rectangular], 10 by 4 mm.|這個槽不是圓的，是長方形的，10 乘 4 mm。|circular;conical
+The [rectangular] tube is 60 mm wide and 40 mm high.|這支方管寬 60 mm、高 40 mm。|circular;square
+A [rectangular] plate has four right angles, and one side is longer than the other.|長方形的板有四個直角，而且一邊比另一邊長。|circular;triangular
+Boxes are [rectangular], so they stack without empty space, but round cans do not.|箱子是長方形的，所以堆疊時沒有空隙，圓罐就不行。|spherical;circular
 
-@circular|adj.|圓形的；環狀的|2
+@circular|adj.|圓形的；環狀的|2|drawing
 The plate is [circular], with a diameter of 200 mm.|這塊板子是圓形的，直徑 200 mm。|rectangular;triangular
 The lid is [circular], so you can turn it to any angle and it still fits.|蓋子是圓形的，所以轉到任何角度都還是蓋得上。|rectangular;triangular
 The twelve bolts are placed in a [circular] pattern, all 50 mm from the center.|十二顆螺栓排成圓形，每一顆都離中心 50 mm。|linear;rectangular
 A [circular] saw has a round blade that spins.|圓鋸有一片會旋轉的圓形鋸片。|linear;rectangular
 The robot moves in a [circular] path, always 1 m from the center post.|機器人沿著圓形路徑移動，一直離中心柱 1 公尺。|linear;vertical
 Most pipes have a [circular] cross section.|大部分管子的截面是圓形的。|triangular;conical
+The section of the rod is [circular], so its size is given as a diameter.|這支桿的截面是圓形的，所以尺寸用直徑標示。|rectangular;triangular
+Copy the hole six times in a [circular] pattern around the center of the flange.|把這個孔繞著法蘭中心做六個環狀排列。|spherical;triangular
+A [circular] cover can be put on at any angle because it has no corners.|圓形的蓋子可以用任何角度裝上，因為它沒有角。|square;rectangular
 
-@circle|n.|圓；圓形|1
+@circle|n.|圓；圓形|1|drawing
 The distance around a [circle] is pi times the diameter.|圓的周長是圓周率乘以直徑。|square;triangle
 Every point on a [circle] is the same distance from the center.|圓上的每一點到圓心的距離都相同。|rectangle;triangle
 Draw a [circle] with a radius of 20 mm.|畫一個半徑 20 mm 的圓。|square;triangle
 The bolt holes lie on a [circle] 100 mm in diameter.|螺栓孔分布在直徑 100 mm 的圓上。|square;rectangle
 The horse runs around the pole in a [circle], always at the same distance.|馬繞著柱子跑圓圈，距離一直不變。|triangle;square
 A full [circle] has 360 degrees, and half of it has 180.|一整個圓是 360 度，半圓是 180 度。|hexagon;triangle
+From the front, the pipe looks like a [circle], but from the side it looks like a rectangle.|從正面看，管子像一個圓，但從側面看像一個長方形。|square;triangle
+A [circle] has no corners, and every point on it is the same distance from the center.|圓沒有角，圓上的每一點到圓心的距離都相同。|triangle;rectangle
+Sketch a [circle] with a diameter of 20 mm and extrude it to make a pin.|畫一個直徑 20 mm 的圓，然後擠出成一支銷。|triangle;hexagon
 
 @semicircle|n.|半圓形|3
 Cut a circle in half, and you get two [semicircles].|把圓對半切開，就得到兩個半圓。|triangle;square
@@ -834,13 +882,16 @@ Choose the [polygon] tool and enter 6 to draw a hexagon.|選擇多邊形工具�
 In a regular [polygon], all the sides and angles are equal.|正多邊形的每個邊和每個角都相等。|circle;cylinder
 The more sides a [polygon] has, the more it looks like a circle.|多邊形的邊越多，看起來就越像圓。|sphere;cone
 
-@hexagon|n.|六角形；六邊形|3
+@hexagon|n.|六角形；六邊形|3|drawing
 A [hexagon] has six sides.|六角形有六個邊。|triangle;square
 The bolt head is a [hexagon], so a six-sided wrench fits it.|螺栓頭是六角形，所以要用六角扳手。|circle;triangle
 The cells in a honeycomb are [hexagons], each with six walls.|蜂巢的巢室是六角形，每一格有六面牆。|square;circle
 Each inside angle of a regular [hexagon] is 120 degrees.|正六邊形的每個內角是 120 度。|square;triangle
 Join the corners of a regular [hexagon] to its center, and you get six triangles.|把正六邊形的各個角連到中心，就得到六個三角形。|square;rectangle
 The nut has six flat sides, so from above it looks like a [hexagon].|螺帽有六個平面，所以從上面看像六角形。|circle;square
+The bolt head is a [hexagon], so the wrench has six positions to hold it.|螺栓頭是六角形，所以扳手有六個位置可以夾住它。|triangle;circle
+Draw a [hexagon] with six equal sides for the head of the bolt.|畫一個六邊等長的六角形，當作螺栓頭。|square;triangle
+A [hexagon] with 13 mm across the flats fits a 13 mm wrench and has six corners.|對邊 13 mm 的六角形配 13 mm 的扳手，並且有六個角。|circle;square
 
 @trapezoid|n.|梯形|3
 A [trapezoid] has one pair of parallel sides, and the other two sides lean in.|梯形有一對平行的邊，另外兩邊是斜的。|circle;triangle
@@ -850,29 +901,38 @@ Cut the top off a triangle, parallel to its base, and a [trapezoid] is left.|把
 From the side, the bucket looks like a [trapezoid]: the top is wider than the base.|從側面看，水桶像梯形：上面比底部寬。|rectangle;circle
 The speed graph is a [trapezoid]: it rises, stays flat, and then falls.|速度圖是梯形：先上升、維持平坦，再下降。|rectangle;circle
 
-@sphere|n.|球體|2
+@sphere|n.|球體|2|drawing
 A ball bearing uses small steel [spheres] that roll between two rings.|滾珠軸承用小鋼球在兩個環之間滾動。|cube;cone
 The Earth is not a perfect [sphere]; it is slightly flat at the top and bottom.|地球不是完美的球體，上下兩端有點扁。|cube;cylinder
 Every point on the surface of a [sphere] is the same distance from the center.|球面上的每一點到球心的距離都相同。|cube;cone
 A drop of water in space becomes a [sphere], round in every direction.|水滴在太空中會變成球體，從每個方向看都是圓的。|cylinder;cube
 The probe tip is a small ruby [sphere], so it can touch the part from any side.|測針的尖端是一顆紅寶石小球，所以可以從任何方向接觸零件。|cube;triangle
 A gas tank shaped like a [sphere] has no corners, so the stress is even.|球形的儲氣槽沒有角，所以應力很均勻。|cube;cone
+A [sphere] looks like a circle in the front, top and side views.|球體在前視圖、俯視圖和側視圖中看起來都是圓。|cone;cylinder
+Rotate a half circle around its flat side to model a [sphere].|把半圓繞著它的直邊旋轉，就能做出球體模型。|cube;cone
+The dimension "SØ20" means a [sphere] with a diameter of 20 mm, like a ball.|尺寸「SØ20」表示直徑 20 mm 的球體，就像一顆球。|cone;cube
 
-@cone|n.|圓錐|2
+@cone|n.|圓錐|2|drawing
 An ice cream [cone] is wide at the top and comes to a point at the bottom.|冰淇淋甜筒上面寬，底部是尖的。|cube;cylinder
 The tip of the drill is a [cone] with an angle of 118 degrees.|鑽頭的尖端是 118 度的圓錐。|cube;sphere
 A [cone] has a round base and one sharp point at the top.|圓錐有圓形的底和一個尖頂。|cylinder;cube
 The volume of a [cone] is one third of a cylinder with the same base and height.|圓錐的體積是同底同高圓柱的三分之一。|cube;circle
 The sand fell from the belt and made a pile shaped like a [cone].|沙子從輸送帶落下，堆成圓錐形。|cube;cylinder
 Orange traffic [cones] mark the area where the road is being repaired.|橘色的交通錐標示出道路維修的區域。|sphere;cube
+Turn a right triangle around one of its short sides, and you get a [cone].|把直角三角形繞著一條短邊旋轉，就會得到圓錐。|cylinder;cube
+A [cone] is round at the base and comes to a point at the top.|圓錐的底面是圓的，頂端則是一個尖點。|cylinder;sphere
+The drill leaves a small [cone] at the bottom of a blind hole because its tip is pointed.|鑽頭會在盲孔底部留下一個小圓錐，因為鑽尖是尖的。|cube;cylinder
 
-@cylinder#2|n.|圓柱體|2
+@cylinder#2|n.|圓柱體|2|drawing
 A can of soup is shaped like a [cylinder].|湯罐頭的形狀是圓柱體。|cone;cube
 The volume of a [cylinder] is the area of its round base times its height.|圓柱的體積是圓形底面積乘以高。|cone;sphere
 A [cylinder] has two flat round ends and one curved side.|圓柱有兩個平的圓形端面和一個曲面。|sphere;cube
 A coin is really a very short [cylinder].|硬幣其實是一個很短的圓柱。|cone;sphere
 Cut a [cylinder] straight across, and the cut face is a circle.|把圓柱橫切，切面就是圓形。|cube;triangle
 The bar is a solid [cylinder], 30 mm in diameter and 500 mm long.|這根棒子是實心圓柱，直徑 30 mm，長 500 mm。|sphere;cube
+Extrude a circle, and you get a [cylinder].|把圓擠出，就會得到一個圓柱體。|cube;sphere
+A [cylinder] looks like a circle from the top and a rectangle from the side.|圓柱體從上面看是圓形，從側面看是長方形。|cube;cone
+A round pin is basically a [cylinder] with the same diameter from end to end.|圓銷基本上就是一個從頭到尾直徑都相同的圓柱體。|cone;sphere
 
 @three-dimensional|adj.|立體的；三維的|2
 A cube is a [three-dimensional] shape, but a square is flat.|立方體是立體的形狀，但正方形是平面的。|two-dimensional;horizontal
@@ -882,13 +942,16 @@ The printer builds [three-dimensional] parts layer by layer.|這台印表機一�
 A photo is flat, but the real object is [three-dimensional].|照片是平的，但實物是立體的。|two-dimensional;horizontal
 The CMM moves in X, Y, and Z, so its measurements are [three-dimensional].|三次元量床可以沿 X、Y、Z 移動，所以量測結果是三維的。|two-dimensional;circular
 
-@spiral|n./adj.|螺旋；螺旋形的|3
+@spiral|n./adj.|螺旋；螺旋形的|3|drawing
 The chips come off the drill in long [spirals].|切屑從鑽頭上捲出來，成了長長的螺旋。|sphere;cube
 A [spiral] staircase goes round and round a central post.|螺旋梯繞著中間的柱子一圈一圈往上。|rectangular;horizontal
 The groove on a vinyl record is one long [spiral] from the edge toward the center.|黑膠唱片的溝槽是一條長長的螺旋，從邊緣繞向中心。|diagonal;triangle
 The spring in this old watch is a flat [spiral], wound around the center.|這隻舊錶的彈簧是平的螺旋，繞著中心捲起來。|sphere;triangle
 The tool enters the metal in a [spiral], moving down as it goes around.|刀具以螺旋方式切入金屬，一邊繞圈一邊往下。|diagonal;rectangle
 A [spiral] starts at a center point and gets wider with every turn.|螺旋從中心點開始，每繞一圈就變大一些。|circle;triangle
+Sketch a [spiral] that starts at the center and gets wider with each turn.|畫一條從中心開始、每繞一圈就變大的螺旋線。|square;triangle
+A [spiral] groove in the shaft carries oil around and along it at the same time.|軸上的螺旋溝槽讓油一邊繞著軸、一邊沿著軸流動。|straight;square
+The hose is wound in a [spiral], like the shell of a snail.|軟管捲成螺旋狀，就像蝸牛的殼。|rectangle;corner
 
 @convex|adj.|凸的|3|optic
 A [convex] surface curves outward, like the outside of a ball.|凸面是向外彎的，就像球的外側。|concave;flat
@@ -912,7 +975,7 @@ A [concave] mirror collects parallel light at one point in front of it.|凹面�
 People who cannot see far wear glasses with [concave] lenses.|看不清楚遠處的人，戴的是凹透鏡眼鏡。|convex;opaque
 A [concave] lens spreads light out, so it can never focus sunlight and burn paper.|凹透鏡會把光散開，所以不可能把陽光聚焦來燒紙。|convex;polarized
 
-@curvature|n.|曲率；彎曲程度|3|optic
+@curvature|n.|曲率；彎曲程度|3|optic,drawing
 A straight line has zero [curvature], because it never bends.|直線的曲率是零，因為它完全不彎。|length;area
 The smaller the radius, the greater the [curvature].|半徑越小，曲率就越大。|diameter;circumference
 The robot slows down where the path has a high [curvature], such as a tight turn.|機器人在路徑曲率大的地方會減速，例如急轉彎。|density;weight
@@ -922,6 +985,9 @@ Check the [curvature] of the lens surface; it must match the drawing.|檢查鏡�
 A lens with a stronger [curvature] has a shorter focal length.|曲率較大的透鏡，焦距較短。|transparency;brightness
 A window is flat on both sides, so it has no [curvature] and does not focus light.|窗片兩面都是平的，沒有曲率，所以不會聚光。|thickness;weight
 Heat from the laser changed the [curvature] of the mirror, and the focus moved by 1 mm.|雷射的熱改變了反射鏡的曲率，使焦點移動了 1 mm。|color;frequency
+The smaller the radius of an arc, the greater its [curvature].|圓弧的半徑越小，曲率就越大。|thickness;length
+A flat surface has zero [curvature], while a ball bends the same amount everywhere.|平面的曲率是零，而球面每個地方彎曲的程度都相同。|area;roughness
+CAD shows the [curvature] of the surface in colors, so you can see where it bends sharply.|CAD 用顏色顯示表面的曲率，讓你看出哪裡彎得很急。|hardness;weight
 
 # ── 長度、面積與位置 ──
 @circumference|n.|圓周長|3
@@ -940,13 +1006,19 @@ The punching force depends on the [perimeter] of the hole, because that is how l
 A square with 10 cm sides has a [perimeter] of 40 cm.|邊長 10 公分的正方形，周長是 40 公分。|area;diagonal
 There are cameras all along the [perimeter] of the factory, next to the wall.|工廠周界沿著圍牆都裝了攝影機。|center;radius
 
-@area#1|n.|面積|1
+@area#1|n.|面積|1|hyd,drawing
 The [area] of a 4 m by 5 m room is 20 square meters.|長 5 公尺、寬 4 公尺的房間，面積是 20 平方公尺。|perimeter;volume
 Pressure is force divided by [area].|壓力等於力除以面積。|volume;length
 At the same pressure, a larger piston [area] gives more force.|壓力相同時，活塞面積越大，力就越大。|density;length
 Multiply the length of the plate by its width to get the [area].|把板子的長乘以寬，就得到面積。|perimeter;volume
 If you double the side of a square, its [area] becomes four times larger.|如果正方形的邊長變成兩倍，面積就變成四倍。|perimeter;diagonal
 Heat sinks have many thin fins to give them a large surface [area].|散熱片有很多薄鰭片，讓表面積變大。|volume;density
+Multiply the pressure by the piston [area] to find the force of the cylinder.|把壓力乘以活塞面積，就能算出油壓缸的出力。|speed;weight
+The rod side has a smaller [area], so the cylinder pulls with less force.|有桿側的面積比較小，所以油壓缸拉的力量比較小。|temperature;noise
+Flow divided by piston [area] gives the speed of the cylinder.|流量除以活塞面積，就是油壓缸的速度。|color;weight
+Click on the face, and CAD will show its [area] in square millimeters.|點一下這個面，CAD 就會以平方公釐顯示它的面積。|weight;thickness
+The [area] of a plate measuring 100 by 50 mm is 5,000 mm².|100 x 50 mm 的板子，面積是 5,000 mm²。|thickness;volume
+The larger the piston [area], the more force you get at the same pressure.|活塞面積越大，在相同壓力下得到的力就越大。|roughness;temperature
 
 @cross-sectional area|n.|截面積|3
 The [cross-sectional area] of a 10 mm by 5 mm bar is 50 square millimeters.|10 mm 乘 5 mm 的棒子，截面積是 50 平方公釐。|perimeter;volume
@@ -996,21 +1068,27 @@ The curve on the screen is really ten short straight [segments].|螢幕上的曲
 Each [segment] of the pipe is 6 meters long and has a flange at both ends.|每一段管子長 6 公尺，兩端都有法蘭。|angle;diameter
 The display uses seven [segments] to show each digit.|這種顯示器用七個線段來顯示每個數字。|angle;ratio
 
-@midpoint|n.|中點|2
+@midpoint|n.|中點|2|drawing
 The [midpoint] of a 100 mm line is 50 mm from each end.|100 mm 線段的中點離兩端各 50 mm。|endpoint;edge
 Put the support at the [midpoint] of the beam, the same distance from both ends.|把支撐放在樑的中點，離兩端一樣遠。|edge;corner
 The [midpoint] between 10 and 20 is 15.|10 和 20 的中點是 15。|sum;product
 Snap the new line to the [midpoint] of the edge, so that each half is equal.|把新的線鎖定在邊的中點，讓兩半相等。|corner;endpoint
 A simple beam resting on both ends bends the most at its [midpoint].|兩端支撐的簡支樑，在中點彎得最多。|endpoint;corner
 We stopped for lunch at the [midpoint] of the trip, after 100 of the 200 kilometers.|全程 200 公里，我們開了 100 公里，在中點停下來吃午餐。|origin;endpoint
+The [midpoint] of a 60 mm line is 30 mm from each end.|60 mm 線段的中點離兩端各 30 mm。|corner;angle
+Snap to the [midpoint] of the edge so the new hole is exactly halfway along it.|鎖點到邊線的中點，讓新的孔剛好位在一半的位置。|corner;vertex
+Draw the centerline from the [midpoint] of the top edge to the middle of the bottom edge.|從上邊的中點畫中心線到下邊的正中間。|corner;thickness
 
-@center#1|n.|中心；圓心|1
+@center#1|n.|中心；圓心|1|drawing
 The radius is the distance from the [center] of a circle to its edge.|半徑就是圓心到圓周的距離。|corner;perimeter
 Drill a hole in the [center] of the plate, the same distance from all sides.|在板子的中心鑽一個孔，離每一邊都一樣遠。|corner;edge
 The wheel turns around its [center].|輪子繞著它的中心轉。|edge;circumference
 All the points on the circle are 30 mm from the [center].|圓上的每一點都離圓心 30 mm。|edge;tangent
 The two diagonals of a square cross at the [center].|正方形的兩條對角線在中心相交。|corner;edge
 The bolt holes are 80 mm from the [center] of the flange, all at the same distance.|螺栓孔離法蘭中心 80 mm，每個孔的距離都一樣。|corner;circumference
+The two centerlines cross at the [center] of the hole.|兩條中心線在孔的中心相交。|edge;corner
+Dimension the hole from the edge of the plate to its [center], not to its side.|孔的尺寸要從板邊標到孔的中心，不是標到孔的邊緣。|surface;corner
+Place the point of the compass at the [center] and draw a circle around it.|把圓規的針尖放在圓心，繞著它畫一個圓。|corner;edge
 
 @center of gravity|n.|重心|3
 Lift the machine with the hook above its [center of gravity], or it will tilt.|吊機器時吊鉤要在重心的正上方，不然會傾斜。|surface area;boiling point
@@ -1020,45 +1098,63 @@ One side of the load is heavier, so its [center of gravity] is not in the middle
 The CAD software can find the weight and the [center of gravity] of the assembly.|CAD 軟體可以算出組合件的重量和重心。|speed limit;boiling point
 Raising the forks with a load also raises the [center of gravity] of the truck.|載著貨升起貨叉，也會讓堆高機的重心變高。|surface area;melting point
 
-@vertex|n.|頂點|3
+@vertex|n.|頂點|3|drawing
 A triangle has three [vertices], one at each corner.|三角形有三個頂點，每個角一個。|diagonal;midpoint
 The point where two sides meet is called a [vertex].|兩邊相交的點叫做頂點。|midpoint;diagonal
 A cube has eight [vertices].|立方體有八個頂點。|edge;diagonal
 The top [vertex] of the triangle is right above the middle of its base.|三角形上面的頂點在底邊中央的正上方。|radius;area
 Click on a [vertex] of the polygon and drag it to move the corner.|點選多邊形的一個頂點，拖曳就能移動那個角。|radius;midpoint
 The angle is measured at the [vertex], where the two lines meet.|角度是在兩線相交的頂點上量的。|midpoint;circumference
+The [vertex] of the angle is the point where its two sides meet.|角的頂點就是兩邊相交的那一點。|midpoint;area
+A cube has eight corners, and each one is called a [vertex].|立方體有八個角，每一個都叫做頂點。|surface;circle
+Click on the [vertex] where the three edges meet to place the origin there.|點選三條邊相交的頂點，把原點放在那裡。|midpoint;arc
 
-@symmetry|n.|對稱|3
+@symmetry|n.|對稱|3|drawing
 The part has [symmetry]: the left half is a mirror image of the right half.|這個零件是對稱的：左半邊是右半邊的鏡像。|density;slope
 Because of [symmetry], we only need to model half of the part.|因為對稱，我們只需要建立一半的模型。|gravity;density
 A circle has perfect [symmetry] around its center.|圓對圓心是完全對稱的。|velocity;slope
 The drawing shows a line of [symmetry] down the middle of the plate.|圖面上在板子中間有一條對稱線。|friction;density
 The logo lost its [symmetry] when the left side was made longer.|左邊加長之後，這個標誌就不對稱了。|density;gravity
 A butterfly's wings show [symmetry]; the two sides match.|蝴蝶的翅膀是對稱的，兩邊一模一樣。|rotation;gravity
+Because of the [symmetry] of the part, we only need to draw one half and mirror it.|因為零件對稱，我們只要畫一半再鏡像就好。|hardness;roughness
+The centerline is also the line of [symmetry], so both sides have the same dimensions.|中心線也是對稱線，所以兩邊的尺寸相同。|gravity;tension
+One extra hole on the left breaks the [symmetry], so the cover fits only one way.|左邊多一個孔破壞了對稱，所以蓋子只能朝一個方向裝。|hardness;thickness
 
-@symmetrical|adj.|對稱的|3
+@symmetrical|adj.|對稱的|3|drawing
 The bracket is [symmetrical], so the left and right sides look the same.|這個支架是對稱的，所以左右兩邊看起來一樣。|irregular;steep
 The two sides are not [symmetrical]: the left one is 3 mm longer.|兩邊不對稱：左邊長了 3 mm。|perpendicular;conical
 A normal distribution is [symmetrical] around the average.|常態分布以平均值為中心對稱。|linear;perpendicular
 The human face looks [symmetrical], but the two sides are slightly different.|人的臉看起來對稱，但兩邊其實有一點不同。|irregular;flat
 If the load is [symmetrical], each of the two supports carries half.|如果負載是對稱的，兩個支撐就各承受一半。|irregular;diagonal
 Fold the paper down the middle; if both halves match, the shape is [symmetrical].|把紙從中間對摺，如果兩半重合，形狀就是對稱的。|irregular;conical
+The bracket is [symmetrical], so the left half is a mirror image of the right half.|這個支架是對稱的，所以左半邊是右半邊的鏡像。|hollow;eccentric
+The part is not [symmetrical], so the left and right sides need their own dimensions.|這個零件不對稱，所以左右兩側都需要各自標尺寸。|metallic;solid
+A [symmetrical] cover fits either way around, because its left and right sides are the same.|對稱的蓋子轉個方向也裝得上，因為它的左右兩邊相同。|loose;broken
 
-@eccentric#1|adj.|偏心的|3
+@eccentric#1|adj.|偏心的|3|mech,drawing
 The inner circle is [eccentric]: its center is 2 mm away from the outer one's.|內圓是偏心的：它的圓心和外圓的圓心差 2 mm。|concentric;parallel
 An [eccentric] shaft turns rotation into back-and-forth motion.|偏心軸把旋轉變成來回運動。|concentric;horizontal
 The load is [eccentric], so it bends the column as well as pressing on it.|負載是偏心的，所以除了往下壓，還會讓柱子彎曲。|symmetrical;concentric
 The hole is slightly [eccentric], so the wheel wobbles when it turns.|孔有一點偏心，所以輪子轉動時會晃。|concentric;symmetrical
 An [eccentric] weight on the small motor makes the phone vibrate.|小馬達上的偏心塊讓手機振動。|balanced;concentric
 The ring is thick on one side and thin on the other, because the bore is [eccentric].|這個環一邊厚一邊薄，因為內孔偏心了。|concentric;uniform
+The [eccentric] cam is a round disc whose hole is not in its center.|偏心凸輪是一個孔不在中心的圓盤。|concentric;symmetrical
+Turning the [eccentric] pin moves the roller sideways, because its two diameters have different centers.|轉動偏心銷會讓滾輪橫向移動，因為它的兩段直徑中心不同。|concentric;straight
+We put an [eccentric] weight on the motor shaft to make the feeder vibrate.|我們在馬達軸上裝了偏心配重，讓送料機振動。|concentric;symmetrical
+The inner circle is [eccentric], with its center 3 mm away from that of the outer one.|內圓是偏心的，圓心離外圓圓心 3 mm。|concentric;flat
+As the shaft turns, the [eccentric] ring pushes the rod up and down.|軸轉動時，偏心環會把桿子推上推下。|concentric;transparent
+The wall is thicker on one side because the bore is [eccentric] to the outside.|管壁有一邊比較厚，因為內孔對外徑是偏心的。|concentric;perpendicular
 
-@inclined|adj.|傾斜的|2
+@inclined|adj.|傾斜的|2|drawing
 It takes less force to push a box up an [inclined] plane than to lift it straight up.|沿斜面把箱子推上去，比直接往上抬省力。|vertical;parallel
 The conveyor is [inclined] at 15 degrees to carry the parts up to the hopper.|輸送帶傾斜 15 度，把零件往上送到料斗。|horizontal;level
 The surface is [inclined], so the ball rolls down by itself.|表面是傾斜的，所以球會自己滾下去。|horizontal;flat
 The seat back is [inclined] by 10 degrees, not straight up.|椅背傾斜 10 度，不是完全直立的。|vertical;parallel
 An [inclined] pipe lets the water run out by itself.|傾斜的管子可以讓水自己流出來。|horizontal;level
 On an [inclined] road, a parked car needs its hand brake.|在傾斜的路面上，停好的車要拉手煞車。|flat;horizontal
+Use an auxiliary view to show the true shape of the [inclined] face.|用輔助視圖來呈現傾斜面的真實形狀。|horizontal;flat
+The hole is [inclined] at 30 degrees, so the plate must be tilted before drilling.|這個孔傾斜 30 度，所以鑽孔前板子必須先傾斜。|vertical;horizontal
+Boxes slide down the [inclined] plate by themselves because one end is higher.|箱子會自己從傾斜的板子上滑下來，因為有一端比較高。|horizontal;level
 
 @steep|adj.|陡的；急遽的|2|car,sport,site
 The hill is too [steep] for the truck to climb.|這個坡太陡，卡車爬不上去。|flat;gentle
@@ -1085,13 +1181,16 @@ The two lines [intersect] at one point, at an angle of 60 degrees.|兩條線在�
 If the tool path [intersects] the clamp, there will be a collision.|如果刀具路徑和夾具相交，就會發生碰撞。|avoid;exceed
 Find the point where the two curves [intersect], and read the value there.|找出兩條曲線相交的點，再讀那裡的數值。|disappear;rotate
 
-@intersection#2|n.|交點；相交處|3
+@intersection#2|n.|交點；相交處|3|drawing
 The [intersection] of the two lines is at x = 3, y = 5.|兩條線的交點在 x = 3、y = 5。|slope;sum
 Mark the [intersection] where the two center lines cross.|在兩條中心線相交的地方標出交點。|perimeter;radius
 The [intersection] of the two cost curves is where both options cost the same.|兩條成本曲線的交點，就是兩個方案成本相同的地方。|area;slope
 There is a burr at the [intersection] of the two holes, inside the block.|塊體裡面兩個孔的相交處有毛邊。|diameter;depth
 The [intersection] of a plane and a sphere is a circle.|平面和球面相交，會得到一個圓。|product;radius
 Find the [intersection] of the two diagonals, and you have the center of the rectangle.|找出兩條對角線的交點，就是長方形的中心。|length;angle
+The center of the hole is at the [intersection] of the two centerlines.|孔的中心在兩條中心線的交點上。|thickness;length
+CAD can find the [intersection] where the line crosses the circle.|CAD 能找出直線和圓相交的交點。|diameter;area
+Add a fillet at the [intersection] of the two walls, where the stress is high.|在兩面壁的相交處加上圓角，因為那裡應力很大。|weight;height
 
 @bisect|v.|平分；等分成兩半|3
 [Bisect] the 60-degree angle, and you get two angles of 30 degrees.|把 60 度角平分，就得到兩個 30 度的角。|double;round
@@ -1115,16 +1214,19 @@ The two projects [overlap] in May, so we will need extra people that month.|這�
 Your job and mine [overlap], and we often do the same work twice.|你我的工作有重疊，所以我們常常重複做同樣的事。|differ;resign
 We let design and purchasing [overlap] by two weeks to save time.|為了省時間，我們讓設計和採購重疊兩個星期。|postpone;disagree
 
-@diagram|n.|圖；示意圖|1
+@diagram|n.|圖；示意圖|1|drawing
 The circuit [diagram] shows how the wires are connected.|電路圖顯示電線怎麼連接。|equation;decimal
 Draw a force [diagram] with an arrow for each force.|畫一張受力圖，每個力用一個箭頭表示。|formula;unit
 The [diagram] on page 5 shows all the parts of the valve.|第 5 頁的示意圖顯示閥的所有零件。|equation;remainder
 It's hard to explain in words, so let me draw a simple [diagram].|用講的很難說明，我畫張簡單的圖。|equation;ratio
 Follow the hydraulic [diagram] when you connect the hoses.|接軟管時請照著油壓迴路圖。|ratio;average
 Label each part of the [diagram] with a letter.|把圖上的每個部分標上字母。|sum;average
+The [diagram] shows with arrows how the oil flows from the pump to the cylinder.|這張示意圖用箭頭表示油如何從泵浦流到油壓缸。|tolerance;receipt
+A simple [diagram] with boxes and arrows explained the system better than two pages of text.|一張用方框和箭頭畫的簡單示意圖，比兩頁文字更能說明這個系統。|password;invoice
+Look at the [diagram] on page 5 to see where each part goes.|請看第 5 頁的圖，了解每個零件要裝在哪裡。|title;deadline
 
 # ── 統計 ──
-@statistics|n.|統計；統計數據|2|campus
+@statistics|n.|統計；統計數據|2|campus,qc
 We use [statistics] to judge a whole lot from a small sample.|我們用統計，從少量樣本判斷整批的品質。|geometry;algebra
 [Statistics] show that most failures happen in the first month.|統計數據顯示，大部分故障發生在第一個月。|exponent;angle
 She studied [statistics], so she knows how to handle large sets of test data.|她讀過統計，所以知道怎麼處理大量測試數據。|geometry;history
@@ -1134,6 +1236,9 @@ Don't trust [statistics] from only three samples.|只有三個樣本的統計數
 In [statistics] class, we learned how to calculate a standard deviation.|統計課學了如何計算標準差。|literature;biology
 All psychology students must take [statistics] so they can understand survey results.|所有心理系學生都要修統計，才看得懂調查結果。|geography;literature
 The [statistics] exam asked us to find the average and the median of fifty numbers.|統計考試要我們求五十個數字的平均數和中位數。|history;geography
+Quality engineers use [statistics], such as averages and standard deviations, to judge a process.|品質工程師用統計，例如平均值和標準差，來判斷製程。|lubrication;welding
+The monthly [statistics] show how many parts each line made and how many were rejected.|每月統計數據顯示每條產線做了多少件、退了多少件。|coolant;packaging
+You need some [statistics] to understand why 30 samples tell you more than three.|要懂一點統計，才能理解為什麼 30 個樣本比三個更有參考價值。|grease;coolant
 
 @probability|n.|機率|2
 The [probability] of getting heads when you toss a coin is 50%.|擲硬幣出現正面的機率是 50%。|average;remainder
@@ -1143,13 +1248,19 @@ There is a high [probability] of rain tomorrow, about 80%.|明天下雨的機率
 Testing more parts reduces the [probability] of missing a bad one.|多測一些零件，可以降低漏掉不良品的機率。|average;variance
 When you roll a die, the [probability] of a six is 1/6.|擲一顆骰子，出現六點的機率是 1/6。|sum;average
 
-@random|adj.|隨機的|2
+@random|adj.|隨機的|2|qc,adj
 Close your eyes and take ten [random] parts from the box.|閉上眼睛，從箱子裡隨機拿十個零件。|consecutive;perfect
 The computer picks a [random] number from 1 to 100, so nobody can guess it.|電腦從 1 到 100 隨機選一個數字，所以沒人猜得到。|constant;consecutive
 The errors are [random]: sometimes high, sometimes low, with no pattern.|誤差是隨機的：有時高、有時低，沒有規律。|constant;consecutive
 A [random] sample gives every part the same chance of being chosen.|隨機樣本讓每個零件被選到的機會都一樣。|consecutive;perfect
 The failures look [random], so we can't find a single cause.|這些故障看起來是隨機的，所以找不到單一原因。|identical;consecutive
 We check the lot by [random] sampling, not by testing every part.|我們用隨機抽樣來檢查這一批，不是每個零件都測。|complete;constant
+Take ten [random] parts from the box, not just the ones on top.|從箱子裡隨機拿十件，不要只拿最上面的。|defective;certified
+The points on the chart look [random], with no rising or falling pattern.|圖上的點看起來很隨機，沒有上升或下降的規律。|defective;calibrated
+Inspectors make [random] checks, so the operators never know which part will be measured.|檢驗員會做隨機檢查，所以作業員不會知道哪一件會被量到。|yearly;nonconforming
+The winner is chosen by a [random] draw, so everyone has an equal chance.|得獎者由隨機抽籤選出，所以大家機會均等。|biased;fixed
+The numbers came out in [random] order: 7, 2, 9, 1, 5.|數字以隨機的順序出現：7、2、9、1、5。|ascending;descending
+Use a [random] password like "x7#Qv9", not your birthday or your dog's name.|密碼要用像「x7#Qv9」這樣隨機的組合，不要用生日或狗的名字。|personal;simple
 
 @median#1|n.|中位數|3
 The [median] of 2, 5, and 9 is 5.|2、5、9 的中位數是 5。|average;sum
@@ -1234,21 +1345,27 @@ There is too much [scatter] in the data, so we need more samples.|數據太分�
 The bag broke, and the screws were [scattered] across the floor.|袋子破了，螺絲散落一地。|connect;collect
 On the [scatter] chart, each dot is one part.|在散布圖上，每個點代表一個零件。|decimal;origin
 
-@maximum|n./adj.|最大值；最大的|1
+@maximum|n./adj.|最大值；最大的|1|drawing
 The [maximum] load is 500 kg, so never lift 600.|最大負載是 500 公斤，所以絕對不要吊 600 公斤。|minimum;average
 The [maximum] of 3, 8, and 5 is 8.|3、8、5 的最大值是 8。|minimum;average
 The pressure reached its [maximum] of 210 bar and then fell.|壓力達到最大值 210 bar，然後下降。|minimum;average
 You will get a ticket if you go over the [maximum] speed of 50 km/h.|超過 50 km/h 的最高速限，就會收到罰單。|minimum;negative
 The curve has a [maximum] at x = 4 and goes down after that.|曲線在 x = 4 有最大值，之後就下降。|minimum;slope
 Twenty people is the [maximum]; the room cannot hold any more.|最多二十個人，這個房間容納不下更多人。|minimum;sum
+The [maximum] diameter is 20.05 mm, and anything larger must be rejected.|最大直徑是 20.05 mm，超過的都必須拒收。|minimum;average
+"R0.5 MAX" means the radius can be smaller, because 0.5 mm is the [maximum].|「R0.5 MAX」表示半徑可以更小，因為 0.5 mm 是最大值。|minimum;average
+The cylinder can push no more than 5 tons, so 5 tons is its [maximum] force.|這支油壓缸的推力不能超過 5 噸，所以 5 噸是它的最大出力。|minimum;negative
 
-@minimum|n./adj.|最小值；最小的；最低的|1
+@minimum|n./adj.|最小值；最小的；最低的|1|drawing
 You must be at least 18; that is the [minimum] age.|你至少要滿 18 歲，那是最低年齡。|maximum;average
 The [minimum] of 4, 9, and 2 is 2.|4、9、2 的最小值是 2。|maximum;sum
 The [minimum] wall thickness is 2 mm; a thinner wall will crack.|最小壁厚是 2 mm，再薄就會裂。|maximum;total
 The [minimum] order is 100 pieces, so we can't buy only 50.|最低訂購量是 100 個，所以不能只買 50 個。|maximum;average
 The lowest point of the curve is its [minimum].|曲線的最低點就是最小值。|maximum;origin
 The temperature fell to a [minimum] of minus 5 at dawn.|清晨時氣溫降到最低的零下 5 度。|maximum;sum
+The [minimum] wall is 3 mm, so 2.8 mm is too thin.|最小壁厚是 3 mm，所以 2.8 mm 太薄。|maximum;average
+"20 MIN" means the thread must be 20 mm deep or more, since 20 is the [minimum].|「20 MIN」表示螺紋深度必須在 20 mm 以上，因為 20 是最小值。|maximum;average
+Leave a [minimum] of 5 mm between the two pipes; more space is even better.|兩支管子之間至少要留 5 mm，空間更大更好。|maximum;total
 
 @tally|v./n.|計數；統計；吻合（tally with）|3
 [Tally] the defects by type, and write the total next to each one.|把不良按種類計數，並在每一種旁邊寫上總數。|round;weigh
@@ -1444,7 +1561,7 @@ No machine can make energy from nothing; that would break a basic [law] of physi
 Hooke's [law] says the force of a spring is proportional to its stretch.|虎克定律說，彈簧的力和伸長量成正比。|radius;digit
 Pascal's [law] explains how a small force can lift a heavy load in a hydraulic press.|帕斯卡定律解釋了油壓機為什麼能用小力舉起重物。|axis;sum
 
-@speed|n.|速度；速率|1|car,sport
+@speed|n.|速度；速率|1|car,sport,mech,auto
 [Speed] is distance divided by time.|速率是距離除以時間。|density;force
 The car is moving at a [speed] of 90 km/h.|這輛車以時速 90 公里行駛。|weight;force
 The [speed] of sound in air is about 340 meters per second.|聲音在空氣中的速度大約是每秒 340 公尺。|mass;temperature
@@ -1457,8 +1574,11 @@ Reduce your [speed] when it rains, because your tires grip less.|下雨時要降
 His serve reached a [speed] of 200 kilometers per hour.|他的發球速度達到時速兩百公里。|height;score
 Short steps cost him [speed], so other runners passed him easily.|他步伐太小、速度變慢，所以其他跑者輕鬆超越他。|weight;height
 Slow down on the bike path; the maximum [speed] is 25 km/h.|在自行車道上請慢一點，最高速限是二十五公里。|distance;altitude
+The larger gear turns at half the [speed] of the smaller one.|大齒輪的轉速是小齒輪的一半。|weight;pitch
+Above a certain [speed], the long screw starts to whip and shake.|超過某個轉速，長螺桿就會開始甩動、晃動。|hardness;clearance
+The conveyor moves at a [speed] of 10 meters per minute.|輸送帶以每分鐘 10 公尺的速度移動。|temperature;weight
 
-@accelerate|v.|加速|2|car
+@accelerate|v.|加速|2|car,verb
 A ball [accelerates] as it falls, getting faster and faster.|球落下時會加速，越來越快。|decelerate;freeze
 The car can [accelerate] from 0 to 100 km/h in eight seconds.|這輛車八秒內就能從 0 加速到時速 100 公里。|decelerate;bounce
 If there is no force on an object at rest, it will not [accelerate].|如果靜止的物體沒有受力，它就不會加速。|exist;weigh
@@ -1468,6 +1588,9 @@ Press the pedal gently to [accelerate], and the car will slowly pick up speed.|�
 Electric cars [accelerate] quickly because the motor gives full torque at once.|電動車加速很快，因為馬達一開始就能輸出最大扭力。|brake;overheat
 [Accelerate] on the ramp until you reach the speed of the highway traffic.|在匝道上加速，直到和高速公路的車流一樣快。|park;brake
 If you [accelerate] hard at every green light, you'll burn a lot more gas.|如果每次綠燈都猛加速，會多耗很多油。|yield;park
+Heat [accelerates] the aging of rubber, so store the seals in a cool place.|高溫會加速橡膠老化，所以油封要存放在陰涼處。|cool;grow
+The company plans to [accelerate] development and launch the product a year early.|公司打算加快開發，提前一年推出產品。|delay;stop
+The skier [accelerated] down the hill and passed all the others.|滑雪者加速衝下山坡，超越了所有人。|stop;fail
 
 @deceleration|n.|減速；減速度|3
 Hard braking causes a high [deceleration], so everyone leans forward.|用力煞車會產生很大的減速度，所以大家都往前傾。|temperature;viscosity
@@ -1477,7 +1600,7 @@ In a crash, the air bag reduces the [deceleration] of the driver's head.|發生�
 During [deceleration], the motor works as a brake and sends energy back.|減速時，馬達會當煞車用，並把能量送回去。|acceleration;evaporation
 A longer stopping distance means a lower [deceleration].|停車距離越長，減速度就越小。|mass;density
 
-@displacement#2|n.|位移|3|optic
+@displacement#2|n.|位移|3|optic,mech
 He walked 3 m east and then 3 m back, so his [displacement] is zero.|他往東走 3 公尺再走回來 3 公尺，所以位移是零。|distance;weight
 [Displacement] is a vector: 5 m to the left is not the same as 5 m to the right.|位移是向量：往左 5 公尺和往右 5 公尺不一樣。|mass;temperature
 The laser sensor measures the [displacement] of the table from its start position.|雷射感測器量測工作台離起始位置的位移。|density;temperature
@@ -1487,14 +1610,20 @@ She ran one full lap and came back to the start, so her [displacement] is 0 m.|�
 The laser sensor reads a [displacement] of 5 microns when you press on the plate.|按壓板子時，雷射感測器讀到 5 微米的位移。|brightness;wavelength
 One fringe on the interferometer equals a mirror [displacement] of half a wavelength.|干涉儀上移動一條條紋，等於反射鏡位移半個波長。|temperature;intensity
 A beam shines on the mirror, and its spot moves when there is a small [displacement] of the stage.|光束照在鏡子上，載台有微小位移時，光點就會移動。|color;transmittance
+Fix one end of the spring and measure the [displacement] of the other end under load.|固定彈簧的一端，量測另一端受力後的位移。|density;thickness
+The dial indicator shows a [displacement] of 0.05 mm when we push the frame sideways.|我們從側面推機架時，量錶顯示位移 0.05 mm。|hardness;torque
+A stiffer beam has a smaller [displacement] at its free end under the same force.|在相同的力作用下，剛性較高的樑自由端位移較小。|strength;hardness
 
-@momentum#2|n.|動量|3
+@momentum#2|n.|動量|3|mech
 [Momentum] is mass times velocity.|動量是質量乘以速度。|force;density
 A slow truck can have more [momentum] than a fast bicycle, because its mass is much larger.|慢速的卡車動量可能比快速的腳踏車大，因為質量大得多。|speed;temperature
 With no outside force, the total [momentum] stays the same before and after a collision.|沒有外力時，碰撞前後的總動量不變。|deformation;temperature
 An object at rest has zero [momentum].|靜止的物體動量是零。|mass;volume
 A 2 kg ball moving at 3 m/s has a [momentum] of 6 kg·m/s.|2 公斤的球以 3 m/s 移動，動量是 6 kg·m/s。|weight;density
 If the speed doubles, the [momentum] doubles, but the kinetic energy becomes four times larger.|速度變成兩倍時，動量變成兩倍，但動能變成四倍。|mass;volume
+A heavy slide moving fast has a lot of [momentum], so it needs a strong damper to stop it.|快速移動的重滑座動量很大，所以需要強力的緩衝器才能停住。|clearance;hardness
+Double the mass at the same speed, and the [momentum] doubles too.|質量加倍而速度不變，動量也會加倍。|hardness;strain
+When two carts hit each other, [momentum] passes from the faster one to the slower one.|兩台台車相撞時，動量會從較快的那台傳給較慢的那台。|tolerance;stiffness
 
 @impulse#1|n.|衝量|3
 [Impulse] is force multiplied by time.|衝量是力乘以時間。|density;torque
@@ -1504,21 +1633,27 @@ A cushion makes the stop take longer, so the same [impulse] needs a smaller forc
 The hammer gives the nail a large [impulse] in a very short time.|鐵鎚在很短的時間內給釘子很大的衝量。|volume;density
 On a graph of force against time, the area under the curve is the [impulse].|在力對時間的圖上，曲線下的面積就是衝量。|slope;mass
 
-@mass#1|n.|質量|2
+@mass#1|n.|質量|2|mech
 Force equals [mass] times acceleration.|力等於質量乘以加速度。|volume;speed
 The [mass] of an object is the same on the moon as on the Earth.|物體的質量在月球和地球上都一樣。|weight;gravity
 Density is [mass] divided by volume.|密度是質量除以體積。|area;speed
 The robot arm needs a low [mass] so that a small motor can move it quickly.|機械手臂的質量要小，小馬達才能快速帶動它。|voltage;viscosity
 A [mass] of 1 kg weighs about 9.8 N on Earth.|1 公斤的質量在地球上大約重 9.8 N。|length;volume
 The more [mass] an object has, the harder it is to accelerate.|物體的質量越大，就越難加速。|color;symmetry
+A steel gear has about three times the [mass] of an aluminum gear of the same size.|鋼齒輪的質量大約是同尺寸鋁齒輪的三倍。|diameter;volume
+Adding [mass] to the machine base helps to reduce vibration.|增加機器底座的質量，有助於減少振動。|tolerance;backlash
+The CAD software calculates the [mass] of the part, in kilograms, from its volume and density.|CAD 軟體用體積和密度計算出零件的質量，單位是公斤。|speed;tolerance
 
-@gravity|n.|重力|1
+@gravity|n.|重力|1|mech
 [Gravity] pulls everything toward the center of the Earth.|重力把所有東西拉向地球的中心。|friction;buoyancy
 The moon's [gravity] is about one sixth of the Earth's.|月球的重力大約是地球的六分之一。|friction;density
 An apple falls from the tree because of [gravity].|蘋果因為重力從樹上掉下來。|buoyancy;symmetry
 The oil flows down to the tank by [gravity], without a pump.|油靠重力往下流回油箱，不需要泵浦。|friction;radiation
 Without [gravity], you would float around the room.|如果沒有重力，你會在房間裡飄來飄去。|friction;radiation
 The cylinder must hold the load up against [gravity].|油壓缸必須抵抗重力，把負載撐住。|buoyancy;evaporation
+Support the arm with a spring, or [gravity] will pull it down when the motor stops.|用彈簧撐住擺臂，否則馬達停止時重力會把它往下拉。|friction;stiffness
+The parts slide down the chute by [gravity], so no motor is needed.|零件靠重力沿滑槽滑下，所以不需要馬達。|friction;torque
+A vertical axis needs a brake, because [gravity] acts on the load all the time.|垂直軸需要煞車，因為重力一直作用在負載上。|backlash;corrosion
 
 @gravitational|adj.|重力的；引力的|3
 The [gravitational] force between the Earth and the moon keeps the moon in its orbit.|地球和月球之間的引力讓月球留在軌道上。|magnetic;elastic
@@ -1536,13 +1671,16 @@ We [weighed] the parts on a scale and found that they were too heavy.|我們用�
 The nurse [weighed] the baby and wrote down 3.2 kilograms.|護理師替寶寶量體重，記下 3.2 公斤。|feed;wash
 The same person [weighs] less on the moon than on the Earth.|同一個人在月球上比在地球上輕。|measure;melt
 
-@kinetic energy|n.|動能（運動物體的能量）|3
+@kinetic energy|n.|動能（運動物體的能量）|3|hyd
 [Kinetic energy] is the energy of a moving object.|動能是運動中物體所具有的能量。|potential energy;latent heat
 When the car stops, its [kinetic energy] becomes heat in the brakes.|車子停下時，動能在煞車上變成熱。|potential energy;center of gravity
 If the speed doubles, the [kinetic energy] becomes four times larger.|速度變成兩倍，動能就變成四倍。|potential energy;melting point
 An object that is not moving has no [kinetic energy].|不動的物體沒有動能。|potential energy;center of gravity
 As the ball falls, its potential energy turns into [kinetic energy].|球落下時，位能會變成動能。|latent heat;atmospheric pressure
 The [kinetic energy] of a 2 kg block moving at 3 m/s is 9 joules.|2 公斤的物塊以 3 m/s 移動，動能是 9 焦耳。|potential energy;specific heat
+The cushion must absorb the [kinetic energy] of the moving load before it hits the end cap.|緩衝裝置必須在負載撞到端蓋之前，吸收它的動能。|oil level;surface area
+Double the speed of the load, and its [kinetic energy] becomes four times as large.|負載的速度變成兩倍，動能就變成四倍。|total weight;chemical energy
+A heavy table moving fast has a lot of [kinetic energy], so it is hard to stop.|又重又快的工作台有很大的動能，所以很難停下來。|empty space;free time
 
 @potential energy|n.|位能（因高度或形變儲存的能量）|3
 A box on a high shelf has more [potential energy] than one on the floor.|放在高架上的箱子，位能比放在地上的大。|kinetic energy;latent heat
@@ -1560,15 +1698,18 @@ Power tells you how much [work] is done each second.|功率告訴你每秒做了
 The gas does [work] on the piston when it expands and pushes it out.|氣體膨脹並推出活塞時，就對活塞做功。|gravity;density
 A ramp needs less force, but the [work] is about the same, because the distance is longer.|用斜坡比較省力，但功差不多，因為距離比較長。|slope;angle
 
-@equilibrium|n.|平衡（狀態）|3
+@equilibrium|n.|平衡（狀態）|3|mech
 The forces are in [equilibrium], so the object does not move.|這些力處於平衡，所以物體不會動。|motion;resonance
 In [equilibrium], the total force and the total moment are both zero.|在平衡狀態下，合力和合力矩都是零。|resonance;collision
 A ball at the bottom of a bowl is in stable [equilibrium]; push it, and it rolls back.|碗底的球處於穩定平衡，推它一下，它會滾回來。|friction;motion
 Hot coffee cools until it reaches thermal [equilibrium] with the room.|熱咖啡會一直變涼，直到和室溫達到熱平衡。|expansion;conductivity
 At market [equilibrium], supply equals demand, so the price stays steady.|市場均衡時，供給等於需求，所以價格維持穩定。|resonance;friction
 If you add a weight to one side, the scale is no longer in [equilibrium].|如果在一邊加上重量，天平就不再平衡了。|resonance;vacuum
+The upward force equals the weight, so the hanging load is in [equilibrium].|向上的力等於重量，所以懸掛的負載處於平衡狀態。|motion;torsion
+To find the bearing forces, we use the [equilibrium] equations: all the forces add up to zero.|為了求軸承受力，我們用平衡方程式：所有力的總和為零。|lubrication;corrosion
+Remove one support, and the beam is no longer in [equilibrium], so it starts to fall.|拿掉一個支撐，樑就不再平衡，於是開始倒下。|acceleration;friction
 
-@balance#2|n./v.|平衡|2|sport
+@balance#2|n./v.|平衡|2|sport,mech
 The two weights are equal, so the scale is in [balance].|兩邊的重量相等，所以天平是平衡的。|motion;resonance
 [Balance] the wheel, or it will shake at high speed.|輪子要做平衡，不然高速時會抖動。|accelerate;bend
 He lost his [balance] on the wet floor and fell.|他在濕地板上失去平衡跌倒了。|gravity;friction
@@ -1578,6 +1719,9 @@ Stand on one foot and try to keep your [balance].|單腳站立，試著保持平
 Stand on one leg to test your [balance].|用單腳站立來測試你的平衡感。|score;speed
 He lost his [balance] on the surfboard and fell into the water.|他在衝浪板上失去平衡，掉進水裡。|ticket;jersey
 Skiers use poles to help them keep their [balance].|滑雪的人用雪杖來幫助維持平衡。|score;temperature
+A flywheel out of [balance] shakes the whole machine at high speed.|飛輪不平衡時，高速運轉會讓整台機器震動。|friction;tension
+We drilled small holes in the heavy side of the pulley to [balance] it.|我們在皮帶輪較重的一側鑽小孔，讓它平衡。|lubricate;tighten
+The lever stays level because the two loads [balance] each other.|槓桿保持水平，因為兩邊的負載互相平衡。|overload;lubricate
 
 @net force|n.|合力；淨力|3
 When the [net force] on an object is zero, its velocity does not change.|物體受到的合力是零時，速度不會改變。|boiling point;potential energy
@@ -1603,21 +1747,27 @@ A longer wrench gives a larger [moment] with the same hand force.|手的力量�
 The two [moments] cancel out, so the beam does not turn.|兩個力矩互相抵消，所以樑不會轉動。|radius;temperature
 The load hangs 500 mm away from the column, so it creates a [moment] that bends the column.|負載掛在離柱子 500 mm 的地方，所以會產生讓柱子彎曲的力矩。|vacuum;resonance
 
-@tensile|adj.|拉伸的；抗拉的|3
+@tensile|adj.|拉伸的；抗拉的|3|mech
 The [tensile] strength tells you how much pull the steel can take before it breaks.|抗拉強度告訴你鋼材斷裂前能承受多大的拉力。|compressive;magnetic
 A [tensile] test pulls the sample until it breaks.|拉伸試驗會把試片拉到斷為止。|compressive;visual
 A rope can carry only a [tensile] load, because you cannot push with a rope.|繩子只能承受拉伸負載，因為你沒辦法用繩子推東西。|compressive;horizontal
 Concrete is weak under [tensile] stress, so steel bars are added to carry the pull.|混凝土不耐拉應力，所以要加鋼筋來承受拉力。|compressive;magnetic
 A tight bolt is under [tensile] stress, because it is stretched.|鎖緊的螺栓承受拉應力，因為它被拉長了。|compressive;rotational
 Glass breaks easily when it is pulled, so its [tensile] strength is low.|玻璃一拉就容易斷，所以抗拉強度很低。|compressive;magnetic
+Tightening a bolt stretches it and puts a [tensile] load on it.|鎖緊螺栓會讓它伸長，並對它施加拉伸負載。|compressive;thermal
+The chain breaks when the [tensile] force pulling on it is more than 20 kN.|當拉住鏈條的拉力超過 20 kN 時，鏈條就會斷。|compressive;idle
+Bend a bar, and the outside of the curve is under [tensile] stress because it gets longer.|把棒子折彎時，彎曲外側會變長，所以承受拉伸應力。|compressive;thermal
 
-@bending|n.|彎曲；折彎|2
+@bending|n.|彎曲；折彎|2|mech
 A load in the middle of a long beam causes [bending].|長樑中間的負載會造成彎曲。|evaporation;rotation
 [Bending] puts one side of the plate in tension and the other in compression.|彎曲會讓板子的一面受拉、另一面受壓。|cooling;rotation
 For the same weight, a taller beam resists [bending] much better.|重量相同時，比較高的樑抗彎能力好得多。|evaporation;gravity
 Repeated [bending] back and forth will break the wire.|反覆來回彎折會把電線弄斷。|cooling;measurement
 If no load acts at the free end of the arm, the [bending] moment there is zero.|如果手臂的自由端沒有負載，那裡的彎曲力矩就是零。|magnetic;cooling
 After [bending] the sheet into an L shape, check that the angle is 90 degrees.|把板材折成 L 形後，檢查角度是不是 90 度。|cooling;polishing
+The shaft carries the belt pull from one side, so it is under [bending] as well as torsion.|軸從一側承受皮帶拉力，所以除了扭轉還承受彎曲。|corrosion;lubrication
+An I-beam puts most of its steel at the top and bottom, where [bending] stress is highest.|工字鋼把大部分鋼材放在上下兩側，也就是彎曲應力最大的地方。|assembly;friction
+Move the bearing closer to the pulley to reduce the [bending] of the shaft.|把軸承移近皮帶輪，以減少軸的彎曲。|lubrication;hardness
 
 @fulcrum|n.|（槓桿的）支點|3
 A lever turns on a fixed point called the [fulcrum].|槓桿繞著一個叫做支點的固定點轉動。|orbit;midpoint
@@ -1651,29 +1801,38 @@ If the string breaks, there is no more [centripetal] force, and the ball flies o
 [Centripetal] acceleration always points to the center of the circle.|向心加速度永遠指向圓心。|centrifugal;negative
 Gravity supplies the [centripetal] force that keeps the satellite in its circle around the Earth.|重力提供向心力，讓衛星繞著地球轉圈。|centrifugal;elastic
 
-@rotational|adj.|旋轉的；轉動的|3
+@rotational|adj.|旋轉的；轉動的|3|mech
 A motor gives [rotational] motion, and a cylinder gives linear motion.|馬達產生旋轉運動，油壓缸產生直線運動。|vertical;linear
 The [rotational] speed of the shaft is 1,500 rpm.|這根軸的轉速是 1,500 rpm。|linear;thermal
 A flywheel stores [rotational] energy while it spins.|飛輪旋轉時會儲存轉動能量。|chemical;linear
 The ball screw changes [rotational] motion into straight-line motion.|滾珠螺桿把旋轉運動變成直線運動。|linear;random
 A heavy disc has a high [rotational] inertia, so it is hard to start or stop it turning.|沉重的圓盤轉動慣量很大，所以很難讓它開始或停止旋轉。|thermal;linear
 The part looks the same after a 90-degree turn, so it has [rotational] symmetry.|這個零件轉 90 度後看起來一樣，所以有旋轉對稱。|linear;thermal
+The motor produces [rotational] motion, and the ball screw makes it linear.|馬達產生旋轉運動，再由滾珠螺桿變成直線運動。|linear;elastic
+Bearings hold the shaft in place but still allow [rotational] movement around its axis.|軸承固定住軸的位置，但仍允許它繞著軸線轉動。|magnetic;adhesive
+Two dowel pins stop the plate from making any [rotational] movement around the bolt.|兩支定位銷能防止板子繞著螺栓轉動。|thermal;magnetic
 
-@angular|adj.|角度的；角的|3
+@angular|adj.|角度的；角的|3|mech
 The [angular] position of the shaft is 45 degrees.|這根軸的角度位置是 45 度。|linear;cubic
 The encoder measures [angular] movement, such as half a degree.|編碼器量測角度的移動，例如半度。|linear;vertical
 [Angular] velocity tells you how many degrees the wheel turns each second.|角速度告訴你輪子每秒轉幾度。|linear;cubic
 The coupling can accept a small [angular] misalignment of 1 degree.|這個聯軸器可以容許 1 度的小角度偏差。|linear;parallel
 An [angular] contact bearing carries load at an angle to the shaft.|斜角滾珠軸承可以承受和軸成一個角度的負載。|linear;circular
 The [angular] tolerance on this bend is plus or minus half a degree.|這個折彎的角度公差是正負半度。|linear;cubic
+The [angular] backlash of this gearbox is only 0.05 degrees.|這台齒輪箱的角度背隙只有 0.05 度。|linear;thermal
+The two shafts have an [angular] error: they meet at 2 degrees instead of lying in one line.|兩支軸有角度誤差：它們成 2 度夾角，而不是在同一直線上。|electrical;thermal
+The stepper motor turns in [angular] steps of 1.8 degrees.|步進馬達以每步 1.8 度的角度轉動。|radial;elastic
 
-@revolution#1|n.|（旋轉的）一圈；一轉|2
+@revolution#1|n.|（旋轉的）一圈；一轉|2|mech
 One [revolution] is a full turn of 360 degrees.|一轉就是完整的 360 度。|radius;quarter
 The motor makes 1,450 [revolutions] per minute.|這顆馬達每分鐘轉 1,450 圈。|meter;degree
 The pump moves 28 cc of oil in each [revolution].|這台泵浦每轉一圈送出 28 cc 的油。|radius;angle
 The Earth takes one year to make one [revolution] around the sun.|地球繞太陽公轉一圈要一年。|segment;radius
 The screw moves the table 5 mm with every [revolution].|螺桿每轉一圈，工作台就移動 5 mm。|segment;angle
 After ten [revolutions], the wheel had rolled about 20 meters.|輪子轉了十圈後，大約滾了 20 公尺。|radius;diameter
+Give the adjusting screw one full [revolution] to lift the table by 1.5 mm.|把調整螺絲轉一整圈，平台就升高 1.5 mm。|millimeter;tension
+The cam opens the valve once in every [revolution] of its shaft.|凸輪軸每轉一圈，凸輪就把閥打開一次。|diameter;clearance
+At 60 rpm, each [revolution] of the drum takes exactly one second.|在 60 rpm 時，滾筒每轉一圈剛好要一秒。|spoke;bearing
 
 @orbit|n./v.|（繞行的）軌道；繞行|2
 The satellite stays in [orbit] around the Earth.|衛星一直在繞著地球的軌道上。|gravity;slope
@@ -1789,21 +1948,27 @@ Drop the part in water; if it [sinks], it is denser than water.|把零件放進�
 Cold air [sinks], and warm air rises.|冷空氣會下沉，暖空氣會上升。|float;bounce
 The heavy machine is slowly [sinking] into the soft ground.|這台很重的機器正慢慢陷進軟地裡。|float;evaporate
 
-@laminar|adj.|層流的（流動平順分層）|3
+@laminar|adj.|層流的（流動平順分層）|3|hyd
 In [laminar] flow, the oil moves in smooth, parallel layers.|在層流中，油以平滑、平行的層狀流動。|turbulent;random
 At low speed, the flow in the pipe is [laminar] and quiet.|低速時，管內的流動是層流，而且很安靜。|turbulent;irregular
 Many cleanrooms use [laminar] air flow to carry dust straight down.|許多無塵室用層流氣流把灰塵直接往下帶走。|turbulent;circular
 A Reynolds number below about 2,000 means the pipe flow is [laminar].|雷諾數低於大約 2,000，表示管內是層流。|turbulent;infinite
 Thick oil in a small pipe usually has [laminar] flow, because it moves slowly.|小管裡的稠油流得慢，所以通常是層流。|turbulent;magnetic
 When you open the tap just a little, the water is as clear as glass, because the flow is [laminar].|水龍頭只開一點點時，水像玻璃一樣清澈，因為是層流。|turbulent;irregular
+Thick oil at low speed gives a smooth, [laminar] flow without swirls.|濃稠的油在低速時，會形成平順、沒有漩渦的層流。|turbulent;irregular
+The flow is [laminar] when the Reynolds number is below about 2,000.|雷諾數低於大約 2,000 時，流動就是層流。|turbulent;random
+In [laminar] flow, the pressure drop doubles when the flow rate doubles.|在層流中，流量變成兩倍，壓降也變成兩倍。|turbulent;random
 
-@turbulent|adj.|紊流的；亂流的；洶湧的|3
+@turbulent|adj.|紊流的；亂流的；洶湧的|3|hyd
 In [turbulent] flow, the water swirls and mixes in all directions.|在紊流中，水會打轉，往各個方向混合。|laminar;linear
 At high speed, the flow in the pipe becomes [turbulent] and noisy.|高速時，管內的流動會變成紊流，而且很吵。|laminar;static
 A Reynolds number above 4,000 usually means the pipe flow is [turbulent].|雷諾數高於 4,000，通常表示管內是紊流。|laminar;negative
 [Turbulent] flow carries heat away better, because it mixes the fluid.|紊流帶走熱的效果比較好，因為它會把流體混合。|laminar;static
 The river is calm here, but it becomes [turbulent] near the rocks.|河水在這裡很平靜，但靠近岩石就變得洶湧。|laminar;solid
 The sharp bend makes the flow [turbulent], with many small swirls.|急彎讓流動變成紊流，產生許多小漩渦。|laminar;uniform
+When the oil moves too fast in a thin pipe, the flow becomes [turbulent] and wastes energy.|油在細管裡流得太快時，流動會變成紊流而浪費能量。|laminar;solid
+A sharp elbow makes the flow [turbulent], full of small swirls.|急彎的彎頭會讓流動變成紊流，充滿小漩渦。|laminar;straight
+The flow is [turbulent] here because the Reynolds number is far above 4,000.|這裡是紊流，因為雷諾數遠超過 4,000。|laminar;static
 
 @compressible|adj.|可壓縮的|3
 Air is [compressible], so you can push more of it into the same tank.|空氣是可壓縮的，所以同一個桶子可以再打進更多空氣。|incompressible;rigid
@@ -1837,7 +2002,7 @@ Energy only changes its form; this is called the [conservation] of energy.|能�
 The result breaks the [conservation] of mass: 10 kg goes in, but 12 kg comes out.|這個結果違反質量守恆：進去 10 公斤，出來卻有 12 公斤。|center;rotation
 In an isolated system, the [conservation] of energy means that the total stays the same.|在孤立系統裡，能量守恆表示總量維持不變。|radiation;increase
 
-@temperature|n.|溫度|1|weather
+@temperature|n.|溫度|1|weather,hyd,chem,plastic,pack,auto,env
 The [temperature] of boiling water is 100°C at sea level.|在海平面，沸水的溫度是 100°C。|volume;weight
 Check the oil [temperature]; it should stay below 60°C.|檢查一下油溫，應該保持在 60°C 以下。|viscosity;density
 A thermometer measures [temperature].|溫度計是用來量溫度的。|pressure;speed
@@ -1847,14 +2012,29 @@ Room [temperature] is usually about 25 degrees.|室溫通常大約是 25 度。|
 The [temperature] fell to 9 degrees last night, the lowest this winter.|昨晚氣溫降到 9 度，是今年冬天最低溫。|humidity;rainfall
 What's the [temperature] outside? Do I need a coat?|外面氣溫幾度？我需要穿大衣嗎？|altitude;rainfall
 In the desert, the [temperature] can drop by 30 degrees after sunset.|沙漠在日落後，氣溫可能驟降 30 度。|horizon;altitude
+At a high oil [temperature], above 80°C, the seals become hard and crack.|油溫太高、超過 80°C 時，油封會變硬並龜裂。|level;speed
+Keep the bath at a [temperature] of 60 degrees during the reaction.|反應期間，槽液的溫度要維持在 60 度。|concentration;pressure
+The dryer runs at a [temperature] of 80 degrees, just below the point where the pellets stick.|乾燥機的溫度設在 80 度，剛好低於塑膠粒會結塊的溫度。|pressure;humidity
+The molding [temperature] is 175°C, hot enough to melt the resin.|壓模溫度是 175°C，足以讓樹脂熔化。|voltage;thickness
+The water chiller keeps the [temperature] of the laser at 22 degrees.|冰水機讓雷射的溫度維持在 22 度。|pressure;speed
+The average [temperature] of the earth has gone up by more than one degree.|地球的平均溫度已經上升超過一度。|humidity;rainfall
 
-@heat|n./v.|熱；熱量；加熱|1
+@heat|n./v.|熱；熱量；加熱|1|mech,hyd,chem,plastic,pack
 [Heat] flows from the hot part to the cold part.|熱會從熱的地方流向冷的地方。|gravity;density
 Friction turns motion into [heat], so the brake gets hot.|摩擦把運動變成熱，所以煞車會變燙。|volume;gravity
 [Heat] the bearing to 100°C before you fit it on the shaft.|把軸承加熱到 100°C，再裝到軸上。|freeze;cool
 The fan carries the [heat] away from the motor and keeps it cool.|風扇把馬達的熱帶走，讓它保持低溫。|weight;torque
 If you [heat] the gas in a closed tank, its pressure rises.|如果把密閉桶子裡的氣體加熱，壓力就會上升。|freeze;cool
 The oil cooler removes 5 kW of [heat] from the system.|油冷卻器從系統帶走 5 kW 的熱。|torque;length
+[Heat] the gear in an oven to 120°C, and it will slide onto the shaft.|把齒輪放進烤箱加熱到 120°C，就能滑套到軸上。|cool;lubricate
+Friction in the brake turns the movement of the wheel into [heat].|煞車的摩擦會把輪子的動能變成熱。|rust;ice
+Oil that goes over the relief valve all day turns its energy into [heat].|整天從釋壓閥溢流的油，會把能量變成熱。|dust;weight
+In winter, [heat] the oil to 20°C before you start the pump.|冬天啟動泵浦之前，先把油加熱到 20°C。|cool;filter
+The reaction gives off so much [heat] that the beaker is too hot to touch.|這個反應放出大量的熱，燒杯燙得不能摸。|odor;light
+[Heat] makes this glue harden faster, so put the part in the oven.|熱會讓這種膠更快硬化，所以把零件放進烤箱。|humidity;darkness
+The cooling water carries [heat] away from the mold so that the plastic hardens faster.|冷卻水把模具的熱帶走，讓塑膠硬化得更快。|dust;light
+Do not [heat] the resin above 250 degrees, or it will start to burn.|不要把塑膠原料加熱到 250 度以上，否則會開始燒焦。|freeze;weigh
+The metal lid carries [heat] away from the processor.|金屬蓋把處理器的熱量帶走。|voltage;moisture
 
 @conduction|n.|（熱、電的）傳導|3
 The metal spoon got hot by [conduction], from one end to the other.|金屬湯匙透過傳導，從一端熱到另一端。|convection;radiation
@@ -1872,7 +2052,7 @@ There is no [convection] in a vacuum, because there is no air to move.|真空中
 The cabinet is cooled by natural [convection]: hot air leaves through the top holes.|這個機櫃靠自然對流散熱：熱空氣從上面的孔排出。|conduction;evaporation
 A [convection] oven uses a fan to move hot air around the food.|旋風烤箱用風扇讓熱空氣在食物周圍流動。|radiation;conduction
 
-@radiation|n.|輻射|2|optic
+@radiation|n.|輻射|2|optic,safety
 The sun's heat reaches us through empty space by [radiation].|太陽的熱是以輻射穿過空無一物的太空傳到地球。|conduction;convection
 Heat [radiation] can travel through a vacuum.|熱輻射可以穿過真空。|conduction;convection
 X-rays are a kind of [radiation], so stay behind the screen.|X 光是一種輻射，所以請待在屏蔽後面。|convection;friction
@@ -1882,6 +2062,9 @@ The infrared thermometer reads the [radiation] from the hot part without touchin
 Infrared [radiation] is light that we feel as heat but cannot see.|紅外線輻射是我們能感受到熱，卻看不見的光。|noise;pollution
 The label on the laser says: Avoid exposure to laser [radiation].|雷射上的標籤寫著：避免暴露於雷射輻射。|vibration;pollution
 A hot plate gives off heat [radiation], and the thermal camera makes it visible.|熱板會放出熱輻射，熱像儀則讓我們看得到它。|insulation;resistance
+Workers near the X-ray machine wear badges that measure [radiation].|在 X 光機附近工作的人，都會佩戴測量輻射的胸章。|vibration;humidity
+Lead walls keep the [radiation] from getting out of the test room.|鉛牆能防止輻射外洩到檢測室外。|humidity;traffic
+High doses of [radiation] can damage cells and cause cancer.|高劑量的輻射會損害細胞並致癌。|oxygen;exercise
 
 @thermal|adj.|熱的；保暖的|2
 Aluminum has a high [thermal] conductivity, so it carries heat away quickly.|鋁的熱傳導率高，所以能很快把熱帶走。|magnetic;chemical
@@ -1891,13 +2074,16 @@ The [thermal] energy of the water increases when you heat it.|水加熱時，熱
 The large difference in temperature causes [thermal] stress in the glass.|很大的溫差會讓玻璃產生熱應力。|magnetic;chemical
 The machine needs 30 minutes to warm up and reach [thermal] balance.|機器需要 30 分鐘暖機，才能達到熱平衡。|gravitational;magnetic
 
-@expansion#2|n.|膨脹|2
+@expansion#2|n.|膨脹|2|mech
 Heat causes the [expansion] of metal, so leave a gap between the rails.|熱會造成金屬膨脹，所以鋼軌之間要留間隙。|contraction;evaporation
 The [expansion] of the hot gas pushes the piston out.|高溫氣體的膨脹把活塞推出去。|contraction;condensation
 The [expansion] tank takes the extra water when the system heats up.|系統升溫時，膨脹水箱會容納多出來的水。|contraction;gravity
 A 1 m steel bar has an [expansion] of about 0.12 mm when it gets 10 degrees warmer.|1 公尺的鋼棒溫度升高 10 度，大約膨脹 0.12 mm。|contraction;viscosity
 The steam pipe has a loop to absorb its [expansion] when it gets hot.|蒸汽管有一個彎圈，用來吸收受熱時的膨脹。|contraction;evaporation
 The [expansion] of water when it freezes can break a full bottle.|水結冰時的膨脹會把裝滿的瓶子撐破。|contraction;evaporation
+Fix one bearing and let the other slide, so there is room for the [expansion] of the warm shaft.|固定一顆軸承，讓另一顆能滑動，這樣軸變熱時才有膨脹的空間。|corrosion;weight
+A loop in the hot pipe takes up its [expansion], so the pipe does not push on the pump.|熱管上的彎環能吸收膨脹，讓管子不會推擠泵浦。|rotation;corrosion
+Leave a gap of 2 mm between the rails for [expansion] on hot summer days.|軌道之間留 2 mm 間隙，供炎熱夏天時膨脹。|lubrication;erosion
 
 @contraction|n.|收縮|3
 Cooling causes the [contraction] of the steel ring, so it grips the shaft tightly.|冷卻會讓鋼環收縮，所以它會緊緊抱住軸。|expansion;rotation
@@ -2004,3 +2190,214 @@ The magnets in the base [repel] the ring, so it floats in the air.|底座的磁�
 This coating [repels] water, so drops roll off the surface.|這種塗層會排斥水，所以水滴會從表面滾落。|absorb;attract
 Turn one magnet around, and they will [repel] each other instead of sticking together.|把其中一個磁鐵翻過來，它們就會互相排斥，不會吸在一起。|attract;connect
 The spray [repels] mosquitoes, so they stay away from you.|這種噴霧可以驅蚊，所以蚊子不會靠近你。|attract;feed
+
+@zero|n.|零|1
+If you subtract ten from ten, you get [zero].|十減十等於零。|one;twenty
+Water freezes at [zero] degrees Celsius and boils at one hundred.|水在攝氏零度結冰，在一百度沸騰。|fifty;ten
+Press the reset button so that the empty scale shows [zero].|按下重設鍵，讓空的磅秤顯示零。|ten;fifty
+No matter how big a number is, multiplying it by [zero] leaves nothing.|不管一個數有多大，乘以零就什麼都不剩。|one;ten
+There were [zero] accidents last year, not even a small one.|去年是零事故，連小事故都沒有。|two;twenty
+The part number ends in two [zeros], as in 4500.|這個料號最後是兩個零，像 4500 這樣。|five;nine
+
+@hundred|n.|百|1
+Ten times ten is one [hundred].|十乘以十是一百。|thousand;million
+There are one [hundred] centimeters in a meter.|一公尺有一百公分。|thousand;dozen
+The box holds five [hundred] screws, which is half of a thousand.|這個盒子裝五百顆螺絲，也就是一千的一半。|million;dozen
+She got ninety-nine on the test, just one point below a [hundred].|她考了九十九分，離一百分只差一分。|thousand;dozen
+This bridge was built a century ago, so it is about one [hundred] years old.|這座橋是一個世紀前蓋的，所以大約有一百年了。|million;thousand
+Twenty-five percent means twenty-five out of every [hundred].|25% 就是每一百個裡面有二十五個。|million;billion
+
+@thousand|n.|千|1
+There are one [thousand] meters in a kilometer.|一公里有一千公尺。|hundred;million
+A bag of one kilogram contains one [thousand] grams of powder.|一公斤裝的袋子裡有一千公克的粉末。|hundred;dozen
+We read the number 5,000 as five [thousand].|5,000 這個數字讀作五千。|hundred;billion
+Ten boxes with one hundred bolts each give us one [thousand] bolts in total.|十盒螺栓，每盒一百顆，總共就是一千顆。|million;dozen
+The motor runs at 1,500 rpm, or one [thousand] five hundred turns a minute.|馬達轉速是 1,500 rpm，也就是每分鐘一千五百轉。|million;billion
+One millimeter can be divided into one [thousand] microns.|一毫米可以分成一千微米。|hundred;billion
+
+@mathematics|n.|數學|1
+She teaches [mathematics], so her blackboard is always full of equations.|她教數學，所以黑板上總是寫滿方程式。|history;biology
+Algebra and geometry are two branches of [mathematics].|代數和幾何是數學的兩個分支。|geography;chemistry
+My son loves numbers, so [mathematics] is his favorite subject at school.|我兒子很喜歡數字，所以數學是他在學校最喜歡的科目。|literature;history
+Children learn to add and subtract in their first year of [mathematics].|孩子在學數學的第一年就會學加法和減法。|geography;biology
+Engineers use [mathematics] to calculate how much load a beam can carry.|工程師用數學計算一根樑能承受多少負載。|literature;geography
+This book on [mathematics] begins with fractions and ends with calculus.|這本數學書從分數開始，最後講到微積分。|biology;literature
+
+@dot|n.|點；圓點|1
+The letter "i" is a short line with a [dot] on top.|字母 i 是一條短線，上面加一個點。|triangle;number
+On this scatter graph, each measurement is one small round [dot].|在這張散布圖上，每一筆量測值就是一個小圓點。|arrow;triangle
+The marking machine hits the steel with a pin and leaves a tiny [dot] each time.|打印機用針敲擊鋼材，每次會留下一個小點。|label;digit
+The laser pointer puts a small red [dot] on the wall.|雷射筆在牆上打出一個小紅點。|button;digit
+Join the [dots] one by one with a pencil, and a curve will appear.|用鉛筆把這些點一個一個連起來，就會出現一條曲線。|percentage;weight
+In a web address, there is a [dot] before "com," not a space.|網址裡，com 的前面是一個點，不是空格。|comma;triangle
+
+@centimeter|n.|公分|1
+One meter is the same as one hundred [centimeters].|一公尺等於一百公分。|kilometer;millimeter
+The baby is now 75 [centimeters] tall.|這個寶寶現在身高 75 公分。|kilometer;kilogram
+On a ruler, ten millimeters make one [centimeter].|在尺上，十毫米等於一公分。|meter;kilometer
+My ruler is 30 [centimeters] long, so it fits in my bag.|我的尺長 30 公分，所以放得進包包。|kilometer;meter
+The desk is 70 [centimeters] high, just below my waist.|這張桌子高 70 公分，剛好在我的腰部以下。|millimeter;meter
+An inch is about 2.5 [centimeters], so ten inches is about 25.|一英寸大約是 2.5 公分，所以十英寸大約是 25 公分。|millimeter;kilometer
+
+@kilometer|n.|公里|1|car
+The factory is five [kilometers] from the station, so we should take a taxi.|工廠離車站五公里，所以我們應該搭計程車。|centimeter;liter
+Slow down: you are driving at 90 [kilometers] per hour near a school.|開慢一點，你在學校附近開到時速 90 公里了。|kilogram;centimeter
+Each lap is 500 meters, so two laps make one [kilometer].|每圈是 500 公尺，所以兩圈就是一公里。|mile;centimeter
+A full marathon is about 42 [kilometers] long.|全程馬拉松大約長 42 公里。|meter;inch
+He drives 30 [kilometers] to work, which takes him about half an hour.|他開 30 公里的車上班，大約要半小時。|kilogram;meter
+It would take you about fifteen minutes to walk one [kilometer].|走一公里大約要花你十五分鐘。|millimeter;inch
+The next gas station is twenty [kilometers] away, about fifteen minutes by freeway.|下一個加油站在二十公里外，走高速公路大約十五分鐘。|kilogram;centimeter
+This car can travel fifteen [kilometers] on one liter of gasoline.|這輛車一公升汽油可以跑十五公里。|gallon;millimeter
+The taxi charges by the [kilometer], so a longer route costs you more.|計程車按公里計費，所以路線越長越貴。|kilogram;passenger
+
+@equal to|phr.|等於|2
+One foot is exactly [equal to] twelve inches.|一英尺正好等於十二英寸。|less than;greater than
+The block does not move, because the two forces are [equal to] each other.|這個方塊不會動，因為兩個力彼此相等。|less than;greater than
+In physics, force is [equal to] mass times acceleration.|在物理學裡，力等於質量乘以加速度。|different from;less than
+If x + 3 = 8, then x is [equal to] 5.|如果 x + 3 = 8，那麼 x 等於 5。|greater than;less than
+The three angles of a triangle add up to a total [equal to] 180 degrees.|三角形三個角的總和等於 180 度。|different from;greater than
+One liter is [equal to] one thousand cubic centimeters.|一公升等於一千立方公分。|divided by;different from
+
+@surface area|n.|表面積|2
+A heat sink has many thin fins to give it more [surface area] for cooling.|散熱片有很多薄鰭片，讓散熱的表面積更大。|boiling point;kinetic energy
+The [surface area] of a cube is six times the area of one face.|立方體的表面積是一個面的面積的六倍。|hypotenuse;circumference
+We need the [surface area] in square meters to know how much paint to buy.|我們需要知道表面積是幾平方公尺，才曉得要買多少油漆。|volume;density
+Cutting a block into small pieces increases its total [surface area] but not its volume.|把一個方塊切成小塊，總表面積會增加，但體積不變。|weight;density
+Small drops dry fast because their [surface area] is large compared with their volume.|小水滴乾得快，因為它們的表面積相對於體積來說很大。|momentum;boiling point
+Plating cost depends on the [surface area] of the part, because the whole outside is coated.|電鍍費用取決於零件的表面積，因為整個外表都要鍍。|serial number;center of gravity
+
+@vertical axis|n.|縱軸|2
+Pressure is on the [vertical axis], so a higher point means more pressure.|壓力放在縱軸上，所以點的位置越高，表示壓力越大。|horizontal axis;circumference
+The [vertical axis] runs up and down along the left side of the chart.|縱軸在圖表左側，由下往上延伸。|horizontal axis;hypotenuse
+To read the height of each bar, look at the scale on the [vertical axis].|要讀出每根長條的高度，請看縱軸上的刻度。|horizontal axis;equal sign
+The Z slide moves the tool up and down along the [vertical axis].|Z 軸滑台帶著刀具沿縱軸上下移動。|horizontal axis;perimeter
+A spinning top turns around a [vertical axis] when it stands straight up.|陀螺直立時，是繞著縱軸旋轉。|horizontal axis;right angle
+Our costs doubled, so we need a [vertical axis] that goes twice as high.|我們的成本加倍了，所以縱軸的上限要拉高一倍。|horizontal axis;dotted line
+
+@horizontal axis|n.|橫軸|2
+The [horizontal axis] of the graph shows time, running from left to right.|圖表的橫軸表示時間，由左到右。|vertical axis;hypotenuse
+Time is usually shown on the [horizontal axis], at the bottom of the graph.|時間通常放在橫軸，也就是圖的下方。|vertical axis;midpoint
+The months go along the [horizontal axis], with January on the far left.|月份排在橫軸上，最左邊是一月。|vertical axis;numerator
+A car wheel turns around a [horizontal axis], but a ceiling fan turns around a vertical one.|車輪繞著水平的軸轉，吊扇則繞著垂直的軸轉。|vertical axis;dotted line
+Move the point five units to the right along the [horizontal axis] and keep its height.|把這個點沿著橫軸往右移五個單位，高度保持不變。|vertical axis;right angle
+Where the curve crosses the [horizontal axis], the value of y is zero.|曲線和橫軸相交的地方，y 的值是零。|vertical axis;decimal point
+
+@straight line|n.|直線|1
+The shortest path between two points is a [straight line].|兩點之間最短的路徑是直線。|curve;circle
+Put a ruler on the paper and draw a [straight line] from A to B.|把尺放在紙上，從 A 到 B 畫一條直線。|curve;semicircle
+The graph is a [straight line], so the pressure rises at a steady rate.|這張圖是一條直線，所以壓力是以固定的速率上升。|spiral;circle
+Light travels in a [straight line] unless something bends it.|除非有東西使光偏折，否則光是走直線的。|spiral;curve
+The robot moved in a [straight line] and never turned left or right.|機器人走直線，從頭到尾都沒有左轉或右轉。|circle;semicircle
+The holes are in a [straight line], so one long rod can go through them all.|這些孔在同一條直線上，所以一根長桿就能全部穿過去。|triangle;spiral
+
+@dotted line|n.|虛線；點線|1
+Please sign your name on the [dotted line] at the bottom of the page.|請在頁面下方的虛線上簽名。|horizontal axis;decimal point
+Cut the paper along the [dotted line] to take out the coupon.|沿著虛線剪開紙張，把優惠券取下來。|right angle;decimal point
+The [dotted line] on the graph is made of small points and shows our target.|圖上的點線由許多小點組成，表示我們的目標。|solid line;equal sign
+The solid line shows real sales, and the [dotted line] shows the forecast.|實線是實際銷售額，虛線是預測值。|denominator;square root
+On the map, the path is a [dotted line], with a small gap between the points.|在地圖上，這條小路是一條虛線，點和點之間有小間隔。|solid line;circle
+Fold the sheet along the [dotted line], where the row of tiny holes is.|沿著有一排小孔的虛線把紙折起來。|solid line;midpoint
+
+@whole number|n.|整數（零與正整數）|2
+Round 7.8 to the nearest [whole number], and you get 8.|把 7.8 取到最接近的整數，就是 8。|fraction;decimal
+You can only order a [whole number] of boxes, not two and a half.|你只能訂整數箱，不能訂兩箱半。|fraction;percentage
+The number 5 is a [whole number], but 5.5 is not.|5 是整數，但 5.5 不是。|decimal;fraction
+A gear must have a [whole number] of teeth, such as 20 or 21.|齒輪的齒數一定是整數，例如 20 或 21。|percentage;decimal
+Count the people and write a [whole number], because nobody is 0.3 of a person.|數一下人數並寫下整數，因為不會有 0.3 個人。|decimal;square root
+When you divide 12 by 5, the answer 2.4 is not a [whole number].|12 除以 5 得到 2.4，這個答案不是整數。|decimal;quotient
+
+@power of ten|n.|十的次方|2
+1,000 is a [power of ten], because it equals 10 × 10 × 10.|1,000 是十的次方，因為它等於 10 × 10 × 10。|prime number;square root
+Scientific notation uses a number times a [power of ten], such as 3 × 10⁵.|科學記號用一個數乘以十的次方來表示，例如 3 × 10⁵。|prime number;square root
+To multiply by a [power of ten], just move the decimal point to the right.|要乘以十的次方，只要把小數點往右移就好。|fraction;prime number
+Each mark on this log scale is the next [power of ten]: 1, 10, 100, 1,000.|這個對數刻度上的每一格是下一個十的次方：1、10、100、1,000。|prime number;whole number
+The number 500 is not a [power of ten], but 100 is.|500 不是十的次方，但 100 是。|whole number;decimal
+The prefixes kilo and mega each stand for a [power of ten], 10³ and 10⁶.|kilo 和 mega 這兩個字首各代表一個十的次方，也就是 10³ 和 10⁶。|right angle;fraction
+
+@equilateral triangle|n.|等邊三角形；正三角形|2
+All three sides of an [equilateral triangle] are the same length.|等邊三角形的三個邊一樣長。|octagon;ellipse
+Each angle in an [equilateral triangle] is exactly 60 degrees.|等邊三角形的每個角都正好是 60 度。|octagon;ellipse
+The three bolts are the same distance apart, so their centers form an [equilateral triangle].|三顆螺栓的間距相同，所以它們的中心構成一個正三角形。|octagon;obtuse angle
+You can cut a regular hexagon into six [equilateral triangles].|正六邊形可以切成六個正三角形。|circle;pentagon
+This is not an [equilateral triangle], because one side is longer than the other two.|這不是等邊三角形，因為有一個邊比另外兩邊長。|acute angle;ellipse
+The warning sign is an [equilateral triangle], with three equal sides and one point at the top.|這個警告標誌是正三角形，三邊等長，尖端朝上。|octagon;obtuse angle
+
+@minus sign|n.|負號；減號|2
+Put a [minus sign] in front of the number to show that it is below zero.|在數字前面加負號，表示它小於零。|plus sign;decimal point
+It was −10 outside, but I missed the [minus sign] and thought it was warm.|外面是 −10 度，但我漏看了負號，以為很暖和。|plus sign;equal sign
+In 9 − 4, the [minus sign] tells you to take four away.|在 9 − 4 裡，減號表示要拿掉四。|plus sign;equal sign
+Two [minus signs] together become a plus, so 3 − (−2) is 5.|兩個負號在一起會變成正號，所以 3 − (−2) 等於 5。|decimal point;equal sign
+The result should be negative, so please add a [minus sign] before it.|結果應該是負的，所以請在前面加上負號。|plus sign;decimal point
+Without the [minus sign], −5 would look just like 5.|少了負號，−5 看起來就和 5 一樣。|percent sign;decimal point
+
+@trigonometry|n.|三角學|2
+Sine and cosine are the first things you learn in [trigonometry].|正弦和餘弦是學三角學最先學到的東西。|statistics;algebra
+With [trigonometry], you can find a building's height from an angle and a distance.|用三角學，就能從一個角度和一段距離算出建築物的高度。|statistics;probability
+[Trigonometry] is about the relationship between the sides and angles of triangles.|三角學談的是三角形的邊和角之間的關係。|probability;arithmetic
+Use a little [trigonometry]: the height is the slope length times the sine of the angle.|用一點三角學：高度等於斜坡長度乘以該角度的正弦值。|chemistry;probability
+He used [trigonometry] to turn the 30-degree cut into X and Z distances.|他用三角學把 30 度的斜切換算成 X 和 Z 的距離。|chemistry;statistics
+The word [trigonometry] comes from the Greek words for triangle and measure.|trigonometry（三角學）這個字來自希臘文的「三角形」和「測量」。|algebra;physics
+
+@pentagon|n.|五邊形|2
+A [pentagon] has five sides and five corners.|五邊形有五個邊和五個角。|triangle;hexagon
+Add one more side to a four-sided shape and you get a [pentagon].|四邊形再多一個邊，就成了五邊形。|hexagon;rectangle
+The angles inside a [pentagon] add up to 540 degrees.|五邊形的內角加起來是 540 度。|rectangle;triangle
+The bolt head is a [pentagon], so you need a special five-sided socket.|這顆螺栓的頭是五邊形，所以需要特殊的五角套筒。|hexagon;rectangle
+The black patches on the old football are [pentagons], each with five equal sides.|舊式足球上的黑色塊是五邊形，每個都有五個等長的邊。|hexagon;circle
+The five tips of a star, joined by lines, make a [pentagon].|把星形的五個尖端用線連起來，就成了五邊形。|semicircle;hexagon
+
+@octagon|n.|八邊形|2
+[Octagons] have eight sides, two more than hexagons.|八邊形有八個邊，比六邊形多兩個。|pentagon;triangle
+Cut off the four corners of a square, and you get an [octagon].|把正方形的四個角切掉，就會得到八邊形。|ellipse;equilateral triangle
+The floor tiles are [octagons] with eight sides, and small squares fill the gaps.|地磚是有八個邊的八邊形，空隙用小正方形填滿。|hexagon;circle
+This old bar has eight flat faces, so its section is a regular [octagon].|這根舊棒材有八個平面，所以斷面是正八邊形。|hexagon;pentagon
+Each inside angle of a regular [octagon] is 135 degrees.|正八邊形的每個內角是 135 度。|pentagon;hexagon
+A stop sign is an [octagon], so drivers know its eight-sided shape from far away.|停車再開標誌是八邊形，所以駕駛人從遠處就能認出它八個邊的形狀。|ellipse;equilateral triangle
+
+@pyramid|n.|角錐；金字塔|2
+The ancient Egyptians built huge stone [pyramids] in the desert for their kings.|古埃及人在沙漠裡為國王建造巨大的石造金字塔。|sphere;prism
+A [pyramid] has a flat base and sides that meet at one point on top.|角錐有一個平的底面，側面在頂端交於一點。|prism;cylinder
+The tip of the hardness tester is a tiny diamond [pyramid] that leaves a square mark.|硬度計的尖端是一個微小的鑽石角錐，會留下方形的壓痕。|cone;sphere
+The volume of a [pyramid] is one third of the base area times the height.|角錐的體積是底面積乘以高的三分之一。|prism;cylinder
+He stacked the cans in a [pyramid], with ten at the bottom and one on top.|他把罐子疊成金字塔形，底層十個，頂端一個。|cube;cylinder
+This [pyramid] has a square base and four faces shaped like triangles.|這個角錐有一個正方形底面和四個三角形的面。|cone;sphere
+
+@permutation|n.|排列|2
+In a [permutation], the order matters, so AB and BA are two different results.|在排列中，順序是有差別的，所以 AB 和 BA 是兩種不同的結果。|combination;percentage
+The three letters A, B, and C have six different [permutations].|A、B、C 三個字母有六種不同的排列。|fraction;exponent
+The number of [permutations] of four different items is 4 × 3 × 2 × 1, or 24.|四個不同物品的排列數是 4 × 3 × 2 × 1，也就是 24。|denominator;remainder
+Three people can sit in three chairs in six ways, and each way is one [permutation].|三個人坐三張椅子有六種坐法，每一種坐法就是一個排列。|percentage;quotient
+ABC and CBA use the same letters, but they are two different [permutations].|ABC 和 CBA 用的字母相同，卻是兩種不同的排列。|exponent;numerator
+Testing every [permutation] of the five steps means trying 120 different orders.|要測試這五個步驟的所有排列，就得試 120 種不同的順序。|decimal;quotient
+
+@coefficient of friction|n.|摩擦係數|2
+Oil lowers the [coefficient of friction] between the two surfaces, so they slide easily.|油會降低兩個表面之間的摩擦係數，所以滑動起來很順。|melting point;center of gravity
+PTFE feels slippery because its [coefficient of friction] is very low.|PTFE 摸起來很滑，因為它的摩擦係數非常低。|density;melting point
+Multiply the normal force by the [coefficient of friction] to get the friction force.|把正向力乘以摩擦係數，就得到摩擦力。|density;elastic modulus
+Rubber on dry concrete has a high [coefficient of friction], so tires grip the road well.|橡膠和乾燥混凝土之間的摩擦係數高，所以輪胎能牢牢抓住路面。|thermal conductivity;boiling point
+If the [coefficient of friction] is too low, the part will slip out of the clamp.|如果摩擦係數太低，零件就會從夾具中滑出來。|specific heat;thermal conductivity
+The [coefficient of friction] has no unit, because it is one force divided by another.|摩擦係數沒有單位，因為它是一個力除以另一個力。|surface area;momentum
+
+@meter#3|n.|公尺|1
+The ceiling is three [meters] high, so we need a ladder.|天花板有三公尺高，所以我們需要梯子。|centimeter;kilometer
+One hundred centimeters make one [meter].|一百公分等於一公尺。|kilometer;millimeter
+The swimming pool at the hotel is 25 [meters] long.|飯店的游泳池長 25 公尺。|centimeter;kilometer
+He is 1.8 [meters] tall, so he can reach the top shelf.|他身高 1.8 公尺，所以搆得到最上層的架子。|centimeter;kilogram
+We need a cable ten [meters] long to reach the other side of the room.|我們需要一條十公尺長的電纜，才拉得到房間另一邊。|millimeter;kilometer
+The runner finished the 100-[meter] race in eleven seconds.|這位跑者用十一秒跑完 100 公尺賽跑。|kilometer;mile
+
+@sign#2|n.|（正負）號|2
+The [sign] of this number is wrong: it should be minus, not plus.|這個數的正負號錯了：應該是負的，不是正的。|exponent;decimal place
+When you multiply two negative numbers, the [sign] of the answer is positive.|兩個負數相乘，答案的符號是正的。|square root;denominator
+Forces to the right are positive, and forces to the left have the opposite [sign].|向右的力是正的，向左的力則是相反的符號。|magnitude;weight
+I got 12 instead of −12 because of a [sign] error.|因為正負號弄錯，我算出 12，而不是 −12。|decimal;rounding
+Moving a number across the equal sign changes its [sign] from plus to minus.|把一個數移到等號的另一邊，它的符號就從正變成負。|digit;decimal place
+You wrote 8 instead of −8, so your answer has the wrong [sign].|你把 −8 寫成 8，所以答案的正負號錯了。|exponent;numerator
+
+@prism#2|n.|稜柱；角柱|2
+A triangular [prism] has two triangles at its ends and three flat rectangular sides.|三角柱兩端是三角形，側面是三個平的長方形。|pyramid;cube
+A brick is a rectangular [prism]: it has six flat faces, and every corner is square.|磚塊是長方柱：有六個平面，每個角都是直角。|pyramid;cone
+The volume of a [prism] is simply the base area times the height.|角柱的體積就是底面積乘以高。|pyramid;cone
+A new pencil is often a long hexagonal [prism], the same width from end to end.|新鉛筆常常是細長的六角柱，從頭到尾一樣寬。|pyramid;sphere
+The two ends of a [prism] are the same shape and size, but a pyramid has only one base.|角柱的兩端形狀和大小都相同，而角錐只有一個底面。|cone;sphere
+Slice a [prism] anywhere across its length, and you always see the same polygon.|在角柱的任何位置橫切，看到的都是同樣的多邊形。|cone;sphere

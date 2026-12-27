@@ -1,5 +1,4 @@
 # 化學
-
 @chemistry#1|n.|化學|1|campus
 A little [chemistry] helps you understand why steel rusts.|懂一點化學，就能理解鋼為什麼會生鏽。|purity;wax
 Our coating engineer has a degree in [chemistry].|我們的塗裝工程師是化學系畢業的。|beaker;residue
@@ -30,13 +29,16 @@ Many sulfur [compounds] have a strong, bad smell.|許多硫化合物有強烈的
 Some organic [compounds] in paint are harmful to breathe.|油漆裡的某些有機化合物吸入會傷身。|beaker;thermometer
 When two elements combine chemically, they form a new [compound].|兩種元素起化學結合時，會形成新的化合物。|residue;beaker
 
-@mixture|n.|混合物|2
+@mixture|n.|混合物|2|food
 The fuel for this engine is a [mixture] of gasoline and oil.|這台引擎的燃料是汽油和機油的混合物。|compound;element
 Stir the [mixture] for two minutes before you pour it.|倒出來之前，先把混合物攪拌兩分鐘。|atom;thermometer
 Epoxy glue is a [mixture] of resin and hardener.|環氧樹脂膠是樹脂和硬化劑混在一起的。|element;thermometer
 Air is a [mixture] of nitrogen, oxygen and other gases.|空氣是氮、氧和其他氣體的混合物。|compound;element
 If the [mixture] is too thick, add a little more solvent.|如果混合好的材料太稠，就再加一點溶劑。|atom;element
 The [mixture] must be used within 30 minutes after mixing.|調好的混合物必須在 30 分鐘內用完。|molecule;element
+Stir the eggs and sugar, and pour the [mixture] into a cake pan.|把蛋和糖拌勻，再把混合好的液體倒進蛋糕模。|recipe;oven
+If the [mixture] of flour and water is too dry, add a little more milk.|如果麵粉和水的混合物太乾，就再加點牛奶。|temperature;recipe
+Shape the [mixture] of pork, onion and egg into small balls with your hands.|用手把豬肉、洋蔥和蛋拌成的肉餡捏成小球。|plate;kitchen
 
 @molecule|n.|分子|2
 A water [molecule] has two hydrogen atoms and one oxygen atom.|一個水分子有兩個氫原子和一個氧原子。|element;mixture
@@ -155,7 +157,7 @@ A [liquid] takes the shape of its container but keeps its volume.|液體會隨�
 At 120°C and normal pressure, water is no longer a [liquid]; it is steam.|在 120°C 和一般壓力下，水不再是液體，而是蒸汽。|gas;metal
 The pressure in a [liquid] increases with depth.|液體中的壓力隨深度增加。|vacuum;magnet
 
-@gas|n.|氣體；瓦斯|1|home,math
+@gas|n.|氣體；瓦斯|1|home,math,semi
 Nitrogen is a [gas] that does not burn.|氮是一種不會燃燒的氣體。|liquid;powder
 The acid gives off a [gas] when it touches the metal.|酸碰到金屬時會放出氣體。|liquid;crystal
 Carbon dioxide is a [gas] that is heavier than air.|二氧化碳是比空氣重的氣體。|liquid;powder
@@ -168,6 +170,9 @@ A man delivers a new bottle of [gas] for our stove every two months.|每兩個�
 A [gas] spreads out to fill the whole container, whatever its size.|氣體會擴散並充滿整個容器，不管容器多大。|solid;liquid
 Press a [gas] into half the space at the same temperature, and its pressure doubles.|溫度不變時，把氣體壓到一半的空間，壓力就變成兩倍。|liquid;solid
 Steam is water in the form of a [gas].|蒸汽就是氣態的水。|solid;liquid
+The [gas] flows through the showerhead and spreads evenly over the wafer.|氣體流過噴淋頭，均勻散布在晶圓上方。|slurry;mask
+A small leak of toxic [gas] set off the alarm, and everyone left the cleanroom.|少量有毒氣體外洩觸發警報，所有人都離開了無塵室。|light;silicon
+Turn the valve to stop the flow of [gas] from the cylinder to the chamber.|轉動閥門，停止氣體從鋼瓶流向腔體。|dust;metal
 
 @powder|n.|粉末|1|mat
 The white [powder] on the part is dried coolant.|工件上的白色粉末是乾掉的切削液。|vapor;liquid
@@ -180,7 +185,7 @@ The metal [powder] is pressed at 600 MPa and then sintered.|金屬粉末在 600 
 Fine [powder] sinters faster than coarse powder at the same temperature.|在相同溫度下，細粉末燒結得比粗粉末快。|slab;slag
 Round grains of titanium [powder] flow easily in the 3D printer.|球形的鈦粉在 3D 列印機裡流動順暢。|foil;ore
 
-@particle|n.|微粒；顆粒|2|hyd,semi
+@particle|n.|微粒；顆粒|2|hyd,semi,pack
 Tiny metal [particles] in the oil can damage the pump.|油裡的細小金屬微粒會損壞泵浦。|vapor;humidity
 The filter catches [particles] larger than 10 microns.|過濾器會攔截大於 10 微米的顆粒。|vapor;steam
 Wear a mask to avoid breathing in fine [particles].|戴上口罩，避免吸入細微粒子。|humidity;density
@@ -193,6 +198,9 @@ Fine metal [particles] act like sandpaper on the pump and the seals.|細小的�
 A [particle] on the wafer can block the light and leave a hole in the pattern.|晶圓上的微粒可能擋住光，讓圖形缺一塊。|wavelength;recipe
 A 50 nm [particle] is big enough to kill a chip with 20 nm lines.|50 奈米的微粒就足以毀掉線寬 20 奈米的晶片。|foundry;bias
 Skin and hair give off [particles], so everyone wears a full suit in the cleanroom.|皮膚和頭髮會產生微粒，所以在無塵室裡每個人都穿全身無塵衣。|photon;electron
+A single [particle] between the two dies left a gap in the bond.|兩顆晶粒之間的一顆微粒，讓接合面留下空隙。|signal;current
+The blade makes many tiny silicon [particles], so we wash the wafer with water.|刀片會產生許多細小的矽微粒，所以我們用水沖洗晶圓。|signal;voltage
+One [particle] on the lens looked like a defect in every photo.|鏡頭上的一顆微粒，在每張照片裡看起來都像缺陷。|voltage;temperature
 
 @vapor|n.|蒸氣；揮發氣體|2
 Solvent [vapor] is heavier than air and collects near the floor.|溶劑蒸氣比空氣重，會積在靠近地面的地方。|powder;crystal
@@ -291,7 +299,7 @@ Shine the UV light on the glue for ten seconds to [cure] it.|用紫外線照射�
 The glue under the lens did not [cure], because the metal ring blocked the UV light.|鏡片下的膠沒有固化，因為金屬環擋住了紫外線。|diverge;focus
 Check the lens position before you [cure] the glue, because it cannot be moved afterward.|膠固化之前要先確認鏡片位置，因為之後就不能再移動了。|scan;focus
 
-@melting point|n.|熔點|2|mat,pack,math
+@melting point|n.|熔點|2|mat,pack,math,plastic
 Tin has a low [melting point], so it is used in solder.|錫的熔點低，所以被拿來做焊錫。|flash point;purity
 The [melting point] of this plastic is about 160°C.|這種塑膠的熔點大約是 160°C。|boiling point;density
 Steel has a much higher [melting point] than aluminum.|鋼的熔點比鋁高得多。|humidity;flash point
@@ -319,7 +327,7 @@ At its [boiling point], a liquid stays at the same temperature until it has all 
 At sea level, the [boiling point] of water is 212°F.|在海平面，水的沸點是 212°F。|melting point;room temperature
 High in the mountains, at 3,000 m, the [boiling point] of water falls to about 90°C.|在海拔 3,000 公尺的高山上，水的沸點降到大約 90°C。|melting point;specific gravity
 
-@density|n.|密度|2|plastic,mat,math
+@density|n.|密度|2|plastic,mat,math,hyd
 Aluminum has a much lower [density] than steel.|鋁的密度比鋼低很多。|humidity;viscosity
 Oil floats on water because its [density] is lower.|油會浮在水面上，因為它的密度比較低。|viscosity;purity
 The [density] of water is about 1 gram per cubic centimeter.|水的密度大約是每立方公分 1 公克。|viscosity;humidity
@@ -350,7 +358,7 @@ The laser uses a [crystal] rod to make its beam, and a lamp shines on it from th
 A special [crystal] turns the invisible infrared beam into a green one.|一種特殊晶體能把看不見的紅外線光束變成綠光。|label;shutter
 Some [crystals] split one ray into two, so you see a double image through them.|有些晶體會把一道光線分成兩道，所以透過它會看到雙重影像。|adhesive;grease
 
-@transparent|adj.|透明的|2|plastic,optic
+@transparent|adj.|透明的|2|plastic,optic,mat
 The cover is made of [transparent] plastic so you can see the oil level.|蓋子是用透明塑膠做的，這樣才看得到油位。|brittle;porous
 Clean water should be [transparent], with no color.|乾淨的水應該是透明無色的。|sticky;brittle
 The coating is [transparent], so the color of the metal still shows.|塗層是透明的，所以還看得到金屬本來的顏色。|brittle;porous
@@ -363,6 +371,9 @@ Do not mix regrind into [transparent] parts, or they will look yellow and cloudy
 The laser beam passes through the [transparent] top layer and melts the black one below.|雷射光束穿過透明的上層，熔化下方的黑色層。|opaque;reflective
 Clean glass is so [transparent] that the sensor sees the table behind it.|乾淨的玻璃非常透明，所以感測器看到的是它後方的桌子。|opaque;reflective
 The lens glue must be [transparent] after it hardens, or the image will be darker.|鏡片膠硬化後必須是透明的，否則影像會變暗。|opaque;magnetic
+Sapphire is hard and [transparent], so it is used for the front window of a watch.|藍寶石又硬又透明，所以用來做手錶的鏡面。|opaque;magnetic
+You can read the label through the [transparent] film.|隔著透明薄膜就能看到標籤上的字。|opaque;metallic
+Glass is [transparent], but it turns white and cloudy after sandblasting.|玻璃是透明的，但噴砂後會變得白白霧霧的。|opaque;flammable
 
 @viscous|adj.|黏稠的|3|pack
 Honey is more [viscous] than water, so it pours very slowly.|蜂蜜比水黏稠，所以倒的時候流得很慢。|transparent;brittle
@@ -375,7 +386,7 @@ The underfill is too [viscous] at room temperature, so we warm it to make it flo
 A [viscous] molding compound pushes hard on the wires as it flows.|黏稠的封裝膠材流動時，會對銲線產生很大的推力。|soluble;explosive
 The glue became more [viscous] after a day and no longer came out of the needle.|膠放了一天後變得更黏稠，再也無法從針頭流出。|transparent;soluble
 
-@sticky|adj.|黏的；黏黏的|2|home,weather
+@sticky|adj.|黏的；黏黏的|2|home,weather,food
 The surface is still [sticky], so the paint is not dry yet.|表面還黏黏的，所以油漆還沒乾。|brittle;transparent
 Old grease becomes [sticky] and collects dirt, so clean it off.|舊的潤滑脂會變黏、容易沾灰塵，所以要清掉。|brittle;transparent
 The tape left a [sticky] mark on the cover.|膠帶在蓋子上留下了黏黏的痕跡。|brittle;porous
@@ -388,6 +399,9 @@ Take the [sticky] label off the jar by soaking it in warm water.|把罐子泡在
 It's hot and humid today, and my skin feels [sticky].|今天又熱又潮濕，我的皮膚覺得黏黏的。|crisp;frosty
 I took a shower because I was [sticky] with sweat after the walk.|散步後我滿身是汗、黏答答的，就去沖了個澡。|frozen;chilly
 Summer nights in Taipei are [sticky], so many people sleep with the air conditioner on.|台北的夏夜又悶又黏，所以很多人開著冷氣睡覺。|chilly;crisp
+Honey ran down my hand and made my fingers [sticky].|蜂蜜流到我手上，手指變得黏黏的。|crunchy;dry
+Someone spilled cola on the table, and now it's [sticky], so my sleeve is stuck.|有人把可樂灑在桌上，現在黏黏的，我的袖子都黏住了。|crispy;spicy
+[Sticky] rice holds together well, so it's easy to roll into balls.|糯米很黏，不容易散開，所以很容易捏成飯糰。|dry;loose
 
 @brittle|adj.|脆的；易碎的|2|plastic,mat
 Cast iron is hard but [brittle], so it can crack if you drop it.|鑄鐵硬但是脆，摔到可能會裂。|sticky;viscous
@@ -414,7 +428,7 @@ A filter made of [porous] ceramic lets water through but stops the dirt.|多孔�
 If the sintering temperature is too low, the part stays [porous] and weak.|如果燒結溫度太低，零件會保持多孔而且強度低。|dense;polished
 Oil soaks into the [porous] bronze bushing and feeds the shaft for years.|油滲入多孔的青銅襯套，可以持續潤滑軸好幾年。|solid;waterproof
 
-@humidity|n.|濕度|2|pack,weather
+@humidity|n.|濕度|2|pack,weather,ship
 High [humidity] makes the paint dry more slowly.|濕度高會讓油漆乾得比較慢。|density;purity
 Keep the [humidity] in the storage room below 60 percent.|倉庫的濕度要保持在 60% 以下。|density;purity
 The summer [humidity] in Taiwan can cause rust on bare steel.|台灣夏天的濕氣會讓裸露的鋼材生鏽。|density;purity
@@ -427,6 +441,9 @@ The reliability chamber runs at 85°C and 85% relative [humidity].|可靠度試�
 The [humidity] is 90 percent today, so my clothes won't dry.|今天濕度 90%，所以我的衣服乾不了。|visibility;altitude
 Dry heat is easier to bear than heat with high [humidity], which makes you feel sticky.|乾熱比高濕度的悶熱好受，後者會讓人覺得黏膩。|visibility;altitude
 High [humidity] stops your sweat from drying, so you feel hotter.|濕度高時汗水不容易乾，所以感覺更熱。|wind speed;visibility
+The [humidity] inside a container can reach 90 percent at sea, so parts may rust.|在海上，貨櫃內的濕度可能高達 90%，所以零件可能會生鏽。|speed;weight
+Put bags of desiccant in the crate to lower the [humidity] of the air inside.|在木箱裡放幾包乾燥劑，降低裡面空氣的濕度。|gravity;length
+High [humidity] makes cardboard boxes soft, and the bottom ones may be crushed.|濕度高會讓紙箱變軟，底層的箱子可能被壓扁。|speed;quality
 
 @absorb|v.|吸收；吸附|2|pack,env,math,optic
 Put a cloth on the floor to [absorb] the spilled oil.|在地上放一塊布，把溢出來的油吸掉。|dissolve;condense
@@ -453,7 +470,7 @@ Replace the plating [solution] when it becomes dirty.|電鍍液變髒時就要�
 Check the pH of the [solution] every morning.|每天早上檢查溶液的 pH 值。|beaker;catalyst
 Do not let the [solution] touch your skin.|不要讓溶液碰到皮膚。|beaker;thermometer
 
-@solvent|n.|溶劑|2|semi,env
+@solvent|n.|溶劑|2|semi,env,safety
 Clean the oily parts with a [solvent] such as alcohol.|有油污的工件用酒精之類的溶劑清洗。|catalyst;sediment
 Water is the most common [solvent] in the world.|水是世界上最常見的溶劑。|catalyst;residue
 [Solvent]-based paint gives off strong vapor, so open the windows.|溶劑型油漆會揮發出很濃的氣味，所以要開窗。|catalyst;sediment
@@ -466,6 +483,9 @@ Keep the [solvent] exhaust and the acid exhaust in separate pipes.|溶劑排氣�
 Changing to water-based paint cut our [solvent] emissions by half.|改用水性漆之後，我們的溶劑排放減少了一半。|sediment;sludge
 Waste [solvent] is sent to a company that cleans it for reuse.|廢溶劑送到一家公司淨化後再利用。|sunlight;electricity
 The carbon filter catches the [solvent] vapor from the printing line.|活性碳濾網會攔截印刷線的溶劑蒸氣。|sludge;sediment
+Keep the [solvent] away from sparks, because its vapor catches fire easily.|溶劑要遠離火花，因為它的蒸氣很容易著火。|cement;coolant
+We clean the grease off the parts with a [solvent] in a well-ventilated room.|我們在通風良好的房間裡用溶劑清除零件上的油脂。|lubricant;paint
+The strong smell of the [solvent] gave him a headache.|溶劑的強烈氣味讓他頭痛。|vibration;gravel
 
 @dissolve|v.|溶解|2
 Sugar [dissolves] more easily in hot water than in cold water.|糖在熱水裡比在冷水裡更容易溶解。|evaporate;condense
@@ -603,13 +623,22 @@ Rinse the wafer with [deionized water] to wash the acid away.|用去離子水沖
 [Deionized water] contains almost no salt or metal ions, so it leaves no stains on the wafer.|去離子水幾乎不含鹽類或金屬離子，所以不會在晶圓上留下痕跡。|wastewater;etchant
 Spray [deionized water] on the wafer while it spins, and then dry it with nitrogen.|晶圓旋轉時噴去離子水，然後用氮氣吹乾。|sand;plasma
 
-@acid|n.|酸|1
+@acid|n.|酸|1|mat,semi,safety
 [Acid] can burn your skin, so wear gloves.|酸會灼傷皮膚，所以要戴手套。|adhesion;wax
 The parts are cleaned in [acid] to remove the rust.|工件用酸洗來去除鏽。|wax;sediment
 Battery [acid] leaked onto the floor when the case cracked.|電池外殼破裂，酸液漏到了地上。|wax;sediment
 Lemon juice contains a weak [acid], so it tastes sour.|檸檬汁含有弱酸，所以嚐起來是酸的。|wax;sediment
 Strong [acids] can attack even stainless steel at high temperatures.|在高溫下，強酸連不鏽鋼都會侵蝕。|wax;purity
 Never store [acid] in a metal container, because it will eat through it.|酸絕對不要裝在金屬容器裡，因為會把容器蝕穿。|wax;sediment
+Strong [acid] eats into the metal, so keep it in a glass bottle.|強酸會侵蝕金屬，所以要用玻璃瓶裝。|sand;wax
+Lemon juice is a weak [acid], and it can leave marks on marble.|檸檬汁是弱酸，會在大理石上留下痕跡。|metal;solid
+Dip the steel in [acid] to remove the rust, and then rinse it with water.|把鋼材浸在酸裡除鏽，然後用水沖洗。|paint;glue
+Hydrofluoric [acid] removes the thin oxide from the silicon surface.|氫氟酸會去除矽表面的薄氧化層。|water;alcohol
+The pH of this [acid] is about 1, so it can burn your skin badly.|這種酸的 pH 值約為 1，所以會嚴重灼傷皮膚。|oil;base
+Add the [acid] slowly to water, never the other way around, or it may boil and splash.|要把酸慢慢加進水裡，絕不能反過來，否則可能沸騰飛濺。|sand;ice
+The [acid] burned a hole in his glove and hurt his hand.|酸液把他的手套蝕穿一個洞，還傷到了手。|water;coolant
+Always add [acid] slowly to water, never the other way around, or it may boil and splash.|一定要把酸慢慢加入水中，絕不能反過來，否則可能會沸騰噴濺。|ice;gravel
+Do not store [acid] next to bleach, because they produce a deadly gas together.|不要把酸和漂白水放在一起，因為兩者混合會產生致命氣體。|water;sand
 
 @acidic|adj.|酸性的|2
 The water is slightly [acidic], so it attacks the copper pipes.|水略帶酸性，所以會侵蝕銅管。|porous;brittle
@@ -654,7 +683,7 @@ The [electrolyte] in the plating tank must be kept warm.|電鍍槽裡的電解�
 Wear goggles because the [electrolyte] can burn your eyes.|要戴護目鏡，因為電解液會灼傷眼睛。|oxide;density
 The [electrolyte] leaked out when the battery case cracked.|電池外殼破裂後，電解液漏了出來。|sediment;oxide
 
-@corrode|v.|腐蝕；鏽蝕|2|pack
+@corrode|v.|腐蝕；鏽蝕|2|pack,mat
 Salt water [corrodes] steel very quickly, especially when it is warm.|鹽水會讓鋼很快鏽蝕，溫度高時更快。|evaporate;dilute
 The bolts had [corroded] so badly that we had to cut them off.|螺栓鏽蝕得太嚴重，只好切掉。|evaporate;dilute
 Aluminum does not [corrode] easily in dry air.|鋁在乾燥的空氣中不容易腐蝕。|dilute;condense
@@ -664,8 +693,11 @@ The pipe [corroded] from the inside and started to leak.|管子從內部腐蝕�
 Leftover flux can [corrode] the leads when the air is damp.|空氣潮濕時，殘留的助焊劑會腐蝕引腳。|evaporate;condense
 Chlorine and water [corroded] the aluminum pads inside the package.|氯和水腐蝕了封裝體內的鋁銲墊。|dilute;solidify
 Gold wires do not [corrode], but copper ones need more protection.|金線不會腐蝕，但銅線需要更多保護。|conduct;melt
+Steel [corrodes] quickly near the sea because of the salt in the air.|海邊的空氣含鹽，所以鋼材很快就會鏽蝕。|harden;evaporate
+The acid [corroded] the metal tray and left small holes in it.|酸腐蝕了金屬托盤，留下一些小洞。|polish;weld
+Gold does not [corrode], so it still shines after a thousand years in the ground.|黃金不會腐蝕，所以埋在地下一千年後仍然閃亮。|bend;conduct
 
-@oxidation|n.|氧化|2|mat,semi
+@oxidation|n.|氧化|2|mat,semi,pack
 [Oxidation] makes copper turn dark when it is left in the air.|銅放在空氣中，會因為氧化而變暗。|purity;density
 High temperatures speed up the [oxidation] of oil.|高溫會加速油的氧化。|purity;density
 Rust is a type of [oxidation] that happens to iron and steel.|生鏽是發生在鐵和鋼上的一種氧化。|purity;humidity
@@ -678,6 +710,9 @@ Chromium slows the [oxidation] of steel at high temperature.|鉻能減緩鋼在�
 Thermal [oxidation] turns the surface of the silicon into silicon dioxide.|熱氧化把矽的表面變成二氧化矽。|insulation;conductivity
 Steam makes the [oxidation] of silicon much faster than dry oxygen does.|用水蒸氣讓矽氧化，比用乾氧快得多。|alignment;planarization
 [Oxidation] uses up some of the silicon, because the oxide grows into the wafer too.|氧化會消耗一部分的矽，因為氧化層也會往晶圓內部生長。|metrology;lithography
+Nitrogen keeps oxygen away and prevents [oxidation] of the copper wire.|氮氣能隔絕氧氣，防止銅線氧化。|vibration;short circuit
+[Oxidation] turns the shiny copper pads dark, so the wires do not stick well.|氧化會讓光亮的銅墊變暗，銲線就黏不牢。|vibration;traceability
+Keep the copper lead frames in a nitrogen cabinet to avoid [oxidation].|把銅導線架放在氮氣櫃裡，以避免氧化。|vibration;overkill
 
 @oxidize|v.|氧化|3
 Iron [oxidizes] when it is exposed to moist air.|鐵暴露在潮濕的空氣中會氧化。|evaporate;dilute
@@ -709,7 +744,7 @@ This [rust inhibitor] protects steel for up to six months indoors.|這種防鏽�
 Wipe off the [rust inhibitor] before you paint the part.|上漆之前先把防鏽劑擦掉。|catalyst;ion
 Without a [rust inhibitor], the steel parts rusted during the sea shipment.|沒有用防鏽劑，鋼件在海運途中生鏽了。|catalyst;ion
 
-@coating|n.|塗層；鍍層；被覆|1|mat,optic
+@coating|n.|塗層；鍍層；被覆|1|mat,optic,hyd,drawing
 The [coating] protects the steel from rust and scratches.|塗層保護鋼材不生鏽，也不容易刮傷。|solvent;sediment
 A thin [coating] of oil keeps the parts from rusting.|薄薄一層油就能讓工件不生鏽。|solvent;crystal
 Measure the [coating] thickness at five points with a gauge.|用膜厚計在五個點量測塗層厚度。|solvent;catalyst
@@ -722,8 +757,11 @@ A ceramic [coating] keeps the metal below it 150 degrees cooler.|陶瓷塗層能
 A dielectric [coating] on the mirror reflects more than 99 percent of the laser light.|反射鏡上的介電質鍍膜，能反射超過 99% 的雷射光。|scratch;wavelength
 The [coating] burned, because dust on the lens absorbed the beam.|鍍膜燒壞了，因為鏡片上的灰塵吸收了光束。|focal length;spectrum
 Without a [coating], a lens reflects about 8 percent of the light from its two surfaces.|沒有鍍膜的鏡片，兩個表面加起來會反射約 8% 的光。|pixel;shadow
+The chrome [coating] on the rod is only 0.02 mm thick, but it is very hard.|活塞桿上的鍍鉻層只有 0.02 mm 厚，卻非常硬。|pressure;leakage
+Once the [coating] peels off the rod, rust starts and the seal gets cut.|桿子的鍍層一旦剝落，就會開始生鏽並割傷油封。|noise;oil level
+Mask the threaded holes, because the [coating] would make them too small for the bolts.|螺紋孔要遮蔽，因為塗層會讓孔變小，螺栓鎖不進去。|chamfer;drawing
 
-@primer|n.|底漆|2|mfg,site
+@primer|n.|底漆|2|mfg,site,drawing
 Apply a [primer] to the bare steel before the top coat.|上面漆之前，先在裸鋼上塗底漆。|catalyst;sediment
 The paint peeled because no [primer] was used.|因為沒上底漆，油漆剝落了。|catalyst;residue
 This [primer] helps the paint stick to aluminum.|這種底漆能幫助油漆附著在鋁上。|catalyst;sediment
@@ -733,8 +771,11 @@ The gray [primer] shows through where the top coat is thin.|面漆比較薄的�
 Brush a [primer] on the concrete first, or the floor paint will peel off.|先在混凝土上刷一層底漆，不然地坪漆會剝落。|solvent;catalyst
 The steel beams arrive with a red [primer] on them, and we paint them gray on site.|鋼樑運來時已上了紅色底漆，我們在現場再漆成灰色。|thinner;solution
 The wall must be dry before the [primer] goes on, and then the color coat follows.|牆面要乾了才能上底漆，之後再上面漆。|solvent;detergent
+The painting note says one coat of [primer] first and then two coats of gray paint.|塗裝註記寫著先上一層底漆，再上兩層灰色漆。|grease;glue
+Without [primer] under it, the paint will come off the steel frame.|如果下面沒有底漆，油漆會從鋼架上剝落。|grease;water
+Spray the [primer] on the clean metal and let it dry before the final color.|把底漆噴在乾淨的金屬上，等它乾了再噴最後的顏色。|coolant;grease
 
-@electroplating|n.|電鍍|3|mfg,semi
+@electroplating|n.|電鍍|3|mfg,semi,mat
 [Electroplating] puts a thin layer of metal on the part.|電鍍是在工件上鍍一層薄薄的金屬。|oxidation;combustion
 Nickel [electroplating] gives the part a bright finish.|鍍鎳讓工件表面變得光亮。|oxidation;combustion
 [Electroplating] uses electric current to move metal ions onto the part.|電鍍是利用電流把金屬離子移到工件上。|combustion;oxidation
@@ -744,6 +785,9 @@ Hydrogen from [electroplating] can make high-strength bolts brittle.|電鍍時�
 [Electroplating] fills the trenches with copper from the bottom up.|電鍍由下往上把銅填滿溝槽。|lithography;ashing
 Copper [electroplating] on wafers needs a thin seed layer to carry the current.|晶圓上的銅電鍍需要薄薄的晶種層來傳導電流。|exposure;evaporation
 We use [electroplating], not sputtering, because it fills narrow holes with copper better.|我們用電鍍而不是濺鍍，因為它能更好地把銅填進窄孔。|lithography;ion implantation
+[Electroplating] uses an electric current to put a thin layer of metal on the part.|電鍍是利用電流，在零件上鍍一層薄薄的金屬。|painting;annealing
+After [electroplating], the screws have a thin layer of zinc that prevents rust.|電鍍之後，螺絲表面有一層防鏽的薄鋅。|annealing;grinding
+Clean the parts well before [electroplating], or the nickel layer will peel off.|電鍍前要把零件徹底清乾淨，不然鎳層會剝落。|tempering;forging
 
 @galvanized|adj.|鍍鋅的|2|mfg,mat,site
 [Galvanized] steel is coated with zinc to prevent rust.|鍍鋅鋼表面有一層鋅可以防鏽。|porous;brittle
@@ -759,7 +803,7 @@ The outdoor stairs are made of [galvanized] steel, so they will not rust quickly
 Rainwater runs through a [galvanized] pipe on the outside wall.|雨水從外牆的鍍鋅管流下去。|volatile;flammable
 The air ducts are made of thin [galvanized] sheets coated with zinc.|風管是用鍍了鋅的薄鋼板做的。|soluble;corrosive
 
-@anodizing|n.|陽極處理|3|mfg,mat
+@anodizing|n.|陽極處理|3|mfg,mat,drawing
 [Anodizing] makes the aluminum surface harder and more resistant to corrosion.|陽極處理讓鋁的表面更硬，也更耐腐蝕。|pickling;combustion
 Black [anodizing] is common on aluminum parts for machines and cameras.|黑色陽極處理在機器和相機的鋁件上很常見。|pickling;combustion
 [Anodizing] works on aluminum and a few other metals, but not on steel.|陽極處理適用於鋁和少數幾種金屬，但不能用在鋼上。|electroplating;pickling
@@ -769,6 +813,9 @@ The aluminum piston has hard [anodizing] for better wear resistance.|鋁活塞�
 [Anodizing] grows a hard layer of alumina out of the aluminum itself.|陽極處理是從鋁本身長出一層堅硬的氧化鋁。|galvanize;nitriding
 Aluminum with a lot of silicon looks gray after [anodizing].|含矽量高的鋁在陽極處理後看起來是灰色的。|carburize;tempering
 The pores left by [anodizing] can be filled with dye to color the aluminum.|陽極處理留下的孔洞可以填入染料，為鋁上色。|quench;nitriding
+The part is aluminum, so choose [anodizing] rather than black oxide to protect the surface.|這個零件是鋁的，所以表面保護要選陽極處理，而不是染黑。|carburizing;galvanizing
+Hard [anodizing] gives the aluminum piston a surface that does not wear easily.|硬質陽極處理讓鋁製活塞的表面不易磨損。|welding;galvanizing
+The note "Clear [anodizing]" means the aluminum keeps its silver color.|註記「透明陽極處理」表示鋁材保持原本的銀色。|welding;carburizing
 
 @passivation|n.|鈍化處理|3|mfg,mat
 [Passivation] improves the corrosion resistance of stainless steel.|鈍化處理能提升不鏽鋼的耐蝕性。|combustion;residue
@@ -833,7 +880,7 @@ This cleaner will not [discolor] aluminum, even if you leave it on.|即使留在
 Copper [discolors] after people touch it with their fingers.|銅被手指摸過之後會變色。|dilute;stir
 [Discolored] coolant may mean that oil is leaking into it.|切削液變色，可能表示有油漏進去了。|stir;solidify
 
-@stain|n./v.|污漬；弄髒|2|food,home
+@stain|n./v.|污漬；弄髒|2|food,home,qc
 There is an oil [stain] on the floor under the pump.|泵浦下方的地板上有一塊油漬。|crystal;blister
 The [stains] on the part came from the coolant.|工件上的污漬是切削液造成的。|blister;catalyst
 Rust [stains] can be removed with a mild acid.|鏽斑可以用弱酸去除。|blister;catalyst
@@ -846,6 +893,9 @@ There is a coffee [stain] on my shirt from breakfast.|我襯衫上有早餐沾�
 Wash the coffee [stain] right away, or it will stay in the sheet.|咖啡漬要馬上洗，不然會留在床單上。|wrinkle;button
 There is a yellow water [stain] on the ceiling from last year's leak.|去年漏水，天花板上留下一塊黃色水漬。|crumb;hinge
 Lemon juice and salt can remove a rust [stain] from a white towel.|檸檬汁加鹽可以去除白毛巾上的鏽漬。|wrinkle;button
+The parts were packed wet, so water [stains] appeared on them during shipping.|零件還濕的就包裝了，所以運送途中出現水漬。|burr;thread
+Try to wipe the brown [stain] off with alcohol; if it stays, reject the part.|試著用酒精把褐色污漬擦掉，擦不掉就退掉這件。|hole;crack
+Coolant left overnight will [stain] the aluminum, so dry the parts right after machining.|切削液放過夜會在鋁件上留下污漬，所以加工完要馬上擦乾。|tighten;sharpen
 
 @catalyst|n.|催化劑；觸媒|3
 A [catalyst] speeds up a reaction without being used up.|催化劑能加速反應，本身卻不會被消耗。|solvent;sediment
@@ -951,7 +1001,7 @@ A [polymer] is lighter and cheaper than metal, but it softens at low temperature
 Epoxy is a [polymer] that is often used as the matrix in composites.|環氧樹脂是一種常用作複合材料基材的聚合物。|metal;crystal
 The long chains in a [polymer] slide past each other when you pull it.|拉伸聚合物時，裡面的長鏈會互相滑動。|ceramic;metal
 
-@rubber|n.|橡膠|1|plastic,mat
+@rubber|n.|橡膠|1|plastic,mat,mech,hyd
 After ten years, the [rubber] seal became hard and cracked.|過了十年，橡膠油封變硬裂開了。|wax;fiber
 Always wear [rubber] gloves when you handle acid or alkaline cleaners.|處理酸或鹼性清潔劑時，一定要戴橡膠手套。|wax;ceramic
 [Rubber] mounts reduce the vibration from the pump.|橡膠避震墊可以減少泵浦的振動。|ceramic;wax
@@ -964,8 +1014,11 @@ Small pieces of [rubber] are mixed into brittle plastic so that it can take a hi
 [Rubber] can stretch to several times its length and still return.|橡膠可以拉長到原來的好幾倍，仍能恢復。|glass;concrete
 Below its glass transition temperature, [rubber] becomes as hard and brittle as glass.|低於玻璃轉移溫度時，橡膠會變得像玻璃一樣又硬又脆。|copper;water
 Carbon black is added to [rubber] to make tires stronger and more wear resistant.|橡膠中加入碳黑，使輪胎更強、更耐磨。|steel;concrete
+A soft [rubber] ring in the coupling absorbs the shock when the motor starts.|聯軸器裡柔軟的橡膠環，能吸收馬達啟動時的衝擊。|steel;glass
+The wheels have [rubber] tires, so they roll quietly and grip the floor.|輪子包著橡膠胎，所以滾動時很安靜，又能抓住地面。|steel;brass
+Mineral oil makes some kinds of [rubber] swell, so choose the seal material carefully.|礦物油會讓某些橡膠膨脹，所以要小心選擇油封材質。|steel;glass
 
-@silicone|n.|矽膠；矽利康；矽油|2|plastic
+@silicone|n.|矽膠；矽利康；矽油|2|plastic,mat
 [Silicone] stays flexible from minus 50 to plus 200 degrees.|矽膠在零下 50 度到 200 度之間都能保持柔軟。|ceramic;carbon
 Seal the gap with [silicone] to keep the water out.|用矽利康把縫隙封起來，防止進水。|ceramic;carbon
 [Silicone] on the surface will stop the paint from sticking.|表面沾到矽油會讓油漆附著不上去。|ceramic;nitrogen
@@ -975,8 +1028,11 @@ Food machines use [silicone] seals because they are safe.|食品機械使用矽�
 Soft [silicone] parts can be pulled off the core by hand, even with deep undercuts.|柔軟的矽膠件即使有很深的倒勾，也能用手從模仁上拉下來。|steel;ceramic
 Baby bottle nipples are molded from [silicone], because it is soft and can be boiled.|奶嘴是用矽膠成型的，因為它柔軟又可以煮沸消毒。|brass;wax
 Liquid [silicone] is pumped into a hot mold, where it cures in about 30 seconds.|液態矽膠被打進熱模具，大約 30 秒就固化。|aluminum;paper
+Use a [silicone] seal in the oven door, because ordinary rubber gets hard at 200°C.|烤箱門請用矽膠密封條，因為一般橡膠在 200°C 會硬化。|cork;paper
+The baking mold is made of soft [silicone], so you can push the cake out.|這個烘焙模是軟矽膠做的，所以可以把蛋糕推出來。|porcelain;steel
+Fill the gap around the window with clear [silicone] to keep the rain out.|用透明矽利康填滿窗戶周圍的縫隙，防止雨水滲入。|sand;cotton
 
-@glue|n./v.|膠水；黏貼|1|home
+@glue|n./v.|膠水；黏貼|1|home,plastic
 Put a little [glue] on both surfaces and press them together.|兩面都塗一點膠，再把它們壓在一起。|wax;foam
 The [glue] is not dry yet, so do not touch it.|膠還沒乾，不要碰。|wax;fiber
 We [glue] the rubber strip onto the door frame.|我們把橡膠條黏在門框上。|wax;stir
@@ -986,8 +1042,11 @@ Clean the surface with alcohol before you apply the [glue].|上膠前先用酒�
 The handle came off my mug, so I put it back with [glue].|馬克杯的把手掉了，我用膠水黏回去。|nail;detergent
 Wait ten minutes for the [glue] to dry before you use the chair.|等膠水乾十分鐘，再使用那張椅子。|dust;tape
 She [glued] the broken vase back together piece by piece.|她把破掉的花瓶一片一片黏回去。|fold;sweep
+Ordinary [glue] does not stick to polyethylene, so we weld the parts instead.|一般膠水黏不住聚乙烯，所以我們改用熔接。|screw;coolant
+Put a drop of [glue] on the broken edge and press the two pieces together.|在斷裂的邊緣滴一滴膠水，把兩片壓在一起。|solvent;grease
+Workers [glue] a rubber foot to each corner of the base so that it does not slip.|作業員在底座每個角落黏上橡膠腳墊，讓它不會滑動。|inject;melt
 
-@sealant|n.|密封膠；止洩膠|2|hyd,home,site
+@sealant|n.|密封膠；止洩膠|2|hyd,home,site,drawing,plastic
 Apply [sealant] to the threads to stop the leak.|在螺紋上塗密封膠來止漏。|catalyst;solvent
 The [sealant] needs 24 hours to cure before you test for leaks.|密封膠要固化 24 小時後，才能做洩漏測試。|solvent;vapor
 Thread [sealant] works better than tape on hydraulic fittings.|液壓接頭用螺紋止洩膠比止洩帶好。|solvent;sediment
@@ -1051,7 +1110,7 @@ After washing the car, he put on a layer of [wax] to make it shine.|洗完車後
 Water runs off the paint in drops when the car has fresh [wax] on it.|車子剛上過蠟時，水會在烤漆上凝成水珠滑落。|sand;rust
 [Wax] protects the paint from sun and rain, so I do my car twice a year.|蠟可以保護烤漆不受日曬雨淋，所以我一年幫車子打蠟兩次。|brake fluid;gasoline
 
-@fiber|n.|纖維|2|mat,med
+@fiber|n.|纖維|2|mat,med,food
 Carbon [fiber] is light but very strong, so it is used in bicycles.|碳纖維很輕但非常堅固，所以被用在自行車上。|wax;sulfur
 Glass [fibers] in the plastic make it stronger.|塑膠裡的玻璃纖維讓它更堅固。|wax;sulfur
 Wear a mask when you cut insulation, because the [fibers] are harmful.|切割保溫棉時要戴口罩，因為那些纖維對人體有害。|wax;sulfur
@@ -1064,8 +1123,11 @@ When the matrix cracks, the [fibers] still hold the two sides together.|基材�
 Eat more [fiber], such as beans and vegetables, if you have trouble going to the toilet.|如果排便不順，就多吃豆類、蔬菜這類富含纖維的食物。|alcohol;cholesterol
 Brown rice has more [fiber] than white rice, so it helps with constipation.|糙米的纖維比白米多，所以有助於改善便祕。|alcohol;cholesterol
 The doctor said my diet has too much meat and not enough [fiber].|醫生說我的飲食肉太多，纖維不夠。|cholesterol;medicine
+Eat more vegetables and whole grains to get enough [fiber] for your digestion.|多吃蔬菜和全穀類，攝取足夠的纖維幫助消化。|sugar;alcohol
+White bread has less [fiber] than brown bread because the outer part of the grain is gone.|白麵包的纖維比全麥麵包少，因為穀物的外層被去掉了。|alcohol;caffeine
+Celery and beans are full of [fiber], but meat has none at all.|芹菜和豆類富含纖維，但肉類完全沒有。|fat;caffeine
 
-@ceramic|n./adj.|陶瓷；陶瓷的|2|mat
+@ceramic|n./adj.|陶瓷；陶瓷的|2|mat,pack
 [Ceramic] parts can take very high temperatures without melting.|陶瓷零件能承受非常高的溫度而不熔化。|wax;rubber
 The insulator is made of [ceramic] because it does not conduct electricity.|絕緣子是陶瓷做的，因為陶瓷不導電。|carbon;nickel
 [Ceramic] is hard but brittle, so it breaks if you drop it.|陶瓷又硬又脆，摔到就會破。|rubber;wax
@@ -1075,6 +1137,9 @@ Do not drop the [ceramic] sensor, because it may crack.|陶瓷感測器不要摔
 A [ceramic] such as alumina is made by pressing and sintering a fine powder.|氧化鋁這類陶瓷，是把細粉壓製後燒結而成的。|metal;polymer
 [Ceramic] is very strong in compression but weak in tension.|陶瓷抗壓很強，但抗拉很弱。|rubber;foam
 Coat the turbine blade with a thin [ceramic] layer to protect it from heat.|在渦輪葉片上塗一層薄陶瓷，保護它不受高溫影響。|plastic;wax
+The [ceramic] package is very hard, but it can break if you drop it.|陶瓷封裝很硬，但掉到地上可能會破。|rubber;paper
+[Ceramic] substrates can stand high heat that would melt plastic ones.|陶瓷基板耐得住會讓塑膠基板熔化的高溫。|rubber;paper
+The capillary is a small [ceramic] tool, because it must be very hard and must not conduct electricity.|銲針是一種小型陶瓷工具，因為它必須非常硬，而且不能導電。|copper;rubber
 
 @carbon|n.|碳|2
 Steel is iron with a small amount of [carbon].|鋼是含少量碳的鐵。|chlorine;wax
@@ -1084,7 +1149,7 @@ Diamond and graphite are both forms of pure [carbon].|鑽石和石墨都是純�
 Black smoke from the chimney contains a lot of [carbon].|煙囪冒出的黑煙含有大量的碳。|chlorine;wax
 The [carbon] content is shown on the material certificate.|材質證明書上有標示碳含量。|wax;fiber
 
-@oxygen|n.|氧；氧氣|1|med
+@oxygen|n.|氧；氧氣|1|med,semi,safety
 Fire needs [oxygen] to burn, so a lid can put out a small fire.|火需要氧氣才能燃燒，所以用蓋子就能蓋熄小火。|nitrogen;carbon dioxide
 Rust forms when iron reacts with [oxygen] and water.|鐵和氧氣、水起反應就會生鏽。|nitrogen;chlorine
 The [oxygen] level in the tank must be checked before anyone goes in.|任何人進入槽內之前，都必須檢查氧氣濃度。|sulfur;carbon
@@ -1094,6 +1159,12 @@ Fish die when there is not enough [oxygen] in the water.|水中的氧氣不夠�
 The nurse put a mask on him to give him more [oxygen].|護理師替他戴上面罩，供給他更多氧氣。|blood;protein
 Your blood carries [oxygen] from your lungs to the rest of your body.|血液會把氧氣從肺部送到全身。|pollen;urine
 On high mountains there is less [oxygen], so you may get a headache.|高山上氧氣比較少，所以可能會頭痛。|sunlight;pollen
+At high temperature, [oxygen] reacts with silicon to form silicon dioxide.|在高溫下，氧會和矽反應形成二氧化矽。|argon;helium
+People need [oxygen] to breathe, so an alarm rings if its level drops below 19.5 percent.|人需要氧氣才能呼吸，所以濃度低於 19.5% 時警報會響。|nitrogen;hydrogen
+An [oxygen] plasma burns off the photoresist and turns it into carbon dioxide and water.|氧電漿會燒掉光阻，把它變成二氧化碳和水。|argon;ammonia
+People can die quickly in a tank that does not have enough [oxygen].|槽內的氧氣不足，人可能很快就會死亡。|nitrogen;lubricant
+Fire needs fuel, heat, and [oxygen] to keep burning.|火要持續燃燒，需要燃料、熱和氧氣。|moisture;carbon dioxide
+Never let oil touch an [oxygen] cylinder, because it could explode.|絕對不要讓油接觸到氧氣瓶，否則可能會爆炸。|argon;iron
 
 @nitrogen|n.|氮；氮氣|2|hyd,mat,semi
 The accumulator is charged with [nitrogen], never with oxygen.|蓄壓器充填的是氮氣，絕對不能充氧氣。|chlorine;sulfur
@@ -1112,7 +1183,7 @@ Dry [nitrogen] blows the water off the wafer after the final rinse.|最後沖洗
 Fill the wafer box with [nitrogen], so that no oxide grows during storage.|在晶圓盒裡充滿氮氣，存放期間才不會長出氧化層。|steam;oxygen
 We let [nitrogen] into the vacuum chamber to bring it back to normal pressure.|我們把氮氣通入真空腔體，讓它回到常壓。|slurry;silane
 
-@hydrogen|n.|氫；氫氣|2|mat,env
+@hydrogen|n.|氫；氫氣|2|mat,env,semi
 [Hydrogen] is the lightest gas, even lighter than helium.|氫是最輕的氣體，比氦還輕。|nitrogen;chlorine
 Charging batteries can release [hydrogen], which is explosive.|電池充電時可能會釋放出氫氣，有爆炸危險。|nitrogen;sulfur
 Every water molecule is made of [hydrogen] and oxygen.|每個水分子都是由氫和氧組成的。|nitrogen;carbon
@@ -1125,6 +1196,9 @@ Aluminum castings often have small holes made by [hydrogen] gas.|鋁鑄件常有
 Green [hydrogen] is made by splitting water with wind or solar power.|綠氫是用風力或太陽能電力分解水製成的。|asbestos;methane
 The bus runs on [hydrogen] and gives off only water.|這輛公車以氫為燃料，只會排出水。|diesel;coal
 Some steel mills are testing [hydrogen] instead of coal to cut carbon.|有些鋼鐵廠正在測試以氫取代煤，以減少碳排。|sulfur;asbestos
+[Hydrogen] is the lightest gas, so it rises quickly to the ceiling if it leaks.|氫氣是最輕的氣體，所以外洩時會很快升到天花板。|oxygen;argon
+Water is made of [hydrogen] and oxygen, and electricity can split it into these two gases.|水由氫和氧組成，用電可以把它分解成這兩種氣體。|carbon;helium
+A spark can make [hydrogen] explode, so its pipes must never leak.|火花可能使氫氣爆炸，所以它的管路絕不能漏。|nitrogen;helium
 
 @carbon dioxide|n.|二氧化碳|2|env
 Plants take in [carbon dioxide] and give off oxygen.|植物吸收二氧化碳、釋放氧氣。|nitrogen;hydrogen
@@ -1192,13 +1266,16 @@ A layer of [nickel] keeps the copper pad from mixing with the solder.|一層鎳�
 The pads are plated with [nickel] first and then with a thin layer of gold.|銲墊先鍍鎳，再鍍一層薄金。|oxygen;wax
 The [nickel] was oxidized, so the solder did not stick to the pad.|鎳氧化了，所以銲錫黏不上銲墊。|carbon dioxide;detergent
 
-@degrease|v.|脫脂；去油|2|mfg
+@degrease|v.|脫脂；去油|2|mfg,hyd
 [Degrease] the parts carefully before painting, or the paint will peel.|上漆前要仔細把工件脫脂，否則油漆會剝落。|dilute;stir
 We use an alkaline cleaner to [degrease] the steel.|我們用鹼性清潔劑給鋼材脫脂。|dilute;condense
 The parts were not [degreased] well, so the plating peeled.|工件沒有脫脂乾淨，所以鍍層剝落了。|dilute;condense
 [Degrease] the surface with alcohol before you apply the glue.|上膠前先用酒精把表面的油去掉。|dilute;condense
 An ultrasonic cleaner can [degrease] small parts quickly.|超音波清洗機可以快速清除小零件上的油污。|dilute;condense
 The [degreasing] tank needs fresh cleaner every week.|脫脂槽每週都要換新的清潔劑。|dilute;condense
+[Degrease] the thread before you apply the locking glue, because glue does not stick to oil.|塗螺紋固定膠之前，要先把螺紋脫脂，因為膠黏不住有油的表面。|lubricate;tighten
+We [degrease] the barrel with a cleaner to remove all the oil before painting.|上漆前，我們用清潔劑把缸筒脫脂，去除所有的油。|grease;pressurize
+The metal was not [degreased], so the tape came off the oily surface.|金屬沒有先脫脂，所以膠帶從有油的表面脫落了。|lubricate;weigh
 
 @detergent|n.|清潔劑；洗劑|2|home
 Wash the parts in warm water with a little [detergent].|用溫水加一點清潔劑清洗工件。|sealant;catalyst
@@ -1274,7 +1351,7 @@ Use a clean stick to [stir] the two-part glue.|用乾淨的棒子攪拌雙液型
 Put two spoons of sugar in the coffee and [stir] it well.|在咖啡裡加兩匙糖，攪拌均勻。|slice;peel
 Keep [stirring] the sauce with a wooden spoon until it gets thick.|用木匙不停攪拌醬汁，直到變濃稠。|wipe;chew
 
-@laboratory|n.|實驗室|1|env,campus
+@laboratory|n.|實驗室|1|env,campus,rd
 The samples were sent to an outside [laboratory] for testing.|樣品已經送到外部實驗室檢測。|beaker;reagent
 Only trained staff may enter the [laboratory] without a guide.|只有受過訓練的人員可以不需陪同進入實驗室。|beaker;reagent
 The [laboratory] report shows the hardness of the material.|實驗室報告顯示了材料的硬度。|beaker;reagent
@@ -1287,6 +1364,9 @@ Which [laboratory] tested your parts for restricted substances?|貴公司的零�
 Students must wear goggles in the chemistry [laboratory] because of the acids.|化學實驗室裡有酸，所以學生必須戴護目鏡。|library;auditorium
 We spent the afternoon in the physics [laboratory], measuring how a spring stretches.|我們整個下午在物理實驗室測量彈簧怎麼伸長。|cafeteria;dormitory
 The university built a new [laboratory] for experiments on batteries.|大學蓋了一間新的實驗室做電池實驗。|cafeteria;library
+The samples are tested in the [laboratory] at a constant temperature.|樣品在實驗室裡以恆溫進行測試。|cafeteria;courtroom
+Wear safety glasses when you do experiments in the [laboratory].|在實驗室做實驗時要戴護目鏡。|cafeteria;showroom
+The sensor worked in the clean [laboratory], but it failed at the dusty construction site.|這個感測器在乾淨的實驗室裡正常，但在灰塵多的工地就失效了。|courtroom;catalog
 
 @reagent|n.|試劑|3
 Add three drops of the [reagent] to the water sample.|在水樣中滴入三滴試劑。|beaker;thermometer
@@ -1329,7 +1409,7 @@ The cost of waste [disposal] has doubled in five years.|廢棄物處理費五年
 Keep the [disposal] records for three years in case the inspector asks for them.|處理紀錄要保存三年，以備稽查人員查閱。|habitat;drought
 Illegal [disposal] of waste oil can lead to a very large fine.|違法棄置廢油可能被處以高額罰款。|consumption;verification
 
-@wastewater|n.|廢水|2|env
+@wastewater|n.|廢水|2|env,semi
 The [wastewater] from the plating line must be treated first.|電鍍線排出的廢水必須先經過處理。|deionized water;distilled water
 We test the [wastewater] before it goes into the river.|廢水排入河川前，我們會先檢測。|distilled water;deionized water
 Oil in the [wastewater] is removed by a separator.|廢水中的油是用油水分離器去除的。|distilled water;deionized water
@@ -1339,6 +1419,9 @@ Rain water must not be mixed with [wastewater] from the factory.|雨水不可以
 The plating shop's [wastewater] contains nickel, so it cannot go into the river.|電鍍廠的廢水含有鎳，所以不能排入河川。|exhaust;soot
 We treat 60 tonnes of [wastewater] a day and reuse half of it.|我們每天處理 60 公噸廢水，並回收利用其中一半。|smoke;electricity
 A [wastewater] sample is taken at the outlet every morning.|每天早上都會在排放口採集廢水樣本。|refrigerant;soot
+The fab treats its [wastewater] to remove acid and metals before it goes to the river.|晶圓廠會先處理廢水，去除酸和金屬，再排入河川。|photoresist;exhaust air
+[Wastewater] from polishing contains fine silica particles, so we filter it before it leaves the plant.|研磨產生的廢水含有細小的二氧化矽顆粒，所以排出廠外前要先過濾。|sunlight;electricity
+About 80 percent of the [wastewater] is cleaned and used again in the cooling towers.|大約八成的廢水經過淨化，再用於冷卻水塔。|sunlight;silicon
 
 @emission|n.|排放；排放物|2|env,car
 The new oven has lower [emissions] than the old one.|新烤爐的排放量比舊的低。|adhesion;oxidation
@@ -1386,3 +1469,509 @@ The amount of each [restricted substance] must stay below the limit.|每種限�
 Lead is a [restricted substance], so its level must be below 0.1 percent.|鉛是限用物質，所以含量必須低於 0.1%。|fossil fuel;natural resource
 The customer updates its list of [restricted substances] every six months.|客戶每六個月更新一次限用物質清單。|charging station;ecosystem
 Please confirm that the paint contains no [restricted substances], such as cadmium.|請確認油漆不含鎘等限用物質。|raw material;natural resource
+
+@mix|v.|混合；攪拌|1|food
+Never [mix] bleach with acid, or toxic gas will form.|絕對不要把漂白水和酸混在一起，否則會產生有毒氣體。|evaporate;peel
+[Mix] part A and part B well before you apply the glue.|塗膠之前，先把 A 劑和 B 劑充分混合。|melt;corrode
+Oil and water do not [mix]; the oil stays on top.|油和水不會混在一起，油會浮在上面。|evaporate;freeze
+The painter [mixed] blue and yellow to get green.|油漆師傅把藍色和黃色混在一起調出綠色。|spill;separate
+The powder and the resin are [mixed] together in a large tank for an hour.|粉末和樹脂在大槽裡一起攪拌一小時。|filter;peel
+She is [mixing] flour, eggs and milk in a bowl to make a cake.|她正把麵粉、蛋和牛奶放在碗裡攪拌，準備做蛋糕。|freeze;peel
+If you [mix] hot and cold water, you get warm water.|把熱水和冷水混在一起，就會得到溫水。|separate;boil
+The two chemicals must be stored apart and must never be [mixed].|這兩種化學品必須分開存放，絕對不能混合。|weigh;measure
+[Mix] the flour, eggs and milk in a bowl until the batter is smooth.|把麵粉、蛋和牛奶在碗裡攪拌到麵糊滑順。|slice;peel
+Don't [mix] the sauce into the rice; I'd like to keep them separate.|醬汁不要拌進飯裡，我想分開吃。|cut;bite
+The bartender [mixed] orange juice with vodka and added ice.|酒保把柳橙汁和伏特加混合，再加冰塊。|separate;chew
+
+@colorless|adj.|無色的|1
+Pure water is [colorless], like clear glass.|純水是無色的，像透明玻璃一樣。|sticky;flammable
+Carbon monoxide is [colorless], so you cannot see it in the air.|一氧化碳是無色的，所以在空氣中看不見。|harmless;visible
+The liquid was [colorless] at first, but it turned pink during the test.|液體起初是無色的，但在測試過程中變成粉紅色。|purple;soluble
+Choose a [colorless] coating so that the natural color of the wood can show through.|選無色的塗料，木頭的原色才能透出來。|black;thick
+Acetone and water look the same because both are clear, [colorless] liquids.|丙酮和水看起來一樣，因為兩者都是清澈無色的液體。|solid;yellow
+Adding red dye makes this [colorless] gas leak easier to see.|加入紅色染料，會讓這種無色的氣體外洩更容易看見。|bright;noisy
+
+@chemist|n.|化學家；化學人員|1
+The [chemist] tested the pH of the plating solution in the lab.|化學人員在實驗室檢測電鍍液的 pH 值。|accountant;translator
+Our [chemist] developed a new formula for the rust inhibitor.|我們的化學人員研發出防鏽劑的新配方。|electrician;receptionist
+As a [chemist], she studies how different substances react with each other.|身為化學家，她研究不同物質彼此如何反應。|banker;lawyer
+The company hired a [chemist] to analyze what is in the unknown liquid.|公司聘了一位化學人員來分析那種不明液體的成分。|welder;driver
+A French [chemist] discovered this element more than 100 years ago.|一百多年前，一位法國化學家發現了這種元素。|pilot;dentist
+Two [chemists] in white coats were mixing acids in the fume hood.|兩位穿白袍的化學人員正在排煙櫃裡調配酸液。|cashier;plumber
+
+@rubber gloves|n.|橡膠手套|1
+Wear [rubber gloves] to keep the acid off your hands.|戴上橡膠手套，別讓酸碰到手。|goggles;safety shoes
+She put on [rubber gloves] before washing the dishes in hot water.|她先戴上橡膠手套，再用熱水洗碗。|earplugs;sunglasses
+These [rubber gloves] have a hole in one finger, so the cleaner got in.|這雙橡膠手套有一根手指破洞，所以清潔劑滲進去了。|goggles;safety shoes
+Thin [rubber gloves] can swell and break when they touch strong solvents, leaving your fingers exposed.|薄的橡膠手套碰到強溶劑會膨脹破裂，讓手指暴露在外。|safety shoes;hard hat
+Take off your [rubber gloves] by turning them inside out without touching the outside with your bare hands.|脫橡膠手套時要從裡往外翻，不要讓手直接碰到外側。|goggles;earplugs
+Long [rubber gloves] that reach the elbow are best for cleaning the tank.|清洗槽體最好戴長到手肘的橡膠手套。|safety shoes;earplugs
+
+@chemical reaction|n.|化學反應|1|safety
+Rust is the result of a [chemical reaction] between iron, water and oxygen.|鏽是鐵、水和氧之間化學反應的結果。|chemical formula;test tube
+Heat usually makes a [chemical reaction] go faster.|熱通常會讓化學反應變快。|boiling point;chemical formula
+A catalyst speeds up a [chemical reaction] without being used up.|催化劑能加速化學反應，而自己不會被消耗掉。|periodic table;fume hood
+Batteries produce electricity through a [chemical reaction] inside the cell.|電池靠電池芯內部的化學反應產生電力。|melting point;chemical formula
+Melting ice is a physical change, not a [chemical reaction].|冰融化是物理變化，不是化學反應。|freezing point;test tube
+The bubbles show that a [chemical reaction] is taking place in the beaker.|冒泡表示燒杯裡正在發生化學反應。|periodic table;melting point
+Mixing these two cleaners starts a [chemical reaction] that gives off a toxic gas.|把這兩種清潔劑混合會引發化學反應，釋放出有毒氣體。|fire drill;chemical burn
+The [chemical reaction] produced so much heat that the tank exploded.|化學反應產生太多熱量，導致槽體爆炸。|fire drill;safety data sheet
+Water can cause a violent [chemical reaction] when it touches sodium.|水碰到鈉時，會引發劇烈的化學反應。|electric shock;traffic jam
+
+@chemical formula|n.|化學式|1
+The [chemical formula] for water is H2O.|水的化學式是 H2O。|boiling point;chemical reaction
+You can tell from the [chemical formula] that this acid contains sulfur.|從化學式可以看出這種酸含有硫。|melting point;expiration date
+Write the [chemical formula] CO2 next to the name of the gas.|在氣體名稱旁邊寫上化學式 CO2。|serial number;chemical bond
+The safety sheet lists the product name and its [chemical formula], NaOH.|安全資料表列出產品名稱和化學式 NaOH。|flash point;test tube
+A [chemical formula] shows the number of each kind of atom in a molecule.|化學式顯示一個分子裡每種原子的數量。|chemical reaction;boiling point
+Two compounds can have the same [chemical formula] but a different arrangement of atoms.|兩種化合物可以有相同的化學式，但原子排列方式不同。|test tube;chemical reaction
+
+@sodium|n.|鈉|2
+Table salt is made of [sodium] and chlorine.|食鹽由鈉和氯組成。|iron;helium
+This instant soup is very salty and contains a lot of [sodium].|這款即溶湯很鹹，含有大量的鈉。|calcium;fiber
+[Sodium] is a soft metal that reacts violently with water.|鈉是一種柔軟的金屬，遇水會劇烈反應。|copper;helium
+The chemical symbol for [sodium] is Na.|鈉的化學符號是 Na。|nitrogen;nickel
+Old street lamps filled with [sodium] vapor give off a yellow-orange light.|充填鈉蒸氣的老式路燈會發出橘黃色的光。|carbon;mercury
+Caustic soda contains [sodium], oxygen and hydrogen.|燒鹼含有鈉、氧和氫。|chlorine;calcium
+
+@hydrochloric acid|n.|鹽酸|2
+The strong acid in your stomach is [hydrochloric acid].|你胃裡的強酸就是鹽酸。|nitric acid;sulfuric acid
+[Hydrochloric acid], or HCl, is often used to remove rust from steel.|鹽酸（HCl）常用來去除鋼材上的鏽。|nitric acid;caustic soda
+When [hydrochloric acid] reacts with caustic soda, it forms table salt and water.|鹽酸和燒鹼反應，會生成食鹽和水。|sulfuric acid;nitric acid
+An open bottle of strong [hydrochloric acid] gives off fumes of hydrogen chloride.|開著的濃鹽酸瓶會冒出氯化氫煙霧。|sulfuric acid;ethanol
+The formula HCl on the drum tells you that it contains [hydrochloric acid].|桶上的化學式 HCl 表示裡面裝的是鹽酸。|ammonia;sulfuric acid
+Never clean stainless steel with [hydrochloric acid], because the chloride causes pitting.|絕對不要用鹽酸清洗不鏽鋼，因為氯離子會造成孔蝕。|distilled water;nitric acid
+
+@sulfuric acid|n.|硫酸|2
+Lead-acid car batteries contain [sulfuric acid], so handle a leaking one with care.|汽車的鉛酸電池含有硫酸，處理漏液的電池要小心。|hydrochloric acid;ethanol
+The chemical formula for [sulfuric acid] is H2SO4.|硫酸的化學式是 H2SO4。|nitric acid;hydrochloric acid
+Sulfur trioxide reacts with water to form [sulfuric acid].|三氧化硫與水反應會生成硫酸。|nitric acid;ammonia
+Always add [sulfuric acid] slowly to water, because it releases a lot of heat.|一定要把硫酸慢慢加進水裡，因為它會放出大量的熱。|vinegar;acetone
+Concentrated [sulfuric acid] pulls the water out of sugar and leaves black carbon.|濃硫酸會把糖裡的水分抽走，留下黑色的碳。|isopropyl alcohol;hydrochloric acid
+Aluminum is usually anodized in a bath of [sulfuric acid], so the rinse water contains sulfate.|鋁通常在硫酸槽中做陽極處理，所以沖洗水含有硫酸鹽。|acetone;nitric acid
+
+@caustic soda|n.|燒鹼；氫氧化鈉|2
+[Caustic soda] is another name for sodium hydroxide, or NaOH.|燒鹼是氫氧化鈉（NaOH）的另一個名稱。|vinegar;urea
+Strong drain cleaners use [caustic soda] because it turns grease into soap.|強力通管劑使用燒鹼，因為它會把油脂變成肥皂。|iodine;sulfuric acid
+The operator added [caustic soda] to raise the pH of the acidic wastewater.|操作員加入燒鹼，來提高酸性廢水的 pH 值。|nitric acid;salt
+Soap is traditionally made by heating fat with [caustic soda].|傳統上，肥皂是把油脂和燒鹼一起加熱製成的。|hydrochloric acid;gasoline
+A strong alkali such as [caustic soda] will attack aluminum parts.|像燒鹼這樣的強鹼會侵蝕鋁製零件。|sulfuric acid;ethanol
+Passing electricity through salt water gives chlorine, hydrogen and [caustic soda].|把電通過鹽水，會得到氯氣、氫氣和燒鹼。|nitric acid;benzene
+
+@isopropyl alcohol|n.|異丙醇（IPA）|2
+We clean the sensor with [isopropyl alcohol] because it dries quickly and leaves no residue.|我們用異丙醇清潔感測器，因為它乾得快又不留殘留物。|caustic soda;lubricant
+In the cleanroom, IPA is short for [isopropyl alcohol], not a kind of beer.|在無塵室裡，IPA 是異丙醇的簡稱，不是一種啤酒。|formaldehyde;acetone
+These cleaning wipes are already wet with 70% [isopropyl alcohol].|這些擦拭布已經預先沾了 70% 的異丙醇。|hydrochloric acid;gasoline
+Keep the bottle of [isopropyl alcohol] away from sparks, because it catches fire easily.|異丙醇的瓶子要遠離火花，因為它很容易著火。|caustic soda;distilled water
+He wiped the fingerprints off the glass lens with a little [isopropyl alcohol].|他用一點異丙醇擦掉玻璃鏡片上的指紋。|hydrofluoric acid;grease
+Each molecule of [isopropyl alcohol] has three carbon atoms, while ethanol has two.|異丙醇的每個分子有三個碳原子，乙醇則有兩個。|methane;benzene
+
+@acetone|n.|丙酮|2
+[Acetone] is the main ingredient in many nail polish removers.|丙酮是許多去光水的主要成分。|ammonia;vinegar
+Do not wipe this ABS cover with [acetone], or the plastic will become soft and sticky.|不要用丙酮擦這個 ABS 外殼，否則塑膠會變軟變黏。|distilled water;detergent
+Before the epoxy hardens, you can clean the tools with a strong solvent such as [acetone].|環氧樹脂硬化之前，可以用丙酮這類強溶劑清潔工具。|sulfuric acid;vinegar
+[Acetone] boils at only 56 degrees, so a few drops disappear within seconds.|丙酮的沸點只有 56 度，所以幾滴在幾秒內就會消失。|water;sulfuric acid
+The strong smell of nail polish remover usually comes from [acetone].|去光水的刺鼻味通常來自丙酮。|chlorine;helium
+Unlike gasoline, [acetone] mixes completely with water.|和汽油不同，丙酮能與水完全混合。|benzene;petroleum
+
+@thinner|n.|稀釋劑；香蕉水|2
+The paint is too thick to spray, so add some [thinner].|油漆太稠了噴不出來，加一點稀釋劑吧。|pigment;primer
+Wash the brushes in [thinner] before the oil paint on them dries.|刷子上的油性漆乾掉之前，要用香蕉水清洗。|primer;sealant
+If you add too much [thinner], the paint will run down the surface like water.|稀釋劑加太多，油漆會像水一樣從表面流下來。|pigment;wax
+Use the [thinner] recommended by the paint maker to lower the viscosity.|請使用油漆廠商建議的稀釋劑來降低黏度。|sealant;pigment
+A rag soaked with [thinner] can catch fire, so put it in a closed metal can.|沾了香蕉水的抹布可能會著火，所以要放進有蓋的金屬桶。|detergent;distilled water
+The ratio of paint to [thinner] should be four to one for the spray gun.|用噴槍時，油漆和稀釋劑的比例應為四比一。|sandpaper;rust
+
+@carbon monoxide|n.|一氧化碳|2|safety
+[Carbon monoxide] has no color or smell, so you need a detector to notice it.|一氧化碳無色無味，所以需要偵測器才能察覺。|ammonia;chlorine
+Never run an engine in a closed garage, because [carbon monoxide] can kill you.|絕對不要在密閉的車庫裡發動引擎，因為一氧化碳會致命。|oxygen;helium
+When fuel burns without enough air, it produces [carbon monoxide].|燃料在空氣不足的情況下燃燒，會產生一氧化碳。|chlorine;ammonia
+[Carbon monoxide] is deadly because it stops the blood from carrying oxygen.|一氧化碳會致命，因為它讓血液無法攜帶氧氣。|nitrogen;argon
+Gas water heaters in rooms with poor ventilation cause [carbon monoxide] poisoning every winter.|每年冬天，通風不良的瓦斯熱水器都會造成一氧化碳中毒。|mercury;lead
+CO stands for [carbon monoxide], while CO2 stands for carbon dioxide.|CO 代表一氧化碳，CO2 代表二氧化碳。|calcium;copper
+Running an engine in a closed garage can fill the air with deadly [carbon monoxide].|在密閉車庫裡發動引擎，會讓空氣中充滿致命的一氧化碳。|oxygen;sawdust
+[Carbon monoxide] is a poisonous gas that you cannot see or smell.|一氧化碳是一種看不見也聞不到的有毒氣體。|oxygen;gasoline
+Gas-powered forklifts produce [carbon monoxide], so do not run them in a closed room.|瓦斯堆高機會產生一氧化碳，所以不要在密閉空間使用。|oxygen;radiation
+
+@organic|adj.|有機的|2|env,shop,food
+[Organic] chemistry is the study of compounds that contain carbon.|有機化學研究的是含碳的化合物。|inorganic;metallic
+Living things are made of [organic] compounds such as proteins and fats.|生物由蛋白質和脂肪等有機化合物構成。|inorganic;metallic
+Paint thinner gives off [organic] vapors, so choose the right filter for your mask.|香蕉水會散發有機蒸氣，所以面罩要選對濾罐。|metallic;radioactive
+Glass and salt are not [organic] because their structure contains no carbon.|玻璃和鹽不是有機物，因為它們的結構裡不含碳。|solid;inorganic
+Activated carbon removes [organic] solvents such as benzene from the air.|活性碳能去除空氣中的有機溶劑，例如苯。|inorganic;alkaline
+This binder is fully [organic], so it burns away at 500 degrees and leaves no ash.|這種黏結劑完全是有機的，所以在 500 度會燒光，不留灰。|ceramic;metallic
+[Organic] waste, such as fruit peel, can be turned into compost.|果皮之類的有機廢棄物可以做成堆肥。|metallic;electronic
+The farm grows [organic] vegetables without using any chemical sprays.|這座農場種植有機蔬菜，不使用任何化學噴劑。|frozen;artificial
+Banana skins and leaves are [organic], so they break down in the soil.|香蕉皮和樹葉是有機物，所以會在土壤中分解。|synthetic;metallic
+These [organic] vegetables are grown without chemical sprays.|這些有機蔬菜的種植過程沒有噴化學藥劑。|artificial;canned
+[Organic] eggs cost more, because the hens eat food grown without chemicals.|有機雞蛋比較貴，因為母雞吃的飼料沒有用化學藥劑種植。|rotten;artificial
+The farm became [organic] after it stopped using chemical weed killers.|那座農場停用化學除草劑後，成為有機農場。|polluted;poisonous
+[Organic] vegetables are grown without chemical sprays, so they often have small insect holes.|有機蔬菜不噴化學農藥，所以常有小蟲洞。|frozen;canned
+She pays more for [organic] milk from cows that eat only natural feed.|她願意多花錢買有機牛奶，因為乳牛只吃天然飼料。|expired;spoiled
+This farm isn't [organic] because it still uses chemical fertilizer.|這座農場不是有機農場，因為還在用化學肥料。|muddy;delicious
+
+@inorganic|adj.|無機的|2
+Salt, water and glass are all [inorganic] substances.|鹽、水和玻璃都是無機物。|organic;flammable
+[Inorganic] compounds usually have no carbon-hydrogen bonds.|無機化合物通常沒有碳氫鍵。|organic;flammable
+Glass powder is an [inorganic] filler, so it does not burn in a fire.|玻璃粉是無機填料，所以在火中不會燃燒。|organic;explosive
+She prefers minerals and metals to carbon compounds, so she chose [inorganic] chemistry.|比起碳化合物，她更喜歡礦物和金屬，所以選了無機化學。|organic;medical
+Zinc phosphate is an [inorganic] coating, so it can take more heat than wax or oil.|磷酸鋅是無機塗層，所以比蠟或油更耐熱。|organic;edible
+Unlike plastics, [inorganic] materials such as cement and ceramics do not melt at 300 degrees.|和塑膠不同，水泥、陶瓷等無機材料在 300 度不會熔化。|organic;liquid
+
+@synthesis|n.|合成|2
+The [synthesis] of ammonia from nitrogen and hydrogen needs high pressure.|用氮和氫合成氨需要高壓。|combustion;evaporation
+Chemists found a cheaper [synthesis] for this drug, with only four steps.|化學家為這種藥找到更便宜的合成方法，只需要四個步驟。|diagnosis;residue
+In nylon [synthesis], small molecules join together to form long chains.|在尼龍的合成過程中，小分子會連接成長鏈。|recycling;corrosion
+[Synthesis] means building a complex compound from simpler ones.|合成是指用較簡單的物質做出複雜的化合物。|distillation;combustion
+The [synthesis] failed because one of the starting chemicals was not pure.|合成失敗了，因為其中一種起始原料不純。|beaker;fume hood
+After three days of [synthesis], the lab had only two grams of the new compound.|經過三天的合成，實驗室只得到兩公克的新化合物。|corrosion;disposal
+
+@fume hood|n.|排煙櫃；通風櫥|2
+Open the bottle of acid only inside the [fume hood].|只能在排煙櫃裡打開酸的瓶子。|test tube;refrigerator
+The [fume hood] pulls toxic vapor away from your face and out of the building.|排煙櫃會把有毒蒸氣從你面前抽走，排到室外。|fire extinguisher;beaker
+Keep the glass window of the [fume hood] as low as possible while you work.|操作時，排煙櫃的玻璃窗要盡量拉低。|microscope;test tube
+The fan in the [fume hood] failed, so nobody could work with solvents today.|排煙櫃的風扇壞了，所以今天沒人能操作溶劑。|first aid kit;flask
+The airflow of the [fume hood] is checked every year with a small meter.|排煙櫃的風量每年會用小型儀表檢查。|test tube;pipette
+Do the reaction in a [fume hood] with the exhaust fan on.|請在開著排風扇的排煙櫃裡進行反應。|pipette;microscope
+
+@petroleum|n.|石油|2|env
+[Petroleum] is pumped from deep underground and refined into gasoline.|石油從地底深處抽出來，再煉製成汽油。|ethanol;coal
+Most plastics are made from [petroleum].|大部分塑膠都是用石油製成的。|sand;ash
+A refinery separates [petroleum] into gasoline, diesel and other products.|煉油廠把石油分離成汽油、柴油和其他產品。|seawater;coal
+Countries with large [petroleum] reserves sell oil all over the world.|石油蘊藏量大的國家把油賣到世界各地。|gold;timber
+[Petroleum] formed from tiny sea creatures over millions of years.|石油是由微小的海洋生物經過數百萬年形成的。|steel;asbestos
+Synthetic oil is made in a factory instead of being refined directly from [petroleum].|合成油是在工廠製造的，而不是直接由石油煉製。|limestone;rubber
+Gasoline and diesel are both made from [petroleum].|汽油和柴油都是用石油製成的。|wood;uranium
+[Petroleum] is pumped from deep underground and carried across the sea in tankers.|石油從地底深處抽出來，再用油輪運過海洋。|wood;coal
+Most plastics are made from [petroleum], so they cost more when oil prices rise.|大部分的塑膠是用石油做的，所以油價上漲時就會變貴。|wood;sand
+
+@emulsion|n.|乳化液|2
+Milk is an [emulsion] of tiny fat drops in water.|牛奶是微小脂肪滴分散在水中的乳化液。|alloy;acid
+Water got into the hydraulic oil and formed a milky [emulsion].|水跑進液壓油裡，形成乳白色的乳化液。|powder;alloy
+Stir the concentrate into the water until you get a stable, milky [emulsion].|把濃縮液攪進水裡，直到形成穩定的乳白色乳化液。|crystal;powder
+If the [emulsion] breaks, the oil floats to the top of the tank.|如果乳化液破乳，油就會浮到槽的上方。|alloy;fiber
+Mayonnaise is an [emulsion] of oil and vinegar held together by egg.|美乃滋是靠蛋讓油和醋融合在一起的乳化液。|oxide;alloy
+Most water-based cutting fluid is an oil-in-water [emulsion].|大多數水性切削液都是水包油型乳化液。|gas;crystal
+
+@agitate|v.|攪動；攪拌|2
+A pump [agitates] the cleaning bath so that fresh solution reaches every part.|泵浦攪動清洗槽，讓新鮮的溶液接觸到每個零件。|freeze;solidify
+Gently [agitate] the tank so that the particles do not settle at the bottom.|輕輕攪動槽體，讓微粒不會沉到底部。|weigh;label
+The plating solution is [agitated] with air bubbles to keep it even.|電鍍液用氣泡攪拌，讓它保持均勻。|freeze;burn
+A slow paddle [agitates] the paint day and night to keep it from separating.|慢速的槳葉日夜攪拌油漆，避免分層。|evaporate;label
+Do not [agitate] the oil sample, or air bubbles will form in it.|不要晃動油樣，否則會產生氣泡。|label;weigh
+The washing machine [agitates] the clothes in soapy water to loosen the dirt.|洗衣機在肥皂水裡攪動衣服，讓污垢鬆脫。|iron;fold
+
+@mixing ratio|n.|混合比例|1
+The [mixing ratio] of resin to hardener is two to one.|樹脂和硬化劑的混合比例是二比一。|melting point;flash point
+If the [mixing ratio] of the two parts is wrong, the epoxy will stay soft.|如果兩劑的混合比例不對，環氧樹脂就硬不起來。|lot number;chemical formula
+Check the label for the correct [mixing ratio] of cleaner to water.|請看標籤，確認清潔劑和水的正確混合比例。|expiration date;boiling point
+With a [mixing ratio] of 1:20, one liter of coolant needs twenty liters of water.|混合比例是 1:20 時，一公升冷卻液需要二十公升的水。|flash point;serial number
+The machine keeps the [mixing ratio] of part A to part B at 10:1.|機器把 A 劑與 B 劑的混合比例維持在 10:1。|melting point;humidity
+We changed the [mixing ratio] from 5% oil to 8% oil.|我們把混合比例從 5% 的油改為 8%。|freezing point;chemical bond
+
+@periodic table|n.|週期表|1
+In the [periodic table], elements are arranged by atomic number.|在週期表裡，元素按原子序排列。|chemical formula;price list
+Hydrogen is the first element in the [periodic table].|氫是週期表中的第一個元素。|user manual;test tube
+A poster of the [periodic table] shows the symbols of all 118 elements.|週期表海報列出全部 118 種元素的符號。|floor plan;world map
+Helium and argon are in the last column of the [periodic table].|氦和氬在週期表的最後一欄。|balance sheet;packing list
+Most metals are on the left side of the [periodic table].|大多數金屬都在週期表的左側。|litmus paper;fume hood
+When scientists make a new element, it gets its own box in the [periodic table].|科學家做出新元素時，它會在週期表上有自己的一格。|chemical reaction;test tube
+
+@test tube|n.|試管|1
+Hold the glass [test tube] with a clamp while you heat it over the flame.|在火焰上加熱玻璃試管時，要用夾子夾住。|filter paper;fume hood
+She shook the [test tube] until all the powder dissolved in the water.|她搖晃試管，直到粉末全部溶在水裡。|periodic table;microscope
+The [test tubes] stand in a small wooden rack next to the sink.|試管放在水槽旁的小木架上。|fume hood;chemical reaction
+Put a stopper in the [test tube] to keep the gas from escaping.|用塞子塞住試管，別讓氣體跑掉。|filter paper;microscope
+He dropped a [test tube], and broken glass covered the lab floor.|他摔破了一支試管，實驗室地上都是碎玻璃。|filter paper;label
+A [test tube] is as narrow as a finger and holds only a little liquid.|試管像手指一樣細，只能裝一點點液體。|drum;fume hood
+
+@potassium|n.|鉀|2
+Bananas are well known for being rich in [potassium].|香蕉以富含鉀聞名。|mercury;sodium
+Sweat contains sodium and [potassium], so sports drinks add both minerals.|汗水含有鈉和鉀，所以運動飲料會添加這兩種礦物質。|arsenic;mercury
+The symbol for [potassium] is K, which comes from its Latin name.|鉀的符號是 K，源自它的拉丁文名稱。|calcium;phosphorus
+[Potassium] is stored under oil because it reacts violently with water.|鉀要存放在油裡，因為它遇水會劇烈反應。|silver;carbon
+A fertilizer marked N-P-K contains nitrogen, phosphorus and [potassium].|標示 N-P-K 的肥料含有氮、磷、鉀。|calcium;carbon
+[Potassium] burns with a light purple flame, while sodium burns yellow.|鉀燃燒時火焰是淡紫色，鈉則是黃色。|copper;calcium
+
+@calcium|n.|鈣|2
+Milk contains a lot of [calcium], which keeps your bones strong.|牛奶含有大量的鈣，能讓骨骼強健。|nickel;lead
+The white scale in the kettle comes from [calcium] in hard water.|熱水壺裡的白色水垢來自硬水中的鈣。|chlorine;helium
+Limestone and chalk are made mostly of [calcium] carbonate.|石灰石和白堊的主要成分是碳酸鈣。|sodium;copper
+Eggshells are hard because they are rich in [calcium].|蛋殼很硬，因為富含鈣。|sulfur;potassium
+Hard water contains a lot of [calcium] and magnesium.|硬水含有大量的鈣和鎂。|mercury;silver
+Bones and teeth contain more [calcium] than any other metal.|骨頭和牙齒含有的金屬中，鈣是最多的。|iron;zinc
+
+@iodine|n.|碘|2
+A drop of [iodine] turns the starch in a potato dark blue.|一滴碘液會讓馬鈴薯裡的澱粉變成深藍色。|vinegar;acetone
+Many countries add [iodine] to table salt to prevent a thyroid disease.|許多國家在食鹽中加碘，以預防一種甲狀腺疾病。|arsenic;nickel
+Solid [iodine] gives off purple vapor when you heat it gently.|固態碘稍微加熱就會散發紫色蒸氣。|carbon;sodium
+The nurse put brown [iodine] on the cut to kill germs.|護理師在傷口上塗棕色的碘液來殺菌。|calcium;ammonia
+Seaweed is a natural source of [iodine].|海藻是碘的天然來源。|helium;petroleum
+[Iodine] belongs to the same group of elements as chlorine and fluorine.|碘和氯、氟屬於同一族元素。|calcium;sodium
+
+@nitric acid|n.|硝酸|2
+Stainless steel is often passivated in [nitric acid] to remove free iron from its surface.|不鏽鋼常用硝酸做鈍化處理，去除表面的游離鐵。|hydrochloric acid;caustic soda
+The formula HNO3 stands for [nitric acid].|化學式 HNO3 代表硝酸。|sulfuric acid;hydrochloric acid
+Three parts hydrochloric acid and one part [nitric acid] make a mixture that dissolves gold.|三份鹽酸加一份硝酸混合後，可以溶解黃金。|acetone;caustic soda
+The plant turns ammonia into [nitric acid], which is then used to make ammonium nitrate.|工廠把氨轉成硝酸，再用來製造硝酸銨。|sulfuric acid;hydrochloric acid
+[Nitric acid] contains nitrogen, but hydrochloric acid does not.|硝酸含有氮，但鹽酸沒有。|vinegar;benzene
+Copper dissolves in strong [nitric acid] and gives off brown nitrogen dioxide gas.|銅溶於濃硝酸時，會放出棕色的二氧化氮氣體。|hydrochloric acid;caustic soda
+
+@ethanol|n.|乙醇；酒精|2
+Beer and wine contain [ethanol], which is what makes people drunk.|啤酒和葡萄酒含有乙醇，也就是讓人喝醉的成分。|acetone;benzene
+In some countries, [ethanol] made from corn is mixed into gasoline.|在某些國家，用玉米製成的乙醇會混進汽油裡。|nitric acid;helium
+Yeast turns sugar into [ethanol] and carbon dioxide.|酵母會把糖變成乙醇和二氧化碳。|ammonia;benzene
+Many hand sanitizers contain about 70% [ethanol].|許多乾洗手液含有約 70% 的乙醇。|nitric acid;acetone
+The alcohol in drinks is [ethanol], but methanol is highly poisonous.|飲料裡的酒精是乙醇，但甲醇有劇毒。|formaldehyde;acetone
+Fermented grain is heated to about 78 degrees to distill the [ethanol] out of it.|把發酵過的穀物加熱到大約 78 度，就能蒸餾出乙醇。|petroleum;iodine
+
+@benzene|n.|苯|2
+A [benzene] molecule is a ring of six carbon atoms.|苯分子是由六個碳原子組成的環。|methane;ammonia
+Long-term contact with [benzene] can cause cancer of the blood.|長期接觸苯可能導致血癌。|vinegar;nitrogen
+The formula of [benzene] is C6H6.|苯的化學式是 C6H6。|ethanol;methane
+Many countries limit the amount of [benzene] in gasoline because it causes cancer.|許多國家限制汽油中的苯含量，因為它會致癌。|nitrogen;water
+The supplier must prove that the glue contains no toxic solvent such as [benzene].|供應商必須證明膠水不含苯這類有毒溶劑。|distilled water;silicon
+Styrene is made from ethylene and [benzene], a ring-shaped hydrocarbon.|苯乙烯由乙烯和苯製成，苯是一種環狀的碳氫化合物。|sulfuric acid;ammonia
+
+@hydrolysis|n.|水解|2
+In [hydrolysis], water splits a large molecule into smaller ones.|水解是指水把大分子分解成較小的分子。|oxidation;combustion
+PU seals can crack after years in hot, wet air because of [hydrolysis].|PU 密封件在濕熱空氣中用上幾年後，可能會因為水解而裂開。|electrolysis;titration
+Dry the PET pellets well, or moisture will cause [hydrolysis] during molding.|PET 粒子要充分乾燥，否則水氣會在成型時造成水解。|electrolysis;combustion
+For hot water systems, choose a seal material with good resistance to [hydrolysis].|熱水系統要選抗水解性佳的密封材料。|distillation;titration
+Acid in the stomach helps the [hydrolysis] of proteins into smaller pieces.|胃裡的酸有助於把蛋白質水解成較小的片段。|electrolysis;condensation
+Polyester becomes weak in hot water because [hydrolysis] breaks its long chains.|聚酯在熱水中會變脆弱，因為水解會切斷它的長鏈。|electroplating;solidification
+
+@electrolysis|n.|電解|2
+[Electrolysis] uses an electric current to split water into hydrogen and oxygen.|電解利用電流把水分解成氫和氧。|hydrolysis;distillation
+Green hydrogen is made by the [electrolysis] of water with wind or solar power.|綠氫是用風力或太陽能發電來電解水製成的。|titration;combustion
+Aluminum metal is produced from its oxide by [electrolysis], which uses a huge amount of electricity.|鋁金屬是用電解法從氧化鋁製成的，要消耗大量的電。|distillation;hydrolysis
+During [electrolysis], gas bubbles appear at both electrodes.|電解時，兩個電極上都會冒出氣泡。|filtration;titration
+Connect the battery to the two electrodes to start the [electrolysis].|把電池接到兩個電極上，開始電解。|combustion;distillation
+Chlorine gas is produced by the [electrolysis] of salt water.|氯氣是電解鹽水製成的。|combustion;hydrolysis
+
+@filter paper|n.|濾紙|2
+Fold the [filter paper] into a cone and put it in the funnel.|把濾紙摺成圓錐形，放進漏斗裡。|test tube;flask
+The solid stays on the [filter paper] while the liquid passes through it.|固體會留在濾紙上，液體則會通過。|fume hood;thermometer
+We passed the oil through a [filter paper] and weighed the dirt left on it.|我們讓油通過濾紙，再秤留在上面的髒污重量。|pipette;thermometer
+If the [filter paper] is torn, particles will pass into the clean liquid.|如果濾紙破了，微粒就會跑進乾淨的液體裡。|litmus paper;label
+Use [filter paper] with smaller pores to catch the finest particles.|要用孔隙較小的濾紙，才能攔住最細的微粒。|litmus paper;rubber gloves
+To make coffee, put a [filter paper] in the cone and add the ground beans.|沖咖啡時，先把濾紙放進濾杯，再加入咖啡粉。|pipette;test tube
+
+@flask|n.|燒瓶|2
+Swirl the [flask] gently; its narrow neck keeps the liquid from splashing out.|輕輕搖晃燒瓶，它的窄瓶頸可以避免液體濺出來。|beaker;filter paper
+Close the [flask] with a rubber stopper before you shake it.|搖晃燒瓶之前，先用橡膠塞塞住。|thermometer;filter paper
+The solvent boils in a round glass [flask] over the heater.|溶劑在加熱器上的圓形玻璃燒瓶裡沸騰。|pipette;thermometer
+Pour 500 ml of the solution into the [flask] and seal its neck.|把 500 毫升的溶液倒進燒瓶，再封住瓶口。|litmus paper;pipette
+The hot glass [flask] cracked when cold water touched it.|熱的玻璃燒瓶碰到冷水就裂開了。|filter paper;label
+The distilled liquid drips into a clean [flask] at the end of the tube.|蒸餾出來的液體從管子末端滴進乾淨的燒瓶裡。|thermometer;microscope
+
+@pipette|n.|滴管；移液管|2
+Use a [pipette] to move exactly 2 ml of liquid into each test tube.|用移液管把剛好 2 毫升的液體移到每支試管裡。|thermometer;filter paper
+Never suck liquid up into a [pipette] with your mouth.|絕對不要用嘴巴把液體吸進移液管。|beaker;flask
+She added the indicator one drop at a time with a [pipette].|她用滴管一滴一滴地加入指示劑。|thermometer;magnet
+Squeeze the rubber bulb to draw the sample up into the [pipette].|擠壓橡膠球，把樣品吸進滴管裡。|flask;thermometer
+Change the plastic tip of the [pipette] before you take the next sample.|吸取下一個樣品之前，要更換移液管的塑膠尖頭。|beaker;flask
+The [pipette] is calibrated every year so that each small dose it delivers is accurate.|移液管每年校正，確保每次吐出的少量液體都準確。|litmus paper;test tube
+
+@litmus paper|n.|石蕊試紙|2
+Blue [litmus paper] turns red in acid.|藍色石蕊試紙遇酸會變紅。|filter paper;wallpaper
+Dip a strip of [litmus paper] into the liquid to see whether it is acidic.|把一條石蕊試紙浸入液體，看看它是不是酸性。|sandpaper;filter paper
+The [litmus paper] turned blue, so the cleaner must be alkaline.|石蕊試紙變藍了，所以這個清潔劑一定是鹼性的。|thermometer;filter paper
+[Litmus paper] shows only acid or base, not the exact pH value.|石蕊試紙只能顯示酸或鹼，看不出確切的 pH 值。|filter paper;periodic table
+Without a pH meter, you can use [litmus paper] to check quickly for acid.|沒有 pH 計的話，可以用石蕊試紙快速檢查有沒有酸。|distilled water;sandpaper
+The rinse water is neutral, because neither red nor blue [litmus paper] changed color in it.|沖洗水是中性的，因為紅色和藍色石蕊試紙放進去都沒有變色。|tape;sandpaper
+
+@chemical bond|n.|化學鍵|2
+A [chemical bond] holds two atoms together in a molecule.|化學鍵把分子中的兩個原子連在一起。|chemical formula;solvent
+Two atoms can share electrons to form a [chemical bond].|兩個原子可以共用電子，形成化學鍵。|test tube;periodic table
+It takes energy to break the [chemical bond] between two atoms.|要打斷兩個原子之間的化學鍵需要能量。|chemical formula;catalyst
+The primer forms a strong [chemical bond] with the metal, so the paint does not peel.|底漆和金屬形成牢固的化學鍵，所以油漆不會剝落。|boiling point;chemical formula
+The triple [chemical bond] in nitrogen gas is very hard to break.|氮氣中的三重化學鍵非常難打斷。|boiling point;test tube
+Diamond is so hard because every atom has four strong [chemical bonds] with its neighbors.|鑽石之所以這麼硬，是因為每個原子都和相鄰原子有四個強力的化學鍵。|chemical formula;melting point
+
+@exothermic|adj.|放熱的|2
+An [exothermic] reaction gives off heat, so the beaker feels warm.|放熱反應會釋出熱，所以燒杯摸起來是溫的。|endothermic;inert
+Burning wood is [exothermic] because it releases heat.|燃燒木材是放熱的，因為它會釋出熱。|endothermic;soluble
+The curing of epoxy is [exothermic], so a large amount can get very hot by itself.|環氧樹脂的固化是放熱的，所以量大時會自己變得很燙。|endothermic;brittle
+The reaction is highly [exothermic], so the tank needs a cooling jacket.|這個反應會大量放熱，所以槽體需要冷卻夾套。|endothermic;transparent
+Hand warmers use an [exothermic] reaction between iron powder and air to make heat.|暖暖包利用鐵粉和空氣的放熱反應來產生熱。|endothermic;acidic
+Mixing strong acid with water is so [exothermic] that the liquid may boil.|強酸和水混合時會大量放熱，液體甚至可能沸騰。|endothermic;porous
+
+@endothermic|adj.|吸熱的|2
+An [endothermic] reaction takes in heat, so the beaker feels cold.|吸熱反應會吸收熱，所以燒杯摸起來是冰的。|exothermic;alkaline
+Instant cold packs get cold because dissolving the salt inside is [endothermic].|速冷冰敷袋會變冷，是因為裡面的鹽溶解時會吸熱。|exothermic;explosive
+Melting ice is [endothermic] because it absorbs heat from its surroundings.|冰融化是吸熱的，因為它會從周圍吸收熱。|exothermic;flammable
+The temperature fell during the test, which shows that the reaction is [endothermic].|測試時溫度下降，表示這個反應是吸熱的。|exothermic;transparent
+Most [endothermic] reactions stop if you do not keep supplying heat.|大多數吸熱反應如果不持續供熱就會停止。|exothermic;explosive
+Making lime from limestone is [endothermic], so the oven must supply heat all the time.|用石灰石製造石灰是吸熱的，所以爐子必須一直供熱。|exothermic;soluble
+
+@hydrocarbon|n.|碳氫化合物|2
+A [hydrocarbon] contains only hydrogen and carbon.|碳氫化合物只含有氫和碳。|metal;ceramic
+Methane is the simplest [hydrocarbon], with only one carbon atom.|甲烷是最簡單的碳氫化合物，只有一個碳原子。|metal;acid
+Gasoline is a mixture of many liquid [hydrocarbons].|汽油是許多種液態碳氫化合物的混合物。|oxide;metal
+Unburned [hydrocarbons] in car exhaust help to form smog.|汽車廢氣中未燃燒的碳氫化合物會助長煙霧形成。|electrolyte;alloy
+When a [hydrocarbon] burns completely, it produces only water and carbon dioxide.|碳氫化合物完全燃燒時，只會產生水和二氧化碳。|metal;salt
+Mineral oil consists of [hydrocarbons], so it does not dissolve in water.|礦物油由碳氫化合物組成，所以不溶於水。|acid;salt
+
+@emulsify|v.|乳化|2
+Soap helps to [emulsify] oil so that water can wash it away.|肥皂能幫助油乳化，讓水把油沖走。|oxidize;solidify
+Egg yolk [emulsifies] the oil and vinegar so that they stay mixed.|蛋黃能讓油和醋乳化，保持混合狀態。|evaporate;freeze
+Water and oil will not [emulsify] unless you add a surfactant and shake hard.|除非加入界面活性劑並用力搖晃，否則水和油不會乳化。|corrode;evaporate
+Good turbine oil does not [emulsify]; it separates from water within minutes.|好的渦輪機油不會乳化，幾分鐘內就會和水分離。|lubricate;flow
+A high-speed mixer [emulsifies] the wax into tiny drops in hot water.|高速攪拌機把蠟在熱水中乳化成微小的液滴。|oxidize;peel
+When water gets into the tank, the oil can [emulsify] and turn milky white.|水進到油箱時，油可能會乳化，變成乳白色。|ignite;peel
+
+@freezing point|n.|凝固點；冰點|2
+The [freezing point] of pure water is 0 degrees Celsius.|純水的冰點是攝氏 0 度。|boiling point;flash point
+Antifreeze lowers the [freezing point] of the cooling water so it stays liquid in winter.|防凍劑能降低冷卻水的凝固點，讓它冬天不結冰。|flash point;mixing ratio
+Salt melts the ice on roads because it lowers the [freezing point] of water.|鹽能融化路面的冰，因為它會降低水的冰點。|boiling point;humidity
+Below its [freezing point], a liquid turns into a solid.|低於凝固點時，液體會變成固體。|boiling point;flash point
+Mercury stays liquid on a cold day because its [freezing point] is minus 39 degrees.|汞在寒冷的日子仍是液態，因為它的凝固點是零下 39 度。|boiling point;density
+The water pipe burst when the temperature fell below the [freezing point].|氣溫降到冰點以下時，水管爆裂了。|flash point;sea level
+
+@liquefy|v.|液化；變成液體|2
+Nitrogen gas [liquefies] when it is cooled to minus 196 degrees.|氮氣冷卻到零下 196 度時會液化。|evaporate;ignite
+The plant [liquefies] natural gas so that ships can carry much more of it.|工廠把天然氣液化，讓船隻能載運更多。|pollute;burn
+High pressure will [liquefy] the gas inside the cylinder.|高壓會讓鋼瓶裡的氣體液化。|evaporate;peel
+Propane is easy to [liquefy], so it is sold as a liquid in small tanks.|丙烷很容易液化，所以以液體形式裝在小鋼瓶裡販售。|freeze;peel
+To [liquefy] air, you must cool it to almost minus 200 degrees.|要讓空氣液化，必須冷卻到將近零下 200 度。|ignite;heat
+The refrigerant gas [liquefies] in the condenser and gives off its heat.|冷媒氣體在冷凝器裡液化，並釋出熱量。|evaporate;solidify
+
+@galvanic corrosion|n.|電位差腐蝕；異種金屬腐蝕|2
+[Galvanic corrosion] happens when two different metals touch each other in salt water.|兩種不同的金屬在鹽水中接觸時，會發生電位差腐蝕。|metal fatigue;combustion
+Put a plastic washer between the steel bolt and the aluminum plate to prevent [galvanic corrosion].|在鋼螺栓和鋁板之間放塑膠墊圈，以防止異種金屬腐蝕。|hydrolysis;metal fatigue
+Zinc gives up electrons more easily than steel, so [galvanic corrosion] attacks the zinc first.|鋅比鋼更容易失去電子，所以電位差腐蝕會先侵蝕鋅。|thermal expansion;evaporation
+Copper pipes joined directly to steel pipes suffer from [galvanic corrosion] because the metals are different.|銅管直接接鋼管會發生異種金屬腐蝕，因為兩種金屬不同。|hydrolysis;metal fatigue
+The larger the voltage difference between two metals, the faster the [galvanic corrosion].|兩種金屬的電位差越大，電位差腐蝕就越快。|thermal expansion;combustion
+With no electrolyte between the two metals, there is little risk of [galvanic corrosion].|兩種金屬之間沒有電解液，發生電位差腐蝕的風險就很小。|vibration;metal fatigue
+
+@sublimate|v.|昇華|2
+Dry ice [sublimates], turning from a solid straight into a gas.|乾冰會昇華，從固體直接變成氣體。|melt;condense
+Some solids [sublimate] without ever becoming liquid.|有些固體會昇華，完全不經過液態。|melt;dissolve
+In freeze-drying, the ice [sublimates] under vacuum and leaves the food dry.|冷凍乾燥時，冰在真空下昇華，留下乾燥的食物。|melt;solidify
+On a cold, sunny day, snow can [sublimate] and disappear without leaving any water.|在寒冷的晴天，雪可能會昇華消失，不留下一滴水。|melt;freeze
+When you heat iodine crystals, they [sublimate] into purple vapor.|加熱碘的結晶時，它們會昇華成紫色蒸氣。|solidify;condense
+Mothballs slowly [sublimate], getting smaller without ever becoming wet.|樟腦丸會慢慢昇華，越變越小，但從不會變濕。|melt;rust
+
+@distill|v.|蒸餾|2
+The ship [distills] sea water by boiling it and condensing the steam into drinking water.|這艘船把海水煮沸，再把蒸汽冷凝成飲用水，藉此蒸餾海水。|freeze;pollute
+Whisky is [distilled] twice to raise its alcohol content.|威士忌會蒸餾兩次，以提高酒精濃度。|dilute;pour
+We [distill] the used solvent to separate it from the paint and use it again.|我們把用過的溶劑蒸餾，和油漆分離後再使用。|burn;spill
+To [distill] a liquid, boil it first and then cool the vapor.|要蒸餾液體，先把它煮沸，再冷卻蒸氣。|dilute;freeze
+Crude oil is [distilled] in a tall tower, where each fuel comes off at a different temperature.|原油在高塔中蒸餾，每種燃料在不同溫度分離出來。|dilute;solidify
+Water that has been [distilled] leaves almost no minerals behind when it dries.|蒸餾過的水乾掉後，幾乎不會留下礦物質。|spill;stir
+
+@titration|n.|滴定|2
+We measure the acid number of the oil by [titration], adding base drop by drop.|我們用滴定法測量油的酸價，一滴一滴地加入鹼。|filtration;distillation
+Stop the [titration] as soon as the indicator turns pink.|指示劑一變成粉紅色，就停止滴定。|evaporation;combustion
+In a [titration], you slowly add a solution of known concentration until the reaction is complete.|滴定時，要慢慢加入已知濃度的溶液，直到反應完成。|distillation;filtration
+The acid concentration of the plating bath is found by [titration] every morning.|電鍍槽的酸濃度每天早上用滴定法測定。|hydrolysis;evaporation
+She wrote down the volume of base that she had used in the [titration].|她記下滴定時用掉的鹼液體積。|combustion;electrolysis
+A single extra drop of base can spoil the result of the [titration].|多一滴鹼就可能毀了滴定的結果。|distillation;electroplating
+
+@surfactant|n.|界面活性劑|2
+Soap is a [surfactant]; one end of its molecule likes water and the other likes oil.|肥皂是界面活性劑，分子的一端親水，另一端親油。|catalyst;pigment
+The cleaner contains a [surfactant] that lowers the surface tension of water.|這種清潔劑含有能降低水表面張力的界面活性劑。|plasticizer;pigment
+Without a [surfactant], the oil and water separate again within minutes.|沒有界面活性劑，油和水幾分鐘內就會再度分離。|flame retardant;pigment
+Too much [surfactant] in the washing tank creates a lot of foam.|清洗槽裡界面活性劑太多，會產生大量泡沫。|acetone;salt
+Shampoo uses a mild [surfactant] to lift oil from your hair.|洗髮精用溫和的界面活性劑把頭髮上的油帶走。|refrigerant;pigment
+The [surfactant] helps the liquid spread evenly instead of forming drops.|界面活性劑能讓液體均勻散開，而不會形成水滴。|catalyst;stabilizer
+
+@urea|n.|尿素|2
+[Urea] is a common nitrogen fertilizer for rice fields.|尿素是稻田常用的氮肥。|silicone;acetone
+Many diesel trucks spray a [urea] solution into the exhaust to cut nitrogen oxides.|許多柴油卡車會把尿素溶液噴進廢氣裡，以減少氮氧化物。|iodine;petroleum
+The body gets rid of extra nitrogen as [urea], which leaves in the urine.|身體把多餘的氮變成尿素，隨尿液排出。|helium;ethanol
+[Urea] is made by reacting ammonia with carbon dioxide.|尿素是由氨和二氧化碳反應製成的。|caustic soda;benzene
+Farmers spread white [urea] pellets to give their crops more nitrogen.|農夫撒下白色的尿素顆粒，為作物補充更多氮。|cement;salt
+The formula of [urea] contains carbon, oxygen, hydrogen and two nitrogen atoms.|尿素的化學式含有碳、氧、氫和兩個氮原子。|ethanol;caustic soda
+
+@helium|n.|氦|2|auto
+Balloons filled with [helium] float up because the gas is lighter than air.|充氦氣的氣球會往上飄，因為這種氣體比空氣輕。|argon;carbon dioxide
+If you breathe in a little [helium], your voice sounds high and funny.|吸入一點氦氣，聲音會變得又尖又好笑。|nitrogen;oxygen
+We check the valve for tiny leaks with [helium], because its atoms are so small.|我們用氦氣檢查閥件的微小洩漏，因為它的原子非常小。|steam;chlorine
+[Helium] is the second lightest element after hydrogen.|氦是僅次於氫的第二輕元素。|oxygen;nitrogen
+MRI machines use liquid [helium] to keep the magnets close to absolute zero.|MRI 設備用液態氦讓磁鐵保持在接近絕對零度。|mercury;oxygen
+Modern airships use [helium] instead of hydrogen because it does not burn.|現代飛船用氦氣取代氫氣，因為它不會燃燒。|methane;oxygen
+Spray [helium] on the seal, and the leak detector will show if the gas gets in.|把氦氣噴在密封處，測漏儀就會顯示氣體有沒有跑進去。|water;grease
+[Helium] is much lighter than air, so a balloon filled with it floats up.|氦氣比空氣輕很多，所以灌了氦氣的氣球會往上飄。|argon;carbon dioxide
+Liquid [helium] cools the magnet to about −269°C.|液態氦把磁鐵冷卻到約 −269°C。|nitrogen;oxygen
+
+@formaldehyde|n.|甲醛|2
+New furniture made of glued wood boards may release [formaldehyde].|用膠合木板做的新家具可能會釋出甲醛。|oxygen;helium
+[Formaldehyde] in water was once widely used to preserve animals in glass jars.|甲醛水溶液曾被廣泛用來保存玻璃罐裡的動物標本。|gasoline;bleach
+We kept the windows open for weeks to get rid of the [formaldehyde] from the new cabinets.|我們連續幾週開著窗，讓新櫃子的甲醛散掉。|nitrogen;petroleum
+Low-emission wood panels must pass a strict test for [formaldehyde].|低逸散板材必須通過嚴格的甲醛檢測。|argon;oxygen
+[Formaldehyde], or HCHO, has a sharp smell that hurts the eyes and nose.|甲醛（HCHO）有刺鼻的氣味，會刺激眼睛和鼻子。|argon;methane
+Some wrinkle-free shirts are treated with a resin that can release [formaldehyde] and irritate the skin.|有些免燙襯衫用樹脂處理過，可能會釋出甲醛，刺激皮膚。|nitrogen;distilled water
+
+@ether|n.|醚|2
+Long ago, doctors used [ether] to put patients to sleep before surgery.|很久以前，醫生在手術前用乙醚讓病人入睡。|vinegar;ammonia
+[Ether] evaporates so fast that it feels very cold on the skin.|乙醚蒸發得很快，沾在皮膚上感覺很冰。|wax;sulfuric acid
+The vapor of [ether] can travel along the floor and catch fire far from the bottle.|乙醚的蒸氣會沿著地面擴散，在離瓶子很遠的地方起火。|helium;distilled water
+In an [ether], one oxygen atom sits between two carbon groups.|在醚類中，一個氧原子位在兩個碳基團之間。|alloy;acid
+The chemist used [ether] to dissolve the fat and then let the solvent evaporate.|化學人員用乙醚溶解脂肪，再讓溶劑蒸發。|wax;distilled water
+Old bottles of [ether] can form explosive peroxides, so write the opening date on the label.|放久的乙醚會生成易爆的過氧化物，所以標籤上要寫開封日期。|vinegar;distilled water
+
+@monomer|n.|單體|2
+A [monomer] is a small molecule that links with others to form a polymer.|單體是一種小分子，會與其他分子連接形成聚合物。|catalyst;solvent
+Ethylene is the [monomer] used to make polyethylene.|乙烯是用來製造聚乙烯的單體。|plasticizer;pigment
+During the reaction, thousands of [monomers] join into one long chain.|反應過程中，數千個單體連接成一條長鏈。|electron;catalyst
+Too much unreacted [monomer] in the plastic gives it a strong smell.|塑膠裡未反應的單體太多，會有很重的氣味。|fiber;pigment
+Styrene is a liquid [monomer], but polystyrene is a hard plastic.|苯乙烯是液態單體，而聚苯乙烯是硬質塑膠。|metal;polymer
+UV ink contains a liquid [monomer] that links into a solid polymer under UV light.|UV 油墨含有液態單體，在紫外線下會連結成固態聚合物。|metal;lubricant
+
+@paint stripper|n.|除漆劑|2
+Brush on the [paint stripper], wait ten minutes, and then scrape off the old paint.|刷上除漆劑，等十分鐘，再把舊漆刮掉。|primer;wax
+The [paint stripper] made the old coating bubble up and peel off.|除漆劑讓舊塗層起泡剝落。|rust inhibitor;primer
+Wear gloves, because [paint stripper] can burn your skin as well as remove paint.|要戴手套，因為除漆劑不只能去漆，也會灼傷皮膚。|detergent;primer
+We need [paint stripper] to take the wrong color off the cover before we repaint it.|我們需要除漆劑先去掉外殼上錯誤的顏色，再重新噴漆。|glue;primer
+Instead of sanding off the old varnish, he dissolved it with [paint stripper].|他沒有用砂磨的方式去掉舊亮光漆，而是用除漆劑把它溶掉。|sandpaper;wax
+Some [paint strippers] remove old coatings but also attack plastic parts.|有些除漆劑能去除舊塗層，但也會侵蝕塑膠零件。|filter paper;rust inhibitor
+
+@base#3|n.|鹼|2
+An acid and a [base] neutralize each other and form water and a salt.|酸和鹼會互相中和，生成水和鹽。|polymer;metal
+Caustic soda is a strong [base] that raises the pH of the water quickly.|燒鹼是強鹼，會讓水的 pH 值快速上升。|acid;solvent
+The pH rose from 7 to 12 after we added the [base].|我們加入鹼之後，pH 值從 7 升到 12。|acid;salt
+A [base] turns red litmus paper blue.|鹼會讓紅色石蕊試紙變藍。|polymer;solvent
+Ammonia dissolved in water is a weak [base] with a pH above 7.|溶在水裡的氨是弱鹼，pH 值大於 7。|metal;acid
+To neutralize the acidic wastewater, slowly add a [base] such as lime.|要中和酸性廢水，可以慢慢加入石灰之類的鹼。|catalyst;metal
+
+@precipitation#2|n.|（化學）沉澱|2
+Chemical [precipitation] turns dissolved metals in wastewater into solids that can be filtered out.|化學沉澱把廢水中溶解的金屬變成可以濾掉的固體。|combustion;lubrication
+We raise the pH to 9 to cause the [precipitation] of nickel hydroxide.|我們把 pH 值提高到 9，讓氫氧化鎳沉澱。|combustion;evaporation
+[Precipitation] happens when two clear solutions are mixed and a solid appears.|兩種透明溶液混合後出現固體，就是沉澱。|distillation;evaporation
+After [precipitation], the solid sinks to the bottom and the clear water is drained.|沉澱之後，固體沉到底部，再把清水排掉。|evaporation;combustion
+Cool the solution slowly, because fast [precipitation] gives very small crystals.|溶液要慢慢冷卻，因為沉澱太快會得到很小的結晶。|hydrolysis;combustion
+The white cloud in the test tube shows the [precipitation] of silver chloride.|試管裡的白色混濁表示氯化銀沉澱了。|electrolysis;evaporation
+
+@bond#3|v./n.|黏合；接著|2
+This epoxy [bonds] metal to plastic without any screws.|這種環氧樹脂不用螺絲就能把金屬和塑膠黏合。|separate;dissolve
+Clean the surface with alcohol, or the glue will not [bond] to it.|先用酒精清潔表面，否則膠黏不上去。|peel;leak
+The [bond] between the rubber and the steel was so strong that the rubber tore first.|橡膠和鋼的接著非常牢固，結果橡膠先撕裂了。|gap;distance
+The two glass plates are [bonded] together with UV glue.|兩片玻璃用 UV 膠黏合在一起。|weld;bolt
+Oil on the surface weakens the [bond], so the two glued parts come apart.|表面的油會削弱黏合力，黏好的兩個零件就會分開。|screw;magnet
+Silicone rubber is hard to [bond] because almost no glue sticks to it.|矽橡膠很難黏合，因為幾乎沒有膠水黏得住它。|stretch;bend
+
+@drum#2|n.|（裝化學品的）大圓桶|1
+The solvent is delivered in a 200-liter steel [drum].|溶劑裝在 200 公升的鋼製大圓桶裡送來。|flask;test tube
+Use a hand pump to take the oil out of the [drum].|用手搖泵把油從大圓桶裡抽出來。|pallet;envelope
+Two workers rolled the empty [drum] across the warehouse floor.|兩名工人把空的大圓桶滾過倉庫地面。|shelf;pallet
+Every [drum] of waste solvent must have a label and a tight lid.|每一桶廢溶劑都要貼標籤，並蓋緊桶蓋。|pallet;pipette
+A forklift tipped over a [drum], and 100 liters of acid spilled out.|堆高機撞倒一個大圓桶，流出 100 公升的酸液。|ladder;beaker
+We bought a large plastic [drum] of detergent because the small bottles ran out too fast.|我們買了一大桶塑膠桶裝的清潔劑，因為小瓶裝的用得太快。|spoon;pipette
+
+@buffer#3|n.|緩衝溶液|2
+Calibrate the pH meter with a pH 7 [buffer] before you use it.|使用前，先用 pH 7 的緩衝溶液校正 pH 計。|solvent;thermometer
+A [buffer] keeps the pH almost constant even when you add a little acid.|即使加入少量的酸，緩衝溶液也能讓 pH 值幾乎不變。|catalyst;pigment
+The cells will die unless a [buffer] holds the pH at 7.4.|除非用緩衝溶液把 pH 值維持在 7.4，否則細胞會死掉。|surfactant;pigment
+Our blood contains a natural [buffer] that prevents sudden changes in pH.|我們的血液含有天然的緩衝溶液，能防止 pH 值突然變化。|lubricant;pigment
+Rinse the electrode and dip it into the pH 4 [buffer] to check the reading.|沖洗電極，再浸入 pH 4 的緩衝溶液確認讀數。|crystal;vapor
+To make this [buffer], mix a weak acid with its salt and adjust the pH.|要配這種緩衝溶液，先把弱酸和它的鹽混合，再調整 pH 值。|polymer;alloy
+
+@suspension#2|n.|懸浮液|2
+In a [suspension], solid particles float in a liquid and slowly sink.|在懸浮液裡，固體微粒漂浮在液體中，然後慢慢下沉。|solution;vapor
+Muddy water is a [suspension] of fine soil in water.|泥水是細土分散在水中的懸浮液。|crystal;solution
+Shake the bottle, because this medicine is a [suspension] and the powder settles.|要先搖一搖瓶子，因為這種藥是懸浮液，粉末會沉澱。|solution;gas
+If the [suspension] stands overnight, the particles settle at the bottom.|懸浮液靜置一晚，微粒就會沉到底部。|alloy;vapor
+Zinc-rich paint is a [suspension] of zinc powder, so keep stirring it.|富鋅漆是鋅粉的懸浮液，所以要一直攪拌。|crystal;gas
+Unlike a clear salt solution, a chalk [suspension] looks cloudy.|和透明的鹽水溶液不同，白堊懸浮液看起來是混濁的。|crystal;vapor

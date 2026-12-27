@@ -1,12 +1,15 @@
 # 居家生活
 # ── 房間與房屋結構 ──
-@living room|n.|客廳|1
+@living room|n.|客廳|1|family
 We watch TV together in the [living room] after dinner.|晚餐後我們一起在客廳看電視。|bathroom;staircase
 The sofa is too big for our small [living room].|這張沙發對我們的小客廳來說太大了。|bathroom;pantry
 Guests sit and chat in the [living room] while I make tea in the kitchen.|客人坐在客廳聊天，我在廚房泡茶。|basement;bathroom
 The apartment has two bedrooms, a kitchen, and a [living room] with a big window.|這間公寓有兩間臥室、一間廚房，還有一間有大窗戶的客廳。|staircase;doorway
 Please take your toys out of the [living room] before our visitors sit down on the couch.|客人坐到沙發上之前，請把你的玩具從客廳拿走。|attic;garage
 My father fell asleep on the [living room] sofa with the TV still on.|我爸在客廳沙發上睡著了，電視還開著。|bathroom;balcony
+The kids took the cushions off the sofa in the [living room] and built a fort in front of the TV.|孩子們把客廳沙發的靠墊拿下來，在電視前面蓋了一座堡壘。|bathroom;garage
+At New Year, all my relatives sit around the TV in our [living room] and talk.|過年時，所有親戚都坐在我家客廳的電視旁聊天。|bathroom;attic
+Our wedding photo hangs above the couch in the [living room], where every guest can see it.|我們的婚紗照掛在客廳沙發上方，每位客人都看得到。|bathroom;kitchen
 
 @bathroom|n.|浴室；廁所|1
 He is in the [bathroom] taking a shower, so call back later.|他在浴室洗澡，你晚點再打來。|pantry;garage
@@ -303,13 +306,16 @@ Shake the sand out of the [doormat] once a week.|每週把踏墊上的沙子抖�
 A cat was sleeping on the [doormat] when I opened the door.|我開門時，有隻貓睡在門口的踏墊上。|doorbell;peephole
 Without a [doormat], people bring mud from their shoes into the house.|沒有踏墊，大家就會把鞋子上的泥巴帶進屋裡。|doorbell;keyhole
 
-@locked out|phr.|被鎖在門外|2
+@locked out|phr.|被鎖在門外|2|travel
 I forgot my key and got [locked out] of my apartment.|我忘了帶鑰匙，被鎖在公寓門外。|worn out;burned out
 She was [locked out], so she waited at a neighbor's home until her husband returned.|她被鎖在門外，只好在鄰居家等先生回來。|worn out;sold out
 If you are [locked out], call the landlord for a spare key.|如果你被鎖在門外，打電話跟房東拿備用鑰匙。|sold out;left over
 The wind shut the door behind me, and I was [locked out] in my pajamas.|風把門關上，我穿著睡衣被鎖在門外。|sold out;spread out
 He got [locked out] twice this month, so he bought a lock with a code.|他這個月兩次被鎖在門外，所以買了密碼鎖。|sold out;spread out
 A locksmith charges more if you get [locked out] at midnight.|如果你半夜被鎖在門外，鎖匠會收比較貴。|used up;worn out
+I got [locked out] of my hotel room when I went to get ice without my key.|我沒帶鑰匙去拿冰塊，結果被鎖在飯店房間外。|sold out;worn out
+The guesthouse closes its door at midnight, so come back early or you'll be [locked out].|民宿半夜十二點關門，所以早點回來，不然會被鎖在門外。|burned out;sold out
+We were [locked out] of the apartment and had to call the owner for a spare key.|我們被鎖在公寓外，只好打電話請屋主拿備用鑰匙來。|sold out;burned out
 
 # ── 家具 ──
 @bookshelf|n.|書架；書櫃|1
@@ -417,15 +423,21 @@ The [shoe rack] smells, so I put some baking soda under the sneakers.|鞋架有�
 We keep the guests' slippers and our own shoes on one [shoe rack].|我們把客用拖鞋和自己的鞋子都放在同一個鞋架上。|coffee table;dish rack
 
 # ── 寢具與布製品 ──
-@pillow|n.|枕頭|1
+@pillow|n.|枕頭|1|travel,shop
 I sleep better with a low [pillow] under my head.|頭下枕低一點的枕頭，我睡得比較好。|curtain;mattress
 My neck hurts because my [pillow] is too high.|我的枕頭太高，所以脖子痛。|blanket;curtain
 She put her head on the [pillow] and fell asleep at once.|她頭一沾枕頭就睡著了。|quilt;nightstand
 The tooth is under your [pillow], right where your head was.|牙齒在你的枕頭底下，就在你頭躺的地方。|doormat;ladder
 Two [pillows] come with the bed, one for each person's head.|這張床附兩個枕頭，一人一個。|quilt;curtain
 He held a [pillow] over his ears to block the noise.|他用枕頭摀住耳朵，擋住噪音。|hanger;mattress
+This [pillow] is too high, and my neck hurts when I wake up.|這個枕頭太高，我醒來時脖子很痛。|blanket;lamp
+Could I have another [pillow] to put under my head?|可以再給我一個枕頭墊在頭下嗎？|curtain;mirror
+She rested her head on a neck [pillow] and slept through the flight.|她把頭靠在頸枕上，整趟飛行都在睡。|mirror;tag
+I can't sleep without a soft [pillow] under my head.|頭下沒有柔軟的枕頭，我就睡不著。|blanket;lamp
+This [pillow] is too high, and my neck hurts every morning.|這個枕頭太高了，我每天早上脖子都會痛。|blanket;curtain
+Try the [pillow] in the store by lying down and resting your head on it.|在店裡躺下來，把頭枕在枕頭上試試看。|curtain;lamp
 
-@blanket|n.|毯子|1|weather
+@blanket|n.|毯子|1|weather,travel,shop
 I'm a little cold; could you give me a [blanket]?|我有點冷，可以給我一條毯子嗎？|pillow;curtain
 She put a [blanket] over the sleeping baby to keep him warm.|她幫睡著的寶寶蓋上毯子保暖。|pillow;mattress
 We sat under a warm [blanket] and watched a movie.|我們窩在溫暖的毯子裡看電影。|pillow;mattress
@@ -435,6 +447,12 @@ In spring a thin [blanket] over my legs is warm enough at night.|春天晚上腿
 Rescuers wrapped the cold child in a warm [blanket].|救難人員用溫暖的毯子裹住受凍的孩子。|sandbag;umbrella
 The night was so chilly that I asked for a second [blanket].|那晚很冷，我又多要了一條毯子。|flashlight;fan
 The shelter gives everyone a [blanket] and a mat to sleep on.|避難所發給每個人一條毯子和一張睡墊。|barometer;siren
+It's freezing on this plane. May I have a [blanket] to cover my legs?|飛機上好冷，可以給我一條毯子蓋腿嗎？|pillow;magazine
+The cabin had no heater, so we slept under three thick [blankets].|小木屋沒有暖氣，所以我們蓋著三條厚毯子睡覺。|pillow;ladder
+We spread a [blanket] on the grass and had a picnic by the lake.|我們在草地上鋪了毯子，在湖邊野餐。|pillow;tent
+It was cold at night, so I put another [blanket] over me.|晚上很冷，所以我又蓋了一條毯子。|pillow;lamp
+She covered the sleeping child with a warm wool [blanket].|她替睡著的孩子蓋上溫暖的羊毛毯。|mattress;mirror
+They spread a [blanket] on the grass and sat on it to eat sandwiches.|他們在草地上鋪了毯子，坐在上面吃三明治。|basket;lamp
 
 @quilt|n.|棉被；被子|2
 It's getting cold, so take the thick [quilt] out of the closet and put it on the bed.|天氣變冷了，把厚棉被從衣櫃拿出來鋪在床上。|mattress;pillow
@@ -512,13 +530,16 @@ Each of my kids has one [chore]; my son takes out the trash, and my daughter fee
 We give our daughter an allowance if she finishes her [chores], like making her bed.|女兒做完家事，例如整理床鋪，我們就給她零用錢。|nap;puzzle
 My husband and I share the household [chores], but we both hate ironing.|我和先生分擔家事，但我們都討厭燙衣服。|anniversary;relative
 
-@housework|n.|家事（不可數）|1
+@housework|n.|家事（不可數）|1|family
 My husband and I share the [housework] equally.|我和先生平均分擔家事。|homework;furniture
 Cleaning, cooking, and laundry are all [housework].|打掃、煮飯和洗衣服都是家事。|homework;furniture
 She does two hours of [housework] every weekend, mostly sweeping and mopping.|她每個週末做兩小時家事，大多是掃地和拖地。|homework;furniture
 A robot vacuum saves me a lot of [housework].|掃地機器人幫我省了很多家事。|homework;housing
 He never helps with the [housework], so his wife is angry about the dirty kitchen.|他從不幫忙做家事，所以他太太對著髒廚房生氣。|homework;overtime
 There is more [housework] to do when you have a big home and three kids.|家裡大又有三個孩子，家事就更多。|furniture;housing
+My parents gave us each some [housework] on Saturdays, such as sweeping the floor.|星期六爸媽會分給我們每人一些家事，像是掃地。|homework;pocket money
+Since the baby was born, my mother-in-law has helped us with the [housework], mostly washing clothes.|寶寶出生後，婆婆都來幫忙做家事，主要是洗衣服。|homework;paperwork
+My sons used to hate [housework], but now they cook and mop without being told.|我兒子們以前很討厭做家事，現在不用講就會煮飯拖地。|sport;schoolwork
 
 @laundry|n.|洗衣服；要洗的衣物；洗衣店|1
 I do the [laundry] twice a week, once for whites and once for colors.|我一週洗兩次衣服，白色和有色的分開洗。|garbage;gardening
@@ -568,13 +589,16 @@ He cleaned the bathtub with a soft [sponge] so he wouldn't scratch it.|他用柔
 Use the rough side of the [sponge] to scrub burnt food off the pan.|用海綿粗糙的那一面刷掉鍋子上的焦垢。|faucet;bucket
 A dry [sponge] is hard, but it gets soft when it is wet.|乾的海綿很硬，但弄濕就會變軟。|bucket;dustpan
 
-@bleach|n./v.|漂白水；漂白|2
+@bleach|n./v.|漂白水；漂白|2|chem
 [Bleach] took the color out of my black shirt.|漂白水把我的黑襯衫弄到褪色了。|dish soap;starch
 Never mix [bleach] with acid cleaners, because the gas is poisonous.|千萬不要把漂白水和酸性清潔劑混在一起，產生的氣體有毒。|water;fabric softener
 Add a little [bleach] to make the white towels white again.|加一點漂白水，讓白毛巾恢復潔白。|ink;fabric softener
 Open the window when you use [bleach], because the smell is strong.|使用漂白水時要開窗，因為味道很重。|starch;water
 Don't [bleach] colored clothes, or you will ruin them.|有色的衣服不要漂白，不然會毀掉。|fold;rinse
 She wore rubber gloves because the [bleach] could burn her skin.|她戴上橡膠手套，因為漂白水可能會灼傷皮膚。|toothpaste;fabric softener
+[Bleach] took the color out of my blue shirt and left white spots.|漂白水讓我的藍襯衫褪色，留下白色的斑點。|glue;vinegar
+[Bleach] contains sodium hypochlorite and smells like a swimming pool.|漂白水含有次氯酸鈉，聞起來像游泳池。|gasoline;vinegar
+The paper mill [bleaches] the brown pulp to make white paper.|造紙廠把棕色紙漿漂白，做成白紙。|burn;dye
 
 @fabric softener|n.|衣物柔軟精|3
 Add [fabric softener] to the last rinse so the towels feel soft.|最後一次洗清時加入柔軟精，毛巾摸起來就會柔軟。|bleach;dish soap
@@ -592,7 +616,7 @@ This [dish soap] smells like lemon, so even washing plates is pleasant.|這瓶�
 Put a little [dish soap] on the sponge and wash the glasses first.|在海綿上擠一點洗碗精，先洗玻璃杯。|toothpaste;fabric softener
 Rinse the bowls well, or they will taste of [dish soap].|碗要沖乾淨，不然會有洗碗精的味道。|fabric softener;shampoo
 
-@sweep|v.|掃（地）|1
+@sweep#1|v.|掃（地）|1
 Please [sweep] the floor before you mop it.|拖地之前請先掃地。|rinse;fold
 She took a broom and [swept] the leaves off the balcony.|她拿掃把把陽台上的落葉掃掉。|mop;wipe
 He [sweeps] the kitchen after dinner because the kids drop rice everywhere.|孩子們飯粒掉滿地，所以他晚餐後會掃廚房。|iron;soak
@@ -608,13 +632,16 @@ She got down on her knees and [scrubbed] the floor with soap.|她跪在地上用
 I [scrubbed] and scrubbed the collar with a brush, but the stain won't come out.|我拿刷子一直刷領子，但污漬就是洗不掉。|hang;fold
 [Scrub] the potatoes under running water to get the mud off.|在水龍頭下把馬鈴薯上的泥巴刷洗乾淨。|boil;iron
 
-@tidy up|phr. v.|收拾；整理|1
+@tidy up|phr. v.|收拾；整理|1|phv
 [Tidy up] your room; there are clothes and books all over the floor.|把房間收拾一下，衣服和書散得滿地都是。|move out;wake up
 We [tidied up] the living room quickly before the guests arrived.|客人來之前，我們趕快把客廳收拾好。|blow up;move out
 The kids must [tidy up] their toys before bedtime.|孩子們睡前必須把玩具收拾好。|look after;break into
 It took me only ten minutes to [tidy up] my desk.|我只花十分鐘就把書桌整理好了。|wake up;move into
 She [tidies up] after dinner while he gives the kids a bath.|晚餐後她收拾，他幫孩子洗澡。|oversleep;break in
 I hate a messy kitchen, so I [tidy up] while I cook.|我討厭廚房亂糟糟，所以一邊煮一邊收拾。|dress up;oversleep
+[Tidy up] your room before your friends come over.|朋友來之前，先把你的房間整理好。|mess up;sign up
+She spent the morning [tidying up] her desk and throwing away old papers.|她花了一個早上整理桌子、丟掉舊文件。|look up to;apply for
+The toys were all over the floor, so I told the kids to [tidy up].|玩具散落一地，所以我叫孩子們收拾乾淨。|run out;speak up
 
 @messy|adj.|凌亂的；亂糟糟的|1
 His room is so [messy] that you can't see the floor.|他的房間亂到看不見地板。|spotless;empty
@@ -795,16 +822,19 @@ Ants came for the tiny [crumbs] of cake under the table.|螞蟻為了桌下的�
 He ate all the bread and left only a few [crumbs] on the plate.|他把麵包吃光，盤子上只剩一點碎屑。|loaf;button
 Empty the [crumbs] from the bottom of the toaster once a month.|每個月把烤麵包機底部的碎屑倒掉一次。|wrinkle;coin
 
-@mold#2|n.|黴菌；發霉|2
+@mold#2|n.|黴菌；發霉|2|weather
 Black [mold] is growing on the bathroom ceiling because the room is always damp.|浴室天花板長了黑黴，因為裡面總是很潮濕。|dust;rust
 Throw the bread away; there is green [mold] on it.|把麵包丟掉，上面長了綠色的黴。|rust;grease
 Run the fan after a shower to keep [mold] from growing.|洗完澡開風扇，可以避免發霉。|dust;grease
 [Mold] grew on my leather shoes during the rainy season.|雨季時我的皮鞋發霉了。|dust;grass
 A little bleach kills the [mold] between the bathroom tiles.|一點漂白水就能除掉浴室磁磚縫裡的黴菌。|rust;scratch
 The smell of [mold] in the damp basement makes me sneeze.|潮濕地下室的霉味讓我打噴嚏。|detergent;perfume
+After weeks of wet weather, black [mold] appeared on the bathroom walls.|連續幾週潮濕的天氣後，浴室牆上長出了黑色黴菌。|dust;frost
+Run the dehumidifier in the rainy season to stop [mold] from growing in the closet.|梅雨季要開除濕機，避免衣櫃發霉。|dust;spider
+The flooded house smelled bad, and green [mold] was growing on the furniture.|淹過水的房子很臭，家具上長出綠色的黴菌。|frost;snow
 
 # ── 家電 ──
-@air conditioner|n.|冷氣機；空調|1|weather
+@air conditioner|n.|冷氣機；空調|1|weather,car
 It's 35 degrees; please turn on the [air conditioner].|現在 35 度，請開冷氣。|heater;kettle
 The [air conditioner] is running, so keep the windows closed to keep the room cool.|冷氣正在開，把窗戶關好，房間才會涼。|range hood;water heater
 Our electricity bill doubles in summer because of the [air conditioner].|因為開冷氣，我們夏天的電費會變兩倍。|kettle;toaster
@@ -814,6 +844,9 @@ The [air conditioner] stopped cooling, so the repairman added more gas.|冷氣�
 It's 36 degrees; please close the window and turn on the [air conditioner].|現在 36 度，請關窗開冷氣。|heater;humidifier
 The [air conditioner] broke on the hottest day of the year, and nobody could sleep.|冷氣在一年中最熱的那天壞了，沒有人睡得著。|heater;emergency kit
 Set the [air conditioner] to 26 degrees to stay cool and save power.|冷氣設定 26 度，既涼爽又省電。|flashlight;dehumidifier
+It's 36 degrees outside, so please turn on the [air conditioner] and close the car windows.|外面三十六度，請打開空調並關上車窗。|heater;seat belt
+The [air conditioner] in the bus was so cold that I had to put on a jacket.|公車上的冷氣太冷，我只好穿上外套。|heater;steering wheel
+The car's [air conditioner] blows only warm air, so it probably needs more refrigerant.|車上的冷氣只吹出溫風，大概需要補冷媒了。|radio;horn
 
 @fan#1|n.|電風扇；風扇|1|weather
 The [fan] moves the air around, but it doesn't make the room colder.|電風扇只是讓空氣流動，不會讓房間變冷。|air conditioner;kettle
@@ -872,13 +905,16 @@ The [remote control] has a button that opens the streaming app directly.|這支�
 Pass me the [remote control]; I want to pause the movie for a minute.|把遙控器給我，我想暫停一下電影。|popcorn;ticket
 We looked for the [remote control] for ten minutes and missed the start of the show.|我們找遙控器找了十分鐘，錯過節目開頭。|script;soundtrack
 
-@dishwasher|n.|洗碗機|2
+@dishwasher|n.|洗碗機|2|food
 Put the dirty plates in the [dishwasher] and press start.|把髒盤子放進洗碗機，按下開始。|washing machine;microwave
 The [dishwasher] cleans and dries a full load of plates in two hours.|洗碗機兩小時就能把一整批盤子洗淨烘乾。|washing machine;refrigerator
 Don't put this wooden bowl in the [dishwasher]; hot water will crack it.|這個木碗不要放進洗碗機，熱水會讓它裂開。|cupboard;refrigerator
 We bought a [dishwasher] because nobody wanted to wash up after dinner.|因為晚餐後沒人想洗碗，我們就買了洗碗機。|washing machine;rice cooker
 Take the clean glasses out of the [dishwasher] and put them on the shelf.|把乾淨的玻璃杯從洗碗機拿出來，放到架子上。|washing machine;oven
 A [dishwasher] often uses less water than washing dishes by hand.|洗碗機的用水量常常比用手洗碗還少。|water heater;range hood
+Put the dirty plates in the [dishwasher] and press the start button.|把髒盤子放進洗碗機，按下啟動鍵。|oven;refrigerator
+Our [dishwasher] is broken, so we have to clean every plate by hand.|我們的洗碗機壞了，每個盤子都得用手洗。|microwave;stove
+Don't put wooden chopsticks in the [dishwasher]; the hot water and soap will damage them.|木筷不要放進洗碗機，熱水和清潔劑會損壞筷子。|freezer;drawer
 
 @range hood|n.|抽油煙機|3
 Turn on the [range hood] when you fry fish, or the whole house will smell.|煎魚時要開抽油煙機，不然整個家都是味道。|dishwasher;water heater
@@ -928,13 +964,16 @@ The [robot vacuum] goes back to its base to charge when the battery is low.|掃�
 Our [robot vacuum] can't climb stairs, so I carry it to the second floor.|我們的掃地機器人不會爬樓梯，所以我得把它搬到二樓。|water heater;dishwasher
 The [robot vacuum] made a map of our apartment on its first trip around the rooms.|掃地機器人第一次繞房間時，就畫好了我們家的地圖。|air purifier;washing machine
 
-@hair dryer|n.|吹風機|1
+@hair dryer|n.|吹風機|1|travel
 Dry your hair with the [hair dryer] before you go to bed.|睡覺前用吹風機把頭髮吹乾。|toothbrush;heater
 Never use a [hair dryer] in the bathtub, or you could get an electric shock.|千萬不要在浴缸裡用吹風機，可能會觸電。|sponge;towel
 The [hair dryer] blows hot air, so don't hold it too close to your head.|吹風機吹的是熱風，不要離頭太近。|shampoo;toothbrush
 Her hair is short, so she doesn't need a [hair dryer] to dry it.|她頭髮很短，不需要用吹風機吹乾。|razor;curtain
 Someone was using the [hair dryer], so I couldn't hear the phone.|有人在用吹風機，所以我沒聽到電話。|towel;toothbrush
 The hotel room has a [hair dryer] in the bathroom for drying your hair.|飯店房間的浴室裡有吹風機，可以吹頭髮。|kettle;humidifier
+Is there a [hair dryer] in the bathroom? My hair is still wet.|浴室裡有吹風機嗎？我的頭髮還是濕的。|razor;toothbrush
+The [hair dryer] in our room blew only cold air.|我們房間的吹風機只吹得出冷風。|lamp;toothbrush
+My [hair dryer] burned out in Paris because the voltage was too high for it.|我的吹風機在巴黎燒壞了，因為那裡的電壓太高。|comb;bath towel
 
 @lamp|n.|燈；檯燈|1
 Turn on the [lamp] if you want to read in bed.|想在床上看書就開檯燈。|fan;radio
@@ -944,7 +983,7 @@ This floor [lamp] gives a warm yellow light to the living room.|這盞落地燈�
 The [lamp] won't light up; maybe the bulb is burned out.|檯燈不亮，也許是燈泡燒壞了。|radio;kettle
 Moths fly around the [lamp] on the balcony at night.|晚上飛蛾會繞著陽台的燈飛。|broom;mop
 
-@flashlight|n.|手電筒|2|weather,sport
+@flashlight|n.|手電筒|2|weather,sport,optic
 The power went out, so I used a [flashlight] to find the stairs.|停電了，所以我用手電筒找樓梯。|hair dryer;ladder
 Shine the [flashlight] under the sofa; I think my ring is there.|用手電筒照一下沙發底下，我想我的戒指在那裡。|mirror;hammer
 Keep a [flashlight] and extra batteries near the bed in case of an earthquake.|床邊放一支手電筒和備用電池，以防地震。|vase;broom
@@ -957,6 +996,9 @@ Check the batteries in your [flashlight] before the typhoon comes.|颱風來之�
 Bring a [flashlight] in case it gets dark before we come down the mountain.|帶支手電筒，以防下山前天就黑了。|sunscreen;map
 He shone his [flashlight] at the noise and saw a small monkey by the tent.|他用手電筒照向聲音的來源，看到帳篷旁有一隻小猴子。|whistle;stove
 Turn off your [flashlight] if you want to see the stars clearly.|想看清楚星星的話，就把手電筒關掉。|compass;tent
+Shine a [flashlight] across the surface from the side to find small scratches.|用手電筒從側面照過表面，就能找到細小的刮痕。|mirror;ruler
+It was dark inside the machine, so I used a [flashlight] to look for the screw.|機器裡面很暗，所以我用手電筒找螺絲。|screwdriver;ruler
+The [flashlight] is getting weak, so change its batteries.|手電筒越來越暗，該換電池了。|mirror;prism
 
 @candle|n.|蠟燭|1|weather,family
 When the lights went out, we lit a [candle] and put it on the table.|停電時，我們點了一根蠟燭放在桌上。|flashlight;lampshade
@@ -1029,13 +1071,16 @@ He pressed the burger down with a [spatula] while it was frying.|煎漢堡排時
 She lifted the fried egg out of the pan with a [spatula].|她用鍋鏟把煎蛋從鍋裡鏟起來。|peeler;can opener
 The plastic [spatula] melted because I left it in the hot frying pan.|我把塑膠鍋鏟留在熱平底鍋裡，結果融化了。|can opener;dish rack
 
-@jar|n.|（廣口）玻璃罐；罐子|2
+@jar|n.|（廣口）玻璃罐；罐子|2|food
 I can't open this [jar] of jam; the lid is too tight.|這罐果醬我打不開，蓋子太緊了。|slice;tray
 She keeps homemade cookies in a glass [jar] on the counter.|她把手工餅乾放在流理台上的玻璃罐裡。|bottle opener;drawer
 Wash the empty peanut butter [jar] and use it to store buttons.|把空的花生醬罐洗乾淨，拿來裝鈕扣。|slice;tube
 Hot water loosens the metal lid of a glass [jar].|熱水可以讓玻璃罐的金屬蓋鬆開。|plate;tray
 He drops his coins into a big [jar] and counts them every year.|他把硬幣丟進大罐子裡，每年數一次。|plate;ladle
 Grandma sent us three [jars] of her pickled cabbage.|奶奶寄給我們三罐她醃的泡菜。|slice;plate
+I can't open the lid of this [jar] of strawberry jam.|我打不開這罐草莓果醬的蓋子。|plate;slice
+She keeps homemade cookies in a glass [jar] on the kitchen counter.|她把自製餅乾放在廚房檯面上的玻璃罐裡。|fork;pan
+The cat put its head inside the honey [jar] and couldn't get it out.|貓把頭伸進蜂蜜罐裡，結果拔不出來。|spoon;tray
 
 @plastic wrap|n.|保鮮膜|2
 Cover the bowl with [plastic wrap] and put it in the fridge.|用保鮮膜把碗蓋住，放進冰箱。|dish soap;toilet paper
@@ -1053,13 +1098,16 @@ The shiny [aluminum foil] keeps the sandwich warm.|亮亮的鋁箔紙可以讓�
 Line the baking pan with [aluminum foil] to keep it clean at 200 degrees.|在烤盤鋪上鋁箔紙，200 度烘烤也能保持乾淨。|plastic wrap;toilet paper
 He made a small cup out of [aluminum foil] to hold butter over the fire.|他用鋁箔紙摺成小杯子，在火上融化奶油。|plastic wrap;tissue
 
-@can opener|n.|開罐器|3
+@can opener|n.|開罐器|3|food
 I need a [can opener] to open this tin of tuna.|我需要開罐器來開這罐鮪魚罐頭。|ladle;spatula
 Without a [can opener], we couldn't eat the canned beans.|沒有開罐器，我們吃不到罐頭豆子。|cutting board;ladle
 Turn the handle of the [can opener] to cut around the top of the can.|轉動開罐器的把手，沿著罐頭上緣切開。|spatula;faucet
 This can has a ring on top, so you don't need a [can opener].|這個罐頭上面有拉環，所以不需要開罐器。|spatula;lid
 The [can opener] is dull and won't cut through the metal lid.|開罐器鈍了，切不開金屬蓋。|ladle;sponge
 He took canned food camping but forgot the [can opener], so they went hungry.|他帶罐頭去露營卻忘了開罐器，結果大家餓肚子。|cutting board;spatula
+I can't open this tin of tuna without a [can opener].|沒有開罐器，我打不開這罐鮪魚。|frying pan;spoon
+Turn the handle of the [can opener], and it cuts around the metal lid.|轉動開罐器的把手，它就會沿著金屬蓋切一圈。|corkscrew;teapot
+We took canned corn on the camping trip but forgot the [can opener].|我們露營帶了玉米罐頭，卻忘了帶開罐器。|cutting board;chopsticks
 
 @dish rack|n.|碗盤瀝水架|3
 Put the washed plates in the [dish rack] to dry.|把洗好的盤子放在瀝水架上晾乾。|dustpan;bookshelf
@@ -1077,29 +1125,38 @@ Do you need [utensils] with your takeout, or do you have chopsticks at home?|外
 Cooking [utensils] such as ladles and spatulas hang on the kitchen wall.|湯勺、鍋鏟這類烹飪用具掛在廚房牆上。|ingredient;leftovers
 The baby is learning to hold a spoon and other eating [utensils].|寶寶正在學怎麼拿湯匙和其他餐具。|leftovers;furniture
 
-@reheat|v.|重新加熱|2
+@reheat|v.|重新加熱|2|food
 [Reheat] the soup for two minutes; it has been in the fridge.|把湯重新加熱兩分鐘，它一直放在冰箱裡。|freeze;peel
 I [reheated] last night's pizza in the oven for lunch.|我午餐把昨晚的披薩放進烤箱加熱。|chop;freeze
 Dinner is on the table; if it gets cold, just [reheat] it.|晚餐在桌上，如果冷了就再熱一下。|freeze;order
 Don't [reheat] the rice more than once after you take it out of the fridge.|白飯從冰箱拿出來後，不要重複加熱超過一次。|peel;slice
 The fried chicken was soft after I [reheated] it in the microwave.|炸雞用微波爐加熱後變得軟軟的。|freeze;chop
 He came home late, [reheated] the leftovers, and ate them hot.|他很晚才回家，把剩菜重新加熱，熱熱地吃。|freeze;peel
+You can [reheat] last night's pizza in the oven for five minutes.|昨晚的披薩可以放進烤箱重新加熱五分鐘。|freeze;swallow
+The leftovers are cold now, so I'll [reheat] them in the microwave.|剩菜現在冷了，我用微波爐重新加熱。|chill;slice
+Don't [reheat] the soup in that metal bowl; microwaves and metal don't mix.|不要用那個金屬碗把湯重新加熱，微波爐不能放金屬。|serve;taste
 
-@go bad|phr. v.|（食物）壞掉|2
+@go bad|phr. v.|（食物）壞掉|2|food
 Put the milk in the fridge, or it will [go bad].|把牛奶放進冰箱，不然會壞掉。|cool down;dry up
 This fish smells strange; I think it has [gone bad].|這條魚聞起來怪怪的，我想它壞掉了。|dry up;sell out
 Eat the bananas soon, before they [go bad].|香蕉趁壞掉之前趕快吃。|wake up;grow up
 The meat [went bad] because the fridge was off for two days.|冰箱停了兩天，所以肉壞掉了。|cool down;freeze over
 Honey almost never [goes bad], even after many years.|蜂蜜就算放很多年，也幾乎不會壞。|run out;break down
 We were away for a week, and all the vegetables [went bad].|我們出門一個星期，蔬菜全都壞掉了。|wake up;break down
+Put the fish in the refrigerator, or it will [go bad] in this heat.|把魚放進冰箱，不然天氣這麼熱會壞掉。|freeze;melt
+Milk [goes bad] quickly if you leave it on the table all day.|牛奶在桌上放一整天很快就會壞掉。|boil over;wake up
+Honey almost never [goes bad], so you can keep it for many years.|蜂蜜幾乎不會壞，所以可以放很多年。|grow up;fall asleep
 
-@moldy|adj.|發霉的|2
+@moldy|adj.|發霉的|2|food
 The bread is [moldy]; look at the green spots on it.|麵包發霉了，你看上面的綠色斑點。|crispy;stale
 Don't cut off the [moldy] part and eat the rest; throw it all away.|不要把發霉的部分切掉吃剩下的，要整個丟掉。|crispy;ripe
 Our bathroom wall is [moldy] because the air is so damp.|浴室太潮濕，牆壁都發霉了。|spotless;dusty
 I found a [moldy] orange with gray fur at the back of the fridge.|我在冰箱最裡面找到一顆發霉、長灰毛的橘子。|juicy;ripe
 After the rainy season, my leather bag was [moldy] and had white spots.|雨季過後，我的皮包發霉了，上面有白色斑點。|spotless;brand-new
 The basement has a [moldy] smell because water got in last year.|地下室有股霉味，因為去年進過水。|spicy;fresh
+There were green spots on the [moldy] bread, so I threw it away.|發霉的麵包上有綠色斑點，所以我丟掉了。|fresh;crispy
+The cheese at the back of the refrigerator has turned [moldy] and hairy.|冰箱深處的起司發霉長毛了。|juicy;crunchy
+Keep the peanuts dry, because damp nuts get [moldy] and can make you sick.|花生要保持乾燥，因為受潮會發霉，吃了可能生病。|ripe;crispy
 
 # ── 浴室 ──
 @toilet|n.|馬桶；廁所|1|site
@@ -1132,13 +1189,16 @@ The new factory has [showers] so that workers can wash after their shift.|新廠
 The plumber is installing three [showers] next to the locker room.|水管工正在更衣室旁裝三間淋浴間。|shelf;pillow
 Hot water for the [showers] in the plant comes from the solar heater on the roof.|廠裡淋浴用的熱水來自屋頂的太陽能熱水器。|closet;curtain
 
-@bathtub|n.|浴缸|1
+@bathtub|n.|浴缸|1|travel
 Fill the [bathtub] with warm water; I want to relax in it.|把浴缸放滿溫水，我想泡澡放鬆一下。|toilet;sink
 The baby loves to play with a rubber duck in the [bathtub].|寶寶喜歡在浴缸裡玩橡膠小鴨。|washing machine;toilet
 He slipped while he was getting out of the [bathtub].|他從浴缸出來時滑倒了。|sink;fridge
 She lay in the [bathtub] with the hot water up to her neck.|她躺在浴缸裡，熱水泡到脖子。|sink;bunk bed
 A [bathtub] takes up too much space, so we only have a shower.|浴缸太佔空間，所以我們只有淋浴間。|toothbrush;shower curtain
 We washed our big dog in the [bathtub], and now it is full of hair.|我們在浴缸幫大狗洗澡，現在裡面都是毛。|toilet;dishwasher
+I filled the [bathtub] with hot water and soaked my tired feet.|我在浴缸裡放滿熱水，泡我疲累的雙腳。|closet;sofa
+Our room had only a shower and no [bathtub], so I couldn't lie down in hot water.|我們的房間只有淋浴間，沒有浴缸，所以我沒辦法躺著泡熱水。|towel;soap
+Be careful when you step out of the [bathtub], because the wet floor is slippery.|跨出浴缸時要小心，因為濕地板很滑。|closet;drawer
 
 @shower curtain|n.|浴簾|3
 Close the [shower curtain] so the water doesn't get on the floor.|把浴簾拉上，水才不會噴到地上。|drawer;closet
@@ -1148,13 +1208,19 @@ Without a [shower curtain], the whole bathroom gets wet.|沒有浴簾，整間�
 A wet [shower curtain] stuck to my legs while I was washing.|我在洗澡時，濕浴簾黏在我的腿上。|hair dryer;mirror
 We changed the [shower curtain] to a glass door.|我們把浴簾換成玻璃門。|toilet paper;towel
 
-@toothbrush|n.|牙刷|1
+@toothbrush|n.|牙刷|1|travel,shop
 I forgot my [toothbrush], so I couldn't clean my teeth last night.|我忘了帶牙刷，昨晚沒辦法刷牙。|razor;shampoo
 Dentists say you should change your [toothbrush] every three months.|牙醫說牙刷每三個月就該換一支。|bathtub;mirror
 Everyone in the family has a [toothbrush] in a different color.|家裡每個人的牙刷顏色都不一樣。|bathtub;sink
 Put a little toothpaste on your [toothbrush].|在牙刷上擠一點牙膏。|comb;razor
 An electric [toothbrush] cleans your teeth better than your hand can.|電動牙刷刷得比手動乾淨。|razor;hair dryer
 Use an old [toothbrush] to scrub the dirt between the tiles.|用舊牙刷刷磁磚縫裡的髒污。|shampoo;mirror
+I forgot my [toothbrush], so I asked the front desk for one to clean my teeth.|我忘了帶牙刷，所以向櫃檯要一支來刷牙。|comb;razor
+Many hotels no longer give free [toothbrushes], so bring your own along with your toothpaste.|許多飯店不再免費提供牙刷，所以請連同牙膏自備。|pillow;blanket
+Put a cover on your [toothbrush] so it doesn't touch the other things in your bag.|牙刷要套上蓋子，才不會碰到包包裡的其他東西。|soap;pillow
+Get a new [toothbrush] every three months to keep your teeth clean.|每三個月換一支新牙刷，保持牙齒清潔。|comb;towel
+She put some toothpaste on her [toothbrush] and cleaned her teeth for two minutes.|她在牙刷上擠了牙膏，刷了兩分鐘的牙。|hair dryer;pajamas
+An electric [toothbrush] moves quickly to clean between your teeth.|電動牙刷快速擺動，清潔牙縫。|razor;kettle
 
 @plunger|n.|（通馬桶的）吸把；通馬桶器|3
 The toilet is clogged; where is the [plunger]?|馬桶堵住了，吸把在哪裡？|toothbrush;broom
@@ -1217,7 +1283,7 @@ We [renovated] the old workshop and turned it into a training center.|我們整�
 They will [renovate] one floor at a time so that the office can stay open.|他們會一層一層整修，讓辦公室照常營運。|wipe;evict
 It costs less to [renovate] the plant than to build a new one.|整修廠房比蓋新廠便宜。|vacuum;fold
 
-@hammer|n.|鐵鎚；榔頭|1|site
+@hammer|n.|鐵鎚；榔頭|1|site,mfg
 Hit the nail with a [hammer], not with your shoe.|用鐵鎚敲釘子，不要用鞋子敲。|screwdriver;pliers
 He missed the nail and hit his thumb with the [hammer].|他沒敲中釘子，鐵鎚敲到大拇指。|paintbrush;tape measure
 You need a [hammer] and some nails to hang this picture.|掛這幅畫需要鐵鎚和幾根釘子。|sponge;ladle
@@ -1227,6 +1293,9 @@ The neighbor's [hammer] went bang, bang, bang all morning.|鄰居的鐵鎚砰砰
 The mason tapped the brick into place with the handle of his [hammer].|泥水匠用鐵鎚的柄把磚塊敲到定位。|tape measure;saw
 Use a rubber [hammer] to knock the floor tiles level.|用橡膠鎚把地磚敲平。|broom;pliers
 He hit his thumb with the [hammer] while nailing the boards.|他釘木板時，鐵鎚打到自己的拇指。|tape measure;mop
+Tap the pin into the hole gently with a soft [hammer].|用軟鎚輕輕把定位銷敲進孔裡。|saw;brush
+He hit the chisel with a [hammer] to break off the old weld.|他用鐵鎚敲打鑿子，把舊焊道敲掉。|file;ruler
+Never strike the bearing directly with a steel [hammer], because the blow can crack the ring.|絕對不要用鋼鎚直接敲打軸承，因為敲擊可能會使環圈裂開。|spring;needle
 
 @nail#1|n.|釘子|1|site
 Hammer a [nail] into the wall to hang the clock.|在牆上釘一根釘子來掛時鐘。|hinge;tile
@@ -1475,13 +1544,16 @@ My [roommate] in the dorm snores, so I study in the library until late.|我宿�
 The school put us in the same dorm room, and my [roommate] and I became good friends.|學校把我們分在同一間宿舍房間，我和室友成了好朋友。|lecturer;principal
 My [roommate] and I are both students and share a small dorm room; he plays the guitar at night.|我和室友都是學生，合住一間小宿舍房間，他晚上會彈吉他。|teacher;dean
 
-@apartment|n.|公寓（單戶）|1
+@apartment|n.|公寓（單戶）|1|family
 We live in a small [apartment] on the fifth floor.|我們住在五樓的一間小公寓。|basement;garage
 Their [apartment] has three bedrooms and two bathrooms.|他們的公寓有三房兩衛。|staircase;closet
 There are forty [apartments] in this building and only one elevator.|這棟大樓有四十戶，卻只有一部電梯。|roof;backyard
 She sold her [apartment] in the city and bought a house with a garden.|她賣掉市區的公寓，買了一棟有花園的房子。|balcony;elevator
 The rent for a two-bedroom [apartment] near the station is very high.|車站附近兩房公寓的租金很高。|hallway;closet
 His [apartment] is right above mine, so I hear him walking around at night.|他的公寓就在我樓上，所以晚上會聽到他走動的聲音。|basement;garden
+The newlyweds rented a one-bedroom [apartment] on the tenth floor.|那對新婚夫妻在十樓租了一間一房的公寓。|farm;garage
+With three kids, our two-room [apartment] is too crowded, and there's no elevator in the building.|有了三個孩子，我們兩房的公寓太擠了，而且大樓沒有電梯。|playpen;car
+My parents live in the [apartment] upstairs, so the kids can hear Grandma's TV through the ceiling.|我爸媽就住在樓上那戶公寓，所以孩子們隔著天花板就能聽到奶奶的電視聲。|garden;basement
 
 @studio apartment|n.|套房（單間公寓）|3
 I live alone in a [studio apartment], with my bed and kitchen in one room.|我一個人住套房，床和廚房都在同一個房間。|parking space;storage room
@@ -1502,21 +1574,27 @@ Our [neighbor] in the flat upstairs watches our kids when we are late.|我們晚
 We left our keys with a [neighbor] who lives next door while we were on our honeymoon.|度蜜月時，我們把鑰匙交給住隔壁的鄰居。|bride;newborn
 My wife grew up as my [neighbor]; her family's house was right next to ours.|我太太從小就是我的鄰居，她家就在我們家隔壁。|babysitter;niece
 
-@upstairs|adv./adj.|樓上；往樓上|1
+@upstairs|adv./adj.|樓上；往樓上|1|adv
 The bedrooms are [upstairs], and the kitchen is on the first floor.|臥室在樓上，廚房在一樓。|downstairs;outdoors
 She went [upstairs] to put the baby to bed on the second floor.|她上二樓哄寶寶睡覺。|downstairs;outside
 The people [upstairs] make noise right above my head every night.|樓上的人每晚都在我頭頂上製造噪音。|downstairs;abroad
 Water is dripping through our ceiling from the [upstairs] bathroom.|水從樓上的浴室滴穿我們家的天花板。|downstairs;outdoor
 Carry the boxes [upstairs] to the attic, please.|請把箱子搬上樓放到閣樓。|downstairs;abroad
 I heard footsteps [upstairs], but nobody was supposed to be up there.|我聽到樓上有腳步聲，但上面應該沒有人。|downstairs;outdoors
+The bedrooms are [upstairs], and the kitchen is on the ground floor.|臥室在樓上，廚房在一樓。|downstairs;outdoors
+I heard someone walking [upstairs], right above my head.|我聽到有人在樓上走動，就在我頭頂上。|downstairs;abroad
+Take these boxes [upstairs] to the fifth floor; the elevator is broken.|把這些箱子搬上樓到五樓，電梯壞了。|downstairs;overseas
 
-@downstairs|adv./adj.|樓下；往樓下|1
+@downstairs|adv./adj.|樓下；往樓下|1|adv
 I'm on the third floor; wait for me [downstairs] by the main entrance.|我在三樓，你在樓下大門口等我。|upstairs;abroad
 He ran [downstairs] from his bedroom to catch the garbage truck.|他從臥室衝下樓追垃圾車。|upstairs;abroad
 Don't jump on the floor; the family [downstairs] will hear it on their ceiling.|不要在地板上跳，樓下那家會聽到天花板的聲音。|upstairs;overseas
 There is a convenience store [downstairs], so I can shop without leaving the building.|樓下有便利商店，我不用走出大樓就能買東西。|abroad;overseas
 She fell [downstairs] and landed at the bottom with a broken arm.|她從樓梯上摔下去，跌到最底下，手臂骨折。|upstairs;overseas
 Our leak damaged the ceiling of the [downstairs] apartment.|我們家漏水，弄壞了樓下那戶的天花板。|upstairs;outdoor
+I live on the third floor, and there is a bakery [downstairs] on the first.|我住三樓，樓下一樓有間麵包店。|upstairs;abroad
+Don't jump on the floor; the family [downstairs] can hear every step.|別在地板上跳，樓下那家人每一步都聽得到。|abroad;online
+The fire alarm rang, so we all ran [downstairs] and out into the street.|火災警報響了，我們全都往樓下跑，衝到街上。|upstairs;indoors
 
 @next door|adv.|在隔壁|1
 The family [next door] shares a wall with our living room.|隔壁那家人和我們的客廳共用一面牆。|upstairs;downtown
@@ -1612,13 +1690,19 @@ Is the [management fee] included in the rent, or do I pay the building separatel
 An old building without a guard or an elevator usually has no [management fee].|沒有警衛和電梯的老公寓通常不用繳管理費。|front door;electricity bill
 The [management fee] is based on the size of your apartment.|管理費是依照公寓坪數計算的。|salary;delivery fee
 
-@security guard|n.|警衛；保全|2
+@security guard|n.|警衛；保全|2|expo,safety
 The [security guard] at the front desk signs for our packages.|大門櫃檯的警衛會幫我們簽收包裹。|babysitter;tenant
 A [security guard] walks around the building every two hours at night.|晚上每兩小時就有警衛巡邏大樓。|real estate agent;handyman
 Visitors must show their ID to the [security guard] at the gate.|訪客要在大門口向警衛出示證件。|gardener;plumber
 The [security guard] stopped a stranger who tried to enter the building.|警衛攔下一個想進入大樓的陌生人。|babysitter;gardener
 Our [security guard] watches the camera screens all night.|我們的警衛整晚盯著監視器畫面。|gardener;plumber
 If you hear a strange noise in the building at night, call the [security guard].|晚上如果在大樓裡聽到奇怪的聲音，就打給警衛。|real estate agent;gardener
+A [security guard] watches the hall at night so that nobody steals the machines.|晚上有警衛看守展館，以免有人偷走機器。|flight attendant;tour guide
+The [security guard] stopped a man who tried to enter without a badge.|警衛攔下一名沒有識別證卻想進場的男子。|flight attendant;interpreter
+Tell the [security guard] at the gate your name, and he will let your car in.|把名字告訴大門口的警衛，他就會讓你的車進去。|flight attendant;potential customer
+The [security guard] checks each visitor's badge at the gate.|警衛會在大門口檢查每位訪客的識別證。|patient;smoke detector
+At night, a [security guard] walks around the plant and looks for smoke or open doors.|夜間會有警衛在廠內巡邏，查看有沒有冒煙或沒關的門。|security system;tour guide
+Please show your pass to the [security guard] and sign the visitor book.|請向警衛出示通行證，並在訪客登記簿上簽名。|smoke detector;patient
 
 @property#2|n.|房產；（某人的）財產|2
 This bicycle is not mine; it is my neighbor's [property].|這台腳踏車不是我的，是我鄰居的財產。|lease;tenant
@@ -1762,13 +1846,16 @@ Two men [shoveled] sand into the mixer all morning.|兩個人整個早上都在�
 The excavator can't reach this corner, so dig it with a [shovel].|挖土機挖不到這個角落，用鏟子挖吧。|saw;pliers
 
 # ── 小物品與日常 ──
-@scissors|n.|剪刀|1
+@scissors|n.|剪刀|1|campus
 Cut the paper along the line with [scissors].|用剪刀沿著線把紙剪開。|tape;glue
 These [scissors] are too dull to cut cloth.|這把剪刀太鈍，剪不動布。|gloves;glue
 Can I borrow a pair of [scissors] to open this bag?|可以借我一把剪刀來開這個袋子嗎？|slippers;socks
 Give children the [scissors] with round ends, not the sharp ones.|給小孩用圓頭的剪刀，不要用尖的。|sandpaper;tape
 She cut my hair at home with a pair of [scissors].|她在家用剪刀幫我剪頭髮。|gloves;pliers
 Put the [scissors] back in the drawer with the blades closed.|把剪刀合起來放回抽屜。|curtain;tape
+Use the [scissors] to cut the paper into four pieces.|用剪刀把紙剪成四張。|stapler;eraser
+Children should use [scissors] with round ends so they don't cut themselves.|孩子應該用圓頭剪刀，才不會割傷自己。|eraser;ruler
+These [scissors] aren't sharp enough to cut the ribbon.|這把剪刀不夠利，剪不斷緞帶。|ruler;glasses
 
 @sewing machine|n.|縫紉機|3
 She made the curtains herself on a [sewing machine].|窗簾是她自己用縫紉機做的。|washing machine;ironing board
@@ -1818,7 +1905,7 @@ He hit the [alarm clock] and went back to sleep for ten minutes.|他拍掉鬧鐘
 On weekends I turn off my [alarm clock] and sleep until ten.|週末我會關掉鬧鐘，睡到十點。|night light;flashlight
 Put the [alarm clock] far from the bed so you have to get up to stop it.|把鬧鐘放在離床遠一點的地方，這樣你得起床才能按掉。|nightstand;pillow
 
-@decorate|v.|裝飾；布置|2|family
+@decorate|v.|裝飾；布置|2|family,shop
 We [decorated] the living room with balloons for her birthday.|我們用氣球布置客廳，幫她慶生。|empty;sweep
 She [decorated] the wall with family photos.|她用家人的照片裝飾牆面。|insulate;scrub
 The kids [decorate] the Christmas tree with lights every December.|孩子們每年十二月都用燈飾裝飾聖誕樹。|prune;water
@@ -1828,6 +1915,9 @@ People [decorate] their doors with red paper before Lunar New Year.|農曆新年
 We [decorated] the living room with balloons for our son's first birthday.|我們用氣球布置客廳，慶祝兒子週歲生日。|inherit;wrap
 The whole family [decorates] the Christmas tree together on the first weekend in December.|每年十二月的第一個週末，全家會一起裝飾聖誕樹。|celebrate;inherit
 The best man and his friends [decorated] the wedding car with ribbons and flowers.|伴郎和朋友們用緞帶和鮮花裝飾禮車。|propose;inherit
+They [decorated] the shop window with colorful lights and a Christmas tree.|他們用彩色燈飾和聖誕樹布置櫥窗。|lock;break
+She bought flowers and pictures to [decorate] her new room.|她買了花和畫來布置新房間。|rent;leave
+The cake was [decorated] with cream roses and tiny candles.|蛋糕上裝飾著奶油玫瑰和小蠟燭。|burn;weigh
 
 @sharpen|v.|磨利；削尖|2
 This knife can't cut a tomato; I need to [sharpen] it.|這把刀連番茄都切不動，我得磨一磨。|rinse;boil
@@ -1864,7 +1954,7 @@ He sent his son on an [errand] to buy eggs from the corner store.|他叫兒子�
 My last [errand] is to pick up a package at the post office.|我最後一件要辦的事是去郵局領包裹。|recipe;hobby
 Since you are going out, can you do an [errand] for me and mail this letter?|既然你要出門，可以幫我跑個腿寄這封信嗎？|oven;exam
 
-@pet|n.|寵物|1|family
+@pet#1|n.|寵物|1|family
 We have two [pets], a cat and a rabbit.|我們養了兩隻寵物，一隻貓和一隻兔子。|pest;neighbor
 The lease says no [pets], so I can't have a dog here.|租約規定不能養寵物，所以我不能在這裡養狗。|smoking;pest
 A [pet] needs food, exercise, and love every day.|寵物每天都需要食物、運動和關愛。|houseplant;robot vacuum
@@ -1907,13 +1997,16 @@ The dog's barking scared the [burglar], and he ran away with nothing.|狗叫聲�
 Police caught the [burglar] with a bag full of stolen phones.|警察抓到小偷，他的袋子裡裝滿偷來的手機。|handyman;tenant
 We put bars on the windows so [burglars] can't get in.|我們在窗戶裝了鐵窗，讓小偷進不來。|neighbor;tenant
 
-@security camera|n.|監視器；監視攝影機|2
+@security camera|n.|監視器；監視攝影機|2|safety
 The [security camera] by the gate recorded the thief's face.|大門旁的監視器錄到小偷的臉。|fire extinguisher;doormat
 There is a [security camera] in the elevator, so everything you do is on video.|電梯裡有監視器，你做什麼都會被錄下來。|fire extinguisher;power strip
 We checked the [security camera] to see who took our package.|我們調監視器畫面，看是誰拿走包裹。|smoke detector;doormat
 The [security camera] sends a picture to my phone when someone is at the door.|有人在門口時，監視器會把畫面傳到我手機。|smoke detector;fire extinguisher
 The guard watches twelve [security cameras] on one big screen.|警衛在一個大螢幕上看十二支監視器的畫面。|fire extinguisher;parking space
 The [security camera] can film clearly even at night.|這支監視器晚上也能拍得很清楚。|smoke detector;alarm clock
+The [security camera] recorded the moment when the rack fell.|監視器錄下了貨架倒塌的那一刻。|handrail;fire alarm
+We watched the video from the [security camera] to see how the accident happened.|我們看了監視器的影片，了解事故是怎麼發生的。|smoke detector;first aid kit
+A [security camera] was installed over the gate to film everyone who comes in.|大門上方裝了一台監視器，拍下每個進來的人。|gas detector;warning light
 
 @lampshade|n.|燈罩|3
 The [lampshade] makes the light from the bulb softer.|燈罩讓燈泡的光線變得柔和。|extension cord;light switch
@@ -1922,3 +2015,333 @@ A paper [lampshade] can burn if it touches the hot bulb.|紙燈罩碰到熱燈�
 She changed the white [lampshade] for a yellow one, and the lamp looked new.|她把白燈罩換成黃色的，檯燈就像新的一樣。|doormat;tablecloth
 The [lampshade] is crooked, so the bulb shines right in my eyes.|燈罩歪了，燈泡直接照到我的眼睛。|curtain;extension cord
 At the party, he put a [lampshade] on his head like a hat.|他在派對上把燈罩當帽子戴在頭上。|light bulb;nightstand
+
+@room|n.|房間|1|site
+My sister and I shared a [room] with two beds until I was twelve.|我和姊姊共用一間有兩張床的房間，直到我十二歲。|roof;drawer
+Knock on the door before you walk into her [room].|走進她的房間前先敲門。|yard;garden
+The apartment has only one [room], so I sleep, cook and work in the same space.|這間公寓只有一個房間，所以我睡覺、煮飯、工作都在同一個空間。|chimney;fence
+The boy shut himself in his [room] and turned off the lights.|男孩把自己關在房間裡，還把燈關了。|drawer;yard
+We painted the walls of the baby's [room] light yellow.|我們把寶寶房間的牆漆成淡黃色。|blanket;garden
+All the [rooms] on the second floor have their own windows and air conditioners.|二樓的每個房間都有自己的窗戶和冷氣。|shelf;stair
+This [room] has enough space for a double bed, a desk, and two chairs.|這個房間的空間夠放一張雙人床、一張書桌和兩張椅子。|drawer;doorway
+We took down the wall and turned two small [rooms] into one large office.|我們拆掉那面牆，把兩個小房間變成一間大辦公室。|window;pillar
+The electrical [room] is locked, and only the electrician may go inside.|電氣室是上鎖的，只有電工可以進去。|cable;socket
+
+@house|n.|房子|1|site,family
+They sold their apartment and bought a [house] with three floors and a garage.|他們賣掉公寓，買了一棟有三層樓和車庫的房子。|room;tent
+The roof of the old [house] leaks whenever it rains.|那棟老房子的屋頂一下雨就漏水。|bathroom;fence
+It took eight months to build the [house] on this empty land.|花了八個月才在這塊空地上蓋好這棟房子。|sofa;bedroom
+Our [house] is the only one on the street with a red front door.|整條街只有我們家的房子有紅色大門。|kitchen;yard
+Lock all the doors and windows before you leave the [house].|出門前把所有門窗鎖好。|table;garden
+Four families live in the wooden [houses] along the river.|沿著河邊的木造房子住了四戶人家。|drawer;gate
+They are building a two-story [house] with three bedrooms and a garage.|他們正在蓋一棟兩層樓的房子，有三間臥室和一個車庫。|elevator;tent
+The old [house] needs a new roof, and we also want to change all its windows.|這棟老房子需要換新屋頂，我們也想把窗戶全部換掉。|fence;staircase
+My parents sold their [house] and moved into a small apartment in the city.|我爸媽賣掉房子，搬進市區的一間小公寓。|brick;tent
+When they had a third child, they moved from a small flat to a [house] with a yard.|生了第三個孩子後，他們從小公寓搬到有院子的房子。|bedroom;hotel
+My grandfather built this [house] himself, and my father was born in its back bedroom.|這棟房子是我爺爺親手蓋的，我父親就在後面那間臥室出生。|tent;kitchen
+All the cousins sleep over at my uncle's [house], because it has six bedrooms.|堂兄弟姊妹都在我叔叔家過夜，因為他家有六間臥室。|garage;office
+
+@home|n./adv.|家；在家|1
+I was so tired that I went straight [home] after work.|我累到下班後直接回家。|office;kitchen
+She works from [home] on Fridays, so she doesn't have to commute.|她週五在家工作，所以不用通勤。|office;garage
+Nobody was [home] when the courier rang the bell, so he left a note.|快遞按門鈴時沒人在家，所以他留了張字條。|street;house
+I left my umbrella at [home], so I got wet on the way to the office.|我把傘忘在家裡，所以上班路上淋濕了。|living room;yard
+What time do you usually get [home] from work?|你下班通常幾點到家？|house;door
+After ten years abroad, he finally came [home] to live with his parents.|在國外待了十年，他終於回家和父母同住。|apartment;house
+
+@bed|n.|床|1
+Put your phone away and go to [bed]; it's almost midnight.|把手機收起來上床睡覺，都快半夜十二點了。|sofa;desk
+The kids are jumping on the [bed], and the pillows are all over the floor.|孩子們在床上跳，枕頭掉得滿地都是。|desk;ceiling
+He was so sleepy that he couldn't get out of [bed] this morning.|他今天早上睏到爬不起床。|chair;bath
+I changed the sheets and made the [bed] before our guest arrived.|客人來之前，我換了床單，把床鋪好。|carpet;curtain
+We need a double [bed], because two people will sleep in this room.|我們需要一張雙人床，因為這個房間要睡兩個人。|lamp;shelf
+The cat likes to hide under my [bed] while I am asleep.|我睡著時，貓喜歡躲在我的床底下。|mirror;faucet
+
+@dining room|n.|餐廳；飯廳|1
+Dinner is ready, so please come and sit down in the [dining room].|晚餐好了，請到飯廳坐下。|bathroom;hallway
+The [dining room] has a long table where ten people can eat together.|飯廳有一張長桌，可以讓十個人一起吃飯。|bathroom;closet
+Mom carried the hot soup from the kitchen into the [dining room].|媽媽把熱湯從廚房端到飯廳。|laundry room;bathroom
+We don't have a [dining room], so we eat in front of the TV.|我們家沒有飯廳，所以都在電視前面吃飯。|bedroom;garage
+Six chairs and a large dinner table take up most of the [dining room].|六張椅子和一張大餐桌占掉了飯廳大部分的空間。|bathroom;closet
+The plates and glasses are kept in a cabinet in the [dining room], close to where we eat.|盤子和玻璃杯放在飯廳的櫃子裡，離我們吃飯的地方很近。|bedroom;attic
+
+@dining table|n.|餐桌|1
+Please wipe the [dining table] after everyone finishes eating.|大家吃完後請把餐桌擦一擦。|doormat;bookshelf
+The whole family sat around the [dining table] and shared a hot pot.|全家圍坐在餐桌旁一起吃火鍋。|nightstand;bathtub
+There were eight plates of food on the [dining table] at the reunion dinner.|團圓飯時，餐桌上擺了八道菜。|staircase;mattress
+Our [dining table] seats six, so two guests will have to eat on the sofa.|我們的餐桌只能坐六個人，所以有兩位客人得在沙發上吃。|bathtub;bookshelf
+She set the [dining table] with bowls, chopsticks and napkins.|她在餐桌上擺好碗、筷子和餐巾。|mattress;washing machine
+He does his homework at the [dining table] until it's time to serve dinner there.|他都在餐桌上寫功課，寫到要在那裡開飯為止。|stove;doorstep
+
+@television|n.|電視|1|film
+My grandfather watches the news on [television] every evening.|我爺爺每天晚上都看電視新聞。|refrigerator;microwave
+Turn off the [television]; that show is not for children.|把電視關掉，那個節目不適合小孩看。|faucet;oven
+We hung a 65-inch [television] on the living room wall.|我們在客廳牆上掛了一台 65 吋電視。|carpet;washing machine
+The kids fight over the remote control for the [television].|孩子們搶電視遙控器。|refrigerator;stove
+He fell asleep in front of the [television] during a boring movie.|看一部無聊的電影時，他在電視前睡著了。|mirror;sink
+The picture on the old [television] is fuzzy, but the sound is fine.|那台舊電視畫面模糊，但聲音沒問題。|radio;vacuum cleaner
+My parents watch the news on [television] every evening at seven.|我爸媽每天晚上七點都看電視新聞。|radio;stage
+Our new [television] has a 65-inch screen and hangs on the living room wall.|我們的新電視是六十五吋螢幕，掛在客廳牆上。|speaker;radio
+He fell asleep on the sofa with the [television] on and the remote in his hand.|他在沙發上睡著了，電視還開著，手裡握著遙控器。|curtain;guitar
+
+@trash|n.|垃圾|1|env
+Take out the [trash] before the garbage truck comes at seven.|七點垃圾車來之前，把垃圾拿出去。|laundry;furniture
+The kitchen smells bad because nobody emptied the [trash] yesterday.|廚房很臭，因為昨天沒人倒垃圾。|wardrobe;laundry
+Throw the broken toys in the [trash]; nobody can fix them.|把壞掉的玩具丟進垃圾桶吧，沒人修得好。|wardrobe;oven
+Someone left [trash] all over the park after the picnic, including empty cans and paper plates.|有人野餐後把垃圾丟得整個公園都是，包括空罐和紙盤。|furniture;jewelry
+We separate recyclable bottles from the rest of the [trash].|我們會把可回收的瓶子和其他垃圾分開。|laundry;furniture
+This old rug is worth nothing now; it's just [trash].|這塊舊地毯現在一文不值，只是垃圾。|treasure;furniture
+Volunteers picked up bags, cans, and other [trash] on the beach.|志工在海灘上撿起袋子、罐子和其他垃圾。|wildlife;equipment
+Take the paper and cans out of the [trash] so that they can be recycled.|把紙和罐子從垃圾裡挑出來，這樣才能回收。|air;printer
+The city truck collects our [trash] twice a week and takes it to the incinerator.|市政府的車每週來收兩次垃圾，再送到焚化廠。|mail;luggage
+
+@yard|n.|院子|1
+The children are playing outside in the [yard] behind the house.|孩子們在屋子後面的院子裡玩。|attic;hallway
+He cuts the grass in the [yard] every two weeks.|他每兩週割一次院子裡的草。|kitchen;basement
+Our dog runs around the [yard], and the fence keeps it from getting out.|我們的狗在院子裡跑來跑去，圍籬讓牠跑不出去。|closet;roof
+There is a big mango tree in the front [yard].|前院有一棵很大的芒果樹。|stairs;drawer
+We hung the wet sheets in the [yard] to dry in the sun.|我們把濕床單晾在院子裡曬太陽。|basement;closet
+In autumn, dead leaves cover the whole [yard], so we rake them up.|秋天時落葉鋪滿整個院子，所以我們把葉子耙成堆。|ceiling;bathroom
+
+@garden|n.|花園；庭院|1
+My mother grows roses and tomatoes in her [garden].|我媽在她的花園裡種玫瑰和番茄。|closet;kitchen
+Weeds are taking over the [garden] because we haven't pulled them in weeks.|我們好幾個星期沒拔草，雜草都快占滿花園了。|garage;attic
+Butterflies and bees visit our [garden] when the flowers open.|花開的時候，蝴蝶和蜜蜂會飛來我們的花園。|basement;bathroom
+The soil in the [garden] is dry, so give it plenty of water.|花園的土很乾，要多澆點水。|bedroom;hallway
+She picked some fresh mint from the [garden] for the tea.|她從花園摘了一些新鮮薄荷來泡茶。|wardrobe;drawer
+He spent Sunday in the [garden], planting vegetables in rows.|他整個星期天都在庭院裡，把蔬菜一排排種下。|library;garage
+
+@flower|n.|花|1
+He bought her a bunch of [flowers] for their anniversary.|結婚紀念日他買了一束花送她。|towel;tool
+Put the [flowers] in a vase with some water so they stay fresh.|把花插進裝了水的花瓶，才能保持新鮮。|candle;towel
+The white [flowers] on this plant open at night and smell sweet.|這種植物的白花在夜裡開，聞起來很香。|root;stone
+A bee landed on the yellow [flower] to collect pollen.|一隻蜜蜂停在黃色的花上採花粉。|candle;curtain
+The rose is my favorite [flower], but it needs a lot of care.|玫瑰是我最喜歡的花，不過要很細心照顧。|insect;vegetable
+Cherry trees are covered with pink [flowers] for about a week in spring.|春天時，櫻花樹會開滿粉紅色的花，大約一個星期。|root;stone
+
+@clock|n.|時鐘|1
+The [clock] on the wall says ten past nine.|牆上的時鐘顯示九點十分。|calendar;mirror
+This [clock] is five minutes slow; it needs a new battery.|這個時鐘慢了五分鐘，要換電池了。|mirror;lamp
+I can hear the [clock] ticking when the house is quiet.|屋裡安靜的時候，我聽得到時鐘滴答滴答響。|candle;picture
+The hands of the old [clock] stopped at midnight.|那個舊時鐘的指針停在午夜十二點。|calendar;bell
+Look at the [clock]! We have only three minutes to catch the bus.|看看時鐘！我們只剩三分鐘可以趕公車。|menu;mirror
+Remember to set the [clocks] forward one hour tonight.|記得今晚把時鐘撥快一小時。|calendar;thermostat
+
+@do the laundry|phr.|洗衣服|2
+I'm out of clean socks, so I have to [do the laundry] tonight.|我沒有乾淨的襪子了，今晚得洗衣服。|do the dishes;walk the dog
+She [does the laundry] on sunny days so the clothes dry faster.|她都在晴天洗衣服，這樣衣服乾得比較快。|take out the trash;do the dishes
+We ran out of detergent, so nobody could [do the laundry].|洗衣精用完了，所以沒人能洗衣服。|make the bed;water the plants
+Check all the pockets for coins and tissues before you [do the laundry].|洗衣服前，檢查所有口袋有沒有零錢和面紙。|take out the trash;do the dishes
+While I was [doing the laundry], my white shirt turned pink because of a red sock.|我洗衣服時，白襯衫被一隻紅襪子染成了粉紅色。|make the bed;do the dishes
+The washing machine broke, so I [did the laundry] by hand in the bathtub.|洗衣機壞了，所以我在浴缸裡手洗衣服。|water the plants;pay the bills
+
+@comb|n.|梳子|1
+He took a small [comb] out of his pocket and fixed his hair.|他從口袋裡拿出一把小梳子，把頭髮整理好。|razor;wallet
+A wide-tooth [comb] is better for wet hair because it pulls less.|寬齒梳比較適合濕髮，因為比較不會拉扯。|towel;zipper
+Two teeth of the plastic [comb] broke in her thick hair.|塑膠梳子的兩根齒在她濃密的頭髮裡斷了。|hair dryer;mirror
+Run the [comb] through your hair before we take the picture.|拍照前先用梳子把頭髮梳一梳。|toothbrush;razor
+The barber used scissors and a [comb] to trim the back of my hair.|理髮師用剪刀和梳子修剪我後面的頭髮。|toothbrush;hammer
+I found cat fur stuck between the teeth of the [comb].|我發現梳齒之間卡了貓毛。|soap;pillow
+
+@hairbrush|n.|髮梳|1
+Her long hair was full of knots, so she reached for her [hairbrush].|她的長髮都打結了，所以伸手去拿髮梳。|toothbrush;lipstick
+There is so much hair stuck in this [hairbrush]; please clean it.|這把髮梳上卡了好多頭髮，請清一下。|razor;nail clipper
+My daughter sings into her [hairbrush] and pretends it is a microphone.|我女兒對著髮梳唱歌，假裝那是麥克風。|bathtub;pillow
+Use this [hairbrush] on dry hair, starting from the ends.|這把髮梳用在乾頭髮上，從髮尾開始梳。|razor;toothbrush
+I packed a hair dryer but forgot my [hairbrush], so my hair was a mess all day.|我帶了吹風機卻忘了髮梳，結果頭髮亂了一整天。|toothpaste;nail clipper
+The hotel gives guests a small [hairbrush] to tidy their hair.|飯店提供客人一把小髮梳整理頭髮。|toothbrush;towel
+
+@hot water|n.|熱水|1
+There is no [hot water] in the shower, so I had to wash in the cold.|淋浴間沒有熱水，所以我只好洗冷水。|detergent;soap
+Pour the [hot water] over the tea leaves and wait three minutes.|把熱水倒在茶葉上，等三分鐘。|dish soap;olive oil
+The water heater is broken, so we have no [hot water] tonight.|熱水器壞了，所以今晚沒有熱水。|detergent;cold water
+Be careful, the [hot water] from this tap can burn your hands.|小心，這個水龍頭的熱水會燙傷手。|ice water;soap
+He drinks a cup of [hot water] every morning to warm up.|他每天早上喝一杯熱水暖身子。|ice water;hand soap
+Instant noodles are easy; just add [hot water] and cover the bowl.|泡麵很簡單，只要加熱水再蓋上碗就好。|cold water;dish soap
+
+@spider|n.|蜘蛛|2
+A [spider] made a web in the corner of the ceiling.|一隻蜘蛛在天花板角落結了網。|mosquito;lizard
+A [spider] has eight legs, so it is not an insect.|蜘蛛有八隻腳，所以不是昆蟲。|butterfly;cockroach
+The fly got caught in the web, and the [spider] rushed over to eat it.|蒼蠅被網子黏住，蜘蛛立刻衝過去吃牠。|bee;butterfly
+My brother screams when a big hairy [spider] hangs from its thread.|看到毛茸茸的大蜘蛛吊在絲上，我弟就會尖叫。|cockroach;mouse
+I wiped the old webs away, but the [spiders] came back in a week.|我把舊的蜘蛛網擦掉了，但蜘蛛一個星期後又回來了。|ant;mosquito
+Most house [spiders] are harmless and catch flies in their webs.|大多數居家蜘蛛沒有危險，還會用網子抓蒼蠅。|mouse;cockroach
+
+@lizard|n.|蜥蜴；壁虎類|2
+A small [lizard] ran up the wall and dropped its tail.|一隻小壁虎爬上牆，還斷了尾巴。|spider;frog
+The [lizard] can grow a new tail after it loses the old one.|蜥蜴斷了尾巴後會再長出新的。|mouse;bird
+A green [lizard] lay on the hot rock with its scales shining in the sun.|一隻綠色蜥蜴趴在熱石頭上，鱗片在陽光下閃閃發亮。|frog;rabbit
+Unlike a snake, this [lizard] has four short legs and a long tail.|和蛇不一樣，這隻蜥蜴有四條短腿和一條長尾巴。|worm;spider
+Is a [lizard] a reptile or an insect?|蜥蜴是爬蟲類還是昆蟲？|rabbit;whale
+The little [lizard] on our window eats mosquitoes, and its tail moves when it hunts.|我們窗戶上的小壁虎會吃蚊子，捕獵時尾巴還會動。|spider;butterfly
+
+@bath mat|n.|浴室踏墊|2
+Step onto the [bath mat] after your shower so the floor stays dry.|洗完澡踩在浴室踏墊上，地板才不會濕。|shower curtain;toilet seat
+The [bath mat] is soaked because three people just got out of the shower.|浴室踏墊濕透了，因為剛有三個人洗完澡。|blanket;light bulb
+Put a non-slip [bath mat] beside the tub so Grandma won't fall.|在浴缸旁放一塊止滑踏墊，奶奶才不會滑倒。|shower curtain;soap dish
+I dry my wet feet on the [bath mat] before leaving the bathroom.|離開浴室前，我會在踏墊上把濕腳擦乾。|pillowcase;shower curtain
+The rubber on the bottom of the [bath mat] has worn off, so it slides on the tiles.|浴室踏墊底部的橡膠磨掉了，所以會在磁磚上滑動。|showerhead;towel rack
+She bought a soft gray [bath mat] to stand on while drying off.|她買了一塊柔軟的灰色浴室踏墊，擦乾身體時可以踩。|tablecloth;shower curtain
+
+@trash bag|n.|垃圾袋|2
+Tie the [trash bag] tightly before you carry it down to the garbage truck.|把垃圾袋綁緊，再拿下去丟垃圾車。|doormat;laundry basket
+The [trash bag] split open, and rotten food fell all over the floor.|垃圾袋破了，腐爛的食物掉得滿地都是。|light bulb;pillowcase
+In Taipei, you have to buy a special blue [trash bag] to throw your garbage away.|在台北，丟垃圾要買專用的藍色垃圾袋。|shopping cart;suitcase
+Put a new [trash bag] in the bin after you empty it.|倒完垃圾後，在垃圾桶裡套上新的垃圾袋。|pillowcase;candle
+We filled three [trash bags] with old papers and broken toys during the big cleaning.|大掃除時，我們裝了三個垃圾袋的舊紙張和壞玩具。|lunch box;frying pan
+Don't put broken glass directly in a [trash bag], or it may cut the garbage collector.|不要把碎玻璃直接放進垃圾袋，不然可能會割傷清潔隊員。|washing machine;wallet
+
+@body wash|n.|沐浴乳|2
+This [body wash] leaves my skin soft after a shower.|用這款沐浴乳洗完澡，皮膚很柔軟。|toothpaste;detergent
+Squeeze some [body wash] onto a sponge and rub it over your arms and legs.|擠一些沐浴乳在沐浴球上，搓洗手臂和雙腿。|toothpaste;nail polish
+Is this bottle shampoo or [body wash]? I want to wash my arms and legs.|這瓶是洗髮精還是沐浴乳？我要洗手腳。|conditioner;mouthwash
+The hotel shower has shampoo for your hair and [body wash] for your skin.|飯店淋浴間有洗頭的洗髮精和洗身體的沐浴乳。|mouthwash;bleach
+He switched from bar soap to [body wash] because it doesn't slip out of his hands.|他洗澡從香皂換成沐浴乳，因為不會從手上滑掉。|hairspray;toothpaste
+My son uses too much [body wash], so the bathtub is always full of bubbles.|我兒子沐浴乳用太多，所以浴缸總是滿滿的泡泡。|lotion;mouthwash
+
+@conditioner|n.|潤髮乳|2
+After you rinse out the shampoo, put [conditioner] on the ends of your hair.|沖掉洗髮精後，把潤髮乳抹在髮尾。|toothpaste;sunscreen
+Her hair gets tangled easily if she doesn't use [conditioner].|她如果不用潤髮乳，頭髮很容易打結。|mouthwash;deodorant
+Leave the [conditioner] in your hair for two minutes, then wash it out.|讓潤髮乳在頭髮上停留兩分鐘，再沖掉。|detergent;lipstick
+Shampoo cleans your hair, and [conditioner] makes it smooth.|洗髮精清潔頭髮，潤髮乳讓頭髮滑順。|sunscreen;detergent
+I bought a bottle of [conditioner] because my hair feels dry and rough.|我買了一瓶潤髮乳，因為我的頭髮又乾又粗。|mouthwash;bleach
+Men with very short hair often skip the [conditioner] and just use shampoo.|頭髮很短的男生常常不用潤髮乳，只用洗髮精。|toothbrush;sunscreen
+
+@moisturizer|n.|乳液；保濕乳|2
+My skin gets dry in winter, so I put on [moisturizer] every night.|我的皮膚冬天會乾，所以每天晚上都擦乳液。|perfume;detergent
+Apply the [moisturizer] to your face right after washing it.|洗完臉後馬上在臉上擦保濕乳。|shampoo;mouthwash
+She keeps a tube of [moisturizer] on her desk for her dry hands.|她在桌上放一條乳液，手乾的時候可以擦。|toothpaste;glue
+This [moisturizer] stops my lips and cheeks from cracking in the cold wind.|這款保濕乳讓我的嘴唇和臉頰不會在冷風中乾裂。|perfume;nail polish
+Without [moisturizer], her elbows become rough and dry.|不擦乳液，她的手肘就會又粗又乾。|mouthwash;hairspray
+The doctor recommended a [moisturizer] without perfume for my dry, itchy skin.|醫生建議我用不含香料的乳液，改善又乾又癢的皮膚。|toothbrush;mouthwash
+
+@fly swatter|n.|蒼蠅拍|2
+Grandpa hit the fly with a [fly swatter] and knocked it off the table.|爺爺用蒼蠅拍打蒼蠅，把牠從桌上打了下來。|toothbrush;sponge
+Where is the [fly swatter]? There are three flies in the kitchen.|蒼蠅拍在哪裡？廚房裡有三隻蒼蠅。|corkscrew;hairbrush
+He waved the [fly swatter] around but didn't kill a single insect.|他拿著蒼蠅拍揮來揮去，卻一隻蟲也沒打死。|watering can;pillowcase
+This electric [fly swatter] kills mosquitoes with a small spark.|這支電蚊拍用小小的火花電死蚊子。|toothbrush;kettle
+Clean the [fly swatter] after use, because it has dead bugs on it.|蒼蠅拍用完要清乾淨，因為上面有死蟲。|frying pan;ironing board
+A plastic [fly swatter] costs almost nothing and works better than a rolled newspaper on flies.|塑膠蒼蠅拍很便宜，打蒼蠅比捲起來的報紙好用。|dustpan;clothes hanger
+
+@ironing board|n.|燙衣板|2
+Lay the shirt flat on the [ironing board] and press the collar first.|把襯衫攤平在燙衣板上，先燙領子。|bath mat;cutting board
+The [ironing board] folds up, so I can store it behind the door with the iron.|燙衣板可以收折，所以我把它和熨斗一起收在門後。|washing machine;bookshelf
+There was no [ironing board] in the room, so I pressed my trousers on a towel.|房間裡沒有燙衣板，所以我把褲子鋪在毛巾上燙。|cutting board;hair dryer
+Don't leave the hot iron face down on the [ironing board], or the cover will burn.|不要把熱熨斗正面朝下放在燙衣板上，不然布套會燒焦。|refrigerator;toilet seat
+She stood at the [ironing board] and pressed five shirts for the week.|她站在燙衣板前，燙好了一週要穿的五件襯衫。|dressing table;cutting board
+The legs of the [ironing board] are uneven, so it shakes when I press my clothes.|燙衣板的腳不平，所以我燙衣服時會晃。|cutting board;laundry basket
+
+@folding chair|n.|折疊椅|2
+We keep four [folding chairs] in the closet for extra guests.|我們在櫃子裡放了四張折疊椅，給多來的客人坐。|bunk bed;sofa
+This [folding chair] is light and closes flat, so take it to the beach to sit on.|這張折疊椅很輕，又可以收平，帶去海灘坐吧。|sofa;bathtub
+He opened a [folding chair] and sat down next to his tent.|他打開一張折疊椅，在帳篷旁坐了下來。|bookshelf;suitcase
+Set up fifty [folding chairs] for the audience, and stack them away after the show.|擺五十張折疊椅給觀眾坐，表演結束後再收起來疊好。|dining table;pillow
+The [folding chair] suddenly closed while I was sitting on it.|我坐在折疊椅上時，它突然收了起來。|bookshelf;carpet
+Sitting on a hard metal [folding chair] for three hours hurt my back.|在硬邦邦的金屬折疊椅上坐了三個小時，我的背好痛。|mattress;nightstand
+
+@lint|n.|棉絮；毛屑|2
+Clean the [lint] out of the dryer filter after every load.|每次烘完衣服，都要清掉烘衣機濾網上的棉絮。|bleach;soap
+My black sweater is covered with white [lint] from the towel.|我的黑色毛衣沾滿了毛巾掉的白色棉絮。|bleach;rust
+Use a sticky roller to remove [lint] from your coat.|用黏性滾筒去除外套上的毛屑。|wrinkle;button
+Too much [lint] in the dryer can block the air and even start a fire.|烘衣機裡棉絮太多會堵住氣流，甚至引起火災。|water;detergent
+A tissue went through the wash, and now there is [lint] all over my jeans.|有張面紙跟著洗了，現在我的牛仔褲上全是紙屑毛絮。|sand;ink
+I found a small ball of [lint] in my pocket.|我在口袋裡發現一小團棉絮。|paint;steam
+
+@coaster|n.|杯墊|2
+Please put your cold drink on a [coaster] so it doesn't leave a ring on the table.|請把冷飲放在杯墊上，才不會在桌上留下水痕。|pillow;straw
+The wooden table has water marks because nobody uses a [coaster] under their glass.|木桌上有水漬，因為沒人在杯子底下放杯墊。|napkin ring;blanket
+She gave us six cork [coasters], one for each cup.|她送我們六個軟木杯墊，一個杯子配一個。|spoon;curtain
+He slid a [coaster] under my beer before I could set it down.|我還沒把啤酒放下，他就先塞了一個杯墊在底下。|fork;carpet
+These round stone [coasters] absorb the water that drips from a cold glass.|這些圓形石頭杯墊會吸收冰杯子滴下來的水。|bowl;spoon
+The bar prints its name on the paper [coasters] that go under the drinks.|那間酒吧把店名印在墊飲料的紙杯墊上。|straw;menu
+
+@drain cleaner|n.|通水管劑|2
+The sink is blocked with grease, so pour some [drain cleaner] down it.|水槽被油垢堵住了，倒一些通水管劑下去吧。|cooking oil;air freshener
+Wear gloves, because this [drain cleaner] is strong enough to dissolve hair in the pipe.|戴上手套，因為這瓶通水管劑強到能溶解水管裡的頭髮。|body wash;fabric softener
+Never mix [drain cleaner] with bleach, because it can produce poisonous gas.|絕對不要把通水管劑和漂白水混在一起，因為可能產生有毒氣體。|drinking water;olive oil
+The shower still drained slowly after I used a whole bottle of [drain cleaner].|我用了一整瓶通水管劑，淋浴間的水還是排得很慢。|air freshener;conditioner
+The plumber said too much [drain cleaner] can damage old pipes.|水電師傅說，通水管劑用太多會損壞老舊水管。|air freshener;hand soap
+Hair had clogged the bathtub pipe, but the [drain cleaner] opened it in an hour.|頭髮塞住了浴缸的排水管，不過通水管劑一小時就把它通開了。|shampoo;furniture polish
+
+@furnishings|n.|家具擺設|2
+The apartment comes with all the [furnishings], including a bed, a sofa and curtains.|這間公寓附全部的家具擺設，包括床、沙發和窗簾。|groceries;utilities
+They spent more on [furnishings] than on the renovation itself, mostly on carpets and lamps.|他們花在家具擺設上的錢比翻修本身還多，大部分是買地毯和燈具。|groceries;utilities
+The [furnishings] in the old hotel are simple: a chair, a desk and a small mirror.|那間老飯店的家具擺設很簡單：一張椅子、一張書桌和一面小鏡子。|appliance;tool
+New curtains, rugs and other [furnishings] made the empty room feel like home.|新窗簾、地毯和其他擺設讓空蕩蕩的房間有了家的感覺。|vegetable;appliance
+She chose soft colors for the [furnishings], such as cream cushions and a beige rug.|她的家具擺設選了柔和的顏色，像是米白色抱枕和米色地毯。|groceries;tableware
+Does the rent include the [furnishings], or do I need to bring my own bed?|租金包含家具擺設嗎？還是我得自己帶床？|parking space;utilities
+
+@washcloth|n.|小毛巾；洗臉巾|2
+Wet the [washcloth] and wipe the baby's face gently.|把小毛巾弄濕，輕輕擦寶寶的臉。|bath mat;hairbrush
+She put a cold, wet [washcloth] on his forehead to cool him down.|她把冰涼的濕毛巾放在他額頭上幫他降溫。|bath mat;pillow
+Rub some soap on the [washcloth] and scrub behind your ears.|在小毛巾上抹點肥皂，把耳朵後面搓一搓。|razor;shower curtain
+The hotel gives each guest a big towel for the body and a [washcloth] for the face.|飯店提供每位客人一條擦身體的大浴巾和一條洗臉巾。|tablecloth;bathrobe
+Squeeze the water out of the [washcloth] and hang it by the sink.|把小毛巾的水擰乾，掛在洗手台旁邊。|hairbrush;soap dish
+He folded the small, square [washcloth] and used it to clean his face.|他把方形的小毛巾折好，用來擦臉。|duvet;tablecloth
+
+@sleep in|phr.|睡到自然醒|2|idiom
+It's Sunday, so I'm going to [sleep in] and stay in bed until ten.|今天星期天，我要睡到自然醒，在床上躺到十點。|clean up;get up
+Parents of small children rarely get to [sleep in], because kids wake up at six.|小孩的爸媽很少能睡到自然醒，因為孩子六點就醒了。|clock in;get up
+I don't have to work tomorrow, so I can turn off my alarm and [sleep in].|明天不用上班，我可以關掉鬧鐘，睡到自然醒。|clock in;get up
+We [slept in] on the first morning of our vacation and missed breakfast.|休假第一天早上我們睡到自然醒，結果錯過了早餐。|get up;stay up
+Don't call her before noon on Saturdays; she likes to [sleep in].|星期六中午前別打給她，她喜歡睡到自然醒。|get up;clock in
+He [slept in] after the night shift and got out of bed at two in the afternoon.|他上完大夜班後睡到自然醒，下午兩點才起床。|clock in;clean up
+Tomorrow is a holiday, so I'm going to [sleep in] and have a late breakfast.|明天放假，所以我要睡到自然醒，再吃頓晚早餐。|clock in;stand up
+We [slept in] on Sunday and didn't get out of bed until eleven.|我們星期天睡到自然醒，十一點才起床。|break up;clock in
+With a new baby, you can forget about [sleeping in] on weekends; she's up at five.|有了新生兒，週末就別想睡到自然醒了，她五點就醒。|pass out;clock in
+
+@water the plants|phr.|幫植物澆水|2
+Could you [water the plants] on the balcony? The soil is very dry.|你可以幫陽台的植物澆水嗎？土很乾。|mop the floor;take out the trash
+I [watered the plants] too often, and the roots began to rot.|我太常澆水，結果植物的根開始爛了。|mow the lawn;mop the floor
+Our neighbor will [water the plants] while we are away, so they won't die.|我們不在時鄰居會幫忙澆水，植物才不會枯死。|pay the bills;do the laundry
+It rained all night, so there's no need to [water the plants] this morning.|下了一整夜的雨，今天早上不用幫植物澆水了。|do the dishes;walk the dog
+She uses the rice-washing water to [water the plants] in her garden.|她用洗米水來澆花園裡的植物。|mow the lawn;take out the trash
+He filled a can at the tap and [watered the plants] by the window.|他在水龍頭裝滿一壺水，幫窗邊的植物澆水。|walk the dog;make the bed
+
+@pay the bills|phr.|繳帳單|2
+Rent, water and electricity are expensive here, so he works two jobs to [pay the bills].|這裡的房租和水電很貴，所以他兼兩份工作來繳帳單。|do the laundry;do the dishes
+We forgot to [pay the bills], so the power was cut off yesterday.|我們忘了繳帳單，結果昨天被斷電了。|water the plants;make the bed
+You can [pay the bills] at a convenience store or with a mobile app.|你可以在便利商店或用手機 App 繳帳單。|walk the dog;mop the floor
+After I [paid the bills], I had only two thousand dollars left for the month.|繳完帳單後，我這個月只剩兩千元。|make the bed;mow the lawn
+I set up automatic transfers from my bank account to [pay the bills] on time.|我設定了銀行自動轉帳，準時繳帳單。|do the laundry;take out the trash
+My wife buys the groceries, and I [pay the bills] for gas, water and internet.|我太太買菜，我負責繳瓦斯、水和網路的帳單。|water the plants;do the dishes
+
+@porch|n.|門廊|2
+My grandparents sit on the [porch] and wave to people passing by.|我爺爺奶奶坐在門廊上，跟路過的人揮手。|attic;chimney
+The courier left the package on the front [porch], right by the door.|快遞把包裹放在前門廊上，就在門邊。|basement;closet
+Take off your muddy boots on the [porch] before you come inside.|進屋前先在門廊上脫掉沾滿泥巴的靴子。|bedroom;kitchen
+A light on the [porch] helps visitors find our front door at night.|門廊上的燈讓訪客晚上找得到我們的前門。|attic;closet
+We stood under the roof of the [porch] until the rain stopped, then walked to the car.|我們站在門廊的屋頂下等雨停，再走去開車。|attic;bathtub
+Two rocking chairs face the street from the [porch] of the old wooden house.|那棟老木屋的門廊上有兩張搖椅，面向街道。|basement;chimney
+
+@spare key|n.|備用鑰匙|2
+I locked myself out, so I called my neighbor, who has our [spare key].|我把自己鎖在門外了，所以打給有我們備用鑰匙的鄰居。|doorbell;remote control
+Don't hide the [spare key] under the doormat, or a thief may open your door.|不要把備用鑰匙藏在門口地墊下，不然小偷可能會打開你家的門。|light bulb;doorbell
+The landlord keeps a [spare key] in case a tenant loses theirs.|房東留了一把備用鑰匙，以防房客弄丟自己的。|water heater;vacuum cleaner
+Can you have a [spare key] cut at the hardware store for the new roommate?|你可以去五金行幫新室友多打一把備用鑰匙嗎？|doorknob;light bulb
+He lost his car keys and had to go home for the [spare key].|他弄丟了車鑰匙，只好回家拿備用鑰匙。|parking space;seat belt
+We gave my mother a [spare key] so she can let herself in when we're out.|我們給了媽媽一把備用鑰匙，這樣我們不在時她可以自己進來。|doorknob;smoke detector
+
+@duvet|n.|羽絨被|2
+It was freezing last night, so I slept under a thick [duvet].|昨晚冷死了，所以我蓋著厚厚的羽絨被睡覺。|bath mat;mattress
+The [duvet] is filled with goose feathers, so it's light but very warm.|這條羽絨被裡面是鵝毛，所以很輕但非常暖。|curtain;nightstand
+He pulled the [duvet] over his head and refused to get up.|他把羽絨被拉過頭蓋住，不肯起床。|mattress;carpet
+Every spring, I wash the [duvet] and put it away until winter.|每年春天我都會把羽絨被洗好收起來，到冬天再拿出來。|refrigerator;swimsuit
+My husband always steals the [duvet] at night and leaves me cold.|我先生晚上老是把羽絨被搶走，害我好冷。|nightstand;alarm clock
+Do you want a [duvet] on the bed, or is a thin sheet enough in this heat?|床上要放羽絨被嗎？還是這麼熱蓋薄被單就夠了？|nightstand;doormat
+
+@sliding door|n.|拉門|2
+A [sliding door] saves space because it doesn't swing open into the room.|拉門省空間，因為不會往房間裡打開。|skylight;staircase
+The [sliding door] is stuck because there is dirt in its track.|拉門卡住了，因為軌道裡有髒東西。|doorbell;ceiling fan
+Pull the glass [sliding door] to the left to get out to the balcony.|把玻璃拉門往左拉，就能到陽台。|skylight;chandelier
+Our closet has a mirrored [sliding door] that moves on small wheels.|我們的衣櫃有一扇鏡面拉門，靠小輪子移動。|staircase;drawer
+The cat learned to push the [sliding door] sideways and walk through it.|貓學會把拉門往旁邊推開，然後走過去。|bookshelf;coffee table
+The kids keep running into the glass [sliding door], so we put stickers on it.|孩子們一直撞上玻璃拉門，所以我們在上面貼了貼紙。|light bulb;doormat
+
+@showerhead#2|n.|蓮蓬頭|2
+The [showerhead] is blocked, so only a little water comes out when I wash.|蓮蓬頭堵住了，我洗澡時只有一點點水流出來。|toilet;towel rack
+Hold the [showerhead] closer to your hair to rinse out the shampoo.|把蓮蓬頭拿近頭髮，把洗髮精沖掉。|toothbrush;bath mat
+He is so tall that he has to bend down under the [showerhead].|他太高了，在蓮蓬頭下面洗澡得彎腰。|toilet seat;bath mat
+This [showerhead] has three water settings, from a soft mist to a strong spray.|這個蓮蓬頭有三段水流，從細霧到強力水柱都有。|toilet seat;bathtub
+Water keeps dripping from the [showerhead] even after I turn the shower off.|關掉淋浴後，蓮蓬頭還是一直滴水。|mirror;light bulb
+Soak the [showerhead] in vinegar overnight to clear the tiny holes.|把蓮蓬頭泡在醋裡一個晚上，就能清通那些小孔。|shower curtain;bathtub

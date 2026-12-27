@@ -1,6 +1,6 @@
 # 售後與維修
 # ── A. 保固 ──
-@warranty|n.|保固；保固書|1|buy,home,car
+@warranty|n.|保固；保固書|1|buy,home,car,shop
 The machine comes with a two-year [warranty] that covers parts and labor.|這台機器附兩年保固，零件和工資都包含在內。|nameplate;toolbox
 The pump failed after 26 months, so the 24-month [warranty] no longer applies.|泵浦在第 26 個月故障，24 個月的保固已經不適用了。|symptom;foundation
 If you open the gearbox yourself, you will lose the [warranty].|如果你自行打開齒輪箱，就會失去保固。|interval;diagnosis
@@ -14,6 +14,8 @@ Keep the receipt, because you need it for the TV's two-year [warranty].|收據�
 The car has a five-year [warranty], so the new gearbox cost us nothing.|這輛車保固五年，所以換新變速箱沒花我們一毛錢。|speed limit;deposit
 Racing the car on a track may void the [warranty], and then you pay for repairs.|把車開上賽道可能會讓保固失效，之後維修就要自費。|mileage;fuel tank
 The battery of this electric car is under [warranty] for eight years.|這輛電動車的電池有八年保固。|construction;traffic
+The washing machine is still under [warranty], so the repair won't cost anything.|洗衣機還在保固期內，所以修理不用錢。|construction;pressure
+This watch has a two-year [warranty], so they will fix it free if it stops.|這支錶有兩年保固，所以如果停了他們會免費修理。|membership;discount
 
 @warranty period|n.|保固期|1
 The [warranty period] starts on the day the machine is installed.|保固期從機器安裝當天開始算。|serial number;fault code
@@ -145,13 +147,19 @@ An order email is usually enough as [proof of purchase].|訂單的電子郵件�
 The customer sent a copy of the invoice as [proof of purchase].|客戶寄來發票影本作為購買證明。|user error;customer service
 We check the [proof of purchase] to see when the warranty started.|我們會查看購買證明，確認保固是從什麼時候開始。|repair kit;anchor bolt
 
-@serial number|n.|序號|1|mfg
+@serial number|n.|序號|1|mfg,qc,auto
 Please tell me the [serial number] of your machine so I can check its records.|請告訴我您機器的序號，讓我查一下紀錄。|warranty period;turnaround time
 The [serial number] is on the nameplate at the back of the pump.|序號在泵浦後面的銘牌上。|service engineer;trial run
 Each valve has its own [serial number], so we can trace when it was made.|每顆閥都有自己的序號，所以我們能追查它是何時製造的。|access panel;site survey
 We use the [serial number] to find out which parts were used in that unit.|我們用序號查出那台機器用了哪些零件。|oil change;turnaround time
 The last four digits of the [serial number] show the production order.|序號的最後四碼代表生產順序。|warranty period;access panel
 Two machines had the same [serial number], so our records were confused.|兩台機器的序號相同，害我們的紀錄搞混了。|customer service;site survey
+Write down the [serial number] of the failed unit, so we can trace who assembled it.|記下故障機的序號，這樣我們才能追查是誰組裝的。|surface finish;scrap rate
+No two gauges share a [serial number], so each has its own calibration record.|沒有兩支量規的序號相同，所以每支都有自己的校正紀錄。|measuring range;safety factor
+Scan the bar code, and the [serial number] of the unit appears on the test report.|掃描條碼，這台機器的序號就會出現在測試報告上。|root cause;sampling plan
+Every robot has its own [serial number], and no two are the same.|每台機器人都有自己的序號，沒有兩個是相同的。|voltage;brand name
+Please send us the [serial number] on the nameplate, such as A12-0045.|請把銘牌上的序號寄給我們，例如 A12-0045。|payload;weight
+The [serial number] tells you exactly which machine it is, even among a hundred identical ones.|就算有一百台一模一樣的機器，序號也能告訴你到底是哪一台。|model number;payload
 
 @nameplate|n.|銘牌|2|mech,elec
 The model and serial number are on the [nameplate] of the machine.|型號和序號都在機器的銘牌上。|interval;symptom
@@ -183,7 +191,7 @@ The seller's [liability] under this contract is limited to the total order value
 Our lawyer wants a cap on [liability], so one mistake cannot bankrupt us.|我們的律師要求訂定賠償責任上限，免得一個錯誤就讓我們破產。|storage;demand
 Shipping damage is the carrier's [liability], so ask them to pay, not us.|運送損壞是貨運公司的賠償責任，所以要找他們賠，不是找我們。|signature;discount
 
-@recall|v./n.|召回（產品）；回收|2|news,car
+@recall|v./n.|召回（產品）；回收|2|news,car,qc
 The company [recalled] 5,000 heaters because they could catch fire.|公司召回 5,000 台電暖器，因為它們可能起火。|refurbish;reassure
 The carmaker announced a [recall] of 20,000 cars with bad brakes.|車廠宣布召回兩萬輛煞車有問題的車。|warranty;lifespan
 We had to [recall] the whole batch after two hoses burst at customer sites.|有兩條軟管在客戶端爆裂後，我們不得不召回整批產品。|reassure;fine-tune
@@ -193,15 +201,21 @@ Stop using this charger, because it was [recalled] last week for safety reasons.
 There's a [recall] on my car because the airbag may not open in a crash.|我的車被召回，因為撞車時安全氣囊可能不會爆開。|discount;detour
 The maker [recalled] the scooters to replace a faulty brake part for free.|車廠召回那批機車，免費更換有問題的煞車零件。|overtake;tow
 Type in your car's number to see if it is part of the [recall].|輸入你的車身號碼，看看是不是在召回範圍內。|traffic jam;road trip
+We had to [recall] the pumps already sold, because the wrong seal could cause a fire.|我們必須召回已售出的泵浦，因為用錯油封可能引發火災。|approve;certify
+Good lot records let us [recall] only 200 units instead of all 10,000.|完善的批號紀錄讓我們只需要召回 200 台，而不是全部 10,000 台。|calibrate;manufacture
+The [recall] letter asks every owner to send the faulty heater back.|召回信請每位使用者把有問題的電暖器寄回來。|calibration;certification
 
 # ── B. 故障與診斷 ──
-@malfunction|n./v.|故障；運作不正常|2|mech,it
+@malfunction|n./v.|故障；運作不正常|2|mech,it,elec
 A sensor [malfunction] caused the robot to stop in the middle of its cycle.|感測器故障，造成機器人在循環途中停下來。|warranty;handover
 If the cooling fan [malfunctions], the controller will overheat.|如果散熱風扇故障，控制器會過熱。|complain;relocate
 The alarm rings when the system detects a [malfunction].|系統偵測到故障時，警報會響。|handover;nameplate
 The door sensor [malfunctioned], so the machine would not start.|門的感測器故障，所以機器無法啟動。|refurbish;compensate
 The flight was cancelled because of an engine [malfunction].|因為引擎故障，班機取消了。|toolbox;coverage
 Dirty power can make electronic parts [malfunction].|電源品質不佳會讓電子零件運作不正常。|overhaul;reassemble
+A loose connector caused the sensor to [malfunction] whenever the machine vibrated.|接頭鬆脫，導致機器一振動感測器就不正常。|recharge;amplify
+Static electricity can make a chip [malfunction] without any visible damage.|靜電可能讓晶片故障，卻看不出任何損傷。|solder;recharge
+The elevator stopped between floors because of an electrical [malfunction].|電梯因電氣故障而卡在兩層樓之間。|upgrade;frequency
 
 @fault#1|n.|故障；毛病；缺陷|1|elec
 The technician found a [fault] in the wiring of the control box.|技術員發現控制箱的配線有毛病。|warranty;toolbox
@@ -290,15 +304,18 @@ The same fault code appears every week, so it is clearly a [recurring] issue.|�
 He has a [recurring] dream about missing his flight.|他一再夢到自己趕不上飛機。|preventive;rusty
 The report lists the ten most common [recurring] complaints from customers.|報告列出客戶最常反覆提出的十大抱怨。|void;torn
 
-@out of order|phr.|故障中；壞掉的|1|idiom
+@out of order|phr.|故障中；壞掉的|1|idiom,prep
 The elevator is [out of order], so please use the stairs.|電梯故障，請走樓梯。|up and running;on call
 A sign on the machine said "[Out of order]. Do not use."|機器上的牌子寫著「故障中，請勿使用」。|up and running;under warranty
 The coffee machine is [out of order] again, so I had to buy coffee outside.|咖啡機又壞了，所以我只好去外面買咖啡。|up and running;on schedule
 Both toilets on this floor are [out of order] until the plumber comes tomorrow.|這層樓的兩間廁所都故障，要等明天水電工來。|on the line;in favor of
 The crane is [out of order], so we have to lift the motor with a forklift.|天車故障，我們只好用堆高機把馬達抬起來。|around the clock;up and running
 The ticket machine was [out of order], so everyone had to line up at the counter.|售票機故障，所以大家都得在櫃檯排隊。|on the same page;up and running
+The elevator is [out of order], so we have to take the stairs.|電梯故障了，所以我們得走樓梯。|on duty;in good condition
+This ticket machine is [out of order]; please use the one next to it.|這台售票機故障了，請用旁邊那台。|in good condition;under pressure
+The toilet was [out of order], and a worker was trying to fix it.|廁所壞了，有個工人正在修。|on duty;up to date
 
-@down|adj.|停機的；當機的|2|it,mfg
+@down#1|adj.|停機的；當機的|2|it,mfg
 The line has been [down] since eight this morning, and we are losing orders.|產線從早上八點停到現在，我們一直在損失訂單。|genuine;punctual
 The server is [down], so nobody can open the drawings.|伺服器當機，所以沒人能打開圖面。|online;responsive
 When the main press is [down], the whole factory has to wait.|主壓床一停機，整間工廠都得等。|satisfied;genuine
@@ -340,7 +357,7 @@ I forgot to press the clutch, and the car [stalled] in the middle of the interse
 Water got into the engine on the flooded street, and the scooter [stalled].|淹水的街道上，水跑進引擎，機車就熄火了。|speed;accelerate
 Give it a little gas on the hill so the engine doesn't [stall].|在坡上要補一點油門，引擎才不會熄火。|honk;merge
 
-@jam|v./n.|卡住；卡料|2|mech,mfg
+@jam#1|v./n.|卡住；卡料|2|mech,mfg
 The parts are too long, so they [jam] in the feeder.|零件太長，所以會卡在送料機裡。|complain;recalibrate
 There is a paper [jam] in the printer again.|印表機又卡紙了。|warranty;diagnosis
 A metal chip [jammed] the sliding door, and we could not open it.|一片金屬屑卡住滑門，我們打不開。|diagnose;reassure
@@ -465,13 +482,16 @@ The bottom of the pizza was black and [burnt], so we sent it back.|披薩底部�
 The rice at the bottom of the pot is [burnt] because the fire was too strong.|火太大，鍋底的飯都焦了。|undercooked;rusty
 The toast tasted [burnt], so I scraped off the black part.|吐司吃起來有焦味，所以我把黑的地方刮掉。|fresh;torn
 
-@deteriorate|v.|惡化；劣化|3|chem
+@deteriorate|v.|惡化；劣化|3|chem,verb
 Rubber seals [deteriorate] faster in high temperatures and need to be changed more often.|橡膠油封在高溫下劣化較快，需要更常更換。|complain;realign
 The condition of the machine will [deteriorate] quickly without maintenance.|沒有保養，機器的狀況會很快惡化。|overhaul;recover
 The oil had [deteriorated] so much that it was black and smelled bad.|油劣化得很嚴重，又黑又難聞。|improve;relocate
 Her health [deteriorated] last winter, and she had to stay in the hospital.|去年冬天她的健康惡化，不得不住院。|recover;reinstall
 Sunlight makes the plastic cover [deteriorate] and turn yellow.|陽光會讓塑膠蓋劣化變黃。|complain;improve
 Accuracy slowly [deteriorates] as the ball screw wears.|隨著滾珠螺桿磨耗，精度會慢慢變差。|improve;complain
+Relations between the two countries have [deteriorated], and both have called their ambassadors home.|兩國關係惡化，雙方都已召回大使。|improve;damage
+The weather [deteriorated] quickly, so we turned back before reaching the top.|天氣迅速變壞，所以我們還沒登頂就折返了。|brighten;injure
+Old films [deteriorate] unless they are kept cool and dry.|老電影膠捲若不保持低溫乾燥就會劣化。|improve;watch
 
 @wear out|phr. v.|磨壞；用壞|2|phv
 The seals [wear out] after about two years and must be replaced.|油封大約兩年就會磨壞，必須更換。|top up;rule out
@@ -482,7 +502,7 @@ The brake pads are [worn out], so the car takes longer to stop.|煞車片磨壞�
 Children often [wear out] their clothes before they grow out of them.|小孩常常在衣服還沒變小之前就先穿壞了。|narrow down;act up
 
 # ── C. 維修 ──
-@repair|v./n.|修理；維修|1|mech,home,site
+@repair|v./n.|修理；維修|1|mech,home,site,mfg,env,weather,car,verb
 We can [repair] the pump here, so you don't have to buy a new one.|泵浦我們這裡就能修，你不用買新的。|complain;escalate
 The [repair] took three hours, and the line was running again by noon.|維修花了三小時，產線中午前就恢復運轉。|warranty;foundation
 How much will it cost to [repair] the crack in the frame?|修理機架上的裂縫要多少錢？|relocate;escalate
@@ -497,6 +517,7 @@ The roof needs [repair] before the typhoon season starts.|颱風季開始前，�
 The road in front of the plant is closed while the city [repairs] the sewer.|市政府修理下水道期間，廠前的道路封閉。|refund;diagnose
 We must [repair] the leaking roof before the rainy season begins.|雨季開始前，我們必須修好漏水的屋頂。|dismantle;calibrate
 The [repair] of the cracked wall will cost more than we expected.|裂牆的修理費用會比我們預期的高。|malfunction;breakdown
+The mold cracked, so we had to [repair] it by welding before we could run it again.|模具裂了，我們必須先焊補修理，才能再開始生產。|sell;copy
 
 @beyond repair|phr.|無法修復的|2|idiom
 The gearbox is damaged [beyond repair], so we must order a new one.|齒輪箱損壞到無法修復，我們必須訂購新的。|under warranty;up and running
@@ -686,7 +707,7 @@ For [predictive maintenance], the pump's current and temperature are recorded ev
 [Predictive maintenance] warned us that the robot's reducer would wear out within a month.|預知保養提醒我們，機器人的減速機會在一個月內磨壞。|homing;outgassing
 Thanks to [predictive maintenance], we changed the turbo pump before it failed.|多虧預知保養，我們在渦輪分子泵浦故障前就把它換掉了。|thermal drift;power outage
 
-@routine|adj./n.|例行的；例行工作|2|adj,med,sport
+@routine|adj./n.|例行的；例行工作|2|adj,med,sport,qc
 Changing the filter is part of our [routine] maintenance every month.|更換濾網是我們每月例行保養的一部分。|faulty;torn
 The leak was found during a [routine] check, before it caused any trouble.|漏油是在例行檢查時發現的，還沒造成麻煩。|rusty;faulty
 Cleaning the machine should be part of the operator's daily [routine].|清潔機器應該是作業員每天的例行工作。|warranty;symptom
@@ -699,6 +720,9 @@ The nurse said it was just a [routine] blood test, so there was nothing to fear.
 My morning [routine] includes ten push-ups and a short stretch.|我早上的例行公事包括十下伏地挺身和簡單伸展。|competition;medal
 Do the same workout [routine] three times a week for a month.|同一套健身課表每週做三次，持續一個月。|stadium;injury
 A walk after dinner has become part of our daily [routine].|晚餐後散步已成為我們每天的習慣。|tournament;score
+Nothing special happened; this is just our [routine] inspection at the start of the shift.|沒有什麼特別的事，這只是我們上班時的例行檢查。|emergency;defective
+Checking the zero of the caliper is part of his daily [routine].|檢查卡尺的歸零是他每天的例行工作。|defect;tolerance
+The auditor comes every March for a [routine] audit, so nobody was surprised to see her.|稽核員每年三月都會來做例行稽核，所以沒有人對她的出現感到意外。|sudden;defective
 
 @interval|n.|間隔；（時間、距離的）間距|2|mech
 Change the oil at [intervals] of 2,000 hours.|每隔 2,000 小時換一次油。|toolbox;symptom
@@ -748,7 +772,7 @@ Each [wear part] should be easy to reach and quick to change.|每個易損件都
 The nozzle tip is a [wear part] that lasts about three months.|噴嘴頭是易損件，大約能用三個月。|site survey;customer service
 Harder steel makes this [wear part] last twice as long.|用較硬的鋼材，讓這個易損件的壽命變成兩倍。|user error;fault code
 
-@spare parts|n.|備品；備用零件|1|buy
+@spare parts|n.|備品；備用零件|1|buy,auto
 We keep [spare parts] in our warehouse for at least ten years after a model ends.|機型停產後，我們倉庫至少會保留備品十年。|instructions;utilities
 Order the [spare parts] now, because they take six weeks to arrive.|現在就訂備品，因為要六週才會到。|operating hours;technical support
 Without [spare parts] on hand, a small failure can stop the line for weeks.|手邊沒有備品的話，一個小故障就可能讓產線停好幾週。|user error;wear and tear
@@ -756,6 +780,9 @@ The customer asked for a list of recommended [spare parts] with prices.|客戶�
 The technician brought all the [spare parts] in the back of his van.|技術員把所有備品都放在廂型車後面帶來了。|wear and tear;operating hours
 Old cars are cheap to buy, but [spare parts] are hard to find.|老車買來便宜，但備用零件很難找。|operating hours;instructions
 Seals, filters, and belts are the [spare parts] that customers order most often.|油封、濾網和皮帶是客戶最常訂的備品。|utilities;operating hours
+Keep [spare parts] such as belts and sensors in stock, so repairs are quick.|皮帶和感測器等備品要有庫存，這樣維修才會快。|business card;finished goods
+The repair took a week, because the [spare parts] had to come from overseas.|維修花了一週，因為備品必須從國外寄來。|waste oil;error code
+Order [spare parts] now: this bearing is worn, and we have no other to replace it.|現在就訂備用零件：這個軸承磨損了，我們沒有別的可以換。|raw material;finished goods
 
 @genuine|adj.|原廠的；真的；正品的|2|adj,shop
 Use only [genuine] parts from the manufacturer, or you will lose the warranty.|只能使用製造商的原廠零件，否則會失去保固。|counterfeit;faulty
@@ -798,7 +825,7 @@ The technician [topped up] the hydraulic oil and checked for leaks.|技術員把
 If you have to [top up] the tank every week, there must be a leak somewhere.|如果每週都要補油，那一定有地方在漏。|follow up;wear out
 You can [top up] your phone credit at any convenience store.|你可以在任何一家便利商店儲值手機預付卡。|narrow down;wear out
 
-@oil change|n.|換油|1|mech,car
+@oil change|n.|換油|1|mech,car,mfg
 The first [oil change] should be done after 500 hours of running.|第一次換油應該在運轉 500 小時後進行。|serial number;access panel
 My car is due for an [oil change] and a new filter.|我的車該換機油和濾芯了。|anchor bolt;user error
 During the [oil change], we found metal powder at the bottom of the tank.|換油時，我們發現油箱底部有金屬粉。|serial number;anchor bolt
@@ -808,6 +835,9 @@ Regular [oil changes] are the cheapest way to protect a pump.|定期換油是保
 My car needs an [oil change] every 10,000 kilometers or once a year.|我的車每一萬公里或每年要換一次機油。|parking space;license plate
 During the [oil change], the mechanic drained the old oil and put in a new filter.|換機油時，技師把舊油放掉，並裝上新的濾芯。|car wash;tire rotation
 An [oil change] takes half an hour and costs about 1,500 dollars at this garage.|在這家修車廠換一次機油要半小時，大約 1,500 元。|traffic jam;speeding ticket
+This press needs its [oil change] every 2,000 hours, because dirty oil wears out the pump.|這台壓床每 2,000 小時要換一次油，因為髒油會讓泵浦磨損。|tool change;coat of paint
+Drain the tank and replace the filter during the [oil change].|換油時要把油槽放空，並更換濾芯。|tool change;shift change
+After the [oil change], the gearbox ran quietly, because the new oil was clean.|換油之後，齒輪箱運轉變安靜了，因為新油很乾淨。|address change;design change
 
 @condition#1|n.|狀況；狀態|1|med
 The used machine is in good [condition] and runs quietly.|這台二手機器狀況很好，運轉也很安靜。|warranty;interval
@@ -855,13 +885,16 @@ The island is only [accessible] by boat.|那座島只能搭船到達。|genuine;
 Keep fire extinguishers [accessible] at all times; never put boxes in front of them.|滅火器要隨時保持容易取用，前面絕對不要放箱子。|void;torn
 The manual is [accessible] online by scanning the QR code on the machine.|掃描機器上的 QR 碼就可以在線上看手冊。|dissatisfied;intermittent
 
-@shutdown|n.|停機；（工廠）停工|2|mfg
+@shutdown|n.|停機；（工廠）停工|2|mfg,news
 All big repairs are done during the annual [shutdown] in August.|所有大型維修都在八月的年度停工期間進行。|warranty;nameplate
 A power failure caused a sudden [shutdown] of the whole line.|停電造成整條產線突然停機。|handover;toolbox
 The [shutdown] lasted three days, and no products were made.|停工持續了三天，沒有生產任何產品。|warranty;repair kit
 If the temperature goes over 80°C, there will be an automatic [shutdown].|如果溫度超過 80°C，就會自動停機。|foundation;warranty
 Tell the customers about the planned [shutdown] two weeks in advance.|提前兩週通知客戶預定的停工。|symptom;lifespan
 An emergency [shutdown] stops all the motors within one second.|緊急停機會在一秒內停下所有馬達。|training;handover
+A fire forced the [shutdown] of the refinery, and fuel supplies ran low.|火災迫使煉油廠停工，燃料供應吃緊。|opening;expansion
+The month-long [shutdown] of the plant meant that 80,000 cars were not built.|工廠停工一個月，少生產了八萬輛車。|recovery;expansion
+A chip shortage led to a two-week [shutdown] of the assembly line.|晶片短缺導致組裝線停工兩週。|celebration;expansion
 
 # ── E. 安裝與試車 ──
 @on-site|adj./adv.|現場的；到現場|2|adj,env,site
@@ -900,7 +933,7 @@ The PLC engineer stays on site during [commissioning] to fix problems in the pro
 During [commissioning], we start each pump and fan and check that it runs correctly.|試車期間，我們逐一啟動泵浦和風扇，確認運轉正常。|warranty;purchase
 The building is finished, but [commissioning] of the air system will take two more weeks.|建築已完工，但空調系統的調試還要兩週。|refund;upgrade
 
-@trial run|n.|試運轉；試跑|2|mfg,site
+@trial run|n.|試運轉；試跑|2|mfg,site,qc,plastic,auto
 We did a [trial run] with 50 parts before starting full production.|正式量產前，我們先用 50 個零件試跑。|warranty period;serial number
 The [trial run] showed that the conveyor was too slow.|試運轉顯示輸送帶太慢了。|repair kit;anchor bolt
 Let the machine warm up for 20 minutes before the [trial run].|試運轉之前，先讓機器暖機 20 分鐘。|serial number;proof of purchase
@@ -910,14 +943,23 @@ During the [trial run], nobody should stand near the moving arm.|試運轉期間
 After the power was connected, we did a [trial run] of the elevator with sandbags.|接上電源後，我們用沙袋做了電梯的試運轉。|refund;spare part
 The [trial run] of the air conditioning showed that two rooms stayed too warm.|空調試運轉時，發現有兩個房間溫度降不下來。|warranty;toolbox
 We need water and power in the new plant before the [trial run] of the line.|產線試運轉之前，新廠必須先有水和電。|warranty;refund
+We made 200 pieces in the [trial run] and measured all of them before mass production.|試跑時我們做了 200 件，量產前全部都量過。|audit report;customer return
+The [trial run] with the new mold gave 15% scrap, so we are not ready for full production.|新模具試跑的報廢率是 15%，所以我們還沒準備好全面生產。|purchase order;internal audit
+We did a [trial run] of 200 parts to check the new mold before full production.|正式生產前，我們試跑了 200 件來確認新模具。|price list;safety stock
+The [trial run] showed that the mold leaked water, so it went back to the toolmaker.|試跑時發現模具漏水，所以又送回給模具師傅。|price list;date code
+We made fifty parts in a [trial run] before starting full production.|正式量產前，我們在試跑時做了五十個零件。|breakdown;power failure
+During the [trial run], the robot moved slowly while we looked for problems.|試運轉時，機器人慢慢移動，我們則在一旁找問題。|blackout;breakdown
 
-@installation|n.|安裝|1|it,mech
+@installation|n.|安裝|1|it,mech,auto
 The [installation] of the new press will take three days.|新壓床的安裝需要三天。|warranty;symptom
 Read the [installation] guide before you connect the pipes.|接管之前，先看安裝指南。|symptom;satisfaction
 Poor [installation] is a common cause of vibration and early bearing failure.|安裝不良是振動和軸承提早損壞的常見原因。|satisfaction;expiration
 Is [installation] included in the price, or do we pay extra?|價格包含安裝嗎，還是要另外付費？|misuse;malfunction
 We need a crane and four workers for the [installation] of the 20-ton machine.|安裝這台 20 噸的機器，我們需要一台吊車和四個工人。|warranty;lifespan
 After the [installation] of the software, restart your computer.|軟體安裝完之後，請重新啟動電腦。|warranty;toolbox
+The [installation] took two days, because we had to bolt the robot down and wire it.|安裝花了兩天，因為我們要把機器人鎖到地上並接線。|purchase;disposal
+After [installation], make sure the new machine is level before you turn it on.|安裝完成後，先確認新機器是水平的，再開機。|disposal;breakdown
+The floor must be flat and strong before the [installation] of the new press begins.|開始安裝新壓床之前，地板必須平整又夠強。|sale;disposal
 
 @site survey|n.|現場勘查|3|site
 A [site survey] is needed to check the floor, the power supply, and the door size.|需要先做現場勘查，確認地板、電源和門的大小。|serial number;warranty period
@@ -952,7 +994,7 @@ At the [handover], the contractor gave us the keys and the drawings of the build
 All the trash must be removed before the [handover] of the new plant.|新廠點交之前，所有垃圾都必須清走。|malfunction;overhaul
 The date of [handover] is in the contract: the owner gets the building on May 1.|點交日期寫在合約裡：業主五月一日接收大樓。|breakdown;diagnosis
 
-@foundation|n.|地基；基礎|2|mech,site
+@foundation|n.|地基；基礎|2|mech,site,auto
 The 50-ton press needs a strong concrete [foundation].|這台 50 噸重的壓床需要堅固的混凝土地基。|warranty;symptom
 Wait until the [foundation] is completely dry before you place the machine on it.|等地基完全乾了，再把機器放上去。|interval;diagnosis
 The machine vibrates because its [foundation] is too thin.|機器會振動，因為地基太薄。|warranty;handover
@@ -962,6 +1004,9 @@ Trust is the [foundation] of a good business relationship.|信任是良好商業
 Workers dug down three meters to build the [foundation] of the new plant.|工人往下挖三公尺來做新廠的地基。|warranty;spare part
 The [foundation] of the press is separate from the floor, so its vibration does not spread.|壓床的基礎和地板分開，振動才不會傳出去。|warranty;toolbox
 Pour the [foundation] at least 28 days before the machine arrives.|基礎至少要在機台到貨前 28 天澆置。|spare part;toolbox
+The press stands on a concrete [foundation] one meter deep.|這台壓床立在一公尺深的混凝土基礎上。|ceiling;fence
+The [foundation] under the machine sank, so the machine is no longer level.|機器底下的地基下沉了，所以機器不再水平。|roof;fence
+Dig a deep hole and pour the concrete [foundation] before the machine arrives.|機器到貨前，先挖一個深坑，澆置混凝土基礎。|ceiling;window
 
 @level#1|adj./v.|水平的；調水平|2|mech,site
 Use a spirit level to make sure the machine is [level].|用水平儀確認機器是水平的。|dissatisfied;void
@@ -1016,7 +1061,7 @@ The land is cheap because it has no [utilities]: no water, no power, and no gas.
 Mark all underground [utilities], such as gas and power lines, before you dig.|開挖之前，先標出所有地下管線，例如瓦斯管和電力線。|spare part;complaint
 The contractor will bring the [utilities] up to the wall, and we connect the machine.|承包商會把水電氣管線拉到牆邊，由我們接到機台。|complaint;warranty
 
-@training|n.|教育訓練；培訓|1|meeting,safety,hr,sport
+@training|n.|教育訓練；培訓|1|meeting,safety,hr,sport,qc
 We give two days of [training] to the operators after the installation.|安裝後我們會為作業員做兩天教育訓練。|warranty;foundation
 Without proper [training], workers may use the machine in the wrong way.|沒有適當的訓練，員工可能會用錯誤的方式操作機器。|fault;expiration
 New employees must finish safety [training] before they enter the workshop.|新進員工必須完成安全訓練才能進工廠。|liability;lifespan
@@ -1029,8 +1074,11 @@ We offer free English [training] to staff who deal with foreign customers.|我�
 Marathon [training] takes about four months for most beginners.|大多數初學者的馬拉松訓練需要約四個月。|victory;audience
 She hurt her knee during [training], so she missed the final.|她在訓練時傷到膝蓋，所以錯過決賽。|ranking;victory
 After two months of [training] at the gym, he can lift 80 kilos.|在健身房訓練兩個月後，他可以舉起八十公斤。|leisure;injury
+New inspectors get two weeks of [training] on how to use calipers and micrometers.|新進檢驗員要接受兩週的教育訓練，學習使用卡尺和分厘卡。|calibration;rework
+The auditor asked for the [training] records, to see if the welders had learned the new procedure.|稽核員要求看教育訓練紀錄，確認焊工學過新的程序。|parking;rust
+After the [training], all three inspectors judged the scratches in the same way.|教育訓練之後，三位檢驗員判定刮痕的方式都一致了。|corrosion;complaint
 
-@instructions|n.|操作說明；指示|1|med
+@instructions|n.|操作說明；指示|1|med,mail
 Follow the [instructions] in the manual step by step to change the filter.|照手冊上的說明一步一步更換濾網。|symptom;utilities
 The [instructions] are only in Japanese, so I can't understand them.|說明只有日文，所以我看不懂。|spare parts;symptom
 The engineer gave clear [instructions] over the phone, and I fixed it myself.|工程師在電話裡給了清楚的指示，我就自己修好了。|spare parts;warranty
@@ -1040,6 +1088,9 @@ The box contains the sensor, two screws, and a sheet of [instructions].|盒子�
 Follow the doctor's [instructions] and take the pills after meals.|請遵照醫生的指示，飯後吃藥。|symptom;diagnosis
 The [instructions] on the box are in Japanese, so I asked the pharmacist to explain them.|盒子上的用藥說明是日文，所以我請藥師解釋給我聽。|tablet;symptom
 The hospital gave her written [instructions] on how to clean the wound at home.|醫院給了她書面說明，告訴她在家如何清潔傷口。|stitch;painkiller
+Please follow the [instructions] below to reset your password.|請依照以下說明重設您的密碼。|signature;complaint
+The email gave clear [instructions] on how to fill in the form.|那封信清楚說明了如何填寫表格。|apology;discount
+I attached step-by-step [instructions] with photos, so installing the software will be easy.|我附上了有照片的逐步說明，安裝軟體會很簡單。|invoice;greeting
 
 @decommission|v.|（設備）除役；停止使用並拆除|3|mfg
 The old boiler was [decommissioned] and removed after 30 years of service.|舊鍋爐用了 30 年後除役拆除了。|reassure;fine-tune
@@ -1066,13 +1117,16 @@ The shop is famous for its friendly [customer service].|這家店以親切的客
 She works in [customer service] and answers about 50 calls a day.|她在客服部工作，一天接大約 50 通電話。|wear and tear;user error
 You can chat with [customer service] online between 9 a.m. and 6 p.m.|早上九點到下午六點可以線上和客服對話。|oil change;proof of purchase
 
-@technical support|n.|技術支援|1|it
+@technical support|n.|技術支援|1|it,call
 Our engineers provide free [technical support] by phone and email.|我們的工程師透過電話和 email 提供免費技術支援。|wear and tear;user error
 If the program will not start, contact [technical support].|如果程式打不開，請聯絡技術支援。|user error;turnaround time
 Good [technical support] is important when a machine is new to the operators.|作業員還不熟悉新機器時，好的技術支援很重要。|wear and tear;proof of purchase
 [Technical support] asked me to send a photo of the wiring.|技術支援人員請我寄一張配線的照片。|trial run;wear and tear
 The supplier offers [technical support] in Chinese, so we can explain our problem easily.|這家供應商提供中文技術支援，所以我們說明問題很方便。|user error;proof of purchase
 I called [technical support], and they helped me set up the printer.|我打給技術支援，他們幫我把印表機設定好。|turnaround time;wear and tear
+Call [technical support] if the software doesn't open.|如果軟體打不開，請打電話給技術支援。|room service;travel agent
+[Technical support] told me over the phone how to reset the router.|技術支援在電話中教我怎麼重設路由器。|weather forecast;room service
+The customer needs [technical support] because an error code is on the machine's screen.|客戶需要技術支援，因為機器螢幕上出現錯誤代碼。|legal action;home delivery
 
 @service contract|n.|維修合約；保養合約|2|buy
 With a [service contract], our technician visits your plant twice a year.|簽了維修合約，我們的技術員每年會到貴廠兩次。|serial number;fault code
@@ -1158,7 +1212,7 @@ He held her hand to [reassure] her that everything would be fine.|他握著她�
 The baby was frightened by the thunder, and her mother's voice [reassured] her.|寶寶被雷聲嚇到，媽媽的聲音讓她安心。|annoy;insult
 I was nervous about the operation, but the nurse [reassured] me with a warm smile.|我對手術很緊張，但護理師用溫暖的微笑讓我安心。|scare;scold
 
-@complain|v.|抱怨；客訴|1|mail,food,home,mood
+@complain|v.|抱怨；客訴|1|mail,food,home,mood,shop
 The customer [complained] about the noise of the new pump.|客戶抱怨新泵浦的噪音。|diagnose;repair
 If nobody answers the phone, customers will [complain] to the head office.|如果沒人接電話，客戶會向總公司投訴。|dismantle;lubricate
 He always [complains] that the workshop is too hot in summer.|他總是抱怨工廠夏天太熱。|jam;expire
@@ -1191,7 +1245,7 @@ Fast service leads to higher [satisfaction] and more repeat orders.|快速的服
 He gets a lot of [satisfaction] from fixing old radios.|他從修理舊收音機中得到很大的滿足感。|malfunction;warranty
 Our goal is 100% customer [satisfaction], not just a quick sale.|我們的目標是百分之百的客戶滿意度，而不只是快速成交。|downtime;foundation
 
-@compensate|v.|補償；賠償；彌補|3|mail,auto
+@compensate|v.|補償；賠償；彌補|3|mail,auto,verb
 We will [compensate] you for the two days of lost production.|我們會賠償您兩天的停產損失。|diagnose;repair
 The airline [compensated] the passengers with a free night in a hotel.|航空公司補償旅客免費住一晚飯店。|repair;lubricate
 Do you plan to [compensate] us for the damage to our building?|你們打算賠償我們廠房的損壞嗎？|dismantle;reproduce
@@ -1201,6 +1255,9 @@ Nothing can [compensate] for the trust we lost.|什麼都彌補不了我們失�
 The controller [compensates] for the error of the ball screw at every point.|控制器會在每個點補償滾珠螺桿的誤差。|apologize;wait
 Software can [compensate] for thermal drift if you measure the temperature of the machine.|只要量測機器溫度，軟體就能補償熱漂移。|pay;wait
 The lens bends the image at the corners, but the vision software [compensates] for this.|鏡頭會讓影像角落變形，但視覺軟體會加以補償。|apply;ask
+The airline [compensated] passengers for their lost luggage.|航空公司賠償旅客遺失的行李。|steal;pack
+His strong legs [compensate] for his lack of height on the basketball court.|在籃球場上，他強壯的雙腿彌補了身高的不足。|jump;grow
+Workers must be [compensated] fairly for any extra hours they work.|員工加班的時數必須給予合理的補償。|punish;earn
 
 @case#1|n.|案件；個案；情況|1
 Please give me your [case] number so I can check the status of your repair.|請給我您的案件編號，我幫您查維修進度。|toolbox;malfunction
@@ -1210,13 +1267,16 @@ An engineer in Germany is working on your [case] and will call you today.|德國
 Urgent [cases] are handled first, usually on the same day.|緊急案件優先處理，通常當天就會處理。|foundation;warranty
 The police are still working on the [case] of the stolen truck.|警方仍在偵辦那起卡車失竊案。|coverage;lifespan
 
-@step-by-step|adj.|逐步的；一步一步的|2|adj
+@step-by-step|adj.|逐步的；一步一步的|2|adj,idiom
 This [step-by-step] guide shows you how to change the seals.|這份逐步指南教你怎麼更換油封。|dissatisfied;rusty
 The engineer gave me [step-by-step] instructions over the phone.|工程師在電話裡一步一步教我怎麼做。|torn;genuine
 The video gives a [step-by-step] explanation, from opening the cover to testing the machine.|影片一步一步說明，從打開蓋子到測試機器。|faulty;after-sales
 New technicians need a [step-by-step] procedure, because they have no experience yet.|新進技術員還沒有經驗，所以需要逐步的作業程序。|dissatisfied;void
 I found a [step-by-step] recipe online and made my first cake.|我在網路上找到一份步驟詳細的食譜，做了我的第一個蛋糕。|unresponsive;rusty
 We solved the problem with a [step-by-step] check, starting from the power supply.|我們從電源開始逐步檢查，解決了問題。|dissatisfied;genuine
+The toy came with [step-by-step] pictures, so even my six-year-old could build it.|玩具附有一步一步的圖解，連我六歲的孩子都組得起來。|worn out;out of date
+She lost ten kilos by following a [step-by-step] plan that got a little harder each week.|她照著循序漸進的計畫，每週稍微加強，瘦了十公斤。|sold out;faulty
+The dance teacher broke the song into short parts and gave us a [step-by-step] lesson.|舞蹈老師把歌曲拆成小段，一步一步教我們。|rusty;worn out
 
 @responsive|adj.|反應迅速的；積極回應的|2|adj
 The support team is very [responsive]; they always answer within an hour.|支援團隊反應很快，總是一小時內就回覆。|faulty;dissatisfied
@@ -1225,3 +1285,298 @@ We need a supplier who is [responsive] when something goes wrong.|我們需要�
 The brakes are not very [responsive], so it takes too long to stop.|煞車反應不太靈敏，所以要很久才停得下來。|dissatisfied;genuine
 They were slow at first, but they became more [responsive] after we complained.|他們一開始很慢，但我們抱怨之後就積極多了。|rusty;void
 Customers like us because we are [responsive] to their questions, even at night.|客戶喜歡我們，因為我們連晚上都會迅速回覆他們的問題。|torn;unresponsive
+
+@tool kit|n.|工具組|1
+Every engineer carries a [tool kit] with wrenches, pliers and a multimeter.|每位工程師都帶著一組工具，裡面有扳手、鉗子和三用電錶。|user manual;service fee
+I left my [tool kit] in the van, so I have no screwdriver here.|我把工具組放在廂型車上，所以手邊沒有螺絲起子。|error code;parts list
+Airport security took a knife out of the technician's [tool kit].|機場安檢人員從技術員的工具組裡拿走一把刀。|serial number;travel expenses
+The bike came with a small [tool kit] for changing a flat tire.|這台腳踏車附了一組小工具，可以用來換破掉的輪胎。|warranty period;speed limit
+Put each wrench back in the [tool kit] when you finish the repair.|修完之後，請把每支扳手放回工具組。|error message;service fee
+Her new [tool kit] weighs eight kilos, and the hammer is the heaviest thing in it.|她的新工具組重八公斤，裡面最重的是鐵鎚。|fault code;maintenance log
+
+@error code|n.|錯誤代碼|1
+The screen shows [error code] E-07, which means the oil is too hot.|螢幕顯示錯誤代碼 E-07，表示油溫過高。|tool kit;spare part
+What [error code] do you see on the display when the machine stops?|機器停下來的時候，你在顯示幕上看到什麼錯誤代碼？|service fee;oil change
+Look up the [error code] in the manual to find out what is wrong.|在手冊裡查這個錯誤代碼，就能知道哪裡有問題。|toolbox;service center
+The washing machine stopped, and an [error code] started flashing on its panel.|洗衣機停了下來，面板上開始閃錯誤代碼。|access panel;anchor bolt
+Each [error code] has two letters and three numbers, such as PR-104.|每個錯誤代碼都有兩個字母和三個數字，例如 PR-104。|repair kit;trial run
+The customer read the [error code] to me over the phone, and I knew it was the sensor.|客戶在電話裡把錯誤代碼念給我聽，我就知道是感測器的問題。|access panel;service center
+
+@on the spot|phr.|當場；立刻|1|idiom
+The technician had the right seal in his van, so he fixed the leak [on the spot].|技術員的車上剛好有合適的油封，所以當場就把漏油修好了。|in the long run;out of stock
+She liked the car so much that she paid for it [on the spot].|她太喜歡那輛車了，當場就付錢買下。|under warranty;behind schedule
+We can't decide [on the spot], so please give us a week to think.|我們沒辦法當場決定，請給我們一週考慮。|out of order;by accident
+The interview went so well that they offered him the job [on the spot].|面試非常順利，他們當場就錄取他。|out of warranty;on average
+Small problems are solved [on the spot], but big ones go back to the factory.|小問題當場解決，大問題就送回工廠處理。|out of order;on average
+The guard caught the thief, and the police arrested him [on the spot].|警衛抓到小偷，警察當場逮捕了他。|on schedule;in stock
+The judge tasted her cake and offered her a job [on the spot].|評審嚐了她的蛋糕，當場就給了她一份工作。|on the contrary;little by little
+He fell in love with the puppy and took it home [on the spot].|他對那隻小狗一見傾心，當場就把牠帶回家。|on average;from time to time
+The police caught him speeding and fined him [on the spot].|警察抓到他超速，當場開罰。|on foot;in advance
+
+@power off|phr.|關閉電源|1
+Always [power off] the machine before you open the electrical cabinet.|打開電控箱之前，一定要先關閉機器電源。|speed up;fill out
+[Power off] the laptop completely, wait ten seconds, and then start it again.|把筆電完全關機，等十秒，再重新啟動。|write down;pick up
+The controller will [power off] by itself after thirty minutes to save energy.|控制器會在三十分鐘後自動關閉電源以節省能源。|sign up;run out of
+We [powered off] the whole line on Friday evening because no one works on weekends.|因為週末沒人上班，我們星期五傍晚就把整條產線斷電。|fill up;warm up
+If you smell smoke, [power off] the motor right away and call me.|如果聞到煙味，馬上關閉馬達電源並打電話給我。|warm up;put together
+Don't [power off] the computer during the update, or you may lose your files.|更新期間不要關閉電腦電源，否則檔案可能會遺失。|look after;log in
+
+@power on|phr.|開啟電源|1
+Plug in the cable first, and then [power on] the controller.|先插上電源線，再開啟控制器電源。|throw away;run out of
+When you [power on] the machine, all the lights should flash once.|開啟機器電源時，所有燈號應該會閃一次。|take apart;throw away
+The monitor won't [power on], even though the cable is plugged in.|螢幕線明明插著，卻無法開機。|wear out;calm down
+After you [power on] the pump, let it warm up for five minutes.|開啟泵浦電源後，讓它暖機五分鐘。|put away;break down
+We replaced the fuse, and the unit [powered on] again without any problem.|我們換了保險絲，設備又能正常開機了。|fall behind;break down
+Never [power on] the press while someone's hands are inside it.|有人的手在壓床裡時，絕對不可以開啟電源。|fill out;put away
+
+@unscrew|v.|旋開（螺絲、蓋子）|1
+[Unscrew] the four bolts and lift the cover off.|把四支螺栓旋開，然後把蓋子拿起來。|lubricate;weld
+I couldn't [unscrew] the cap by hand, so I used a pair of pliers.|我用手轉不開蓋子，所以用了鉗子。|calibrate;pour
+To change the filter, [unscrew] the old one by turning it to the left.|要更換濾芯，請向左轉把舊的旋開。|charge;pour
+He [unscrewed] the light bulb, but it was still too hot to hold.|他把燈泡轉下來，但燈泡還太燙，沒辦法拿。|plug in;calibrate
+Drain the oil by [unscrewing] the plug at the bottom of the tank.|旋開油箱底部的油塞，把油排掉。|measure;stir
+Can you [unscrew] this jar of jam for me? The lid is too tight.|你可以幫我轉開這罐果醬嗎？蓋子太緊了。|spread;swallow
+
+@smell|v./n.|聞起來；氣味|1|food,home,car
+This motor [smells] of burnt rubber, so turn it off now.|這顆馬達有橡膠燒焦的味道，現在就把它關掉。|sound;taste
+There was a strong [smell] of gas in the kitchen, so we opened the windows.|廚房裡有很重的瓦斯味，所以我們把窗戶打開。|noise;stain
+I can't [smell] anything today because my nose is blocked.|我今天鼻塞，什麼都聞不到。|taste;hear
+Old hydraulic oil often has a burnt [smell] and a dark color.|老化的液壓油常有燒焦味，而且顏色很深。|scratch;echo
+Fresh coffee [smells] so good that people walk in from the street.|現煮咖啡聞起來好香，香到路人都走進來。|pour;listen
+Workers noticed a bad [smell] coming from the drain and covered their noses.|作業員注意到排水孔傳來臭味，便摀住鼻子。|sound;vibration
+The kitchen [smells] like garlic because he's cooking pasta.|他正在煮義大利麵，所以廚房聞起來有大蒜味。|sound;look
+Open the window, please; the [smell] of fried fish is too strong.|請把窗戶打開，煎魚的味道太重了。|sound;color
+I have a cold, so my nose can't [smell] the coffee.|我感冒了，鼻子聞不到咖啡香。|hear;see
+The kitchen [smells] like garlic after he cooks.|他煮完飯後，廚房聞起來都是大蒜味。|taste;sound
+There's a bad [smell] coming from the refrigerator; check the milk.|冰箱飄出難聞的味道，看一下牛奶有沒有壞。|noise;light
+These sheets [smell] fresh because they dried in the sun.|這些床單聞起來很清新，因為曬過太陽。|sound;listen
+There is a strong [smell] of gasoline in the garage; please open the door and let it out.|車庫裡有很重的汽油味，請打開門讓味道散掉。|sound;color
+The seats [smell] of cigarettes, so I think the last driver smoked in this rental car.|座椅有菸味，我想上一位駕駛在這輛租來的車裡抽過菸。|sound;feel
+New cars often have a plastic [smell] that goes away after you air them out for a few weeks.|新車常有一股塑膠味，通風幾週後就會消失。|noise;engine
+
+@service fee|n.|服務費；維修費|1
+The machine is out of warranty, so there is a [service fee] of $200 per visit.|機器已經過保，所以每次到場要收 200 美元的維修費。|user manual;error code
+The restaurant adds a 10% [service fee] to the bill.|這家餐廳會在帳單上加收 10% 的服務費。|parts list;serial number
+Do we have to pay a [service fee] if the technician finds no problem?|如果技術員沒發現問題，我們還要付維修費嗎？|tool kit;power cord
+There is no [service fee] during the first year, but you still pay for parts.|第一年不收維修費，但零件還是要付錢。|error code;hour meter
+I bought the ticket online and paid a small [service fee] with my credit card.|我在網路上買票，並用信用卡付了一小筆手續費。|user manual;business card
+Our new contract lowers the yearly [service fee] from $3,000 to $2,500.|我們的新合約把每年的服務費從 3,000 美元降到 2,500 美元。|response time;hour meter
+
+@user manual|n.|使用手冊|1
+Read the [user manual] before you turn on the machine for the first time.|第一次啟動機器之前，請先閱讀使用手冊。|tool kit;spare part
+The [user manual] has 120 pages, but the part about cleaning is only one page.|使用手冊有 120 頁，但清潔的部分只有一頁。|tool kit;warranty period
+I lost the paper [user manual], so I downloaded a PDF from the website.|我把紙本使用手冊弄丟了，所以從網站下載了 PDF。|power cord;hour meter
+Chapter 3 of the [user manual] explains how to change the filter.|使用手冊第三章說明如何更換濾網。|service center;hour meter
+The [user manual] is written in English, Chinese and Spanish.|使用手冊以英文、中文和西班牙文撰寫。|tool kit;oil change
+Nobody ever opens the [user manual] until something goes wrong with the new TV.|新電視沒出問題之前，根本沒人會翻開使用手冊。|service fee;anchor bolt
+
+@running smoothly|phr.|運轉順暢|1
+The machine has been [running smoothly] since we changed the bearing, with no noise at all.|換了軸承以後，機器一直運轉順暢，完全沒有噪音。|out of order;behind schedule
+We visit once a month to keep the line [running smoothly] and avoid sudden stops.|我們每個月去一次，讓產線保持順暢運轉，避免突然停機。|out of stock;behind schedule
+After the repair, the customer wrote, "Everything is [running smoothly], thank you!"|維修後客戶寫道：「一切運轉順暢，謝謝！」|out of date;beyond repair
+A little oil every week keeps the chain [running smoothly] for years.|每週上一點油，鏈條就能順暢運轉好幾年。|out of date;out of order
+The first two days were hard, but now the new system is [running smoothly].|頭兩天很辛苦，但現在新系統運作得很順。|out of order;beyond repair
+My old car is still [running smoothly], so I see no reason to buy a new one.|我的舊車還是跑得很順，所以我覺得沒理由買新的。|out of breath;beyond repair
+
+@operation manual|n.|操作手冊|2
+The [operation manual] shows step by step how to start the press safely.|操作手冊一步一步說明如何安全啟動壓床。|spare part;service fee
+Please translate the [operation manual] into Thai for the workers in Bangkok.|請把操作手冊翻成泰文給曼谷的作業員看。|tool kit;spare part
+According to the [operation manual], the oil must be changed every 2,000 hours.|根據操作手冊，每 2,000 小時必須換油。|power cord;service center
+Page 45 of the [operation manual] lists the normal pressure for each cylinder.|操作手冊第 45 頁列出每支油壓缸的正常壓力。|replacement part;response time
+The new operator read the [operation manual] twice before touching any buttons.|新的操作員把操作手冊讀了兩遍，才去碰按鈕。|safety shoes;tool kit
+We updated the [operation manual] because three of its drawings were wrong.|操作手冊裡有三張圖是錯的，所以我們更新了手冊。|control panel;service center
+
+@parts list|n.|零件清單|2
+Check the [parts list] to find the number of the seal you want to order.|查一下零件清單，找出你要訂購的油封編號。|service fee;trial run
+The [parts list] includes every bolt, washer and seal in the pump.|零件清單包含泵浦裡的每支螺栓、墊圈和油封。|warranty period;error code
+There are 85 items on the [parts list], and three of them are out of stock.|零件清單上有 85 個項目，其中三項缺貨。|service center;hour meter
+I counted the pieces against the [parts list], and one screw was missing.|我照零件清單清點，發現少了一顆螺絲。|control panel;oil change
+Please add the new sensor to the [parts list] and update the quantity.|請把新的感測器加到零件清單上，並更新數量。|service fee;turnaround time
+Someone typed the wrong part number in the [parts list], so we got the wrong valve.|有人在零件清單裡打錯料號，所以我們收到錯的閥。|hour meter;anchor bolt
+
+@critical spares|n.|關鍵備品|2
+The customer keeps [critical spares], such as a pump and a controller, in the warehouse.|客戶在倉庫裡備有關鍵備品，例如泵浦和控制器。|safety shoes;travel expenses
+Without [critical spares] on site, a small failure could stop the line for weeks.|現場如果沒有關鍵備品，一個小故障就可能讓產線停好幾週。|safety shoes;operating hours
+We gave the customer a list of [critical spares] that they should always have in stock.|我們給了客戶一份清單，列出應該隨時備有庫存的關鍵備品。|liquidated damages;operating hours
+Parts with a long lead time and no backup should be treated as [critical spares].|交期長又沒有替代品的零件，應該視為關鍵備品。|payment terms;general notes
+How many [critical spares] did we use for repairs last year, and what did they cost?|我們去年維修用掉多少關鍵備品？花了多少錢？|working hours;safety glasses
+Buying [critical spares] costs money, but waiting twelve weeks for a motor costs much more.|買關鍵備品要花錢，但等一顆馬達等十二週的代價更高。|office supplies;payment terms
+
+@remote support|n.|遠端支援|2
+With [remote support], our engineer can check your machine without leaving Taiwan.|有了遠端支援，我們的工程師不用離開台灣就能檢查你的機器。|business travel;site survey
+Our [remote support] team fixed the problem through the internet in twenty minutes.|我們的遠端支援團隊透過網路，二十分鐘就把問題修好。|oil change;trade show
+You need a stable internet connection for [remote support] to work.|遠端支援需要穩定的網路連線才能運作。|spare parts;office hours
+[Remote support] solved the software fault, but the broken shaft still needed a site visit.|遠端支援解決了軟體故障，但斷掉的軸還是得到現場處理。|lubrication;welding
+We offer free [remote support] by video call, so you don't have to pay for travel.|我們提供免費的視訊遠端支援，所以你不用付差旅費。|spare parts;hotel
+During the lockdown, no one could travel, so [remote support] kept our customers running.|封城期間沒有人能出差，所以靠遠端支援讓客戶維持運轉。|business trip;trade show
+
+@abnormal noise|n.|異音|2
+The operator heard an [abnormal noise] from the gearbox and stopped the machine.|操作員聽到齒輪箱傳出異音，就把機器停下來。|user error;fault code
+If the pump makes an [abnormal noise], there may be air in the oil.|如果泵浦發出異音，油裡可能有空氣。|oil leak;inspection report
+The [abnormal noise] got louder as the motor speed went up.|馬達轉速越高，異音就越大聲。|oil leak;serial number
+We recorded the [abnormal noise] on a phone and sent the sound file to the factory.|我們用手機錄下異音，把音檔傳給工廠。|scratch;parts list
+A dry bearing often causes an [abnormal noise] that you can hear across the room.|軸承缺油常會造成異音，隔著整個房間都聽得到。|stain;corrosion
+Is there any [abnormal noise] or vibration when the fan is running?|風扇運轉時有沒有異音或振動？|user error;service fee
+
+@replacement part|n.|替換零件|2
+We will send a [replacement part] today, and you can install it tomorrow.|我們今天會寄出替換零件，你明天就可以裝上。|service fee;operation manual
+The [replacement part] has a different hole pattern, so it doesn't fit.|替換零件的孔位不一樣，所以裝不上去。|warranty period;error code
+How long does it take for a [replacement part] to arrive from Germany?|替換零件從德國寄到要多久？|service fee;site survey
+A cheap [replacement part] from another brand broke after only two weeks.|另一個牌子的便宜替換零件只用兩週就壞了。|response time;trial run
+Because the machine is 30 years old, no [replacement parts] are made for it anymore.|這台機器已經 30 年了，所以不再生產它的替換零件。|service fee;error code
+Remove the damaged gear and fit the [replacement part] in the same position.|拆下損壞的齒輪，把替換零件裝在同一個位置。|maintenance log;abnormal noise
+
+@lubrication|n.|潤滑|2
+Without proper [lubrication], the metal parts rub together and wear out quickly.|沒有適當的潤滑，金屬零件會互相摩擦，很快就磨損。|ventilation;insulation
+The bearing failed because of poor [lubrication]; there was almost no grease left.|軸承因為潤滑不良而損壞，裡面幾乎沒有潤滑脂了。|insulation;ventilation
+The guide rails need [lubrication] every week, so keep an oil gun nearby.|線軌每週都需要潤滑，所以旁邊要放一把油槍。|translation;installation
+Our automatic [lubrication] system sends a little oil to the chain every hour.|我們的自動潤滑系統每小時會送一點油到鏈條上。|navigation;ventilation
+Too much [lubrication] is also bad, because extra grease makes the bearing hot.|潤滑過度也不好，因為多餘的潤滑脂會讓軸承發熱。|inspection;protection
+Water had washed away the oil, so the gears were running with no [lubrication].|水把油沖掉了，所以齒輪在沒有潤滑的情況下運轉。|supervision;calibration
+
+@service center|n.|維修中心|1
+Take your phone to the nearest [service center], and they will change the battery.|把手機拿到最近的維修中心，他們會幫你換電池。|user manual;toolbox
+Our [service center] in Taichung is open from Monday to Friday.|我們在台中的維修中心星期一到星期五營業。|service contract;user manual
+We sent the broken pump to the [service center], and four engineers there took it apart.|我們把壞掉的泵浦送到維修中心，那裡的四位工程師把它拆開。|parts list;hour meter
+There is no [service center] in this country, so machines must be shipped back to Japan.|這個國家沒有維修中心，所以機器必須運回日本。|power cord;error code
+The company opened a new [service center] near the airport to be closer to its customers.|公司在機場附近開了一間新的維修中心，好離客戶更近。|service contract;user manual
+I waited two hours at the [service center] while they repaired my laptop.|他們修我的筆電時，我在維修中心等了兩個小時。|warranty period;tool kit
+
+@repairman|n.|維修人員|1
+The [repairman] came this morning and fixed our air conditioner.|維修人員今天早上來，把我們的冷氣修好了。|passenger;customer
+Call a [repairman] because the washing machine is leaking all over the floor.|洗衣機漏得滿地都是水，叫維修人員來吧。|passenger;waiter
+The [repairman] opened his toolbox and took out a wrench.|維修人員打開工具箱，拿出一支扳手。|cashier;receptionist
+A [repairman] charges about $50 an hour to work on old refrigerators.|維修人員修舊冰箱，一小時大約收 50 美元。|lifeguard;tenant
+We waited all day for the [repairman], but the copier is still broken.|我們等維修人員等了一整天，影印機還是壞的。|waiter;lifeguard
+The elevator [repairman] put up a sign and turned off the power before starting work.|電梯維修人員先放好告示牌並切斷電源，才開始工作。|passenger;tenant
+
+@travel expenses|n.|差旅費|2
+Keep your hotel and taxi receipts so you can claim your [travel expenses].|飯店和計程車的收據要留著，才能報差旅費。|spare parts;opening hours
+The repair is free, but the customer has to pay our [travel expenses], including flights.|維修免費，但客戶要付我們的差旅費，包含機票。|spare parts;business hours
+My [travel expenses] for the Vietnam trip came to about NT$25,000.|我去越南出差的差旅費大約是新台幣 25,000 元。|office supplies;opening hours
+Video calls helped us cut [travel expenses] by half, because we fly much less now.|視訊會議讓我們的差旅費減半，因為現在很少搭飛機了。|spare parts;operating hours
+Does the price include [travel expenses], or will the engineer's flights be charged separately?|這個價格包含差旅費嗎？還是工程師的機票另外計費？|office supplies;payment terms
+The company pays [travel expenses] such as trains and meals, but not personal shopping.|公司會支付火車和餐費等差旅費，但不包括個人購物。|office supplies;year-end bonus
+
+@grinding noise|n.|（機器的）摩擦異音|2
+We heard a loud [grinding noise] when the two damaged gears turned together.|兩個受損的齒輪一起轉動時，我們聽到很大的摩擦異音。|oil stain;error message
+If your car makes a [grinding noise] when you brake, the pads are probably worn out.|如果煞車時車子發出摩擦異音，來令片大概已經磨光了。|flat tire;error message
+The [grinding noise] stopped after we put fresh grease in the bearing.|我們在軸承裡加了新的潤滑脂後，摩擦異音就消失了。|serial number;nameplate
+Metal chips in the gearbox can cause a [grinding noise] that sounds like stones in a can.|齒輪箱裡的金屬屑會造成摩擦異音，聽起來像罐子裡有石頭。|oil leak;power outage
+Can you hear that [grinding noise], or is it only in my headphones?|你聽得到那個摩擦聲嗎？還是只有我的耳機裡有？|error code;bad smell
+The drill made a terrible [grinding noise], so everyone in the shop covered their ears.|電鑽發出可怕的摩擦異音，廠裡每個人都摀住耳朵。|bad smell;power outage
+
+@wear limit|n.|磨耗極限|2
+Replace the brake pad when its thickness reaches the [wear limit] of 2 mm.|煞車來令片的厚度到達 2 mm 的磨耗極限時，就要更換。|speed limit;hour meter
+The manual gives a [wear limit] for each bushing, so measure the diameter first.|手冊列出每個襯套的磨耗極限，所以要先量直徑。|error code;speed limit
+This piston ring is past its [wear limit], and oil is leaking around it.|這個活塞環已經超過磨耗極限，油正從旁邊漏出來。|speed limit;hour meter
+A red line on the tire shows the [wear limit]; below it, the tire is not safe.|輪胎上的紅線標示磨耗極限，低於這條線輪胎就不安全。|speed limit;nameplate
+The gear teeth are 0.3 mm thinner now, but still within the [wear limit].|齒輪的齒現在薄了 0.3 mm，但仍在磨耗極限內。|credit limit;deadline
+What is the [wear limit] for this belt, and how do I measure it?|這條皮帶的磨耗極限是多少？要怎麼量？|age limit;credit limit
+
+@inspection interval|n.|點檢週期|2
+We shortened the [inspection interval] from six months to three because the crane is old.|因為天車老舊，我們把點檢週期從六個月縮短為三個月。|inspection report;serial number
+What [inspection interval] do you recommend for the hoses: every month or every year?|軟管你建議的點檢週期是多久？每個月還是每年？|inspection report;wear limit
+The [inspection interval] for this press is 500 working hours.|這台壓床的點檢週期是 500 個工作小時。|parts list;error code
+With such a long [inspection interval], nobody noticed the crack for almost a year.|點檢週期這麼長，將近一年都沒有人發現那道裂縫。|parts list;error code
+Machines that run day and night need a shorter [inspection interval] than those used once a week.|日夜運轉的機器，點檢週期要比一週只用一次的機器短。|user manual;access panel
+The law sets the [inspection interval] for elevators at one year or less.|法律規定電梯的點檢週期為一年以內。|error code;wear limit
+
+@corrective maintenance|n.|事後保養；矯正維修|2
+[Corrective maintenance] is done after a machine fails, not before.|事後保養是在機器故障之後才做的，不是之前。|commissioning;preventive maintenance
+Fixing a pump that has already broken down is an example of [corrective maintenance].|修理已經壞掉的泵浦，就是事後保養的例子。|preventive maintenance;commissioning
+We spend too much on [corrective maintenance] because we wait until parts break.|我們花太多錢在事後保養上，因為總是等到零件壞了才處理。|training;preventive maintenance
+Better daily checks reduced [corrective maintenance], as fewer machines broke down suddenly.|每天的檢查做得更好，突然故障的機器變少，事後保養也減少了。|satisfaction;customer service
+For a cheap fan, [corrective maintenance] is fine: just repair it when it stops.|便宜的風扇用事後保養就好，停了再修。|predictive maintenance;commissioning
+The motor burned out last night, so the team did [corrective maintenance] until morning.|馬達昨晚燒掉了，所以團隊做矯正維修做到早上。|predictive maintenance;customer service
+
+@condition monitoring|n.|狀態監測|2
+With [condition monitoring], sensors measure vibration and warn us before the bearing fails.|有了狀態監測，感測器會量測振動，在軸承損壞前就警告我們。|corrective maintenance;proof of purchase
+[Condition monitoring] uses live data, such as oil temperature, to watch a machine's health.|狀態監測利用油溫等即時資料，觀察機器的健康狀況。|commissioning;customer service
+Thanks to [condition monitoring], we saw the motor getting hotter every day and changed it in time.|多虧狀態監測，我們看到馬達一天比一天熱，及時把它換掉。|corrective maintenance;training
+The [condition monitoring] system checks the gearbox every second and sends the data to the cloud.|狀態監測系統每秒檢查齒輪箱，並把資料傳到雲端。|corrective maintenance;after-sales
+Without [condition monitoring], we only learn about a problem when the machine stops.|沒有狀態監測，我們要等到機器停了才知道有問題。|corrective maintenance;proof of purchase
+We put ten sensors on the turbine for [condition monitoring] around the clock.|我們在渦輪機上裝了十個感測器，全天候進行狀態監測。|customer service;commissioning
+
+@stopgap|n.|權宜之計；臨時措施|2
+The tape on the hose is only a [stopgap] until the new one arrives tomorrow.|軟管上的膠帶只是權宜之計，明天新的就到了。|warranty;milestone
+As a [stopgap], we borrowed a pump from another line for two days.|我們先從另一條產線借了一台泵浦用兩天，當作臨時措施。|souvenir;symptom
+Renting a generator is a [stopgap], not a long-term answer to the power problem.|租發電機只是權宜之計，不是解決電力問題的長久之道。|symptom;tradition
+This program was meant to be a [stopgap], yet we are still using it ten years later.|這個程式本來只是權宜之計，十年後我們卻還在用。|warranty;souvenir
+The retired manager came back as a [stopgap] while the company looked for a new one.|公司在找新經理的期間，退休的經理暫時回來代理。|souvenir;milestone
+We need a real solution, because another [stopgap] will not last through the winter.|我們需要真正的解決方案，因為再來一個權宜之計也撐不過冬天。|deadline;symptom
+
+@quick fix|n.|應急的處理方法|2
+Hitting the machine is a [quick fix], but the real problem will come back.|敲一敲機器可以應急，但真正的問題還是會再出現。|root cause;safety rule
+There is no [quick fix] for this fault; the repair will take at least two weeks.|這個故障沒有速成的解法，維修至少要兩週。|safety rule;final report
+I used tape as a [quick fix], and it held just long enough to get us home.|我用膠帶應急，剛好撐到我們回家。|proof of purchase;safety rule
+Restarting the server was a [quick fix] that got us through the day, not a real cure.|重開伺服器只是讓我們撐過那天的應急辦法，不是真正的解決之道。|final report;root cause
+Losing weight takes months, so don't believe ads that promise a [quick fix].|減重要花好幾個月，不要相信保證速效的廣告。|time limit;final report
+The boss wanted a [quick fix] today and a proper repair next week.|老闆要今天先應急處理，下週再好好維修。|time limit;room key
+
+@knowledge base|n.|知識庫|2
+Search our online [knowledge base] first; it has answers to over 500 common problems.|請先搜尋我們的線上知識庫，裡面有超過 500 個常見問題的解答。|tool kit;spare part
+After each repair, engineers write what they learned in the [knowledge base] so others can find it.|每次維修後，工程師會把學到的東西寫進知識庫，讓其他人查得到。|service fee;access panel
+The new technician found the solution by typing the error code into the [knowledge base].|新來的技術員把錯誤代碼輸入知識庫，就找到了解決方法。|power cord;hour meter
+Articles in our [knowledge base] are updated whenever a new fault is found.|只要發現新的故障，我們知識庫裡的文章就會更新。|repair kit;service center
+When Mr. Lin retired, his thirty years of notes became part of the company's [knowledge base].|林先生退休後，他三十年的筆記成為公司知識庫的一部分。|control panel;warranty period
+The [knowledge base] is full of old articles, so people can't find the right answers.|知識庫裡塞滿舊文章，大家找不到正確的答案。|service fee;tool kit
+
+@first-time fix rate|n.|一次修復率|2
+Our [first-time fix rate] is 85%, so only 15 of 100 jobs need a second visit.|我們的一次修復率是 85%，所以 100 件工作只有 15 件要去第二趟。|exchange rate;scrap rate
+Bringing the right parts improves the [first-time fix rate], because no one has to come back.|帶對零件可以提高一次修復率，因為不必再跑一趟。|scrap rate;interest rate
+The [first-time fix rate] fell because technicians often arrived without the right tools.|一次修復率下降，因為技術員常常沒帶對工具就到場。|exchange rate;birth rate
+A high [first-time fix rate] means that most machines are repaired in a single visit.|一次修復率高，表示大部分機器一趟就能修好。|failure rate;interest rate
+To raise our [first-time fix rate], we ask customers to send photos before the visit.|為了提高一次修復率，我們會請客戶在到訪前先傳照片。|failure rate;exchange rate
+Which technician has the best [first-time fix rate], and how often does he need a second trip?|哪位技術員的一次修復率最高？他多常需要跑第二趟？|exchange rate;birth rate
+
+@goodwill|n.|善意；商譽|2
+The warranty had ended, but we repaired the pump for free as a gesture of [goodwill].|保固已經過了，但我們還是免費修好泵浦，以示善意。|expiration;damage
+Free coffee costs little and creates a lot of [goodwill] among our customers.|免費咖啡花不了多少錢，卻能贏得顧客很多好感。|liability;damage
+One rude phone call can destroy the [goodwill] that took ten years to build.|一通無禮的電話，就可能毀掉花了十年建立的商譽。|complaint;misuse
+The two teams shook hands in a spirit of [goodwill] before the game.|比賽前，兩隊本著友好的精神握手。|liability;revenge
+As a sign of [goodwill], the supplier gave us an extra 5% discount.|為了表示善意，供應商多給了我們 5% 折扣。|anger;misuse
+The company kept its customers' [goodwill] by replacing every faulty unit quickly.|公司迅速更換每一台不良品，保住了客戶的好感。|complaint;wear and tear
+
+@satisfaction survey|n.|滿意度調查|2
+Please fill out this short [satisfaction survey] and tell us how we did.|請填寫這份簡短的滿意度調查，告訴我們表現如何。|user manual;service fee
+In our [satisfaction survey], 92% of customers said they were happy with the repair.|在我們的滿意度調查中，92% 的客戶表示對維修感到滿意。|warranty period;site survey
+The hotel emailed me a [satisfaction survey] with ten questions about my stay.|飯店寄電子郵件給我，附上一份滿意度調查，問了十題關於住宿的問題。|room key;floor plan
+Low scores in the [satisfaction survey] showed that people were unhappy with our response time.|滿意度調查的低分顯示，大家對我們的回應時間不滿意。|parts list;maintenance log
+We send every customer a [satisfaction survey] one week after the service visit.|我們在到府維修一週後，會寄滿意度調查給每位客戶。|hour meter;spare part
+Only a few customers answered the [satisfaction survey], so we made it shorter.|只有少數客戶回覆滿意度調查，所以我們把它縮短了。|hour meter;user manual
+
+@clunk|n./v.|（機器）哐噹聲|2
+I heard a loud [clunk] when the heavy steel door closed.|厚重的鋼門關上時，我聽到很大的哐噹一聲。|whisper;smell
+There is a [clunk] from the front wheel every time I hit a bump.|每次壓過坑洞，前輪就會傳來哐噹聲。|whisper;puncture
+The gearbox [clunks] once each time the driver changes gears.|駕駛每次換檔，齒輪箱就會哐噹一聲。|whisper;leak
+Something heavy fell off the shelf and landed on the metal floor with a [clunk].|有個重物從架上掉下來，哐噹一聲落在金屬地板上。|sigh;hiss
+The press stopped with a [clunk], and we found a broken bolt under the ram.|壓床哐噹一聲停了下來，我們在滑塊下方找到一支斷掉的螺栓。|sigh;smell
+The old elevator [clunked] to a stop between the second and third floors.|老電梯哐噹一聲，停在二樓和三樓之間。|leak;evaporate
+
+@squeal|v./n.|（皮帶、煞車）尖銳聲|2
+The brakes [squeal] so loudly that people turn and look at my car.|煞車尖叫得太大聲，路人都轉頭看我的車。|leak;overheat
+A loose fan belt often makes a high-pitched [squeal] when you start the engine.|風扇皮帶鬆了，發動引擎時常會發出尖銳刺耳的聲音。|stain;thud
+Tires [squealed] as the taxi turned the corner too fast.|計程車轉彎太快，輪胎發出尖銳的聲音。|whisper;deflate
+We tightened the belt, and the [squeal] that hurt our ears stopped at once.|我們把皮帶調緊，刺耳的尖銳聲馬上就消失了。|leak;smell
+The motor is quiet now, but the old belt used to [squeal] every morning.|馬達現在很安靜，但舊皮帶以前每天早上都會吱吱尖叫。|whisper;rust
+Put a drop of oil on the wheel, or it will [squeal] and wake the baby.|在輪子上滴一滴油，不然它會發出尖銳聲把寶寶吵醒。|evaporate;rust
+
+@chatter|n./v.|（機器）震顫；抖動|2|mfg
+The tool began to [chatter] and left small waves on the surface of the part.|刀具開始震顫，在工件表面留下細小的波紋。|leak;rust
+To stop the [chatter], we made the boring bar shorter and stiffer.|為了消除震刀，我們把搪孔刀桿改得更短、更有剛性。|leak;rust
+The long, thin cutter [chattered] and gave the steel a rough finish.|那支又長又細的刀具產生震顫，讓鋼材表面變得粗糙。|evaporate;melt
+Lowering the spindle speed usually reduces [chatter] and makes the cut quieter.|降低主軸轉速通常可以減少震刀，切削聲也會比較小。|coolant;rust
+A relief valve may [chatter] noisily when its spring is too weak.|溢流閥的彈簧太弱時，可能會震顫並發出噪音。|rust;evaporate
+You can see [chatter] marks on the shaft where the tool vibrated.|軸上刀具振動過的地方，可以看到震刀紋。|adhesive;paint
+The long, thin tool began to [chatter] and left wavy marks on the surface.|細長的刀具開始震顫，在表面留下波浪狀的刀痕。|cool;shrink
+Reduce the depth of cut or change the speed to stop the [chatter].|減少切深或改變轉速，就能消除震顫。|leak;supply
+You can hear the [chatter] when the boring bar is too long and vibrates in the hole.|搪孔刀桿太長、在孔內振動時，就聽得到震顫聲。|coolant;color
+
+@hum#2|v./n.|（機器）嗡嗡作響|2
+The transformer [hums] quietly all day, like a bee behind the wall.|變壓器整天小聲地嗡嗡作響，像牆後面有隻蜜蜂。|leak;drip
+The motor just [hums] but doesn't turn, so check the capacitor.|馬達只會嗡嗡叫卻不轉，請檢查電容。|explode;leak
+I can hear the low [hum] of the refrigerator when the house is quiet.|屋裡安靜的時候，我聽得到冰箱低沉的嗡嗡聲。|flash;smell
+The [hum] in the speakers comes from a bad ground wire.|喇叭裡的嗡嗡聲來自接地不良的線。|crack;stain
+After we fixed the server room fan, it [hummed] softly instead of rattling.|我們修好機房的風扇後，它只輕聲嗡嗡作響，不再喀喀響。|crash;drip
+Once the power was back, the machines began to [hum] again.|電力一恢復，機器又開始嗡嗡作響。|melt;evaporate

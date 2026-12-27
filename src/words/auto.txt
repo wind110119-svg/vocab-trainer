@@ -79,6 +79,7 @@ The chamber was [pumped down] overnight, and the pressure was low enough by morn
 If the O-ring is damaged, you cannot [pump down] the chamber to the right pressure.|如果 O 型環損壞，就無法把腔體抽到正確的壓力。|look into;hand out
 A chamber full of water vapor takes much longer to [pump down].|充滿水氣的腔體要花更久的時間才能抽到真空。|hang up;sign for
 The larger the chamber, the longer it takes to [pump down].|腔體越大，抽真空所需的時間就越長。|show up;log out
+
 @vent#2|v.|破真空（通入氣體，讓腔體回到大氣壓）|2|semi
 [Vent] the chamber with nitrogen before you open the door, or the door will not move.|開門前先通入氮氣破真空，不然門會打不開。|polish;lubricate
 We had to [vent] the chamber to take out the broken wafer.|我們必須破真空，才能取出破掉的晶圓。|weld;transmit
@@ -189,13 +190,16 @@ Heating is the quickest way to [degas] a metal part, because the gas leaves fast
 The first chamber only [degasses] the wafers; the film is added in the next one.|第一個腔體只負責晶圓除氣，薄膜是在下一個腔體才鍍上去。|paint;sell
 If you do not [degas] the oil, tiny air bubbles will come out when the pressure drops.|如果不替油除氣，壓力下降時就會跑出小氣泡。|freeze;contaminate
 
-@purge#2|v./n.|（用氣體）吹淨；沖吹|2|semi
+@purge#2|v./n.|（用氣體）吹淨；沖吹|2|semi,hyd
 [Purge] the gas line with nitrogen for five minutes before you disconnect it.|拆開氣體管線之前，先用氮氣吹淨五分鐘。|solder;stretch
 A nitrogen [purge] keeps moisture away from the wafers while they wait in the box.|晶圓在盒中等待時，氮氣吹淨能讓濕氣遠離它們。|vacuum;footprint
 We [purge] the chamber several times to remove the last of the toxic gas.|我們把腔體吹淨好幾次，以除去最後殘留的有毒氣體。|overload;paint
 Air must be [purged] from the pipe before hydrogen flows in, or it may explode.|通入氫氣之前，必須先把管內的空氣吹淨，否則可能爆炸。|inject;label
 After the first gas, a short [purge] clears the chamber for the second one.|第一種氣體之後，短暫的吹淨會把腔體清空，好讓第二種氣體進來。|vibration;inspection
 The control box is [purged] with clean air, so no flammable gas can collect inside.|控制箱用乾淨空氣持續吹淨，所以裡面不會積存可燃氣體。|weld;overheat
+[Purge] the air line for a minute to blow out the water before you connect the valve.|接上閥之前，先把空氣管路吹淨一分鐘，把水吹出來。|bend;paint
+After cutting the tube, we [purged] it with dry nitrogen to remove the metal dust.|切完管子後，我們用乾燥氮氣沖吹，把金屬粉塵清掉。|weld;measure
+A short air [purge] cleans the nozzle after each cycle, so dirt cannot build up.|每個循環結束後，短暫的吹氣會把噴嘴清乾淨，髒污就不會累積。|leak;bubble
 
 @gate valve|n.|閘閥（用平板滑動開關的閥）|2|semi
 A flat plate slides across the opening to close the [gate valve].|一片平板滑過開口，把閘閥關閉。|check valve;ball valve
@@ -779,13 +783,16 @@ A [six-axis robot] costs more than a SCARA, but it can work at any angle.|六軸
 Bolt the [six-axis robot] to the floor firmly, because it shakes when it moves fast.|六軸機器人要牢牢鎖在地上，因為快速移動時會晃動。|teach pendant;AGV
 Each joint of the [six-axis robot] has its own servo motor and brake.|六軸機器人的每個關節都有自己的伺服馬達和煞車。|conveyor;turntable
 
-@cobot|n.|協作型機器人（可和人一起工作的機器人）|2|mfg
+@cobot|n.|協作型機器人（可和人一起工作的機器人）|2|mfg,safety
 A [cobot] can work next to people without a safety fence.|協作型機器人不用安全圍籬，就能在人旁邊工作。|spindle;press brake
 If the [cobot] touches a person, it stops at once.|協作型機器人一碰到人就會立刻停下。|flywheel;conveyor
 You can teach the [cobot] by pulling its arm to each position by hand.|你可以用手把協作型機器人的手臂拉到每個位置來教導它。|forklift;AGV
 The [cobot] moves slowly, so a normal robot is better for high-speed work.|協作型機器人動作慢，所以高速作業比較適合用一般機器人。|screw;pallet
 The word "[cobot]" is short for "collaborative robot".|「cobot」這個字是「collaborative robot」的縮寫。|EFEM;gantry
 The operator puts in the clips while the [cobot] next to her tightens the screws.|操作員裝上卡扣，旁邊的協作型機器人則負責鎖螺絲。|pallet;signal tower
+A [cobot] can work next to people without a fence because it stops when it touches someone.|協作型機器人碰到人就會停下來，所以不需圍欄就能在人旁邊工作。|crane;furnace
+Even with a [cobot], do a risk assessment, because the tool on its arm may be sharp.|即使是協作型機器人，也要做風險評估，因為手臂上的工具可能很銳利。|furnace;conveyor
+The [cobot] moves slowly and with little force, so it will not hurt the worker beside it.|協作型機器人動作慢、力道小，不會傷到旁邊的作業員。|explosion;furnace
 
 @joint|n.|關節；接合處|1|mech,med
 The robot arm bends at each [joint], just like a human elbow.|機械手臂在每個關節處彎曲，就像人的手肘一樣。|cable;frame
@@ -838,7 +845,7 @@ Tilt the tool by five degrees to keep the arm away from the [singularity].|把�
 A stretched-out arm is in a [singularity]: it cannot reach any farther.|完全伸直的手臂處於奇異點，已經無法再往前伸了。|gearbox;warranty
 The simulation showed a [singularity] on the path, so we added another waypoint.|模擬顯示路徑上有奇異點，所以我們多加了一個路徑點。|discount;footprint
 
-@collision|n.|碰撞；相撞|2|safety,math,car
+@collision|n.|碰撞；相撞|2|safety,math,car,drawing
 The simulation shows a [collision] between the gripper and the machine door.|模擬顯示夾爪和機器的門會發生碰撞。|gearbox;permit
 After the [collision], the robot was no longer accurate and had to be calibrated again.|碰撞之後，機器人不再精準，必須重新校正。|warranty;breakfast
 A sensor in the wrist feels a [collision] and stops the arm in milliseconds.|手腕裡的感測器會感覺到碰撞，在幾毫秒內停住手臂。|discount;smell
@@ -851,6 +858,9 @@ A soft bumper makes the [collision] last longer, so the force is smaller.|柔軟
 The [collision] pushed the small car ten meters down the road.|那次撞擊把小車往前推了十公尺。|parking;detour
 A camera warns the driver and brakes to avoid a [collision] with the car ahead.|攝影機會警告駕駛並自動煞車，避免撞上前車。|shortcut;tune-up
 After the [collision], both drivers got out and called the police.|兩車相撞後，雙方駕駛都下車報警。|test drive;car wash
+Move the arm in CAD to check for a [collision] with the frame.|在 CAD 裡移動手臂，檢查會不會和機架碰撞。|tolerance;discount
+The software turns the two parts red when there is a [collision] between them.|兩個零件發生碰撞時，軟體會把它們變成紅色。|discount;quotation
+To avoid a [collision], the door must open before the robot moves in.|為了避免碰撞，在機器人進入之前，門必須先打開。|connection;signature
 
 @force sensor|n.|力感測器|2|elec
 The [force sensor] in the wrist tells the robot how hard it is pushing.|手腕上的力感測器告訴機器人自己推得多用力。|barcode;light source
@@ -1259,13 +1269,16 @@ Emergency stop circuits must be [fail-safe], so a broken wire also stops the mac
 A gas valve that stays open after a power failure is not [fail-safe], because gas keeps flowing.|停電後仍保持開啟的氣體閥並不是失效安全的，因為氣體會一直流出。|dangerous;handmade
 Elevators are [fail-safe]: when the rope breaks, the brakes grab the rails.|電梯是失效安全的：纜繩斷掉時，煞車會夾住導軌。|risky;outdated
 
-@redundant|adj.|備援的（多一套以防故障）；多餘的|3|it
+@redundant|adj.|備援的（多一套以防故障）；多餘的|3|it,adj
 The server has two [redundant] power supplies, so one can fail without stopping it.|伺服器有兩個備援電源，所以壞掉一個也不會停機。|broken;empty
 A [redundant] sensor checks the first one and warns us if they disagree.|備援感測器會核對第一個感測器，兩者不一致時會警告我們。|damaged;obsolete
 Planes have [redundant] control systems, because one failure must not cause a crash.|飛機有備援的控制系統，因為單一故障絕不能造成墜機。|faulty;unsafe
 We made the cooling pump [redundant]: if one stops, the other starts at once.|我們把冷卻泵浦做成備援：一台停了，另一台馬上啟動。|noisy;portable
 Delete the [redundant] step, because the same check is done later.|把多餘的步驟刪掉，因為後面會做同樣的檢查。|crucial;missing
 The word "return" makes "back" [redundant] in the sentence "Please return back the form."|在「Please return back the form.」這句裡，有了 return，back 就是多餘的。|necessary;polite
+Our network has a [redundant] line, so the internet still works if one is cut.|我們的網路有備援線路，所以斷了一條還是能上網。|single;broken
+The last sentence is [redundant]; it only repeats what you said in the first one.|最後一句是多餘的，只是重複你第一句說過的話。|essential;original
+The two forms ask for the same data, so remove the [redundant] one.|兩張表單要填的資料一樣，所以把多餘的那張刪掉。|necessary;useful
 
 @programmable|adj.|可程式的；可設定程式的|2|elec,it
 PLC is short for "[programmable] logic controller".|PLC 是「可程式邏輯控制器」的縮寫。|disposable;hydraulic
@@ -1478,3 +1491,211 @@ They sell [high-end] watches that cost more than a car.|他們賣的是比車還
 The [high-end] camera is too good for this simple job, so buy the basic one.|這項簡單的工作用高階相機太浪費了，買基本款就好。|broken;faulty
 We moved from cheap parts to [high-end] machines to earn more profit.|我們從便宜的零件轉做高階機器，以賺取更多利潤。|cheap;outdated
 This chip is used in [high-end] phones, not in the cheapest ones.|這款晶片用在高階手機，而不是最便宜的手機。|entry-level;broken
+
+@industrial robot|n.|工業機器人|1
+The [industrial robot] welds car doors all day without getting tired.|工業機器人整天焊接車門，不會累。|vacuum pump;barcode reader
+An [industrial robot] has a strong arm with several joints and a tool at the end.|工業機器人有一支強壯的手臂，上面有好幾個關節，末端裝著工具。|air compressor;encoder
+We bought an [industrial robot] to pick up heavy castings and put them in the lathe.|我們買了一台工業機器人，用來拿起沉重的鑄件，放進車床。|encoder;air dryer
+Stay away from the [industrial robot], because its arm moves fast and cannot see you.|請遠離工業機器人，因為它的手臂動得很快，而且看不到你。|control panel;safety fence
+Teach the [industrial robot] each point by moving its arm with the teach pendant.|用教導器移動工業機器人的手臂，教它每一個點位。|light curtain;vacuum gauge
+Three [industrial robots] paint the car body, each arm holding its own spray gun.|三台工業機器人替車身噴漆，每支手臂各拿一把噴槍。|light curtain;touch screen
+
+@control system|n.|控制系統|1
+The [control system] reads the sensors and decides when to open each valve.|控制系統讀取感測器，決定何時打開各個閥。|safety fence;air tank
+If the [control system] fails, no commands reach the motors and nothing moves.|控制系統一旦故障，指令就傳不到馬達，什麼都不會動。|safety fence;nameplate
+We replaced the old relays with a PLC-based [control system].|我們用以 PLC 為主的控制系統取代舊的繼電器。|foundation;conveyor belt
+A closed-loop [control system] compares the real position with the target and corrects the error.|閉迴路控制系統會比較實際位置和目標位置，並修正誤差。|safety door;vacuum chamber
+Our software engineers wrote the code for the [control system] of the press.|我們的軟體工程師為這台壓床的控制系統寫了程式。|hydraulic oil;machine base
+The [control system] keeps the oven at 180°C by turning the heater on and off.|控制系統藉由開關加熱器，讓烤箱保持在 180°C。|barcode reader;viewport
+
+@vision system|n.|視覺系統|2
+The [vision system] uses two cameras to find each part on the belt.|視覺系統用兩台相機找出輸送帶上的每個零件。|force sensor;vacuum pump
+Poor lighting makes it hard for the [vision system] to see the edges of the part.|光線不好時，視覺系統很難看清零件的邊緣。|cooling system;pallet changer
+The [vision system] takes a picture of every label and rejects those with wrong letters.|視覺系統會拍下每張標籤，把字母錯誤的剔除。|cooling system;load cell
+Clean the camera lens, or the [vision system] will not recognize the marks.|請把相機鏡頭擦乾淨，不然視覺系統認不出這些標記。|hydraulic system;force sensor
+With a [vision system], the robot can see parts that lie in any position.|有了視覺系統，機器人就看得到以任何姿勢擺放的零件。|cooling system;gearbox
+The [vision system] checks the color and shape of 300 bottles a minute.|視覺系統每分鐘檢查 300 個瓶子的顏色和形狀。|hydraulic system;pallet changer
+
+@safety door|n.|安全門|2
+The machine stops at once when someone opens the [safety door].|只要有人打開安全門，機器就會立刻停止。|touch screen;signal tower
+Close the [safety door] before you press start, or the spindle will not turn.|按下啟動前請關上安全門，否則主軸不會轉動。|signal tower;teach pendant
+A switch on the [safety door] tells the controller whether it is open or closed.|安全門上的開關會告訴控制器門是開著還是關著。|signal tower;machine base
+The [safety door] stays locked until the spindle stops, so nobody can reach inside.|主軸停止之前安全門會一直鎖住，所以沒有人能把手伸進去。|nameplate;signal tower
+The technician walked into the robot cell through the [safety door].|技術員從安全門走進機器人工作區。|cable carrier;control panel
+A hinge on the [safety door] is bent, so it does not close fully.|安全門的一個鉸鏈彎了，所以關不緊。|push button;light curtain
+
+@automatic mode|n.|自動模式|2
+In [automatic mode], the machine runs the whole cycle without an operator.|在自動模式下，機器不需要操作員就能跑完整個循環。|manual mode;sleep mode
+Switch to [automatic mode], and the robot will repeat the program by itself.|切換到自動模式，機器人就會自己重複執行程式。|manual mode;sleep mode
+In [automatic mode], each part is loaded and cut with no buttons to press.|在自動模式下，每個零件都會自動上料和切削，不必按任何按鈕。|manual mode;energy-saving mode
+We ran the line in [automatic mode] all night, and nobody had to touch it.|我們讓產線用自動模式跑了一整夜，沒有人需要動手。|manual mode;teach mode
+Never enter the cell in [automatic mode], because the robot may move at full speed.|自動模式下千萬不要進入工作區，因為機器人可能會全速移動。|sleep mode;teach mode
+The light is green in [automatic mode] and yellow when you move the axes by hand.|自動模式時燈是綠色，用手動方式移動各軸時是黃色。|manual mode;teach mode
+
+@manual mode|n.|手動模式|2
+In [manual mode], the axis moves only while you hold down the button.|在手動模式下，只有按住按鈕時軸才會移動。|automatic mode;sleep mode
+Use [manual mode] to move the robot slowly to the first point yourself.|用手動模式自己慢慢把機器人移到第一個點。|automatic mode;sleep mode
+The sensor failed, so we put the gate in [manual mode] and opened it by hand.|感測器故障，所以我們把閘門切到手動模式，用手打開。|automatic mode;energy-saving mode
+In [manual mode], the operator has to press a button for every single step.|在手動模式下，操作員每一個步驟都要按一次按鈕。|automatic mode;production mode
+Switch from automatic to [manual mode] before you turn the handwheel.|轉動手輪之前，先從自動切換到手動模式。|production mode;sleep mode
+The robot moves slowly in [manual mode], so the person beside it has time to react.|機器人在手動模式下動得很慢，旁邊的人才有時間反應。|automatic mode;production mode
+
+@machine builder|n.|設備製造商|1
+The [machine builder] will finish assembling our new press in May and then ship it.|設備製造商會在五月組裝好我們的新壓床，然後出貨。|insurance company;end user
+Ask the [machine builder] for the drawings, because it designed and made this lathe.|請向設備製造商要圖面，因為這台車床是他們設計和製造的。|insurance company;end user
+As a [machine builder], we design and make presses for car factories.|我們是設備製造商，為汽車廠設計和製造壓床。|freight forwarder;travel agency
+The [machine builder] puts its own name and the year of manufacture on the nameplate.|設備製造商會在銘牌上標示自己的名稱和製造年份。|end user;freight forwarder
+Several [machine builders] buy our cylinders and fit them into their new presses.|有好幾家設備製造商買我們的油缸，裝到他們的新壓床上。|travel agency;insurance company
+The CE mark means that the [machine builder] followed the rules when making the machine.|CE 標誌表示設備製造商在製造機器時遵守了規定。|end user;travel agency
+
+@motion controller|n.|運動控制器|2
+The [motion controller] tells each servo motor how far and how fast to move.|運動控制器告訴每顆伺服馬達要移動多遠、多快。|vacuum gauge;power supply
+The [motion controller] keeps the X and Y axes in step to cut a perfect circle.|運動控制器讓 X 軸和 Y 軸同步，切出完美的圓。|temperature controller;air dryer
+One [motion controller] can run eight axes at the same time.|一台運動控制器可以同時控制八個軸。|temperature controller;barcode reader
+Load the new speed and position values into the [motion controller].|把新的速度和位置數值載入運動控制器。|linear guide;machine base
+The encoder sends the position of the motor back to the [motion controller].|編碼器把馬達的位置回傳給運動控制器。|temperature controller;air filter
+The axis stood still, because the [motion controller] never sent a command to the drive.|這個軸沒有動，因為運動控制器根本沒有送指令給驅動器。|linear guide;machine base
+
+@rotary table|n.|旋轉平台|2
+The [rotary table] turns the part 90 degrees so that the drill can reach the next side.|旋轉平台把零件轉 90 度，讓鑽頭能加工下一面。|linear stage;vacuum gauge
+Fix the part on the [rotary table] and turn it 60 degrees after each slot.|把零件固定在旋轉平台上，每銑一條槽就轉 60 度。|linear stage;conveyor belt
+The [rotary table] has a scale in degrees around its edge.|旋轉平台的邊緣有一圈角度刻度。|linear stage;slit valve
+The ring spins slowly on the [rotary table] while the tool cuts it.|圓環在旋轉平台上慢慢轉動，刀具同時進行切削。|linear guide;conveyor belt
+A worm gear inside the [rotary table] makes it turn in a circle.|旋轉平台裡的蝸桿蝸輪使它轉圈。|linear stage;light curtain
+The machine has three straight axes, and the [rotary table] adds a fourth one for turning.|這台機器有三個直線軸，旋轉平台再增加第四個旋轉用的軸。|linear stage;touch screen
+
+@linear stage|n.|線性平台；直線滑台|2
+The [linear stage] moves the camera back and forth in a straight line.|線性平台讓相機沿直線來回移動。|rotary table;gearbox
+A ball screw moves the [linear stage] 300 mm from left to right.|滾珠螺桿帶動線性平台由左向右移動 300 mm。|rotary table;signal tower
+This [linear stage] has a travel of 200 mm, but it cannot turn.|這個線性平台的行程是 200 mm，但不能旋轉。|rotary table;vacuum pump
+We put one [linear stage] on top of another to move the sample in X and Y.|我們把兩個線性平台疊起來，讓樣品能在 X 和 Y 方向移動。|rotary table;machine base
+The laser head is fixed, while the [linear stage] slides the plate straight under it.|雷射頭是固定的，由線性平台帶著板子直線滑過下方。|rotary table;air dryer
+Grease the rails of the [linear stage] so that it slides smoothly from end to end.|請在線性平台的滑軌上油脂，讓它從頭到尾都滑動順暢。|rotary table;signal tower
+
+@pallet changer|n.|自動棧板交換裝置|2
+The [pallet changer] takes the finished pallet out and brings the next one in.|自動棧板交換裝置把完成的棧板送出來，再把下一個送進去。|tool changer;chip conveyor
+With a [pallet changer], you load one pallet while the machine cuts parts on the other.|有了自動棧板交換裝置，就能在一個棧板上料，同時加工另一個棧板上的零件。|coolant pump;tool changer
+The [pallet changer] swaps the two pallets in only eight seconds.|自動棧板交換裝置只要八秒就能交換兩個棧板。|tool changer;barcode reader
+The machine can run all night, because its [pallet changer] holds ten pallets of parts.|這台機器可以整夜運轉，因為自動棧板交換裝置放得下十個棧板的零件。|tool changer;signal tower
+The [pallet changer] could not lift the pallet, because the load was too heavy.|自動棧板交換裝置抬不起棧板，因為負載太重了。|chip conveyor;light curtain
+Clean the bottom of each pallet, or the [pallet changer] cannot seat it correctly.|請清潔每個棧板的底面，不然自動棧板交換裝置無法把它放到定位。|barcode reader;air dryer
+
+@barcode reader|n.|條碼讀取器|2
+Point the [barcode reader] at the label and wait for the beep.|把條碼讀取器對準標籤，等它發出嗶聲。|screwdriver;teach pendant
+The [barcode reader] cannot read this label, because the black lines are scratched.|條碼讀取器讀不到這張標籤，因為黑線被刮花了。|load cell;proximity sensor
+A [barcode reader] over the conveyor scans each box and sends its number to the computer.|輸送帶上方的條碼讀取器掃描每個箱子，再把編號傳到電腦。|vacuum gauge;light curtain
+The [barcode reader] turns the black and white lines into a part number.|條碼讀取器把黑白線條轉換成料號。|vacuum gauge;load cell
+Instead of typing the long number, the operator scans it with a [barcode reader].|操作員不用輸入那串長號碼，而是用條碼讀取器掃描。|caliper;screwdriver
+Keep the label facing up so that the [barcode reader] can see it.|標籤要朝上，條碼讀取器才看得到。|temperature sensor;signal tower
+
+@safety fence|n.|安全圍籬|2
+A [safety fence] two meters high around the robot keeps people out.|機器人周圍有兩公尺高的安全圍籬，防止人員進入。|warning label;conveyor belt
+Nobody can walk into the cell, because the [safety fence] closes off all four sides.|沒有人能走進工作區，因為安全圍籬把四面都圍了起來。|signal tower;start button
+The [safety fence] is made of steel posts and wire mesh.|安全圍籬是用鋼柱和鐵絲網做的。|touch screen;nameplate
+Do not climb over the [safety fence]; use the door instead.|不要翻越安全圍籬，請走門。|warning light;start button
+The robot dropped a part, but the [safety fence] kept it from hitting anyone outside.|機器人掉了一個零件，但安全圍籬擋住了它，沒有打到外面的人。|warning label;signal tower
+Some cobots work beside people, but this fast robot needs a [safety fence] around it.|有些協作機器人能在人旁邊工作，但這台高速機器人周圍需要安全圍籬。|power supply;nameplate
+
+@start button|n.|啟動按鈕|2
+Press the green [start button], and the machine begins to run.|按下綠色的啟動按鈕，機器就會開始運轉。|emergency stop;signal tower
+Nothing happened when I pushed the [start button], because the power was off.|我按了啟動按鈕卻沒反應，因為電源沒開。|safety fence;nameplate
+Hold both [start buttons] with two hands to make the press come down.|用雙手同時按住兩個啟動按鈕，壓床才會下壓。|warning light;emergency stop
+After you load the parts, press the [start button] to begin the cycle.|上料之後，按下啟動按鈕開始循環。|emergency stop;safety fence
+Put a cover over the [start button], so nobody turns the machine on by accident.|在啟動按鈕上加個蓋子，以免有人不小心把機器打開。|emergency stop;nameplate
+The [start button] is green, and the stop button next to it is red.|啟動按鈕是綠色的，旁邊的停止按鈕是紅色的。|nameplate;emergency stop
+
+@absolute accuracy|n.|絕對精度|2
+The robot always returns to one spot, but poor [absolute accuracy] puts that spot 2 mm off target.|機器人每次都回到同一個點，但絕對精度差，那個點離目標有 2 mm。|repeatability;payload
+A laser tracker measures the robot's [absolute accuracy] against known points in the room.|雷射追蹤儀以室內的已知點為基準，量測機器人的絕對精度。|payload;cycle time
+Points that come from CAD need good [absolute accuracy], because nobody teaches them by hand.|來自 CAD 的點位需要良好的絕對精度，因為沒有人工教導。|payload;holding torque
+After calibration, the [absolute accuracy] of the robot improved from 2 mm to 0.3 mm.|校正之後，機器人的絕對精度從 2 mm 提升到 0.3 mm。|payload;uptime
+[Absolute accuracy] tells you how close the robot gets to the commanded position.|絕對精度表示機器人能多接近指令要求的位置。|cycle time;repeatability
+A heavy tool bends the arm, so its [absolute accuracy] gets worse and the tip misses the target.|沉重的工具使手臂下彎，所以絕對精度變差，尖端會偏離目標。|frame rate;scan time
+
+@force control|n.|力控制|2
+With [force control], the robot presses the polishing pad down at a steady 20 newtons.|有了力控制，機器人能以穩定的 20 牛頓壓住拋光墊。|speed control;temperature control
+[Force control] lets the robot feel when the pin touches the edge of the hole.|力控制讓機器人感覺到銷碰到孔的邊緣。|temperature control;speed control
+The press uses [force control] and stops pushing when the load reaches 50 kN.|這台壓床使用力控制，負載達到 50 kN 時就停止下壓。|position control;temperature control
+Without [force control], the gripper would squeeze the egg too hard and break it.|沒有力控制，夾爪會把蛋夾得太緊而夾破。|temperature control;image processing
+Grinding needs [force control], because the robot must push equally hard on every curve.|研磨需要力控制，因為機器人在每個曲面都要用同樣的力道壓。|temperature control;edge detection
+A sensor in the wrist measures newtons, which makes [force control] possible.|手腕上的感測器能量測牛頓數，因此可以做到力控制。|position control;template matching
+
+@collision detection|n.|碰撞偵測|2
+[Collision detection] stops the robot as soon as its arm hits something.|機器人手臂一撞到東西，碰撞偵測就會讓它停下來。|edge detection;interpolation
+Thanks to [collision detection], the arm stopped when it bumped into the fixture.|多虧有碰撞偵測，手臂撞到治具時就停了下來。|image processing;autofocus
+If [collision detection] is too sensitive, the robot stops even when nothing has hit it.|碰撞偵測太靈敏時，就算沒有撞到東西，機器人也會停。|leak detection;interpolation
+Turn on [collision detection], so a crash will not badly damage the tool.|請開啟碰撞偵測，這樣撞機時工具才不會嚴重受損。|autofocus;homing
+The [collision detection] watches the motor current, which jumps when the arm hits an object.|碰撞偵測會監看馬達電流，手臂撞到物體時電流會突然升高。|edge detection;offline programming
+A cobot needs [collision detection], so it stops at once when it bumps into a person.|協作機器人需要碰撞偵測，這樣撞到人時才會立刻停止。|template matching;edge detection
+
+@offline programming|n.|離線編程|2
+With [offline programming], you write robot code on a PC while the robot keeps working.|使用離線編程，就能在電腦上寫機器人程式，機器人則繼續工作。|machine tending;force control
+[Offline programming] uses a 3D model on a computer, so the real robot need not stop.|離線編程使用電腦上的 3D 模型，所以真正的機器人不必停機。|machine tending;collision detection
+Teaching 500 points by hand takes days, so we use [offline programming] on a computer.|人工教導 500 個點要花好幾天，所以我們在電腦上做離線編程。|vibration isolation;machine tending
+In [offline programming], the robot on the screen can crash without any real damage.|在離線編程中，螢幕上的機器人就算撞機，也不會造成實際損壞。|manual mode;machine tending
+After [offline programming], send the finished code from the PC to the robot.|離線編程完成後，把寫好的程式從電腦傳到機器人。|homing;vibration isolation
+The [offline programming] software lets us plan the robot's path before the machine arrives.|離線編程軟體讓我們在機器到貨前就能規劃機器人的路徑。|vibration isolation;leak detection
+
+@error compensation|n.|誤差補償|2
+We measured the screw every 10 mm and used [error compensation] to correct its mistakes.|我們每 10 mm 量測一次螺桿，並用誤差補償修正它的偏差。|vibration isolation;machine tending
+The table stopped 5 microns short each time, so [error compensation] now adds 5 microns.|平台每次都少走 5 微米，所以現在誤差補償會加上 5 微米。|collision detection;edge detection
+With [error compensation], the controller corrects small position mistakes from the ball screw.|有了誤差補償，控制器會修正滾珠螺桿造成的微小位置偏差。|machine tending;collision detection
+[Error compensation] can fix a mistake that repeats, but not one that changes at random.|誤差補償可以修正重複出現的偏差，但無法修正隨機變化的偏差。|homing;autofocus
+The position error fell from 20 to 3 microns when we turned on [error compensation].|開啟誤差補償後，位置誤差從 20 微米降到 3 微米。|template matching;collision detection
+The spindle grows as it warms up, so thermal [error compensation] shifts the axis back.|主軸升溫時會伸長，所以熱誤差補償會把軸往回移。|insulation;conductivity
+
+@humanoid robot|n.|人形機器人|2
+The [humanoid robot] has a head, two arms, and two legs like a person.|人形機器人像人一樣，有頭、兩隻手臂和兩條腿。|SCARA robot;AGV
+A [humanoid robot] can walk up stairs that were made for people.|人形機器人能走上為人設計的樓梯。|SCARA robot;conveyor belt
+Visitors took photos with a [humanoid robot] that waved its hand and bowed.|訪客和一台會揮手、鞠躬的人形機器人合照。|rotary table;gantry
+Keeping its balance on two feet is hard for a [humanoid robot].|對人形機器人來說，用兩隻腳保持平衡很難。|SCARA robot;gantry
+The [humanoid robot] picked up the box with its ten fingers and walked away.|人形機器人用十根手指拿起箱子，然後走開。|six-axis robot;AGV
+Unlike a robot arm fixed to the floor, a [humanoid robot] walks around on two legs.|和固定在地上的機器手臂不同，人形機器人用兩條腿到處走。|palletizer;SCARA robot
+
+@pneumatic gripper|n.|氣動夾爪|2
+The [pneumatic gripper] uses compressed air to close its two fingers on the part.|氣動夾爪利用壓縮空氣，讓兩根手指夾住零件。|vacuum chuck;electric gripper
+The air tube came off, so the [pneumatic gripper] could not hold the part.|氣管脫落了，所以氣動夾爪夾不住零件。|electric gripper;lift pin
+Lower the air pressure, because the [pneumatic gripper] is squeezing the thin tube flat.|請把氣壓調低，因為氣動夾爪把薄管夾扁了。|electric gripper;vacuum gauge
+Connect two air tubes to the [pneumatic gripper], one to open it and one to close it.|把兩條氣管接到氣動夾爪，一條用來張開，一條用來閉合。|electric gripper;barcode reader
+The robot picks up each bolt with a [pneumatic gripper] that runs on air at 5 bar.|機器人用一個以 5 bar 空氣驅動的氣動夾爪拿起每顆螺栓。|ring light;teach pendant
+Air pushes a small piston inside the [pneumatic gripper] and moves its fingers.|空氣推動氣動夾爪裡的小活塞，使手指移動。|suction cup;electric gripper
+
+@harmonic drive|n.|諧波減速機|2
+A [harmonic drive] uses a thin, flexible gear to reduce speed with almost no backlash.|諧波減速機利用薄而可撓的齒輪減速，幾乎沒有背隙。|linear motor;timing belt
+The robot wrist needs a tiny gearbox with a ratio of 100 to 1, such as a [harmonic drive].|機器人手腕需要減速比 100 比 1 的小型齒輪箱，例如諧波減速機。|linear guide;ball screw
+The flexible gear in the [harmonic drive] cracked after the robot carried too much weight.|機器人負重過大之後，諧波減速機裡的可撓齒輪裂了。|linear motor;air bearing
+A [harmonic drive] has three parts: a wave generator, a flexible gear, and a stiff outer ring gear.|諧波減速機有三個部分：波產生器、可撓齒輪和剛性外齒圈。|ball screw;linear motor
+With a [harmonic drive], the motor turns 100 times while the robot joint turns once.|使用諧波減速機時，馬達轉 100 圈，機器人關節才轉一圈。|linear motor;direct drive
+Inside a [harmonic drive], the flexible gear is pushed into an oval shape as it works.|在諧波減速機裡，可撓齒輪運作時會被撐成橢圓形。|ball screw;timing belt
+
+@crossed roller bearing|n.|交叉滾子軸承|2
+In a [crossed roller bearing], each roller sits at a right angle to the next one.|在交叉滾子軸承裡，每個滾子和下一個滾子互相垂直。|ball bearing;linear guide
+One [crossed roller bearing] takes loads from every direction, so it can replace two ordinary bearings.|一個交叉滾子軸承能承受各方向的負載，所以可以取代兩個一般軸承。|needle bearing;linear guide
+The robot joint turns on a thin [crossed roller bearing] that also stops it from tilting.|機器人關節靠一個薄型交叉滾子軸承轉動，它也能防止關節傾斜。|needle bearing;ball screw
+The rollers in a [crossed roller bearing] point in two directions, like the letter X.|交叉滾子軸承裡的滾子朝兩個方向排列，像字母 X。|ball bearing;needle bearing
+Under the rotary table, a single [crossed roller bearing] carries both the weight and the tilting load.|旋轉平台下方只用一個交叉滾子軸承，就能同時承受重量和傾斜負載。|needle bearing;timing belt
+Unlike a ball bearing, a [crossed roller bearing] carries the load on short cylinders.|和滾珠軸承不同，交叉滾子軸承用短圓柱體承受負載。|timing belt;ball screw
+
+@Abbe error|n.|阿貝誤差|2
+The scale is far from the tool, so a small tilt causes a large [Abbe error].|刻度尺離刀具很遠，所以小小的傾斜就會造成很大的阿貝誤差。|frame rate;settling time
+To reduce [Abbe error], put the scale in line with the point you are measuring.|要減少阿貝誤差，就把刻度尺和量測點放在同一條直線上。|following error;leak rate
+A caliper has [Abbe error], because its scale is not in line with the part.|游標卡尺有阿貝誤差，因為它的刻度尺和零件不在同一直線上。|following error;overshoot
+[Abbe error] grows with the distance between the scale and the measured point.|刻度尺和量測點的距離越大，阿貝誤差就越大。|following error;settling time
+With a 100 mm offset from the scale, a tiny tilt gives 1 micron of [Abbe error].|和刻度尺偏移 100 mm 時，微小的傾斜就會產生 1 微米的阿貝誤差。|following error;leak rate
+A micrometer avoids [Abbe error], because its screw lies on the same line as the part.|分厘卡能避免阿貝誤差，因為它的螺桿和零件在同一直線上。|following error;thermal drift
+
+@bakeout|n.|（真空）烘烤除氣|2
+During the [bakeout], we heat the vacuum chamber to 150°C for two days to drive out water.|烘烤除氣時，我們把真空腔加熱到 150°C 並維持兩天，把水氣趕出來。|wet clean;dry run
+The heat of the [bakeout] removed water from the walls, so the pressure fell much lower.|烘烤除氣的熱把腔壁上的水氣去除，所以壓力降得更低。|cooldown;power failure
+Wrap heaters around the chamber before the [bakeout], because every wall must get hot.|烘烤除氣之前，把加熱帶包在腔體外面，因為每面腔壁都要變熱。|cooldown;dry run
+Take off the plastic parts first, because they cannot stand the heat of the [bakeout].|先把塑膠零件拆下來，因為它們承受不了烘烤除氣的高溫。|wet clean;pump down
+Without a hot [bakeout], water on the chamber walls keeps turning into gas for weeks.|如果沒有高溫烘烤除氣，腔壁上的水會持續好幾週變成氣體。|trial run;handshake
+Leave the heaters on for all 48 hours of the [bakeout], and keep the pump running.|在 48 小時的烘烤除氣期間，加熱器要一直開著，泵浦也要持續運轉。|cooldown;power failure
+
+@fault tolerance|n.|容錯能力|2
+Two power supplies give the system [fault tolerance]: if one fails, the other takes over.|兩個電源供應器讓系統有容錯能力：一個故障，另一個就接手。|image processing;damping
+Thanks to its [fault tolerance], the controller kept working after one computer failed.|控制器有容錯能力，所以一台電腦故障後仍繼續運作。|frame rate;footprint
+This single computer has no [fault tolerance], so one broken part stops the whole line.|這台單機沒有容錯能力，所以一個零件壞掉整條線就會停。|scan time;payload
+We added a second sensor for [fault tolerance], so one bad sensor will not stop production.|我們為了容錯能力加裝第二個感測器，所以一個感測器壞掉也不會讓生產停下來。|grayscale;lubrication
+An airplane needs high [fault tolerance], because it must keep flying if one computer breaks.|飛機需要很高的容錯能力，因為一台電腦壞掉時仍必須繼續飛行。|leak rate;thermal expansion
+To test its [fault tolerance], we unplugged one of the two cables, and it kept running.|為了測試容錯能力，我們拔掉兩條線中的一條，它仍繼續運轉。|payload;travel range

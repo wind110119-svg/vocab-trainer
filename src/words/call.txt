@@ -173,13 +173,16 @@ The hotel [operator] gave me a wake-up call at six.|飯店總機六點打電話�
 After hours, calls go to voicemail instead of the [operator].|下班時間電話會轉到語音信箱，而不是總機。|caller;speakerphone
 Please wait. An [operator] will answer your call shortly.|請稍候，接線人員很快會接聽您的電話。|extension;caller
 
-@operator#2|n.|操作員；作業員|1|mfg,safety
+@operator#2|n.|操作員；作業員|1|mfg,safety,auto
 The [operator] must wear safety glasses at all times.|操作員必須全程戴安全眼鏡。|receptionist;caller
 Only trained [operators] can run this press.|只有受過訓練的作業員才能操作這台壓床。|caller;receptionist
 The machine [operator] pressed the emergency stop button.|機台操作員按下了緊急停止按鈕。|caller;receptionist
 We need two [operators] on the night shift.|夜班需要兩名作業員。|caller;host
 The control panel should be easy for the [operator] to reach.|控制面板應該讓操作員容易搆到。|caller;participant
 Each [operator] checks the oil level before starting the machine.|每位作業員開機前都會檢查油位。|caller;participant
+The [operator] loads the parts and then presses the start button.|作業員放好零件，然後按下啟動按鈕。|visitor;accountant
+One trained [operator] can run five of these automatic machines at the same time.|一位受過訓練的操作員可以同時操作五台這種自動機。|visitor;customer
+The alarm tells the [operator] to put more parts into the feeder.|警報會提醒作業員在供料機裡補零件。|receptionist;accountant
 
 @receptionist|n.|接待人員；總機人員|2|expo,med
 The [receptionist] will give you a visitor badge.|接待人員會給您訪客證。|caller;participant
@@ -232,7 +235,7 @@ Check your phone. You have a [missed call] from your boss.|看一下你的手機
 If you see a [missed call] from me, please call back.|如果你看到我的未接來電，請回電。|extension;area code
 There were five [missed calls] on my phone after the meeting.|開完會後，我手機上有五通未接來電。|country code;passcode
 
-@reach#1|v.|聯絡上；聯繫到|2|mail
+@reach#1|v.|聯絡上；聯繫到|2|mail,verb
 I've been trying to [reach] the supplier all day.|我一整天都在試著聯絡供應商。|repeat;spell
 You can [reach] me on my mobile at any time.|你隨時可以打我手機找我。|spell;repeat
 What's the best way to [reach] you while you're in Japan?|你在日本期間，怎麼聯絡你最方便？|spell;repeat
@@ -241,6 +244,9 @@ If you can't [reach] me, please talk to my colleague Amy.|如果聯絡不到我�
 He is hard to [reach] because he is always on the factory floor.|他很難聯絡上，因為他總是在工廠現場。|spell;repeat
 Customers can [reach] our service team 24 hours a day.|客戶一天 24 小時都能聯絡到我們的服務團隊。|spell;unmute
 I finally [reached] her after calling five times.|打了五次後，我終於聯絡上她。|spell;mute
+I tried to [reach] you all day, but your phone was off.|我整天都在找你，但你的手機關機了。|arrive;speak
+The best way to [reach] our office is by email.|聯絡我們辦公室最好的方式是電子郵件。|talk;listen
+We haven't been able to [reach] the owner of the car, who may be abroad.|我們一直聯絡不上車主，他可能在國外。|arrive;reply
 
 @reach#2|v.|到達；達到|1|sport
 The shipment will [reach] Hamburg on May 3.|這批貨會在 5 月 3 日抵達漢堡。|mute;spell
@@ -517,13 +523,16 @@ The manager has [stepped out] of the meeting. He'll join again later.|經理暫�
 If you need to [step out] during the exam, raise your hand.|考試中如果需要離開一下，請舉手。|hang up;pass on
 He [steps out] for a cigarette every hour.|他每小時都會出去抽根菸。|log in;pass on
 
-@out of the office|phr.|不在辦公室；外出|2
+@out of the office|phr.|不在辦公室；外出|2|mail
 I'm [out of the office] until Monday with limited access to email.|我週一前不在辦公室，收信可能不方便。|on hold;on the line
 Ms. Lee is [out of the office] today. She's visiting a customer.|李小姐今天不在辦公室，她去拜訪客戶了。|on hold;in stock
 Thank you for your email. I am currently [out of the office].|感謝來信，我目前不在辦公室。|on hold;on the line
 Who is handling his work while he is [out of the office]?|他不在辦公室期間，誰處理他的工作？|on hold;in stock
 The whole sales team will be [out of the office] for the trade show.|整個業務團隊都會因為參展不在辦公室。|on hold;loud and clear
 Set up an automatic reply before you are [out of the office].|外出前先設定好自動回覆。|on hold;in stock
+I will be [out of the office] until Monday, so please contact Amy for help.|我到星期一前都不在辦公室，需要協助請聯絡艾美。|out of date;out of stock
+She is [out of the office] this week because she is visiting customers in Japan.|她這週不在辦公室，因為去日本拜訪客戶。|out of date;out of stock
+Mr. Lin is [out of the office] today, but he can answer your email from home.|林先生今天不在辦公室，但他可以在家回覆您的信。|out of order;up to date
 
 @get back to#1|phr. v.|（稍後）回覆（某人）|2|phv,mail
 Let me check with the factory and [get back to] you tomorrow.|我跟工廠確認一下，明天再回覆你。|sign for;pass on
@@ -686,7 +695,7 @@ The wedding [went ahead] even though it was raining.|雖然下雨，婚禮還是
 Will the football match [go ahead] in this snow?|下這麼大的雪，足球賽會照常舉行嗎？|speak up;dress up
 We decided to [go ahead] with the trip without him.|我們決定沒有他也照原計畫去旅行。|sell out;log in
 
-@interrupt|v.|打斷；中斷|2|meeting
+@interrupt|v.|打斷；中斷|2|meeting,elec,verb
 Sorry to [interrupt], but your next visitor is here.|抱歉打擾一下，您的下一位訪客到了。|repeat;spell
 Please don't [interrupt] me while I'm on the phone.|我在講電話時請不要打斷我。|repeat;spell
 The power failure [interrupted] production for three hours.|停電讓生產中斷了三個小時。|repeat;spell
@@ -695,6 +704,12 @@ He kept [interrupting] the customer, which was rude.|他一直打斷客戶說話
 Our video call was [interrupted] by a bad connection.|我們的視訊通話因為連線不良而中斷。|repeat;dial
 Sorry to [interrupt], but we only have five minutes left.|抱歉打斷一下，我們只剩五分鐘了。|invite;convene
 Please let him finish; don't [interrupt] him in the meeting.|請讓他講完，開會時不要打斷他。|attend;convene
+A loose wire can [interrupt] the current and stop the motor.|鬆脫的電線可能會使電流中斷，讓馬達停下來。|amplify;insulate
+The breaker [interrupts] the circuit when the current is too high.|電流過大時，斷路器會切斷電路。|amplify;recharge
+Do not [interrupt] the power while the firmware is updating.|韌體更新時，請勿中斷電源。|solder;amplify
+The children kept [interrupting] our conversation to ask for candy.|孩子們一直打斷我們談話，吵著要糖果。|listen;continue
+A phone call [interrupted] our dinner just as we sat down to eat.|我們剛坐下來吃飯，一通電話就打斷了晚餐。|ring;cook
+The concert was [interrupted] by heavy rain for almost an hour.|音樂會因大雨中斷了將近一個小時。|perform;enjoy
 
 @bear with me|phr.|請稍候；請耐心等我一下|3|idiom
 Please [bear with me] while I find the file.|請稍等一下，我找一下檔案。|get in touch;speak up
@@ -718,7 +733,7 @@ My wife told me [loud and clear] that she didn't want a dog.|我太太非常明�
 The voters sent their message [loud and clear]: no more taxes.|選民的訊息非常明確：不要再加稅了。|on foot;by accident
 Dad, I heard you [loud and clear]. I'll be home before eleven.|爸，我聽得很清楚了，我十一點前會到家。|on foot;in line
 
-@battery|n.|電池；電量|1|home,car
+@battery|n.|電池；電量|1|home,car,elec,it
 My [battery] is almost dead. Can I call you back from the office?|我手機快沒電了，我可以到辦公室再回電給你嗎？|recording;voicemail
 Charge your laptop [battery] before the video call.|視訊會議前先把筆電充飽電。|recording;area code
 The [battery] in the remote control is flat.|遙控器的電池沒電了。|passcode;recording
@@ -731,14 +746,20 @@ The smoke detector beeps once a minute when its [battery] is low.|煙霧偵測�
 The car [battery] is dead, so nothing happens when I turn the key.|汽車電瓶沒電了，所以我轉鑰匙完全沒反應。|bumper;windshield
 A car [battery] usually lasts three to five years before it can't hold a charge.|汽車電瓶通常可以用三到五年，之後就蓄不了電。|muffler;hood
 At this shop, scooter riders exchange an empty [battery] for a full one in seconds.|在這個站點，機車騎士幾秒鐘就能把沒電的電池換成滿的。|helmet;tire
+The backup [battery] keeps the PLC program safe when the power is off.|斷電時，備用電池可以保住 PLC 的程式。|fuse;solenoid
+The multimeter will not turn on, so put in a new [battery].|萬用電表開不了機，所以要換一顆新電池。|resistor;relay
+My laptop [battery] is at five percent, so I need to plug it in.|我的筆電電量只剩 5%，得插電了。|touchpad;webcam
 
-@signal#1|n.|訊號；收訊|1
+@signal#1|n.|訊號；收訊|1|elec
 There's no [signal] in the basement, so I'll call you from upstairs.|地下室沒有訊號，我上樓再打給你。|recording;battery
 The mobile [signal] is weak in the factory.|工廠裡手機訊號很弱。|voicemail;passcode
 I only have one bar of [signal] here.|我這裡訊號只有一格。|echo;lag
 The Wi-Fi [signal] drops when the microwave is on.|微波爐一開，Wi-Fi 訊號就會變弱。|passcode;echo
 Move closer to the window to get a better [signal].|靠窗戶近一點，訊號會比較好。|battery;echo
 The sensor sends a [signal] to the PLC when the door opens.|門一打開，感測器就會送訊號給 PLC。|echo;voicemail
+Noise from the drive is disturbing the [signal] from the pressure sensor.|驅動器的雜訊干擾了壓力感測器的訊號。|battery;insulation
+The encoder sends a [signal] to the controller for every degree of rotation.|編碼器每轉一度，就會送一個訊號給控制器。|fuse;transformer
+The red lamp turns on when the [signal] from the door switch is lost.|門開關的訊號中斷時，紅燈就會亮起。|solder;polarity
 
 @signal#2|v.|表明；示意；顯示|2
 The customer [signaled] that he might order more next year.|客戶表示明年可能會加訂。|dial;mute
@@ -859,13 +880,16 @@ My daughter and her boyfriend [broke up], so she has been crying in her room.|�
 They [broke up] a month before the wedding and canceled everything.|他們在婚禮前一個月分手，取消了所有安排。|settle down;make up
 Why did you two [break up]? I thought you were going to get married.|你們兩個為什麼分手？我還以為你們要結婚了。|fall in love;grow up
 
-@disconnect|v.|斷線；斷開（電源、管路）|2|it
+@disconnect|v.|斷線；斷開（電源、管路）|2|it,elec
 We got [disconnected]. Let me call you again.|我們斷線了，我再打給你一次。|reconnect;unmute
 [Disconnect] the power before you open the cabinet.|打開電箱前先切斷電源。|reconnect;unmute
 The call was [disconnected] after ten minutes.|通話十分鐘後就斷線了。|unmute;repeat
 If you don't move the mouse, the system will [disconnect] you after 30 minutes.|如果你不動滑鼠，系統 30 分鐘後會自動中斷你的連線。|unmute;reconnect
 [Disconnect] the hose slowly to release the pressure.|慢慢拆開軟管，讓壓力釋放。|unmute;reconnect
 Sorry, I was [disconnected] from the meeting for a minute.|抱歉，我剛剛從會議斷線了一分鐘。|unmute;pardon
+Always [disconnect] the power before you open the motor's terminal box.|打開馬達的接線盒之前，一定要先切斷電源。|amplify;recharge
+If you [disconnect] the encoder cable, the drive will show an alarm and stop.|如果拔掉編碼器線，驅動器會顯示警報並停止。|protect;label
+The wire [disconnected] from the terminal because the screw was loose.|因為螺絲鬆了，電線就從端子上脫落。|recharge;amplify
 
 @reconnect|v.|重新連線；重新接上|2|it
 I lost the connection. Give me a minute to [reconnect].|我斷線了，給我一分鐘重新連上。|disconnect;unmute
@@ -923,13 +947,16 @@ The [static] on the call makes his voice hard to understand.|通話中的雜音�
 When the storm came, the phone was full of [static].|暴風雨來時，電話裡全是雜音。|battery;bandwidth
 Move away from the motor. It causes [static] on the radio.|離馬達遠一點，它會讓無線電出現雜音。|voicemail;bandwidth
 
-@static#2|n.|靜電|3|elec
+@static#2|n.|靜電|3|elec,safety
 [Static] electricity can easily damage the electronic parts on this board.|靜電很容易損壞這塊板子上的電子零件。|bandwidth;volume
 Touch the metal frame to remove [static] before handling the board.|拿電路板前先摸一下金屬框，把靜電放掉。|echo;webinar
 Plastic film can build up [static] during packing.|塑膠膜在包裝時會累積靜電。|echo;recording
 Wear an anti-[static] wrist strap when you work on the PLC.|處理 PLC 時要戴防靜電手環。|bandwidth;echo
 In winter, I often get a [static] shock from the door handle.|冬天我常被門把電到。|bandwidth;voicemail
 Dust sticks to the screen because of [static].|因為靜電，灰塵會黏在螢幕上。|signal;bandwidth
+Ground the drum before pouring the solvent, because [static] can cause a spark.|倒溶劑前要先把桶子接地，因為靜電可能產生火花。|vibration;gravity
+Dry winter air makes [static] build up on plastic film.|冬天乾燥的空氣會讓塑膠膜上累積靜電。|moisture;rust
+You may feel a small shock from [static] when you touch the metal door.|碰到金屬門時，你可能會被靜電輕輕電一下。|noise;radiation
 
 @static#3|adj.|靜態的；停滯不變的|3|mech,adj
 The [static] load on the bearing is 5 kN.|軸承上的靜負載是 5 kN。|blurry;remote
@@ -1013,13 +1040,22 @@ Five people from three countries joined the [conference call].|來自三個國�
 Can we discuss this on a [conference call] instead of meeting in person?|我們可以用電話會議討論，不用見面嗎？|speakerphone;hotline
 Please mute your phone during the [conference call].|電話會議中請把電話靜音。|caller ID;hotline
 
-@video call|n.|視訊通話|1
+@video call|n.|視訊通話|1|meeting,expo,it,family
 Let's do a [video call] so I can show you the machine.|我們用視訊通話吧，這樣我可以給你看機器。|voicemail;hotline
 My parents and I have a [video call] every Sunday.|我和爸媽每週日都會視訊。|hotline;headset
 I need to fix my hair before the [video call].|視訊通話前我得整理一下頭髮。|conference call;voicemail
 The customer asked for a [video call] to see the test.|客戶要求視訊通話，看一下測試情況。|conference call;voicemail
 The engineer guided us through the repair on a [video call].|工程師透過視訊通話帶我們完成修理。|voicemail;area code
 Your camera is off. Is this a [video call] or just audio?|你的鏡頭關著，這是視訊通話還是只有語音？|voicemail;hotline
+Turn on your camera, because the customer wants to see everyone on the [video call].|請打開鏡頭，因為客戶想在視訊通話中看到每個人。|handout;email
+The [video call] froze when the internet connection became slow.|網路連線變慢時，視訊通話就卡住了。|whiteboard;handshake
+On a [video call], you can share your screen with people in other countries.|視訊通話時，你可以和其他國家的人分享螢幕畫面。|sticky note;handout
+The buyer couldn't fly to the show, so we showed him the machine on a [video call].|買家沒辦法飛來看展，所以我們用視訊通話讓他看機器。|factory tour;business card
+Turn on your camera, because the customer wants to see your face on the [video call].|請打開鏡頭，因為客戶想在視訊通話中看到你的臉。|price list;press release
+On the [video call], the IT engineer could see the smoke coming out of my computer.|在視訊通話中，資訊工程師看得到我的電腦在冒煙。|home page;spell check
+Turn on your camera before the [video call] starts.|視訊通話開始前，請先打開鏡頭。|speed test;software update
+Grandma lives abroad, so she watches the baby grow up through [video calls].|奶奶住在國外，所以透過視訊看著寶寶長大。|text message;radio
+On our [video call], my nephew held his new puppy up to the camera.|視訊時，我姪子把他新養的小狗抱到鏡頭前。|birthday card;voicemail
 
 @dial in|phr. v.|（用電話）撥入（會議）|2|phv
 If you don't have a computer, you can [dial in] from your phone.|如果沒有電腦，你可以用電話撥入。|hang up;cut out
@@ -1076,7 +1112,7 @@ Each [participant] in the race gets a number to wear on the shirt.|每位參賽�
 The oldest [participant] in the marathon was 84 years old.|這場馬拉松最年長的參賽者是八十四歲。|venue;medal
 All [participants] must sign a safety form before going rafting.|所有參加者泛舟前都必須簽署安全同意書。|audience;trophy
 
-@mute|v./n.|靜音；靜音鍵|1
+@mute|v./n.|靜音；靜音鍵|1|meeting,it
 Please [mute] your microphone when you're not speaking.|不說話時請把麥克風靜音。|unmute;reconnect
 I think you're on [mute]. We can't hear you.|我想你是靜音狀態，我們聽不到你。|unmute;reconnect
 Sorry, I was [muted]. Could you repeat the question?|抱歉，我剛剛是靜音，可以再問一次嗎？|unmute;spell
@@ -1085,6 +1121,12 @@ The host [muted] everyone during the presentation.|簡報時主持人把大家�
 Can you [mute] yourself? There's a lot of background noise.|你可以把自己靜音嗎？背景噪音很大。|unmute;spell
 I forgot to [mute] my phone, and it rang during the meeting.|我忘了把手機調靜音，結果開會時響了。|unmute;dial
 You can press the [mute] button on the headset.|你可以按耳麥上的靜音鍵。|echo;spell
+Everyone heard his dog barking because he forgot to [mute] his microphone.|大家都聽到他的狗在叫，因為他忘了把麥克風靜音。|raise;borrow
+You're still on [mute], so click the microphone button and say that again.|你還在靜音，按一下麥克風按鈕再說一次。|vacation;foot
+The organizer can [mute] a noisy participant so that the others can hear the speaker.|主辦人可以把吵雜的參加者靜音，讓其他人聽得到講者。|persuade;promote
+Click the [mute] button so they can't hear the noise in your office.|按一下靜音鍵，他們就聽不到你辦公室的噪音。|print;search
+I forgot to [mute] my phone, and it rang during the presentation.|我忘了把手機靜音，結果簡報時它響了。|charge;update
+Please [mute] the video; the sound is disturbing people here.|請把影片靜音，聲音吵到這裡的人了。|translate;upload
 
 @unmute|v.|取消靜音|1
 We can't hear you. You're still muted. Please [unmute] yourself.|我們聽不到你，你還在靜音，請取消靜音。|mute;reconnect
@@ -1094,15 +1136,18 @@ Hold down the space bar to [unmute] for a moment.|按住空白鍵可以暫時取
 The host asked everyone to [unmute] and say hello.|主持人請大家取消靜音，打個招呼。|mute;hang up
 Can you [unmute] the video? I can't hear anything.|你可以把影片的靜音打開嗎？我什麼都聽不到。|mute;disconnect
 
-@share screen|phr.|分享螢幕|1
+@share screen|phr.|分享螢幕|1|it
 Can you [share your screen] so we can see the drawing?|你可以分享螢幕，讓我們看圖嗎？|mute;unmute
 I'll [share my screen] and walk you through the report.|我分享螢幕，帶你看過這份報告。|disconnect;call back
 Wait, I can't see anything. Did you [share your screen]?|等一下，我什麼都看不到，你有分享螢幕嗎？|mute;unmute
 Only the host can [share screen] in this meeting.|這場會議只有主持人能分享螢幕。|reconnect;spell
 Stop [sharing your screen] before you open your email.|開 email 前先停止分享螢幕。|reconnect;spell
 I'm [sharing my screen] now. Can everyone see the slides?|我現在分享螢幕了，大家看得到投影片嗎？|unmute;spell
+Let me [share my screen] and show you where the setting is.|我分享螢幕，讓你看看設定在哪裡。|log out;hang up
+When you [share your screen], everyone can see your desktop and your private messages.|你分享螢幕時，大家都看得到你的桌面和私人訊息。|log out;hang up
+[Share your screen] so I can see the error message you're getting.|請分享你的螢幕，讓我看看你遇到的錯誤訊息。|mute;hang up
 
-@microphone|n.|麥克風|1|film
+@microphone|n.|麥克風|1|film,expo,it
 Your [microphone] is on. We can hear your keyboard.|你的麥克風開著，我們聽得到你打鍵盤的聲音。|camera;battery
 I need a better [microphone] for video calls.|我需要一個更好的視訊用麥克風。|battery;volume
 The [microphone] in the meeting room isn't working.|會議室的麥克風壞了。|volume;bandwidth
@@ -1112,8 +1157,14 @@ My laptop's built-in [microphone] picks up a lot of noise.|我筆電內建的麥
 The singer dropped the [microphone], and a loud bang came from the speakers.|歌手的麥克風掉到地上，喇叭傳出一聲巨響。|spotlight;costume
 A tiny [microphone] is hidden in the actor's shirt to pick up his voice.|演員的襯衫裡藏了一個小麥克風來收音。|spotlight;subtitle
 Hold the [microphone] closer to your mouth; we can't hear you singing.|麥克風拿靠近嘴巴一點，我們聽不到你唱歌。|spotlight;script
+Hold the [microphone] close to your mouth, or the audience won't hear you.|麥克風要拿近嘴巴，不然觀眾聽不到你說話。|projector;brochure
+The [microphone] stopped working, so she had to shout for the rest of her speech.|麥克風突然壞了，所以她後半段演講只能用喊的。|spotlight;lanyard
+He tapped the [microphone] twice and said, "Can everyone hear me?"|他敲了兩下麥克風，說：「大家聽得到我說話嗎？」|banner;camera
+Nobody could hear me because my [microphone] was turned off.|沒有人聽得到我說話，因為我的麥克風關著。|webcam;keyboard
+Speak into the [microphone], and the software will write down your words.|對著麥克風說話，軟體就會把你的話打成文字。|monitor;touchpad
+Allow the app to use your [microphone] so it can record your voice.|請允許這個 app 使用麥克風，才能錄下你的聲音。|printer;webcam
 
-@camera|n.|鏡頭；攝影機|1|auto,sport,optic
+@camera|n.|鏡頭；攝影機|1|auto,sport,optic,it,travel,shop,film
 Please turn on your [camera] so we can see you.|請打開你的鏡頭，讓我們看得到你。|microphone;headset
 My [camera] isn't working, so I'll join with audio only.|我的鏡頭壞了，所以我只用語音加入。|microphone;headset
 Point the [camera] at the leaking valve.|把鏡頭對準漏油的閥。|microphone;webinar
@@ -1130,13 +1181,16 @@ Mount the [camera] at a right angle to the part so that circles do not look like
 A color [camera] sees red, green, and blue light, but not infrared.|彩色相機看得到紅、綠、藍光，但看不到紅外線。|laser;prism
 The [camera] and the light must be switched on at exactly the same time.|相機和光源必須在完全相同的時間啟動。|focal length;shadow
 
-@headset|n.|耳麥；耳機麥克風|2
+@headset|n.|耳麥；耳機麥克風|2|it
 Use a [headset] in the open office so you don't disturb others.|在開放式辦公室用耳麥，才不會吵到別人。|speakerphone;camera
 My [headset] battery died in the middle of the call.|我的耳麥通話到一半沒電了。|transcript;webinar
 This [headset] has noise-canceling, so the factory noise isn't a problem.|這副耳麥有降噪功能，所以工廠噪音不是問題。|camera;transcript
 Put on your [headset]. The meeting is starting.|戴上耳麥，會議要開始了。|camera;transcript
 The company gave every engineer a wireless [headset].|公司給每位工程師一副無線耳麥。|transcript;webinar
 I can hear you better now that you're using a [headset].|你現在用耳麥，我聽得比較清楚了。|camera;voicemail
+Wear a [headset] in the open office so your calls do not disturb others.|在開放式辦公室要戴耳麥，通話才不會吵到別人。|monitor;webcam
+My [headset] lets me listen and talk while my hands are free.|耳麥讓我可以空出雙手，同時聽和講。|monitor;keyboard
+The sound comes through only one side of my [headset].|我的耳麥只有一邊有聲音。|webcam;touchpad
 
 @audio|n./adj.|音訊；聲音|2
 The video is fine, but the [audio] is too quiet.|畫面沒問題，但聲音太小。|bandwidth;passcode
@@ -1157,7 +1211,7 @@ Turn up the [volume]; I can't hear what the actors are saying.|音量調大一�
 The [volume] at the concert was so high that we wore earplugs.|演唱會音量太大，我們都戴了耳塞。|lyrics;ticket
 Ads often play at a higher [volume] than the show, so I reach for the remote.|廣告的音量常比節目大聲，我只好伸手拿遙控器。|melody;genre
 
-@volume#2|n.|體積；容積|2|mech,hyd,ship,math
+@volume#2|n.|體積；容積|2|mech,hyd,ship,math,chem
 The tank has a [volume] of 200 liters.|油箱容積是 200 公升。|bandwidth;extension
 Calculate the [volume] of the cylinder from the bore and stroke.|用缸徑和行程算出油壓缸的容積。|bandwidth;signal
 The box is light, but it has a large [volume].|這個箱子很輕，但體積很大。|bandwidth;signal
@@ -1169,6 +1223,9 @@ The total [volume] of the shipment is 12 cubic meters.|這批貨的總體積是 
 The [volume] of a 2 m by 3 m by 4 m box is 24 cubic meters.|2 公尺乘 3 公尺乘 4 公尺的箱子，體積是 24 立方公尺。|area;perimeter
 When you compress a gas, its [volume] becomes smaller.|壓縮氣體時，它的體積會變小。|mass;weight
 Divide the mass by the density to get the [volume].|把質量除以密度，就得到體積。|area;speed
+The [volume] of a gas is cut in half when you double the pressure on it.|對氣體的壓力加倍時，體積就會減半。|purity;color
+Read the [volume] of the liquid, in milliliters, from the lines on the beaker.|從燒杯的刻度讀出液體的體積，單位是毫升。|temperature;weight
+Water increases in [volume] when it freezes, so the full bottle burst.|水結冰時體積會變大，所以裝滿的瓶子爆裂了。|weight;temperature
 
 @volume#3|n.|（交易、生產、銷售）量|2|buy,news
 Our sales [volume] in Southeast Asia grew 15% this year.|我們在東南亞的銷售量今年成長了 15%。|bandwidth;signal
@@ -1230,7 +1287,7 @@ My uncle [walked me through] how to change a flat tire.|我叔叔一步步教我
 The nurse [walked us through] what would happen during the operation.|護理師一步步向我們說明手術的過程。|use up;put away
 The app [walks you through] each yoga pose with short videos.|這個 app 用短片一步步帶你做每個瑜伽動作。|throw away;pay back
 
-@wrap up#1|phr. v.|結束；收尾|2|phv,meeting
+@wrap up#1|phr. v.|結束；收尾|2|phv,meeting,expo
 Let's [wrap up] the meeting. We're out of time.|我們把會議收尾吧，時間到了。|speak up;hang up
 We should [wrap up] the project by the end of March.|我們應該在三月底前完成這個專案。|step out;dial in
 To [wrap up], I'll summarize the three action items.|最後，我總結一下三個待辦事項。|pick up;step out
@@ -1240,6 +1297,9 @@ Before we [wrap up], does anyone have any questions?|結束前，大家有沒有
 We [wrapped up] our holiday with a big dinner by the sea.|我們在海邊吃了一頓大餐，為假期畫下句點。|look after;log in
 It's late. Let's [wrap up] the game and go to bed.|很晚了，我們結束遊戲去睡覺吧。|plug in;dress up
 The film crew [wrapped up] after two months in the desert.|劇組在沙漠待了兩個月後殺青。|add up;hang up
+The show [wraps up] on Sunday at five, and then we will pack everything.|展覽星期日五點結束，之後我們會把東西全部打包。|look after;take apart
+Let's [wrap up] the tour now, because your bus leaves in ten minutes.|我們的參觀就到這裡結束吧，因為各位的巴士十分鐘後開。|look forward to;take apart
+She [wrapped up] her speech with a short joke, and everyone clapped.|她用一個小笑話結束演講，大家都鼓掌。|run out of;fall asleep
 
 @wrap up#2|phr. v.|包起來；包裝|1|shop,phv
 Could you [wrap up] the gift for me?|可以幫我把禮物包起來嗎？|step out;call back
@@ -1266,13 +1326,16 @@ Let's [jump on a call] tonight and plan the camping trip together.|我們今晚�
 My sister lives abroad, but we [jump on a call] whenever something big happens.|我姊住在國外，但一有大事我們就會馬上通話。|take part in;run out of
 The two teachers [jumped on a call] to talk about the student's problem.|兩位老師臨時通了電話，討論那位學生的問題。|take part in;catch a cold
 
-@remote#1|adj.|遠端的；遠距的|2|it,adj
+@remote#1|adj.|遠端的；遠距的|2|it,adj,service
 Our engineer can fix the software through [remote] access.|我們的工程師可以透過遠端連線修好軟體。|blurry;toll-free
 Many people still do [remote] work two days a week.|很多人還是每週遠距上班兩天。|blurry;static
 We did a [remote] inspection by video call.|我們用視訊進行了遠端檢驗。|blurry;static
 The machine supports [remote] monitoring over the internet.|這台機器支援透過網路遠端監控。|urgent;toll-free
 Our team is fully [remote], so we meet online every day.|我們團隊完全遠距工作，所以每天線上開會。|blurry;toll-free
 [Remote] support is free during the warranty period.|保固期內遠端支援免費。|blurry;static
+Our engineer in Taipei made a [remote] connection to the controller in Vietnam.|我們台北的工程師遠端連線到越南的控制器。|mechanical;waterproof
+With [remote] access, I can read the machine's data from my home computer.|有了遠端存取權限，我用家裡的電腦就能讀取機器的資料。|wheelchair;manual
+A [remote] check through the internet costs less than sending someone to the site.|透過網路做遠端檢查，比派人到現場便宜。|manual;mechanical
 
 @remote#2|n.|遙控器|1
 Have you seen the TV [remote]? It was on the sofa.|你有看到電視遙控器嗎？剛剛在沙發上。|bandwidth;voicemail
@@ -1293,7 +1356,7 @@ Rescuers needed two days to reach the [remote] mountain village.|救難人員花
 Food was dropped by helicopter in [remote] areas that no road could reach.|直升機對沒有道路可到的偏遠地區空投食物。|crowded;urban
 The hikers were lost in a [remote] valley, far from any town.|登山客在遠離城鎮的偏遠山谷迷了路。|crowded;urban
 
-@in person|phr.|當面；親自|2|idiom
+@in person|phr.|當面；親自|2|idiom,meeting,adv,prep
 I'd rather discuss the price [in person] than on the phone.|我寧可當面談價格，不要在電話上談。|on hold;loud and clear
 It was nice to finally meet you [in person].|很高興終於見到您本人。|on hold;out of the office
 The customer will come [in person] to check the machine.|客戶會親自來檢查機器。|on hold;on the line
@@ -1303,14 +1366,23 @@ We've talked many times by video, but never [in person].|我們視訊過很多�
 The singer looks much shorter [in person] than on TV.|那位歌手本人看起來比電視上矮很多。|in line;in advance
 You can't renew this passport online; you have to go [in person].|這本護照不能線上換發，必須本人親自去辦。|in common;in detail
 She wanted to say sorry [in person], so she went to his house.|她想當面道歉，所以去了他家。|in stock;in common
+Half the team will attend [in person], and the other half will join by video.|一半的團隊會親自出席，另一半用視訊參加。|online;in writing
+This news is too sensitive for email, so I'd rather tell her [in person].|這個消息太敏感，不適合用電子郵件，我寧願當面告訴她。|by mail;by accident
+You can't apply online; you must come to the office [in person].|不能線上申請，你必須親自到辦公室。|in general;by accident
+I've talked to her many times by email, but we've never met [in person].|我用電子郵件跟她聊過很多次，但從沒當面見過。|in advance;at random
+We've talked online for years, but we've never met [in person].|我們在網路上聊了好幾年，但從沒當面見過。|by hand;on foot
+You have to pick up your passport [in person]; no one else can do it for you.|你必須親自領取護照，別人不能代領。|by accident;by heart
 
-@webinar|n.|網路研討會；線上講座|3|expo
+@webinar|n.|網路研討會；線上講座|3|expo,meeting
 We are hosting a free [webinar] on hydraulic maintenance next Thursday.|我們下週四會辦一場免費的液壓保養線上講座。|transcript;battery
 Over 300 people registered for the [webinar].|超過 300 人報名了這場網路研討會。|passcode;voicemail
 The [webinar] recording will be available on our website.|研討會的錄影會放在我們的網站上。|transcript;passcode
 I learned a lot from the [webinar] about new materials.|我從那場新材料的網路研討會學到很多。|headset;area code
 Questions can be asked in the chat during the [webinar].|網路研討會期間可以在聊天室提問。|transcript;headset
 The [webinar] starts at 10 a.m. Taiwan time.|線上講座台灣時間上午十點開始。|passcode;battery
+You can watch the [webinar] from home; just click the link at two o'clock.|你可以在家看網路研討會，兩點時點連結就行。|whiteboard;handout
+About 800 people logged in to the free [webinar] on energy saving.|大約八百人登入觀看免費的節能線上講座。|warehouse;elevator
+During the [webinar], listeners in twelve countries typed their questions in the chat box.|線上講座進行時，十二個國家的聽眾在聊天室輸入問題。|flight;company trip
 
 @time difference|n.|時差|2
 The [time difference] between Taiwan and Chicago is 14 hours in winter.|台灣和芝加哥冬天的時差是 14 小時。|time slot;area code
@@ -1351,3 +1423,356 @@ The hotel is very [convenient] for the exhibition center.|這家飯店去展覽�
 Would Friday morning be [convenient] for you?|週五早上你方便嗎？|blurry;toll-free
 Video calls are more [convenient] than flying to see the customer.|視訊比飛去見客戶方便多了。|blurry;overdue
 It's not [convenient] for me to answer the phone right now.|我現在不方便接電話。|blurry;toll-free
+
+@phone|n.|電話；手機|1|it,shop
+My [phone] rang three times, but I was too busy to answer it.|我的電話響了三次，但我太忙沒辦法接。|screen;camera
+She is on the [phone] with a customer, so please speak quietly.|她正在跟客戶講電話，所以請小聲說話。|keyboard;screen
+He dropped his [phone], and now he can't make any calls.|他把手機摔壞了，現在沒辦法打任何電話。|mouse;wallet
+May I use your [phone]? I need to call my wife.|可以借用你的電話嗎？我要打給我太太。|printer;calculator
+Please turn off your [phone] so that it doesn't ring during the movie.|請關掉手機，以免看電影時響起。|flashlight;camera
+I talked to the engineer by [phone], but I have never met him in person.|我跟那位工程師通過電話，但從來沒見過本人。|hand;mistake
+Scan the QR code with your [phone] to download the app.|用手機掃描 QR code 就能下載 app。|keyboard;router
+My [phone] rang while the software was updating.|軟體更新到一半時，我的手機響了。|mouse;folder
+The system sends a six-digit code to your [phone].|系統會傳六位數的驗證碼到你的手機。|router;mouse
+My [phone] rang in the middle of the movie, and everyone looked at me.|電影看到一半，我的手機響了，大家都看著我。|wallet;umbrella
+She called me on her [phone] from the fitting room to ask about the color.|她在試衣間裡用手機打給我，問我顏色好不好看。|mirror;calculator
+The screen of my [phone] cracked, so I can't read my messages.|我的手機螢幕裂了，所以沒辦法看訊息。|wallet;microwave
+
+@call|v./n.|打電話；通話|1
+I'll [call] you tonight, so keep your phone near you and answer it.|我今晚會打給你，手機要放在身邊，記得接。|visit;invite
+I [called] the hotel twice, but the line was busy.|我打了兩次電話到飯店，但都在忙線中。|visit;email
+Thank you for your [call]; it was good to hear your voice.|謝謝你打電話來，很高興聽到你的聲音。|letter;email
+Don't [call] her now; the ringing will wake up the baby.|現在別打電話給她，鈴聲會吵醒寶寶。|text;email
+We had a long [call] with the supplier, and my ear still hurts from the phone.|我們跟供應商通了很久的電話，我的耳朵到現在還被手機壓得痛。|dinner;letter
+You can [call] this number 24 hours a day if the machine stops.|如果機器停了，這支號碼 24 小時都可以打。|spell;print
+
+@cell phone|n.|手機|1
+I left my [cell phone] in the taxi, so nobody can call me now.|我把手機忘在計程車上，現在沒有人打得通我的電話。|credit card;remote control
+Her [cell phone] was in her pocket, and we could hear it ringing.|她的手機在口袋裡，我們聽得到它在響。|name tag;boarding pass
+Most people carry a [cell phone] everywhere, so public phones are disappearing.|大多數人到哪裡都帶著手機，所以公用電話正在消失。|library card;lunch box
+He took a photo with his [cell phone] and texted it to me.|他用手機拍了照片，再傳訊息給我。|landline;calculator
+My office line is on this card; my [cell phone] number is on the back.|名片上是我的辦公室電話，手機號碼在背面。|home page;passport
+Is there a [cell phone] signal inside the tunnel?|隧道裡有手機訊號嗎？|credit card;name tag
+
+@answer the phone|phr.|接電話|1
+It's ringing! Can somebody please [answer the phone]?|電話在響！誰可以接一下電話？|make a call;shake hands
+She [answered the phone] on the first ring and said, "Good morning, sales department."|電話才響第一聲她就接起來說：「早安，業務部。」|make a call;leave a message
+I couldn't [answer the phone] because I was in the shower when it rang.|電話響的時候我在洗澡，所以沒辦法接。|hang up;take a nap
+Nobody [answers the phone] after six, so please call during office hours.|六點以後沒有人接電話，請在上班時間打來。|hang up;shake hands
+His mother taught him to [answer the phone] politely by saying, "Hello, this is Tom."|他媽媽教他要有禮貌地接電話，說：「喂，我是湯姆。」|hang up;fall asleep
+When you [answer the phone] at work, say your name and your department first.|上班接電話時，先說出你的名字和部門。|hang up;take a nap
+
+@phone call|n.|電話（一通）|1
+I need to make a quick [phone call] before the meeting starts.|會議開始前，我得先打一通電話，很快就好。|phone number;voicemail
+She got a [phone call] at midnight, and the ringing woke up everyone.|她半夜接到一通電話，鈴聲把大家都吵醒了。|phone bill;postcard
+One short [phone call] solved the problem; we talked for only two minutes.|一通簡短的電話就解決了問題，我們只講了兩分鐘。|phone case;phone bill
+He stepped outside to take a [phone call] from his wife.|他走到外面接太太打來的電話。|phone case;phone bill
+I missed your [phone call] because my cell phone was in my bag.|我沒接到你的電話，因為手機放在包包裡。|phone number;area code
+The [phone call] lasted an hour, and my battery died near the end.|那通電話講了一個小時，快結束時我的手機沒電了。|phone number;phone case
+
+@incoming call|n.|來電|1
+The screen shows the name of the person for each [incoming call].|每次來電時，螢幕都會顯示對方的名字。|power outage;phone booth
+An [incoming call] from the boss interrupted my music.|老闆的來電打斷了我正在聽的音樂。|email address;action item
+Press the green button to answer an [incoming call].|按綠色按鈕就可以接聽來電。|action item;answering machine
+Our receptionist handles about sixty [incoming calls] a day, mostly from customers.|我們的總機每天大約要接六十通來電，大多是客戶打來的。|phone booth;business trip
+My phone lights up when there is an [incoming call], even in silent mode.|就算在靜音模式，有來電時我的手機也會亮起來。|area code;answering machine
+He ignored the [incoming call] because he didn't know the number.|他不認得那個號碼，所以沒理會來電。|birthday cake;roaming charge
+
+@wrong number|n.|打錯電話|1
+Sorry, there's no Peter here. I think you have the [wrong number].|抱歉，這裡沒有叫彼得的人，我想你打錯電話了。|busy signal;last word
+I dialed the [wrong number] and woke up a complete stranger.|我打錯電話，把一個完全不認識的人吵醒了。|busy signal;voicemail
+"Is this the Rose Hotel?" "No, [wrong number]. This is a private home."|「請問是玫瑰飯店嗎？」「不是，你打錯了，這裡是民宅。」|last word;speed dial
+I must have the [wrong number], because a restaurant answered instead of the bank.|我一定是打錯電話了，接電話的是餐廳而不是銀行。|missed call;voicemail
+We keep getting [wrong number] calls for a taxi company with a similar number.|我們一直接到打錯的電話，要找一家號碼相近的計程車行。|missed call;half price
+Check the last digit, or you'll get the [wrong number] again.|確認最後一碼，不然你又會打錯。|phone bill;time slot
+
+@hold the line|phr.|（電話中）請稍候|1
+Please [hold the line] while I see if Mr. Wang is at his desk.|請稍候，我看一下王先生在不在位子上。|hang up;call back
+Could you [hold the line], please? I'll put you through to the sales department.|可以請您稍候嗎？我幫您轉接業務部。|hang up;leave a message
+[Hold the line], please. Someone will speak to you in a moment.|請稍候，馬上會有人與您通話。|hang up;speak up
+The operator asked me to [hold the line] while she looked for the right person.|總機請我稍候，她去找負責的人。|hang up;log out
+If you can [hold the line] for a minute, I'll get the file and check the price.|如果您可以在線上等一分鐘，我去拿檔案確認價格。|hang up;speak up
+I [held the line] for ten minutes, listening to music, but nobody came back.|我在線上等了十分鐘，一直聽音樂，但沒有人回來接。|hang up;show up
+
+@ringtone|n.|手機鈴聲|1
+His [ringtone] is a loud song, so everyone looks up when he gets a call.|他的手機鈴聲是一首很吵的歌，所以他一有來電大家都會抬頭看。|voicemail;screen
+I changed my [ringtone] to a soft piano sound because the old one scared me.|我把手機鈴聲換成輕柔的鋼琴聲，因為原本的會嚇到我。|password;wallpaper
+We have the same [ringtone], so we both reach for our phones at the same time.|我們的手機鈴聲一樣，所以兩個人會同時伸手拿手機。|passcode;charger
+You can choose a different [ringtone] for each person, so you know who is calling without looking.|你可以幫每個人設定不同的鈴聲，不用看就知道是誰打來。|battery;keyboard
+Turn off your [ringtone] before you enter the theater.|進劇場前請關掉手機鈴聲。|receipt;passcode
+The [ringtone] was so quiet that I didn't hear my phone.|手機鈴聲太小聲，我沒聽到電話響。|wallpaper;signal
+
+@vibrate|v.|震動|1
+Set your phone to [vibrate] so that it won't make noise in the meeting.|把手機設成震動，開會時才不會發出聲音。|ring;echo
+I felt my phone [vibrate] in my pocket, but I couldn't answer it.|我感覺到手機在口袋裡震動，但沒辦法接。|melt;scroll
+The phone [vibrated] so hard that it moved across the table and fell off.|手機震動得太厲害，在桌上移動，最後掉了下去。|charge;freeze
+My watch [vibrates] on my wrist when I get a message.|我收到訊息時，手錶會在手腕上震動。|delete;reply
+If the pump starts to [vibrate], check whether the bolts are loose.|如果泵浦開始震動，請檢查螺栓是否鬆了。|dial;speak
+The floor [vibrates] every time a heavy truck drives past our office.|每次有大貨車經過我們辦公室，地板就會震動。|disconnect;mute
+
+@you're on mute|phr.|你現在是靜音|1
+We can see your lips moving, but we can't hear you. [You're on mute].|我們看得到你嘴巴在動，但聽不到聲音。你現在是靜音。|you're too loud;you're on time
+"[You're on mute], Kevin!" "Oh, sorry. Can you hear me now?"|「凱文，你現在是靜音！」「喔，抱歉。現在聽得到嗎？」|you're too loud;you're welcome
+[You're on mute]. Please click the microphone button before you speak.|你現在是靜音，說話前請先點麥克風按鈕。|you're welcome;you're on time
+If nobody answers you in the meeting, maybe [you're on mute].|如果會議中沒有人回應你，也許你是靜音狀態。|you're on time;you're welcome
+I think [you're on mute], because there is no sound coming from your side.|我想你現在是靜音，因為你那邊沒有聲音。|you're too loud;you're invited
+He talked for two minutes before someone told him, "[You're on mute]; start again, please."|他講了兩分鐘，才有人告訴他：「你現在是靜音，請重講一次。」|you're welcome;you're invited
+
+@hang on|phr.|（口語）等一下|1
+[Hang on] a second; I need to find a pen.|等一下，我要找枝筆。|give up;hurry up
+[Hang on], don't hang up yet! I have one more question.|等一下，先別掛斷！我還有一個問題。|hang up;log out
+Can you [hang on] for a second while I check my calendar?|可以等我一下嗎？我查一下行事曆。|hang up;show up
+[Hang on] a minute. The doorbell is ringing, and I'll be right back.|等一下，門鈴在響，我馬上回來。|speak up;break up
+"Are you ready to go?" "[Hang on], I'm still putting on my shoes."|「可以走了嗎？」「等一下，我還在穿鞋子。」|hurry up;wake up
+Tell him to [hang on] for a moment; I'm almost at my desk.|叫他等一下，我快到座位了。|hang up;log out
+
+@silent mode|n.|靜音模式|1
+My phone was in [silent mode], so I didn't hear you call.|我的手機在靜音模式，所以沒聽到你打來。|full screen;dark mode
+Please switch your phones to [silent mode] before the concert begins.|音樂會開始前，請把手機轉為靜音模式。|full screen;speed dial
+Even in [silent mode], my phone still shows a light when someone calls.|就算在靜音模式，有人打來時我的手機還是會亮燈。|speed dial;voicemail
+I forgot to turn off [silent mode] and missed five calls from my boss.|我忘了關掉靜音模式，漏接老闆五通電話。|speed dial;night light
+In [silent mode], the phone won't ring, but it can still vibrate.|在靜音模式下，手機不會響，但還是可以震動。|speed dial;full screen
+The library asks visitors to keep their phones in [silent mode].|圖書館要求訪客把手機保持在靜音模式。|full screen;video call
+
+@online meeting|n.|線上會議|1
+We held an [online meeting] because the customer couldn't fly to Taiwan.|我們開了線上會議，因為客戶沒辦法飛來台灣。|opening ceremony;eye exam
+Please test your camera and microphone before the [online meeting].|線上會議前，請先測試你的鏡頭和麥克風。|birthday cake;lunch break
+You can join the [online meeting] from home; all you need is a computer.|你可以在家參加線上會議，只需要一台電腦。|factory tour;fire drill
+The [online meeting] stopped for a minute when the host lost his Internet connection.|主持人網路斷線時，線上會議中斷了一分鐘。|lunch break;fire drill
+During the [online meeting], ten people shared their screens one after another.|線上會議中，十個人輪流分享自己的螢幕。|coffee break;fire drill
+The camera showed only my face, so I wore pajama pants to the [online meeting].|鏡頭只拍到我的臉，所以我穿著睡褲參加線上會議。|fire drill;factory tour
+
+@meeting link|n.|會議連結|1
+Click the [meeting link] in the email five minutes before we start.|開始前五分鐘，請點信裡的會議連結。|meeting room;username
+I can't join because the [meeting link] doesn't open in my browser.|我無法加入，因為會議連結在我的瀏覽器打不開。|phone line;microphone
+Please send the [meeting link] to Mr. Ito so that he can join from Japan.|請把會議連結傳給伊藤先生，讓他可以從日本加入。|meeting room;keyboard
+The [meeting link] has expired, so I'll create a new one and email it to you.|會議連結已經過期，我會建立新的再寄給你。|microphone;whiteboard
+Don't share the [meeting link] in public, or strangers may enter our call.|不要公開分享會議連結，不然陌生人可能會進到我們的通話。|weather report;lunch menu
+Copy the [meeting link] and paste it into your browser.|請複製會議連結，貼到瀏覽器上。|headset;meeting room
+
+@busy signal|n.|忙線音|2
+I called the bank five times and got a [busy signal] every time.|我打了五次電話給銀行，每次都是忙線音。|phone bill;prank call
+A [busy signal] means that the other person is already on the phone.|忙線音表示對方正在講電話。|dial tone;missed call
+If you hear a [busy signal], hang up and try again in ten minutes.|如果聽到忙線音，請掛斷，十分鐘後再試一次。|fire alarm;ringtone
+She was talking to her sister for an hour, so I only got a [busy signal].|她跟她姊姊講了一個小時電話，所以我只聽到忙線音。|dial tone;phone bill
+The hotline is popular, and callers often hear a [busy signal] in the morning.|這支熱線很多人打，早上打電話的人常常聽到忙線音。|traffic light;fire alarm
+"Beep, beep, beep": the [busy signal] told me that his line was in use.|「嘟、嘟、嘟」，忙線音告訴我他的電話正在使用中。|voicemail;ringtone
+
+@get cut off|phr.|（通話）突然斷掉|2
+We [got cut off] when my train went into a tunnel. What were you saying?|我的火車進隧道時，我們的電話斷了。你剛剛說什麼？|get along;get dressed
+If we [get cut off], I'll call you back right away.|如果電話斷掉，我會馬上回撥給你。|get together;get better
+Sorry, I [got cut off] because my battery died in the middle of our call.|抱歉，電話突然斷了，因為我們講到一半我的手機沒電了。|get ready;get married
+Calls often [get cut off] in this elevator because there is no signal.|在這部電梯裡，電話常常會斷掉，因為沒有訊號。|get dressed;get divorced
+I was explaining the problem when we suddenly [got cut off], so I had to dial again.|我正在說明問題時，電話突然斷了，我只好重撥。|get along;get married
+Did we [get cut off], or did you hang up on me?|是電話斷了，還是你掛我電話？|get lost;get ready
+
+@return a call|phr.|回電|2
+I'm [returning a call] from Ms. Lee; she phoned me this morning.|我是回電給李小姐，她今天早上打給我。|make a call;place an order
+He left me a voicemail, but I forgot to [return his call].|他留了語音留言給我，但我忘了回電。|hang up;take a nap
+Please [return my call] as soon as you hear this message.|聽到這則留言後，請盡快回電給我。|hang up;take a message
+It's polite to [return a call] within one day after someone leaves a message.|有人留言後，一天內回電是一種禮貌。|place an order;hang up
+She never [returns my calls], so I have to go to her office.|她從來不回我電話，我只好去她的辦公室。|take turns;get lost
+I have three missed calls from the same customer, so I'd better [return his call] now.|同一位客戶打了三通我都沒接到，我最好現在回電。|hang up;take a nap
+
+@answering machine|n.|電話答錄機|2
+Please leave a message on my [answering machine] after the beep.|請在嗶聲後，在我的答錄機留言。|vending machine;washing machine
+My parents still have an old [answering machine] that uses a tape to record callers.|我爸媽還有一台舊的電話答錄機，用錄音帶錄下來電者的留言。|alarm clock;radio
+I didn't talk to her; I only reached her [answering machine].|我沒有跟她講到話，只接到她的答錄機。|washing machine;alarm clock
+The light on the [answering machine] was blinking because there were two new messages.|答錄機的燈在閃，因為有兩則新留言。|sewing machine;washing machine
+When nobody is home, the [answering machine] picks up after four rings.|沒有人在家時，響四聲後答錄機就會接起來。|vending machine;sewing machine
+He hates talking to an [answering machine], so he always hangs up at the beep.|他討厭對著答錄機講話，所以一聽到嗶聲就掛斷。|alarm clock;oven
+
+@follow-up call|n.|後續追蹤電話|2
+A week after we sent the quotation, I made a [follow-up call] to ask what they thought.|寄出報價單一週後，我打了追蹤電話，詢問他們的想法。|prank call;wrong number
+The clinic made a [follow-up call] to see if I felt better after my visit.|診所打了追蹤電話，關心我看診後有沒有好一點。|prank call;busy signal
+After the repair, our engineer makes a [follow-up call] to check that the machine still runs well.|維修之後，我們的工程師會打追蹤電話，確認機器是否運轉正常。|birthday card;prank call
+Your first call got their attention; now make a [follow-up call] to close the deal.|第一通電話已經引起他們的注意，現在再打一通追蹤電話把生意談成。|wrong number;missed call
+We agreed on the main points today and will discuss the details in a [follow-up call] next week.|我們今天談妥了重點，下週會再通一次後續電話討論細節。|busy signal;missed call
+She keeps a list of customers who need a [follow-up call] after the trade show.|她有一份名單，列出展覽後需要打電話追蹤的客戶。|wrong number;power failure
+
+@choppy|adj.|（聲音、畫面）斷斷續續的|2
+Your voice is [choppy], and I can only hear every other word.|你的聲音斷斷續續，我只聽得到一半的字。|loud;gentle
+The video was [choppy] because my Wi-Fi was very weak.|影片斷斷續續，因為我的無線網路很弱。|famous;colorful
+The sound got [choppy], so we turned off our cameras to save bandwidth.|聲音變得斷斷續續，所以我們關掉鏡頭以節省頻寬。|perfect;musical
+Her words came through in [choppy] pieces, so I asked her to call me again.|她的話斷斷續續地傳過來，所以我請她再打一次。|smooth;fluent
+I moved closer to the router, and the [choppy] video became smooth.|我移到離路由器近一點的地方，斷斷續續的影像就變順了。|funny;expensive
+The call was so [choppy] that we gave up and sent emails instead.|通話斷斷續續得太嚴重，我們乾脆放棄，改用電子郵件。|useful;pleasant
+
+@earphones|n.|耳機（線控、耳塞式）|2|shop
+Please use [earphones] on the train so that others don't hear your music.|在火車上請戴耳機，才不會讓別人聽到你的音樂。|gloves;speaker
+One side of my [earphones] is broken, so I only hear sound in my left ear.|我的耳機有一邊壞了，只有左耳聽得到聲音。|glasses;microphone
+The wire of my [earphones] was caught in the zipper of my jacket.|我的耳機線卡在外套拉鍊裡。|sunglasses;contact lens
+These small [earphones] fit inside your ears and weigh almost nothing.|這副小耳機可以塞進耳朵裡，幾乎沒有重量。|slippers;chopsticks
+I couldn't hear her calling my name because I had my [earphones] in.|我戴著耳機，所以沒聽到她叫我的名字。|contact lens;glasses
+He listens to English podcasts through his [earphones] on the way to work.|他上班途中用耳機聽英文播客節目。|sunglasses;webcam
+Please use your [earphones] if you want to listen to music on the bus.|如果想在公車上聽音樂，請戴耳機。|sunglasses;gloves
+I can't hear any sound from the left side of my [earphones].|我的耳機左邊沒有聲音。|glasses;slippers
+She was wearing [earphones], so she didn't hear me call her name.|她戴著耳機，所以沒聽到我叫她。|sunglasses;earrings
+
+@international call|n.|國際電話|2
+Dial the country code first when you make an [international call].|打國際電話時，要先撥國碼。|appointment;announcement
+An [international call] from Taiwan to Germany used to cost a lot per minute.|以前從台灣打國際電話到德國，每分鐘要花很多錢。|airplane;invoice
+Before free video apps, he made one [international call] a month to his family overseas.|在有免費視訊 app 之前，他每個月打一次國際電話給國外的家人。|phone bill;fire drill
+Think about the time difference before you make an [international call].|打國際電話之前，要先考慮時差。|announcement;error message
+My company phone blocks [international calls], so I can only dial numbers in Taiwan.|我的公司電話不能打國際電話，只能撥台灣的號碼。|local call;text message
+That one long [international call] to my friend in Canada added $40 to my phone bill.|打給加拿大朋友的那通國際長途電話，讓我的電話費多了 40 美元。|text message;local call
+
+@who's calling|phr.|請問哪位（電話用語）|1
+"May I ask [who's calling]?" "This is Mark Lee from the Tainan office."|「請問您是哪位？」「我是台南辦公室的李馬克。」|what's wrong;how old you are
+Could you tell me [who's calling], please? I'll see if she's available.|請問您哪位？我看看她方不方便接電話。|what time it is;how old you are
+Before you transfer a call, always ask [who's calling] so you can tell your manager the name.|轉接電話前，一定要先問對方是哪位，才能把名字告訴主管。|what time it is;how it works
+"[Who's calling], please?" "It's Anna, his sister."|「請問哪位？」「我是安娜，他的妹妹。」|how are you;what's new
+The phone showed no name, so I answered and asked, "[Who's calling]?"|手機沒有顯示名字，所以我接起來問：「請問哪位？」|what's for dinner;is it raining
+May I say [who's calling]? Mr. Chen only takes calls from people he knows.|請問要怎麼跟他說是哪位找？陳先生只接認識的人的電話。|what time it is;how it works
+
+@turn on your camera|phr.|打開你的鏡頭|1
+We can hear you, but we can't see you. Could you [turn on your camera]?|我們聽得到你，但看不到你，可以打開鏡頭嗎？|turn off your camera;turn on your microphone
+Please [turn on your camera] so that everyone can see your face.|請打開你的鏡頭，讓大家看得到你的臉。|leave the meeting;turn on your microphone
+Comb your hair before you [turn on your camera] for the meeting.|開會前，先梳好頭髮再打開鏡頭。|turn off your phone;turn off your camera
+You don't have to [turn on your camera]; hearing your voice is enough, and we don't need to see you.|你不用開鏡頭，聽得到你的聲音就夠了，我們不需要看到你。|turn on your microphone;turn off your phone
+If you [turn on your camera], the customer will be able to see the broken part in your hand.|如果你打開鏡頭，客戶就能看到你手上壞掉的零件。|close your eyes;turn off your camera
+[Turn on your camera] and show us the new machine behind you.|打開你的鏡頭，讓我們看看你身後的新機器。|turn off your camera;leave the meeting
+
+@speed dial|n.|快速撥號|1
+My mother is number 1 on my [speed dial], so I can call her with one button.|我媽媽是我快速撥號的一號，按一個鍵就能打給她。|voicemail;phone bill
+I put the hospital on [speed dial] in case of an emergency.|我把醫院設成快速撥號，以備緊急狀況。|silent mode;video call
+With [speed dial], you don't have to remember the whole phone number.|有了快速撥號，你就不用記整組電話號碼。|silent mode;voicemail
+He orders pizza so often that he has the shop on [speed dial].|他太常訂披薩，連那家店都設成快速撥號了。|sick leave;strike
+To set up [speed dial], hold down a number key and choose a name from your contacts.|要設定快速撥號，請長按一個數字鍵，再從聯絡人中選一個名字。|dark mode;Bluetooth
+Press and hold the 2 key: that is the [speed dial] for my office.|長按數字鍵 2，那是我辦公室的快速撥號。|dial tone;opening hours
+
+@loudspeaker|n.|擴音器；喇叭|1
+A voice on the [loudspeaker] told passengers that the train was late.|擴音器傳出聲音，告訴乘客火車誤點了。|keyboard;window
+The guard used a [loudspeaker] so that the whole crowd could hear him.|警衛用擴音器說話，讓整群人都聽得到。|flashlight;camera
+Music was coming from a [loudspeaker] on the wall of the gym.|健身房牆上的喇叭正播放著音樂。|poster;mirror
+The factory [loudspeaker] called Mr. Lin to the front office.|工廠的廣播喇叭請林先生到前面的辦公室。|calendar;scoreboard
+The [loudspeaker] is broken, so people at the back can't hear the announcements.|擴音器壞了，所以後面的人聽不到廣播。|projector;microscope
+During the earthquake drill, instructions came over the [loudspeaker] in every hall.|地震演習時，每個走廊的擴音器都播出指示。|whiteboard;fire extinguisher
+
+@phone line|n.|電話線路|2
+The storm damaged the [phone line], so nobody in the village can make a call.|暴風雨損壞了電話線路，村裡沒有人能打電話。|phone case;phone number
+We need a second [phone line] because customers often hear a busy signal.|我們需要第二條電話線路，因為客戶常常聽到忙線音。|phone case;front door
+A technician came to connect the [phone line] in our new office.|技術人員來幫我們的新辦公室接電話線路。|phone bill;phone number
+There was so much noise on the [phone line] that I couldn't understand her.|電話線路雜音太多，我聽不懂她在說什麼。|text message;phone bill
+The old fax machine is still plugged into its own [phone line].|那台舊傳真機還接在它專用的電話線路上。|phone bill;phone booth
+The [phone line] went dead in the middle of our conversation.|我們講到一半，電話線路就斷了。|phone number;phone case
+
+@prank call|n.|惡作劇電話|2
+It was only a [prank call]: some kids phoned and asked if our refrigerator was running.|那只是惡作劇電話，幾個小孩打來問我們的冰箱有沒有在跑。|job interview;conference call
+Someone made a [prank call] to the fire station, but there was no fire.|有人打惡作劇電話到消防局，但根本沒有火災。|phone bill;weather report
+The caller just laughed and hung up, so I knew it was a [prank call].|對方只是笑了笑就掛斷，所以我知道是惡作劇電話。|job interview;fire drill
+He used a funny voice to make a [prank call] to his best friend.|他用搞笑的聲音打惡作劇電話給他最好的朋友。|phone bill;job interview
+Making [prank calls] to the police is against the law.|打惡作劇電話給警察是違法的。|emergency call;phone bill
+The boys thought their [prank call] was funny, but the old woman was scared.|那些男孩覺得他們的惡作劇電話很好笑，但那位老太太嚇壞了。|power failure;phone bill
+
+@telemarketing|n.|電話行銷|2
+I don't answer unknown numbers because most of them are [telemarketing].|我不接陌生號碼，因為大部分都是電話行銷。|voicemail;teamwork
+He works in [telemarketing] and calls about 100 people a day to sell insurance.|他做電話行銷，每天打給大約一百人推銷保險。|gardening;accounting
+Another [telemarketing] call! They want to sell me a credit card again.|又是電話行銷！他們又想推銷信用卡給我。|emergency;family
+In many countries, you can put your number on a list to stop [telemarketing] calls.|在許多國家，你可以把號碼登記到名單上，拒接電話行銷。|emergency;outgoing
+[Telemarketing] is hard work because most people hang up before you finish your first sentence.|電話行銷很辛苦，因為大部分的人在你講完第一句話前就掛斷了。|gardening;translation
+The company stopped [telemarketing] and now sells only through its website.|那家公司不再做電話行銷，現在只透過網站銷售。|recycling;hiring
+
+@muffled|adj.|（聲音）悶住、聽不清楚的|2
+Your voice sounds [muffled]. Is your hand over the microphone?|你的聲音聽起來悶悶的，你的手是不是蓋住麥克風了？|punctual;clear
+His words were [muffled] because he was wearing a thick mask.|他戴著厚口罩，所以說話聲音悶悶的，聽不清楚。|handwritten;loud
+We heard [muffled] voices through the wall but couldn't understand a word.|我們隔著牆聽到悶悶的說話聲，但一個字都聽不懂。|clear;handwritten
+The phone rang under a pillow, and the [muffled] sound was hard to find.|手機在枕頭下響，悶悶的聲音很難找到來源。|visible;bright
+She spoke with her mouth full, so her answer was [muffled].|她嘴裡塞滿食物說話，所以回答得含糊不清。|written;polite
+Take the phone out of your bag; you sound [muffled] and far away.|把手機從包包拿出來，你的聲音聽起來又悶又遠。|loud;silent
+
+@virtual background|n.|虛擬背景|2
+My room was messy, so I used a [virtual background] of a beach.|我房間很亂，所以用了海灘的虛擬背景。|time limit;ringtone
+With a [virtual background], nobody in the video call can see your real kitchen.|用了虛擬背景，視訊通話中就沒有人看得到你真正的廚房。|speed dial;voicemail
+Everyone used our company logo as their [virtual background] during the online event.|線上活動時，大家都用公司標誌當虛擬背景。|phone number;password
+Part of my hair disappears when I move, because the [virtual background] covers it.|我一動，部分頭髮就會消失，因為被虛擬背景蓋住了。|microphone;ringtone
+Click "Choose [virtual background]" and select a picture to put behind you.|點「選擇虛擬背景」，選一張圖片放在你身後。|microphone;language
+It looked like he was in Paris, but it was only a [virtual background].|他看起來像在巴黎，但那只是虛擬背景。|language barrier;phone number
+
+@unstable connection|n.|不穩定的連線|2
+The call keeps dropping because of my [unstable connection].|我的連線不穩定，所以通話一直斷掉。|virtual background;strong signal
+With such an [unstable connection], the video freezes every few minutes.|連線這麼不穩定，影像每隔幾分鐘就會停格。|accent;agenda
+Sorry about my [unstable connection]; I'm using the hotel's free Wi-Fi.|抱歉我的連線不穩定，我用的是飯店的免費無線網路。|accent;virtual background
+An [unstable connection] can stop a large download halfway.|不穩定的連線可能會讓大型檔案下載到一半就中斷。|icon;agenda
+He turned off his video because the app warned him about an [unstable connection].|因為 app 警告他連線不穩定，所以他關掉了視訊。|accent;icon
+We moved to a wired network to fix the [unstable connection].|我們改用有線網路，解決連線不穩定的問題。|language barrier;time difference
+
+@dial tone|n.|撥號音|2
+Pick up the receiver and wait for the [dial tone] before you press the numbers.|拿起話筒，等聽到撥號音再按號碼。|busy signal;ringtone
+There's no [dial tone], so the phone line must be dead.|沒有撥號音，電話線路一定是斷了。|phone number;phone bill
+Press 9 to get an outside line; you will hear a new [dial tone].|按 9 接外線，你會再聽到一次撥號音。|phone bill;phone number
+I plugged in the old phone and was happy to hear a [dial tone].|我把舊電話插上線，聽到撥號音時很開心。|missed call;text message
+Cell phones don't have a [dial tone]; you just type the number and press the green button.|手機沒有撥號音，直接輸入號碼再按綠色按鈕就好。|power button;phone number
+The [dial tone] tells you that the phone is ready and you can start dialing.|撥號音表示電話已經就緒，可以開始撥號。|busy signal;missed call
+
+@SIM card|n.|SIM 卡|2
+Your phone can't make calls without a [SIM card] in it.|手機裡沒有 SIM 卡就不能打電話。|library card;memory card
+I bought a local [SIM card] at the airport to get a Japanese phone number.|我在機場買了當地的 SIM 卡，取得日本的電話號碼。|library card;birthday card
+Use the small pin to open the tray and put in the [SIM card].|用小針打開卡槽，再放入 SIM 卡。|phone case;business card
+When I changed phones, I moved my [SIM card] to the new one and kept my number.|換手機時，我把 SIM 卡移到新手機，保留了原本的號碼。|credit card;birthday card
+The screen says "No [SIM card]," so the phone can't find a mobile network.|螢幕顯示「沒有 SIM 卡」，所以手機找不到行動網路。|credit card;business card
+This phone holds two [SIM cards], so I use one number for work and one for home.|這支手機可以放兩張 SIM 卡，所以我一個號碼公用、一個私用。|memory card;credit card
+
+@data plan|n.|（手機）上網方案|2
+My [data plan] gives me 20 GB of mobile Internet every month.|我的上網方案每個月有 20 GB 的行動上網流量。|phone case;business plan
+I watch a lot of videos on the bus, so I need a bigger [data plan].|我常在公車上看影片，所以需要流量更大的上網方案。|floor plan;business plan
+With an unlimited [data plan], you never have to look for free Wi-Fi.|有了吃到飽的上網方案，你就不用再找免費無線網路。|floor plan;seating plan
+She chose a cheap [data plan] because she uses the Internet mostly at home.|她選了便宜的上網方案，因為她大多在家上網。|floor plan;travel insurance
+Before you travel, ask your phone company about a [data plan] for Europe.|旅行前，問問你的電信公司有沒有歐洲的上網方案。|phone booth;floor plan
+He used up his [data plan] in ten days, so web pages now load very slowly.|他十天就把上網方案的流量用完了，現在網頁跑得很慢。|seating plan;phone case
+
+@phone case|n.|手機殼|2
+I dropped my phone, but the thick [phone case] protected it.|我的手機掉到地上，但厚厚的手機殼保護了它。|phone bill;SIM card
+Her [phone case] is pink and has a small mirror on the back.|她的手機殼是粉紅色的，背面有一面小鏡子。|phone number;phone call
+Take off the [phone case] if your phone gets too hot while charging.|如果手機充電時太燙，請把手機殼拆下來。|phone call;screen time
+This [phone case] is for a bigger model, so my phone keeps sliding out.|這個手機殼是給較大機型用的，所以我的手機一直滑出來。|data plan;charger
+You can keep a credit card in the back of this leather [phone case].|這個皮革手機殼的背面可以放一張信用卡。|phone line;phone booth
+The soft plastic [phone case] turned yellow after a year in the sun.|軟塑膠手機殼曬了一年太陽後變黃了。|phone number;ringtone
+
+@hands-free|adj.|免手持的|2
+Drivers must use a [hands-free] device if they want to talk on the phone.|駕駛人如果要講電話，必須使用免手持裝置。|handwritten;handmade
+With this [hands-free] headset, I can type while I talk to customers.|有了這個免手持耳機，我可以一邊跟客戶講話一邊打字。|handwritten;broken
+Both of his hands were dirty with oil, so he took the call [hands-free].|他雙手都是油汙，所以用免持方式接電話。|face to face;in person
+The car has a [hands-free] system, so you can answer calls while holding the wheel.|這台車有免持系統，你可以握著方向盤接電話。|broken;handmade
+Say "Call home," and the [hands-free] phone dials the number for you.|說「打電話回家」，免持電話就會幫你撥號。|broken;handwritten
+I like [hands-free] calling because I can cook and chat at the same time.|我喜歡免持通話，因為可以一邊煮飯一邊聊天。|expensive;noisy
+
+@phone booth|n.|電話亭|2
+Before cell phones, people stood in a [phone booth] on the street to make a call.|在有手機之前，人們會站在街上的電話亭裡打電話。|mailbox;phone case
+It started to rain, so he ran into a [phone booth] and closed the glass door.|開始下雨了，所以他跑進電話亭，關上玻璃門。|phone case;parking lot
+Tourists love to take photos in front of the old red [phone booth].|觀光客很喜歡在那座舊的紅色電話亭前面拍照。|phone bill;phone line
+You needed coins to use the telephone in a [phone booth].|以前要投硬幣才能使用電話亭裡的電話。|mailbox;swimming pool
+Our office has a small [phone booth] where you can close the door and take private calls.|我們辦公室有一間小電話亭，可以關上門接私人電話。|vending machine;mailbox
+The city removed the last [phone booth] because everyone has a mobile phone now.|市政府拆除了最後一座電話亭，因為現在人人都有手機。|traffic light;bus stop
+
+@picture quality|n.|畫質|2
+The [picture quality] of this webcam is poor; your face looks blurry.|這台視訊鏡頭的畫質很差，你的臉看起來糊糊的。|sound quality;battery life
+Clean the camera lens to improve the [picture quality].|把鏡頭擦乾淨可以改善畫質。|sound quality;caller ID
+Turn on a light in front of you, and the [picture quality] will be much better.|在你前面開一盞燈，畫質就會好很多。|sound quality;air quality
+When the Internet is slow, the app lowers the [picture quality], and faces look like small squares.|網路慢的時候，app 會降低畫質，人臉看起來就像小方塊。|battery life;air quality
+The new TV has such good [picture quality] that you can see every blade of grass.|這台新電視的畫質很好，連每根草都看得清楚。|air quality;sound quality
+I can hear you fine, but the [picture quality] is bad, so I can't read your drawing.|我聽得很清楚，但畫質很差，所以看不清楚你的圖面。|sound quality;air quality
+
+@push notification|n.|推播通知|2
+My phone shows a [push notification] whenever someone sends me a message.|只要有人傳訊息給我，手機就會跳出推播通知。|power button;phone booth
+Turn off [push notifications] at night so that the apps don't wake you up.|晚上請關掉推播通知，app 才不會吵醒你。|virtual background;search engine
+The bank app sends a [push notification] every time I use my credit card.|我每次刷信用卡，銀行 app 都會傳推播通知。|shopping cart;birthday card
+A [push notification] popped up on the screen during my presentation.|我簡報時，螢幕上突然跳出一則推播通知。|phone line;power cord
+I missed the news because I had blocked [push notifications] from that app.|我封鎖了那個 app 的推播通知，所以沒看到那則消息。|credit card;charging cable
+You get a [push notification] even when the app is closed.|就算 app 關著，你也會收到推播通知。|birthday cake;power cord
+
+@roaming charge|n.|漫遊費|2
+I used my Taiwanese number in Japan and had to pay a high [roaming charge].|我在日本使用台灣門號，結果要付很高的漫遊費。|parking fee;late fee
+Turn off mobile data before you leave the country to avoid [roaming charges].|出國前請關閉行動數據，以免產生漫遊費。|late fee;parking fee
+My phone bill had a $90 [roaming charge] for one week in Italy.|我在義大利待一週，電話帳單上就多了 90 美元的漫遊費。|parking ticket;sales tax
+If you buy a local SIM card, you won't pay any [roaming charges] on your trip.|如果買當地的 SIM 卡，旅途中就不用付任何漫遊費。|sales tax;parking fee
+There is no [roaming charge] when you use Wi-Fi instead of a foreign mobile network.|使用無線網路而不用國外行動網路時，就沒有漫遊費。|service charge;sales tax
+Her company paid the [roaming charges] because she made the calls on a business trip overseas.|公司付了她的漫遊費，因為那些電話是她在國外出差時打的。|parking fee;tuition
+
+@waiting room#2|n.|（視訊會議的）等候室|2
+You are in the [waiting room]. The host will let you into the meeting soon.|您目前在等候室，主持人很快會讓您加入會議。|chat box;recycle bin
+Two customers are still in the [waiting room]; please click "Admit" to let them join.|還有兩位客戶在等候室，請點「允許」讓他們加入。|recycle bin;chat box
+The host turned on the [waiting room] so that strangers couldn't enter the video call directly.|主持人開啟了等候室，讓陌生人無法直接進入視訊通話。|virtual background;speakerphone
+I was stuck in the [waiting room] for ten minutes because the host didn't see my name.|我在等候室卡了十分鐘，因為主持人沒看到我的名字。|recycle bin;chat box
+When you click the link, you enter a [waiting room] until someone lets you in.|點了連結後，你會先進入等候室，等人讓你進去。|search engine;shopping cart
+Nobody in the [waiting room] can hear the meeting before the host lets them in.|主持人放行之前，等候室裡的人聽不到會議內容。|front row;recycle bin

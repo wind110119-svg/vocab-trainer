@@ -23,13 +23,16 @@ Engineers [often] forget to update the BOM after a design change.|工程師在�
 The printer jams so [often] that nobody wants to use it.|那台印表機太常卡紙，沒人想用。|rarely;smoothly
 Our customers in Vietnam [often] visit the factory before placing an order.|我們的越南客戶常在下單前來工廠參觀。|tightly;roughly
 
-@sometimes|adv.|有時候|1
+@sometimes|adv.|有時候|1|confuse
 The sensor [sometimes] gives a false signal when the machine vibrates.|機器振動時，感測器有時會發出錯誤訊號。|correctly;tightly
 [Sometimes] the customer changes the design after the parts are already made.|有時候零件都做好了，客戶才更改設計。|rarely;evenly
 I [sometimes] eat lunch at my desk when I'm too busy to go out.|忙到沒空出去的時候，我有時會在座位上吃午餐。|approximately;widely
 The motor is quiet most of the time, but it [sometimes] makes a clicking noise.|馬達大部分時間很安靜，但有時會發出喀喀聲。|always;never
 Delivery [sometimes] takes longer during the Lunar New Year holiday.|農曆新年期間，交貨有時會比較久。|separately;gently
 We [sometimes] have to work on Saturdays to meet a deadline.|為了趕上期限，我們有時得在星期六上班。|precisely;smoothly
+I usually walk to work, but [sometimes] I take the bus.|我通常走路上班，但有時候會搭公車。|sometime;some time
+Everyone makes mistakes [sometimes], even the best players.|每個人偶爾都會犯錯，連最厲害的選手也一樣。|some time;some place
+[Sometimes] she calls twice a day, and other times she doesn't call for weeks.|她有時候一天打兩次電話，有時候好幾週都不打。|sometime;always
 
 @never|adv.|從不；從來沒有|1
 I have [never] seen a cylinder crack like this before.|我從來沒看過油壓缸裂成這樣。|always;currently
@@ -436,15 +439,18 @@ The training course is designed [primarily] for new operators.|這個訓練課�
 We chose this supplier [primarily] because of their short lead time.|我們選這家供應商主要是因為他們交期短。|extremely;approximately
 The manual is written [primarily] for maintenance staff, not for operators.|這本手冊主要是寫給維修人員，而不是操作員。|never;hardly
 
-@particularly|adv.|特別；尤其|2
+@particularly|adv.|特別；尤其|2|link
 This seal works [particularly] well at high temperatures.|這款油封在高溫下表現特別好。|exactly;mostly
 I'm not [particularly] worried about the price; the lead time is the problem.|我不是特別擔心價格，交期才是問題。|hardly;closely
 The noise is [particularly] bad when the machine starts in the morning.|早上機器啟動時，噪音特別嚴重。|exactly;correctly
 We need to be careful, [particularly] with the electrical parts.|我們要小心，尤其是電氣零件。|never;hardly
 This year has been [particularly] busy for our service team.|今年對我們的服務團隊來說特別忙。|tightly;nearly
 The customer was [particularly] impressed by our quick response.|客戶對我們的快速回應特別印象深刻。|exactly;securely
+The last question was [particularly] difficult, and only one student got it right.|最後一題特別難，只有一個學生答對。|hardly;barely
+I was [particularly] impressed by the food, so I went back the next day.|我對那裡的食物印象特別深刻，所以隔天又去了。|hardly;barely
+Drink plenty of water, [particularly] when you exercise in hot weather.|要多喝水，尤其是在炎熱天氣運動時。|rarely;barely
 
-@especially|adv.|尤其；特別|1|confuse
+@especially|adv.|尤其；特別|1|confuse,link
 Traffic is heavy in the morning, [especially] on Mondays.|早上交通很塞，尤其是星期一。|extremely;highly
 Wear gloves, [especially] when you handle sharp sheet metal parts.|要戴手套，尤其是拿銳利的鈑金件時。|rarely;never
 This machine was designed [especially] for small factories.|這台機器是特別為小型工廠設計的。|accidentally;highly
@@ -455,14 +461,20 @@ I love all kinds of fruit, [especially] mangoes and bananas.|各種水果我都�
 The floor is slippery, [especially] when it rains.|地板很滑，下雨時尤其滑。|specially;special
 Be careful with this machine, [especially] during start-up.|操作這台機器要小心，尤其是啟動的時候。|specially;special
 All the talks were good, [especially] the last one.|所有演講都很好，尤其是最後一場。|specially;special
+I love tropical fruit, [especially] fresh mangoes in summer.|我愛吃熱帶水果，尤其是夏天的新鮮芒果。|barely;instead
+Be careful on the stairs, [especially] when they are wet.|走樓梯要小心，尤其是溼的時候。|hardly;rarely
+The museum gets very crowded, [especially] on weekends and holidays.|博物館人很多，尤其是週末和假日。|hardly;otherwise
 
-@specifically|adv.|明確地；特地|2
+@specifically|adv.|明確地；特地|2|link
 The customer [specifically] asked for a Siemens PLC.|客戶明確要求使用西門子 PLC。|approximately;tightly
 This tool was designed [specifically] for removing bearings.|這個工具是專門為拆卸軸承設計的。|accidentally;randomly
 Could you tell me more [specifically] what the problem is?|可以更具體告訴我問題是什麼嗎？|recently;rarely
 The contract [specifically] says that shipping costs are paid by the buyer.|合約明確寫明運費由買方負擔。|roughly;gently
 We are looking [specifically] for engineers with hydraulic experience.|我們特別在找有液壓經驗的工程師。|accidentally;completely
 I came here [specifically] to see the new production line.|我特地來這裡看新的產線。|accidentally;nearly
+These shoes are made [specifically] for running on mountain trails.|這雙鞋是專門為山路跑步設計的。|accidentally;roughly
+I [specifically] asked for no onions, but there were onions in my soup.|我明確說了不要洋蔥，但湯裡還是有洋蔥。|rarely;accidentally
+The doctor told him [specifically] not to lift heavy things.|醫生明確告訴他不要提重物。|hardly;randomly
 
 @merely|adv.|僅僅；只不過|3
 This is [merely] a temporary fix until the new part arrives.|這只是新零件到之前的暫時處理。|permanently;highly
@@ -604,37 +616,54 @@ We will send you the revised quote [shortly].|我們很快會寄修改後的報�
 The flight to Tokyo will be boarding [shortly] at gate 12.|飛往東京的班機即將在 12 號登機門登機。|previously;ago
 He joined the company [shortly] after graduating from university.|他大學畢業後不久就進了公司。|currently;suddenly
 
-@eventually|adv.|最後；終於|2
+@eventually|adv.|最後；終於|2|link,confuse
 After three hours of testing, we [eventually] found the leak.|測試三小時後，我們終於找到洩漏處。|immediately;instantly
 If you don't change the oil, the pump will [eventually] fail.|如果不換油，泵浦最後一定會壞掉。|never;previously
 The customer [eventually] agreed to pay for the extra parts.|客戶最後同意支付額外零件的費用。|currently;highly
 We hope to [eventually] replace all the old machines with servo models.|我們希望最終能把所有舊機器換成伺服機種。|lately;currently
 It took a long time, but the shipment [eventually] arrived.|花了很長時間，但貨終於到了。|immediately;promptly
 He started as an operator and [eventually] became the factory manager.|他從操作員做起，最後當上廠長。|originally;formerly
+If you keep practicing, you will [eventually] speak fluent English.|如果你持續練習，最後一定能說出流利的英文。|previously;originally
+The car kept making noise and [eventually] stopped on the highway.|車子一直發出怪聲，最後在高速公路上停了下來。|originally;previously
+It took ten years, but she [eventually] paid back the loan.|雖然花了十年，但她最後還清了貸款。|never;rarely
+He failed the test three times but [eventually] passed.|他考了三次都沒過，但最後還是通過了。|evenly;equally
+If you never change the oil, the engine will [eventually] stop working.|如果一直不換機油，引擎最後會無法運轉。|evenly;recently
+It took years, but the two brothers [eventually] became friends again.|花了好幾年，兩兄弟最後終於和好了。|equally;especially
 
-@ultimately|adv.|最終；歸根究柢|2
+@ultimately|adv.|最終；歸根究柢|2|link
 [Ultimately], the customer decides which option to buy.|最終是由客戶決定要買哪個方案。|recently;slightly
 The project was delayed, but it was [ultimately] successful.|專案延誤了，但最終是成功的。|approximately;rapidly
 Cheaper parts may [ultimately] cost more because of repairs.|便宜的零件最後可能因為維修反而花更多錢。|formerly;lately
 Who is [ultimately] responsible for the quality of the product?|誰要為產品品質負最終責任？|rapidly;accidentally
 The decision [ultimately] depends on the budget for next year.|這個決定最終取決於明年的預算。|previously;tightly
 We tried several suppliers and [ultimately] chose the one in Taichung.|我們試了好幾家供應商，最後選了台中那家。|previously;currently
+We asked for advice, but [ultimately] the decision was ours.|我們徵詢過意見，但最終決定權在我們。|accidentally;hardly
+After years of small parts, he [ultimately] became a famous actor.|演了多年小角色後，他最終成了知名演員。|previously;originally
+Every team wants to win, but [ultimately] only one can take the cup.|每一隊都想贏，但最終只有一隊能拿走獎盃。|recently;originally
 
-@finally|adv.|終於；最後|1
+@finally|adv.|終於；最後|1|link,confuse
 After two weeks of waiting, the parts [finally] arrived.|等了兩週，零件終於到了。|immediately;currently
 We [finally] found the cause of the vibration: a loose bolt.|我們終於找到振動的原因：一顆鬆掉的螺栓。|hardly;currently
 [Finally], please remember to turn off the main power.|最後，請記得關掉總電源。|previously;lately
 After months of negotiation, the customer has [finally] signed the contract.|經過幾個月的協商，客戶終於簽約了。|instantly;currently
 I'm so glad the project is [finally] finished.|我很高興專案終於完成了。|hardly;never
 The machine [finally] started after we replaced the fuse.|換了保險絲之後，機器終於啟動了。|currently;seldom
+After waiting for two hours, we [finally] got a table.|等了兩個小時後，我們終於有位子了。|still;never
+The rain has [finally] stopped, so we can go out now.|雨終於停了，我們現在可以出門了。|hardly;seldom
+She took the driving test four times and [finally] passed.|她考了四次駕照，終於通過了。|rarely;hardly
+"[Finally]!" she shouted when the bus came forty minutes late.|公車遲了四十分鐘才來，她大喊：「終於來了！」|finely;formally
+We looked everywhere and [finally] found the cat inside the closet.|我們到處找，最後終於在衣櫃裡找到貓。|formally;finely
 
-@already|adv.|已經|1
+@already|adv.|已經|1|confuse
 I have [already] sent the drawings to the supplier.|我已經把圖面寄給供應商了。|soon;usually
 Is the machine [already] packed and ready for shipping?|機器已經包裝好、可以出貨了嗎？|soon;shortly
 It's [already] 6 p.m., and the truck still hasn't arrived.|已經晚上六點了，卡車還沒到。|rarely;later
 The customer had [already] left when we called back.|我們回電時，客戶已經離開了。|currently;later
 We've [already] used 80% of this year's budget.|我們已經用掉今年 80% 的預算了。|currently;soon
 You don't need to order more filters; we [already] have enough.|你不用再訂濾網，我們已經有足夠的了。|hardly;seldom
+I've [already] seen that movie, so let's choose another one.|那部電影我已經看過了，我們選別部吧。|all ready;yet
+It's [already] midnight, and he still isn't home.|已經半夜了，他還沒回到家。|all ready;all right
+The train had [already] left when we got to the station.|我們到車站時，火車已經開走了。|all ready;yet
 
 @still|adv.|仍然；還|1
 The oil is [still] hot, so wait before you touch the tank.|油還很熱，所以碰油箱前先等一下。|never;rarely
@@ -652,15 +681,18 @@ I joined the company three years [ago], right after university.|我三年前進�
 The seal was replaced just two weeks [ago], but it's leaking again.|油封兩週前才換過，但又在漏了。|lately;shortly
 That model was discontinued a long time [ago], so parts are hard to find.|那個機型很久以前就停產了，所以零件很難找。|recently;yet
 
-@earlier|adv.|較早；稍早|1
+@earlier|adv.|較早；稍早|1|link
 As I mentioned [earlier], the price does not include shipping.|如我稍早提到的，價格不含運費。|soon;later
 Can we start the meeting 30 minutes [earlier] tomorrow?|明天會議可以提早 30 分鐘開始嗎？|ago;recently
 I sent you the file [earlier] today; did you get it?|我今天稍早把檔案寄給你了，你有收到嗎？|soon;shortly
 The shipment arrived two days [earlier] than expected.|貨比預期早了兩天到。|ago;recently
 If we had found the problem [earlier], we could have saved a lot of money.|如果我們早點發現問題，就能省下很多錢。|still;later
 The customer left [earlier] because he had another meeting.|客戶提早離開了，因為他還有另一個會議。|lately;currently
+If we had left [earlier], we wouldn't have missed the train.|要是我們早點出發，就不會錯過火車了。|later;recently
+The bus was full, so I should have booked my seat [earlier].|公車客滿了，我應該早點訂位的。|later;ago
+I usually get up [earlier] in summer because the sun rises at five.|我夏天通常比較早起，因為五點就日出了。|ago;lately
 
-@later|adv.|稍後；之後|1|confuse
+@later|adv.|稍後；之後|1|confuse,call,link
 I'm busy right now; can I call you back [later]?|我現在在忙，可以晚點回電給你嗎？|earlier;recently
 The customer paid the deposit, and two weeks [later] he canceled the order.|客戶付了訂金，兩週後卻取消了訂單。|soon;recently
 We'll discuss the details [later] in the meeting.|我們稍後在會議中討論細節。|previously;recently
@@ -671,6 +703,11 @@ Eat your dinner now; you can watch TV [later].|先吃晚餐，電視晚點再看
 Two weeks [later], the same part broke again.|兩週後，同一個零件又壞了。|lately;latter
 See you [later]! I have to catch my bus.|待會見！我得去趕公車。|lately;latter
 The first bus left at eight, and the next one came an hour [later].|第一班公車八點開走，下一班一個小時後才來。|lately;latter
+I'm in a meeting now. Can I call you back [later]?|我正在開會，可以晚一點回電給你嗎？|ago;yesterday
+She hung up, and ten minutes [later] she called again.|她掛了電話，十分鐘後又打來。|ago;soon
+Let's skip this topic for now and come back to it [later].|我們先跳過這個主題，稍後再回來談。|already;before
+I can't talk now because I'm driving; I'll call you [later].|我正在開車不能講電話，稍後再打給你。|earlier;ago
+He missed the seven o'clock bus and arrived an hour [later] than planned.|他錯過七點的公車，比預定晚了一小時到。|earlier;ago
 
 @recently|adv.|最近；近來|1
 We have [recently] moved our office to a new building.|我們最近把辦公室搬到新大樓了。|soon;annually
@@ -708,13 +745,16 @@ Electric cars are much more common [nowadays] than ten years ago.|電動車現�
 [Nowadays], it's hard to find young people who want to work in factories.|現在很難找到想在工廠工作的年輕人。|originally;ago
 What software do engineers use [nowadays] for hydraulic simulation?|現在工程師都用什麼軟體做液壓模擬？|previously;ago
 
-@previously|adv.|先前；以前|2
+@previously|adv.|先前；以前|2|link
 As [previously] mentioned, the price is valid until the end of March.|如先前所提，價格有效期到三月底。|soon;shortly
 He [previously] worked as a service engineer at a Japanese company.|他以前在一家日本公司當服務工程師。|currently;soon
 According to the service log, this problem had not been reported [previously].|根據維修紀錄，這個問題以前沒有被回報過。|currently;shortly
 The machine was [previously] used for pressing rubber, not plastic.|這台機器以前是用來壓橡膠，不是塑膠。|currently;nowadays
 We had [previously] agreed on a 30% deposit, not 50%.|我們先前已經談好 30% 訂金，不是 50%。|nowadays;shortly
 This customer has [previously] bought three presses from us.|這位客戶之前已經跟我們買過三台壓床。|soon;currently
+The room was [previously] used for storage, but now it's an office.|這個房間以前用來放東西，現在是辦公室。|currently;eventually
+She [previously] worked for a bank before she joined our team.|她加入我們團隊之前，曾在銀行工作。|soon;currently
+[Previously], you needed a paper ticket; now you just show your phone.|以前需要紙本車票，現在只要出示手機。|nowadays;eventually
 
 @originally|adv.|原本；最初|2
 The machine was [originally] designed for rubber, but now it presses plastic.|這台機器原本是為橡膠設計的，但現在用來壓塑膠。|currently;nowadays
@@ -748,21 +788,27 @@ He moved [permanently] to Japan after he retired.|他退休後就永久移居日
 The tape is only a quick fix; we need to repair the pipe [permanently].|膠帶只是應急，我們需要把管子徹底修好。|temporarily;roughly
 Too much noise can [permanently] damage your hearing.|太大的噪音可能會永久損傷聽力。|safely;gently
 
-@simultaneously|adv.|同時地|3
+@simultaneously|adv.|同時地|3|link
 The two cylinders must move [simultaneously] to keep the platen level.|兩支油壓缸必須同步動作，才能讓壓板保持水平。|separately;randomly
 For safety, the operator must press both buttons [simultaneously] to start the press.|為了安全，操作員必須同時按下兩個按鈕才能啟動壓床。|separately;individually
 The meeting was held [simultaneously] in Taipei and Shanghai by video.|會議透過視訊在台北和上海同時舉行。|permanently;vertically
 We are developing three new models [simultaneously], so the team is very busy.|我們同時在開發三個新機型，所以團隊非常忙。|previously;rarely
 The alarm and the warning light turn on [simultaneously].|警報和警示燈會同時啟動。|horizontally;previously
 It's hard to do two difficult tasks [simultaneously].|要同時做兩件困難的工作很難。|separately;previously
+The two runners crossed the line [simultaneously], so both got a gold medal.|兩位跑者同時衝過終點線，所以都拿到金牌。|separately;recently
+The interpreter listened and spoke [simultaneously], which takes years of practice.|口譯員同時邊聽邊說，這需要多年練習。|annually;overnight
+If everyone logs in [simultaneously], the website may crash.|如果大家同時登入，網站可能會當掉。|seldom;gradually
 
-@subsequently|adv.|隨後；之後|3
+@subsequently|adv.|隨後；之後|3|link
 The pump was replaced, and the noise [subsequently] disappeared.|泵浦更換後，噪音隨之消失。|previously;deliberately
 He joined our company in 2015 and was [subsequently] promoted to manager.|他 2015 年加入公司，之後升為經理。|previously;formerly
 The order was [subsequently] canceled because of the price increase.|這張訂單後來因為漲價被取消了。|currently;nowadays
 The sample failed the first test but [subsequently] passed after a design change.|樣品第一次測試沒通過，但設計變更後就通過了。|previously;initially
 The problem was reported in March and [subsequently] fixed in April.|這個問題三月時回報，隨後在四月修好了。|previously;originally
 The customer accepted our quote and [subsequently] placed an order for five machines.|客戶接受了我們的報價，隨後下了五台機器的訂單。|originally;formerly
+He was hired as a driver and [subsequently] became the owner of the company.|他原本受雇當司機，後來成了公司老闆。|previously;hardly
+The flight was delayed and [subsequently] canceled because of fog.|班機先是延誤，隨後因為起霧而取消。|previously;beforehand
+The painting was lost in the war and [subsequently] found in an old barn.|那幅畫在戰爭中遺失，之後在一座舊穀倉裡被找到。|initially;originally
 
 @overnight|adv./adj.|一夜之間；過夜|2|weather
 Leave the paint to dry [overnight] before you assemble the cover.|組裝外蓋前，讓油漆放一夜晾乾。|instantly;previously
@@ -791,7 +837,7 @@ We [just] finished the meeting, so I can talk now.|我們剛開完會，所以�
 I've [just] heard that the supplier is raising prices again.|我剛聽說供應商又要漲價了。|soon;annually
 The paint has [just] been applied, so don't touch it.|油漆剛上好，所以不要碰。|never;rarely
 
-@fortunately|adv.|幸好；幸運地|1|weather
+@fortunately|adv.|幸好；幸運地|1|weather,link
 The hose burst, but [fortunately] nobody was hurt.|軟管爆了，但幸好沒有人受傷。|unfortunately;rarely
 [Fortunately], we had a spare pump in stock, so the line didn't stop.|幸好我們有庫存備用泵浦，所以產線沒有停。|unfortunately;hopefully
 The truck was late, but [fortunately] the customer was patient.|卡車遲到了，但幸好客戶很有耐心。|unfortunately;hardly
@@ -801,8 +847,11 @@ I left my passport at the hotel, but [fortunately] I noticed before going to the
 The tree fell on our car, but [fortunately] no one was inside.|樹倒在我們車上，幸好車裡沒有人。|unfortunately;approximately
 [Fortunately], the typhoon turned away, and we had only a little rain.|幸好颱風轉向了，我們這裡只下了一點雨。|unfortunately;barely
 The earthquake was strong, but [fortunately], there was no serious damage.|地震很強，但幸好沒有嚴重的損害。|unfortunately;similarly
+He fell off the ladder, but [fortunately], he wasn't hurt.|他從梯子上摔下來，幸好沒受傷。|unfortunately;hopefully
+I lost my wallet, but [fortunately], someone took it to the police.|我弄丟了錢包，幸好有人把它送到警察局。|unfortunately;similarly
+[Fortunately], the fire was put out before anyone was injured.|幸好火在有人受傷之前就撲滅了。|unfortunately;otherwise
 
-@unfortunately|adv.|可惜；不幸地|1|mail,weather
+@unfortunately|adv.|可惜；不幸地|1|mail,weather,link
 [Unfortunately], we cannot accept orders below five units.|很抱歉，我們無法接受低於五台的訂單。|fortunately;hopefully
 The machine was ready, but [unfortunately] the ship was delayed.|機器準備好了，但不巧船期延誤了。|fortunately;tightly
 [Unfortunately], the part you need is no longer available.|很遺憾，您需要的零件已經停產了。|fortunately;kindly
@@ -812,6 +861,9 @@ The customer liked our design but [unfortunately] chose a cheaper supplier.|客�
 [Unfortunately], it rained all week, and we couldn't go to the beach once.|很可惜，整個星期都在下雨，我們一次海邊也沒去成。|fortunately;hopefully
 We hoped to see the sunrise, but [unfortunately] the sky was full of clouds.|我們希望能看到日出，可惜天空滿是雲層。|fortunately;approximately
 Rescuers reached the house in time, but [unfortunately] two people were already dead.|救難人員及時趕到那間房子，但不幸的是，已有兩人身亡。|fortunately;frequently
+[Unfortunately], the concert was canceled because the singer was sick.|可惜因為歌手生病，演唱會取消了。|fortunately;hopefully
+I'd love to come, but [unfortunately], I have to work that day.|我很想去，可惜那天要上班。|hopefully;similarly
+We ran to the station, but [unfortunately], the train had just left.|我們跑到車站，可惜火車剛開走。|fortunately;likewise
 
 @hopefully|adv.|但願；希望|2
 [Hopefully], the spare parts from Japan will arrive before Friday.|希望日本來的備品能在星期五前到。|previously;recently
@@ -829,21 +881,30 @@ He [apparently] forgot to send the drawings before he left.|他顯然離開前�
 The meeting has [apparently] been moved to Thursday.|會議好像改到星期四了。|soon;currently
 The problem was [apparently] caused by a power failure.|問題顯然是停電造成的。|approximately;hopefully
 
-@obviously|adv.|明顯地；顯然|1
+@obviously|adv.|明顯地；顯然|1|link
 [Obviously], we can't ship the machine until the customer pays.|顯然在客戶付款之前，我們不能出貨。|accidentally;previously
 The oil is [obviously] dirty; it's almost black.|油顯然很髒，都快變黑了。|barely;slightly
 He was [obviously] tired after the long flight.|長途飛行後他顯然很累。|carefully;efficiently
 The two drawings are [obviously] different, so which one is correct?|兩張圖明顯不同，所以哪一張是對的？|hardly;never
 In our factory, safety is [obviously] more important than speed.|在我們工廠，安全顯然比速度重要。|equally;extremely
 The customer was [obviously] pleased with the test results.|客戶顯然對測試結果很滿意。|manually;sharply
+He was crying and shouting, so he was [obviously] upset.|他又哭又叫，顯然很難過。|hardly;barely
+The bag is [obviously] a fake; the brand name is spelled wrong.|這個包包顯然是假貨，品牌名稱拼錯了。|hardly;rarely
+She's [obviously] not at home, because all the lights are off.|她顯然不在家，因為燈都沒開。|randomly;gradually
 
-@clearly|adv.|清楚地；顯然|1
+@clearly|adv.|清楚地；顯然|1|call,link
 Please write your name [clearly] on the form.|請在表格上清楚寫上你的名字。|constantly;widely
 The drawing [clearly] shows a 2 mm chamfer on this edge.|圖面上清楚標示這個邊有 2 mm 的倒角。|gently;kindly
 I can't hear you [clearly]; the line is very bad.|我聽不清楚你說話，訊號很差。|visually;tightly
 [Clearly], the old design doesn't meet the new safety rules.|顯然舊設計不符合新的安全規範。|hopefully;carefully
 The labels must be [clearly] visible from the operator's position.|標籤必須從操作員的位置清楚看見。|hardly;barely
 He explained the problem [clearly], so everyone understood it.|他把問題解釋得很清楚，所以大家都懂了。|incorrectly;rarely
+Please speak [clearly] and spell your last name for me.|請說清楚一點，並把您的姓氏拼給我。|hardly;rarely
+I can hear you [clearly] now that you've moved away from the window.|你離開窗邊之後，我就能清楚聽到你的聲音了。|hardly;politely
+Say the numbers [clearly], because "thirteen" and "thirty" sound almost the same.|數字要說清楚，因為「thirteen」和「thirty」聽起來幾乎一樣。|secretly;politely
+Please speak [clearly], because my grandfather can't hear well.|請說清楚一點，因為我爺爺聽力不好。|rarely;randomly
+He [clearly] didn't read the email, since he asked about things in it.|他顯然沒看那封信，因為他問了信裡寫過的事。|hopefully;gradually
+I can see the mountains [clearly] from my window on sunny days.|晴天時我從窗戶可以清楚看到山。|loosely;tightly
 
 @probably|adv.|大概；很可能|1
 The problem is [probably] in the solenoid valve, but I need to check.|問題大概出在電磁閥，但我需要檢查一下。|definitely;certainly
@@ -885,21 +946,27 @@ We [definitely] need more space for the new machines.|我們確實需要更多�
 "Will you join the factory tour?" "[Definitely]! I've wanted to see it for a long time."|「你會參加工廠參觀嗎？」「當然！我想看很久了。」|hardly;never
 The price will [definitely] go up next year because of steel costs.|因為鋼材成本，價格明年肯定會漲。|formerly;recently
 
-@actually|adv.|其實；實際上|1
+@actually|adv.|其實；實際上|1|link
 I thought the meeting was today, but it's [actually] tomorrow.|我以為會議是今天，其實是明天。|previously;recently
 The machine looks old, but it's [actually] only three years old.|這台機器看起來舊，其實才三年。|usually;gradually
 [Actually], I'd prefer to have the meeting by video.|其實我比較想用視訊開會。|previously;manually
 Did the customer [actually] say that, or are you guessing?|客戶真的那樣說，還是你在猜？|approximately;seldom
 The price is higher, but [actually] the total cost is lower.|價格比較高，但實際上總成本比較低。|unfortunately;carefully
 We [actually] finished the project two days early.|我們其實提早兩天完成了專案。|hopefully;currently
+He looks thirty, but he is [actually] almost fifty.|他看起來三十歲，其實快五十了。|hopefully;rarely
+It sounds easy, but it's [actually] quite hard to do.|聽起來簡單，其實做起來相當難。|hopefully;kindly
+"Are you from Japan?" "[Actually], I'm from Taiwan."|「你是日本來的嗎？」「其實我是台灣來的。」|instead;hopefully
 
-@basically|adv.|基本上|1
+@basically|adv.|基本上|1|link
 [Basically], the machine needs a new pump and two valves.|基本上這台機器需要一個新泵浦和兩個閥。|previously;gently
 The two models are [basically] the same, except for the motor size.|這兩個機型基本上一樣，只差馬達大小。|slightly;never
 The process is [basically] simple, but it takes practice.|這個流程基本上很簡單，但需要練習。|incorrectly;never
 In the meeting, he [basically] said no to our proposal.|他在會議上基本上拒絕了我們的提案。|approximately;evenly
 The new software [basically] does everything the old one did, but faster.|新軟體基本上能做舊軟體所有的事，而且更快。|seldom;hardly
 We are [basically] ready to ship; we just need the final inspection.|我們基本上可以出貨了，只差最終檢驗。|hardly;never
+The two phones are [basically] the same; only the color is different.|這兩支手機基本上一樣，只有顏色不同。|hardly;rarely
+[Basically], you just put in the coin and press the button.|基本上，你只要投幣再按按鈕就好。|rarely;recently
+The house is old, but it's [basically] in good shape.|房子雖然舊，但基本上狀況良好。|barely;seldom
 
 @essentially|adv.|本質上；基本上|2
 The new model is [essentially] the same as the old one, with a better controller.|新機型本質上和舊的一樣，只是控制器更好。|slightly;highly
@@ -909,13 +976,16 @@ What you are asking for is [essentially] a custom machine.|你要求的基本上
 The problem is [essentially] a lack of communication between teams.|問題本質上是團隊之間缺乏溝通。|approximately;annually
 [Essentially], we need to reduce the cost by 10%.|基本上我們需要把成本降低 10%。|previously;smoothly
 
-@generally|adv.|一般而言；通常|1
+@generally|adv.|一般而言；通常|1|link
 [Generally], customers pay a 30% deposit when they place an order.|一般而言，客戶下單時會付 30% 訂金。|accidentally;tightly
 The machine [generally] runs well, but it sometimes overheats in summer.|機器大致運作良好，但夏天有時會過熱。|never;rarely
 [Generally] speaking, smaller machines are easier to sell.|一般來說，小型機器比較好賣。|widely;mostly
 Our customers are [generally] happy with our service.|我們的客戶大致上都滿意我們的服務。|approximately;directly
 It's [generally] a good idea to keep a few spare seals in stock.|一般來說，庫存幾個備用油封是個好主意。|highly;quickly
 Lead times are [generally] longer before the Lunar New Year.|農曆新年前交期通常比較長。|quickly;extremely
+[Generally], shops here open at ten, but some open earlier.|這裡的商店通常十點開門，但有些更早。|recently;accidentally
+Winters here are [generally] mild, although it snowed once last year.|這裡的冬天通常很溫和，雖然去年下過一次雪。|hardly;recently
+Children [generally] learn new languages faster than adults.|一般而言，小孩學新語言比大人快。|hardly;accidentally
 
 @typically|adv.|通常；典型地|2
 A machine of this size [typically] weighs about 12 tons.|這種尺寸的機器通常重約 12 噸。|heavily;gradually
@@ -1123,13 +1193,16 @@ The oil heats up [quickly] if the cooler is not working.|如果冷卻器沒在�
 We need to fix this problem [quickly] before it gets worse.|我們需要在問題惡化前趕快處理。|slowly;eventually
 Time passes [quickly] when you're busy with a big project.|忙著大專案的時候，時間過得很快。|slowly;heavily
 
-@slowly|adv.|緩慢地|1
+@slowly|adv.|緩慢地|1|call
 Open the valve [slowly] to avoid a pressure shock.|慢慢打開閥，以免產生壓力衝擊。|quickly;suddenly
 Could you speak more [slowly]? My English isn't very good.|可以講慢一點嗎？我的英文不太好。|quickly;rapidly
 The machine moves [slowly] in setup mode for safety.|為了安全，機器在設定模式下動作緩慢。|rapidly;instantly
 Sales grew [slowly] at first, then much faster.|銷售一開始成長緩慢，之後快很多。|quickly;sharply
 The truck drove [slowly] through the narrow factory gate.|卡車緩慢開過狹窄的工廠大門。|widely;vertically
 Lower the load [slowly] and keep your hands away from the chain.|慢慢放下負載，手要遠離鏈條。|quickly;suddenly
+Could you say the number again more [slowly]? I'm writing it down.|可以把號碼再慢慢說一次嗎？我正在寫下來。|quickly;secretly
+He speaks so [slowly] that a short message takes five minutes.|他講話太慢了，一則簡短的留言要講五分鐘。|loudly;rapidly
+The video is loading [slowly] because ten people are using the same Wi-Fi.|影片載入得很慢，因為有十個人在用同一個無線網路。|immediately;instantly
 
 @smoothly|adv.|順利地；平穩地|2
 The installation went [smoothly], and the machine started on the first try.|安裝很順利，機器第一次就啟動了。|roughly;slowly
@@ -1323,15 +1396,18 @@ At first, the manager didn't take my complaint [seriously].|一開始，經理�
 He [seriously] wants to learn hydraulics, so he reads a lot on weekends.|他真心想學液壓，所以週末都讀很多資料。|severely;hardly
 We should think [seriously] about raising our prices next year.|我們應該認真考慮明年調漲價格。|heavily;badly
 
-@either|adv.|也（用於否定句）|1
+@either|adv.|也（用於否定句）|1|link
 I don't like the new design, and my manager doesn't [either].|我不喜歡新設計，我的主管也不喜歡。|also;too
 "I haven't seen the report." "I haven't [either]."|「我還沒看到報告。」「我也還沒。」|too;still
 The first supplier can't deliver on time, and the second one can't [either].|第一家供應商無法準時交貨，第二家也不行。|also;instead
 If you don't go to the meeting, I won't go [either].|如果你不去開會，我也不去。|also;already
 The pump isn't the problem, and the valve isn't [either].|問題不在泵浦，也不在閥。|too;ever
 This model isn't cheap, but it isn't very expensive [either].|這個機型不便宜，但也不算很貴。|too;already
+My wife can't swim, and I can't [either].|我太太不會游泳，我也不會。|neither;too
+This key doesn't fit, and that one doesn't [either].|這把鑰匙不合，那把也不合。|neither;also
+He didn't call me, and he didn't answer my email [either].|他沒打給我，也沒回我的信。|too;neither
 
-@respectively|adv.|分別地；各自|3|rd,math
+@respectively|adv.|分別地；各自|3|rd,math,link
 The two cylinders have strokes of 200 mm and 300 mm [respectively].|兩支油壓缸的行程分別是 200 mm 和 300 mm。|separately;equally
 Tom and Lisa are responsible for sales and service, [respectively].|Tom 和 Lisa 分別負責業務和服務。|mutually;exactly
 The first and second samples weighed 1.2 kg and 1.5 kg, [respectively].|第一和第二個樣品分別重 1.2 kg 和 1.5 kg。|equally;mutually
@@ -1344,3 +1420,953 @@ Claims 1 and 8 cover the device and the method, [respectively].|請求項 1 和 
 The squares of 3 and 4 are 9 and 16, [respectively].|3 和 4 的平方分別是 9 和 16。|approximately;inversely
 The angles A, B, and C are 30, 60, and 90 degrees, [respectively].|A、B、C 三個角分別是 30、60、90 度。|inversely;gradually
 Force and pressure are measured in newtons and pascals, [respectively].|力和壓力的單位分別是牛頓和帕。|approximately;gradually
+My sons, Leo and Max, are six and nine years old, [respectively].|我兒子 Leo 和 Max 分別是六歲和九歲。|together;equally
+Tom and Amy won first and second prize [respectively].|Tom 和 Amy 分別拿到第一名和第二名。|equally;mutually
+Breakfast and dinner are served at seven and six [respectively].|早餐和晚餐分別在七點和六點供應。|simultaneously;equally
+
+@now|adv.|現在|1
+We used to print every drawing, but [now] we read them all on tablets.|我們以前每張圖都會印出來，但現在全用平板看。|ago;ever
+Please call me back right [now], because my flight takes off in ten minutes.|請現在就回電給我，因為我的班機十分鐘後就起飛。|later;yesterday
+She was a nurse for years, and [now] she is running her own café.|她當了好多年護理師，現在正經營自己的咖啡店。|ago;yesterday
+The rain has stopped, so we can go outside [now].|雨已經停了，所以我們現在可以出去了。|never;ago
+Until [now], nobody in our team has ever used this software.|到現在為止，我們團隊裡沒有人用過這套軟體。|ago;soon
+He is on the phone right [now], so he can't talk to you.|他現在正在講電話，所以沒辦法跟你說話。|then;soon
+
+@today|adv./n.|今天|1
+It's Monday [today], so the weekly report is due tomorrow, on Tuesday.|今天是星期一，所以週報明天星期二要交。|yesterday;tomorrow
+I finished the first half yesterday, and I am doing the rest [today].|我昨天完成了前半部，今天正在做剩下的。|yesterday;ago
+[Today] is my birthday, so my friends are all here right now.|今天是我生日，所以朋友們現在都在這裡。|yesterday;tomorrow
+The sale started yesterday and ends tomorrow, so [today] is the second day.|特賣昨天開始、明天結束，所以今天是第二天。|tonight;tomorrow
+We have been standing here since eight this morning, and it is really hot [today].|我們從今天早上八點就站在這裡，今天真的很熱。|yesterday;tomorrow
+Have you eaten anything [today], or did you skip breakfast this morning again?|你今天有吃東西嗎？還是早上又沒吃早餐？|tomorrow;ago
+
+@tomorrow|adv./n.|明天|1
+Today is Thursday, so [tomorrow] is Friday, the last day of the exhibition.|今天星期四，所以明天是星期五，也就是展覽最後一天。|yesterday;tonight
+I'll finish the drawing tonight and send it to you [tomorrow] morning.|我今晚會把圖畫完，明天早上寄給你。|yesterday;ago
+The forecast says it will rain [tomorrow], so bring an umbrella when you come.|氣象預報說明天會下雨，所以你來的時候帶把傘。|yesterday;ever
+The store has already closed for the day, but it will open again [tomorrow].|這家店今天已經打烊了，不過明天會再開門。|yesterday;today
+Let's go to bed early, because we have to get up at five [tomorrow].|我們早點睡吧，因為明天五點就得起床。|yesterday;then
+We didn't have time to visit the museum today, so we're going [tomorrow].|我們今天沒時間參觀博物館，所以明天要去。|yesterday;already
+
+@yesterday|adv./n.|昨天|1
+I saw your brother at the gym [yesterday], but he left before we could talk.|我昨天在健身房看到你弟弟，但還沒聊到天他就離開了。|tomorrow;soon
+The parts arrived [yesterday], so we can start the assembly today.|零件昨天到了，所以我們今天可以開始組裝。|tomorrow;tonight
+[Yesterday] was Sunday, so the office was closed, but it is open today.|昨天是星期天，所以辦公室沒開，不過今天有開。|tomorrow;today
+She was sick [yesterday], but she feels much better this morning.|她昨天生病了，但今天早上覺得好多了。|tomorrow;now
+Did you watch the game on TV [yesterday], or were you still at work?|你昨天有看電視上的比賽嗎？還是那時還在上班？|tomorrow;soon
+We cleaned the whole house the day before [yesterday], and it is dirty again.|我們前天才把整個房子打掃過，現在又髒了。|tonight;tomorrow
+
+@tonight|adv./n.|今晚|1
+Look up at the sky [tonight] after dark, and you will see a full moon.|今晚天黑後抬頭看看天空，你會看到滿月。|yesterday;noon
+We are having dinner with the customer at seven [tonight], so please don't work late.|我們今晚七點要跟客戶吃晚餐，所以請別加班。|yesterday;ago
+The hotel is full [tonight], but there are rooms from tomorrow night.|飯店今晚客滿，但明晚起有空房。|yesterday;ago
+I slept badly last night, so I'm going to bed early [tonight].|我昨晚睡不好，所以今晚要早點上床睡覺。|yesterday;noon
+Can the baby sleep in your room [tonight]? It's too cold in ours.|寶寶今晚可以睡你們房間嗎？我們房間太冷了。|yesterday;ago
+The show starts at nine [tonight], so we still have time for dinner first.|表演今晚九點開始，所以我們還有時間先吃晚餐。|yesterday;morning
+
+@again|adv.|再一次|1
+I didn't hear you the first time. Could you say that [again]?|我第一次沒聽清楚，你可以再說一次嗎？|never;yet
+The first test failed, so we changed the seal and tested it [again].|第一次測試沒過，所以我們換了油封後再測一次。|ever;ago
+He missed the bus yesterday, and this morning he missed it [again].|他昨天沒趕上公車，今天早上又沒趕上。|yet;ever
+The printer is broken [again]. We just had it repaired last week.|印表機又壞了，我們上星期才剛修過。|never;yet
+I liked the book so much that I want to read it [again] from page one.|我太喜歡這本書了，想從第一頁再讀一遍。|ago;already
+Welcome back! It's so nice to see you [again] after all these years.|歡迎回來！隔了這麼多年再見到你真好。|already;never
+
+@together|adv.|一起|1
+My wife and I cook dinner [together]; I cut the vegetables and she fries them.|我和太太一起煮晚餐，我切菜，她負責炒。|apart;alone
+The two plates are welded [together], so you cannot take them apart.|這兩塊板子焊在一起，所以沒辦法拆開。|away;alone
+Let's go to the station [together]. I don't want to walk there alone.|我們一起去車站吧，我不想一個人走過去。|apart;alone
+Mix the eggs and the flour [together] until there are no lumps.|把蛋和麵粉攪拌在一起，直到沒有結塊。|apart;away
+All four brothers live [together] in the same house with their parents.|四兄弟都跟父母一起住在同一棟房子裡。|apart;separately
+Add these three numbers [together] and you will get the total weight.|把這三個數字加在一起，就會得到總重量。|away;apart
+
+@only|adv./adj.|只；唯一的|1
+We have [only] one spare pump left, so please order more.|我們只剩一台備用泵浦，所以請再多訂一些。|too;enough
+He is the [only] person here who speaks German, so he has to translate.|他是這裡唯一會講德文的人，所以得由他翻譯。|enough;either
+Children under six cannot enter. The pool is for adults [only].|六歲以下兒童不能進入，這個泳池只開放給成人。|enough;either
+I [only] slept three hours last night, so I'm really tired.|我昨晚只睡了三小時，所以真的很累。|very;enough
+This door is the [only] way out of the room; there are no windows.|這扇門是房間唯一的出口，沒有窗戶。|also;either
+It takes [only] five minutes to walk to the station, so don't hurry.|走到車站只要五分鐘，所以不用急。|too;very
+
+@well|adv.|很好地；順利地|1
+She plays the piano so [well] that people think she is a professional.|她鋼琴彈得很好，大家都以為她是專業的。|badly;hardly
+The meeting went [well], and the customer signed the contract at once.|會議進行得很順利，客戶馬上就簽約了。|badly;poorly
+I don't know him very [well]; we have only met once.|我跟他不太熟，我們只見過一次面。|soon;far
+Did you sleep [well] in the hotel, or was the street too noisy?|你在飯店睡得好嗎？還是街上太吵了？|loudly;far
+The old machine still works [well], so there is no reason to replace it.|這台舊機器還是運作良好，所以沒理由換掉。|badly;poorly
+Shake the bottle [well] before you pour, or the oil will stay on top.|倒之前先把瓶子搖勻，不然油會浮在上面。|far;badly
+
+@here|adv.|這裡|1
+Come [here] and stand next to me so you can see the screen.|過來這裡站在我旁邊，這樣你才看得到螢幕。|away;apart
+I've lived [here] all my life, and I never want to leave this town.|我一輩子都住在這裡，從來不想離開這個小鎮。|away;abroad
+Is there a restroom [here], or do we have to go to the next building?|這裡有洗手間嗎？還是我們得去隔壁那棟？|away;abroad
+Please sign your name [here], at the bottom of this page.|請在這裡簽名，就在這一頁的最下面。|away;abroad
+You can't park [here]. The sign says it's for fire trucks only.|你不能把車停在這裡，牌子上寫消防車專用。|away;apart
+We got [here] an hour ago, and we are still waiting in the lobby.|我們一個小時前就到這裡了，到現在還在大廳等。|abroad;everywhere
+
+@away|adv.|離開；在（…遠）之外|1
+The airport is thirty kilometers [away], so we should take a taxi.|機場在三十公里外，所以我們應該搭計程車。|long;far
+Keep your hands [away] from the moving belt, or you may get hurt.|手要遠離轉動中的皮帶，不然可能會受傷。|together;near
+The cat ran [away] when it heard the dog barking behind it.|貓聽到狗在後面叫，就跑走了。|together;apart
+Our manager is [away] on a business trip and will be back on Friday.|我們經理出差不在，星期五會回來。|apart;together
+Please put your toys [away] in the box before dinner.|晚餐前請把你的玩具收進箱子裡。|apart;alone
+The wedding is only two weeks [away], and we still have so much to do.|離婚禮只剩兩個星期，我們還有好多事要做。|ago;far
+
+@enough|adv./adj.|足夠（地）|1
+The rope is not long [enough] to reach the ground; it is one meter short.|繩子不夠長，碰不到地面，還差一公尺。|too;very
+We don't have [enough] chairs, so two people will have to stand.|我們椅子不夠，所以有兩個人得站著。|few;also
+He is old [enough] to drive now; he turned eighteen last month.|他現在年紀夠大可以開車了，上個月剛滿十八歲。|too;so
+Did you bring [enough] cash to pay for dinner? They don't take cards.|你帶的現金夠付晚餐嗎？他們不收信用卡。|very;many
+The water isn't hot [enough] for tea. Please boil it again.|水不夠熱，不能泡茶，請再煮開一次。|too;very
+Is the shelf strong [enough] to hold all these heavy boxes?|這個架子夠堅固，撐得住這些重箱子嗎？|so;too
+
+@really|adv.|真的；很|1
+Is he [really] your brother? You two look completely different.|他真的是你弟弟嗎？你們兩個長得完全不一樣。|very;together
+It was a [really] cold night, so we turned on the heater.|那天晚上真的很冷，所以我們開了暖氣。|hardly;enough
+I [really] want to go to your party, but I have to work that day.|我真的很想去你的派對，但那天我得上班。|very;barely
+Thank you for the gift. I [really] love it.|謝謝你的禮物，我真的很喜歡。|very;badly
+Do you [really] think this small motor can lift two tons?|你真的認為這顆小馬達能吊起兩噸嗎？|very;well
+The soup is [really] hot, so wait a minute before you eat it.|湯真的很燙，等一下再喝。|hardly;enough
+
+@far|adv./adj.|遠；差距很大|1
+How [far] is it from the hotel to the exhibition hall, in kilometers?|從飯店到展覽館有多遠？大概幾公里？|long;often
+The bus stop is not [far]; you can walk there in two minutes.|公車站不遠，走路兩分鐘就到了。|near;nearby
+This new pump is [far] better than the old one, which broke every month.|這台新泵浦比舊的好太多了，舊的每個月都壞。|very;hardly
+We sat too [far] from the stage, so we couldn't see the singer's face.|我們坐得離舞台太遠，看不到歌手的臉。|near;long
+My parents live [far] away, so I can only visit them twice a year.|我爸媽住得很遠，所以我一年只能去看他們兩次。|near;long
+Don't walk too [far] into the sea, because the water gets deep quickly.|不要往海裡走太遠，因為水很快就變深。|near;away
+
+@everywhere|adv.|到處|1
+I've looked [everywhere] for my keys, but I still can't find them.|我到處都找過了，還是找不到鑰匙。|somewhere;nearby
+The pipe burst, and there was water [everywhere], even in the hallway.|水管爆了，到處都是水，連走廊都有。|somewhere;abroad
+You can find this snack [everywhere] in Taiwan, in every shop and market.|這種零食在台灣到處都買得到，每家商店和市場都有。|somewhere;away
+The little dog follows her [everywhere], even into the bathroom.|那隻小狗到處跟著她，連浴室也跟進去。|abroad;away
+During the festival, there are red lanterns [everywhere], on every street and every door.|節慶期間到處都是紅燈籠，每條街、每扇門上都有。|somewhere;abroad
+The kids opened their gifts and left paper [everywhere], so I cleaned the whole house.|小孩拆完禮物把紙丟得到處都是，所以我把整個家都打掃了。|together;abroad
+
+@somewhere|adv.|某處|1
+I left my umbrella [somewhere], but I can't remember where.|我把傘忘在某個地方，但想不起來是哪裡。|everywhere;here
+Let's go [somewhere] quiet to talk, because this café is too noisy.|我們找個安靜的地方聊吧，這家咖啡店太吵了。|everywhere;away
+There must be a leak [somewhere] in this pipe, but we haven't found the spot.|這條管子一定有某個地方在漏，但我們還沒找到那一點。|everywhere;abroad
+He lives [somewhere] near the train station, but I don't know the exact address.|他住在火車站附近某處，但我不知道確切地址。|everywhere;away
+I have seen that man [somewhere] before, but I forget where and when.|我以前在某處見過那個人，但忘了是在哪裡、什麼時候。|everywhere;here
+The missing screw is [somewhere] on this floor, so walk slowly and look down.|不見的那顆螺絲就在這地板上某處，所以走慢一點、往下看。|everywhere;away
+
+@suddenly|adv.|突然|1
+The car in front stopped [suddenly], so I nearly hit it.|前面的車突然停下來，害我差點撞上。|gradually;slowly
+[Suddenly], all the lights went out, and everyone screamed.|突然間燈全都熄了，大家都尖叫起來。|gradually;rarely
+The sky was clear all day, but it [suddenly] started to rain hard at four.|整天都是晴天，但四點時突然下起大雨。|usually;never
+He was fine this morning, but at lunch he [suddenly] fell to the floor.|他今天早上還好好的，午餐時卻突然倒在地上。|often;usually
+A child [suddenly] ran into the road, and I had no time to think.|有個小孩突然衝到馬路上，我根本來不及思考。|slowly;gradually
+The baby was sleeping quietly when she [suddenly] woke up and cried.|寶寶本來安靜地睡著，突然醒來大哭。|gradually;always
+
+@badly|adv.|很糟地；非常（需要）|1
+He sings so [badly] that everyone covers their ears.|他唱歌難聽到大家都摀住耳朵。|well;quietly
+The roof was [badly] damaged in the storm and has to be replaced.|屋頂在暴風雨中嚴重受損，必須更換。|well;hardly
+Our team played [badly] and lost the game by thirty points.|我們隊打得很糟，輸了三十分。|well;perfectly
+The kitchen [badly] needs cleaning; there is grease on every wall.|廚房非常需要打掃，每面牆上都是油漬。|well;hardly
+I did [badly] on the exam because I hadn't studied at all.|我考得很糟，因為我完全沒念書。|well;perfectly
+The translation was [badly] written, so nobody could understand it.|這份翻譯寫得很差，所以沒有人看得懂。|well;clearly
+
+@quietly|adv.|安靜地|1
+Please close the door [quietly], because the baby is asleep.|關門請小聲一點，因為寶寶在睡覺。|loudly;suddenly
+He left the meeting so [quietly] that nobody noticed he was gone.|他靜悄悄地離開會議，沒有人發現他走了。|loudly;badly
+The new air conditioner runs so [quietly] that I forget it is on.|新冷氣運轉得很安靜，我都忘了它開著。|loudly;badly
+In the library, everyone was reading [quietly], and you could hear a pin drop.|圖書館裡大家都安靜地看書，靜到連針掉下來都聽得見。|loudly;aloud
+She spoke so [quietly] that I had to lean closer to hear her.|她說話很小聲，我得靠近一點才聽得到。|loudly;clearly
+Talk [quietly], or you will wake up your grandfather.|講話小聲一點，不然會吵醒爺爺。|loudly;aloud
+
+@loudly|adv.|大聲地|1
+The neighbors played music so [loudly] that we couldn't sleep all night.|鄰居音樂放得太大聲，害我們整晚都睡不著。|quietly;softly
+Please speak more [loudly]; the people at the back can't hear you.|請講大聲一點，後面的人聽不到你說話。|quietly;softly
+The dog barked so [loudly] that it woke up the whole street.|那隻狗叫得好大聲，把整條街的人都吵醒了。|quietly;gently
+He snores so [loudly] that you can hear him through the wall.|他打呼好大聲，隔著牆都聽得到。|quietly;softly
+Everyone in the hall clapped [loudly] and cheered when the singer appeared.|歌手出場時，全場的人都大聲鼓掌歡呼。|quietly;rarely
+Don't talk so [loudly] on the train; everyone is staring at us.|在火車上別講那麼大聲，大家都在看我們。|quietly;gently
+
+@absolutely|adv.|絕對；完全地|2
+Are you [absolutely] sure this is the right key? We only have one chance.|你百分之百確定是這把鑰匙嗎？我們只有一次機會。|slightly;gradually
+There is [absolutely] no smoking near the solvent tanks, not even outside the door.|溶劑桶附近絕對禁止吸菸，連門外也不行。|fairly;slightly
+The view from the top was [absolutely] amazing, the best I have ever seen.|山頂的景色美得不得了，是我看過最棒的。|hardly;slightly
+You are [absolutely] right; I made a mistake and I will fix it.|你說得完全沒錯，是我弄錯了，我會修正。|barely;partly
+I had [absolutely] nothing to do all day, so I just watched movies.|我一整天完全沒事做，所以就一直看電影。|slightly;fairly
+Wearing a helmet here is [absolutely] necessary; nobody may enter without one.|在這裡戴安全帽是絕對必要的，沒戴的人一律不得進入。|hardly;barely
+
+@alternatively|adv.|或者；另一個辦法是|2
+You can take the train. [Alternatively], you can rent a car at the airport.|你可以搭火車，或者也可以在機場租車。|consequently;unfortunately
+We could repair the old mold. [Alternatively], we could order a new one.|我們可以修舊模具，或者也可以訂一副新的。|therefore;consequently
+Call our office to book a table. [Alternatively], use the form on our website.|請打電話來訂位，或者使用我們網站上的表單。|consequently;previously
+Cook the fish in a pan or, [alternatively], bake it in the oven.|把魚放進平底鍋煎，或者也可以放進烤箱烤。|consequently;obviously
+You may pay the full amount now. [Alternatively], you can pay in three parts.|您可以現在一次付清，或者分三期付款。|therefore;similarly
+We can meet at my office or, [alternatively], talk by video next week.|我們可以在我辦公室碰面，或者下週用視訊談。|therefore;finally
+
+@appropriately|adv.|適當地|2
+Please dress [appropriately] for the wedding; shorts and sandals are not allowed.|參加婚禮請穿著得體，短褲和涼鞋是不行的。|accidentally;cheaply
+Chemical waste must be labeled and stored [appropriately] to prevent accidents.|化學廢棄物必須妥善標示和存放，以免發生意外。|carelessly;roughly
+The staff were trained to respond [appropriately] when a customer gets angry.|員工受過訓練，知道客人生氣時該如何適當應對。|violently;poorly
+The rescue dog is [appropriately] named Lucky, because it survived a fire.|這隻搜救犬取名叫 Lucky，名字取得很貼切，因為牠曾在火災中活下來。|incorrectly;rarely
+If the load is not [appropriately] secured, it may fall off the truck.|貨物如果沒有適當固定，可能會從卡車上掉下來。|loosely;wrongly
+Children need to learn how to behave [appropriately] in a restaurant, without shouting or running.|小孩需要學會在餐廳裡守規矩，不大叫也不亂跑。|badly;loudly
+
+@continually|adv.|一再地；持續不斷地|2
+He [continually] interrupts me, five or six times in every meeting.|他一直打斷我，每次開會都有五、六次。|rarely;seldom
+The sensor [continually] measures the oil temperature, day and night, without a break.|感測器日夜不停地持續量測油溫。|occasionally;briefly
+The phone rang [continually] all morning, so I got no work done.|電話整個早上響個不停，害我什麼工作都沒做。|briefly;rarely
+We must [continually] improve our products, or our competitors will pass us.|我們必須不斷改良產品，不然會被競爭對手超越。|temporarily;barely
+The baby cried [continually] on the flight, and none of us could sleep.|寶寶在飛機上哭個不停，我們沒有人睡得著。|briefly;silently
+Prices have risen [continually] since 2020, and they still haven't stopped.|價格從 2020 年起持續上漲，到現在還沒停。|temporarily;hardly
+
+@deeply|adv.|深深地；非常|2
+We are [deeply] sorry for the serious trouble that our mistake has caused.|我們的失誤造成嚴重困擾，我們深感抱歉。|slightly;roughly
+Breathe in [deeply], hold it for three seconds, and then let it out.|深深吸氣，停三秒，再吐出來。|highly;shortly
+The old couple still love each other [deeply] after fifty years of marriage.|這對老夫妻結婚五十年，仍然深愛著彼此。|highly;barely
+She was [deeply] moved by the letter and could not stop crying.|她被那封信深深感動，眼淚停不下來。|hardly;slightly
+He was sleeping so [deeply] that even the alarm didn't wake him.|他睡得好熟，連鬧鐘都沒把他吵醒。|lightly;poorly
+Many people were [deeply] shocked by the news and still cannot believe it.|許多人對這個消息深感震驚，到現在還無法相信。|barely;partly
+
+@equally|adv.|同樣地；平均地|2
+Both answers are [equally] good, so you can choose either one.|兩個答案一樣好，所以你選哪個都可以。|differently;separately
+The three partners shared the profit [equally], so each got one third.|三位合夥人平分利潤，所以每人各拿三分之一。|differently;unevenly
+Mothers and fathers are [equally] responsible for raising their children.|爸爸和媽媽對養育小孩負有同等的責任。|less;rarely
+Tighten all four bolts [equally], so that the cover does not tilt.|四顆螺栓要鎖得一樣緊，蓋子才不會歪掉。|loosely;randomly
+Quality and safety are [equally] important here; neither comes before the other.|在這裡品質和安全同樣重要，沒有誰先誰後。|less;hardly
+Cut the cake into six pieces and divide them [equally] among the children.|把蛋糕切成六塊，平均分給孩子們。|highly;extremely
+
+@globally|adv.|全球地|2
+The company sells its machines [globally], with offices on five continents.|這家公司把機器賣到全球，在五大洲都有據點。|locally;internally
+The virus spread [globally] within weeks and reached almost every country.|病毒在幾週內擴散到全球，幾乎傳遍每個國家。|locally;indoors
+Average temperatures are rising [globally], not just in one region.|全球平均氣溫都在上升，不是只有某個地區。|locally;individually
+Think [globally]: customers in Europe, Asia and Africa have different needs.|要有全球思維：歐洲、亞洲和非洲的客戶需求都不同。|locally;narrowly
+The film was released [globally] on the same day in ninety countries.|這部電影同一天在全球九十個國家上映。|locally;privately
+This connector is used [globally], so you can buy a spare in any country.|這種接頭全球通用，所以在哪個國家都買得到備品。|locally;rarely
+
+@hourly|adv./adj.|每小時（的）|2
+The bus runs [hourly], at 8:00, 9:00, 10:00 and so on.|公車每小時一班，八點、九點、十點，以此類推。|weekly;monthly
+The website posts [hourly] weather updates, so there are 24 new ones each day.|這個網站每小時更新天氣，所以一天有 24 則新消息。|monthly;daily
+Her [hourly] pay is 200 dollars, so she earns 1,600 in an eight-hour day.|她的時薪是 200 元，所以一天八小時賺 1,600 元。|weekly;monthly
+The nurse checked on him [hourly] all night, at one, two and three o'clock.|護理師整晚每小時查看他一次，一點、兩點、三點都去。|monthly;weekly
+The operator records the pressure [hourly], so each shift has eight readings.|操作員每小時記錄一次壓力，所以每班有八筆讀數。|daily;yearly
+We rent out bikes at an [hourly] rate, so 90 minutes costs one and a half times as much as 60.|我們的腳踏車按小時計費，所以租 90 分鐘的費用是 60 分鐘的一倍半。|annual;overnight
+
+@indirectly|adv.|間接地|2
+He never said I was wrong, but he told me [indirectly] through my coworker.|他從沒直接說我錯，而是透過同事間接告訴我。|directly;personally
+We buy from the factory [indirectly], through an agent in Japan.|我們是透過日本的代理商，間接向工廠採購。|directly;personally
+Smoking also harms people [indirectly], when they breathe someone else's smoke.|抽菸也會間接傷害別人，因為他們會吸到二手菸。|directly;deliberately
+The light is reflected off the wall, so it reaches the desk [indirectly].|光線先經過牆面反射，所以是間接照到桌面。|directly;rarely
+Taxes on fuel [indirectly] raise food prices, because trucks cost more to run.|燃料稅間接推高食物價格，因為卡車的營運成本變高了。|directly;accidentally
+I only knew him [indirectly]; he was a friend of my cousin's friend.|我只是間接認識他，他是我表弟的朋友的朋友。|directly;closely
+
+@locally|adv.|在當地|2
+The restaurant buys its vegetables [locally], from farms just ten minutes away.|這家餐廳的蔬菜都在當地採購，農場離這裡只有十分鐘。|globally;overseas
+We make the frame [locally], here in our own city, but import the motor from Germany.|機架我們就在本地自己做，但馬達從德國進口。|abroad;overseas
+She works [locally], so she can walk home for lunch.|她在附近上班，所以可以走路回家吃午餐。|abroad;overseas
+The band is famous [locally], but nobody outside this town knows them.|這個樂團在當地很有名，但鎮外沒有人認識他們。|globally;worldwide
+Hiring people [locally] is cheaper than flying workers in from another country.|在當地雇人，比從國外載工人飛過來便宜。|overseas;globally
+The storm caused damage only [locally]; the next village had no problems.|暴風雨只造成局部地區受損，隔壁村完全沒事。|globally;widely
+
+@luckily|adv.|幸好|2
+I left my phone in the taxi. [Luckily], the driver brought it back.|我把手機忘在計程車上，幸好司機送了回來。|sadly;unfortunately
+The tree fell on the garage, but [luckily] the car was not inside.|那棵樹倒在車庫上，幸好車子不在裡面。|unfortunately;regularly
+It poured all afternoon, but [luckily] I had an umbrella in my bag.|整個下午下大雨，幸好我包包裡有傘。|unfortunately;sadly
+The power went out, but [luckily] all of our files were already saved.|停電了，不過幸好我們的檔案全都已經存好。|unfortunately;badly
+He fell off the ladder and, [luckily], landed on a pile of soft leaves.|他從梯子上摔下來，幸好掉在一堆柔軟的樹葉上。|unfortunately;sadly
+We got to the airport late. [Luckily], our flight was delayed, so we didn't miss it.|我們很晚才到機場，幸好班機延誤，所以沒有錯過。|unfortunately;sadly
+
+@physically|adv.|身體上；實體上|2
+Moving furniture all day is [physically] tiring, and my back still hurts.|整天搬家具身體很累，我的背到現在還在痛。|mentally;financially
+The two computers are not [physically] connected; they share data by Wi-Fi.|這兩台電腦沒有實體連線，它們用 Wi-Fi 共享資料。|wirelessly;emotionally
+She stays [physically] active by swimming and running every week.|她每週游泳和跑步，讓身體保持活躍。|financially;verbally
+Is it [physically] possible to fit this machine through a one-meter door?|這台機器實際上有可能通過一公尺寬的門嗎？|mentally;politely
+At ninety, he is [physically] weak, but his mind is still sharp.|他九十歲了，身體虛弱，但頭腦還很清楚。|mentally;financially
+You don't need to be [physically] present; you can join the meeting online.|你不必親自到場，可以線上參加會議。|digitally;financially
+
+@monthly|adv./adj.|每月（的）|2
+The rent is paid [monthly], on the first day of January, February and so on.|房租每月繳，一月一日、二月一日，以此類推。|weekly;hourly
+We hold twelve [monthly] meetings every year, always on the last Friday.|我們每年開十二次月會，都在最後一個星期五。|weekly;daily
+My [monthly] phone bill is 500 dollars, so I pay 6,000 a year.|我每月電話費是 500 元，所以一年付 6,000 元。|daily;weekly
+This magazine comes out [monthly], so I get twelve issues a year.|這本雜誌每月出刊，所以我一年會收到十二期。|weekly;yearly
+The filter should be checked [monthly], or about once every thirty days.|濾芯應該每月檢查，也就是大約每三十天一次。|hourly;daily
+She makes a [monthly] payment on her car, and 24 payments remain over two years.|她的車貸按月繳，還有兩年共 24 期。|daily;yearly
+
+@weekly|adv./adj.|每週（的）|2
+Our [weekly] meeting is every Monday at ten, so I'll see you in seven days.|我們的週會是每週一十點，所以七天後見。|monthly;daily
+He visits his grandmother [weekly], usually on Sunday afternoon.|他每週去看奶奶，通常是星期天下午。|hourly;yearly
+The cleaning team comes [weekly], always on Thursday, to wash the floors.|清潔人員每週來一次，固定星期四來洗地板。|daily;hourly
+The show is on [weekly], so you have to wait seven days for a new episode.|這個節目每週播出，所以要等七天才有新一集。|daily;monthly
+Please send me a [weekly] report every Friday before you go home.|請每週五下班前寄週報給我。|monthly;yearly
+I buy a [weekly] ticket for the train because I'm only staying seven days.|我買火車週票，因為我只待七天。|yearly;monthly
+
+@naturally|adv.|自然地；當然|2
+Her hair is [naturally] curly; she has never had it done at a salon.|她的頭髮是自然捲，從來沒去美容院燙過。|chemically;recently
+He lost his passport, so [naturally] he was very worried.|他護照掉了，當然非常擔心。|strangely;surprisingly
+Don't look at the camera; just walk and talk [naturally], as you always do.|不要看鏡頭，就像平常一樣自然地走路、說話就好。|strangely;secretly
+Salt occurs [naturally] in sea water, so nobody has to add it.|鹽天然存在於海水中，不需要人去添加。|manually;rarely
+The wound will heal [naturally] in a few days, without any medicine.|傷口過幾天就會自然癒合，不需要用藥。|surgically;rarely
+Air flows [naturally] through the open windows, so we don't need a fan.|空氣從開著的窗戶自然流通，所以我們不需要電扇。|electrically;manually
+
+@necessarily|adv.|必然地（not necessarily 不一定）|2
+A higher price does not [necessarily] mean better quality, so compare the test data.|價格高不一定代表品質好，所以要比較測試數據。|accidentally;kindly
+Expensive restaurants are not [necessarily] better; my favorite is a small noodle shop.|貴的餐廳不一定比較好，我最喜歡的是一家小麵店。|suddenly;gradually
+"Is he angry with me?" "Not [necessarily]. Maybe he is just tired."|「他在生我的氣嗎？」「不一定，也許他只是累了。」|recently;gradually
+A quiet student isn't [necessarily] shy; some people simply like to listen.|安靜的學生不一定害羞，有些人只是喜歡聽別人說。|temporarily;instantly
+Big changes [necessarily] take time, so nobody expects results by tomorrow.|重大改變必然需要時間，所以沒有人期待明天就看到成果。|rarely;seldom
+The most popular design is not [necessarily] the safest one, so check it yourself.|最受歡迎的設計不一定是最安全的，所以要自己確認。|previously;shortly
+
+@newly|adv.|新近；最近|2
+The [newly] painted wall is still wet, so don't touch it.|剛漆好的牆還沒乾，所以不要碰。|previously;formerly
+A [newly] married couple moved in next door right after their honeymoon.|一對新婚夫妻蜜月結束後就搬到隔壁。|formerly;rarely
+The [newly] hired engineer started this Monday, so please show her around.|新進的工程師這週一才來上班，請帶她認識環境。|formerly;rarely
+We held a party in the [newly] opened office to show our customers around.|我們在新開幕的辦公室辦派對，帶客戶參觀。|formerly;secretly
+The [newly] elected mayor will start work next month for the first time.|新當選的市長下個月將首次上任。|formerly;previously
+Scientists have named the [newly] discovered insect after the river where they found it last month.|科學家以上個月發現這種新昆蟲的河流為牠命名。|formerly;seldom
+
+@perfectly|adv.|完美地；完全|2
+The new cover fits [perfectly], with no gap anywhere.|新蓋子裝上去剛剛好，完全沒有縫隙。|poorly;loosely
+Her English is so good that I can understand her [perfectly].|她英文很好，我完全聽得懂。|hardly;partly
+Don't throw it out! This chair is still [perfectly] good.|別丟掉！這張椅子還好好的。|poorly;gradually
+It is [perfectly] normal to feel nervous before your first speech, so don't worry.|第一次演講前會緊張完全正常，所以不用擔心。|slightly;poorly
+The two halves match [perfectly], so nobody can see where they were joined.|兩半完美吻合，沒有人看得出接合的地方。|roughly;badly
+He remembered every word and gave the speech [perfectly], without a single mistake.|他每個字都記得，演講完美無缺，一個錯都沒有。|badly;poorly
+
+@poorly|adv.|差勁地；不佳地|2
+The team was [poorly] prepared, so they could not answer simple questions.|這個團隊準備不足，連簡單的問題都答不出來。|fully;perfectly
+The house is [poorly] insulated, so it is freezing in winter.|這棟房子隔熱很差，所以冬天冷得要命。|well;perfectly
+The road is [poorly] lit, and drivers can hardly see at night.|這條路照明很差，駕駛晚上幾乎看不清楚。|well;brightly
+Sales performed [poorly] last quarter, and three shops had to close.|上一季業績很差，三家店不得不關門。|well;strongly
+The instructions were [poorly] translated, and nobody could follow them.|說明書翻譯得很差，沒有人看得懂。|carefully;clearly
+These workers are [poorly] paid, so many of them have a second job.|這些工人薪水很低，所以很多人都有第二份工作。|highly;well
+
+@potentially|adv.|可能地；潛在地|2
+This gas is [potentially] dangerous, so never enter the tank without a detector.|這種氣體可能有危險，所以沒帶偵測器絕不要進入槽內。|hardly;kindly
+It is a [potentially] huge market, but nobody has sold anything there yet.|這是個潛力龐大的市場，但還沒有人在那裡賣過東西。|formerly;previously
+A small crack today could [potentially] become a serious failure next year.|今天的小裂縫，明年可能就會變成嚴重的故障。|previously;exactly
+The deal could [potentially] bring in ten million dollars if everything goes well.|如果一切順利，這筆交易可能帶來一千萬元的收入。|formerly;politely
+Driving while tired is [potentially] fatal, even if you have been lucky so far.|疲勞駕駛可能致命，就算你到目前為止都很幸運。|barely;rarely
+The error [potentially] affects all users, though only two have reported it.|這個錯誤可能影響所有使用者，不過只有兩個人回報過。|deliberately;formerly
+
+@reasonably|adv.|合理地；相當|2
+The food was good and [reasonably] priced, so we will go there again.|東西好吃、價格又合理，所以我們會再去。|poorly;excessively
+Nobody can [reasonably] expect one person to do the work of five.|沒有人能合理期待一個人做五個人的工作。|accidentally;severely
+I am [reasonably] sure the door is locked, but let me check again.|我相當確定門有鎖，不過讓我再確認一下。|impossibly;poorly
+The apartment is [reasonably] close to the station, about eight minutes on foot.|這間公寓離車站算近，走路大約八分鐘。|impossibly;hardly
+Even when he was angry, he spoke [reasonably] and listened to both sides.|他就算生氣，說話仍然講理，也會聽雙方的意見。|violently;illegally
+She speaks [reasonably] good Japanese, though she still makes small mistakes.|她日文講得還不錯，不過還是會犯些小錯。|rarely;excessively
+
+@reliably|adv.|可靠地|2
+The machine has run [reliably] for ten years without a single breakdown.|這台機器穩定運轉了十年，從沒故障過。|poorly;badly
+A backup battery must work [reliably] every time, because lives depend on it.|備用電池每次都必須可靠運作，因為人命就靠它。|randomly;poorly
+The old sensor could not [reliably] detect clear bottles and missed one in ten.|舊的感測器無法可靠偵測透明瓶子，十個會漏掉一個。|barely;deliberately
+We need a supplier who can deliver [reliably], never late and never short.|我們需要能穩定交貨的供應商，不遲交、不短少。|rarely;occasionally
+In the mountains, my phone doesn't work [reliably]; the signal comes and goes.|在山裡我的手機不太可靠，訊號時有時無。|badly;illegally
+This test [reliably] finds cracks; in 500 trials, it never missed one.|這項測試能可靠地找出裂縫，500 次試驗中從沒漏掉。|seldom;randomly
+
+@severely|adv.|嚴重地|2
+The front of the car was [severely] damaged, and it could not be repaired.|車頭嚴重受損，已經無法修復。|slightly;barely
+He was [severely] injured in the crash and spent three months in the hospital.|他在車禍中受重傷，在醫院住了三個月。|slightly;hardly
+The drought has [severely] reduced the rice harvest, and many farmers lost everything.|乾旱嚴重減少了稻米收成，許多農民血本無歸。|slightly;mildly
+She is [severely] allergic to peanuts; even a tiny piece could kill her.|她對花生嚴重過敏，一小塊就可能要她的命。|mildly;barely
+Drivers who drink will be [severely] punished, with up to five years in prison.|酒駕者會受到嚴厲處罰，最高可判五年有期徒刑。|gently;lightly
+Water use was [severely] limited: each family got only ten liters a day.|用水受到嚴格限制，每戶一天只有十公升。|hardly;mildly
+
+@strongly|adv.|強烈地|2
+I [strongly] recommend this hotel. It was the best stay we have ever had.|我強烈推薦這家飯店，這是我們住過最棒的一次。|hardly;weakly
+The kitchen smells [strongly] of garlic, and I can't get rid of it.|廚房蒜味很重，我怎麼都除不掉。|barely;faintly
+The union [strongly] opposes the plan and has called for a strike.|工會強烈反對這項計畫，並號召罷工。|barely;formerly
+She feels so [strongly] about animal rights that she gave up her job for it.|她非常重視動物權益，甚至為此辭去工作。|weakly;quietly
+The wind blew so [strongly] that several trees fell down.|風吹得很猛，好幾棵樹都倒了。|gently;weakly
+We [strongly] advise you not to swim here; two people drowned last month.|我們強烈建議不要在這裡游泳，上個月有兩個人溺水。|weakly;quietly
+
+@successfully|adv.|成功地|2
+The software was installed [successfully], and it is now running with no errors.|軟體安裝成功，現在執行起來沒有任何錯誤。|incorrectly;partly
+After three failed attempts, they [successfully] climbed to the top.|失敗三次之後，他們成功登頂。|unfortunately;slightly
+She [successfully] passed the final interview and got the job.|她順利通過最後一關面試，得到了那份工作。|incorrectly;seldom
+Our team [successfully] completed the project, and the customer was very pleased.|我們團隊成功完成專案，客戶非常滿意。|poorly;partially
+The rescue workers [successfully] pulled all twelve people out of the building alive.|救難人員成功把十二個人全都活著救出大樓。|accidentally;slightly
+Your payment was made [successfully]. A receipt has been sent to your email.|您已付款成功，收據已寄到您的電子信箱。|incorrectly;illegally
+
+@totally|adv.|完全地|2
+I [totally] forgot about the meeting, and I only remembered the next day.|我完全忘了開會這件事，隔天才想起來。|partly;slightly
+The two brothers are [totally] different; they have nothing in common.|這兩兄弟完全不同，一點共同點都沒有。|slightly;partly
+After the accident he was [totally] blind and could not even see light.|意外之後他完全失明，連光都看不到。|partly;slightly
+The house was [totally] destroyed by the fire, and only ashes were left.|房子被大火徹底燒毀，只剩灰燼。|partly;slightly
+I [totally] agree with you. You are right about every single point.|我完全同意你，你每一點都說得對。|partly;barely
+The road is [totally] blocked by a fallen tree, so no cars can pass.|道路被倒下的樹完全擋住，車子都過不去。|hardly;partially
+
+@truly|adv.|真正地|2
+Only people who have lost everything can [truly] understand how he feels.|只有失去過一切的人，才能真正了解他的感受。|hardly;falsely
+She is a [truly] great leader; even her rivals respect her.|她是真正偉大的領導者，連對手都尊敬她。|falsely;hardly
+I am [truly] sorry, and I will do anything to make it right.|我真的很抱歉，我願意做任何事來彌補。|slightly;barely
+Many products look strong, but this one [truly] is; we tested it for a year.|很多產品看起來堅固，但這個是真的堅固，我們測了一年。|barely;formerly
+Do you [truly] love him, or do you just want his money?|你是真的愛他，還是只想要他的錢？|falsely;slightly
+Seeing the northern lights was a [truly] unforgettable night; we still talk about it today.|看到極光那晚真的令人難忘，我們到今天還會聊起。|slightly;hardly
+
+@unexpectedly|adv.|出乎意料地|2
+The pump stopped [unexpectedly], although it had been checked just that morning.|泵浦出乎意料地停了，雖然它當天早上才檢查過。|gradually;usually
+An old friend visited us [unexpectedly], so I had no food ready.|一位老朋友突然來訪，所以我什麼吃的都沒準備。|regularly;normally
+Rain was forecast, but the day was [unexpectedly] sunny, and we all got sunburned.|預報說會下雨，沒想到那天卻是大晴天，我們全曬傷了。|hardly;naturally
+Her father died [unexpectedly] last week; he had never been sick before.|她父親上週突然過世，他之前從沒生過病。|slowly;gradually
+The weakest team in the league [unexpectedly] won, and even the fans were shocked.|聯盟最弱的球隊意外獲勝，連球迷都很震驚。|obviously;normally
+We finished [unexpectedly] early; nobody thought it could be done by noon.|我們出乎意料地提早完成，沒有人想到中午前就能做完。|typically;normally
+
+@urgently|adv.|緊急地|2
+The hospital [urgently] needs blood, because there is only enough for one day.|醫院急需血液，因為只剩一天的用量。|occasionally;barely
+Our line is down, so we [urgently] need this part by tonight.|我們的產線停了，所以今晚前急需這個零件。|eventually;rarely
+He called me [urgently] at 3 a.m. because his house was on fire.|他凌晨三點緊急打電話給我，因為他家失火了。|casually;normally
+The bridge must be repaired [urgently], before it falls down.|這座橋必須緊急修復，不然就要塌了。|slowly;casually
+A doctor is [urgently] needed on the second floor. Someone has stopped breathing.|二樓急需醫生，有人停止呼吸了。|hardly;occasionally
+The message was marked "important," so she replied [urgently], within a minute.|訊息標著「重要」，所以她趕緊在一分鐘內回覆。|slowly;eventually
+
+@worldwide|adv./adj.|全世界（的）|2
+The song was a [worldwide] hit and reached number one in sixty countries.|這首歌在全球爆紅，在六十個國家登上冠軍。|local;domestic
+Our parts are sold [worldwide], from Canada to South Africa.|我們的零件銷往全世界，從加拿大到南非都有。|locally;nearby
+The company has 20,000 employees [worldwide], in more than fifty countries.|這家公司在全球五十多個國家共有兩萬名員工。|locally;nearby
+There is a [worldwide] shortage of chips, and no country has enough of them.|全球都在缺晶片，沒有一個國家夠用。|local;regional
+Over two billion people [worldwide] watched the opening ceremony on television.|全球有超過二十億人在電視上收看開幕典禮。|nearby;locally
+We offer a [worldwide] warranty, so you can get free repairs in any country.|我們提供全球保固，所以您在任何國家都能免費維修。|local;domestic
+
+@clockwise|adv./adj.|順時針（的）|2
+Most screws tighten when you turn them [clockwise], that is, to the right.|大部分螺絲往順時針方向轉，也就是往右轉，就會鎖緊。|counterclockwise;backward
+The hands of a clock always move [clockwise], from twelve to one to two.|時鐘的指針總是順時針轉動，從十二到一再到二。|counterclockwise;sideways
+Turn the dial a quarter turn [clockwise], from twelve o'clock to three o'clock.|把旋鈕順時針轉四分之一圈，從十二點鐘轉到三點鐘方向。|counterclockwise;upward
+Seen from above, the arm swings [clockwise]: north, then east, then south.|從上方看，手臂是順時針擺動：先北、再東、再南。|counterclockwise;straight
+Starting at noon on the dial, go [clockwise] and you will reach three first, then six.|從錶盤的十二點開始順時針走，會先到三，再到六。|counterclockwise;downward
+Pass the cards [clockwise], so each player gives them to the person on their left.|牌往順時針方向傳，每位玩家傳給自己左手邊的人。|counterclockwise;upward
+
+@counterclockwise|adv./adj.|逆時針（的）|2
+To loosen a normal screw, turn it [counterclockwise], that is, to the left.|要鬆開一般的螺絲，就往逆時針方向轉，也就是往左轉。|clockwise;forward
+Runners go [counterclockwise] around the track, so they always turn left.|跑者沿跑道逆時針跑，所以總是往左轉。|clockwise;upward
+Turn the knob [counterclockwise], from twelve o'clock back to nine o'clock.|把旋鈕逆時針轉，從十二點鐘轉回九點鐘方向。|clockwise;downward
+Seen from above the North Pole, the Earth spins [counterclockwise], from west to east.|從北極上空往下看，地球是逆時針自轉，由西向東。|clockwise;vertically
+Typhoons in the northern hemisphere spin [counterclockwise], the opposite of a clock's hands.|北半球的颱風是逆時針旋轉，和時鐘指針相反。|clockwise;straight
+This fan turns the wrong way: it should be clockwise, but it runs [counterclockwise].|這台風扇轉錯方向了，應該順時針，它卻逆時針轉。|clockwise;upward
+
+@upward|adv.|向上|2
+Hot air moves [upward], so the top floor is always the warmest.|熱空氣往上升，所以頂樓總是最熱。|downward;sideways
+The path leads [upward] to a temple on top of the hill.|這條小路往上通到山頂的一座廟。|downward;backward
+Load the box with the arrow pointing [upward], toward the sky.|裝箱時箭頭要朝上，指向天空。|downward;sideways
+The balloon floated [upward] until it was just a dot in the clouds.|氣球一直往上飄，直到變成雲裡的一個小點。|downward;backward
+Sales are moving [upward]: each month is better than the last.|銷售額正在上升，每個月都比上個月好。|downward;backward
+He looked [upward] at the ceiling and saw water dripping from it.|他抬頭看天花板，看到水從那裡滴下來。|downward;inside
+
+@downward|adv.|向下|2
+Water always flows [downward], from the hills to the sea.|水總是往下流，從山丘流向大海。|upward;apart
+She looked [downward] at her shoes because she was too shy to speak.|她害羞得不敢說話，低頭看著自己的鞋子。|upward;backward
+The press pushes [downward] on the plate, squeezing it against the floor of the mold.|壓床往下壓住板子，把它壓緊在模具底部。|upward;sideways
+Prices are moving [downward] at last, and gas is the cheapest in two years.|價格終於往下走，油價是兩年來最便宜的。|upward;sideways
+The plane tilted [downward] and began its landing.|飛機機頭朝下，開始降落。|upward;backward
+Keep the nozzle pointed [downward] so that the glue drips onto the floor tray.|噴嘴要保持朝下，讓膠水滴到地上的托盤裡。|upward;sideways
+
+@backward|adv.|向後；倒著|2
+Facing the snake, he slowly took one step [backward], away from its head.|他面對著蛇，慢慢往後退了一步，遠離蛇頭。|forward;upward
+Count [backward] from ten to one, and then press the start button.|從十倒數到一，然後按下啟動鈕。|forward;upward
+She leaned [backward] in her chair until it nearly fell over behind her.|她坐在椅子上往後靠，差點往後翻倒。|forward;downward
+You are wearing your cap [backward]; the front is at the back of your head.|你帽子戴反了，前面跑到後腦勺去了。|forward;upward
+The car rolled [backward] down the hill and hit the truck behind it.|車子沿著斜坡往後滑，撞上後面的卡車。|forward;upward
+Say the alphabet [backward], starting from Z and ending with A.|把字母倒著念，從 Z 開始念到 A。|forward;sideways
+
+@adequately|adv.|足夠地；適當地|2
+The room was not [adequately] heated, so we all wore our coats.|房間暖氣不足，所以我們都穿著大衣。|poorly;gradually
+If the motor is not [adequately] cooled, it will burn out.|馬達如果散熱不足，就會燒掉。|barely;rarely
+The staff were not [adequately] trained, so they made many basic mistakes.|員工訓練不足，所以犯了很多基本錯誤。|incorrectly;accidentally
+Make sure your trip is [adequately] insured, because medical bills abroad can be huge.|務必確認旅程有足夠的保險，因為國外的醫療費可能很高。|hardly;poorly
+His answer did not [adequately] explain the problem, so I asked him again.|他的回答沒有把問題解釋清楚，所以我又問了一次。|accidentally;barely
+The old wiring cannot [adequately] support so many new machines.|舊的配線不足以支援這麼多新機器。|incorrectly;casually
+
+@altogether|adv.|總共；完全|2|confuse
+There are thirty of us [altogether], including the children and the driver.|連小孩和司機算在內，我們總共三十個人。|respectively;equally
+Dinner, drinks and the taxi cost us 2,300 dollars [altogether].|晚餐、飲料和計程車總共花了我們 2,300 元。|frequently;mutually
+The noise got weaker each day and then stopped [altogether]; now it is silent.|噪音一天比一天小，然後完全消失，現在一點聲音都沒有。|slightly;partly
+The two systems are not just slightly different; they are [altogether] different.|這兩套系統不只是有點不同，而是完全不同。|slightly;somewhat
+He used to smoke less on weekdays, but now he has quit [altogether].|他以前平日會少抽一點，現在則完全戒掉了。|occasionally;partly
+We visited five cities [altogether]: two in Spain and three in Italy.|我們總共去了五個城市，西班牙兩個，義大利三個。|respectively;equally
+There were thirty people [altogether], including the drivers.|連司機在內，總共有三十個人。|all ready;all right
+The bill came to two thousand dollars [altogether], tax included.|帳單含稅總共是兩千元。|all together;all ready
+After a while the rain stopped [altogether], and the sun came out.|過了一會兒雨完全停了，太陽也出來了。|all together;all right
+
+@broadly|adv.|大致上；廣泛地|2
+We [broadly] agree on the plan, but a few small details still need work.|我們大致上同意這個計畫，但還有幾個小細節要處理。|exactly;illegally
+[Broadly] speaking, there are two types of pumps, though some do not fit either.|大致來說，泵浦有兩種，不過有些兩種都不算。|exactly;precisely
+The two reports are [broadly] similar, with only minor differences in the numbers.|兩份報告大致相似，只有數字上有些微差異。|identically;exactly
+The new law was [broadly] welcomed, though one or two groups were unhappy.|新法受到廣泛歡迎，不過有一兩個團體不太滿意。|rarely;exactly
+She smiled [broadly], showing all her teeth, when she heard the good news.|聽到好消息時，她笑得合不攏嘴，牙齒全露了出來。|sadly;narrowly
+His talk covered the topic [broadly], without going into any detail.|他的演講概括介紹了這個主題，沒有深入細節。|thoroughly;precisely
+
+@collectively|adv.|共同地；合起來|2
+The five small shops [collectively] sell more than the big supermarket does alone.|這五家小店合起來，賣得比那家大超市自己還多。|individually;respectively
+The team decided [collectively], so no single person can take the blame.|這是團隊共同決定的，所以不能怪任何一個人。|individually;separately
+Knives, forks and spoons are [collectively] known as cutlery.|刀、叉、湯匙合起來統稱為餐具。|individually;separately
+One worker has little power, but [collectively] the workers can demand better pay.|單一員工沒什麼力量，但團結起來就能要求更好的薪資。|separately;independently
+Each island is tiny; [collectively], they are about the size of a city.|每座島都很小，但全部加起來大約有一個城市那麼大。|individually;accidentally
+The villagers own the forest [collectively], so nobody can sell a piece of it.|這片森林由村民共同擁有，所以沒有人可以賣掉其中一塊。|privately;individually
+
+@comparatively|adv.|相對地|2
+Most rooms here cost 5,000, so 3,000 a night is [comparatively] cheap.|這裡的房間大多要 5,000 元，所以一晚 3,000 算是相對便宜。|identically;equally
+Next to an elephant, a horse is [comparatively] small, though it still weighs 500 kilos.|跟大象比起來，馬相對算小，雖然牠還是有五百公斤重。|absolutely;extremely
+The exam was [comparatively] easy this year; last year, half the class failed.|今年的考試相對簡單，去年有一半的人不及格。|equally;formerly
+Winters in Taipei are [comparatively] mild, but it can still get chilly.|台北的冬天相對溫和，但有時還是會冷。|severely;equally
+Our factory is [comparatively] new; most others in this area were built before 1980.|我們工廠算是比較新的，這一區其他的大多在 1980 年以前就蓋好了。|formerly;equally
+The first half of the hike is [comparatively] flat, but the second half is steep.|這段登山路線前半段相對平坦，但後半段很陡。|equally;steeply
+
+@critically|adv.|極為（重要）；批判地|2
+Clean oil is [critically] important; without it, the valves fail within days.|乾淨的油極為重要，否則閥門幾天內就會故障。|slightly;moderately
+Read the news [critically], and always ask who wrote it and why.|看新聞要帶著批判思考，隨時問是誰寫的、為什麼寫。|blindly;politely
+Two passengers were [critically] injured, and doctors fear they may not survive.|兩名乘客傷勢危急，醫生擔心他們可能救不回來。|slightly;mildly
+The patient is [critically] ill and cannot breathe without a machine.|這名病人病況危急，沒有機器就無法呼吸。|mildly;mentally
+Water in the lake is [critically] low; the city has only a week's supply left.|湖水水位低到危急，全市只剩一星期的用水。|comfortably;safely
+School should teach children to think [critically], not just to believe everything they hear.|學校應該教小孩批判思考，而不是聽到什麼就信什麼。|blindly;slowly
+
+@conveniently|adv.|方便地|2
+The hotel is [conveniently] located right next to the station.|飯店位置很方便，就在車站旁邊。|remotely;recently
+All the controls are [conveniently] placed within easy reach of the driver.|所有控制鈕都設在駕駛伸手可及的地方，很方便。|dangerously;awkwardly
+You can [conveniently] pay by phone, without going to the bank.|你可以方便地用手機付款，不用跑銀行。|painfully;formerly
+The bag folds up [conveniently] and fits in your pocket when you don't need it.|這個袋子可以方便地折起來，不用時放得進口袋。|permanently;barely
+There is, [conveniently], a pharmacy just across the street from the clinic.|很方便的是，診所正對面就有一家藥局。|unfortunately;previously
+The guide is [conveniently] divided into short chapters, so you can find answers fast.|這本指南分成簡短的章節，很方便，讓你能快速找到答案。|randomly;poorly
+
+@densely|adv.|密集地|2
+Tokyo is a [densely] populated city, with thousands of people in every block.|東京人口稠密，每個街區都有好幾千人。|sparsely;recently
+The forest is so [densely] planted that sunlight never reaches the ground.|這片森林種得很密，陽光從來照不到地面。|sparsely;loosely
+The parts are [densely] packed on the board, with almost no space between them.|零件在電路板上排得很密，彼此幾乎沒有空隙。|loosely;sparsely
+The page was [densely] printed in tiny letters, with no pictures and no margins.|這一頁密密麻麻印滿小字，沒有圖片也沒有留白。|rarely;sparsely
+Mangroves grow [densely] along this river, so boats can't get through.|這條河沿岸紅樹林長得很密，船隻無法通過。|rarely;sparsely
+The [densely] built old town has narrow streets where no car can pass.|這座房屋密集的老城，街道窄得車子都過不去。|sparsely;newly
+
+@digitally|adv.|以數位方式|2
+All our old paper drawings are now stored [digitally] on the server.|我們所有舊的紙本圖面，現在都以數位方式存在伺服器上。|verbally;chemically
+The photo was [digitally] changed on a computer to remove the man in the back.|這張照片用電腦做過數位修圖，把後面的男子去掉了。|verbally;mechanically
+You can sign the contract [digitally], so there is no need to print it.|你可以用數位方式簽約，所以不用印出來。|physically;verbally
+The gauge shows the pressure [digitally], as a number on a screen, not with a needle.|這個壓力錶以數位方式顯示，螢幕上直接出現數字，而不是用指針。|mechanically;verbally
+The old film was scanned and [digitally] restored on a computer, frame by frame.|這部老電影經過掃描，在電腦上一格一格做數位修復。|verbally;surgically
+Most music is now sold [digitally], and few people buy CDs anymore.|現在音樂大多以數位方式販售，很少有人再買 CD 了。|physically;manually
+
+@electronically|adv.|以電子方式|2
+Please submit the form [electronically]; we no longer accept paper copies.|請以電子方式提交表單，我們已不再接受紙本。|verbally;physically
+The door is locked [electronically], so you need a card, not a key.|這扇門是電子鎖，所以你需要的是卡片，不是鑰匙。|manually;mechanically
+Your salary is paid [electronically] into your bank account, never in cash.|您的薪水會以電子轉帳匯入銀行帳戶，絕不付現。|physically;verbally
+Invoices are sent [electronically], so check your email instead of your mailbox.|發票以電子方式寄送，所以請查看電子郵件，不是信箱。|manually;physically
+The valve is controlled [electronically] by a small computer, not by hand.|這個閥由一台小電腦以電子方式控制，不是用手操作。|manually;verbally
+Library books are tracked [electronically] by a chip inside the cover.|圖書館的書靠封面裡的晶片以電子方式追蹤。|visually;manually
+
+@exclusively|adv.|專門地；獨家地|2
+This parking lot is [exclusively] for hotel guests; all other cars will be towed.|這個停車場專供飯店房客使用，其他車輛一律拖吊。|partly;occasionally
+The dress is sold [exclusively] in our store, so you can't buy it anywhere else.|這件洋裝只在我們店裡獨家販售，其他地方都買不到。|widely;commonly
+She eats [exclusively] plant-based food and never touches meat or eggs.|她只吃植物性食物，從不碰肉和蛋。|occasionally;partly
+The lounge is used [exclusively] by first-class passengers; nobody else may enter.|這間貴賓室專供頭等艙旅客使用，其他人不得進入。|occasionally;publicly
+He gave the story [exclusively] to one newspaper, and no other paper had it.|他把這則消息獨家給了一家報紙，其他報紙都沒有。|widely;commonly
+We work [exclusively] with this supplier, so we never ask others for quotes.|我們只跟這家供應商合作，所以從不向別家詢價。|rarely;loosely
+
+@explicitly|adv.|明確地|2
+The contract [explicitly] states, in bold letters, that the deposit is not refundable.|合約用粗體字明確寫著，訂金恕不退還。|vaguely;indirectly
+I [explicitly] told him not to touch it, but he said he hadn't understood.|我明確告訴過他不要碰，但他說他沒聽懂。|vaguely;silently
+He never said so [explicitly], but we could all guess that he was leaving.|他從沒明講，但我們都猜得到他要離職了。|secretly;vaguely
+The drawing doesn't [explicitly] give the radius, so you have to calculate it.|圖面沒有明確標出半徑，所以你得自己算。|accidentally;approximately
+The rules [explicitly] forbid pets: "No animals of any kind," says page one.|規定明文禁止寵物，第一頁就寫著「禁止任何動物」。|vaguely;rarely
+Unless a customer [explicitly] agrees by ticking this box, we cannot share the data.|除非客戶勾選這個欄位明確同意，否則我們不能分享資料。|supposedly;previously
+
+@externally|adv.|從外部；對外|2
+This cream is for use on the skin only; use it [externally] and never swallow it.|這個藥膏僅供塗抹皮膚，只能外用，絕不可吞食。|internally;orally
+The motor is cooled [externally] by a fan mounted outside the housing.|馬達由裝在外殼外面的風扇從外部冷卻。|internally;chemically
+Keep this news inside the company and do not share it [externally].|這個消息僅限公司內部，請勿對外透露。|internally;correctly
+The house looks old [externally], but inside it is completely modern.|這棟房子外觀看起來很舊，裡面卻非常現代。|internally;financially
+We don't test this in house; it is done [externally] by a separate lab.|這項測試我們不在廠內做，而是由外部實驗室執行。|internally;verbally
+The antenna is mounted [externally], on the roof of the car.|天線裝在車外，就在車頂上。|internally;underground
+
+@extensively|adv.|廣泛地；大量地|2
+She has traveled [extensively] and visited more than eighty countries.|她遊歷甚廣，去過八十多個國家。|rarely;briefly
+The new model was tested [extensively], for over 5,000 hours in all climates.|新機型經過大量測試，在各種氣候下測了超過五千小時。|briefly;partially
+Steel is used [extensively] in construction; almost every tall building needs it.|鋼材在建築中大量使用，幾乎每棟高樓都需要。|rarely;illegally
+The old hotel was [extensively] renovated, and hardly anything was left unchanged.|這家老飯店經過大幅翻修，幾乎沒有一處維持原樣。|slightly;minimally
+He has written [extensively] about bees: twelve books and hundreds of articles.|他寫了大量關於蜜蜂的著作，有十二本書和數百篇文章。|briefly;seldom
+The forest was [extensively] damaged by fire; about 90 percent of the trees are gone.|森林遭大火大面積燒毀，大約九成的樹都沒了。|slightly;minimally
+
+@financially|adv.|在財務上|2
+After losing his job, he was [financially] dependent on his parents, who paid his rent.|他失業後經濟上依賴父母，由他們付房租。|physically;emotionally
+The project is [financially] risky, because we could lose all of our money.|這個案子在財務上有風險，因為我們可能賠光所有的錢。|physically;medically
+The bank asked whether our company was [financially] healthy before giving us a loan.|銀行在放款前，詢問我們公司的財務是否健全。|physically;mentally
+She wants to be [financially] independent, so she saves half of her salary.|她想在經濟上獨立，所以把一半薪水存起來。|politically;emotionally
+The town suffered [financially] when tourists stopped coming and spending money.|觀光客不再來消費後，這個小鎮的經濟大受打擊。|chemically;verbally
+We help students [financially] by paying part of their school fees.|我們在經濟上幫助學生，替他們付部分學費。|verbally;medically
+
+@freely|adv.|自由地；不受阻礙地|2
+The wheel should turn [freely]; if it sticks, clean the bearing.|輪子應該要能順暢轉動，如果卡住就清潔軸承。|tightly;barely
+You can speak [freely] here. Nobody will be angry, whatever you say.|你在這裡可以暢所欲言，不管說什麼都不會有人生氣。|carefully;secretly
+The chickens walk [freely] around the farm and are never kept in cages.|雞在農場裡自由走動，從不關在籠子裡。|rarely;helplessly
+With the gate open, people could come and go [freely], without showing any ID.|大門敞開時，大家可以自由進出，不用出示證件。|rarely;painfully
+Oil flows [freely] through the new pipe, now that nothing is blocking it.|現在沒有東西堵住了，油能順暢流過新管子。|barely;slowly
+He [freely] admits that he is a terrible cook, and he laughs about it.|他毫不避諱地承認自己很不會煮飯，還拿來開玩笑。|unwillingly;falsely
+
+@halfway|adv.|在一半；中途|2
+We stopped for lunch [halfway], after 100 of the 200 kilometers.|我們在半路停下來吃午餐，兩百公里走了一百公里。|overnight;far
+Taichung is roughly [halfway] between Taipei and Tainan.|台中大約位在台北和台南的中間。|nearby;altogether
+The movie was so boring that we left [halfway] through it.|這部電影無聊到我們看到一半就離開了。|altogether;overnight
+Fill the glass only [halfway], so there is still space for ice.|杯子只要倒半滿，這樣還有空間放冰塊。|fully;completely
+Our car broke down [halfway] up the mountain, so we walked the rest.|我們的車在半山腰拋錨，剩下的路只好用走的。|straight;away
+He quit the course [halfway], after six of the twelve lessons.|他課上到一半就放棄了，十二堂只上了六堂。|beforehand;forward
+
+@illegally|adv.|違法地|2
+He was arrested for [illegally] selling guns to teenagers.|他因非法販賣槍枝給青少年而被捕。|legally;politely
+Your car is parked [illegally]; you will get a fine if you stay here.|你的車違規停車，再停下去會被開罰單。|legally;correctly
+The factory was fined for [illegally] dumping waste into the river.|這家工廠因違法將廢棄物倒入河中而遭罰款。|safely;legally
+They crossed the border [illegally], hiding in a truck without any papers.|他們躲在卡車裡，沒有任何證件，非法越過邊境。|officially;legally
+Downloading the film [illegally] could get you in trouble with the police.|非法下載這部電影，可能會惹上警察。|legally;politely
+The top floor was built [illegally], so the city ordered them to tear it down.|頂樓是違章建築，所以市政府勒令他們拆除。|properly;legally
+
+@indefinitely|adv.|無限期地|2
+The project has been postponed [indefinitely], and nobody knows if it will ever restart.|這個專案無限期延後，沒有人知道會不會重啟。|briefly;hourly
+Frozen food does not keep [indefinitely]; after a year, throw it away.|冷凍食品不能無限期保存，放一年後就要丟掉。|briefly;recently
+The museum is closed [indefinitely]; no opening date has been set.|博物館無限期關閉，尚未公布重新開放的日期。|hourly;weekly
+You can't stay here [indefinitely]. You must find your own place someday.|你不能一直住在這裡，總有一天得找自己的地方。|briefly;already
+The strike will continue [indefinitely], until the company agrees to raise pay.|罷工將無限期持續，直到公司同意加薪為止。|briefly;previously
+A sealed bottle of honey will last almost [indefinitely] without going bad.|一瓶密封的蜂蜜幾乎可以無限期保存，不會壞掉。|recently;poorly
+
+@inevitably|adv.|不可避免地|2
+If you never change the oil, the engine will [inevitably] fail one day.|如果從不換機油，引擎總有一天必定會壞。|rarely;politely
+Everyone [inevitably] gets older, no matter how much they exercise.|不管運動多少，每個人都不可避免會變老。|rarely;deliberately
+With so many people in one kitchen, someone will [inevitably] drop a plate.|這麼多人擠在一間廚房裡，一定會有人打破盤子。|seldom;formally
+War [inevitably] brings suffering; there has never been a war without it.|戰爭必然帶來苦難，從來沒有不帶苦難的戰爭。|rarely;seldom
+Bearings [inevitably] wear out over time, so keep some spares on the shelf.|軸承用久了必然會磨損，所以架上要備一些備品。|seldom;politely
+You can check it ten times, but a few errors will [inevitably] slip through.|你可以檢查十次，但還是難免會漏掉幾個錯誤。|correctly;rarely
+
+@inherently|adv.|本質上；固有地|2
+Working at height is [inherently] dangerous; no equipment can remove all the risk.|高處作業本質上就危險，沒有設備能消除所有風險。|temporarily;rarely
+Glass is [inherently] brittle, because that is simply the nature of the material.|玻璃本來就很脆，這就是這種材料的天性。|accidentally;temporarily
+Is money [inherently] bad, or does it depend on how people use it?|錢本身就是壞的嗎？還是要看人怎麼用它？|accidentally;recently
+Three-legged stools are [inherently] stable, so they never rock, even on a rough floor.|三腳凳天生就穩，所以即使在不平的地板上也不會晃。|barely;temporarily
+Paper maps are [inherently] limited: they can never update themselves.|紙本地圖本質上就有局限：它們永遠無法自行更新。|recently;briefly
+There is nothing [inherently] wrong with the idea; only the timing was bad.|這個點子本身沒什麼問題，只是時機不好。|newly;visually
+
+@interestingly|adv.|有趣的是|2
+[Interestingly], the smallest dog in the house is the one the others are afraid of.|有趣的是，家裡最小的那隻狗，反而是其他狗都怕的。|formerly;otherwise
+Both twins chose the same name for their sons and, [interestingly], neither knew.|這對雙胞胎給兒子取了同樣的名字，有趣的是兩人事先都不知道。|deliberately;consequently
+[Interestingly], people who drank the fake coffee also said they felt more awake.|有趣的是，喝了假咖啡的人也說覺得比較有精神。|preferably;otherwise
+We asked 500 people. [Interestingly], left-handed users liked the odd design best.|我們問了 500 個人，有趣的是，左撇子最喜歡那個奇特的設計。|hopefully;therefore
+Honey, [interestingly], was found still fresh in tombs thousands of years old.|有趣的是，在幾千年歷史的古墓裡發現的蜂蜜竟然還沒壞。|personally;alternatively
+[Interestingly], the word "salary" is often said to come from the Latin word for salt.|有趣的是，一般認為 salary 這個字源自拉丁文的「鹽」。|consequently;alternatively
+
+@jointly|adv.|共同地；聯合地|2
+The two universities [jointly] developed the robot and share the patent.|這兩所大學共同開發了這台機器人，並共享專利。|separately;individually
+My husband and I own the house [jointly], so both names are on the papers.|這棟房子由我和先生共同持有，所以文件上有我們兩人的名字。|separately;rarely
+The event is [jointly] organized by three museums, which split the cost.|這場活動由三家博物館聯合主辦，費用均攤。|individually;independently
+Both drivers were found [jointly] responsible, so each must pay half.|兩位駕駛被認定共同負責，所以各要付一半。|solely;separately
+The report was written [jointly] by our team and theirs, in one shared file.|這份報告由我們和他們的團隊在同一個共用檔案裡共同撰寫。|separately;solely
+The two leaders spoke to the press [jointly], standing side by side on one stage.|兩位領導人並肩站在同一個台上，共同對媒體發言。|individually;separately
+
+@legally|adv.|在法律上；合法地|2
+At eighteen, you can [legally] drive a car in Taiwan if you have a license.|在台灣，年滿十八歲並有駕照，就可以合法開車。|illegally;medically
+A signed contract is [legally] binding, so you can be taken to court.|簽了名的合約具有法律約束力，所以違約可能會被告上法院。|physically;politely
+They have lived apart for years, but [legally] they are still married.|他們分居多年，但在法律上仍然是夫妻。|medically;physically
+You are [legally] required to wear a seat belt; police can fine you if you don't.|依法必須繫安全帶，不繫的話警察可以開罰。|rarely;mentally
+She entered the country [legally], with a valid visa and passport.|她持有效簽證和護照，合法入境。|illegally;secretly
+The company is [legally] responsible for its waste, so a judge ordered it to pay.|公司對自己的廢棄物負有法律責任，所以法官判它賠償。|emotionally;physically
+
+@literally|adv.|字面上；真的|2
+The word "breakfast" [literally] means to break a fast, a period without food.|breakfast 字面上的意思就是打破禁食，也就是結束沒吃東西的一段時間。|secretly;approximately
+I didn't mean it [literally] when I said I could eat a horse!|我說餓到可以吃下一匹馬，不是真的那個意思啦！|loudly;hungrily
+Don't translate idioms [literally], word for word, or nobody will understand.|慣用語不要逐字直譯，不然沒有人看得懂。|naturally;loosely
+He is not just tall; he [literally] has to bend down to get through every door.|他不只是高，是真的每扇門都得彎腰才過得去。|hardly;rarely
+"It's raining cats and dogs" should not be taken [literally]; no animals are falling.|「下貓下狗」不能照字面解釋，天上並不會掉動物下來。|quietly;medically
+The town's name [literally] means "white sand" in the local language.|這個小鎮的名字在當地語言裡，字面意思就是「白沙」。|loudly;visually
+
+@logically|adv.|合邏輯地|2
+Arrange your points [logically], so that each one leads to the next.|把你的論點按邏輯排列，讓每一點都能順著引到下一點。|randomly;emotionally
+If A equals B and B equals C, then [logically] A must equal C.|如果 A 等於 B、B 等於 C，那麼邏輯上 A 一定等於 C。|emotionally;accidentally
+She was too upset to think [logically], so she made a foolish decision.|她難過到無法理性思考，所以做了一個愚蠢的決定。|emotionally;wildly
+The files are [logically] ordered by date and customer, so anything is easy to find.|檔案按日期和客戶有條理地排序，所以什麼都很好找。|randomly;poorly
+Let's solve this [logically]: list every possible cause, then rule them out one by one.|我們用邏輯來解決：先列出所有可能原因，再一一排除。|emotionally;blindly
+His argument doesn't follow [logically]; the facts do not support what he claims.|他的論點不合邏輯，事實並不支持他的主張。|physically;financially
+
+@mechanically|adv.|以機械方式|2
+The two shafts are [mechanically] linked by a chain, not by software.|這兩根軸是用鏈條以機械方式連接，不是靠軟體。|digitally;electronically
+Old watches work [mechanically], with springs and gears and no battery.|舊式手錶靠發條和齒輪以機械方式運作，沒有電池。|electronically;digitally
+The parts are joined [mechanically] with bolts, so no glue is needed.|零件是用螺栓以機械方式接合，所以不需要膠水。|chemically;verbally
+If the power fails, a spring closes the valve [mechanically].|如果斷電，彈簧會以機械方式關閉閥門。|electrically;electronically
+The dirt is removed [mechanically] by a steel brush, without using any solvent.|汙垢是用鋼刷以機械方式清除，不使用任何溶劑。|chemically;electronically
+A pin [mechanically] locks the gate, so it stays shut even if the control system is dead.|有一根插銷以機械方式鎖住閘門，所以就算控制系統失效也不會打開。|electronically;verbally
+
+@mentally|adv.|精神上；心理上|2
+Chess is [mentally] tiring, even though you hardly move your body.|下棋很耗腦力，雖然身體幾乎沒動。|physically;financially
+Athletes must prepare [mentally] as well as train their bodies.|運動員除了訓練身體，也要做好心理準備。|chemically;visually
+I [mentally] added up the prices while I waited, so I knew the total already.|我等的時候在心裡把價錢加起來，所以早就知道總額了。|physically;medically
+At ninety, she can barely walk, but she is [mentally] as sharp as ever.|她九十歲了，幾乎走不動，但頭腦還是一樣清楚。|physically;manually
+Try to [mentally] picture the finished room before you buy any paint.|買油漆之前，先試著在腦中想像房間完成後的樣子。|physically;verbally
+He was [mentally] exhausted after the six-hour exam and could not think anymore.|考了六小時的試後，他精神疲憊不堪，完全無法思考。|financially;manually
+
+@minimally|adv.|極少地|2
+The room was [minimally] furnished, with just a bed and one chair.|房間陳設極簡，只有一張床和一把椅子。|heavily;fully
+The delay affected us only [minimally]; we lost less than five minutes.|這次延誤對我們影響極小，我們只損失不到五分鐘。|severely;heavily
+The fruit is only [minimally] processed: it is washed, cut and nothing else.|這些水果只經過最低限度的處理，清洗、切塊，就這樣而已。|heavily;excessively
+The new law changes things only [minimally], so most people won't notice any difference.|新法帶來的改變極小，所以大多數人不會察覺有什麼不同。|dramatically;greatly
+Her face was only [minimally] changed by age; she looked almost the same.|歲月只在她臉上留下極少的痕跡，她看起來幾乎沒變。|dramatically;completely
+The frame bent only [minimally], by 0.01 mm, even under full load.|即使滿載，框架也只有極微小的彎曲，約 0.01 mm。|sharply;severely
+
+@moderately|adv.|中等程度地；適度地|2
+The soup is [moderately] spicy: stronger than mild, but not enough to make you cry.|這湯是中辣，比微辣重一點，但不會辣到讓你流淚。|extremely;hardly
+He exercises [moderately], neither too much nor too little.|他適度運動，不過量也不會太少。|excessively;rarely
+The show was [moderately] successful, neither a big hit nor a failure.|這個節目算是中等成功，不是大紅，但也不算失敗。|hugely;barely
+Bake it in a [moderately] hot oven, not at the highest or lowest setting.|用中溫的烤箱烤，不要開到最高或最低。|barely;hardly
+Prices rose [moderately], by about three percent, which surprised nobody.|價格溫和上漲約百分之三，沒有人感到意外。|dramatically;wildly
+Doctors say healthy adults should drink [moderately] if they drink alcohol at all.|醫生說健康成年人如果要喝酒，就應該適量。|excessively;heavily
+
+@mutually|adv.|互相地|2
+The deal was [mutually] beneficial: we got parts, and they got new customers.|這筆交易對雙方都有利：我們得到零件，他們得到新客戶。|barely;hardly
+Work and fun are not [mutually] exclusive; you can have both.|工作和樂趣並不互斥，你可以兩者兼得。|individually;publicly
+Let's find a [mutually] convenient time that suits both your team and mine.|我們找一個雙方都方便的時間，你的團隊和我的團隊都能配合。|partially;barely
+The contract was ended [mutually], because both sides wanted to stop.|合約是雙方合意終止的，因為兩邊都想結束。|separately;accidentally
+A good marriage is [mutually] supportive: each partner helps the other.|美好的婚姻是互相支持的，兩個人彼此幫忙。|barely;separately
+After hours of talks, both sides reached a [mutually] acceptable price.|談了好幾個小時後，雙方談成一個彼此都能接受的價格。|hardly;separately
+
+@noticeably|adv.|明顯地|2
+After the repair, the machine is [noticeably] quieter; everyone commented on it.|修好之後，機器明顯變安靜了，大家都有提到。|barely;secretly
+She was [noticeably] nervous: her hands shook and her voice broke.|她明顯很緊張，手在發抖，聲音也不穩。|secretly;barely
+The air became [noticeably] cooler, and people started to put on their jackets.|空氣明顯變涼了，大家開始穿上外套。|slightly;invisibly
+His left leg is [noticeably] shorter, so anyone can see that he limps.|他的左腿明顯比較短，所以誰都看得出他走路一跛一跛的。|barely;invisibly
+Our staff were [noticeably] happier after the raise; you could see it on their faces.|加薪後員工明顯開心多了，從臉上就看得出來。|barely;secretly
+The two paints are [noticeably] different, even when seen from across the room.|這兩種油漆的顏色明顯不同，就算從房間另一頭也看得出來。|slightly;barely
+
+@notably|adv.|尤其；值得注意的是|2
+Several countries, [notably] Japan and Italy, have rapidly aging populations.|好幾個國家人口正快速老化，尤其是日本和義大利。|consequently;exactly
+Some foods, [notably] nuts and shellfish, often cause allergies.|有些食物常引起過敏，尤其是堅果和甲殼類海鮮。|otherwise;hardly
+The plan has critics, most [notably] the mayor, who called it a waste of money.|這項計畫有人批評，最受矚目的是市長，說它是浪費錢。|rarely;privately
+Many materials rust in sea air, [notably] ordinary carbon steel.|許多材料在海風中會生鏽，尤其是一般碳鋼。|otherwise;therefore
+Everyone in the family is musical, most [notably] her sister, a famous pianist.|他們全家都有音樂天分，最出名的是她妹妹，是知名鋼琴家。|approximately;equally
+Many cities in the region, [notably] the two on the coast, were hit by floods.|這個地區許多城市都遭水災侵襲，尤其是沿海那兩座。|therefore;hopefully
+
+@politely|adv.|有禮貌地|2
+He [politely] held the door open and said, "After you, ma'am."|他很有禮貌地扶著門說：「女士，您先請。」|rudely;angrily
+She [politely] refused the offer, thanking them for their kindness.|她婉拒了這個提議，並感謝他們的好意。|rudely;angrily
+If you ask [politely] and say "please," they may give you a better room.|如果你有禮貌地問，並說聲「請」，他們可能會給你好一點的房間。|rudely;impatiently
+The guests were bored, but they [politely] listened until the speech was over.|賓客雖然覺得無聊，還是很有禮貌地聽到演講結束。|noisily;rudely
+Children should learn to speak [politely] to older people, with words like "thank you."|小孩應該學會有禮貌地跟長輩說話，例如說「謝謝」。|rudely;silently
+The clerk smiled and [politely] told me that the shop was closing.|店員微笑著，禮貌地告訴我店要打烊了。|rudely;angrily
+
+@practically|adv.|幾乎；實際上|2
+The jar is [practically] empty; there is just one cookie left.|罐子幾乎空了，只剩一片餅乾。|completely;hardly
+He is [practically] a member of our family; he eats with us every night.|他幾乎就是我們家的一份子，每天晚上都跟我們一起吃飯。|hardly;formerly
+I know [practically] everyone in this town; there are only two people I've never met.|這個鎮上我幾乎每個人都認識，只有兩個人沒見過。|politely;exactly
+These shoes are [practically] new; I've only worn them once.|這雙鞋幾乎是新的，我只穿過一次。|recently;partially
+It is [practically] impossible to find parking here; it took us an hour.|這裡幾乎不可能找到停車位，我們花了一個小時。|slightly;partially
+The old bridge was [practically] falling down when they finally closed it.|那座舊橋最後封閉時，幾乎快要塌了。|politely;legally
+
+@professionally|adv.|專業地|2
+She sings [professionally] and makes a good living from it.|她是職業歌手，收入很不錯。|badly;rarely
+We had the carpet [professionally] cleaned by a company with special equipment.|我們請了一家有專門設備的公司，把地毯做專業清洗。|personally;accidentally
+The photos were taken [professionally], by a photographer we hired for the day.|這些照片是專業拍攝的，由我們當天請來的攝影師掌鏡。|accidentally;casually
+He used to play tennis [professionally] and lived on the prize money, but now he has an office job.|他以前是職業網球選手，靠獎金過活，但現在做辦公室工作。|occasionally;badly
+Even when the customer shouted, she stayed calm and acted [professionally].|即使客人大吼，她依然保持冷靜，表現得很專業。|violently;rudely
+Don't fix the wiring yourself; have it done [professionally] by a licensed electrician.|不要自己修電線，請有執照的電工來做專業處理。|casually;illegally
+
+@proportionally|adv.|按比例地|2
+If you double the flour, increase the water [proportionally], so double it too.|如果麵粉加倍，水也要按比例增加，也就是同樣加倍。|slightly;randomly
+Hold the Shift key to resize the picture [proportionally], so it doesn't look stretched.|按住 Shift 鍵可等比例縮放圖片，這樣看起來才不會變形。|randomly;unevenly
+The spring stretches [proportionally]: twice the weight, twice the length change.|彈簧會按比例伸長：重量加倍，伸長量也加倍。|suddenly;randomly
+Profits are shared [proportionally]: owning 30 percent gives you 30 percent of the money.|利潤按比例分配：持股百分之三十，就分到百分之三十的錢。|equally;secretly
+A child has a [proportionally] larger head than an adult, compared with the whole body.|跟全身相比，小孩的頭按比例來說比大人大。|vertically;suddenly
+When sales fell by 20 percent, the budget was cut [proportionally], also by 20 percent.|銷售額下降百分之二十，預算也按比例刪減了百分之二十。|slightly;completely
+
+@readily|adv.|容易地；樂意地|2
+Spare parts are [readily] available; any hardware store has them on the shelf.|備品很容易買到，任何五金行架上都有。|rarely;barely
+He [readily] agreed to help; I didn't even have to ask twice.|他很爽快地答應幫忙，我連問第二次都不用。|unwillingly;reluctantly
+Salt dissolves [readily] in warm water, in just a few seconds.|鹽很容易溶於溫水，只要幾秒鐘。|slowly;barely
+She [readily] admitted her mistake as soon as I pointed it out.|我一指出她的錯誤，她馬上就爽快承認了。|unwillingly;seldom
+This plastic burns [readily], so keep it well away from sparks.|這種塑膠很容易燃燒，所以要遠離火花。|hardly;seldom
+Clear, simple advice is [readily] understood, even by beginners.|清楚簡單的建議，連新手也很容易理解。|barely;wrongly
+
+@secretly|adv.|暗中；祕密地|2
+They got married [secretly] and didn't tell even their parents.|他們祕密結婚，連父母都沒說。|publicly;openly
+He [secretly] recorded the call, and nobody knew until the tape was played.|他偷偷錄下通話，直到錄音播放才有人知道。|openly;publicly
+We are [secretly] planning a surprise party for her, so don't say a word.|我們正在暗中幫她籌備驚喜派對，所以一個字都別說。|openly;loudly
+She smiled and said she was fine, but [secretly] she was very hurt.|她微笑著說沒事，但心裡其實很受傷。|openly;visibly
+The two firms [secretly] agreed to keep prices high, hiding it from the public.|這兩家公司暗中協議維持高價，對大眾隱瞞。|publicly;openly
+The boy [secretly] ate the cookies and blamed the dog when they were gone.|男孩偷吃了餅乾，餅乾不見時還怪到狗身上。|openly;publicly
+
+@solely|adv.|僅僅；完全|2
+I am [solely] responsible for this mistake; nobody else had anything to do with it.|這個錯誤由我一人負責，跟其他人都沒關係。|jointly;partly
+Don't choose a supplier [solely] on price; quality and delivery matter too.|不要只看價格選供應商，品質和交期也很重要。|hardly;rarely
+The money may be used [solely] for school fees and for nothing else.|這筆錢只能用來付學費，不能做其他用途。|partly;occasionally
+He took the job [solely] for the money; he hated everything else about it.|他接這份工作純粹是為了錢，其他部分他都討厭。|partly;rarely
+The decision was made [solely] by the owner, without asking anybody.|這個決定完全由老闆一個人做主，沒有問過任何人。|jointly;collectively
+This elevator is [solely] for goods; people must take the stairs.|這部電梯僅供載貨，人員必須走樓梯。|partly;equally
+
+@supposedly|adv.|據說；理應|2
+This watch is [supposedly] waterproof, but it stopped after one swim.|這支錶理應防水，但游一次泳就停了。|definitely;visibly
+He is [supposedly] rich, but I have never seen him pay for anything.|據說他很有錢，但我從沒看過他付帳。|politely;formerly
+The house is [supposedly] haunted, but we slept there and saw no ghosts.|據說那棟房子鬧鬼，但我們在那裡過夜，什麼鬼都沒看到。|definitely;barely
+The [supposedly] simple repair took us three days and cost a fortune.|這個理應很簡單的維修，花了我們三天和一大筆錢。|truly;genuinely
+She [supposedly] stayed home sick yesterday, but her photos show her at the beach.|她昨天據說生病在家休息，但照片卻顯示她在海邊。|truly;definitely
+The drug [supposedly] cures colds, though no study has ever proved it.|據說這種藥能治感冒，不過從來沒有研究證實過。|definitely;previously
+
+@systematically|adv.|有系統地|2
+We checked the pipes [systematically], one by one, starting from the pump.|我們從泵浦開始，有系統地逐一檢查管路。|randomly;carelessly
+Test each setting [systematically], changing only one thing at a time.|有系統地測試每項設定，一次只改變一個條件。|randomly;hastily
+The police searched the forest [systematically], dividing it into small squares.|警方有系統地搜索森林，把它劃分成許多小方格。|randomly;blindly
+New words are easier to learn if you review them [systematically], following a fixed plan.|如果照著固定計畫有系統地複習，新單字會比較好學。|randomly;rarely
+The data was collected [systematically], at the same time and place every day.|資料是有系統地蒐集的，每天在相同的時間和地點進行。|randomly;accidentally
+She went through the files [systematically], from A to Z, and missed nothing.|她從 A 到 Z 有系統地翻閱檔案，一份都沒漏掉。|hastily;carelessly
+
+@uniformly|adv.|均勻地；一致地|2
+Spread the glue [uniformly], so the layer is the same thickness everywhere.|膠水要塗得均勻，讓每個地方的厚度都一樣。|randomly;unevenly
+The oven heats [uniformly], with no hot or cold spots inside.|這台烤箱加熱均勻，裡面沒有過熱或過冷的地方。|partially;poorly
+The rules must be applied [uniformly]: the same for managers and for workers.|規定必須一體適用，主管和員工都一樣。|differently;secretly
+The holes are [uniformly] spaced, exactly 20 mm apart along the whole plate.|整塊板上的孔間距一致，每個剛好相隔 20 mm。|randomly;irregularly
+The reviews were [uniformly] good; not one person had a complaint.|評價一致好評，沒有任何人抱怨。|partly;occasionally
+A thin film of oil should cover the surface [uniformly], leaving no dry areas.|表面應該均勻覆蓋一層薄油膜，不留任何乾的地方。|partially;unevenly
+
+@universally|adv.|普遍地|2
+A smile is [universally] understood, in every country and every culture.|微笑是舉世共通的，在每個國家和文化裡都看得懂。|rarely;locally
+The plan was not [universally] popular; about a third of the staff disliked it.|這個計畫並非人人都支持，大約三分之一的員工不喜歡。|visually;accidentally
+The symbol for "stop" is [universally] recognized, so no translation is needed.|「停止」的符號全世界都認得，所以不需要翻譯。|locally;partially
+He was [universally] loved; nobody ever said a bad word about him.|他受到所有人愛戴，從來沒有人說過他壞話。|barely;partly
+There is no [universally] accepted answer, because every expert has a different opinion.|這沒有公認的答案，因為每位專家的看法都不同。|randomly;secretly
+The new safety rule was [universally] welcomed; every single worker voted for it.|新的安全規定獲得所有人歡迎，每一位員工都投贊成票。|partly;reluctantly
+
+@unnecessarily|adv.|不必要地|2
+The report is [unnecessarily] long; two pages would have been enough.|這份報告長得沒必要，兩頁就夠了。|barely;usefully
+Don't worry the patient [unnecessarily]; wait until we have the test results.|不要讓病人白擔心，等檢查結果出來再說。|formally;legally
+We [unnecessarily] replaced the pump; the real problem was a loose wire.|我們白換了泵浦，真正的問題是一條鬆掉的電線。|wisely;correctly
+The lights were left on [unnecessarily] all weekend, in an empty building.|整棟樓空無一人，燈卻整個週末白白開著。|briefly;usefully
+Why make the shape [unnecessarily] complicated when a simple block would work?|簡單的方塊就行了，何必把形狀弄得沒必要地複雜？|hardly;usefully
+Many trees were cut down [unnecessarily], since the road was never built.|許多樹白白被砍掉了，因為那條路根本沒蓋。|wisely;usefully
+
+@vastly|adv.|大大地；非常|2
+The new system is [vastly] better; it does in a minute what used to take a day.|新系統好太多了，以前要花一天的事，現在一分鐘就完成。|slightly;marginally
+The two countries are [vastly] different in size: one is a hundred times larger.|這兩個國家的大小差非常多，一個是另一個的一百倍大。|slightly;barely
+Working conditions have [vastly] improved; the factory looks like a different place.|工作環境大幅改善，工廠看起來像換了個地方。|slightly;barely
+The army was [vastly] outnumbered, with one soldier against every fifty enemies.|這支軍隊人數遠遠不及敵方，一個士兵要對上五十個敵人。|marginally;equally
+We [vastly] underestimated the cost; the final bill was ten times our guess.|我們大大低估了成本，最後的帳單是預估的十倍。|marginally;slightly
+Flying is [vastly] quicker than sailing: ten hours instead of three weeks.|搭飛機比搭船快太多了，只要十小時，不用三週。|marginally;slightly
+
+@verbally|adv.|口頭上|2
+We agreed [verbally] over the phone, but nothing has been written down yet.|我們在電話中口頭同意了，但還沒有任何書面紀錄。|visually;silently
+The boss warned him [verbally] first, and then sent a written warning.|老闆先口頭警告他，然後又發了一份書面警告。|physically;visually
+The baby can't express himself [verbally], so he cries and points at things.|寶寶還不會用言語表達，所以會哭、會用手指東西。|physically;visually
+Please confirm it in writing, not just [verbally], so we have a record.|請以書面確認，不要只是口頭說，這樣我們才有紀錄。|visually;physically
+He was attacked [verbally]; they called him awful names but never touched him.|他受到言語攻擊，他們用難聽的話罵他，但沒動手。|physically;violently
+Orders passed on [verbally] are easy to mishear in a noisy workshop.|在吵雜的工廠裡，口頭傳達的指令很容易聽錯。|digitally;visually
+
+@wirelessly|adv.|以無線方式|2
+The headphones connect [wirelessly] by Bluetooth, so there is no cable to lose.|這副耳機用藍牙無線連接，所以沒有線會弄丟。|physically;mechanically
+Just place your phone on this pad and it will charge [wirelessly], without a cable.|只要把手機放在這個板子上就會無線充電，不用接線。|manually;verbally
+The sensors send their data [wirelessly], so no wires run across the floor.|感測器以無線方式傳送資料，所以地板上沒有電線。|manually;physically
+You can print [wirelessly] from your phone if both are on the same Wi-Fi.|只要手機和印表機連在同一個 Wi-Fi，就可以無線列印。|verbally;mechanically
+The remote controls the crane [wirelessly] by radio, from up to fifty meters away.|這個遙控器以無線電遙控吊車，最遠可達五十公尺。|mechanically;verbally
+My watch and phone share messages [wirelessly], as long as Bluetooth is on.|只要藍牙開著，我的手錶和手機就能無線同步訊息。|physically;manually
+
+@sideways|adv.|往旁邊；側向地|2
+Crabs usually walk [sideways], moving to the left or right instead of ahead.|螃蟹通常橫著走，往左或往右移動，而不是往前。|forward;backward
+The sofa is too wide for the door, so turn it [sideways] and slide it in.|沙發太寬過不了門，所以把它轉側面滑進去。|upstairs;overnight
+The car slid [sideways] on the ice and hit the wall with its left door.|車子在冰上側滑，左邊車門撞上了牆。|upward;forward
+He looked [sideways] at the person sitting next to him, without turning his head.|他沒有轉頭，斜眼看了坐在旁邊的人。|downward;backward
+Move two steps [sideways], to your left, so that I can see the screen behind you.|往旁邊、往你的左邊移兩步，讓我看得到你後面的螢幕。|forward;backward
+Wear shoes that stop your foot from sliding [sideways] when you jump left and right.|要穿能在你左右跳動時防止腳側滑的鞋子。|forward;upward
+
+@regardless|adv.|不管怎樣；仍然|2
+The weather was terrible, but we went hiking [regardless].|天氣很糟，但我們還是照樣去爬山。|otherwise;therefore
+Everyone told him it was a bad idea, but he carried on [regardless].|大家都跟他說這是個餿主意，但他還是照做不誤。|accordingly;otherwise
+We may lose money this year, but the company will pay the bonus [regardless].|我們今年可能會虧錢，但公司照樣會發獎金。|hence;otherwise
+Some fans were angry about the price, but they bought tickets [regardless].|有些粉絲對票價很不滿，但還是照買不誤。|therefore;otherwise
+Her leg hurt badly, but she finished the race [regardless].|她的腿痛得厲害，但還是跑完了比賽。|therefore;hence
+You may not like the rule, but you have to follow it [regardless].|你可能不喜歡這條規定，但無論如何都得遵守。|otherwise;hence
+
+@overly|adv.|過度地|2
+The manual is [overly] complicated; even our engineers can't follow it.|這本手冊太過複雜，連我們的工程師都看不懂。|barely;hardly
+Don't be [overly] worried about small mistakes, because everyone makes them.|不要太過擔心小錯誤，因為每個人都會犯。|partly;recently
+Her parents are [overly] protective; she is thirty, and they still call her every hour.|她爸媽保護過度，她都三十歲了，他們還是每小時打電話給她。|barely;insufficiently
+The first estimate was [overly] optimistic, and the project took twice as long.|最初的估計過於樂觀，結果專案花了兩倍的時間。|accurately;barely
+I'm not [overly] fond of fish, but I will eat a little to be polite.|我不是特別喜歡吃魚，但會吃一點以示禮貌。|deliberately;recently
+The movie wasn't bad, but the ending was [overly] sentimental and made me roll my eyes.|這部電影不差，但結局太過煽情，讓我翻白眼。|hardly;insufficiently
+
+@painfully|adv.|痛苦地；極其|2
+He fell and landed [painfully] on his elbow, and he screamed.|他摔倒時手肘重重著地，痛得大叫。|comfortably;softly
+The internet here is [painfully] slow; one photo takes ten minutes to load.|這裡的網路慢得要命，一張照片要十分鐘才載得出來。|hardly;slightly
+She is [painfully] shy and turns red whenever anyone speaks to her.|她極度害羞，只要有人跟她說話就臉紅。|barely;rarely
+My new shoes rubbed [painfully] against my heels until they bled.|新鞋一直磨我的腳跟，痛到都流血了。|gently;pleasantly
+It became [painfully] clear that we were going to lose everything.|事情已經明白得令人心痛：我們將失去一切。|pleasantly;barely
+He limped [painfully] to the door with his broken toe.|他腳趾骨折，忍痛一跛一跛走到門口。|comfortably;happily
+
+@arguably|adv.|可以說；按理說|2
+It is [arguably] the best film of the year, though some critics disagree.|這可以說是今年最棒的電影，不過有些影評人不同意。|unanimously;poorly
+She is [arguably] the greatest player ever; fans of others will say no, of course.|她可以說是史上最偉大的選手，當然別人的粉絲會說不是。|unanimously;formerly
+Water is [arguably] more valuable than oil, since nobody can live without it.|水可以說比石油更寶貴，因為沒有人能沒有水而活。|unanimously;accidentally
+This was [arguably] his biggest mistake, although he made many others.|這可以說是他最大的錯誤，雖然他還犯過很多別的錯。|barely;equally
+The older model is [arguably] better, but you could make a case for either one.|舊款可以說比較好，不過兩款各有道理。|unanimously;previously
+Cooking is [arguably] a science as well as an art, though not everyone would agree.|烹飪可以說既是藝術也是科學，雖然不是每個人都同意。|unanimously;silently
+
+@drastically|adv.|大幅地；劇烈地|2
+Prices were cut [drastically], from 9,000 to only 1,000 dollars.|價格大幅下降，從 9,000 元降到只剩 1,000 元。|slightly;marginally
+The river has shrunk so [drastically] that you can now walk across it.|河流大幅縮小，現在已經可以走路過去了。|slightly;gently
+Her life changed [drastically] when she moved from a tiny village to New York.|她從小村莊搬到紐約後，生活起了巨變。|slightly;marginally
+The company [drastically] reduced its staff, from 500 people to 40.|公司大幅裁員，從 500 人減到 40 人。|marginally;barely
+The new filter has [drastically] cut oil waste, by more than 90 percent.|新濾芯大幅減少了廢油，降幅超過九成。|barely;marginally
+After the oil spill, the number of fish fell [drastically], and most boats stopped going out.|漏油事件後魚群數量銳減，大部分漁船都不再出海。|slightly;marginally
+
+@hastily|adv.|倉促地|2
+The report was [hastily] written in ten minutes and is full of errors.|這份報告十分鐘內倉促寫成，錯誤百出。|carefully;thoroughly
+He dressed [hastily] and ran out with his shirt inside out.|他匆忙穿好衣服就衝出門，襯衫還穿反了。|slowly;neatly
+Don't decide [hastily]; take a week to think it over.|別倉促決定，花一週好好想想。|slowly;patiently
+The shelter was [hastily] built in under an hour, and it fell down the same night.|這個遮蔽處不到一小時就匆匆搭好，結果當晚就倒了。|patiently;carefully
+She [hastily] hid the gift behind her back when he walked in.|他走進來時，她趕緊把禮物藏到背後。|slowly;patiently
+They married [hastily], only four days after they first met.|他們認識才四天就倉促結婚了。|eventually;patiently
+
+@invariably|adv.|總是；一貫地|2
+He is [invariably] late; in ten years, he has never once come on time.|他總是遲到，十年來沒有一次準時。|rarely;occasionally
+When I wash my car, it [invariably] rains the next day, every single time.|我每次洗車，隔天一定下雨，沒有例外。|seldom;rarely
+She [invariably] orders the same dish, so the waiter no longer asks her.|她永遠點同一道菜，所以服務生都不再問她了。|seldom;occasionally
+Skipping the warm-up [invariably] leads to injuries; I have never seen an exception.|不做暖身必然會受傷，我從沒看過例外。|rarely;occasionally
+The food there is [invariably] excellent; we have never had a bad meal.|那裡的菜總是很棒，我們從沒吃過難吃的。|seldom;partially
+His jokes [invariably] fail, and not one of them has ever made me laugh.|他的笑話每次都很冷，從沒有一個讓我笑過。|seldom;occasionally
+
+@marginally|adv.|些微地|2
+The new version is only [marginally] faster, by about one percent.|新版本只快了一點點，大約百分之一。|vastly;drastically
+Our costs rose [marginally], by less than one dollar per unit.|我們的成本微幅上升，每件不到一塊錢。|sharply;drastically
+She won by just one vote, so she was only [marginally] more popular.|她只贏一票，所以人氣只稍微高一點點。|vastly;hugely
+The second route is [marginally] shorter, so it saves you just a minute.|第二條路線稍微短一點，所以只能省一分鐘。|vastly;substantially
+Today is only [marginally] warmer than yesterday, 21 degrees instead of 20.|今天只比昨天暖一點點，21 度，昨天是 20 度。|drastically;significantly
+The two samples differ only [marginally], and you need a microscope to see it.|兩個樣品只有些微差異，要用顯微鏡才看得出來。|dramatically;vastly
+
+@predominantly|adv.|主要地|2
+The town is [predominantly] Catholic, but there are also a few small temples.|這個小鎮主要信奉天主教，但也有幾間小廟。|exclusively;hardly
+Our customers are [predominantly] women; only about one in ten is a man.|我們的客戶以女性為主，男性大約只有十分之一。|entirely;rarely
+The area is [predominantly] farmland, with a few houses here and there.|這一帶主要是農地，零星有幾間房子。|hardly;entirely
+The work is [predominantly] physical, though there is a little paperwork.|這份工作以體力勞動為主，不過也有一點文書作業。|solely;rarely
+The audience was [predominantly] young, with only a few gray heads in the back.|觀眾以年輕人為主，後排只有幾個白髮長者。|entirely;barely
+The alloy is [predominantly] aluminum, about 90 percent, with some copper and magnesium.|這種合金以鋁為主，約占九成，另含一些銅和鎂。|purely;barely
+
+@seemingly|adv.|看似；表面上|2
+A [seemingly] simple question turned out to be the hardest one on the test.|一個看似簡單的問題，結果是考試中最難的一題。|truly;genuinely
+The [seemingly] empty box had a tiny ring hidden at the bottom.|那個看似空的盒子，底部藏著一枚小戒指。|completely;truly
+The two events, [seemingly] unrelated, were in fact planned by the same person.|這兩件事看似無關，其實是同一個人策劃的。|genuinely;truly
+He walked past, [seemingly] calm, but inside he was shaking with fear.|他走了過去，看似平靜，內心卻怕得發抖。|truly;genuinely
+The speech went on [seemingly] forever, though it was really only twenty minutes.|那場演講好像永遠講不完，雖然其實只有二十分鐘。|exactly;briefly
+The tiger was only [seemingly] asleep; its eyes were half open and it was watching us.|那隻老虎只是看似睡著，牠的眼睛半睜著，正盯著我們。|deeply;truly
+
+@unanimously|adv.|一致地（通過、同意）|2
+The board voted [unanimously] for the plan, with nine votes for and none against.|董事會一致通過這項計畫，九票贊成，零票反對。|narrowly;reluctantly
+The jury [unanimously] found him guilty; all twelve members agreed.|陪審團一致裁定他有罪，十二名成員全都同意。|narrowly;partially
+She was chosen [unanimously], since not a single person voted for anyone else.|她獲得全票當選，因為沒有任何人投給別人。|narrowly;randomly
+The judges [unanimously] gave him first prize; for once, no one disagreed.|評審一致頒給他首獎，難得沒有人有異議。|narrowly;partially
+The change was approved [unanimously]: every member raised a hand.|這項變更獲得一致通過，每位成員都舉了手。|narrowly;randomly
+Nine members said yes and two said no, so the plan did not pass [unanimously].|九位成員贊成、兩位反對，所以這項計畫並不是一致通過。|vaguely;temporarily
+
+@vigorously|adv.|用力地；積極地|2
+Shake the bottle [vigorously] for a full minute, until thick foam forms.|用力搖晃瓶子整整一分鐘，直到產生濃密的泡沫。|gently;slowly
+He rubbed his hands together [vigorously] to warm them in the freezing wind.|他在寒風中用力搓手取暖。|lightly;slowly
+She [vigorously] denied the charge, shouting that it was all a lie.|她極力否認指控，大喊那全是謊言。|quietly;weakly
+The dog wagged its tail so [vigorously] that it knocked over a cup.|那隻狗尾巴搖得太用力，把杯子都打翻了。|gently;weakly
+Exercise [vigorously] enough to make your heart beat fast and your shirt wet.|運動強度要夠，讓心跳加快、衣服濕透。|lightly;slowly
+Boil the water [vigorously], with large bubbles, before you add the noodles.|水要大滾、冒大泡泡，才能下麵。|gently;barely
+
+@once#2|adv.|一次；曾經|1
+I have been to Paris only [once], in 2015, and I want to go back.|我只在 2015 年去過巴黎一次，很想再去。|twice;ago
+Take out the trash [once] a day, every evening after dinner.|每天晚餐後倒一次垃圾。|twice;ever
+This building was [once] a hospital, but now it is a hotel.|這棟建築曾經是醫院，但現在是飯店。|twice;ago
+We all get together [once] a year, at Lunar New Year.|我們每年農曆新年大家團聚一次。|twice;ever
+He told me the story only [once], but I still remember every word.|那個故事他只跟我說過一次，但我每個字都還記得。|often;always
+There [once] lived a king who had three daughters.|從前有位國王，他有三個女兒。|soon;ever
+
+@forward#2|adv.|向前|2
+Please step [forward] when your name is called and shake the principal's hand.|叫到名字時請往前站，和校長握手。|backward;downward
+The car in front of us moved [forward], so we could finally drive on.|前面的車往前開了，我們終於可以繼續走。|backward;downward
+He leaned [forward] over the table to see the map better.|他身體往前傾，靠到桌上想把地圖看清楚一點。|backward;upward
+Push the lever [forward], away from you, to lower the blade.|把操作桿往前推，遠離自己，刀片就會降下來。|backward;upward
+In some countries, clocks go [forward] one hour in spring, from two o'clock to three.|有些國家春天時會把時鐘撥快一小時，從兩點撥到三點。|backward;sideways
+The soldiers marched [forward] toward the enemy and never took a step back.|士兵朝著敵人往前進，一步都沒有退後。|backward;downward

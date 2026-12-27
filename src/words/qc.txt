@@ -1,5 +1,5 @@
 # 品質管理
-@quality|n.|品質|1|confuse,shop
+@quality|n.|品質|1|confuse,shop,buy,expo,mfg
 Customers buy our presses because of their high [quality] and long service life.|客戶買我們的壓床，是因為品質高、使用壽命長。|burr;scrap
 The [quality] department checks every machine before it leaves the factory.|品保部會在每台機器出廠前做檢查。|burr;dent
 We cannot lower the price without lowering the [quality].|不降低品質，我們就沒辦法降價。|inspector;caliper
@@ -12,8 +12,11 @@ High-[quality] tools last much longer than cheap ones.|高品質的工具比便�
 The jacket is cheap, but the [quality] is bad, and two buttons have already fallen off.|這件外套很便宜，但品質很差，已經掉了兩顆扣子。|quantity;sample
 I'd rather own one coat of good [quality] than five that fall apart.|我寧願有一件品質好的大衣，也不要五件會解體的。|deviation;rework
 You can feel the [quality] of the leather when you touch the bag.|摸一下包包，就能感覺到皮革的品質。|quantity;audit
+Their price is low, but the [quality] is poor: half of the parts broke in a week.|他們的價格低，但品質很差，一半的零件一週內就壞了。|currency;quantity
+Touch the surface and you can feel the [quality]; there isn't a single rough spot.|摸一下表面就感受得到品質，沒有任何粗糙的地方。|delivery;publicity
+We check the [quality] of every weld with X-rays before the tank is painted.|水槽塗裝前，我們會用 X 光檢查每道焊縫的品質。|price;owner
 
-@inspection|n.|檢驗；檢查|1|semi,car
+@inspection|n.|檢驗；檢查|1|semi,car,buy,ship,drawing,optic,mfg,plastic,pack,safety
 All parts must pass [inspection] before they go to assembly.|所有零件都必須通過檢驗，才能送去組裝。|inspect;inspector
 The [inspection] found three parts with deep scratches.|檢驗發現有三個零件刮傷很深。|inspect;calibrate
 We do a quick visual [inspection] of the welds every morning.|我們每天早上都會快速目視檢查焊道。|inspect;inspector
@@ -28,8 +31,9 @@ We cannot send every wafer to [inspection], so we choose two from each lot.|我�
 Cars older than five years must pass a safety [inspection] every year.|車齡超過五年的車，每年都必須通過安全檢驗。|parking;detour
 My scooter failed the [inspection] because its exhaust was too dirty.|我的機車沒通過檢驗，因為排氣太髒。|toll;car wash
 Take the car for its [inspection] this week, because the deadline is Friday.|這星期要把車開去驗車，因為期限是星期五。|speed limit;traffic jam
+The goods failed the incoming [inspection], because the holes were in the wrong place.|這批貨沒通過進料檢驗，因為孔的位置錯了。|payment;negotiation
 
-@inspect|v.|檢驗；檢查|1|site,optic
+@inspect|v.|檢驗；檢查|1|site,optic,service,hyd,verb
 Please [inspect] the parts as soon as they arrive.|零件一到，請馬上檢驗。|inspection;inspector
 The customer will send an engineer to [inspect] the machine before shipment.|客戶會在出貨前派工程師來檢驗機器。|inspection;quality
 We [inspected] 50 pieces and found two with burrs.|我們檢驗了 50 件，發現有兩件有毛邊。|inspection;inspector
@@ -44,6 +48,7 @@ Hidden pipes must be [inspected] before the wall is closed.|隱藏的管線必�
 [Inspect] the lens under a strong lamp to find dust and scratches.|在強光下檢查鏡片，找出灰塵和刮痕。|polarize;engrave
 A camera can [inspect] 20 parts per second for missing holes.|相機每秒可以檢查 20 個零件有沒有漏鑽孔。|weld;illuminate
 Turn off the laser before you [inspect] the mirrors with your eyes.|用眼睛檢查反射鏡之前，先關掉雷射。|absorb;emit
+The engineer used a flashlight to [inspect] the inside of the tank for cracks.|工程師用手電筒檢查油箱內部有沒有裂痕。|fill;lubricate
 
 @inspector|n.|檢驗員|2|site
 The [inspector] found a crack in the casting.|檢驗員在鑄件上發現一條裂痕。|inspect;calibration
@@ -56,7 +61,7 @@ The building [inspector] checked the fire exits before we could open the plant.|
 The [inspector] told us to break open the wall, because he had not seen the pipes inside.|檢查員叫我們把牆打開，因為他還沒看過裡面的管線。|operator;trainee
 Do not cover the rebar with concrete until the [inspector] has approved it.|檢查員核可之前，不要灌漿蓋住鋼筋。|supplier;operator
 
-@measure#1|v.|量測；測量|1
+@measure#1|v.|量測；測量|1|service,drawing,math,site,verb
 Please [measure] the bore diameter at three different depths.|請在三個不同深度量測內孔直徑。|measurement;caliper
 We [measured] the shaft with a micrometer before grinding it.|研磨前，我們用分厘卡量了這根軸。|measurement;inspector
 How do you [measure] the flatness of such a large plate?|這麼大的板子，平面度你們怎麼量？|measurement;accuracy
@@ -65,6 +70,13 @@ This gauge can [measure] pressures up to 400 bar.|這個錶最高可以量到 40
 [Measure] each part twice and record the average.|每個零件量兩次，記錄平均值。|measurement;accuracy
 It is hard to [measure] the depth of this narrow groove.|這條窄溝槽的深度很難量。|measurement;accuracy
 The operator [measures] every tenth part during production.|生產期間，操作員每十件抽量一件。|measurement;inspector
+Use a caliper to [measure] the shaft, and write down the diameter in millimeters.|用卡尺量測軸，並以公釐為單位寫下直徑。|tighten;polish
+The technician [measured] the voltage at the motor and found only 180 volts.|技術員量測馬達端的電壓，發現只有 180 伏特。|lubricate;unscrew
+Never [measure] a paper drawing with a ruler; read the dimensions instead.|絕對不要拿尺去量紙本圖面，要看標註的尺寸。|weld;polish
+We [measured] the old part with a caliper and made a new drawing from the numbers.|我們用游標卡尺量舊零件，再根據數字畫出新圖面。|extrude;approve
+We [measured] the shaft three times and took the average of the readings.|我們把軸量了三次，再取讀數的平均值。|multiply;bend
+[Measure] the doorway before the machine arrives, to make sure it is wide enough.|機台到貨前先量門口，確定寬度夠。|paint;lock
+[Measure] the window carefully before you order the new curtains.|訂新窗簾之前，先仔細量一下窗戶。|weigh;count
 
 @measure#2|n.|措施；對策|2|safety
 We have taken [measures] to prevent the problem from happening again.|我們已經採取措施，防止問題再次發生。|inspector;caliper
@@ -146,13 +158,16 @@ Each hole size needs its own [plug gauge].|每一種孔徑都需要自己的塞�
 Do not force the [plug gauge] into the hole.|不要硬把塞規塞進孔裡。|height gauge;lot number
 The [plug gauge] is worn and must be replaced.|這支塞規磨損了，必須更換。|lot number;inspection report
 
-@thread gauge|n.|螺紋規|3
+@thread gauge|n.|螺紋規|3|drawing
 Check the internal thread with a [thread gauge].|用螺紋規檢查內螺紋。|height gauge;dial indicator
 The [thread gauge] would not go into the tapped hole.|螺紋規鎖不進攻牙孔。|height gauge;caliper
 Use a [thread gauge] to find the pitch of this bolt.|用螺紋規找出這支螺栓的牙距。|height gauge;plug gauge
 The GO [thread gauge] should turn in by hand without force.|螺紋通規應該不用出力，用手就能轉進去。|height gauge;dial indicator
 We need an M12 [thread gauge] to inspect these nuts.|我們需要一支 M12 的螺紋規來檢驗這些螺帽。|height gauge;dial indicator
 Clean the [thread gauge] and oil it lightly after use.|螺紋規用完要清潔，再薄薄上一層油。|lot number;checklist
+Check the M8 tapped hole with a [thread gauge] to see if the bolt will fit.|用螺紋規檢查 M8 螺紋孔，看螺栓能不能鎖進去。|thermometer;torque wrench
+The GO end of the [thread gauge] should screw all the way into the hole.|螺紋規的通端應該能完全旋入孔內。|dial gauge;caliper
+The [thread gauge] stopped after two turns, so the threads in the hole are bad.|螺紋規轉兩圈就停住了，所以孔裡的牙有問題。|pressure gauge;caliper
 
 @CMM|n.|三次元量測儀|2
 The [CMM] measured all 40 dimensions in less than ten minutes.|三次元不到十分鐘就量完 40 個尺寸。|caliper;plug gauge
@@ -162,7 +177,7 @@ The temperature of the [CMM] room is kept at 20°C.|三次元量測室的溫度�
 The [CMM] probe touched the surface at 25 points.|三次元的探針在表面上取了 25 個點。|caliper;thread gauge
 Hole positions are best measured on a [CMM].|孔位最好用三次元量。|thread gauge;plug gauge
 
-@accuracy|n.|準確度；精度|2|auto,it
+@accuracy|n.|準確度；精度|2|auto,it,math,optic,pack
 The [accuracy] of this gauge is ±0.01 mm.|這個量具的準確度是 ±0.01 mm。|inspection;outlier
 Regular calibration keeps our instruments at the required [accuracy].|定期校正讓我們的儀器維持在要求的準確度。|traceability;reading
 The new CMM greatly improved our measurement [accuracy] on large parts.|新的三次元大幅提升了我們量測大型零件的準確度。|reading;inspector
@@ -175,6 +190,9 @@ Temperature changes hurt the [accuracy] of the machine more than wear does.|溫�
 The [accuracy] of the model rose from 90% to 97% after we added more photos.|我們加入更多照片後，模型的準確度從 90% 提高到 97%。|privacy;bandwidth
 Speed is not enough; the [accuracy] of the chatbot's answers matters more.|光是快還不夠，聊天機器人回答的準確度更重要。|privacy;length
 Test the software on new pictures to find its real [accuracy].|用新的照片測試軟體，才能知道真正的準確度。|copyright;price
+The scale has good [accuracy]: a 100-gram test weight reads exactly 100.0 grams.|這台磅秤的準確度很好：100 公克的標準砝碼量出來正好是 100.0 公克。|gravity;capacity
+We checked the [accuracy] of the vision system by comparing its results with a known 10 mm block.|我們拿已知 10 mm 的塊規比對結果，檢查視覺系統的準確度。|brightness;weight
+The die bonder places each chip with a position [accuracy] of 3 microns.|黏晶機放置每顆晶片的位置精度是 3 微米。|voltage;temperature
 
 @repeatability|n.|重複性；重複精度|3|auto
 The gauge has good [repeatability]; it gives the same reading every time.|這個量具的重複性很好，每次量出來的讀值都一樣。|inspector;evidence
@@ -204,7 +222,7 @@ The lens is the weak point: its [resolution] is worse than that of the camera ch
 A lens with a larger numerical aperture has better [resolution] and can separate two very close lines.|數值孔徑較大的鏡頭解析度較好，能分辨兩條非常靠近的線。|depth of field;shutter speed
 We test the [resolution] of the lens with a card of finer and finer lines.|我們用線條越來越細的測試卡，來測試鏡頭的解析度。|color temperature;brightness
 
-@calibration|n.|校正|2|auto
+@calibration|n.|校正|2|auto,semi
 The [calibration] of this gauge expired last month.|這個量具的校正上個月就到期了。|calibrate;inspector
 All instruments are sent to an outside lab for [calibration] once a year.|所有儀器每年送外部實驗室校正一次。|calibrate;inspector
 Check the [calibration] label before you use the micrometer.|使用分厘卡前，先看校正標籤。|calibrate;inspector
@@ -216,8 +234,11 @@ We keep a [calibration] schedule for every measuring tool in the plant.|廠內�
 The camera needs [calibration], so that pixels can be turned into millimeters.|相機需要校正，才能把像素換算成毫米。|lubrication;ventilation
 After the [calibration], the robot hit the target within 0.1 mm.|校正之後，機器人命中目標的誤差在 0.1 mm 以內。|corrosion;delivery
 A plate with printed dots is used for the [calibration] of the vision system.|印有圓點的平板用來校正視覺系統。|insulation;lubrication
+After [calibration] with a standard wafer, the thickness tool gives the correct value again.|用標準片校正之後，膜厚量測機台又能給出正確的數值。|contamination;transport
+The gas flow meter reads 3 percent too high, so it needs [calibration].|這個氣體流量計的讀數高了 3%，所以需要校正。|doping;planarization
+We check the [calibration] of each measuring tool monthly against a sample of known thickness.|我們每個月用已知厚度的樣品，檢查每台量測機台的校正。|color;price
 
-@calibrate|v.|校正|2|auto,optic
+@calibrate|v.|校正|2|auto,optic,service
 The lab will [calibrate] our gauges next week.|實驗室下週會校正我們的量具。|calibration;inspector
 Do you know when this pressure gauge was last [calibrated]?|你知道這個壓力錶上次是什麼時候校正的嗎？|calibration;inspector
 We [calibrate] the torque wrenches every three months.|我們每三個月校正一次扭力扳手。|calibration;accuracy
@@ -232,8 +253,9 @@ The mass flow controller was not [calibrated], so the film came out too thick.|�
 [Calibrate] the power meter once a year, because its black surface slowly changes.|功率計每年要校正一次，因為它的黑色表面會慢慢改變。|melt;illuminate
 We [calibrate] the camera with a glass plate that has dots exactly 1 mm apart.|我們用圓點間距剛好 1 mm 的玻璃板來校正相機。|engrave;absorb
 The marked square was 0.2 mm too large, so we had to [calibrate] the galvanometer.|刻出的正方形大了 0.2 mm，所以我們必須校正振鏡。|polarize;melt
+The gauge reads 2 bar when there is no pressure, so we need to [calibrate] it.|沒有壓力時壓力錶卻顯示 2 bar，所以我們需要校正它。|lubricate;relocate
 
-@traceability|n.|可追溯性|3|mat,env
+@traceability|n.|可追溯性|3|mat,env,mfg,pack
 Lot numbers give us full [traceability] from raw material to finished machine.|批號讓我們從原料到整台機器都能完整追溯。|repeatability;resolution
 Without [traceability], we cannot find which machines used the bad bolts.|沒有可追溯性，我們就找不到哪些機台用了那批不良螺栓。|repeatability;resolution
 The customer requires [traceability] for every pressure part.|客戶要求每個受壓件都要能追溯。|repeatability;resolution
@@ -246,6 +268,9 @@ For [traceability], record which billet each forging was made from.|為了可追
 Good [traceability] lets us prove which mine the metal came from.|良好的可追溯性讓我們能證明金屬來自哪座礦場。|pollution;combustion
 The EU wants full [traceability] of batteries, from the raw material to recycling.|歐盟要求電池從原料到回收都要能完整追溯。|contamination;emission
 Without [traceability], we cannot show that the wood was cut legally.|沒有可追溯性，我們就無法證明木材是合法砍伐的。|combustion;pollution
+We mark a heat number on each forging for [traceability] back to the steel mill.|我們在每個鍛件上標記爐號，以便追溯到鋼廠。|decoration;lubrication
+Without lot numbers there is no [traceability], so we cannot tell which parts came from the bad batch.|沒有批號就沒有可追溯性，我們無法得知哪些零件來自那個不良批。|productivity;capacity
+A code on each package gives full [traceability] back to the original wafer.|每顆封裝體上的代碼提供完整的可追溯性，可以追到原本的晶圓。|conductivity;moisture
 
 @traceable|adj.|可追溯的|3
 Every part must be [traceable] to its material lot.|每個零件都必須能追溯到它的材料批次。|defective;acceptable
@@ -269,13 +294,16 @@ A camera does the [visual inspection] of every board and flags missing parts.|�
 [Visual inspection] shows that the chip is turned the wrong way, with its dot at the bottom.|目視檢驗發現晶片方向放錯了，圓點在下方。|in-circuit test;electrostatic discharge
 Hidden joints under a BGA cannot be checked by [visual inspection].|BGA 底下看不到的銲點，沒辦法靠目視檢驗。|X-ray;drop test
 
-@first article inspection|n.|首件檢驗|3
+@first article inspection|n.|首件檢驗|3|mfg
 Mass production cannot start until the [first article inspection] is approved.|首件檢驗核准之前，不能開始量產。|repeatability;lot number
 The [first article inspection] checks every dimension on the drawing.|首件檢驗會檢查圖面上的每一個尺寸。|visual inspection;traceability
 Please send the [first article inspection] report with the first shipment.|第一批出貨時，請附上首件檢驗報告。|repeatability;resolution
 After a tool change, we repeat the [first article inspection].|換刀之後，我們會重做首件檢驗。|resolution;waiver
 The [first article inspection] found that two holes were in the wrong position.|首件檢驗發現有兩個孔的位置錯了。|traceability;resolution
 A new supplier must pass a [first article inspection] before mass production.|新供應商在量產前必須通過首件檢驗。|repeatability;traceability
+Do not run the whole batch until the [first article inspection] shows that the first part is good.|首件檢驗確認第一件合格之前，不要生產整批。|annual audit;exit interview
+During the [first article inspection], every size on the first part is checked against the drawing.|首件檢驗時，會把第一件的每個尺寸都拿來和圖面核對。|customer survey;job interview
+The [first article inspection] found a wrong hole size, so only one part was scrapped.|首件檢驗發現孔徑錯誤，所以只報廢了一個零件。|annual audit;customer survey
 
 @incoming inspection|n.|進料檢驗|2
 All purchased parts must pass [incoming inspection] before they enter the warehouse.|所有採購件都必須通過進料檢驗才能入庫。|final inspection;calibration
@@ -317,13 +345,19 @@ Sign and date the [inspection report] after you finish checking.|檢查完後，
 We keep a copy of every [inspection report] for ten years.|每份檢驗報告我們都留存副本十年。|repeatability;caliper
 The [inspection report] lists the measured value of every dimension.|檢驗報告列出每個尺寸的量測值。|traceability;repeatability
 
-@checklist|n.|檢查表|2
+@checklist|n.|檢查表|2|service,safety
 Go through the [checklist] before you start the machine.|開機前，先把檢查表逐項看過。|lot number;sampling
 Tick each item on the [checklist] after you check it.|每檢查完一項，就在檢查表上打勾。|lot;sampling
 We added "check the oil level" to the [checklist].|我們在檢查表上加了「檢查油位」這一項。|sampling;lot number
 Without a [checklist], it is easy to forget a step.|沒有檢查表，很容易漏掉步驟。|lot;sampling
 The inspector signs the [checklist] when everything is OK.|全部沒問題時，檢驗員會在檢查表上簽名。|lot;sampling
 Please update the [checklist] after the design change.|設計變更後，請更新檢查表。|lot;sampling
+The engineer ticks each item on the [checklist] during the monthly service.|工程師每月保養時，會在檢查表上逐項打勾。|screwdriver;warranty
+Item 7 on the [checklist] says, "Check the oil level."|檢查表第 7 項寫著：「檢查油位。」|toolbox;invoice
+We add every step to the [checklist] so that no one forgets anything on site.|我們把每個步驟都加進檢查表，現場就不會有人漏掉任何事。|toolbox;alarm
+Go through every item on the [checklist] and mark each one before you start the crane.|啟動吊車前，請逐項核對檢查表並一一打勾。|handrail;alarm
+The driver ticks the brakes, horn, and lights off on a [checklist] every morning.|司機每天早上都會在檢查表上逐一勾選煞車、喇叭和車燈。|license;helmet
+We forgot to test the alarm, because it was not on the [checklist].|我們忘了測試警報器，因為檢查表上沒有列。|stretcher;siren
 
 @sampling|n.|抽樣|2|pack,env
 We use [sampling] instead of checking every part.|我們用抽樣，而不是每個零件都檢查。|checklist;rework
@@ -398,7 +432,7 @@ She [passed] all her exams, so she can graduate in June.|她所有考試都及�
 If you don't [pass] this course, you will have to take it again next year.|這門課沒過的話，明年就得重修。|flunk;drop
 He studied hard for the entrance exam and [passed] it on his first try.|他努力準備入學考試，第一次就考上了。|flunk;miss
 
-@fail|v.|不合格；沒通過；故障|1|pack,campus
+@fail|v.|不合格；沒通過；故障|1|pack,campus,verb
 The pump [failed] after only 200 hours of running.|泵浦只運轉了 200 小時就故障了。|pass;inspect
 Two samples [failed] the salt spray test, so the coating must be improved.|有兩個樣品鹽霧測試沒過，所以塗層必須改善。|pass;inspect
 If the lot [fails] inspection, the supplier must sort it at its own cost.|如果這批檢驗不合格，供應商必須自費挑選。|pass;scrap
@@ -413,6 +447,7 @@ Three units [failed] after 500 temperature cycles, because their wires had broke
 I [failed] math in my first year and had to take the course again.|我大一數學被當，必須重修。|pass;graduate
 If you [fail] more than half of your credits, you may have to leave the university.|如果超過一半的學分不及格，可能會被退學。|earn;pass
 Only three students [failed] the exam; the other thirty-seven passed.|只有三個學生考試不及格，其他三十七個都過了。|pass;teach
+He [failed] his driving test twice before he finally passed.|他路考兩次沒過，最後才終於考過。|lose;win
 
 @failure|n.|故障；失效|2|rd
 Most hydraulic [failures] are caused by dirty oil.|大多數液壓故障都是油不乾淨造成的。|inspection;quality
@@ -473,7 +508,7 @@ The [nonconforming] parts were scrapped because they could not be reworked.|這�
 Our procedure explains how to control [nonconforming] products.|我們的程序說明了如何管制不合格品。|acceptable;traceable
 The lot was [nonconforming] because the hardness was too low.|這批因為硬度太低，判定為不合格。|acceptable;traceable
 
-@defect|n.|缺陷；不良|1|mat,semi
+@defect|n.|缺陷；不良|1|mat,semi,optic,mfg,plastic,pack
 We found a [defect] in the weld during the X-ray test.|X 光檢測時，我們在焊道上發現一個缺陷。|defective;inspect
 The most common [defect] on this part is a burr on the edge.|這個零件最常見的不良，是邊緣有毛邊。|defective;quality
 Please send photos of the [defects] to the supplier.|請把不良的照片寄給供應商。|defective;inspect
@@ -488,6 +523,7 @@ Ultrasonic waves bounce back from a [defect] inside the forging.|超音波遇到
 A particle under the film causes a [defect] that covers several lines.|薄膜底下的微粒造成一個跨越好幾條線的缺陷。|wavelength;dopant
 The inspection tool compares neighboring chips to find each [defect].|檢測機台比對相鄰的晶片，找出每個缺陷。|foundry;recipe
 Not every [defect] kills a chip, because some of them land on empty areas.|不是每個缺陷都會毀掉晶片，因為有些落在空白區域。|uptime;solvent
+Light from the side makes a small [defect], such as a scratch or a pit, easy to see.|從側面打光，能讓刮痕或凹坑這類小缺陷容易被看見。|lens;pixel
 
 @defective|adj.|有缺陷的；不良的|2|adj,service,shop
 Please return the [defective] parts and we will replace them.|請把不良品退回，我們會換新的給你們。|defect;inspect
@@ -505,15 +541,18 @@ The kettle was [defective] and never got hot, so the shop gave me another one.|�
 If the item is [defective], we pay for the return shipping.|如果商品有瑕疵，退貨運費由我們負擔。|acceptable;consistent
 I got a [defective] umbrella that wouldn't open, so I took it back.|我買到一把打不開的瑕疵雨傘，所以拿回去退了。|traceable;accurate
 
-@defect rate|n.|不良率|2
+@defect rate|n.|不良率|2|mfg
 The [defect rate] dropped from 3% to 0.5% after we changed the tool.|換了刀具之後，不良率從 3% 降到 0.5%。|lot number;checklist
 Our target [defect rate] is under 500 ppm.|我們的目標不良率是 500 ppm 以下。|lot number;caliper
 The [defect rate] of the night shift is higher than that of the day shift.|夜班的不良率比白班高。|lot number;checklist
 Please report the weekly [defect rate] at Monday's meeting.|請在週一的會議上報告每週不良率。|lot number;AQL
 A high [defect rate] usually means the process is not under control.|不良率高，通常表示製程沒有受控。|lot number;checklist
 We calculate the [defect rate] by dividing the number of bad parts by the total.|不良率是用不良數除以總數算出來的。|lot number;checklist
+The [defect rate] fell from 3 percent to 1 percent after we changed the die.|換了模具之後，不良率從 3% 降到 1%。|room temperature;unit price
+Out of 1,000 parts, 20 were bad, so the [defect rate] is 2 percent.|1,000 個零件中有 20 個不良，所以不良率是 2%。|cycle time;market share
+A sudden rise in the [defect rate] told us that the cutter was worn out.|不良率突然上升，讓我們知道刀具已經磨損了。|exchange rate;daily output
 
-@yield#2|n.|良率|2|mfg,semi,pack
+@yield#2|n.|良率|2|mfg,semi,pack,plastic
 The [yield] of this process is only 85%.|這個製程的良率只有 85%。|lot number;checklist
 Better fixtures raised the [yield] from 90% to 98%.|更好的治具把良率從 90% 提高到 98%。|lot number;defect rate
 Low [yield] means we waste material and time.|良率低代表浪費材料和時間。|defect rate;lot number
@@ -528,6 +567,7 @@ The [yield] of the new node was only 50 percent at first.|新製程節點的良�
 The assembly [yield] is 99.5%, but the wafer test is much lower.|封裝良率是 99.5%，但晶圓測試的良率低得多。|calibration;severity
 If each of ten steps has a [yield] of 99%, only about 90% of the units survive.|如果十個步驟的良率各是 99%，最後只有大約 90% 的產品良好。|audit;tolerance
 After we cleaned the test sockets, the final test [yield] rose by 2%.|清潔測試座之後，最終測試的良率上升了 2%。|nonconformance;severity
+The [yield] rose from 92 to 98 percent after we repaired the worn vent.|修好磨損的排氣溝後，良率從 92% 提高到 98%。|tonnage;unit price
 
 @scrap|v./n.|報廢；廢料|2|mfg,plastic,mat,semi
 These parts cannot be repaired, so we have to [scrap] them.|這些零件沒辦法修，只能報廢。|rework;inspect
@@ -546,7 +586,7 @@ Keep the stainless [scrap] apart from the carbon steel, because it sells for mor
 Copper in the [scrap] cannot be removed and makes the new steel crack.|廢鋼裡的銅無法去除，會使新鋼材開裂。|solder;nitrogen
 We had to [scrap] ten wafers, because they were etched with the wrong recipe.|我們不得不報廢十片晶圓，因為它們用錯配方蝕刻了。|align;celebrate
 
-@rework|v./n.|重工；返工|2|mfg,semi,pack,elec
+@rework|v./n.|重工；返工|2|mfg,semi,pack,elec,plastic
 The holes are too small, so we will [rework] them with a reamer.|孔太小，所以我們會用鉸刀重工。|scrap;inspect
 [Rework] takes time and must be checked again by QC.|重工很花時間，而且必須再由品管檢查一次。|scrap;sampling
 All [reworked] parts must be inspected again before they are used.|所有重工過的零件，使用前都必須重新檢驗。|scrap;calibrate
@@ -590,7 +630,7 @@ Please record the final [disposition] on the nonconformance report.|請把最後
 The engineer's [disposition] was to rework the holes.|工程師的處置是把孔重工。|AQL;checklist
 What is the [disposition] of the 50 rusty shafts?|那 50 根生鏽的軸要怎麼處置？|AQL;Cpk
 
-@sort#1|v.|挑選；分類|2|pack,env,home
+@sort#1|v.|挑選；分類|2|pack,env,home,ship
 We need two people to [sort] 3,000 parts by tomorrow.|我們需要兩個人在明天之前挑完 3,000 件零件。|calibrate;fail
 The supplier sent a team to [sort] the parts at our warehouse.|供應商派了一組人到我們倉庫挑料。|calibrate;fail
 [Sort] out the parts with burrs and put them in this box.|把有毛邊的零件挑出來，放進這個箱子。|calibrate;fail
@@ -623,7 +663,7 @@ A [waiver] is valid only for the quantity written on it.|特許只對上面寫�
 We applied for a [waiver] to use a different paint color.|我們申請特許，改用不同的油漆顏色。|lot number;AQL
 The [waiver] expires at the end of this month.|這份特許在本月底到期。|lot number;burr
 
-@burr|n.|毛邊；毛刺|2|mfg
+@burr|n.|毛邊；毛刺|2|mfg,hyd,drawing,plastic
 Remove the [burrs] from the edge after drilling.|鑽孔後要把邊緣的毛邊去掉。|porosity;dent
 A sharp [burr] on the edge cut the operator's finger.|邊緣一個銳利的毛邊割傷了操作員的手指。|dent;porosity
 [Burrs] inside the port can damage the O-ring.|油口裡的毛刺可能會刮傷 O 形環。|porosity;discoloration
@@ -632,8 +672,15 @@ The [burr] on this part is about 0.3 mm high.|這個零件上的毛邊大約 0.3
 The new cutting tool leaves fewer [burrs] on the edges.|新刀具在邊緣留下的毛邊比較少。|porosity;rust
 Drilling always leaves a [burr] on the exit side of the hole.|鑽孔一定會在孔的出口側留下毛邊。|kanban;feeder
 [Burrs] on the threads can make the nut hard to turn.|螺紋上的毛邊會讓螺帽很難轉動。|kanban;feeder
+A [burr] left in the valve body broke off and jammed the spool.|閥體內殘留的毛邊掉下來，卡住了閥軸。|groove;fillet
+Remove every [burr] where the two holes cross, or it will get into the oil.|兩個孔交會處的毛邊都要清掉，不然會跑進油裡。|seal;port
+The O-ring was cut by a sharp [burr] at the edge of the port.|O 形環被油口邊緣銳利的毛邊割傷了。|fillet;oil film
+"Remove all [burrs]" is a note for the shop, since drilling leaves thin, sharp bits on the edge.|「去除所有毛邊」是給加工廠的註記，因為鑽孔會在邊緣留下薄而銳利的毛刺。|bearing;datum
+A tiny [burr] at the hole edge scratched the seal when we pushed the pin in.|我們把銷推進去時，孔邊的一個小毛刺刮傷了密封件。|datum;dimension
+Cutting the gate by hand left a sharp [burr] that scratched the worker's finger.|用手剪澆口留下一個尖銳的毛邊，刮傷了作業員的手指。|bubble;stain
+After milling the mold insert, remove every [burr] from its edges with a fine file.|模仁鑲件銑完後，用細銼刀把邊緣的毛刺全部去掉。|bubble;shadow
 
-@scratch|n./v.|刮痕；刮傷|1|ship,hyd,plastic,semi,optic
+@scratch|n./v.|刮痕；刮傷|1|ship,hyd,plastic,semi,optic,service,pack
 There is a deep [scratch] on the sealing surface.|密封面上有一道很深的刮痕。|burr;porosity
 Be careful not to [scratch] the chrome rod.|小心不要刮傷鍍鉻活塞桿。|rust;sort
 Light [scratches] on the cover are a cosmetic defect.|蓋板上的輕微刮痕屬於外觀缺陷。|porosity;rework
@@ -672,7 +719,7 @@ The [porosity] of the sintered part is 5 percent, so it is not fully dense.|這�
 Hot pressing the powder closes the pores and lowers the [porosity].|粉末熱壓能使孔洞閉合，降低孔隙率。|purity;strength
 More [porosity] means fewer solid paths, so the material is weaker.|孔隙越多，實心的承力路徑就越少，所以材料越弱。|purity;toughness
 
-@rust|n./v.|鏽；生鏽|1|ship,chem,mat,home,car
+@rust|n./v.|鏽；生鏽|1|ship,chem,mat,home,car,mech,hyd,plastic
 Store the shafts in a dry place so that they do not [rust].|軸要放在乾燥的地方，才不會生鏽。|dent;scratch
 There is [rust] on the surface of the steel plates.|鋼板表面有鏽。|burr;dent
 Apply anti-[rust] oil before you pack the parts.|包裝零件前，先塗防鏽油。|dent;burr
@@ -689,7 +736,7 @@ Salt on winter roads makes the bottom of the car [rust].|冬天路上撒的鹽�
 There's [rust] around the wheels of this used car, so look under it too.|這輛中古車的輪子周圍有鏽，所以車底也要看一下。|tread;gasoline
 The door had so much [rust] that you could push a finger through the metal.|車門鏽得太嚴重，手指都能戳穿鐵皮。|wax;paint
 
-@discoloration|n.|變色|3|plastic
+@discoloration|n.|變色|3|plastic,pack
 [Discoloration] near the weld shows that the area was overheated.|焊道附近的變色，表示那裡過熱了。|porosity;burr
 The anodized parts showed [discoloration] after the salt spray test.|陽極處理的零件在鹽霧測試後出現變色。|burr;dent
 Blue [discoloration] on the bearing means it ran too hot.|軸承上出現藍色的變色，表示它運轉時溫度過高。|burr;dent
@@ -699,6 +746,9 @@ Heat treatment caused [discoloration], but the hardness is correct.|熱處理造
 Yellow [discoloration] on the white parts means the melt was too hot.|白色零件發黃變色，表示熔膠溫度太高。|sampling;calibration
 We saw brown [discoloration] near the gate after the machine had stopped for an hour.|機台停了一小時後，我們看到澆口附近有咖啡色的變色。|audit;undersize
 UV light causes [discoloration] in plastic, so the old white cover now looks yellow.|紫外線會使塑膠變色，所以那個舊的白色蓋子現在看起來是黃的。|traceability;sampling
+The brown [discoloration] on the lead frame shows that the copper got too hot.|導線架上的褐色變色顯示銅受熱過度。|vibration;shortage
+A slight [discoloration] from white to yellow does not change how the package works.|從白色稍微變黃，並不影響封裝體的功能。|leakage;vibration
+We reject packages with [discoloration], because the customer wants the same black surface on every part.|有變色的封裝體我們會剔除，因為客戶要求每顆表面都一樣黑。|traceability;adhesion
 
 @flaw|n.|瑕疵；缺陷|2|mat
 The inspector found a small [flaw] in the paint.|檢驗員在烤漆上發現一個小瑕疵。|lot;AQL
@@ -778,7 +828,7 @@ The new paint gives the machine a much better [appearance].|新的烤漆讓機�
 [Appearance] defects such as scratches are found by visual inspection.|像刮傷這類外觀缺陷，是靠目視檢驗找出來的。|traceability;repeatability
 We made a sample board to show the acceptable [appearance] of the paint.|我們做了一塊樣板，展示烤漆可以接受的外觀。|traceability;disposition
 
-@root cause|n.|根本原因；真因|2|service,pack
+@root cause|n.|根本原因；真因|2|service,pack,rd,safety
 We must find the [root cause], not just fix the symptom.|我們必須找出根本原因，而不只是處理表面症狀。|containment;disposition
 The [root cause] was a loose clamp on the fixture.|根本原因是治具上有一個夾鉗鬆了。|containment;disposition
 Use the 5 Whys to get to the [root cause].|用五個為什麼找出真因。|disposition;lot number
@@ -791,22 +841,34 @@ The customer wants a report on the [root cause] of the failure by Friday.|客戶
 The [root cause] of the broken wires was a worn capillary, not the wire itself.|斷線的真因是銲針磨損，而不是線本身。|control plan;AQL
 We opened ten failed chips to find the [root cause] of the short circuit.|我們打開十顆不良晶片，想找出短路的根本原因。|plug gauge;lot number
 Testing again hides the problem; look for the [root cause] instead.|一再重測只會掩蓋問題，應該去找出根本原因。|sampling plan;final inspection
+Changing the seal did not help, because the [root cause] was a bent shaft.|換密封件沒有用，因為根本原因是軸彎了。|patent term;test plan
+We repeated the test with one change at a time to find the [root cause] of the noise.|我們每次只改一個條件重做測試，以找出噪音的根本原因。|patent holder;market share
+We treated the leak three times before we found the [root cause], a cracked pipe.|漏油處理了三次，我們才找到真因：一根裂掉的管子。|corrective action;safety factor
 
-@corrective action|n.|矯正措施|2
+@corrective action|n.|矯正措施|2|service,safety
 The supplier must send a [corrective action] report within two weeks.|供應商必須在兩週內提出矯正措施報告。|disposition;waiver
 Our [corrective action] was to add a stopper to the fixture.|我們的矯正措施是在治具上加一個擋塊。|root cause;disposition
 After the [corrective action], the defect did not happen again.|採取矯正措施之後，這個不良就沒有再發生。|root cause;waiver
 A [corrective action] must remove the root cause of the problem.|矯正措施必須消除問題的根本原因。|waiver;disposition
 We checked the effect of the [corrective action] for three months.|我們追蹤了三個月，確認矯正措施的效果。|root cause;waiver
 The customer did not accept our [corrective action] because it was only more inspection.|客戶不接受我們的矯正措施，因為那只是加強檢驗而已。|root cause;waiver
+The same part has failed twice, so the customer wants a report on our [corrective action].|同一個零件壞了兩次，所以客戶要我們提出矯正措施的報告。|product line;business hours
+As a [corrective action], we changed the supplier of the bad seals.|我們更換了不良油封的供應商，作為矯正措施。|error message;service fee
+Finding the cause is not enough; you also need a [corrective action] to stop it from returning.|找出原因還不夠，還需要矯正措施防止問題再發生。|user error;product line
+After the fall, the [corrective action] was to install a handrail on both sides.|墜落事故後，矯正措施是在兩側加裝扶手。|root cause;near miss
+Each problem in the audit needs a [corrective action], a person in charge, and a due date.|稽核中的每個問題都需要有矯正措施、負責人和完成期限。|near miss;safety net
+The [corrective action] worked, and the same accident has not happened again.|矯正措施奏效了，同樣的事故沒有再發生。|fire hazard;near miss
 
-@preventive action|n.|預防措施|3
+@preventive action|n.|預防措施|3|safety
 [Preventive action] deals with problems that have not happened yet.|預防措施處理的是還沒發生的問題。|corrective action;containment
 The FMEA helped us plan [preventive actions] for the new design.|FMEA 幫助我們為新設計規劃預防措施。|containment;disposition
 We took [preventive action] on the other two machines of the same type.|我們對另外兩台同型機器也採取了預防措施。|containment;waiver
 Good [preventive action] is cheaper than fixing problems later.|做好預防措施，比事後再處理問題便宜。|containment;disposition
 Regular oil changes are a simple [preventive action].|定期換油是一種簡單的預防措施。|containment;disposition
 The auditor asked how we decide on [preventive actions].|稽核員問我們如何決定要採取哪些預防措施。|containment;waiver
+As a [preventive action], we now replace the slings before they wear out.|作為預防措施，我們現在會在吊索磨損前就先更換。|root cause;false alarm
+Installing sensors before anyone got hurt was a good [preventive action].|在有人受傷之前就裝上感測器，是很好的預防措施。|root cause;near miss
+Checking the brakes every week is a [preventive action] that stops accidents before they happen.|每週檢查煞車是一種預防措施，能在事故發生前就加以阻止。|safety sign;fire hazard
 
 @countermeasure|n.|對策|3
 What [countermeasures] have you taken for the oil leak?|漏油的問題，你們採取了哪些對策？|root cause;disposition
@@ -832,7 +894,7 @@ We will monitor the line for three months to check for [recurrence].|我們會�
 The [recurrence] of a problem costs more than the first time.|問題再發的成本比第一次還高。|containment;waiver
 The customer wants proof that there is no risk of [recurrence].|客戶要我們證明沒有再發的風險。|containment;repeatability
 
-@recur|v.|再發生|3|med
+@recur|v.|再發生|3|med,service
 If the problem [recurs], we will stop the line.|如果問題再發生，我們會停線。|segregate;quarantine
 The leak [recurred] two weeks after the repair.|修好兩週後，又漏油了。|segregate;quarantine
 We must make sure that this defect does not [recur].|我們必須確保這個不良不會再發生。|segregate;sort
@@ -842,8 +904,11 @@ The noise [recurs] every time the oil gets hot.|每次油溫升高，噪音就�
 The doctor said the back pain may [recur] if I stop exercising.|醫生說如果我不再運動，背痛可能會復發。|vaccinate;prescribe
 Her cancer has not [recurred] in the five years since the operation.|手術後五年來，她的癌症都沒有復發。|recover;vaccinate
 The rash [recurs] every summer when the weather gets hot.|每年夏天天氣變熱，疹子就會復發。|prescribe;digest
+If the problem [recurs] after this repair, please call us again.|如果這次維修後問題又發生，請再打給我們。|disappear;improve
+We changed the design so that the same leak will not [recur].|我們修改了設計，讓同樣的漏油不會再發生。|improve;complain
+The fault [recurred] three times last month, always when the oil was hot.|這個故障上個月又發生了三次，每次都在油溫高的時候。|repair;respond
 
-@investigation|n.|調查|2|world
+@investigation|n.|調查|2|world,safety
 The [investigation] showed that the wrong material was used.|調查顯示用錯了材料。|investigate;recur
 Our [investigation] is still going on, so we cannot reply yet.|我們的調查還在進行中，所以還沒辦法回覆。|investigate;recur
 After a full [investigation], we found the cause in the heat treatment.|完整調查之後，我們發現原因出在熱處理。|investigate;recur
@@ -853,6 +918,9 @@ The supplier started an [investigation] as soon as we reported the problem.|我�
 The police have opened an [investigation] into the death of the prisoner.|警方已針對這名囚犯的死亡展開調查。|inauguration;amnesty
 After a six-month [investigation], three officials were arrested for taking bribes.|經過六個月調查，三名官員因收賄被捕。|election;holiday
 The minister stepped aside while the [investigation] into his bank accounts continues.|在他的銀行帳戶接受調查期間，部長暫時停職。|inauguration;election
+The accident [investigation] found that the guard had been removed the week before.|事故調查發現，護罩在前一週就被拆掉了。|insurance;victim
+Do not move the broken machine until the [investigation] into the accident is finished.|事故調查結束之前，不要移動那台損壞的機器。|insurance;siren
+During the [investigation], they asked each witness what they had seen.|調查期間，他們詢問了每位目擊者看到什麼。|surgery;explosion
 
 @effectiveness|n.|有效性；成效|3
 We will check the [effectiveness] of the corrective action after three months.|三個月後，我們會確認矯正措施的有效性。|containment;recurrence
@@ -999,7 +1067,7 @@ The [Cpk] is low because the process is not centered.|Cpk 偏低，是因為製�
 Please calculate the [Cpk] from the 30 measurements.|請用這 30 筆量測值計算 Cpk。|FMEA;PDCA
 A high Cp but a low [Cpk] means the process has shifted to one side.|Cp 高但 Cpk 低，表示製程偏向一邊。|FMEA;SPC
 
-@average|n./adj.|平均；平均值；平均的|1|adj,math,weather
+@average|n./adj.|平均；平均值；平均的|1|adj,math,weather,news
 The [average] diameter of the 30 parts is 25.012 mm.|30 個零件的平均直徑是 25.012 mm。|variation;tolerance
 The [average] is close to the nominal size, but the variation is large.|平均值接近公稱尺寸，但變異很大。|variation;tolerance
 Measure the diameter three times and take the [average].|直徑量三次，取平均值。|variation;tolerance
@@ -1012,6 +1080,9 @@ If one value is much too high, it pulls the [average] up.|如果有一個數值�
 The [average] temperature in July is 30 degrees, but some days reach 37.|七月的平均氣溫是 30 度，不過有些日子會到 37 度。|maximum;extreme
 This month's rainfall was twice the [average] of the past thirty years.|這個月的雨量是過去三十年平均值的兩倍。|minimum;forecast
 On [average], three or four typhoons hit Taiwan each year.|平均每年有三、四個颱風侵襲台灣。|peak;total
+The [average] worker earns 45,000 dollars a year, though many earn far less.|勞工平均年收入是 45,000 美元，不過許多人遠低於此。|unemployed;retired
+Economists expect growth of 2% a year on [average] over the next five years.|經濟學家預期未來五年平均每年成長 2%。|sale;purpose
+The index closed above its 200-day [average], a sign of strength.|指數收在 200 日平均線之上，是走強的訊號。|holiday;deadline
 
 @standard deviation|n.|標準差|3|math
 The [standard deviation] shows how spread out the measurements are.|標準差顯示量測值分散的程度。|average;tolerance
@@ -1024,21 +1095,27 @@ If every value is the same, the [standard deviation] is zero.|如果每個數值
 Two groups can have the same mean but a different [standard deviation].|兩組數據可以平均值相同，但標準差不同。|simple average;prime number
 The variance is 16, so the [standard deviation] is 4.|變異數是 16，所以標準差是 4。|moving average;normal distribution
 
-@upper limit|n.|上限|2
+@upper limit|n.|上限|2|drawing
 The pressure must not go above the [upper limit] of 210 bar.|壓力不可以超過 210 bar 的上限。|lower limit;average
 The hole is at the [upper limit], so it is almost too big.|孔徑已經到上限，幾乎要太大了。|lower limit;average
 Set the alarm 5% below the [upper limit].|把警報設在比上限低 5% 的位置。|Cpk;outlier
 Any reading above the [upper limit] must be reported at once.|任何超過上限的讀值，都必須立刻回報。|lower limit;average
 The temperature reached the [upper limit], so the machine stopped automatically.|溫度到達上限，所以機器自動停了。|lower limit;Cpk
 The [upper limit] of the tolerance is 25.02 mm.|公差上限是 25.02 mm。|Cpk;AQL
+The [upper limit] of the shaft is 25.02 mm, so 25.05 mm is too big.|這支軸的上限是 25.02 mm，所以 25.05 mm 太大。|lower limit;center distance
+For 30 ± 0.1, the [upper limit] is 30.1 mm.|以 30 ± 0.1 來說，上限是 30.1 mm。|lower limit;basic dimension
+The pin did not go into the hole because it was above the [upper limit].|銷裝不進孔裡，因為它的尺寸超過上限。|lower limit;datum
 
-@lower limit|n.|下限|2
+@lower limit|n.|下限|2|drawing
 The oil level must not drop below the [lower limit].|油位不可以低於下限。|upper limit;average
 The shaft is close to the [lower limit], so it is a little small.|軸接近下限，所以稍微偏小。|upper limit;Cpk
 If the pressure falls below the [lower limit], the pump starts.|壓力低於下限時，泵浦就會啟動。|upper limit;Cpk
 The [lower limit] of the hardness is HRC 55.|硬度下限是 HRC 55。|Cpk;burr
 The thickness measured 1.98 mm, which is under the [lower limit] of 2.00 mm.|厚度量到 1.98 mm，低於 2.00 mm 的下限。|Cpk;AQL
 Shafts below the [lower limit] cannot be reworked, so they are scrapped.|低於下限的軸無法重工，所以報廢。|upper limit;Cpk
+For 30 ± 0.1, the [lower limit] is 29.9 mm.|以 30 ± 0.1 來說，下限是 29.9 mm。|upper limit;basic dimension
+The shaft measured 24.95 mm, which is below the [lower limit] of 24.98, so it is too small.|這支軸量出來是 24.95 mm，低於下限 24.98，所以太小了。|upper limit;overall length
+A hole smaller than the [lower limit] can be drilled again, but one that is too big is scrap.|小於下限的孔可以再加工，但太大的就要報廢。|upper limit;datum
 
 @outlier|n.|離群值；異常值|3|math
 One reading is an [outlier]; it is much higher than the others.|有一個讀值是離群值，比其他的高很多。|average;tolerance
@@ -1073,7 +1150,7 @@ Use the same gauge every time to get [consistent] results.|每次都用同一個
 The hardness is [consistent] across the whole surface.|整個表面的硬度都很均勻。|cosmetic;traceable
 His measurements of the same part are not [consistent] with mine.|他量同一個零件的結果跟我的不一致。|traceable;cosmetic
 
-@stable|adj.|穩定的|2|adj,med
+@stable|adj.|穩定的|2|adj,med,hyd,safety
 The process is [stable], so we can reduce inspection.|製程很穩定，所以我們可以減少檢驗。|defective;nonconforming
 The pressure becomes [stable] after about two minutes.|大約兩分鐘後，壓力就會穩定下來。|defective;traceable
 Keep the room temperature [stable] while you measure precision parts.|量測精密零件時，要讓室溫保持穩定。|defective;traceable
@@ -1083,6 +1160,12 @@ Make sure the machine is [stable] before you start the test.|開始測試前，�
 The patient is [stable] now, so his family can go home and rest.|病人現在情況穩定，家屬可以回家休息了。|critical;severe
 Her blood sugar has been [stable] for months, thanks to the new diet.|多虧新的飲食方式，她的血糖好幾個月來都很穩定。|contagious;unstable
 Once his heartbeat was [stable], they moved him out of the emergency room.|他的心跳穩定後，他們就把他移出急診室。|abnormal;contagious
+An accumulator keeps the pressure [stable], so the needle of the gauge hardly moves.|蓄壓器讓壓力保持穩定，所以壓力錶指針幾乎不動。|jerky;leaky
+Wait until the oil temperature is [stable] and no longer rising before you measure.|等油溫穩定、不再上升後再量測。|noisy;unknown
+The speed is not [stable]; it jumps between 50 and 70 mm/s.|速度不穩定，在 50 到 70 mm/s 之間跳動。|irregular;jerky
+Put the ladder on [stable] ground, not on loose sand.|梯子要架在穩固的地面上，不要放在鬆軟的沙子上。|slippery;muddy
+Lower the crane's outriggers to keep it [stable] during the lift.|吊掛時要放下吊車的外伸撐腳，保持機身穩定。|mobile;loose
+The patient's condition is [stable] now, so he is no longer in danger.|病患目前狀況穩定，已經脫離險境。|critical;serious
 
 @ISO|n.|ISO（國際標準）|1
 Our company has been certified to [ISO] 9001 since 2015.|我們公司從 2015 年起就通過 ISO 9001 認證。|CMM;Cpk
@@ -1092,7 +1175,7 @@ The [ISO] audit is scheduled for next month.|ISO 稽核排在下個月。|CMM;bu
 We need to update our procedures for the new [ISO] version.|我們需要因應新版 ISO 更新程序文件。|AQL;dent
 Keeping our [ISO] certificate takes a lot of paperwork.|要維持 ISO 證書，需要做很多文書工作。|CMM;outlier
 
-@audit|n./v.|稽核|2|env
+@audit|n./v.|稽核|2|env,safety
 The customer will [audit] our factory next week.|客戶下週會來稽核我們工廠。|auditor;inspector
 The customer's [audit] found three minor nonconformities in our warehouse.|客戶的稽核在我們倉庫發現三項輕微不符合事項。|calibrate;checklist
 We [audit] each key supplier once a year.|我們每年稽核每家主要供應商一次。|auditor;inspector
@@ -1102,6 +1185,9 @@ We passed the [audit] with no major findings.|我們通過了稽核，沒有重�
 The customer will [audit] our environmental management system next month.|客戶下個月會稽核我們的環境管理系統。|pollute;recycle
 During the ISO 14001 [audit], they looked at how we store waste oil.|ISO 14001 稽核期間，他們查看了我們如何存放廢油。|drought;emission
 The [audit] found that two waste drums had no labels.|稽核發現有兩個廢棄物桶沒有標籤。|permit;sediment
+The safety [audit] found that three fire extinguishers had expired.|安全稽核發現有三支滅火器已經過期。|belt;shower
+An outside company will [audit] our safety records next month.|外部公司下個月會來稽核我們的安全紀錄。|obey;injure
+We passed the [audit] with no serious findings.|我們通過了稽核，沒有嚴重的缺失。|accident;injury
 
 @auditor|n.|稽核員|2
 The [auditor] asked to see our calibration records.|稽核員要求看我們的校正紀錄。|caliper;checklist
@@ -1196,7 +1282,7 @@ The [management review] decided to buy a new CMM.|管理審查決定購買一台
 Keep the minutes of the [management review] as a record.|把管理審查的會議記錄留存下來。|outlier;dent
 Quality objectives are set and reviewed at the [management review].|品質目標是在管理審查中訂定和檢討的。|containment;outlier
 
-@certificate|n.|證書；證明書|2|mat,hr,env
+@certificate|n.|證書；證明書|2|mat,hr,env,expo
 Please send the material [certificate] with each shipment.|每批出貨請附上材質證明。|certified;finding
 The calibration [certificate] shows the date and the results.|校正證書上有日期和校正結果。|certified;finding
 Our ISO [certificate] is valid until next June.|我們的 ISO 證書有效期到明年六月。|certified;finding
@@ -1213,7 +1299,7 @@ Please attach your ISO 14001 [certificate] to the environmental questionnaire.|�
 The [certificate] proves that 1,000 kilowatt-hours came from solar power.|這張憑證證明有 1,000 度電來自太陽能。|landfill;sediment
 The waste company sends us a [certificate] after our solvent has been destroyed.|廢溶劑銷毀後，廢棄物處理公司會寄給我們一份證明書。|pollutant;scrubber
 
-@certification|n.|認證|2|hr,env
+@certification|n.|認證|2|hr,env,rd
 We got ISO 9001 [certification] in 2015 after a long audit.|我們在 2015 年經過一場漫長的稽核，取得 ISO 9001 認證。|certified;certificate
 [Certification] by a third party takes about six months.|由第三方進行的認證大約要花六個月。|certified;certificate
 The product needs CE [certification] before it can be sold in Europe.|產品必須取得 CE 認證，才能在歐洲銷售。|certified;outlier
@@ -1226,6 +1312,9 @@ This job requires a [certification] in accounting, so please attach a copy.|這�
 We received ISO 14001 [certification] for our environmental management system.|我們的環境管理系統取得了 ISO 14001 認證。|pollution;combustion
 The customer prefers paper with FSC [certification], which protects forests.|客戶偏好有 FSC 認證的紙張，這項認證有助於保護森林。|erosion;emission
 Without energy management [certification], we may lose points in the customer's ESG review.|沒有能源管理認證，我們在客戶的 ESG 評核中可能會被扣分。|pollution;contamination
+We cannot sell the new machine in that country without safety [certification].|沒有安全認證，我們就不能在那個國家販售新機器。|litigation;inspiration
+The lab tests the product for safety before it gives us the [certification].|實驗室會先測試產品的安全性，才發給我們認證。|theory;inspiration
+The [certification] took four months, because the safety lab had to test every part.|認證花了四個月，因為安全實驗室必須測試每個零件。|infringement;inspiration
 
 @certified|adj.|經認證的；合格的|2|env
 Only [certified] welders can work on pressure parts.|只有通過認證的焊工可以焊受壓件。|certificate;certification
@@ -1249,7 +1338,7 @@ The environmental team checks our [compliance] with air and water laws every mon
 Please sign the REACH [compliance] statement and send it back with the test report.|請簽署 REACH 符合性聲明，並連同測試報告寄回。|pollution;filtration
 The new filter brought our emissions into [compliance] with the legal limit.|新的過濾器讓我們的排放符合法定限值。|ventilation;combustion
 
-@conform|v.|符合（規定）|3|mat
+@conform|v.|符合（規定）|3|mat,drawing
 All parts must [conform] to the latest revision of the drawing.|所有零件都必須符合最新版的圖面。|compliance;certified
 The shipment did not [conform] to the order.|這批貨跟訂單不符。|compliance;certified
 Products that [conform] to the standard get a green label.|符合標準的產品會貼綠色標籤。|compliance;certified
@@ -1259,8 +1348,11 @@ The weld size must [conform] to the welding symbol on the drawing.|焊道尺寸�
 The chemical composition does not [conform] to the standard, because it has too much sulfur.|化學成分不符合標準，因為含硫量太高。|corrode;harden
 The mill certifies that this plate [conforms] to ASTM A36.|鋼廠證明這塊鋼板符合 ASTM A36。|melt;react
 Bars that do not [conform] to the hardness limit will be annealed again.|不符合硬度限制的棒材會重新退火。|corrode;react
+All drawings must [conform] to the company's drafting standard.|所有圖面都必須符合公司的製圖標準。|belong;reply
+The thread does not [conform] to ISO, so standard bolts will not fit.|這個螺紋不符合 ISO 標準，所以標準螺栓鎖不進去。|listen;apply
+Parts that [conform] to the drawing are accepted, and the others are sent back.|符合圖面的零件會被接收，其他的則會退回。|object;refer
 
-@specification|n.|規格；規範|1|buy,mat
+@specification|n.|規格；規範|1|buy,mat,mail,expo,mech,drawing,rd
 The steel must meet the [specification] on the drawing.|鋼材必須符合圖面上的規格。|evidence;finding
 You can find the [specifications] of the sensor on its label.|這顆感測器的規格寫在它的標籤上。|evidence;finding
 The hardness is outside the [specification], so the lot is rejected.|硬度超出規格，所以這批判退。|evidence;finding
@@ -1294,7 +1386,7 @@ We met with the customer to write down every [requirement] before the design wor
 The project failed, because nobody had checked the [requirements] with the real users.|這個專案失敗了，因為沒有人和實際使用者確認過需求。|venue;minutes
 Each new [requirement] adds time and cost, so think before you ask for it.|每增加一項需求就會增加時間和成本，所以提出前要想清楚。|excuse;absence
 
-@record#2|n./v.|紀錄；記錄|1|it,rd,env
+@record#2|n./v.|紀錄；記錄|1|it,rd,env,service,call
 Keep a [record] of every measurement you take on this part.|這個零件你量的每一筆數值都要留下紀錄。|evidence;finding
 Please [record] the results on the inspection sheet.|請把結果記錄在檢驗表上。|evidence;finding
 Calibration [records] must be kept for five years.|校正紀錄必須保存五年。|finding;outlier
@@ -1311,13 +1403,16 @@ Keep a [record] of how much refrigerant you add to each chiller.|請記錄每台
 The waste [records] show that 12 tonnes of sludge left the plant in May.|廢棄物紀錄顯示，五月有 12 公噸污泥運出廠區。|chimney;scrubber
 Write the meter reading in the [record] on the first day of each month.|每月第一天請把電表讀數寫在紀錄上。|pollutant;sewer
 
-@control plan|n.|管制計畫|3
+@control plan|n.|管制計畫|3|mfg
 The [control plan] lists what to check, how often, and with which gauge.|管制計畫列出要檢查什麼、多久檢查一次，以及用哪個量具。|fishbone diagram;Pareto chart
 Every key characteristic must be included in the [control plan].|每個關鍵特性都必須列入管制計畫。|fishbone diagram;Pareto chart
 The customer reviewed our [control plan] before approving the part.|客戶在核准零件之前，先審查了我們的管制計畫。|fishbone diagram;outlier
 After the FMEA, we updated the [control plan].|做完 FMEA 之後，我們更新了管制計畫。|fishbone diagram;outlier
 The [control plan] says to measure the bore every 20 parts.|管制計畫規定每 20 件量一次內孔。|fishbone diagram;Pareto chart
 Operators must follow the [control plan] at every station.|每一站的操作員都必須遵守管制計畫。|fishbone diagram;Pareto chart
+The [control plan] says which sizes to measure and how often at each step.|管制計畫規定每個步驟要量哪些尺寸、多久量一次。|floor plan;travel plan
+After adding a new grinding step, we updated the [control plan] with the check for that step.|增加新的研磨步驟後，我們更新了管制計畫，加入該步驟的檢查項目。|price list;packing list
+According to the [control plan], the operator must measure one part out of every fifty.|根據管制計畫，操作員每五十件必須量測一件。|floor plan;pay slip
 
 @PPAP|n.|生產件核准程序|3
 The customer must approve the [PPAP] before we start mass production.|量產之前，客戶必須先核准 PPAP。|SPC;PDCA
@@ -1344,7 +1439,7 @@ A worker made a [complaint] to HR about his manager's rude language.|有位員�
 HR keeps every [complaint] secret, so don't be afraid to speak up.|人資會對每件申訴保密，所以別怕說出來。|payday;uniform
 The most common [complaint] from our staff is that the cafeteria food is cold.|員工最常抱怨的，是員工餐廳的飯菜不夠熱。|salary;compliment
 
-@test|n./v.|測試；試驗|1|it,rd,campus
+@test|n./v.|測試；試驗|1|it,rd,campus,service,elec,chem,verb
 Every machine runs a two-hour [test] before shipment.|每台機器出貨前都要做兩小時的測試。|outlier;finding
 We [tested] the valve at 1.5 times the working pressure.|我們用工作壓力的 1.5 倍測試這個閥。|retain;recur
 The samples did not pass the [test], so we cannot place an order.|樣品沒有通過測試，所以我們不能下單。|outlier;finding
@@ -1380,13 +1475,16 @@ In the [endurance test], the prototype opened and closed the door 100,000 times.
 While the [endurance test] runs day and night, the team works on the second version.|耐久測試日夜進行的同時，團隊在開發第二版。|filing date;sample size
 Only one of the three concepts survived the 2,000-hour [endurance test].|三個構想中，只有一個撐過 2,000 小時的耐久測試。|patent application;coffee break
 
-@salt spray test|n.|鹽霧測試|3
+@salt spray test|n.|鹽霧測試|3|chem
 The coating must pass a 500-hour [salt spray test].|塗層必須通過 500 小時的鹽霧測試。|leak test;histogram
 Red rust appeared after 72 hours in the [salt spray test].|鹽霧測試 72 小時後出現了紅鏽。|leak test;histogram
 The [salt spray test] checks how well the plating resists corrosion.|鹽霧測試檢驗電鍍層的抗腐蝕能力。|leak test;endurance test
 The zinc-plated bolts failed the [salt spray test].|鍍鋅螺栓沒通過鹽霧測試。|histogram;Pareto chart
 We sent ten samples to the lab for a [salt spray test].|我們送了十個樣品到實驗室做鹽霧測試。|histogram;Pareto chart
 Parts used on ships need a longer [salt spray test].|船上用的零件需要做更長時間的鹽霧測試。|leak test;histogram
+After 96 hours in the [salt spray test], the zinc-plated bolts showed no red rust.|經過 96 小時的鹽霧測試，鍍鋅螺栓沒有出現紅鏽。|hardness test;drop test
+The [salt spray test] uses a warm, salty mist to check how well a coating resists corrosion.|鹽霧測試用溫熱的鹽水霧氣來檢查塗層的耐腐蝕性。|drop test;leak test
+The plating failed the [salt spray test] because white rust appeared within 24 hours.|鍍層沒有通過鹽霧測試，因為 24 小時內就出現白鏽。|tensile test;drop test
 
 @reliability|n.|可靠度|2|pack,auto,rd
 Customers choose our presses because of their [reliability].|客戶選擇我們的壓床，是因為它們很可靠。|traceability;outlier
@@ -1426,3 +1524,419 @@ The customer will witness the [validation] of the first machine.|客戶會來見
 Design [validation] asks whether the product really works for the customer.|設計確效問的是：產品對客戶來說是否真的有用。|infringement;scrap
 For the final [validation], three customers used the prototype in daily work.|在最後的驗證階段，三位客戶在日常工作中使用樣機。|litigation;calculation
 A model without [validation] is only a guess, so compare it with real tests.|沒有經過驗證的模型只是猜測，所以要和實際測試做比較。|copyright;corrosion
+
+@quality control|n.|品質管制；品管|1
+[Quality control] checks the finished parts and rejects those with burrs or cracks.|品管會檢查成品零件，把有毛邊或裂痕的退掉。|human resources;customer service
+Our [quality control] team measures five parts from every batch before shipment.|我們的品管團隊在出貨前，每批都會量測五件。|customer service;product design
+With tighter [quality control], far fewer bad parts reached the customer last year.|品質管制更嚴格之後，去年流到客戶手上的不良品少了很多。|mass production;overtime pay
+He works in [quality control], so he uses calipers and gauges all day.|他在品管部門上班，所以整天都在用卡尺和量規。|customer service;human resources
+Poor [quality control] at the foundry let many cracked castings leave the plant.|鑄造廠的品質管制太差，讓很多有裂痕的鑄件出了廠。|floor space;product design
+[Quality control] stopped the line after three shafts in a row were out of tolerance.|連續三支軸超出公差後，品管就把產線停了下來。|job interview;market research
+
+@quality assurance|n.|品質保證|1
+[Quality assurance] builds good processes, so that defects do not happen in the first place.|品質保證是建立好的製程，讓缺陷一開始就不會發生。|foreign matter;customer return
+The [quality assurance] manager keeps our ISO system running and prepares for each audit.|品保經理負責維持 ISO 系統運作，並準備每次稽核。|job interview;power failure
+Our [quality assurance] program covers every step, from supplier approval to final inspection.|我們的品質保證計畫涵蓋每個步驟，從供應商核可到最終檢驗。|noise level;coffee break
+Customers ask about [quality assurance] because they want to know how we keep defects out.|客戶會問品質保證的事，因為他們想知道我們如何杜絕不良。|floor space;delivery fee
+[Quality assurance] reviews the procedures, while the inspectors measure the actual parts.|品保負責審查程序，檢驗員則負責量測實際的零件。|raw material;human error
+Under our [quality assurance] plan, every welder must pass a test once a year.|根據我們的品質保證計畫，每位焊工每年都必須通過一次測試。|parking fee;sales forecast
+
+@gauge block|n.|塊規|1
+Check the micrometer against a 25 mm [gauge block] before you start measuring.|開始量測前，先用 25 mm 的塊規核對分厘卡。|feeler gauge;screwdriver
+Wring two [gauge blocks] together to build up the exact height you need.|把兩塊塊規貼合在一起，組出你需要的精確高度。|dial indicator;torque wrench
+Never touch the polished faces of a [gauge block] with bare fingers, or they will rust.|絕對不要用手指直接碰塊規的拋光面，否則會生鏽。|magnifying glass;thread gauge
+The steel [gauge block] is marked 10 mm, and its real length is within 0.1 micron.|這塊鋼製塊規標示 10 mm，實際長度誤差在 0.1 微米以內。|hardness tester;pressure gauge
+We set the height gauge to zero on top of a 50 mm [gauge block].|我們把高度規放在 50 mm 塊規的頂面上歸零。|thread gauge;test bench
+A set of 87 [gauge blocks] lets you make almost any length in small steps.|一組 87 塊的塊規，能以很小的間隔組出幾乎任何長度。|control chart;dial indicator
+
+@human error|n.|人為疏失|1
+The wrong label was a [human error]: a tired operator picked up the wrong roll.|貼錯標籤是人為疏失：一位疲憊的作業員拿錯了整捲標籤。|power failure;metal fatigue
+Automatic counting removes [human error], because nobody has to write the numbers by hand.|自動計數能消除人為疏失，因為不需要有人手寫數字。|thermal expansion;tool wear
+The machine was working fine; the accident was caused by [human error].|機器運作正常，這起事故是人為疏失造成的。|metal fatigue;power failure
+Do not just blame [human error]; ask why the process let the operator make that mistake.|不要只怪人為疏失，要問為什麼製程會讓作業員犯下那個錯。|tool wear;bad weather
+A pin on the fixture reduces [human error], since the part fits only one way.|夾具上的一根銷可以減少人為疏失，因為零件只能朝一個方向放。|room temperature;exchange rate
+Typing data twice increases the risk of [human error], so we use a barcode scanner.|資料重複輸入會增加人為疏失的風險，所以我們用條碼掃描器。|air pollution;metal fatigue
+
+@bent|adj.|彎掉的；彎曲的|1
+The pin is [bent], so it no longer goes straight into the hole.|這支銷彎掉了，所以沒辦法再直直插進孔裡。|clean;magnetic
+Roll the shaft on the surface plate; if it wobbles, it is [bent].|把軸放在平台上滾，如果會晃，就表示彎了。|rusty;heavy
+Someone dropped the caliper, and now its jaws are [bent] and do not close fully.|有人摔到了卡尺，現在量爪彎掉了，沒辦法完全閉合。|dusty;polished
+The forklift hit the rack and left one steel leg badly [bent].|堆高機撞到料架，把一支鋼腳撞得很彎。|greasy;empty
+Hammer the [bent] plate flat again, and check it with a straight ruler.|把彎掉的板子敲平，再用直尺檢查。|wet;missing
+Two leads of the chip were [bent], so they did not touch the board.|晶片有兩支腳彎掉了，所以沒有碰到電路板。|shiny;warm
+
+@good part|n.|良品|1
+Out of 100 pieces we got 97 [good parts] and three rejects.|100 件裡面，我們做出 97 件良品和三件不良品。|spare part;work order
+Put the [good parts] in the green bin and the bad ones in the red bin.|良品放綠色箱子，不良品放紅色箱子。|spare part;foreign matter
+The inspector rejected some [good parts] by mistake because his gauge was not calibrated.|檢驗員誤退了一些良品，因為他的量規沒有校正。|human error;work order
+Only [good parts] move on to assembly; everything else stays here for rework.|只有良品能進到組裝，其他的都留在這裡重工。|foreign matter;customer complaint
+The new tool made 5,000 [good parts] in a row without a single defect.|這把新刀具連續做出 5,000 件良品，沒有任何缺陷。|part number;false alarm
+Yield is the number of [good parts] divided by the total number we made.|良率就是良品數除以我們做出的總數。|part number;machine tool
+
+@feeler gauge|n.|厚薄規|2
+Slide a 0.05 mm [feeler gauge] into the gap to see how wide it is.|把 0.05 mm 的厚薄規塞進間隙，看看間隙有多大。|torque wrench;hardness tester
+A [feeler gauge] is a set of thin steel blades of different thicknesses.|厚薄規是一組不同厚度的薄鋼片。|surface plate;spirit level
+If the 0.1 mm [feeler gauge] does not go between the two flanges, the joint is tight enough.|如果 0.1 mm 的厚薄規塞不進兩個法蘭之間，接合面就夠密了。|surface plate;pressure gauge
+The mechanic used a [feeler gauge] to set the small gap under the valve.|技師用厚薄規調整汽門下方的小間隙。|thread gauge;Allen key
+Do not force the [feeler gauge] into the slot, because its thin leaf bends easily.|不要硬把厚薄規塞進槽裡，因為它的薄片很容易彎。|surface plate;gauge block
+Put the plate on a flat table and check the gap under it with a [feeler gauge].|把板子放在平的桌上，用厚薄規檢查底下的間隙。|torque wrench;thread gauge
+
+@surface plate|n.|平台（檢驗用花崗石平台）|2
+Put the part on the granite [surface plate] and measure it with a height gauge.|把零件放在花崗石平台上，用高度規量測。|control chart;feeler gauge
+The [surface plate] gives us a very flat reference for checking other parts.|平台提供非常平的基準面，讓我們檢查其他零件。|feeler gauge;check sheet
+Wipe the [surface plate] with a clean cloth, because dust under the part changes the reading.|用乾淨的布擦平台，因為零件底下的灰塵會影響讀值。|audit report;torque wrench
+Do not hammer anything on the [surface plate], or you will damage its flat top.|不要在平台上敲打任何東西，否則會傷到平整的檯面。|thread gauge;trend chart
+We lay the ground plate on a [surface plate] and look for light under it.|我們把研磨過的板子放在平台上，看底下有沒有透光。|snap gauge;punch card
+This granite [surface plate] weighs 400 kg, so it stands on a strong steel frame.|這塊花崗石平台重 400 公斤，所以放在堅固的鋼架上。|gauge block;pin gauge
+
+@bore gauge|n.|內徑量錶；缸徑規|2
+Use a [bore gauge] to measure the inside diameter of the cylinder tube at three depths.|用內徑量錶在三個深度量測缸管的內徑。|snap gauge;surface plate
+Rock the [bore gauge] gently inside the hole, and read the smallest value on the dial.|在孔內輕輕擺動內徑量錶，讀出錶上的最小值。|height gauge;gauge block
+The [bore gauge] showed that the hole was 0.02 mm larger at the bottom than at the top.|內徑量錶顯示，這個孔底部比頂部大 0.02 mm。|roughness tester;snap gauge
+A caliper cannot reach deep into the tube, so we use a long [bore gauge] instead.|卡尺伸不進管子深處，所以我們改用長的內徑量錶。|feeler gauge;height gauge
+Set the [bore gauge] to zero in a master ring before you check the cylinder holes.|檢查缸孔前，先在標準環規裡把內徑量錶歸零。|surface plate;hardness tester
+Which [bore gauge] do we need for a hole 80 mm wide and 300 mm deep?|直徑 80 mm、深 300 mm 的孔，要用哪一支內徑量錶？|snap gauge;thread gauge
+
+@go/no-go gauge|n.|通止規|2
+With a [go/no-go gauge], the operator only sees pass or fail, not the real size.|用通止規，作業員只會知道合格或不合格，不會知道實際尺寸。|height gauge;bore gauge
+One end of the [go/no-go gauge] must enter the hole, and the other end must not.|通止規的一端必須能進入孔內，另一端則不能。|dial indicator;surface plate
+A [go/no-go gauge] is fast, but it gives no numbers for the control chart.|通止規很快，但沒辦法提供管制圖需要的數字。|dial indicator;height gauge
+Try both ends of the [go/no-go gauge]: green should fit and red should not.|通止規兩端都要試：綠色端要能通過，紅色端不能通過。|surface plate;gauge block
+Because the red end of the [go/no-go gauge] slipped in, the hole is too big.|通止規的紅色端滑了進去，所以這個孔太大了。|height gauge;hardness tester
+We check 1,000 holes a day with a [go/no-go gauge], since we only need a yes or no.|我們每天用通止規檢查 1,000 個孔，因為只需要知道過或不過。|roughness tester;depth gauge
+
+@pin gauge|n.|針規|2
+Push a 3.00 mm [pin gauge] into the small hole to check its size.|把 3.00 mm 的針規插進小孔，檢查孔徑。|surface plate;snap gauge
+The 2.02 mm [pin gauge] goes in but the 2.03 one does not, so we know the hole size.|2.02 mm 的針規進得去，2.03 的進不去，所以我們知道孔徑是多少。|height gauge;feeler gauge
+We bought a box of [pin gauges] from 1 mm to 5 mm for checking drilled holes.|我們買了一盒 1 mm 到 5 mm 的針規，用來檢查鑽孔。|surface plate;dial indicator
+Each [pin gauge] is a hard round rod ground to an exact diameter.|每支針規都是一根研磨到精確直徑的硬質圓棒。|feeler gauge;gauge block
+A [pin gauge] got stuck in the hole because someone forced it in with a hammer.|有人用槌子硬敲，結果針規卡在孔裡。|surface plate;height gauge
+The hole is only 0.8 mm wide, so a bore gauge is too big; use a [pin gauge].|這個孔只有 0.8 mm 寬，內徑量錶太大了，請用針規。|snap gauge;surface plate
+
+@measuring instrument|n.|量測儀器|2
+Every [measuring instrument] in the plant must be calibrated at least once a year.|廠內每一台量測儀器每年至少要校正一次。|raw material;cutting oil
+Calipers, micrometers and dial indicators are common [measuring instruments].|卡尺、分厘卡和量錶都是常見的量測儀器。|cutting tool;machine tool
+A tolerance of 0.01 mm needs a better [measuring instrument] than a steel ruler.|0.01 mm 的公差，需要比鋼尺更好的量測儀器。|cutting tool;test report
+Keep the [measuring instruments] in their cases, away from heat, dust and oil.|把量測儀器收在盒子裡，遠離熱源、灰塵和油。|hydraulic pump;overhead crane
+The auditor asked for the calibration record of each [measuring instrument] on the shelf.|稽核員要求看架上每一台量測儀器的校正紀錄。|safety shoes;raw material
+Write down which [measuring instrument] you used, because each one gives a slightly different reading.|請寫下你用的是哪台量測儀器，因為每台的讀值會有些微差異。|cutting tool;packing list
+
+@critical defect|n.|嚴重缺點；致命缺陷|2
+A brake that can fail is a [critical defect], because someone could be hurt.|煞車可能失效屬於嚴重缺點，因為可能有人會受傷。|good part;standard sample
+Even one [critical defect] in the sample means the whole lot is rejected.|樣品中只要有一個嚴重缺點，整批就會被退。|good part;sample size
+Our limit is zero [critical defects], but two small scratches are allowed per lot.|我們的標準是嚴重缺點為零，但每批允許兩道小刮痕。|good part;spare part
+A cracked pressure vessel is a [critical defect]; stop shipping at once and warn the customer.|壓力容器有裂痕是嚴重缺點，要立刻停止出貨並通知客戶。|quality target;pass rate
+The missing safety valve was classed as a [critical defect], since the tank could explode.|少裝安全閥被列為嚴重缺點，因為桶槽可能會爆炸。|minor defect;corrective action
+Is a small paint mark a [critical defect]? No, it is only a minor one.|小小的油漆痕跡算嚴重缺點嗎？不算，只是次要缺點。|corrective action;standard sample
+
+@zero defects|n.|零缺點|2
+The customer expects [zero defects], so not even one bad part may be shipped.|客戶要求零缺點，所以連一件不良品都不能出貨。|minor defect;human error
+We shipped 10,000 parts with [zero defects], and the customer sent us a thank-you letter.|我們出了 10,000 件零件，零缺點，客戶還寄了感謝信來。|human error;customer return
+The goal of [zero defects] means doing every job right the first time.|零缺點的目標，就是每件工作第一次就做對。|scrap rate;overtime pay
+"[Zero defects]" is painted on the wall to remind us that no mistake is acceptable.|牆上漆著「零缺點」，提醒我們任何錯誤都不能接受。|work in progress;wear and tear
+Nobody complained this year because the line reached [zero defects] for twelve months.|今年沒有人抱怨，因為產線連續十二個月達到零缺點。|human error;power failure
+Is [zero defects] possible, or will there always be a few bad parts?|零缺點有可能做到嗎？還是總會有幾件不良品？|working day;fire drill
+
+@first pass yield|n.|一次良率；直通率|2
+Out of 100 units, 92 passed without rework, so our [first pass yield] is 92%.|100 台裡有 92 台沒有重工就通過，所以我們的一次良率是 92%。|cycle time;scrap rate
+Parts that pass only after rework do not count toward [first pass yield].|重工後才通過的零件，不能算進一次良率。|scrap rate;lead time
+Our [first pass yield] rose from 85% to 95% after operators got better work instructions.|作業員拿到更好的作業指導書後，我們的一次良率從 85% 提升到 95%。|reject rate;cycle time
+A low [first pass yield] tells us that too many units need repair before they pass.|一次良率低，表示太多產品要修過才會通過。|scrap rate;sample size
+To raise the [first pass yield], we must make each unit right without any repair.|要提高一次良率，每台都必須不經修理就做對。|human error;lead time
+The boss is pleased because [first pass yield] reached 99% and almost nothing was reworked.|老闆很高興，因為一次良率達到 99%，幾乎沒有東西需要重工。|reject rate;machine downtime
+
+@special characteristic|n.|特殊特性（重點管制尺寸）|2
+The customer marked the bore diameter as a [special characteristic], so we record it on every part.|客戶把內孔直徑標為特殊特性，所以我們每件都要記錄。|spare part;delivery date
+A diamond symbol on the drawing shows a [special characteristic] that affects safety.|圖面上的菱形符號代表會影響安全的特殊特性。|spare part;human error
+Each [special characteristic] must appear in the control plan with its own checking method.|每一項特殊特性都必須列在管制計畫裡，並有各自的檢查方法。|customer return;working day
+The torque of these bolts is a [special characteristic], because a loose bolt could cause a crash.|這些螺栓的扭力是特殊特性，因為螺栓鬆了可能造成事故。|quality target;common cause
+We need a Cpk of at least 1.67 for every [special characteristic] on the part.|零件上每一項特殊特性，Cpk 都必須至少 1.67。|calibration label;audit report
+Ordinary dimensions are sampled once per shift, but a [special characteristic] is checked every hour.|一般尺寸每班抽檢一次，特殊特性則是每小時檢查。|trend chart;customer return
+
+@document control|n.|文件管制|2
+Good [document control] makes sure that nobody works from an old drawing.|做好文件管制，才能確保沒有人用舊圖面作業。|air conditioning;wage increase
+Send the revised procedure to [document control], and they will update the revision number.|把修訂後的程序書送到文件管制中心，他們會更新版次。|customer service;machine shop
+The auditor found two versions of the same form, which is a [document control] problem.|稽核員發現同一份表單有兩個版本，這是文件管制的問題。|cash flow;noise level
+Under our [document control] rules, old copies must be collected and destroyed.|依照我們的文件管制規定，舊的副本必須回收並銷毀。|fire safety;traffic control
+[Document control] stamps each approved drawing and gives it to the shop floor.|文管會在每張核准的圖面上蓋章，再發給現場。|tool wear;chemical composition
+Without [document control], people print their own copies and soon nobody knows which is latest.|沒有文件管制，大家各印各的，很快就沒人知道哪份是最新的。|quality issue;tool wear
+
+@inspection standard|n.|檢驗標準|1
+The [inspection standard] says a scratch shorter than 2 mm is acceptable.|檢驗標準規定，短於 2 mm 的刮痕可以接受。|tool life;cycle time
+Two inspectors judged the same part differently because the [inspection standard] was not clear.|兩位檢驗員對同一個零件的判斷不同，因為檢驗標準不明確。|delivery date;tool life
+Please read the [inspection standard] first; it lists what to check and how.|請先看檢驗標準，上面列出要檢查什麼、怎麼檢查。|lot number;measurement error
+The customer wants a stricter [inspection standard], with no scratches allowed at all.|客戶想要更嚴格的檢驗標準，完全不允許有刮痕。|human error;serial number
+We agreed on one [inspection standard], so now both companies reject the same defects.|我們商定了同一份檢驗標準，所以現在兩家公司會退的缺陷都一樣。|serial number;cash discount
+According to the [inspection standard], bubbles in the glass must be smaller than 0.5 mm.|根據檢驗標準，玻璃裡的氣泡必須小於 0.5 mm。|raw material;pass rate
+
+@standard sample|n.|標準樣品|1
+Hold the part next to the [standard sample] and compare the two colors.|把零件放在標準樣品旁邊，比對兩者的顏色。|audit report;trend chart
+The [standard sample] shows operators what an acceptable weld should look like.|標準樣品讓作業員看到合格的焊道應該長什麼樣子。|power supply;lot number
+If the paint is darker than the [standard sample], reject the panel.|如果油漆顏色比標準樣品深，就把面板退掉。|raw material;pass rate
+Keep the [standard sample] in a dark box so its color does not fade.|把標準樣品收在不透光的盒子裡，以免褪色。|calibration due date;quality target
+The customer signed the [standard sample], and we keep it at the inspection table for comparison.|客戶在標準樣品上簽了名，我們把它放在檢驗桌上供比對。|surface plate;scrap rate
+Test the machine every morning with a [standard sample] whose hardness is already known.|每天早上用已知硬度的標準樣品測試機台。|check sheet;foreign matter
+
+@roughness tester|n.|粗糙度計|2
+The [roughness tester] drags a fine needle across the surface and gives the Ra value.|粗糙度計讓細針劃過表面，然後顯示 Ra 值。|hardness tester;feeler gauge
+Check the ground face with the [roughness tester]; Ra should be below 0.4.|用粗糙度計檢查研磨面，Ra 應該要低於 0.4。|bore gauge;hardness tester
+We need a [roughness tester], because nobody can judge Ra 0.2 with a fingernail.|我們需要一台粗糙度計，因為沒有人能用指甲判斷 Ra 0.2。|height gauge;pressure gauge
+The needle of the [roughness tester] is broken, so we cannot check the surface finish.|粗糙度計的探針斷了，所以我們沒辦法檢查表面粗糙度。|surface plate;gauge block
+Place the [roughness tester] so that its needle moves across the grinding lines, not along them.|放置粗糙度計時，探針要垂直劃過磨痕，不要順著磨痕走。|depth gauge;gauge block
+The portable [roughness tester] prints a wave-like curve and the Ra of the sealing face.|攜帶式粗糙度計會印出波浪狀的曲線，以及密封面的 Ra 值。|snap gauge;torque wrench
+
+@hardness tester|n.|硬度計|2
+The [hardness tester] presses a diamond tip into the steel and shows 58 HRC.|硬度計把鑽石壓頭壓入鋼材，顯示 58 HRC。|roughness tester;height gauge
+After heat treatment, we use a [hardness tester] to see if the shaft is hard enough.|熱處理後，我們用硬度計確認軸夠不夠硬。|bore gauge;leak detector
+The [hardness tester] leaves a small dent, so do not use it on the sealing face.|硬度計會留下小凹痕，所以不要用在密封面上。|height gauge;magnifying glass
+Our [hardness tester] reads 62 HRC, but the test block is marked 58, so it needs calibration.|我們的硬度計顯示 62 HRC，但試片標示 58，所以需要校正。|leak detector;roughness tester
+Is the steel too soft? Put it under the [hardness tester] and check the HRC.|這塊鋼材太軟嗎？放到硬度計下檢查 HRC。|surface plate;microscope
+A portable [hardness tester] gives us the HRC of large molds that cannot be cut for a lab test.|攜帶式硬度計能量出大型模具的 HRC，不用切下試片送實驗室。|snap gauge;torque wrench
+
+@depth gauge|n.|深度計|2
+Use a [depth gauge] to check how far down the blind hole goes.|用深度計檢查盲孔有多深。|surface plate;thread gauge
+Rest the base of the [depth gauge] on the top face and lower the rod to the bottom.|把深度計的基座靠在頂面上，再把測桿降到底部。|gauge block;snap gauge
+The [depth gauge] reads 12.5 mm, so the slot is 0.5 mm too shallow.|深度計顯示 12.5 mm，所以這個槽淺了 0.5 mm。|hardness tester;thread gauge
+Chips at the bottom of the hole will give the [depth gauge] a false reading.|孔底如果有切屑，深度計的讀值就會不準。|torque wrench;snap gauge
+A [depth gauge] tells you how deep the groove is, but not how wide.|深度計能告訴你溝槽有多深，但不能告訴你有多寬。|pin gauge;hardness tester
+We checked the counterbore with a [depth gauge], because the screw head must sit below the surface.|我們用深度計檢查沉頭孔，因為螺絲頭必須低於表面。|roughness tester;thread gauge
+
+@snap gauge|n.|卡規|2
+Slide the shaft through the open jaws of the [snap gauge] to check its outside diameter.|讓軸通過卡規開口的量爪，檢查外徑。|bore gauge;depth gauge
+A [snap gauge] is shaped like the letter C and fits over the outside of a shaft.|卡規的形狀像字母 C，可以卡在軸的外側。|depth gauge;feeler gauge
+The shaft passes the first jaw of the [snap gauge] and stops at the second, so it is good.|軸能通過卡規的第一道量爪、停在第二道，所以是合格的。|surface plate;roughness tester
+For checking many shafts, a [snap gauge] is quicker than a micrometer.|要檢查大量的軸時，卡規比分厘卡快。|pin gauge;gauge block
+The grinder operator checks each pin with a [snap gauge] without taking it off the machine.|研磨作業員不用把銷從機台取下，就能用卡規檢查每一支。|surface plate;bore gauge
+You cannot check a hole with a [snap gauge], because it only fits around the outside.|卡規不能用來檢查孔，因為它只能卡在外側。|pin gauge;bore gauge
+
+@measurement error|n.|量測誤差|2
+Holding the gauge block in a warm hand causes a [measurement error] of a few microns.|用溫熱的手拿著塊規，會造成幾微米的量測誤差。|quality target;machine tool
+The part is actually good; the bad reading was just a [measurement error].|這個零件其實是好的，那個不良讀值只是量測誤差。|good part;critical defect
+Reading the scale from an angle is a common source of [measurement error].|斜著看刻度，是量測誤差常見的來源。|raw material;pass rate
+Take the average of five readings to reduce the [measurement error].|取五次讀值的平均，以減少量測誤差。|sample size;lead time
+Dust on the caliper jaws can lead to a [measurement error], so wipe them first.|卡尺量爪上的灰塵可能造成量測誤差，所以要先擦乾淨。|calibration label;good part
+If the [measurement error] is bigger than the tolerance, the readings are useless.|如果量測誤差比公差還大，這些讀值就沒有用。|lot number;scrap rate
+
+@measurement uncertainty|n.|量測不確定度|2
+The calibration certificate gives the [measurement uncertainty] as plus or minus 0.5 micron.|校正證書上寫的量測不確定度是正負 0.5 微米。|surface finish;delivery date
+No reading is perfect, so a good lab also reports the [measurement uncertainty].|沒有完美的讀值，所以好的實驗室也會附上量測不確定度。|overtime pay;production capacity
+A [measurement uncertainty] of 0.02 mm is too large for a tolerance of 0.03 mm.|對 0.03 mm 的公差來說，0.02 mm 的量測不確定度太大了。|pass rate;sample size
+When we calculated the [measurement uncertainty], we included temperature, the instrument and the operator.|我們計算量測不確定度時，把溫度、儀器和操作人員都算進去了。|market share;tool life
+The part reads 10.01 mm, and with a [measurement uncertainty] of 0.02 mm it may be out of tolerance.|零件讀值是 10.01 mm，加上 0.02 mm 的量測不確定度，可能會超出公差。|tool life;sampling plan
+A cheaper caliper has a larger [measurement uncertainty], so its readings are less certain.|便宜的卡尺量測不確定度較大，所以讀值比較不可靠。|market share;customer return
+
+@gauge R&R|n.|量具再現性與重複性分析|2
+For the [gauge R&R], three operators measured the same ten parts three times each.|做量具重複性與再現性分析時，三位作業員各把同樣的十個零件量了三次。|salt spray test;leak test
+The [gauge R&R] result was 8% of the tolerance, so the measuring system is good.|量具分析的結果是公差的 8%，所以這套量測系統很好。|endurance test;delivery date
+We ran a [gauge R&R] to see how much variation comes from the gauge and the operators.|我們做了量具分析，看看有多少變異來自量具和作業員。|fire drill;leak test
+A [gauge R&R] above 30% means the measuring method must be improved.|量具分析結果超過 30%，代表量測方法必須改善。|profit margin;cycle time
+Before you blame the process, do a [gauge R&R] to make sure the caliper readings can be trusted.|怪罪製程之前，先做量具分析，確定卡尺的讀值可以信任。|market research;salt spray test
+The [gauge R&R] was poor because each operator held the micrometer in a different way.|量具分析的結果不好，因為每位作業員拿分厘卡的方式不同。|chemical composition;cash flow
+
+@reproducibility|n.|再現性|2
+[Reproducibility] shows whether different operators get the same result with the same gauge.|再現性看的是不同作業員用同一支量具，能不能得到相同結果。|durability;corrosion
+The [reproducibility] is poor: Operator A reads 10.02 mm and Operator B reads 10.08.|再現性很差：作業員 A 讀到 10.02 mm，作業員 B 讀到 10.08。|durability;hardness
+A clear measuring procedure improves [reproducibility], because everyone holds the part the same way.|明確的量測程序能提高再現性，因為每個人拿零件的方式都一樣。|productivity;porosity
+We tested [reproducibility] by sending the same sample to three different labs.|我們把同一個樣品送到三間不同的實驗室，測試再現性。|profitability;durability
+Repeatability is about one operator, while [reproducibility] is about several operators.|重複性是看單一作業員，再現性則是看多位作業員。|flatness;hardness
+Good [reproducibility] means that a second lab can repeat our test and get the same numbers.|再現性好，表示另一間實驗室重做我們的測試也會得到相同的數字。|traceability;elasticity
+
+@calibration label|n.|校正標籤|2
+The [calibration label] on the caliper shows the date when it was last checked.|卡尺上的校正標籤標示上次校正的日期。|shipping mark;safety sign
+Do not use a gauge if its [calibration label] is missing or has expired.|如果量規的校正標籤不見了或已過期，就不要使用。|packing list;measurement error
+The lab sticks a new [calibration label] on each instrument after checking it.|實驗室檢查完每台儀器後，會貼上新的校正標籤。|floor plan;serial number
+Oil has made the [calibration label] so dirty that nobody can read the due date.|油污把校正標籤弄得很髒，沒人看得清楚到期日。|control chart;torque wrench
+The auditor picked up a micrometer and looked for its [calibration label].|稽核員拿起一支分厘卡，找上面的校正標籤。|price tag;packing list
+A green [calibration label] means the gauge is good for another year.|綠色的校正標籤代表這支量規還能再用一年。|traffic light;audit report
+
+@calibration due date|n.|校正到期日|2
+The [calibration due date] was last Friday, so send this micrometer to the lab now.|校正到期日是上星期五，所以現在就把這支分厘卡送去實驗室。|gauge block;measuring range
+Our software sends a reminder one month before each gauge's [calibration due date].|每支量規校正到期日的前一個月，我們的軟體會發出提醒。|surface plate;control plan
+Check the [calibration due date] on the label; if it has passed, do not use the gauge.|看一下標籤上的校正到期日，如果已經過了，就不要用這支量規。|serial number;measuring range
+The auditor found a caliper that was still in use two weeks after its [calibration due date].|稽核員發現一支卡尺在校正到期日過了兩週後還在使用。|standard sample;job title
+We moved the [calibration due date] forward to May, because the gauge had been dropped.|因為量規摔過，我們把校正到期日提前到五月。|height gauge;measuring range
+List the serial number, the location and the next [calibration due date] of every instrument.|列出每台儀器的序號、位置和下次的校正到期日。|coffee break;surface plate
+
+@parallax|n.|視差|2
+Look straight at the needle, or [parallax] will make you read the wrong value.|要正對著指針看，否則視差會讓你讀錯數值。|corrosion;porosity
+The mirror behind the needle helps you avoid [parallax] when reading the scale.|指針後面的鏡子能幫你在讀刻度時避免視差。|friction;corrosion
+Digital gauges have no needle to view from the side, so there is no [parallax].|數位量錶沒有指針，不會有從側面看的問題，所以沒有視差。|vibration;calibration
+Two people read 5.2 and 5.4 on the same dial because of [parallax]; one stood to the left.|因為視差，兩個人在同一個錶上讀到 5.2 和 5.4，其中一人站在左邊。|rust;traceability
+[Parallax] happens when your eye is not directly in front of the scale line.|當眼睛沒有正對刻度線時，就會產生視差。|erosion;rework
+To reduce [parallax], put the ruler's edge right against the line you are measuring.|要減少視差，就把尺的邊緣緊貼著要量的線。|scrap;friction
+
+@major defect|n.|主要缺點|2
+A part that does not fit in assembly is a [major defect], although nobody will get hurt.|組裝時裝不上去的零件是主要缺點，雖然不會有人受傷。|minor defect;good part
+We allow four minor defects in the sample, but only one [major defect].|抽樣中我們允許四個次要缺點，但只允許一個主要缺點。|good part;sampling plan
+The pump runs but gives half the flow, so this is a [major defect].|泵浦會轉，但流量只有一半，所以這是主要缺點。|good part;minor defect
+Two [major defects] were found in the sample, so the lot was sent back.|抽樣中發現兩個主要缺點，所以整批被退回。|calibration label;good part
+Is a missing handle a [major defect]? Yes, because the customer cannot open the door.|少了把手算主要缺點嗎？算，因為客戶沒辦法開門。|minor defect;cost saving
+The AQL is 0.65 for [major defects] and 4.0 for tiny cosmetic ones.|主要缺點的 AQL 是 0.65，微小的外觀缺點則是 4.0。|standard sample;spare part
+
+@minor defect|n.|次要缺點|2
+A small scratch on the bottom of the cover is only a [minor defect].|蓋子底部的小刮痕只是次要缺點。|critical defect;good part
+The lot was accepted with three [minor defects], since none of them affects the function.|這批帶著三個次要缺點仍被允收，因為都不影響功能。|critical defect;pass rate
+The paint color is slightly off, but the customer sees it as a [minor defect] and will accept it.|油漆顏色有點偏差，但客戶認為是次要缺點，願意接受。|critical defect;delivery date
+A tiny spot inside the box is a [minor defect]; no user will ever notice it.|箱子內側的小斑點是次要缺點，使用者根本不會注意到。|major defect;safety factor
+Do not stop the line for a [minor defect] such as a light fingerprint.|不要為了淡淡的指紋這種次要缺點就停線。|critical defect;machine downtime
+Many [minor defects], like small paint marks, still make the machine look cheap.|很多次要缺點，例如小小的漆痕，還是會讓機器看起來很廉價。|good part;measuring instrument
+
+@hold tag|n.|（待判定的）停用標籤|2
+Put a yellow [hold tag] on the lot, so that nobody uses it before QA decides.|在這批貨掛上黃色的停用標籤，品保判定前不要有人使用。|price tag;pin gauge
+The parts with a [hold tag] must stay here until the engineer has checked them.|掛著停用標籤的零件必須留在這裡，等工程師檢查完。|price tag;safety factor
+Someone removed the [hold tag] too early, and the doubtful parts went into assembly.|有人太早把停用標籤拿掉，結果有疑慮的零件進了組裝。|calibration label;fire door
+Write the lot number, the date and the reason for stopping it on the [hold tag].|在停用標籤上寫下批號、日期和停用原因。|gauge block;business card
+We released the lot and took off the [hold tag] after the retest passed.|複驗通過後，我們放行這批貨，並取下停用標籤。|pin gauge;name tag
+A [hold tag] does not mean scrap; it means "wait for a decision".|停用標籤不代表報廢，而是「等待判定」。|good part;price tag
+
+@customer return|n.|客戶退貨品|2
+We cut open the [customer return] to find out why the seal had failed.|我們切開客戶退貨品，找出油封失效的原因。|market share;audit report
+Each [customer return] is logged with the date, the customer's name and the complaint.|每件客戶退貨品都會登記日期、客戶名稱和抱怨內容。|working day;raw material
+Three of the five [customer returns] had nothing wrong; the users had wired them badly.|五件客戶退貨品裡有三件沒有問題，是使用者接錯線。|quality target;business trip
+The shelf for [customer returns] holds the units that buyers have sent back to us.|客戶退貨品的架子上，放著買方寄回給我們的機器。|new product;raw material
+The number of [customer returns] fell after we improved the packaging, since fewer units broke in transit.|改善包裝後，客戶退貨品的數量減少了，因為運送途中損壞的變少了。|good part;quality target
+Do not mix [customer returns] with new stock, or a faulty unit could be shipped again.|不要把客戶退貨品跟新庫存混在一起，否則可能會把故障品再出貨。|good part;business card
+
+@quality target|n.|品質目標|2
+Our [quality target] for next year is fewer than 50 defects per million parts.|我們明年的品質目標是每百萬件低於 50 件不良。|quality issue;fire alarm
+The plant missed its [quality target] because the scrap rate was twice the planned figure.|工廠沒有達到品質目標，因為報廢率是計畫值的兩倍。|fire alarm;inspection standard
+Each department sets a [quality target] in January and reviews the progress every month.|每個部門在一月訂定品質目標，每個月檢討進度。|customer return;job interview
+We reached the [quality target] two months early: only 0.1% of the parts were bad.|我們提早兩個月達成品質目標，只有 0.1% 的零件不良。|parking space;quality issue
+A pass rate of 99.5% is a realistic [quality target] for this new line.|對這條新產線來說，99.5% 的合格率是實際可行的品質目標。|quality issue;overtime pay
+Write the [quality target] on the board, so everyone knows what number to aim for.|把品質目標寫在白板上，讓大家知道要以什麼數字為目標。|coffee break;surface plate
+
+@quality issue|n.|品質問題|2
+We stopped shipment because of a [quality issue] with the welds.|因為焊道有品質問題，我們停止出貨。|quality target;pay raise
+The customer reported a [quality issue]: oil was leaking from two new cylinders.|客戶回報品質問題：兩支新油壓缸在漏油。|quality target;business trip
+If you see any [quality issue], stop the machine and tell your supervisor at once.|如果看到任何品質問題，立刻停機並告訴主管。|good part;pay raise
+The same [quality issue] came back in May, so the real cause was never fixed.|同樣的品質問題五月又出現了，所以真正的原因一直沒解決。|overtime pay;market share
+We solved the [quality issue] by changing the drill every 200 holes.|我們改成每 200 孔換一次鑽頭，解決了這個品質問題。|working day;inspection standard
+Who will pay for the rework if the [quality issue] was caused by the supplier's steel?|如果品質問題是供應商的鋼材造成的，重工費用由誰負擔？|quality target;inspection standard
+
+@pass rate|n.|合格率|2
+The [pass rate] is 98%, which means two in every hundred units fail the test.|合格率是 98%，也就是每一百台有兩台測試不過。|lead time;unit price
+The [pass rate] dropped sharply after we switched to cheaper seals that leak.|換成會漏的便宜油封後，合格率大幅下降。|unit cost;reject rate
+We need a higher [pass rate], because too many units fail the leak test.|我們需要更高的合格率，因為太多台沒通過洩漏測試。|scrap rate;exchange rate
+If 190 of 200 pumps are accepted, the [pass rate] is 95%.|如果 200 台泵浦有 190 台被允收，合格率就是 95%。|reject rate;tax rate
+After the training, the welders' [pass rate] in the exam went up from 70% to 90%.|訓練之後，焊工考試的合格率從 70% 提高到 90%。|tax rate;exchange rate
+Everyone was happy that the first lot had a [pass rate] of 100%.|第一批合格率達 100%，大家都很高興。|scrap rate;human error
+
+@supplier quality|n.|供應商品質|2
+Our [supplier quality] team visits the foundry whenever its castings have too many defects.|只要鑄件缺陷太多，我們的供應商品質團隊就會去鑄造廠。|product design;human resources
+Better [supplier quality] means fewer bad parts at our incoming inspection.|供應商品質變好，我們進料檢驗時的不良品就會變少。|exchange rate;scrap rate
+The [supplier quality] engineer flew to Vietnam to audit the company that makes our castings.|供應商品質工程師飛去越南，稽核幫我們生產鑄件的公司。|customer service;interior design
+Our products can only be as good as our [supplier quality], since we buy 70% of the parts.|我們的產品再好也受限於供應商品質，因為有 70% 的零件是外購的。|noise level;overtime pay
+To improve [supplier quality], we now share our inspection data with every vendor.|為了提升供應商品質，我們現在會把檢驗數據分享給每家廠商。|room temperature;exchange rate
+Poor [supplier quality] forces us to check every purchased part twice.|供應商品質不好，逼得我們每件採購的零件都要檢查兩次。|customer service;room temperature
+
+@on-site audit|n.|現場稽核|2
+During the [on-site audit], the auditor walked through the plant and talked to the operators.|現場稽核時，稽核員走遍工廠，並和作業員談話。|leak test;conference call
+The customer will come to our factory for an [on-site audit] before they place the first order.|客戶下第一張訂單前，會來我們工廠做現場稽核。|phone interview;endurance test
+An [on-site audit] shows things that documents cannot, such as oil on the workshop floor.|現場稽核能看到文件上看不到的事，例如工廠地板上的油。|endurance test;job offer
+Clean the workshop and put every gauge in its place before the [on-site audit].|現場稽核前，把工廠打掃乾淨，並把每支量規歸位。|video call;tensile test
+Two auditors stayed at our plant for three days to carry out the [on-site audit].|兩位稽核員在我們工廠待了三天，進行現場稽核。|phone call;tensile test
+Instead of an [on-site audit], they checked our records by video because nobody could travel.|因為沒有人能出差，他們沒做現場稽核，改用視訊檢查我們的紀錄。|online survey;endurance test
+
+@audit report|n.|稽核報告|2
+The [audit report] lists three findings, and we have 30 days to answer them.|稽核報告列出三項缺失，我們有 30 天可以回覆。|control chart;purchase order
+According to the [audit report], our calibration records are not complete.|根據稽核報告，我們的校正紀錄不完整。|measuring instrument;business card
+The lead auditor will send us the [audit report] one week after the visit.|主導稽核員會在訪查後一週把稽核報告寄給我們。|gauge block;pay slip
+We passed, but the [audit report] recommends better control of old drawings.|我們通過了，但稽核報告建議加強舊圖面的管制。|purchase order;standard sample
+Attach a photo to each finding in the [audit report], so the plant knows where the problem is.|稽核報告中的每項缺失都要附照片，讓工廠知道問題在哪裡。|job offer;purchase order
+Our manager signed the [audit report] at the closing meeting and promised to fix every finding.|我們經理在結束會議上簽了稽核報告，並承諾改善每項缺失。|customer return;control chart
+
+@corrective action request|n.|矯正措施要求單|2
+The customer sent us a [corrective action request] and wants the root cause within ten days.|客戶寄來一張矯正措施要求單，要我們在十天內提出根本原因。|calibration label;gauge R&R
+Our buyer issued a [corrective action request] to the supplier after the third bad lot.|第三批不良後，我們的採購對供應商開出矯正措施要求單。|standard sample;purchase order
+Answer the [corrective action request] by Friday, and explain how you will stop the leak from coming back.|星期五前回覆矯正措施要求單，並說明如何避免再次洩漏。|job offer;sampling plan
+The [corrective action request] stays open until we show proof that the problem is fixed.|在我們證明問題已解決之前，這張矯正措施要求單不會結案。|inspection standard;control chart
+A [corrective action request] is not a fine; it asks the supplier to fix the cause of the defect.|矯正措施要求單不是罰單，而是要求供應商解決缺陷的原因。|mill certificate;purchase order
+We received a [corrective action request] because 20 valves had arrived without their springs.|因為有 20 個閥送到時沒有裝彈簧，我們收到了矯正措施要求單。|thank-you letter;quality target
+
+@trend chart|n.|趨勢圖|2
+The [trend chart] shows that the defect rate has gone down every month since March.|趨勢圖顯示，三月以來不良率每個月都在下降。|check sheet;gauge block
+Plot the bore size of each part on a [trend chart], and you will see it slowly growing.|把每件的孔徑畫在趨勢圖上，就會看到它慢慢變大。|surface plate;calibration label
+On the [trend chart], the line has been climbing for five weeks, so we must act soon.|趨勢圖上的線已經爬升五週，所以我們必須盡快處理。|packing list;hold tag
+A [trend chart] has time along the bottom, so you can watch a value change week by week.|趨勢圖的橫軸是時間，所以可以看到數值每週的變化。|pin gauge;fishbone diagram
+The oil temperature looks normal today, but the [trend chart] shows it rising a little each day.|今天油溫看起來正常，但趨勢圖顯示它每天都升高一點。|hardness tester;packing list
+Update the [trend chart] with this week's scrap rate before the Monday meeting.|星期一開會前，把這週的報廢率更新到趨勢圖上。|surface plate;torque wrench
+
+@check sheet|n.|查檢表|2
+Put a mark on the [check sheet] each time you find a scratch, a dent or a burr.|每發現一個刮痕、凹痕或毛邊，就在查檢表上畫一個記號。|surface plate;hardness tester
+At the end of the shift, we add up the marks on the [check sheet] for each defect type.|下班前，我們會把查檢表上每種缺陷的記號加總。|snap gauge;mill certificate
+The operator fills in the [check sheet] by hand, so keep a pen next to it.|作業員要手寫填查檢表，所以旁邊要放一支筆。|dial indicator;standard sample
+A [check sheet] is one of the seven basic quality tools: a simple form for counting defects.|查檢表是品管七大手法之一，是一種用來計數缺陷的簡單表格。|gauge block;hardness tester
+We used the numbers from the [check sheet] to draw a Pareto chart of the defects.|我們用查檢表的數字，畫出缺陷的柏拉圖。|feeler gauge;golden sample
+Hang the [check sheet] on the machine, and tick each item after the morning inspection.|把查檢表掛在機器上，早上點檢後逐項打勾。|gauge block;customer return
+
+@special cause|n.|特殊原因（變異）|2
+One point is far outside the control limits, so look for a [special cause] such as a broken tool.|有一點遠遠超出管制界限，所以要找特殊原因，例如刀具斷裂。|quality target;common cause
+The sudden jump had a [special cause]: someone had loaded the wrong steel bar.|這個突然的跳動有特殊原因：有人放錯了鋼棒。|quality target;good part
+Remove the [special cause] first; the process will not be stable until you do.|先排除特殊原因，否則製程不會穩定。|quality target;sample size
+The operator found the [special cause] quickly, because the trouble began right after the tool change.|作業員很快找到特殊原因，因為問題就在換刀後開始。|common cause;safety stock
+A power dip at 3 p.m. was the [special cause] of that single strange point on the chart.|下午三點的電壓驟降，就是圖上那個唯一異常點的特殊原因。|quality target;common cause
+Unlike normal random variation, a [special cause] comes from one unusual event, like a loose clamp.|不同於正常的隨機變異，特殊原因來自某個不尋常的事件，例如夾具鬆脫。|common cause;design intent
+
+@common cause|n.|共同原因（變異）|2
+Small [common cause] variation is always there, even when the process runs normally.|微小的共同原因變異一直都在，即使製程正常運作也一樣。|special cause;spare part
+All the points stay within the limits, so what we see is only [common cause] variation.|所有的點都在界限內，所以我們看到的只是共同原因變異。|special cause;human resources
+Do not adjust the machine after each part, because [common cause] variation is just normal noise.|不要每做一件就調機，因為共同原因變異只是正常的雜訊。|special cause;market share
+To reduce [common cause] variation, you must change the whole system, for example buy a better machine.|要減少共同原因變異，就得改變整個系統，例如買更好的機台。|special cause;working day
+A process with only [common cause] variation is stable, and its results are easy to predict.|只有共同原因變異的製程是穩定的，結果很容易預測。|special cause;cash flow
+Tiny changes in room temperature are a [common cause]: they affect every part a little, every day.|室溫的微小變化是共同原因：每天都會對每件零件有一點影響。|special cause;good part
+
+@dimensional report|n.|尺寸報告|2
+The [dimensional report] lists the drawing size, the tolerance and the measured value of each feature.|尺寸報告列出每個特徵的圖面尺寸、公差和實測值。|purchase order;leak test
+Please send a [dimensional report] with the first five samples, showing every size on the drawing.|請隨前五件樣品附上尺寸報告，列出圖面上的每個尺寸。|mill certificate;pay slip
+According to the [dimensional report], hole number 7 is 0.05 mm too large.|根據尺寸報告，第 7 號孔大了 0.05 mm。|purchase order;fishbone diagram
+The CMM prints a [dimensional report] as soon as it has finished measuring the part.|三次元量測儀一量完零件，就會印出尺寸報告。|mill certificate;calibration label
+The [dimensional report] shows all sizes within tolerance, so we can approve the mold.|尺寸報告顯示所有尺寸都在公差內，所以我們可以核可模具。|packing list;chemical composition
+Number each size on the drawing, and use the same numbers in the [dimensional report].|把圖面上的每個尺寸編號，並在尺寸報告中使用相同的編號。|audit report;job offer
+
+@nick|n./v.|小缺口；碰傷|2
+A small [nick] on the edge of the seal is enough to cause a leak.|油封邊緣只要有一個小缺口，就足以造成洩漏。|stain;label
+Be careful not to [nick] the O-ring when you slide it over the sharp thread.|把 O 型環套過尖銳的螺紋時，小心不要割傷它。|paint;measure
+The screwdriver slipped and left a [nick] in the polished shaft.|螺絲起子滑了一下，在拋光的軸上留下一個小缺口。|bubble;fingerprint
+The knife has a [nick] in its blade, so it leaves a line on every sheet it cuts.|刀刃上有個小缺口，所以每裁一張都會留下一道線。|stain;smudge
+Someone [nicked] the edge of the plate when they hit it against the vise.|有人把板子撞到虎鉗，碰傷了板邊。|paint;align
+Put plastic caps on the threads, because metal parts [nick] each other in the box.|在螺紋上套塑膠蓋，因為金屬零件在箱子裡會互相碰傷。|clean;lubricate
+
+@smudge|n./v.|髒汙痕跡；弄髒|2
+There is a [smudge] on the lens, probably from someone's greasy finger.|鏡片上有一塊髒汙，可能是誰油膩的手指弄的。|crack;hole
+Do not touch the label until the ink is dry, or you will [smudge] it.|墨水乾之前不要碰標籤，否則會弄糊。|weld;fold
+The black [smudge] on the cover came off easily with a little alcohol.|蓋子上的黑色髒汙，用一點酒精就輕鬆擦掉了。|dent;crease
+Wear gloves so that you do not leave [smudges] on the shiny panel.|戴上手套，才不會在亮面面板上留下髒痕。|burr;crack
+His sleeve brushed the wet drawing and [smudged] the pencil lines.|他的袖子擦過潮濕的圖面，把鉛筆線弄糊了。|drill;engrave
+Oily hands left dark [smudges] all over the white box, so we wiped it clean.|油膩的手在白色箱子上到處留下深色髒痕，所以我們把它擦乾淨。|dent;hole
+
+@crease|n.|摺痕|2
+The gasket paper was folded in the box, and now a [crease] runs across the middle.|墊片紙在盒子裡被摺到，現在中間有一道摺痕。|burr;thread
+A [crease] in the plastic film shows up as a white line after it is wrapped.|塑膠膜上的摺痕，包覆後會顯現成一條白線。|torque;chip
+Roll the drawing instead of folding it, so that there are no [creases] through the dimensions.|把圖面捲起來，不要摺，這樣尺寸上才不會有摺痕。|bubble;burr
+Press the bag flat, because a [crease] in the sealing area will let air in.|把袋子壓平，因為封口處如果有摺痕就會讓空氣進去。|dent;label
+She ironed the [creases] out of the tablecloth before the visitors arrived.|訪客到之前，她把桌布上的摺痕燙平了。|dent;burr
+The label was folded, and the [crease] goes right through the bar code, so the scanner cannot read it.|標籤被摺到，摺痕正好穿過條碼，所以掃描器讀不到。|burr;porosity
+
+@measuring range|n.|量測範圍|2
+This micrometer has a [measuring range] of 25 to 50 mm, so it cannot measure a 60 mm shaft.|這支分厘卡的量測範圍是 25 到 50 mm，所以不能量 60 mm 的軸。|sample size;service life
+The part is 400 mm long, which is outside the [measuring range] of our caliper.|這個零件長 400 mm，超出我們卡尺的量測範圍。|service life;calibration label
+Choose a pressure gauge with a [measuring range] of 0 to 250 bar for this system.|這個系統請選用量測範圍 0 到 250 bar 的壓力錶。|scrap rate;delivery date
+The sensor has a short [measuring range] of only 2 mm, so mount it close to the shaft.|這個感測器的量測範圍很短，只有 2 mm，所以要裝得離軸很近。|lead time;cycle time
+Do we have a CMM whose [measuring range] is large enough for this two-meter frame?|我們有量測範圍夠大、能量這個兩公尺機架的三次元量測儀嗎？|calibration due date;first pass yield
+Never apply a load above the [measuring range], or the scale will be damaged.|絕對不要施加超過量測範圍的負載，否則秤會損壞。|pass rate;noise level
+
+@scrap rate|n.|報廢率|2
+The [scrap rate] fell from 4% to 1%, so we throw away far fewer parts now.|報廢率從 4% 降到 1%，所以現在丟掉的零件少了很多。|pass rate;exchange rate
+A high [scrap rate] wastes steel and money, because those parts cannot be reworked.|報廢率高會浪費鋼材和錢，因為那些零件不能重工。|pass rate;quality target
+We threw away 30 of 1,000 castings, so the [scrap rate] was 3%.|1,000 件鑄件丟了 30 件，所以報廢率是 3%。|first pass yield;tax rate
+Our aim is to cut the [scrap rate] in half, so that less metal goes into the waste bin.|我們的目標是把報廢率減半，讓進廢料桶的金屬變少。|pass rate;hourly wage
+The [scrap rate] went up on the night shift because a worn die ruined many parts.|夜班報廢率上升，因為磨損的模具弄壞了很多零件。|pass rate;exchange rate
+When you order the steel, allow for a [scrap rate] of 2% and buy a little extra.|訂購鋼材時，要預留 2% 的報廢率，多買一點。|cash discount;pass rate
+
+@quality gate|n.|品質關卡|2
+No unit may leave the paint shop until it passes the [quality gate] at the exit.|任何產品在通過出口的品質關卡前，都不能離開塗裝區。|audit report;coffee break
+We added a [quality gate] between welding and painting to stop bad welds from going further.|我們在焊接和塗裝之間加了一道品質關卡，攔住不良焊道繼續往下流。|coffee break;scrap rate
+At the last [quality gate], an inspector checks 20 items and then signs the card.|在最後一道品質關卡，檢驗員檢查 20 個項目後在卡片上簽名。|parking lot;business trip
+The cracked cover was stopped at the second [quality gate], so it never reached the customer.|裂掉的蓋子在第二道品質關卡就被攔下，所以沒有流到客戶手上。|quality target;gauge block
+Each project must pass a [quality gate] before it can move to the next stage.|每個專案都必須通過品質關卡，才能進入下一階段。|coffee break;floor space
+A defect that slips through every [quality gate] will be found by the customer.|穿過每一道品質關卡的缺陷，最後會被客戶發現。|quality target;customer return

@@ -1,20 +1,32 @@
 # 國際時事與社會
 # ── 政府與制度 ──
-@government|n.|政府|1
+@government|n.|政府|1|env,weather,news
 The [government] will raise the minimum wage next January.|政府明年一月會調高最低工資。|charity;jury
 The [government] collects taxes and uses the money to build roads and schools.|政府收稅，並用這些錢蓋道路和學校。|embassy;army
 After the storm, the [government] promised every affected family a cash payment.|暴風雨過後，政府承諾發放現金給每個受災家庭。|jury;population
 The new [government] took power two weeks after the election.|新政府在選舉兩週後上台執政。|voter;monarchy
 Small companies say that the [government] should cut taxes on new businesses.|小公司表示，政府應該減少新創事業的稅。|jury;charity
 The [government] has passed new rules on how companies store personal data.|政府通過了新規定，規範企業如何保存個人資料。|embassy;jury
+The [government] passed a new law to limit the use of plastic bags.|政府通過一項新法律，限制塑膠袋的使用。|customer;factory
+Companies must report their emissions to the [government] by law, or they will be fined.|依法企業必須向政府申報排放量，否則會被罰款。|competitor;tourist
+The [government] will use tax money to clean up the old dump.|政府會用稅金清理那座舊垃圾場。|tourist;supplier
+The [government] ordered people in coastal areas to leave before the storm.|政府下令沿海地區民眾在暴風雨來之前撤離。|tourist;weather
+The central [government] sent soldiers and money to the flooded towns.|中央政府派出軍人並撥款給淹水的城鎮。|kitchen;audience
+The [government] passed a law that requires new buildings to survive strong earthquakes.|政府通過一項法律，規定新建築必須能耐強震。|tenant;customer
+The [government] raised the tax on cigarettes to pay for health care.|政府提高菸稅，以支付醫療保健費用。|supermarket;hospital
+The [government] will build new railways across the country with public money.|政府將用公帑在全國興建新鐵路。|museum;passenger
+Critics say the [government] should cut taxes and spend less public money.|批評者表示，政府應該減稅並減少公共支出。|museum;consumer
 
-@president|n.|總統；總裁|1
+@president|n.|總統；總裁|1|hr
 The [president] will give a speech to the nation on television tonight.|總統今晚將在電視上對全國發表演說。|voter;population
 Voters will choose a new [president] in November, and he or she will serve four years.|選民將在十一月選出新總統，任期四年。|population;king
 The [president] has the power to veto a bill passed by lawmakers.|總統有權否決立法委員通過的法案。|spokesperson;ambassador
 As commander of the armed forces, the [president] approved the withdrawal of the troops.|總統身為三軍統帥，批准了撤軍。|mayor;lawyer
 The [president] of the republic was sworn in for a second term on Monday.|這個共和國的總統星期一宣誓就職，展開第二任任期。|king;citizen
 Reporters asked the [president] whether she would sign the law this week.|記者問總統這星期會不會簽署這項法律。|jury;voter
+The [president] of our company started it forty years ago and still leads it today.|我們公司的總裁四十年前創立公司，至今仍在領導。|intern;customer
+At the year-end party, the [president] thanked all 500 employees for working for him.|在尾牙上，總裁感謝全體五百名員工為他工作。|waiter;new hire
+The [president] has the final say, so even the vice presidents need his approval.|總裁有最後決定權，所以連副總都需要他的核准。|secretary;assistant
 
 @prime minister|n.|總理；首相|2
 The king is the head of state, but the [prime minister] runs the government.|國王是國家元首，但政府由首相負責運作。|ambassador;mayor
@@ -176,13 +188,16 @@ The police have not released the [nationality] of the two foreign tourists.|警�
 The team includes engineers of many [nationalities], from Brazil to Vietnam.|這個團隊有許多國籍的工程師，從巴西到越南都有。|citizen;territory
 He changed his [nationality] and now plays for another country's national team.|他換了國籍，現在為另一國的國家隊出賽。|constitution;monarchy
 
-@population|n.|人口|1
+@population|n.|人口|1|confuse
 The [population] of the city has grown to three million.|這座城市的人口已經成長到三百萬。|turnout;territory
 Because few babies are being born, the country's [population] is shrinking.|因為新生兒很少，這個國家的人口正在減少。|constitution;territory
 About 20% of the [population] is over sixty-five years old.|大約百分之二十的人口超過六十五歲。|infrastructure;deficit
 The island has a [population] of only 800 people and one small school.|這座島只有八百人口和一所小學校。|nationality;turnout
 The rural [population] is falling as young people move to the cities.|年輕人搬到都市，鄉村人口正在減少。|infrastructure;monarchy
 The world's [population] passed eight billion in 2022.|全球人口在 2022 年突破八十億。|territory;generation
+The city has a [population] of about three million.|這座城市的人口大約有三百萬。|popular;position
+The village's [population] is falling because young people move away.|因為年輕人外移，這個村子的人口正在減少。|popular;portion
+More than half of the world's [population] lives in cities.|全世界有超過一半的人口住在城市。|popular;pollution
 
 @census|n.|人口普查|3
 The government carries out a [census] every ten years to count the population.|政府每十年進行一次人口普查，統計人口。|referendum;trial
@@ -216,21 +231,27 @@ The embassy released a [statement] saying that all of its staff were safe.|大�
 His [statement] that the war would end soon surprised many people.|他說戰爭很快會結束，這番話讓許多人感到意外。|referendum;warrant
 The ministry made no [statement] about the missing plane until late that night.|該部直到當天深夜才對失蹤飛機發表聲明。|oath;ballot
 
-@press conference|n.|記者會|2
+@press conference|n.|記者會|2|expo
 The mayor held a [press conference] and answered reporters' questions for an hour.|市長召開記者會，回答記者提問一小時。|exit poll;civil war
 The police will give more details at a [press conference] this afternoon.|警方今天下午會在記者會上公布更多細節。|birth rate;civil war
 Dozens of journalists attended the [press conference] after the summit.|高峰會後，數十名記者出席記者會。|exit poll;peace talks
 At the [press conference], the minister refused to answer questions about the scandal.|部長在記者會上拒絕回答有關醜聞的問題。|front line;birth rate
 The [press conference] was broadcast live on every news channel.|這場記者會在所有新聞頻道現場直播。|approval rating;birth rate
 She announced her resignation at a [press conference] in front of about fifty reporters.|她在記者會上，當著約五十名記者的面宣布辭職。|state of emergency;exit poll
+Forty reporters came to the [press conference] and asked questions about the new car.|四十位記者來參加記者會，針對新車提問。|night market;price list
+At the [press conference], the president stood in front of many cameras and microphones.|記者會上，總經理站在許多攝影機和麥克風前。|price list;job interview
+We will hold a [press conference] at two to tell the media about our new product.|我們兩點會開記者會，向媒體介紹新產品。|safety training;business card
 
-@leader|n.|領袖；領導人|1
+@leader|n.|領袖；領導人|1|hr
 The [leaders] of the two countries shook hands before the meeting.|兩國領導人在會議前握手。|population;treaty
 She became the first female [leader] of the party in its history.|她成為該黨史上第一位女性領袖。|voter;ballot
 World [leaders] will meet in the capital to discuss climate change.|世界各國領袖將在首都開會討論氣候變遷。|suspect;colony
 The rebel [leader] agreed to stop fighting if the government released the prisoners.|叛軍領袖同意，只要政府釋放囚犯就停火。|refugee;hostage
 A good [leader] listens to people who disagree with him.|好的領導人會聽取不同意他的人的意見。|dictator;criminal
 The party chose a new [leader] after it lost the election.|這個政黨敗選後選出了新的黨魁。|rival;jury
+A good [leader] tells the team where to go and also takes the blame when things fail.|好的領導者會告訴團隊方向，事情失敗時也會承擔責任。|follower;trainee
+The team lost its [leader] when he retired, and nobody knew who should make the decisions.|團隊的領導人退休後，沒有人知道該由誰做決定。|visitor;follower
+She is a natural [leader]: people listen to her and follow her plans gladly.|她是天生的領導者，大家都聽她的話，樂意照她的計畫走。|loner;follower
 
 @official#2|n.|官員|2
 A senior [official] at the health ministry said the vaccine was safe.|衛生部一名高階官員表示疫苗是安全的。|refugee;voter
@@ -371,13 +392,16 @@ The runner was [banned] for two years after failing a drug test.|那名跑者因
 Glass bottles are [banned] in the stadium for safety reasons.|基於安全理由，體育場內禁止攜帶玻璃瓶。|recommend;reward
 The league gave him a five-game [ban] for hitting a referee.|他打了裁判，聯盟罰他禁賽五場。|bonus;medal
 
-@restriction|n.|限制；管制|2
+@restriction|n.|限制；管制|2|ship
 The government lifted all travel [restrictions], so tourists can enter freely again.|政府解除了所有旅遊限制，觀光客又可以自由入境。|donation;tribute
 New [restrictions] limit how much water each family can use.|新的限制規定了每個家庭的用水量。|donation;allegation
 There are strict [restrictions] on taking photos near the military base.|軍事基地附近對拍照有嚴格限制。|donation;scandal
 Because of the [restrictions], only fifty people could attend the funeral.|因為有人數限制，只有五十人能參加葬禮。|ballot;promise
 Under the age [restriction], no one under sixteen may open an account.|依照年齡限制，未滿十六歲不能開設帳號。|discrimination;motive
 Trade [restrictions] between the two countries have made some goods hard to buy.|兩國之間的貿易限制讓有些商品很難買到。|cooperation;verdict
+There is a weight [restriction] on this bridge: no trucks over 20 tons.|這座橋有重量限制：超過 20 噸的卡車不能通行。|discount;gain
+Airlines have strict [restrictions] on batteries, so you may send only two in each box.|航空公司對電池有嚴格限制，所以每箱只能寄兩顆。|reward;discount
+The city lifted the [restriction], so trucks may now enter the center at any hour.|市政府取消了限制，所以卡車現在任何時間都能進入市中心。|invitation;pallet
 
 @democracy|n.|民主；民主國家|2
 In a [democracy], the people choose their leaders by voting.|在民主國家，人民投票選出領導人。|monarchy;prison
@@ -836,21 +860,30 @@ Police in [neighboring] towns, just a few kilometers away, are also looking for 
 The country gets half of its electricity from a [neighboring] state across the river.|這個國家有一半電力來自河對岸的鄰國。|distant;royal
 The conflict could spread across the border to [neighboring] nations.|這場衝突可能越過邊界蔓延到鄰近國家。|former;distant
 
-@foreign|adj.|外國的；對外的|1
+@foreign|adj.|外國的；對外的|1|expo,travel
 The [foreign] minister returned from a trip to six countries.|外交部長結束六國訪問行程返國。|municipal;rural
 [Foreign] workers need a permit before they can take a job here.|外籍勞工要先有許可證才能在這裡工作。|municipal;royal
 The country depends on [foreign] oil because it has none of its own.|這個國家沒有自產石油，所以依賴外國石油。|domestic;local
 Two [foreign] journalists who had flown in from Europe were asked to leave.|兩名從歐洲飛來的外國記者被要求離境。|local;domestic
 The new leader said that his [foreign] policy would focus on peace with neighbors.|新領袖表示，他的外交政策會著重與鄰國和平相處。|domestic;medical
 Most of the museum's visitors are [foreign] tourists who need an English guide.|博物館的訪客大多是需要英文導覽的外國遊客。|local;rural
+Half of the visitors were [foreign], coming from Japan, India and Germany.|有一半的參觀者是外國人，來自日本、印度和德國。|local;domestic
+We need staff who can speak a [foreign] language, such as Spanish or Japanese.|我們需要會說外語的人員，例如西班牙語或日語。|native;silent
+This is my first trip to a [foreign] country; I have never left Taiwan before.|這是我第一次出國，以前從沒離開過台灣。|domestic;native
+It was her first trip to a [foreign] country, so she had never used a passport before.|那是她第一次去外國，所以她以前從沒用過護照。|familiar;noisy
+The hotel desk can change [foreign] money, such as dollars and euros, into baht.|飯店櫃檯可以把美元和歐元等外國貨幣換成泰銖。|local;fake
+Learning a few words of a [foreign] language makes traveling abroad much more fun.|學幾句外語會讓出國旅行有趣得多。|native;dead
 
-@global|adj.|全球的|2
+@global|adj.|全球的|2|adj
 Climate change is a [global] problem that no single country can solve.|氣候變遷是全球性的問題，沒有任何國家能單獨解決。|municipal;rural
 The [global] population is now more than eight billion.|全球人口現在超過八十億。|national;urban
 A war there could affect the [global] supply of wheat, from Asia to Africa.|那裡發生戰爭，可能影響從亞洲到非洲的全球小麥供應。|local;municipal
 English is often used as a [global] language by people from different countries.|不同國家的人常把英語當作全球通用語言。|royal;local
 The disease spread quickly and became a [global] health emergency in over 100 countries.|疾病快速擴散，在一百多個國家成為全球衛生緊急事件。|local;rural
 The report ranks 180 countries and is based on [global] data.|這份報告為一百八十個國家排名，依據的是全球資料。|local;municipal
+The company went [global] and now has offices on every continent.|這家公司走向全球，現在各大洲都有辦公室。|local;bankrupt
+Chip shortages became a [global] issue, hitting factories from Germany to Japan.|晶片短缺成了全球問題，從德國到日本的工廠都受到衝擊。|local;personal
+We sell only in Taiwan now, but we hope to enter the [global] market.|我們現在只在台灣銷售，但希望進軍全球市場。|domestic;local
 
 @deadlock|n.|僵局|3
 The talks are in [deadlock] because neither side will change its position.|雙方都不肯改變立場，會談陷入僵局。|victory;harmony
@@ -931,13 +964,16 @@ Both sides were hit, but neither side has [retaliated], and the ceasefire is hol
 The leader chose not to [retaliate] after the missile attack and asked for talks instead.|飛彈攻擊後，這位領袖選擇不報復，而是要求會談。|negotiate;ratify
 
 # ── 軍事與衝突 ──
-@war|n.|戰爭|1
+@war|n.|戰爭|1|film
 The [war] lasted six years and killed thousands of soldiers.|這場戰爭打了六年，造成數千名士兵死亡。|summit;ceasefire
 The two countries are at [war], and their armies are fighting along the border.|兩國正在交戰，雙方軍隊在邊境作戰。|peace;ceasefire
 Many families left the country when the [war] broke out.|戰爭爆發時，許多家庭離開了這個國家。|peace;treaty
 After the [war], the two sides signed a peace treaty.|戰後，雙方簽署了和平條約。|census;democracy
 The museum shows letters that soldiers wrote home during the [war].|博物館展出士兵在戰爭期間寫的家書。|referendum;inauguration
 The country declared [war] after its ships were attacked.|船艦遭到攻擊後，這個國家宣戰了。|peace;parole
+The film follows five soldiers during the last week of the [war].|這部電影描述五名士兵在戰爭最後一週的經歷。|concert;semester
+He plays a doctor who treats soldiers near the front line of the [war].|他飾演一位在戰爭前線附近救治士兵的醫生。|festival;election
+The [war] in the story ends when both armies agree to put down their weapons.|故事裡的戰爭在兩軍同意放下武器時結束。|concert;romance
 
 @civil war|n.|內戰|2
 The [civil war] divided the country into north and south for ten years.|這場內戰讓國家分裂成南北兩邊長達十年。|press conference;peace talks
@@ -947,13 +983,16 @@ Two million people fled abroad to escape the [civil war].|兩百萬人逃到國�
 The [civil war] ended when both sides agreed to share power.|雙方同意共享權力後，內戰結束了。|death penalty;approval rating
 The army split into two groups, and people feared a [civil war].|軍隊分裂成兩派，人們擔心會爆發內戰。|foreign aid;press conference
 
-@peace|n.|和平|1
+@peace|n.|和平|1|confuse
 The leader won a prize for bringing [peace] to the region after years of war.|這位領袖因為在多年戰爭後為該地區帶來和平而獲獎。|conflict;violence
 After the treaty was signed, the two countries lived in [peace] for fifty years.|條約簽署後，兩國和平相處了五十年。|conflict;exile
 The [peace] agreement ended ten years of fighting.|這項和平協議結束了十年的戰鬥。|victim;army
 Thousands marched in the streets, asking for [peace] and an end to the bombing.|數千人上街遊行，要求和平與停止轟炸。|weapon;unrest
 People are tired of war and want to live in [peace].|人們厭倦了戰爭，想過和平的生活。|poverty;exile
 The UN sent soldiers to keep the [peace] after the ceasefire.|停火後，聯合國派兵維持和平。|hostage;violence
+After ten years of war, the people wanted [peace].|歷經十年戰爭，人民渴望和平。|piece;pace
+The two countries signed a [peace] agreement and stopped fighting.|兩國簽署和平協議，停止了戰鬥。|piece;peach
+The dove is often used as a symbol of [peace].|鴿子常被用來象徵和平。|piece;pace
 
 @peacekeeping|n./adj.|維和（的）|3
 The UN sent 2,000 [peacekeeping] troops to watch over the ceasefire.|聯合國派出兩千名維和部隊監督停火。|rebel;smuggling
@@ -979,13 +1018,16 @@ The general inspected the [troops] before they left for the front line.|將軍�
 Enemy [troops] entered the city before dawn, carrying rifles.|敵軍在黎明前帶著步槍進入城市。|submarine;treaty
 More [troops] and tanks are moving toward the front line.|更多部隊和坦克正往前線移動。|civilian;voter
 
-@soldier|n.|軍人；士兵|1
+@soldier|n.|軍人；士兵|1|weather
 The [soldiers] marched in uniform past the president.|士兵穿著制服，列隊走過總統面前。|civilian;hostage
 A young [soldier] was wounded while guarding the base.|一名年輕士兵在守衛基地時受傷。|weapon;senator
 He became a [soldier] at eighteen and served in the army for ten years.|他十八歲從軍，在陸軍服役十年。|refugee;civilian
 Each [soldier] carries a rifle, a helmet and food for three days.|每名士兵都攜帶步槍、頭盔和三天份的食物。|civilian;hostage
 The [soldiers] were ordered to hold the bridge until help arrived.|士兵奉命守住橋梁，直到援軍抵達。|warship;tourist
 Families waited at the airport to welcome the [soldiers] home from the war.|家屬在機場等著迎接從戰場歸來的士兵。|ballot;enemy
+The army sent 500 [soldiers] to help clear mud from the flooded homes.|軍方派了五百名軍人協助清理淹水住家的泥巴。|tourist;singer
+In uniform and boots, the [soldiers] carried elderly villagers to safety after the landslide.|山崩後，穿著軍服軍靴的軍人把年長村民背到安全的地方。|patient;chef
+The young [soldier] left his army base to help with flood rescue.|那位年輕士兵離開軍營，去支援水災救援。|student;cashier
 
 @army|n.|陸軍；軍隊|1
 He joined the [army] and learned to drive a tank.|他加入陸軍，學會了開坦克。|navy;jury
@@ -1043,7 +1085,7 @@ The treaty limits the number of [nuclear] missiles each side can have.|條約限
 Experts from the UN visited the [nuclear] plant to check its uranium.|聯合國專家到核電廠檢查鈾料。|royal;juvenile
 A [nuclear] bomb could destroy a whole city in seconds.|一枚核彈可以在幾秒內摧毀整座城市。|rural;civil
 
-@drone|n.|無人機|2|sport,it
+@drone|n.|無人機|2|sport,it,expo
 A [drone] with a camera flew over the crowd and filmed the march.|一架有鏡頭的無人機飛過群眾上空，拍攝遊行。|tank;submarine
 No pilot is on board; the [drone] is controlled from the ground.|無人機上沒有飛行員，由地面人員操控。|warship;fighter jet
 The army used [drones] to watch the enemy from the air.|軍隊用無人機從空中監視敵人。|submarine;landmine
@@ -1056,6 +1098,9 @@ Flying a [drone] with a camera is a popular hobby, but you need a permit here.|�
 The [drone] follows a GPS route by itself and photographs the solar panels.|這台無人機會照 GPS 路線自動飛行，拍攝太陽能板。|forklift;laptop
 We use a small [drone] to inspect the factory roof, so nobody has to climb up.|我們用小型無人機檢查廠房屋頂，就不用派人爬上去。|submarine;webcam
 The battery lets the [drone] stay in the air for only 30 minutes.|電池只能讓無人機在空中停留 30 分鐘。|smartphone;crane
+A [drone] flew above the hall and filmed the crowd from the air.|一架無人機飛到展館上方，從空中拍攝人群。|forklift;projector
+The battery of this [drone] lasts thirty minutes, and then it must land.|這架無人機的電池能撐三十分鐘，之後就必須降落。|spotlight;microphone
+Farmers use this [drone] to spray their rice fields from ten meters up in the sky.|農民用這款無人機從十公尺高的空中為稻田噴灑藥劑。|forklift;projector
 
 @tank|n.|坦克車；（液體或氣體的）槽|1
 The [tank] rolled slowly down the street and pointed its gun at the building.|坦克緩緩駛過街道，把砲口對準那棟建築。|missile;submarine
@@ -1394,13 +1439,16 @@ Twelve countries sent [relief] to the victims of the earthquake.|十二個國家
 The charity runs a famine [relief] program that feeds 20,000 people a day.|這個慈善團體的饑荒救濟計畫每天供餐給兩萬人。|embargo;crime
 Disaster [relief] arrived too late because the roads were blocked.|由於道路中斷，災難救援太晚抵達。|victim;damage
 
-@charity|n.|慈善機構；慈善|2
+@charity|n.|慈善機構；慈善|2|weather
 The [charity] gives free meals to homeless people every night.|這個慈善機構每晚提供免費餐點給無家可歸的人。|jury;embassy
 She donated half of her prize money to a children's [charity].|她把一半獎金捐給一個兒童慈善機構。|jury;warship
 Volunteers at the [charity] collect old clothes for poor families.|這個慈善團體的志工替貧困家庭募集舊衣服。|embassy;regime
 The concert raised more than $50,000 for [charity].|這場音樂會為慈善募得五萬美元。|corruption;custody
 The [charity] depends on donations and does not make a profit.|這個慈善機構靠捐款運作，不以營利為目的。|census;gang
 He is known for his [charity] work with refugees.|他以幫助難民的慈善工作聞名。|drug;gang
+The [charity] collected blankets and food for the earthquake victims.|那個慈善機構為地震災民募集毛毯和食物。|casino;volcano
+We gave our old winter coats to a [charity] that helps poor families.|我們把舊的冬天外套捐給一個幫助貧困家庭的慈善機構。|restaurant;casino
+All the money from the concert goes to [charity] to help flood victims.|演唱會的所有收入都會捐作慈善，幫助水災災民。|tax;advertising
 
 @poverty|n.|貧窮|2
 About 10% of families live in [poverty] and cannot afford enough food.|大約百分之十的家庭生活貧困，買不起足夠的食物。|peace;luxury
@@ -1466,13 +1514,16 @@ Months of social [unrest] forced the president to resign.|數月的社會動盪�
 High youth unemployment often causes [unrest], as angry people go out onto the streets.|青年失業率高常常引發騷動，憤怒的人會走上街頭。|prosperity;stability
 Calm returned after two weeks of [unrest], and shops opened again.|動盪兩週後恢復平靜，商店重新營業。|peace;prosperity
 
-@strike#2|n./v.|罷工|2
+@strike#2|n./v.|罷工|2|news
 Train drivers are on [strike], so no trains are running today.|火車司機正在罷工，所以今天沒有火車行駛。|bail;duty
 The workers will go on [strike] if they do not get a pay rise.|如果沒有加薪，工人將會罷工。|parole;duty
 The [strike] ended after the company agreed to raise wages by 6%.|公司同意加薪百分之六後，罷工結束了。|election;inauguration
 Nurses voted to [strike] for better pay and shorter hours.|護理師投票決定罷工，爭取更好的薪資和更短的工時。|resign;testify
 Garbage piled up in the streets during the [strike] by city workers.|市府工人罷工期間，街上垃圾堆積如山。|inauguration;census
 Teachers have been [striking] since Monday, and classes are canceled.|老師們從星期一開始罷工，課程都取消了。|teach;testify
+Dock workers went on [strike] for higher pay, and ships could not unload.|碼頭工人為爭取加薪而罷工，船隻無法卸貨。|vacation;sale
+The [strike] at the car plant ended when the union accepted a 9% raise.|工會接受加薪 9% 後，汽車廠的罷工結束了。|merger;exhibition
+Pilots are threatening to [strike] unless the airline improves their working hours.|機師揚言罷工，除非航空公司改善工時。|celebrate;land
 
 @tear gas|n.|催淚瓦斯|3
 Police fired [tear gas] to break up the crowd.|警方發射催淚瓦斯驅散群眾。|front line;press conference
@@ -1658,7 +1709,7 @@ The country has the lowest [birth rate] in the world, with less than one child p
 High housing costs are one reason for the falling [birth rate].|高房價是出生率下降的原因之一。|exit poll;death penalty
 The [birth rate] rose slightly last year for the first time since 2010, and hospitals saw more newborns.|去年出生率自 2010 年以來首次小幅上升，醫院的新生兒變多了。|death toll;approval rating
 
-@elderly|adj./n.|年長的；老年人|2|family
+@elderly|adj./n.|年長的；老年人|2|family,med
 The city offers free bus rides to [elderly] people over seventy.|這座城市提供七十歲以上長者免費搭公車。|juvenile;armed
 Phone scams often target the [elderly], who may live alone.|電話詐騙常以可能獨居的老年人為目標。|military;youth
 More nurses are needed to care for the [elderly] in nursing homes.|養護中心需要更多護理師來照顧長者。|unborn;youth
@@ -1668,6 +1719,9 @@ Volunteers bring hot meals to [elderly] residents who cannot cook anymore.|志�
 My [elderly] parents are both over eighty, so I visit them every day.|我年邁的父母都超過八十歲，所以我每天去看他們。|newborn;pregnant
 The children sang for the [elderly] people at the nursing home.|孩子們為安養院的老人家唱歌。|teenage;newborn
 She takes care of an [elderly] aunt who can no longer walk by herself.|她照顧一位已經無法自己走路的年邁阿姨。|teenage;newborn
+The flu can be dangerous for [elderly] people over seventy.|流感對七十歲以上的年長者可能很危險。|teenage;newborn
+Please give this seat to the [elderly] man with white hair and a cane.|請把座位讓給那位滿頭白髮、拄著拐杖的老先生。|teenage;newborn
+A caregiver visits my [elderly] parents, who are both in their eighties.|照服員會來探視我年邁的父母，他們都八十多歲了。|newborn;unborn
 
 @gap|n.|差距；間隙|2
 The [gap] between rich and poor is getting wider every year.|貧富差距每年都在擴大。|treaty;ballot
@@ -1677,13 +1731,16 @@ Polls show that the [gap] between the two candidates has narrowed to one point.|
 There is a big [gap] between what politicians promise and what they do.|政治人物的承諾和實際作為有很大的落差。|treaty;alliance
 The generation [gap] shows in how parents and children use social media.|從父母和孩子使用社群媒體的方式就能看出代溝。|poverty;majority
 
-@housing#2|n.|住宅；住房|2
+@housing#2|n.|住宅；住房|2|home
 The city is building cheap public [housing] for low-income families.|這座城市正在為低收入家庭興建便宜的公共住宅。|defense;propaganda
 [Housing] prices have doubled in ten years, so many young people still live with their parents.|房價十年內漲了一倍，許多年輕人仍和父母同住。|border;privacy
 The refugees were given temporary [housing] until new homes could be built.|難民獲得臨時住所，直到新房子蓋好為止。|sentence;propaganda
 The candidate promised to build 100,000 [housing] units in four years.|這位候選人承諾四年內興建十萬戶住宅。|army;police
 Students say there is not enough affordable [housing] near the university.|學生表示大學附近負擔得起的住房不夠。|citizenship;testimony
 The mayor calls the lack of [housing] a crisis, as thousands have nowhere to live.|市長稱住房不足是一場危機，因為有數千人沒地方住。|crime;espionage
+Good [housing] near the subway is too expensive for many young couples.|捷運附近的好住宅對許多年輕夫妻來說太貴了。|furniture;insurance
+The company provides free [housing] for foreign workers, with two people in each room.|公司提供外籍員工免費住宿，兩人一間。|transportation;insurance
+The students complained about the poor [housing], including leaking roofs and broken heaters.|學生抱怨住宿環境很差，像是屋頂漏水、暖氣壞掉。|clothing;education
 
 @healthcare|n.|醫療照護；醫療保健|2
 Free [healthcare] means that nobody has to pay to see a doctor.|免費醫療表示沒有人需要付錢看醫生。|censorship;infrastructure
@@ -1704,15 +1761,18 @@ She studied [education] at university because she wanted to be a teacher.|她大
 His parents never finished school, so they wanted him to get a good [education].|他爸媽沒念完書，所以希望他受良好的教育。|classroom;textbook
 A good [education] gives children more choices when they grow up.|良好的教育讓孩子長大後有更多選擇。|homework;detention
 
-@pandemic|n.|（全球性）大流行病|2
+@pandemic|n.|（全球性）大流行病|2|med
 During the [pandemic], schools closed and people worked from home in almost every country.|疫情大流行期間，幾乎每個國家的學校都停課，人們在家工作。|election;monarchy
 The disease spread around the world and became a [pandemic].|這種疾病傳遍全世界，成為全球大流行。|famine;treaty
 Millions of people died in the flu [pandemic] of 1918.|數百萬人死於 1918 年的流感大流行。|coup;summit
 Countries should store masks now to prepare for the next [pandemic].|各國現在就應該儲備口罩，為下一次大流行做準備。|census;inauguration
 Travel almost stopped when the [pandemic] began and borders closed because of the virus.|病毒大流行開始、各國關閉邊境後，旅行幾乎停擺。|referendum;festival
 The vaccine helped to end the [pandemic] by protecting billions of people.|疫苗保護了數十億人，幫助終結這場大流行。|boycott;coup
+During the [pandemic], people all over the world wore masks and stayed home.|大流行病期間，全世界的人都戴口罩、待在家裡。|typhoon;concert
+The new virus spread to every continent and became a [pandemic].|這種新病毒擴散到各大洲，成了全球大流行病。|vaccine;drought
+Hospitals around the globe ran out of beds during the [pandemic].|大流行病期間，全球各地的醫院病床都不夠用。|recession;festival
 
-@privacy|n.|隱私|2|family,it
+@privacy|n.|隱私|2|family,it,call
 The new law protects your [privacy] by limiting what data companies can collect.|新法限制公司可以蒐集的資料，藉此保護你的隱私。|poverty;propaganda
 The actor asked the media to respect his family's [privacy] and stop taking photos.|這位演員要求媒體尊重他家人的隱私，不要再拍照。|poverty;crime
 Reading someone's messages without permission is a violation of [privacy].|未經許可看別人的訊息是侵犯隱私。|democracy;citizenship
@@ -1725,6 +1785,9 @@ Don't read your son's messages; he has a right to [privacy].|別看你兒子的�
 Before you install the app, read its [privacy] policy to see what data it collects.|安裝 app 之前，先看它的隱私權政策，了解它會收集哪些資料。|weather;refund
 To protect the workers' [privacy], the camera software blurs every face.|為了保護員工隱私，攝影機軟體會把每張臉模糊處理。|bandwidth;salary
 Do not paste customer names into the chatbot, because of [privacy] rules.|因為隱私規定，不要把客戶姓名貼進聊天機器人。|copyright;latency
+I closed the door for [privacy] before I called my doctor.|打電話給醫生之前，我先關上門以保有隱私。|delivery;exercise
+To protect your [privacy], this call will not be recorded.|為了保護您的隱私，這通電話不會錄音。|ringtone;battery
+There is no [privacy] on the bus, so don't give your card number over the phone.|公車上沒有隱私，所以別在電話中說出你的卡號。|noise;charger
 
 @censorship|n.|（言論、媒體）審查制度|3
 Because of [censorship], newspapers could not print stories that criticized the regime.|因為審查制度，報紙不能刊登批評當權者的報導。|democracy;publicity
@@ -1742,13 +1805,16 @@ A free [media] can criticize the government in its articles and broadcasts.|自�
 The trial attracted a lot of [media] attention, with cameras waiting outside the court every day.|這場審判引起媒體高度關注，每天都有攝影機在法院外守候。|medical;military
 The state controls the [media], so TV news shows only good things about the regime.|國家控制媒體，所以電視新聞只播當權者好的一面。|jury;weather
 
-@headline|n.|（新聞）標題；頭條|2
+@headline|n.|（新聞）標題；頭條|2|news
 The [headline] on the front page said, "Peace at Last."|頭版標題寫著「和平終於到來」。|ballot;verdict
 The scandal in the palace made [headlines] around the world.|這起王室醜聞登上世界各地的新聞頭條。|sentence;treaty
 Many people read only the [headline] and not the whole article.|許多人只看標題，不看整篇文章。|ballot;verdict
 The editor changed the [headline] because it was too long for the page.|編輯改了標題，因為它太長，版面放不下。|reporter;oath
 Here are tonight's [headlines]: two countries sign a peace deal, and gas prices fall.|今晚的頭條新聞：兩國簽署和平協議，油價下跌。|petition;warrant
 The [headline] was printed in big letters: "President Resigns."|標題以大字印著「總統辭職」。|reporter;census
+The sudden collapse of the bank made [headlines] around the world.|那家銀行突然倒閉，登上全世界的頭條。|dividend;furniture
+I read only the [headline], not the whole article.|我只看了標題，沒有看完整篇文章。|recipe;receipt
+The newspaper printed the [headline] "Markets Crash" in huge letters across the front page.|報紙在頭版用超大字印出「市場崩盤」的標題。|editor;reporter
 
 @breaking news|n.|突發新聞；最新消息|2
 We interrupt this program for [breaking news]: a strong earthquake has just hit the coast.|我們中斷節目插播最新消息：沿海剛發生強烈地震。|exit poll;public opinion
@@ -1772,13 +1838,16 @@ The awards ceremony will be [broadcast] in sixty countries at the same time.|頒
 The first [broadcast] of the show had only 2,000 viewers.|這個節目首播只有兩千名觀眾。|rehearsal;audition
 The radio station [broadcasts] classical music from midnight until six.|這個電台從午夜到六點播送古典音樂。|compose;rehearse
 
-@reporter|n.|記者|1
+@reporter|n.|記者|1|news
 A [reporter] asked the mayor why the project was late.|一名記者問市長計畫為什麼延誤。|headline;hostage
 The [reporter] is standing outside the court with the latest news.|記者正站在法院外，為您帶來最新消息。|suspect;prisoner
 [Reporters] from ten newspapers waited outside the hospital for news.|十家報社的記者在醫院外等候消息。|headline;juror
 As a war [reporter], she sends stories from the front line to her TV station.|身為戰地記者，她從前線把報導傳回電視台。|crime;veteran
 The [reporter] wrote an article about poor working conditions in the mines.|這名記者寫了一篇關於礦場惡劣工作環境的報導。|thief;bodyguard
 "No comment," the lawyer told the [reporters] and their cameras.|律師對記者和攝影機說：「不予置評。」|burglar;jury
+A [reporter] asked the CEO why the company had cut so many jobs.|一名記者問執行長，公司為什麼裁掉這麼多職位。|headline;newspaper
+The [reporter] interviewed twenty workers before she wrote the story.|那名記者寫報導之前，訪問了二十名工人。|cashier;reader
+[Reporters] waited outside the court with cameras to question the banker.|記者帶著相機在法院外等著訪問那名銀行家。|headline;prisoner
 
 @coverage#2|n.|（新聞）報導|3
 The TV station will provide live [coverage] of the election all night.|這家電視台將整晚現場報導選情。|victory;turnout
@@ -1967,13 +2036,22 @@ A free press helps ensure the [accountability] of those in power.|新聞自由�
 Police [accountability] improved after officers were required to wear cameras.|規定警察配戴攝影機後，警方更能為執法行為負責。|brutality;corruption
 
 # ── 犯罪與司法 ──
-@police|n.|警方；警察|1
+@police|n.|警方；警察|1|travel,car,film
 The [police] arrested two men for stealing cars last night.|警方昨晚因偷車案逮捕了兩名男子。|jury;army
 If you see the missing boy, please call the [police].|如果您看到這名失蹤的男孩，請打電話報警。|jury;parliament
 The [police] are looking for a white van that was seen near the bank.|警方正在尋找一輛在銀行附近出現過的白色廂型車。|embassy;court
 A [police] car with flashing lights blocked the road after the crash.|車禍後，一輛閃著燈的警車擋住道路。|tax;witness
 The victim reported the theft to the [police] and described the thief.|被害人向警方報案，並描述了小偷的長相。|navy;parliament
 The [police] stopped the driver and gave him a ticket for speeding.|警方攔下駕駛，開了一張超速罰單。|court;jury
+Report the stolen passport to the [police] and ask for a copy of the report.|護照被偷要向警方報案，並索取報案證明副本。|pharmacy;waiter
+The [police] stopped our car and checked my driver's license.|警察攔下我們的車，檢查我的駕照。|waiter;tourist
+In Taiwan, call 110 if you need the [police].|在台灣，需要警察時請撥 110。|doctor;taxi
+The [police] stopped him for driving through a red light and checked his license.|警察因為他闖紅燈把他攔下來，並檢查他的駕照。|passenger;pedestrian
+After the crash, we called the [police] and didn't move the cars until officers arrived.|車禍後我們報了警，在警察到之前都沒有移動車子。|tourist;pedestrian
+My car was stolen last night, so I went to report it to the [police].|我的車昨晚被偷了，所以我去向警方報案。|weather station;audience
+In the first scene, the [police] find a body and begin to look for the killer.|在第一場戲裡，警方發現一具屍體，開始追查兇手。|audience;choir
+The thief drives the wrong way down the highway while the [police] chase him with sirens on.|小偷在高速公路上逆向行駛，警察開著警笛追他。|critic;choir
+She plays a [police] officer who arrests her own brother for robbery.|她飾演一名警察，因搶案逮捕了自己的弟弟。|post;bank
 
 @detective|n.|警探；偵探|2|film
 The [detective] looked for clues at the scene of the murder.|警探在命案現場尋找線索。|juror;hostage
@@ -2046,45 +2124,66 @@ The film begins with a [murder] on a train: a rich man is found stabbed.|電影�
 In the last episode, we learn that his own brother [murdered] him.|到了最後一集，我們才知道是他親兄弟謀殺了他。|rescue;applaud
 There are ten guests, one [murder], and no way off the island.|十位客人、一起謀殺案，而且無法離開小島。|cameo;audition
 
-@robbery|n.|搶劫；搶案|2
+@robbery|n.|搶劫；搶案|2|confuse
 Two men with guns carried out a [robbery] at the bank.|兩名持槍男子在銀行犯下搶案。|scandal;verdict
 During the [robbery], the staff were told to lie on the floor and hand over the cash.|搶案發生時，員工被要求趴在地上並交出現金。|recount;embezzlement
 He was arrested for armed [robbery] after he pointed a gun at a shop owner.|他拿槍指著店老闆，因持械搶劫被捕。|bribery;fraud
 The gang got away with two million dollars in a train [robbery].|這個幫派在一起火車搶案中搶走兩百萬美元。|strike;verdict
 The jewelry store was closed after a [robbery] in which masked men threatened the clerk.|蒙面男子威脅店員搶劫後，這家珠寶店暫停營業。|referendum;bribery
 Nobody was hurt in the [robbery], but the thieves pulled a knife and took all the cash.|搶案中沒有人受傷，但歹徒亮刀搶走了所有現金。|election;tax evasion
+Two men with guns were arrested for the bank [robbery].|兩名持槍男子因銀行搶案被捕。|robber;recovery
+The [robbery] took only three minutes; they pointed a gun at the clerk and ran off with the cash.|這起搶案只花了三分鐘，他們用槍指著店員，然後帶著現金逃跑。|robber;delivery
+He spent ten years in prison for armed [robbery].|他因持械搶劫入獄十年。|robber;recovery
 
-@burglary|n.|入室竊盜|3
+@burglary|n.|入室竊盜|3|confuse
 There was a [burglary] at our neighbor's house while they were on vacation.|鄰居度假時，家裡遭小偷闖空門。|coup;fraud
 The [burglary] happened at night; someone broke a window and climbed in.|這起竊案發生在夜裡，有人打破窗戶爬進屋內。|summit;bribery
 Good locks and lights can help prevent [burglary].|好的門鎖和燈光有助於防止闖空門。|bribery;tax evasion
 Police say that most [burglaries] happen when no one is home.|警方表示，大多數竊賊都是趁沒人在家時闖空門。|kidnapping;bribery
 He was charged with [burglary] for breaking into an office and stealing computers.|他闖入辦公室偷電腦，被控入室竊盜。|murder;bribery
 After the [burglary], the family installed cameras and changed the locks.|遭竊後，這家人裝了監視器並換了門鎖。|election;verdict
+The [burglary] took place while the family was away on vacation.|這起竊案發生在那家人外出度假期間。|burglar;library
+Lock all your windows at night to prevent a [burglary].|晚上把窗戶都鎖好，以防小偷闖入行竊。|burger;library
+Police said the [burglary] happened at night, and the back door was broken open.|警方表示，竊案發生在夜間，後門被人撬開。|burglar;burger
 
-@theft|n.|竊盜；偷竊|2
+@theft|n.|竊盜；偷竊|2|travel,confuse
 He reported the [theft] of his bicycle to the police.|他向警方報案說腳踏車被偷。|murder;arrest
 The store uses cameras to prevent [theft] by customers.|這家店用監視器防止顧客偷竊。|murder;censorship
 Identity [theft] happens when someone uses your personal data without permission.|身分盜用是指有人未經許可使用你的個人資料。|asylum;treason
 Car [theft] is common here, so always lock your doors.|這裡常有汽車失竊，所以一定要鎖好車門。|bribery;census
 The worker was fired for the [theft] of tools from the factory.|這名工人因為偷竊工廠的工具而被解僱。|bribery;murder
 After the [theft] of the painting, the museum hired more guards.|畫作失竊後，博物館增聘了警衛。|arrest;verdict
+Report the [theft] to the police if someone steals your bag.|如果有人偷了你的包包，要向警方報案。|delay;refund
+Bag [theft] is common on this beach, so don't leave your things alone.|這個海灘常發生包包竊案，所以不要把東西放著沒人看。|weather;repair
+My insurance covers [theft], so they paid for the camera that was stolen from my room.|我的保險有涵蓋竊盜，所以他們賠償了我在房裡被偷的相機。|pregnancy;late checkout
+She reported the [theft] of her bicycle to the police.|她向警方報案，說腳踏車被偷了。|thief;threat
+The museum added cameras to prevent [theft].|博物館加裝攝影機以防竊盜。|thief;thirst
+The insurance pays for loss by [theft], but only if the car was locked.|車輛失竊的損失保險會理賠，但前提是車子有上鎖。|thief;threat
 
-@thief|n.|小偷；竊賊|1
+@thief|n.|小偷；竊賊|1|travel,confuse
 A [thief] took my wallet on the crowded bus.|小偷在擁擠的公車上偷了我的皮夾。|judge;hostage
 The [thief] climbed in through the window and stole the jewels.|小偷從窗戶爬進來偷走珠寶。|juror;detective
 Police caught the [thief] with the stolen phones in his bag.|警方抓到這名小偷，他包包裡有贓物手機。|victim;lawyer
 Car [thieves] can open the door in less than a minute.|偷車賊不到一分鐘就能打開車門。|voter;victim
 The museum's cameras filmed the [thief] taking the painting.|博物館的監視器拍到小偷拿走畫作。|hostage;juror
 The [thief] gave back the money and said he was sorry for stealing it.|小偷歸還了錢，並為偷竊道歉。|witness;judge
+A [thief] broke the car window and took our bags.|小偷打破車窗，拿走了我們的包包。|mechanic;tourist
+The police caught the [thief] who had stolen passports from three hotels.|警方抓到在三家飯店偷護照的小偷。|victim;lawyer
+Don't leave your phone on the café table, or a [thief] will grab it and run.|不要把手機放在咖啡廳桌上，否則小偷會抓了就跑。|chef;dentist
+The [thief] climbed in through the window and took my laptop.|小偷從窗戶爬進來，拿走了我的筆電。|theft;thirst
+Stop that [thief]! He stole my bag!|抓住那個小偷！他偷了我的包包！|theft;burglary
+A [thief] took my wallet on the crowded train.|擁擠的火車上，有個小偷偷走了我的錢包。|theft;robbery
 
-@fraud|n.|詐欺；詐騙|2
+@fraud|n.|詐欺；詐騙|2|news
 He was sent to prison for [fraud] after he sold land that did not exist.|他販賣不存在的土地，因詐欺入獄。|murder;asylum
 The bank called me about possible credit card [fraud], because someone had bought a TV in my name.|銀行打電話告訴我信用卡可能遭盜刷，因為有人用我的名義買了電視。|violence;arson
 Phone [fraud] is growing: callers pretend to be police officers and ask for money.|電話詐騙越來越多，打來的人假裝是警察要錢。|murder;violence
 The company's owner was accused of [fraud] for lying to investors about its profits.|這家公司的老闆對投資人謊報獲利，被控詐欺。|arson;kidnapping
 Election [fraud], such as voting twice, is rare in this country.|重複投票之類的選舉舞弊在這個國家很少見。|turnout;murder
 Insurance [fraud] costs millions: people claim money for accidents that never happened.|保險詐欺造成數百萬損失，有人為從未發生的意外申請理賠。|poverty;violence
+The accountant was jailed for [fraud] after he reported sales that never happened.|那名會計虛報從未發生的銷售，因詐欺入獄。|overtime;bankruptcy
+Online [fraud] is rising, and many victims have sent money to fake shops.|網路詐騙越來越多，許多受害者把錢匯給假商店。|education;banking
+The firm's huge profits were a [fraud]; in reality it was losing money.|那家公司的龐大獲利是一場騙局，實際上一直在虧損。|success;bargain
 
 @smuggle|v.|走私；偷運|3
 They tried to [smuggle] cigarettes across the border in a truck of vegetables.|他們企圖把香菸藏在蔬菜卡車裡走私過境。|deport;ban
@@ -2584,29 +2683,41 @@ The missile crossed the [airspace] of two countries before it fell into the sea.
 Airlines are avoiding the [airspace] over the war zone because of missiles.|因為有飛彈，航空公司都避開戰區上空的空域。|front line;landmine
 
 # ── 新聞常用說法 ──
-@allegedly|adv.|據稱；涉嫌|3
+@allegedly|adv.|據稱；涉嫌|3|adv
 The man [allegedly] stole $10,000, but it has not been proved in court.|這名男子涉嫌偷走一萬美元，但尚未經法院證實。|unanimously;officially
 She was arrested for [allegedly] threatening a neighbor; she says it never happened.|她涉嫌威脅鄰居而被捕，她說根本沒這回事。|legally;peacefully
 The official [allegedly] took bribes for years, according to a newspaper report.|根據報紙報導，這名官員涉嫌收賄多年。|legally;peacefully
 Two officers [allegedly] beat a prisoner, and an investigation has begun to find out if it is true.|兩名警察涉嫌毆打囚犯，調查已展開以釐清真相。|unanimously;officially
 The hackers [allegedly] worked for a foreign government, but there is no clear proof.|據稱這些駭客替外國政府工作，但沒有明確證據。|proudly;legally
 The driver was [allegedly] using his phone when he hit the bus; his lawyer denies it.|據稱駕駛撞上公車時正在用手機，他的律師否認。|peacefully;unanimously
+He [allegedly] stole the money, but the police have no proof yet.|他涉嫌偷了那筆錢，但警方還沒有證據。|legally;politely
+The driver was [allegedly] drunk, though he denies it and no test was done.|據稱駕駛當時喝醉了，不過他否認，也沒有做酒測。|proudly;kindly
+Two men who [allegedly] set the fire will go on trial next month.|兩名涉嫌縱火的男子下個月將出庭受審。|kindly;rarely
 
-@reportedly|adv.|據報導|3
+@reportedly|adv.|據報導|3|adv
 The two leaders [reportedly] met in secret, but neither government has confirmed it.|據報導兩位領袖曾祕密會面，但雙方政府都沒有證實。|publicly;officially
 The company will [reportedly] cut 2,000 jobs, a person close to the matter says.|據報導，該公司將裁員兩千人，消息來自知情人士。|unanimously;peacefully
 At least ten people were [reportedly] killed, although the number is not official yet.|據報導至少十人死亡，不過數字尚未獲官方證實。|peacefully;proudly
 The prince is [reportedly] planning to marry next spring, according to two newspapers.|根據兩家報紙，王子據報計劃明年春天結婚。|formerly;unanimously
 He was [reportedly] paid a million dollars for the interview, but he will not say how much.|據報導，他受訪獲得一百萬美元報酬，但他不願透露金額。|peacefully;publicly
 The rebels [reportedly] control the airport, but journalists cannot go there to check.|據報導叛軍控制了機場，但記者無法前往查證。|unanimously;legally
+The actor has [reportedly] left the country, but his family will not confirm it.|據報導這位演員已經出國，但家人不願證實。|politely;gradually
+The company is [reportedly] planning to cut jobs, according to two local newspapers.|據兩家地方報紙報導，這家公司打算裁員。|personally;accidentally
+Ten people were [reportedly] trapped, but officials have not checked the number yet.|據報導有十人受困，但官方尚未核實人數。|exactly;precisely
 
-@amid|prep.|在…之中；在…的情況下|3
+@amid|prep.|在…之中；在…的情況下|3|news,prep
 The minister resigned [amid] growing criticism of his spending.|這位部長在支出備受批評的聲浪中辭職。|until;without
 Schools were closed [amid] fears that the flu would spread.|在流感恐將擴散的憂慮下，學校停課。|toward;until
 Oil prices jumped [amid] rising tension in the region.|在該地區緊張升高的情況下，油價大漲。|without;toward
 The talks began [amid] tight security, with police on every corner.|會談在嚴密戒備中展開，每個角落都有警察。|toward;without
 She was elected [amid] hopes that she would bring change.|在人們期盼她帶來改變之際，她當選了。|toward;until
 The army was sent to the capital [amid] reports of a planned coup.|在傳出有人計劃政變之際，軍隊被派往首都。|until;beyond
+Stocks fell [amid] fears that the war would spread to other countries.|外界擔心戰爭會擴散到其他國家，股市因此下跌。|despite;until
+The airline cut 2,000 jobs [amid] a sharp fall in travel demand.|在旅遊需求大減的情況下，那家航空公司裁減了 2,000 個職位。|despite;without
+The CEO stepped down [amid] an investigation into missing funds.|在資金失蹤案的調查期間，執行長下台了。|toward;except
+The head of the club resigned [amid] growing criticism.|在越來越多的批評聲中，俱樂部會長辭職了。|into;beyond
+They found the ring [amid] the ruins of the old house.|他們在老房子的廢墟中找到那枚戒指。|during;versus
+Prices jumped [amid] fears of a rice shortage.|在擔心缺米的情況下，價格大漲。|within;beyond
 
 @unprecedented|adj.|史無前例的；空前的|3
 The storm caused [unprecedented] damage; nothing like it had been seen before.|這場暴風雨造成前所未見的損害。|minor;typical
@@ -2663,3 +2774,385 @@ The court [dismissed] his appeal, so he must go to prison.|法院駁回他的上
 The minister [dismissed] the criticism, saying it was not worth answering.|部長對批評不予理會，表示不值得回應。|welcome;accept
 Do not [dismiss] the warning; the danger is real.|不要對警告置之不理，危險是真的。|trust;issue
 All charges against her were [dismissed], and she was free to go.|對她的所有指控都遭駁回，她可以自由離開。|prove;file
+
+@country|n.|國家|1|travel
+The two [countries] share a border and signed a trade agreement last week.|這兩個國家接壤，上週簽了貿易協定。|company;continent
+The president of the [country] will visit three neighboring nations next month.|該國總統下個月將訪問三個鄰國。|village;family
+You need a passport and a visa to enter the [country].|你需要護照和簽證才能入境這個國家。|stadium;village
+The [country] has its own army, flag, and currency.|這個國家有自己的軍隊、國旗和貨幣。|suburb;company
+More than sixty [countries] sent delegates to the climate summit.|超過六十個國家派代表參加氣候高峰會。|continent;planet
+She left her home [country] during the war and was granted asylum abroad.|她在戰爭期間離開祖國，在國外獲得庇護。|address;game
+Japan was the first foreign [country] I ever visited.|日本是我去過的第一個外國。|city;street
+You need a visa to enter that [country], so apply before you buy a plane ticket.|進入那個國家需要簽證，所以買機票前要先申請。|village;hotel
+We crossed the border by train and woke up in a different [country].|我們搭火車越過國界，醒來時已經在另一個國家。|seat;room
+
+@world|n.|世界|1
+The virus spread from one city to every continent in the [world] within months.|病毒在幾個月內從一座城市傳到世界各大洲。|nation;neighborhood
+About eight billion people live in the [world] today.|今天世界上約有八十億人。|capital;continent
+Leaders from around the [world] flew in from five continents for the summit.|世界各國領袖從五大洲飛來參加高峰會。|province;building
+It is the largest country in the [world], bigger than any other on Earth.|它是世界上最大的國家，比地球上任何國家都大。|city;region
+Pictures of the disaster were seen all over the [world], from Asia to South America.|災難的畫面傳遍全世界，從亞洲到南美洲都看得到。|village;province
+The pilot flew around the [world] alone, crossing every ocean in ninety days.|那位飛行員獨自環繞世界飛行，九十天內飛越每一座海洋。|airport;island
+
+@people|n.|人；人們|1
+Thousands of [people] marched through the capital to demand higher wages.|數千人在首都遊行，要求提高工資。|vehicle;building
+The bridge collapse killed three [people] and injured eleven others.|那起橋梁坍塌造成三人死亡、十一人受傷。|tree;truck
+Many [people] in the region speak two languages at home.|該地區許多人在家裡說兩種語言。|river;factory
+Young [people] are less likely to vote than their grandparents, the survey found.|調查發現，年輕人比祖父母輩更不常投票。|animal;company
+How many [people] lost their jobs when the factory closed?|工廠關閉時，有多少人失去工作？|machine;product
+The new law affects [people] who are over sixty-five and live alone.|新法影響的是六十五歲以上的獨居者。|city;pet
+
+@language|n.|語言|1
+The country has two official [languages], so road signs are written in both.|這個國家有兩種官方語言，所以路標兩種都寫。|currency;border
+Only two hundred elderly villagers still speak the [language] fluently.|只剩兩百名年長村民還能流利地說這種語言。|music;religion
+The speech was translated into six [languages] for the foreign reporters.|演說被翻譯成六種語言，供外國記者使用。|currency;passport
+Newcomers can take free classes to learn the grammar of the local [language].|新移民可以免費上課，學習當地語言的文法。|law;cuisine
+The two leaders spoke through an interpreter because they don't share a common [language].|兩位領袖透過口譯員交談，因為他們沒有共同的語言。|border;enemy
+Children in the border town grow up speaking the [languages] of both countries.|這個邊境小鎮的孩子從小就說兩國的語言。|flag;border
+
+@Asia|n.|亞洲|1
+Japan, Vietnam, and Thailand are all countries in [Asia].|日本、越南和泰國都是亞洲國家。|Europe;Africa
+[Asia] is the largest continent and has more than half of the world's population.|亞洲是最大的洲，擁有全球一半以上的人口。|Europe;Antarctica
+The highest mountain on Earth is in [Asia], on the border of Nepal.|地球上最高的山位於亞洲，在尼泊爾邊境。|Africa;South America
+The airline flies across the Pacific from California to Tokyo, Seoul, and other cities in [Asia].|這家航空公司橫越太平洋，從加州飛往東京、首爾和其他亞洲城市。|South America;Europe
+Korea, Taiwan, and Japan lie in the eastern part of [Asia].|韓國、台灣和日本位於亞洲東部。|Australia;Africa
+Leaders from Southeast [Asia] met in Bangkok to discuss trade between their countries.|東南亞各國領袖在曼谷開會，討論彼此之間的貿易。|Europe;Africa
+
+@Europe|n.|歐洲|1
+France, Germany, and Italy are among the largest economies in [Europe].|法國、德國和義大利名列歐洲最大的經濟體。|Asia;Africa
+Many countries in [Europe] use the euro as their common currency.|許多歐洲國家使用歐元作為共同貨幣。|Asia;South America
+She traveled through [Europe] by train, stopping in Paris, Vienna, and Rome.|她搭火車遊歐洲，途中停留巴黎、維也納和羅馬。|Asia;Australia
+Northern [Europe], including Sweden and Finland, has long and dark winters.|北歐包括瑞典和芬蘭，冬天漫長又昏暗。|Africa;Asia
+Spain is in the southwest of [Europe], across the sea from Morocco.|西班牙位於歐洲西南部，和摩洛哥隔海相望。|Africa;South America
+Our German supplier can truck the parts anywhere in [Europe], from Poland to Portugal.|我們的德國供應商可以用卡車把零件送到歐洲任何地方，從波蘭到葡萄牙。|Asia;North America
+
+@kill|v.|殺死|1
+The explosion [killed] four workers, and their families are planning the funerals.|爆炸造成四名工人死亡，家屬正在籌備葬禮。|rescue;hire
+The earthquake [killed] more than two hundred people, according to the latest death toll.|根據最新死亡人數統計，地震奪走兩百多條人命。|elect;protect
+Police say the man used a knife to [kill] his neighbor and then hid the body.|警方說，那名男子用刀殺害鄰居後藏屍。|greet;rescue
+The disease can [kill] a patient within days if it isn't treated.|這種疾病如果不治療，幾天內就可能致命。|cure;hire
+Nobody was [killed] in the attack, but nine people were wounded.|這次攻擊沒有人喪命，但有九人受傷。|elect;invite
+Landmines still [kill] farmers years after a war has ended.|戰爭結束多年後，地雷仍會奪走農民的性命。|feed;employ
+
+@fight|v./n.|打架；戰鬥；對抗|1
+The soldiers were ordered to [fight] until the last enemy tank was destroyed.|士兵奉命戰鬥到最後一輛敵軍坦克被摧毀為止。|surrender;sleep
+Two fans got into a [fight] after the match, and one had his nose broken.|兩名球迷賽後打了起來，其中一人鼻梁被打斷。|taxi;friendship
+Health workers are [fighting] the disease with vaccines and clean water.|衛生人員正用疫苗和乾淨的水對抗這種疾病。|spread;welcome
+The rebels laid down their weapons and promised never to [fight] again.|叛軍放下武器，承諾不再戰鬥。|farm;vote
+Police arrested six men who were [fighting] with sticks outside a bar.|警方逮捕了六名在酒吧外持棍打架的男子。|dance;cook
+The city hired more inspectors in its [fight] against corruption.|市府增聘稽查員，以對抗貪腐。|election;agreement
+
+@enemy|n.|敵人|1
+The soldiers hid in the forest because the [enemy] was firing at them.|士兵躲在森林裡，因為敵人正在向他們開火。|ally;civilian
+The two countries were once [enemies] at war, but now they are close friends.|這兩國曾是交戰的敵人，現在卻是密切的朋友。|partner;ally
+Our troops captured several [enemy] tanks after a long battle.|我軍在長時間戰鬥後俘獲數輛敵軍坦克。|allied;civilian
+He was accused of selling military secrets to the [enemy] during the war.|他被控在戰爭期間把軍事機密賣給敵人。|orphan;voter
+The general studied the [enemy]'s position before he ordered the attack on them.|將軍研究敵軍的位置後，才下令攻擊他們。|ally;reporter
+In peace talks, you have to sit down with your [enemy], not only with your friends.|和談時你必須和敵人坐下來談，不能只和朋友談。|supporter;ally
+
+@threat|n.|威脅|2
+The school closed for the day after it received a bomb [threat] by phone.|學校接到電話炸彈威脅後，當天停課。|promise;defense
+Rising sea levels are a serious [threat] to small islands, which could disappear.|海平面上升對小島是嚴重威脅，它們可能會消失。|benefit;solution
+The army sees the new missiles across the border as a [threat] to its security.|軍方認為邊境對面的新飛彈威脅到國家安全。|gift;benefit
+He sent death [threats] to a judge and was arrested the next day.|他向一名法官發出死亡威脅，隔天就被逮捕。|penalty;toll
+The company did not give in to the hackers' [threat] to publish its customer data.|該公司沒有屈服於駭客公開客戶資料的威脅。|apology;gift
+Cheap imports are a [threat] to local farmers, many of whom may lose their farms.|廉價進口品威脅到當地農民，許多人可能失去農場。|benefit;relief
+
+@truth|n.|真相；事實|2|film
+The witness swore to tell the [truth] and not to lie in court.|證人宣誓在法庭上說實話，不說謊。|rumor;joke
+Families of the victims want to know the [truth] about what caused the crash.|罹難者家屬想知道墜機原因的真相。|lie;gossip
+Reporters check their facts because readers expect the [truth], not rumors.|記者會查證事實，因為讀者要的是真相，不是謠言。|gossip;propaganda
+After years of denying it, the official finally admitted the [truth].|否認多年後，那名官員終於承認事實。|innocence;ballot
+There is no [truth] in the claim that the bridge is closed; cars are crossing it now.|橋已封閉的說法並不屬實，現在還有車在過橋。|error;doubt
+An independent commission was set up to find out the [truth] behind the disappearances.|當局成立獨立委員會，查明失蹤案背後的真相。|budget;fiction
+In the last scene, she stops lying and finally tells her husband the [truth].|在最後一場戲，她不再說謊，終於告訴丈夫真相。|joke;excuse
+The detective doesn't believe the witness and keeps looking for the [truth] about the murder.|偵探不相信證人，持續追查命案的真相。|rumor;applause
+The [truth] is that the actor didn't quit, as he claimed; he was fired.|事實是，那位演員並不像他說的那樣主動辭演，而是被開除。|excuse;script
+
+@escape|v./n.|逃脫；逃離|2
+Three prisoners [escaped] through a tunnel, and police are searching for them.|三名囚犯從地道逃脫，警方正在搜捕。|surrender;confess
+The family [escaped] from the burning house by climbing out of a window.|這家人從窗戶爬出來，逃離著火的房子。|benefit;suffer
+Thousands crossed the border to [escape] the fighting in their hometown.|數千人越過邊境，以逃離家鄉的戰火。|join;celebrate
+The robbers made their [escape] in a white van before the police arrived.|搶匪在警察抵達前，搭一輛白色廂型車逃走了。|arrest;apology
+Guards locked every gate so that the suspect could not [escape] from the building.|警衛鎖上所有大門，讓嫌犯無法逃出大樓。|benefit;vote
+The hostage [escaped] while her kidnappers were asleep and ran to a farm for help.|人質趁綁匪睡著時逃脫，跑到農場求救。|surrender;faint
+
+@hide|v.|躲藏；隱藏|2
+The family had to [hide] in the basement so that the soldiers wouldn't find them.|這家人不得不躲在地下室，以免被士兵發現。|march;shout
+He tried to [hide] the stolen money under the floor, but police found it.|他想把贓款藏在地板下，但還是被警方找到。|spend;count
+The fugitive [hid] in a cave for two weeks before he was discovered.|那名逃犯在山洞裡躲了兩週才被發現。|protest;shout
+The mayor has nothing to [hide], so she will publish all her bank records.|市長沒有什麼好隱瞞的，所以會公開所有銀行紀錄。|reveal;vote
+Officials were accused of [hiding] the true number of deaths from the public.|官員被指控向大眾隱瞞真正的死亡人數。|publish;announce
+She wore a mask to [hide] her face so that no one would recognize her.|她戴口罩遮住臉，這樣就沒有人認得出她。|show;wash
+
+@ruin|v./n.|毀掉；廢墟|2
+The flood [ruined] the rice crop, and farmers had nothing to sell this year.|洪水毀了稻作，農民今年沒有東西可賣。|improve;plant
+The scandal [ruined] his career, and he never worked in politics again.|那起醜聞毀了他的事業，他再也沒有從政。|launch;boost
+After months of bombing, the old town lay in [ruins], with no building left standing.|經過數月轟炸，老城區成了一片廢墟，沒有一棟建築完好。|bloom;order
+Heavy rain [ruined] the outdoor ceremony, and all the guests went home early.|大雨毀了戶外典禮，賓客全都提早回家。|improve;organize
+Tourists visit the [ruins] of a temple that was destroyed 2,000 years ago.|遊客參觀一座兩千年前被毀的神廟遺跡。|opening;copy
+A false accusation can [ruin] a person's good name in a single day.|不實的指控可能在一天之內毀掉一個人的名聲。|protect;earn
+
+@public safety|n.|公共安全|2
+The unsafe bridge was closed to protect [public safety].|為了維護公共安全，那座危橋已經封閉。|public opinion;free speech
+Officials canceled the fireworks because high winds were a risk to [public safety].|因為強風危及公共安全，官員取消了煙火。|public transport;foreign policy
+In the interest of [public safety], the city banned the sale of the dangerous heaters.|基於公共安全，市府禁止販售那款危險的暖氣機。|national holiday;public debt
+The police chief says more street lights will improve [public safety] at night.|警察局長說，增加路燈能改善夜間的公共安全。|birth rate;public debt
+A gas leak near the school is a serious [public safety] issue, so the area was evacuated.|學校附近瓦斯外洩是嚴重的公共安全問題，因此該區已疏散。|public opinion;foreign trade
+Firefighters and police officers work every day to ensure [public safety].|消防員和警察每天努力確保公共安全。|foreign trade;public opinion
+
+@law enforcement|n.|執法（單位）|2
+[Law enforcement] arrested four suspects after a three-week investigation.|執法單位經過三週調查，逮捕了四名嫌犯。|public opinion;social welfare
+He worked in [law enforcement] for twenty years, first as a police officer and then as a detective.|他在執法單位工作二十年，先當警員，後來當偵探。|higher education;public transport
+If you see the missing suspect, contact local [law enforcement] immediately.|如果看到在逃嫌犯，請立即聯絡當地執法單位。|public transport;mass media
+[Law enforcement] officers with guns surrounded the building where the robber was hiding.|持槍的執法人員包圍了搶匪藏身的大樓。|customer service;public relations
+The new database helps [law enforcement] match fingerprints from different crime scenes.|新資料庫幫助執法單位比對不同犯罪現場的指紋。|organized crime;social welfare
+Better training for [law enforcement] could reduce the number of wrongful arrests.|加強執法人員的訓練，可以減少誤捕的人數。|organized crime;public transport
+
+@foreign minister|n.|外交部長|2
+The [foreign minister] flew abroad to sign the treaty on behalf of the government.|外交部長飛往國外，代表政府簽署條約。|tour guide;news anchor
+The two [foreign ministers] discussed visas, embassies, and ties between their countries.|兩位外交部長討論了簽證、大使館和兩國關係。|police chief;news anchor
+As [foreign minister], she is in charge of the country's embassies and diplomats.|她身為外交部長，負責管理該國的大使館和外交官。|finance minister;police chief
+The [foreign minister] called in the ambassador to protest against the border attack.|外交部長召見大使，抗議邊境攻擊事件。|education minister;news anchor
+The [foreign minister] closed the embassy in the enemy capital and ordered its diplomats home.|外交部長關閉了位於敵國首都的大使館，並命令外交官返國。|education minister;police chief
+The [foreign minister] will meet diplomats from ten nations to discuss the border dispute.|外交部長將會見十國外交官，討論邊界爭端。|defense lawyer;health minister
+
+@foreign policy|n.|外交政策|2
+The country's [foreign policy] is to stay neutral and make no military alliances.|該國的外交政策是保持中立、不締結軍事同盟。|birth rate;tax system
+Closer ties with neighboring countries are the main goal of her [foreign policy].|加強與鄰國的關係，是她外交政策的主要目標。|housing policy;tax reform
+The new government changed its [foreign policy] and reopened its embassy across the border.|新政府改變外交政策，重新開設鄰國的大使館。|speed limit;education policy
+The candidates argued about [foreign policy], especially treaties and relations with their allies.|候選人就外交政策展開辯論，尤其是條約以及和盟友的關係。|health care;housing policy
+He teaches [foreign policy] and has written a book on how nations deal with each other.|他教授外交政策，還寫過一本談國與國如何往來的書。|family law;criminal law
+Sanctions against another state are a tool of [foreign policy], not of domestic politics.|對他國實施制裁是外交政策的工具，不是內政的工具。|public transport;family law
+
+@aging population|n.|人口老化|2
+With an [aging population], the country needs more nursing homes and fewer schools.|隨著人口老化，該國需要更多安養院，學校則需求減少。|urban area;armed conflict
+Low birth rates and longer lives have led to an [aging population].|出生率低加上壽命延長，導致人口老化。|energy crisis;armed conflict
+Because of its [aging population], fewer workers are paying for more and more pensions.|由於人口老化，越來越少的勞動者要負擔越來越多的退休金。|foreign policy;election campaign
+The [aging population] means that one in four citizens will soon be over sixty-five.|人口老化意味著不久後每四位國民就有一位超過六十五歲。|housing market;armed conflict
+Hospitals are training more doctors in elderly care to prepare for an [aging population].|醫院正訓練更多高齡照護醫師，以因應人口老化。|election campaign;oil shortage
+Villages with an [aging population] have closed their kindergartens and opened day centers for grandparents.|人口老化的村莊關閉了幼兒園，改設長輩日間照顧中心。|open border;airport terminal
+
+@fake news|n.|假新聞|2
+The story about the mayor's arrest was [fake news]; he was at home all day.|市長被捕的報導是假新聞，他整天都在家。|breaking news;public record
+Students learn to spot [fake news] by checking whether the story has a real source.|學生學習查核報導是否有真實來源，藉此辨識假新聞。|weather news;sports news
+Someone edited the photo and spread [fake news] about an explosion that never happened.|有人變造照片，散播一則爆炸假新聞，但爆炸根本沒發生。|public opinion;medical research
+[Fake news] spreads quickly online because people share it without checking the facts.|假新聞在網路上傳得很快，因為大家沒查證就分享。|clean water;foreign aid
+The site was shut down for publishing [fake news] about vaccines that doctors had proved false.|該網站因刊登有關疫苗的假新聞而被關閉，醫生已證實內容不實。|medical research;accurate data
+Don't believe that report of a bank closing; it's [fake news] made up to scare people.|別相信那則銀行倒閉的報導，那是編造來嚇人的假新聞。|common knowledge;official data
+
+@Africa|n.|非洲|1
+Kenya, Nigeria, and Egypt are all countries in [Africa].|肯亞、奈及利亞和埃及都是非洲國家。|Asia;Europe
+The Sahara, the largest hot desert on Earth, covers much of northern [Africa].|撒哈拉是地球上最大的熱沙漠，覆蓋北非大部分地區。|Europe;Australia
+The Nile runs through eastern [Africa] and reaches the sea in Egypt.|尼羅河流經非洲東部，在埃及入海。|Asia;North America
+Leaders from across [Africa] met in Kenya to discuss trade among their fifty-four countries.|非洲各國領袖在肯亞開會，討論五十四個國家之間的貿易。|Antarctica;North America
+Lions and elephants live in the wild on the grasslands of southern [Africa].|獅子和大象在非洲南部的草原上野外生活。|Europe;South America
+Cape Town is near the southern end of [Africa], a long flight from Cairo in the north.|開普敦靠近非洲南端，離北部的開羅有很長的飛行距離。|Asia;Australia
+
+@king|n.|國王|1
+The [king] died at eighty, and his eldest son took the throne the same day.|國王八十歲過世，長子當天即位。|mayor;senator
+The queen and her husband, the [king], waved to the crowd from the palace balcony.|王后和她的丈夫國王，在皇宮陽台上向群眾揮手。|princess;president
+A [king] is not elected; he usually inherits the crown from his father or mother.|國王不是選出來的，通常是從父親或母親那裡繼承王位。|president;senator
+In 1890 the [king] gave up his crown and the country became a republic.|1890 年國王放棄王位，該國成為共和國。|governor;judge
+The prince will be crowned [king] in a ceremony at the cathedral next month.|王子下個月將在大教堂舉行的典禮上加冕為國王。|mayor;queen
+The [king] has lived in the royal palace since he took the throne forty years ago.|國王自四十年前登基以來，一直住在皇宮裡。|lawmaker;prime minister
+
+@queen|n.|女王；王后|1
+The [queen] wore her crown as she opened parliament for the thirtieth time in her reign.|女王戴著王冠，為國會開議，這是她在位期間第三十次。|king;mayor
+The princess became [queen] when her father, the king, died.|公主在父王過世後成為女王。|prince;president
+The king and his wife, the [queen], will visit three countries in May.|國王和他的妻子王后五月將訪問三個國家。|prince;ambassador
+Crowds shouted "Long live the [queen]!" as she was crowned in the cathedral.|她在大教堂加冕時，群眾高喊「女王萬歲！」|king;senator
+The [queen] gave birth to a son, who is now first in line to the throne.|王后生下一個兒子，他現在是王位第一順位繼承人。|king;priest
+After sixty years on the throne, the [queen] passed the crown to her daughter.|女王在位六十年後，把王位傳給女兒。|king;governor
+
+@continent|n.|大陸；洲|2
+Africa is a [continent] with more than fifty countries, not a single nation.|非洲是有五十多個國家的大陸，不是單一國家。|city;province
+Australia is both a country and a [continent].|澳洲既是一個國家，也是一個大陸。|province;village
+The disease has reached every [continent] except Antarctica.|除了南極洲之外，這種疾病已擴散到各大洲。|ocean;village
+The train line crosses the whole [continent], from the Atlantic coast to the Pacific.|這條鐵路橫貫整個大陸，從大西洋岸到太平洋岸。|ocean;suburb
+Asia, the largest [continent], is home to more than four billion people.|亞洲是最大的洲，有超過四十億人居住。|nation;ocean
+Millions of years ago, all the [continents] were joined together in one huge piece of land.|數百萬年前，所有大陸連在一起，是一整塊巨大的陸地。|ocean;parliament
+
+@civil rights|n.|公民權利|2
+Marchers demanded equal [civil rights], including the right to vote and to attend any school.|遊行者要求平等的公民權利，包括投票權和就讀任何學校的權利。|traffic rules;military service
+The lawyer defends the [civil rights] of people who were jailed for peaceful protest.|這位律師為因和平抗議而入獄的人捍衛公民權利。|mineral rights;trade secrets
+Refusing to serve customers because of their race violates their [civil rights].|因種族而拒絕服務顧客，侵犯了他們的公民權利。|traffic rules;trade secrets
+The constitution protects basic [civil rights], such as free speech and a fair trial.|憲法保障基本的公民權利，例如言論自由和公平審判。|traffic rules;natural resources
+She became a leader of the [civil rights] movement and fought against laws that separated people by race.|她成為民權運動的領袖，反對依種族隔離人民的法律。|public transport;natural resources
+Under military rule, citizens lost many [civil rights] and could be arrested without charge.|在軍事統治下，公民失去許多權利，可能未經起訴就被逮捕。|natural resources;tax debts
+
+@head of state|n.|國家元首|2
+The king is the [head of state], although the prime minister runs the government.|國王是國家元首，不過政府由首相運作。|court of appeal;chief of police
+In a republic, the president often serves as [head of state].|在共和國，總統通常擔任國家元首。|witness of the crime;place of birth
+Visiting [heads of state], including two kings and four presidents, attended the funeral.|來訪的國家元首出席了葬禮，包括兩位國王和四位總統。|prisoner of war;chief of police
+The new ambassador presented his papers to the [head of state] at the royal palace.|新任大使在皇宮向國家元首呈遞國書。|prisoner of war;freedom of speech
+Soldiers fired a twenty-one-gun salute to welcome the foreign [head of state].|士兵鳴放二十一響禮炮，歡迎外國元首。|bill of rights;prisoner of war
+When the queen died, her son became [head of state] and his face appeared on the coins.|女王過世後，她的兒子成為國家元首，肖像也出現在硬幣上。|chief of police;prisoner of war
+
+@liberal|adj.|自由派的；開明的|2
+The country has [liberal] laws that let citizens criticize the government freely.|該國法律開明，允許公民自由批評政府。|strict;harsh
+Her parents were [liberal] and let her choose her own religion and career.|她的父母很開明，讓她自己選擇宗教和職業。|strict;narrow-minded
+The party moved from conservative to more [liberal] positions and now welcomes social change.|該黨立場從保守轉向較自由派，現在歡迎社會改革。|traditional;old-fashioned
+[Liberal] voters supported the reform, while conservative voters wanted to keep the old rules.|自由派選民支持改革，保守派選民則想維持舊規定。|traditional;ineligible
+The university has a [liberal] atmosphere where students can question any idea.|這所大學風氣開明，學生可以質疑任何觀點。|military;strict
+Compared with its strict neighbor, the country takes a [liberal] approach to press freedom.|和嚴格的鄰國相比，該國對新聞自由採取開明的態度。|repressive;hostile
+
+@conservative|adj.|保守的；保守派的|2
+The [conservative] party wants to keep traditional values and opposes rapid social change.|該保守派政黨希望維持傳統價值，反對快速的社會變革。|radical;liberal
+In this [conservative] village, people dress modestly and follow customs from centuries ago.|在這個保守的村莊，人們穿著樸素，遵循數百年前的習俗。|rebellious;modern
+Older voters tend to be more [conservative] and prefer things to stay as they are.|年長選民往往比較保守，希望維持現狀。|radical;liberal
+His [conservative] views on marriage are the same as his grandfather's.|他對婚姻的看法保守，和他祖父一模一樣。|modern;progressive
+Liberal lawmakers backed the change, but their [conservative] opponents voted to keep the old law.|自由派議員支持修改，但保守派對手投票維持舊法。|progressive;radical
+Her family is too [conservative] to accept a daughter who lives with her boyfriend before marriage.|她的家庭太保守，無法接受女兒婚前和男友同居。|open-minded;liberal
+
+@extremist|n.|極端分子|2
+The court said he was an [extremist] who used terror to force his beliefs on others.|法院表示他是極端分子，用恐怖手段把自己的信念強加於人。|eyewitness;ambassador
+The group is made up of [extremists] who believe that violence is the only way to win.|該組織由極端分子組成，他們相信暴力是唯一的致勝之道。|diplomat;peacekeeper
+Most supporters are peaceful, but a few [extremists] threw firebombs at the building.|大多數支持者都很和平，但少數極端分子向大樓投擲汽油彈。|mediator;peacekeeper
+Websites run by [extremists] try to teach young people to hate and attack others.|極端分子經營的網站試圖教年輕人仇恨並攻擊他人。|mediator;charity
+Both governments blamed [extremists] for the attack, which was meant to stop the peace talks.|兩國政府都把攻擊歸咎於極端分子，目的是要阻止和談。|peacekeeper;mediator
+He left the violent group and now helps other former [extremists] return to normal life.|他離開了那個暴力組織，現在協助其他前極端分子回歸正常生活。|voter;ambassador
+
+@hijack|v.|劫持|2
+Two armed men [hijacked] the plane and forced the pilot to change course.|兩名武裝男子劫持飛機，強迫機師改變航向。|board;repair
+The bus was [hijacked] by a man with a gun, who held the passengers for six hours.|公車遭一名持槍男子劫持，他挾持乘客六小時。|refuel;rent
+Cockpit doors are locked so that nobody can [hijack] the aircraft with a weapon.|駕駛艙的門會上鎖，以免有人持武器劫持飛機。|refuel;inspect
+Pirates tried to [hijack] an oil tanker and demanded money for its crew.|海盜企圖劫持一艘油輪，並為船員索取贖金。|launch;repair
+The gang [hijacked] a truck at gunpoint and stole the phones inside it.|該幫派持槍劫持一輛卡車，偷走車上的手機。|donate;wash
+The pilot secretly signaled to the tower that armed men had [hijacked] his flight.|機師暗中向塔台發出訊號，表示有武裝男子劫持了他的班機。|cancel;reserve
+
+@genocide|n.|種族滅絕|2
+The former general was found guilty of [genocide] for trying to wipe out an entire ethnic group.|那位前將軍因企圖消滅整個族群，被判種族滅絕罪。|tax fraud;bribery
+A memorial honors the 80,000 members of the tribe who died in the [genocide].|一座紀念館悼念在種族滅絕中喪生的八萬名族人。|census;referendum
+International law defines [genocide] as acts meant to destroy a national, ethnic, racial, or religious group.|國際法將種族滅絕定義為意圖消滅某一民族、族裔、種族或宗教團體的行為。|smuggling;espionage
+The court must decide whether the mass killing of one ethnic group was [genocide].|法院必須裁定，大規模殺害某一族群是否構成種族滅絕。|vandalism;self-defense
+Survivors of the [genocide] described how whole villages of their people were murdered.|種族滅絕的倖存者描述，他們族人整村整村遭到殺害。|drought;election
+Schools teach about the [genocide] so that no ethnic group is ever targeted for destruction again.|學校教導這段種族滅絕的歷史，讓任何族群都不再成為消滅的目標。|recession;constitution
+
+@massacre|n.|大屠殺|2
+Soldiers shot more than three hundred unarmed villagers in the [massacre].|士兵在那場大屠殺中射殺了三百多名手無寸鐵的村民。|ceremony;rehearsal
+Only two children survived the [massacre], in which the rest of the village was killed.|只有兩個孩子在大屠殺中倖存，村裡其他人都遇害。|festival;negotiation
+The [massacre] of peaceful protesters by the army shocked the nation.|軍隊屠殺和平示威者，震驚全國。|promotion;election
+Investigators found a mass grave with the bodies of victims of the [massacre].|調查人員發現一處亂葬崗，裡面是大屠殺受害者的遺體。|burglary;boycott
+Each year, families light candles for relatives who were shot dead in the [massacre].|每年家屬都會點蠟燭，悼念在大屠殺中遭槍殺的親人。|earthquake;census
+The commander was charged with murder for ordering the [massacre] of two hundred prisoners.|那名指揮官因下令屠殺兩百名囚犯，被控謀殺罪。|release;education
+
+@torture|v./n.|酷刑；折磨|2
+The prisoner said guards had [tortured] him with electric shocks to make him confess.|囚犯說警衛用電擊折磨他，逼他認罪。|honor;rescue
+International law bans the use of [torture] on prisoners, even during a war.|國際法禁止對囚犯施以酷刑，戰爭期間也不例外。|medicine;kindness
+Doctors found burns and broken fingers, clear signs of [torture] by his captors.|醫生發現燒傷和手指骨折，明顯是遭俘虜者酷刑的跡象。|wealth;hospitality
+A confession obtained through [torture] can't be used in court, because pain makes people lie.|以酷刑取得的自白不能當作法庭證據，因為痛苦會使人說謊。|translation;kindness
+The secret police [tortured] suspects by keeping them awake and beating them for days.|祕密警察不讓嫌犯睡覺，還連日毆打，藉此折磨他們。|reward;acquit
+Survivors of [torture] receive treatment for both their wounds and their nightmares.|酷刑倖存者接受治療，以治癒傷口並緩解惡夢。|citizenship;luxury
+
+@slavery|n.|奴隸制度|2
+Under [slavery], people were bought and sold like property and worked without pay.|在奴隸制度下，人像財產一樣被買賣，工作沒有報酬。|democracy;insurance
+The law that ended [slavery] set four million people free from their owners.|那項終結奴隸制度的法律，讓四百萬人脫離主人、獲得自由。|taxation;retirement
+Her great-great-grandmother was born into [slavery] and was sold at the age of nine.|她的曾曾祖母生來就是奴隸，九歲就被賣掉。|royalty;wealth
+The museum shows the chains and ships that were used in the days of [slavery].|博物館展示奴隸制時代使用的鎖鏈和船隻。|tourism;equality
+Workers whose passports are taken and who are never paid live in modern [slavery].|護照被扣、從未領到薪水的工人，過著現代奴隸般的生活。|luxury;retirement
+The movement to abolish [slavery] argued that no human being can own another.|廢除奴隸制度的運動主張，沒有人可以擁有另一個人。|poverty;censorship
+
+@human trafficking|n.|人口販運|2
+Police broke up a [human trafficking] ring that sold women to illegal factories.|警方破獲一個人口販運集團，他們把婦女賣到非法工廠。|drug smuggling;tax evasion
+Victims of [human trafficking] are often promised good jobs abroad and then forced to work for nothing.|人口販運的受害者常被許諾國外的好工作，結果被迫無償勞動。|identity theft;air pollution
+The driver was charged with [human trafficking] after police found twelve captive workers in his truck.|警方在司機的卡車裡發現十二名被囚禁的工人，他因此被控人口販運。|drunk driving;identity theft
+Airport staff learn the signs of [human trafficking], such as a traveler whose passport is held by someone else.|機場人員學習辨識人口販運的跡象，例如旅客的護照由別人保管。|bad weather;air pollution
+A shelter in the capital helps people who were bought and sold in [human trafficking].|首都有一處庇護所，協助在人口販運中被買賣的人。|online gambling;drunk driving
+The treaty requires countries to fight [human trafficking] by freeing victims and jailing those who sell them.|該條約要求各國打擊人口販運，解救受害者並監禁販賣他們的人。|tax evasion;online gambling
+
+@superpower|n.|超級強權|2
+As a [superpower], the country has military bases on every continent.|身為超級強權，該國在各大洲都有軍事基地。|colony;charity
+The two [superpowers] had enough nuclear weapons to destroy the whole world.|這兩個超級強權擁有足以摧毀全世界的核武。|embassy;suburb
+Small nations often feel forced to take sides when two [superpowers] compete for global influence.|兩個超級強權爭奪全球影響力時，小國常覺得被迫選邊站。|refugee;tribe
+Its economy and army grew so fast that it became a [superpower] within fifty years.|它的經濟和軍力成長飛快，五十年內就成為超級強權。|colony;minority
+No other state could challenge the [superpower], whose navy controlled every ocean.|沒有其他國家能挑戰這個超級強權，它的海軍控制了每一片海洋。|province;charity
+After losing half its territory and most of its army, the empire was no longer a [superpower].|失去一半領土和大部分軍隊後，這個帝國不再是超級強權。|colony;victim
+
+@cold war|n.|冷戰|2
+In a [cold war], rivals compete with threats and spies but never fight directly.|在冷戰中，敵對雙方以威脅和間諜較勁，但從不直接開戰。|civil war;peace treaty
+The two powers built up nuclear weapons during the [cold war], but neither fired a shot at the other.|兩大強權在冷戰期間擴充核武，但都沒有向對方開過一槍。|naval battle;honeymoon
+Analysts fear that the trade dispute could grow into a new [cold war], with the world split into two camps.|分析人士擔心貿易爭端會演變成新冷戰，世界分裂成兩個陣營。|joint venture;peace treaty
+The [cold war] lasted decades without a single battle between the two main rivals.|那場冷戰持續數十年，兩大對手之間從未打過一仗。|air raid;football match
+Spies from both sides worked in the divided city throughout the [cold war].|整個冷戰期間，雙方間諜都在那座分裂的城市活動。|ice age;job interview
+When the wall came down and the rivals became partners, the [cold war] was finally over.|圍牆倒下、對手成為夥伴時，冷戰終於結束。|heat wave;gold rush
+
+@common ground|n.|共識；共同點|2
+The two parties disagree on taxes, but they found [common ground] on education.|兩黨在稅務上意見不同，但在教育上找到了共識。|bad blood;legal trouble
+Mediators asked both sides to look for [common ground] instead of listing their differences.|調解人請雙方尋找共同點，而不是列舉分歧。|natural gas;military force
+The talks failed because the two sides could find no [common ground] on any issue.|談判破裂，因為雙方在任何議題上都找不到共識。|bad blood;open conflict
+Farmers and environmental groups found [common ground]: both want cleaner rivers.|農民和環保團體找到了共同點：雙方都希望河川更乾淨。|legal trouble;bad blood
+A good negotiator starts from [common ground], the points that everyone already accepts.|好的談判者會從共同點著手，也就是大家都已接受的部分。|dead end;open conflict
+The leaders have different beliefs but share enough [common ground] to work together.|兩位領袖信念不同，但有足夠的共同點可以合作。|bad blood;private property
+
+@stalemate|n.|僵局|2
+The war has reached a [stalemate], with neither army able to move forward.|戰爭陷入僵局，雙方軍隊都無法前進。|victory;celebration
+Talks ended in a [stalemate] because both sides refused to change their demands.|談判以僵局收場，因為雙方都拒絕改變要求。|celebration;breakthrough
+To break the [stalemate], the mediator offered a new plan that both sides could accept.|為了打破僵局，調解人提出雙方都能接受的新方案。|treaty;agreement
+Parliament is in a [stalemate]: the votes are tied, and no bill can pass.|國會陷入僵局：票數相同，沒有法案能通過。|majority;hurry
+The front line hasn't moved for a year, and generals admit the fighting is a [stalemate].|戰線一年來毫無移動，將領們承認戰事陷入僵局。|triumph;rescue
+After months of [stalemate], one side finally gave way and a deal was signed.|僵持數月後，一方終於讓步，雙方簽下協議。|cooperation;friendship
+
+@truce|n.|停戰；休戰|2
+Both armies agreed to a three-day [truce] so that aid trucks could enter the city safely.|雙方軍隊同意休戰三天，讓援助卡車安全進城。|siege;battle
+The [truce] was broken when one side began firing rockets again.|其中一方再度發射火箭，停戰因此破局。|missile;weapon
+Guns fell silent at midnight as the [truce] began.|午夜停戰開始，槍聲隨之平息。|invasion;airstrike
+During the [truce], families came out of their shelters to buy food while no one was shooting.|休戰期間沒有人開槍，家家戶戶走出避難所買食物。|bombing;airstrike
+The rival gangs called a [truce] and stopped attacking each other.|敵對幫派宣布休戰，不再互相攻擊。|riot;witness
+Mediators hope that the short [truce] will lead to a lasting peace agreement.|調解人希望這次短暫停戰能帶來持久的和平協議。|massacre;invasion
+
+@negotiating table|n.|談判桌|2
+After weeks of fighting, both sides returned to the [negotiating table] to discuss a ceasefire.|交戰數週後，雙方重返談判桌，討論停火。|front line;refugee camp
+The union left the [negotiating table] when the company refused to talk about wages.|公司拒絕談工資，工會便離開談判桌。|crime scene;polling station
+Sanctions were meant to bring the government back to the [negotiating table] for peace talks.|制裁的目的是讓該國政府重返談判桌進行和談。|battlefield;finish line
+Women's groups want a seat at the [negotiating table] when the peace deal is discussed.|婦女團體希望在討論和平協議時，能在談判桌上占有一席之地。|emergency exit;polling station
+The dispute should be settled at the [negotiating table], not on the battlefield.|這場爭端應該在談判桌上解決，而不是在戰場上。|crime scene;finish line
+Neither leader will come to the [negotiating table] unless the other makes the first offer.|除非對方先提出條件，否則兩位領袖都不會坐上談判桌。|finish line;emergency exit
+
+@international community|n.|國際社會|2
+The [international community] condemned the attack, and more than ninety nations signed a statement.|國際社會譴責這起攻擊，九十多國簽署了聲明。|local council;football club
+The president asked the [international community] for help, and aid arrived from forty countries.|總統向國際社會求援，四十個國家送來了援助。|city council;supreme court
+Few countries have recognized the new state, so it is still outside the [international community].|承認這個新國家的國家很少，因此它仍被排除在國際社會之外。|solar system;labor union
+Climate change affects every nation, so the [international community] must act together.|氣候變遷影響每個國家，因此國際社會必須共同行動。|royal family;city council
+The regime ignored calls from the [international community], including its closest neighbors, to free the prisoners.|該政權無視國際社會（包括最親近的鄰國）要求釋放囚犯的呼籲。|solar system;royal guard
+Under pressure from the [international community], both countries agreed to let foreign observers in.|在國際社會的壓力下，兩國同意讓外國觀察員入境。|water supply;school board
+
+@nongovernmental organization|n.|非政府組織（NGO）|2
+As a [nongovernmental organization], the group takes no money or orders from any state.|這個團體是非政府組織，不接受任何國家的資金或命令。|government ministry;police department
+She left the ministry to work for a [nongovernmental organization] that is funded by private donations.|她離開政府部門，到一個由私人捐款資助的非政府組織工作。|tax office;federal court
+A [nongovernmental organization] run by volunteers built twenty wells in the dry region.|一個由志工經營的非政府組織，在乾旱地區鑿了二十口井。|central bank;criminal gang
+The [nongovernmental organization] depends on donors, not taxes, to feed refugees at the border.|這個非政府組織靠捐款而非稅金，為邊境難民提供食物。|finance ministry;central bank
+Independent of any state, the [nongovernmental organization] monitors how prisoners are treated around the world.|這個非政府組織獨立於任何國家之外，監督世界各地囚犯的待遇。|finance ministry;police department
+Officials let one [nongovernmental organization] into the war zone because it is neutral and serves no government.|官員允許一個非政府組織進入戰區，因為它立場中立，不為任何政府服務。|rebel army;government ministry
+
+@autonomy|n.|自治（權）；自主|2
+The region has [autonomy] over its schools and taxes but is still part of the country.|該地區在學校和稅務上享有自治權，但仍屬於該國。|homework;poverty
+Island leaders want more [autonomy] so that they can make their own local laws.|島上的領袖希望有更多自治權，以便自行制定地方法律。|censorship;unemployment
+The agreement gave the province [autonomy], with its own parliament and police force.|這項協議賦予該省自治權，擁有自己的議會和警力。|pollution;inflation
+Doctors must respect a patient's [autonomy], which means letting the patient make the final decision.|醫生必須尊重病人的自主權，也就是讓病人做最後決定。|insurance;illness
+The central government took away the region's [autonomy] and now controls everything from the capital.|中央政府收回該地區的自治權，如今一切都由首都掌控。|climate;poverty
+Teachers asked for greater [autonomy] to choose their own textbooks without approval from above.|教師要求更大的自主權，能自行選擇教科書，不必經上級核准。|punishment;supervision
+
+@ideology|n.|意識形態|2
+The two parties have opposite [ideologies]: one believes in a strong state, the other in a small one.|兩黨的意識形態相反：一個主張大政府，另一個主張小政府。|ballot;border
+The group spreads an extreme [ideology] through videos aimed at young people.|該組織透過針對年輕人的影片，散播極端的意識形態。|vaccine;territory
+Voters who share her [ideology] also believe in low taxes and a small government.|和她意識形態相同的選民，也主張低稅和小政府。|address;passport
+Schoolbooks under the old regime taught the [ideology] of the ruling party as the only truth.|舊政權時期的教科書把執政黨的意識形態當成唯一真理來教。|budget;headquarters
+The rebels share no common [ideology]; their beliefs range from religious law to free markets.|叛軍沒有共同的意識形態，信念從宗教律法到自由市場都有。|uniform;border
+He changed parties because his [ideology] had shifted, and he no longer believed in its ideas.|他換了政黨，因為他的意識形態已經改變，不再相信該黨的理念。|passport;salary
+
+@interview#2|n./v.|採訪；專訪|1
+In a television [interview], the minister answered the reporter's questions about the new tax.|部長在電視專訪中回答了記者有關新稅的問題。|commercial;weather map
+The reporter [interviewed] three witnesses and quoted them in her article.|記者採訪了三名目擊者，並在報導中引述他們的話。|arrest;ignore
+The president rarely gives [interviews], so journalists have few chances to question her.|總統很少接受專訪，所以記者沒什麼機會向她提問。|order;gift
+During the [interview], the journalist asked the singer why he had left politics.|專訪中，記者問那位歌手當初為什麼離開政壇。|silence;commercial
+Our correspondent [interviewed] a farmer who saw the plane come down and recorded his answers.|本台特派員採訪了一位目睹飛機墜落的農民，並錄下他的回答。|punish;elect
+The newspaper printed the full [interview], including every question and answer.|報紙刊出專訪全文，包括每一個問題與回答。|cartoon;map
+
+@annex#2|v.|併吞（領土）|2
+The empire sent in troops and [annexed] the small kingdom, making it a province.|帝國派兵併吞那個小王國，把它變成一個省。|liberate;recognize
+Most nations refused to accept the border change after the region was [annexed] by force.|該地區遭武力併吞後，多數國家拒絕承認邊界變更。|evacuate;translate
+The general planned to [annex] the island and add it to his country's territory.|那位將軍計劃併吞該島，納入本國領土。|abandon;evacuate
+In 1870 the kingdom was [annexed] by its larger neighbor and lost its independence.|1870 年，該王國被較大的鄰國併吞，失去獨立地位。|praise;elect
+International law does not allow a state to [annex] land that it has seized in a war.|國際法不允許一國併吞在戰爭中奪取的土地。|return;leave
+The people of the [annexed] territory were forced to take the citizenship of the new ruler.|遭併吞領土上的人民，被迫取得新統治者的國籍。|independent;unoccupied

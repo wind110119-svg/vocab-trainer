@@ -1,6 +1,5 @@
 # 機械通用
-
-@gear#1|n.|齒輪|1
+@gear#1|n.|齒輪|1|auto
 The motor drives a small [gear] that turns the larger one.|馬達帶動一個小齒輪，再由它轉動大齒輪。|handle;washer
 The [gear] teeth are worn, so the machine makes a grinding noise.|齒輪的齒磨損了，所以機器發出摩擦聲。|bracket;washer
 We changed the [gear] ratio to get more torque at the output.|我們改了齒輪比，讓輸出端有更大的扭力。|spring;bracket
@@ -9,8 +8,11 @@ A helical [gear] runs more quietly than a spur gear.|斜齒輪運轉起來比正
 The [gear] on the output shaft has 60 teeth.|輸出軸上的齒輪有 60 齒。|bearing;key
 A broken tooth on the [gear] stopped the whole production line.|齒輪斷了一齒，讓整條產線停擺。|shaft;washer
 Bevel [gears] change the direction of rotation by 90 degrees.|傘齒輪把旋轉方向改變 90 度。|knob;spring
+The robot's wrist makes a grinding noise, because one [gear] has a broken tooth.|機器人的手腕發出磨擦聲，因為有一個齒輪斷了一齒。|hose;spring
+The small [gear] has 20 teeth and the large one has 60, so the speed drops to a third.|小齒輪有 20 齒，大齒輪有 60 齒，所以轉速降到三分之一。|bearing;spring
+Leave a little space between the teeth of the two [gears], or they will jam.|兩個齒輪的齒之間要留一點間隙，不然會卡死。|hose;magnet
 
-@shaft|n.|軸；轉軸|1
+@shaft|n.|軸；轉軸|1|drawing
 The pulley is fixed to the [shaft] with a key.|皮帶輪用鍵固定在軸上。|gasket;enclosure
 The motor [shaft] diameter is 24 mm, so we need a matching coupling.|馬達軸徑是 24 mm，所以要配一個對應的聯軸器。|belt;hinge
 The [shaft] is bent, so the wheel wobbles when it turns.|軸彎了，所以輪子轉動時會晃。|gasket;handle
@@ -19,8 +21,11 @@ The output [shaft] of the gearbox turns at 50 rpm.|齒輪箱的輸出軸轉速�
 A keyway is cut along the [shaft] for the pulley.|沿著軸切出一條鍵槽來裝皮帶輪。|spring;belt
 Use a coupling to connect the motor to the [shaft] of the pump.|用聯軸器把馬達連接到泵浦的軸。|guard;bracket
 The [shaft] rotates at high speed, so it must be well balanced.|軸高速旋轉，所以必須做好平衡。|bracket;enclosure
+The motor turns the [shaft], and the shaft turns the gear at its end.|馬達帶動軸，軸再帶動末端的齒輪。|cover;frame
+Draw the [shaft] with a centerline, since it is round along its whole length.|畫這支軸時要加中心線，因為它全長都是圓的。|bracket;plate
+The bearing slides onto the [shaft] and stops at the shoulder.|軸承套到軸上，頂到軸肩為止。|bolt circle;nameplate
 
-@bearing|n.|軸承|1
+@bearing|n.|軸承|1|drawing,auto
 The [bearing] is noisy; it probably needs some grease.|軸承很吵，可能需要上點潤滑脂。|bracket;cam
 A ball [bearing] reduces friction between the shaft and the housing.|滾珠軸承減少軸與殼體之間的摩擦。|bracket;sensor
 Press the [bearing] onto the shaft with even force.|用均勻的力把軸承壓入軸上。|bracket;hinge
@@ -29,14 +34,26 @@ The [bearing] overheated because it was running without lubrication.|軸承因�
 Move the shaft up and down to check the [bearing] for play.|上下搖動軸，檢查軸承有沒有鬆動。|bracket;key
 We use sealed [bearings], so they never need grease.|我們用密封式軸承，所以永遠不需要上潤滑脂。|bracket;key
 A 6205 [bearing] has a 25 mm inner diameter.|6205 軸承的內徑是 25 mm。|bracket;spring
+Two ball [bearings] support the shaft and let it turn smoothly.|兩個滾珠軸承支撐著軸，讓它順暢轉動。|keyway;gasket
+The [bearing] is noisy because it has run without grease for months.|軸承有噪音，因為它已經好幾個月沒有潤滑脂還在運轉。|nameplate;dowel pin
+The shaft seat needs a tight tolerance because the inner ring of a [bearing] is pressed onto it.|這段軸頸需要嚴格的公差，因為軸承的內環要壓在上面。|spring;chain
+The shaft turns smoothly, because a [bearing] supports it at each end.|這根軸轉得很順，因為兩端各有一個軸承支撐。|hose;nozzle
+The balls inside the [bearing] are worn, so the spindle is noisy.|軸承裡的鋼珠磨損了，所以主軸很吵。|guard;belt
+Grease the [bearing], or its rollers will wear out and the shaft will get hot.|請替軸承上油脂，不然滾子會磨損，軸也會發燙。|hose;sensor
 
-@coupling|n.|聯軸器|2
+@coupling|n.|聯軸器|2|hyd,auto
 A flexible [coupling] connects the motor shaft to the pump shaft.|撓性聯軸器連接馬達軸和泵浦軸。|bracket;bearing
 The [coupling] can absorb small misalignment between the two shafts.|聯軸器可以吸收兩軸之間的小偏差。|bracket;knob
 The rubber insert in the [coupling] has cracked.|聯軸器裡的橡膠緩衝塊裂了。|gearbox;shaft
 Remove the [coupling] guard before you check the shaft alignment.|檢查軸對心之前，先拆下聯軸器護罩。|handle;washer
 A rigid [coupling] needs very accurate shaft alignment.|剛性聯軸器需要非常精準的軸對心。|bracket;spring
 The [coupling] slipped on the motor shaft because the set screw was loose.|固定螺絲鬆了，所以聯軸器在馬達軸上打滑。|bracket;belt
+The [coupling] between the motor and the pump has a rubber part that absorbs vibration.|馬達和泵浦之間的聯軸器有一個橡膠件，可以吸收振動。|filter;sight glass
+The motor was running but the pump was not turning, because the [coupling] had broken.|馬達在轉但泵浦沒轉，因為聯軸器斷了。|gauge;breather
+Align the two shafts carefully, or the [coupling] will wear out in a few weeks.|兩支軸要仔細對心，不然聯軸器幾週內就會磨壞。|label;oil tank
+The [coupling] joins the motor shaft to the ball screw.|聯軸器把馬達軸和滾珠螺桿連接起來。|sensor;nozzle
+The flexible [coupling] between the two shafts makes up for a small misalignment.|兩軸之間的撓性聯軸器可以補償微小的偏心。|hose;filter
+The motor turns but the screw does not, because the [coupling] between them is broken.|馬達在轉但螺桿沒動，因為中間的聯軸器壞了。|sensor;guard
 
 @gearbox|n.|齒輪箱|2|car
 The [gearbox] reduces the motor speed from 1,500 to 30 rpm.|齒輪箱把馬達轉速從 1,500 降到 30 rpm。|coupling;bearing
@@ -49,13 +66,16 @@ The car makes a grinding noise in third, so the [gearbox] must be opened.|車子
 This truck has a manual [gearbox] with ten forward speeds.|這輛卡車配的是十個前進檔的手排變速箱。|radiator;fuel tank
 Oil was dripping from the [gearbox], and it became hard to shift.|變速箱在滴油，換檔也變得很吃力。|muffler;tire
 
-@reducer|n.|減速機|2
+@reducer|n.|減速機|2|auto
 The [reducer] lowers the speed and increases the torque.|減速機降低轉速並增加扭力。|coupling;bearing
 This [reducer] has a reduction ratio of 50 to 1.|這台減速機的減速比是 50 比 1。|coupling;bearing
 The motor and the [reducer] are bolted to the same base plate.|馬達和減速機鎖在同一塊底板上。|gasket;belt
 A planetary [reducer] is compact and has very low backlash.|行星減速機體積小，背隙也很低。|coupling;bracket
 Oil is leaking from the [reducer] output seal.|減速機輸出端的油封在漏油。|bracket;chain
 Servo motors are often paired with a precision [reducer].|伺服馬達常搭配精密減速機。|washer;bracket
+The motor runs at 3,000 rpm, and the [reducer] brings it down to 30.|馬達轉速是 3,000 rpm，減速機把它降到 30 rpm。|sensor;coupling
+A [reducer] lowers the speed and increases the torque.|減速機會降低轉速、提高扭矩。|coupling;filter
+With a 50-to-1 [reducer], a small motor can turn this heavy table.|用 50 比 1 的減速機，小馬達也能轉動這個沉重的平台。|bearing;battery
 
 @pulley|n.|皮帶輪；滑輪|2|math
 The flat belt runs between two [pulleys] on parallel shafts.|平皮帶在兩根平行軸上的兩個皮帶輪之間運轉。|bearing;bracket
@@ -68,13 +88,19 @@ A single fixed [pulley] changes the direction of the pull but not its size.|單�
 With one moving [pulley], you need only half the force but pull twice as much rope.|用一個動滑輪，只要一半的力，但要拉兩倍長的繩子。|pendulum;flywheel
 The rope runs over the [pulley], so pulling down lifts the load.|繩子繞過滑輪，所以往下拉就能把負載吊起來。|fulcrum;projectile
 
-@belt#1|n.|皮帶；輸送帶|1
+@belt#1|n.|皮帶；輸送帶|1|auto,safety
 The [belt] is too loose and slips on the pulley.|皮帶太鬆，在皮帶輪上打滑。|chain;spring
 A timing [belt] keeps the two shafts turning in step.|時規皮帶讓兩根軸同步轉動。|shaft;bracket
 Check the [belt] for cracks and correct tension once a month.|每個月檢查一次皮帶有沒有裂痕、張力是否正確。|gear;bearing
 The rubber [belt] is cracked and needs to be replaced.|橡膠皮帶裂了，需要更換。|chain;gear
 The parts move along the conveyor [belt] to the next station.|零件沿著輸送帶移動到下一站。|shaft;hinge
 A [belt] drive is quieter than a chain drive and needs no oil.|皮帶傳動比鏈條傳動安靜，而且不需要上油。|spring;shaft
+The boxes ride on the [belt] to the packing robot.|箱子隨著輸送帶移動到包裝機器人那裡。|shaft;gear
+The [belt] is loose and slips on the pulley, so please tighten it.|皮帶鬆了，在皮帶輪上打滑，請把它拉緊。|gear;shaft
+A long rubber [belt] runs from the motor pulley to the pump pulley.|一條長橡膠皮帶從馬達皮帶輪繞到泵浦皮帶輪。|bearing;valve
+His sleeve was caught between the [belt] and the pulley.|他的袖子被夾在皮帶和皮帶輪之間。|fuse;siren
+Pull the red cord to stop the conveyor [belt] in an emergency.|緊急時拉下紅色拉繩，就能停止輸送帶。|hook;siren
+A metal guard covers the drive [belt], so nobody's fingers can get pinched.|金屬護罩蓋住傳動皮帶，手指就不會被夾到。|ladder;fuse
 
 @chain|n.|鏈條|1|car
 The [chain] needs oil to prevent rust and wear.|鏈條需要上油，以防生鏽和磨耗。|belt;gasket
@@ -173,13 +199,16 @@ Use an 8 × 7 mm [key] for this 30 mm shaft.|這支 30 mm 的軸用 8 × 7 mm �
 Tap the [key] gently into the keyway with a soft hammer.|用軟槌把鍵輕輕敲進鍵槽。|belt;gasket
 The pulley is loose on the shaft because the [key] is missing.|鍵不見了，所以皮帶輪在軸上鬆動。|gasket;lever
 
-@keyway|n.|鍵槽|3
+@keyway|n.|鍵槽|3|drawing
 Cut a [keyway] in the shaft for the 8 mm key.|在軸上銑出一條放 8 mm 鍵的鍵槽。|flange;spring
 The key slides into the [keyway] on the hub.|鍵滑入輪轂上的鍵槽。|flange;handle
 The [keyway] is damaged, so the key is loose.|鍵槽損壞了，所以鍵鬆了。|flange;spring
 The [keyway] width must match the key size.|鍵槽寬度必須配合鍵的尺寸。|flange;spring
 A [keyway] slightly reduces the strength of the shaft.|鍵槽會讓軸的強度稍微降低。|flange;washer
 The gear has a [keyway] and a set screw to hold it in place.|齒輪有鍵槽和固定螺絲來把它固定住。|spring;belt
+The [keyway] in the hub must line up with the key on the shaft.|輪轂上的鍵槽必須對準軸上的鍵。|chamfer;fillet
+Add the width and depth of the [keyway] so the shop knows which key to use.|請加上鍵槽的寬度和深度，讓加工廠知道要用哪種鍵。|thread;centerline
+The gear slipped on the shaft because the [keyway] was too wide for the key.|齒輪在軸上打滑，因為鍵槽比鍵寬太多。|chamfer;thread
 
 @clutch|n.|離合器|3|car
 The [clutch] connects or disconnects the motor from the load.|離合器讓馬達和負載接合或分離。|coupling;bearing
@@ -254,15 +283,21 @@ Four leveling feet are attached to the [base].|底座上裝了四個調整腳。
 The [base] must be flat so the guide rails stay straight.|底座必須平整，滑軌才能保持筆直。|spring;knob
 Fill the [base] with concrete to reduce vibration.|在底座內灌混凝土來減少振動。|knob;hub
 
-@bracket|n.|支架；托架|2
+@bracket|n.|支架；托架|2|hyd,drawing
 The sensor is held by a small L-shaped [bracket].|感測器用一個 L 型小支架固定。|washer;bushing
 Make a [bracket] to mount the motor on the side of the frame.|做一個支架，把馬達裝在機架側面。|belt;gasket
 The [bracket] is made of 3 mm sheet metal.|支架用 3 mm 鈑金製作。|bearing;gear
 The [bracket] bent because the load was too heavy.|負載太重，支架被壓彎了。|gasket;seal
 Add a rib to the [bracket] to make it stiffer.|在支架上加一條肋，讓它更剛。|washer;bearing
 The cable tray is supported by [brackets] every 1.5 meters.|線槽每 1.5 公尺用支架支撐一次。|bearing;washer
+Weld a [bracket] to the frame to hold the oil filter.|在機架上焊一個支架，用來固定濾油器。|bubble;gasket
+The cylinder is held by a [bracket] with a pin, so it can swing a little.|油壓缸用帶插銷的托架固定，所以可以稍微擺動。|washer;filter
+The hose shook until we fixed it to the wall with a [bracket].|軟管一直晃動，直到我們用支架把它固定在牆上。|gauge;coolant
+This L-shaped [bracket] holds the sensor on the side of the machine.|這個 L 形支架把感測器固定在機器側面。|gasket;O-ring
+Add a rib to the [bracket] so it does not bend under the weight of the motor.|在支架上加一條肋，讓它不會被馬達的重量壓彎。|gasket;nameplate
+The pipe shakes, so fix it to the wall with a [bracket].|這支管子會晃，所以用支架把它固定在牆上。|bearing;gear
 
-@plate#1|n.|板；板材|1|mat
+@plate#1|n.|板；板材|1|mat,drawing
 Cut a 10 mm steel [plate] to 200 × 300 mm.|把 10 mm 鋼板裁成 200 × 300 mm。|shaft;chain
 The motor is bolted to a thick mounting [plate].|馬達鎖在一塊厚安裝板上。|belt;shaft
 Drill four holes in the [plate] for the M8 bolts.|在板上鑽四個孔來鎖 M8 螺栓。|spring;bearing
@@ -272,6 +307,9 @@ The name [plate] shows the model and the serial number.|銘牌上有型號和序
 Test the steel [plate] both along and across the rolling direction.|鋼板的縱向和橫向（相對於軋延方向）都要測試。|crucible;powder
 The thick [plate] is weaker in the center because of segregation.|這塊厚板因為偏析，中心比較弱。|film;atmosphere
 Stamp the heat number on every [plate] before you cut it.|切割之前，在每塊鋼板上打印爐號。|slurry;furnace
+Cut a 10 mm thick steel [plate] and drill four holes in its corners.|切一塊 10 mm 厚的鋼板，在四個角鑽孔。|wire;spring
+The machine base is a flat [plate], 800 mm long and 500 mm wide.|機座是一塊平板，長 800 mm、寬 500 mm。|shaft;pipe
+Only one view is needed for a [plate] if you write its thickness in a note.|板材只要在註記寫明厚度，一個視圖就夠了。|spring;gearbox
 
 @housing#1|n.|殼體；外殼；座|2|plastic
 The bearing [housing] is bolted to the frame.|軸承座鎖在機架上。|key;washer
@@ -295,7 +333,7 @@ We put a plastic [cover] over the sofa while we painted the room.|粉刷房間�
 [Cover] the leftovers with a plate before you put them in the fridge.|剩菜放進冰箱前，先用盤子蓋住。|wash;serve
 The sofa [cover] has a zipper, so you can take it off and wash it.|沙發套有拉鍊，可以拆下來洗。|leg;pillow
 
-@flange|n.|法蘭；凸緣|2|hyd
+@flange|n.|法蘭；凸緣|2|hyd,drawing
 The two pipes are joined with bolted [flanges].|兩支管子用螺栓法蘭接合。|belt;bushing
 The motor [flange] fits directly onto the gearbox.|馬達法蘭直接裝在齒輪箱上。|spring;bushing
 Line up the bolt holes of the two [flanges] before you insert the bolts.|插入螺栓前，先對齊兩片法蘭的螺栓孔。|spring;bearing
@@ -305,6 +343,9 @@ Tighten the [flange] bolts evenly in a cross pattern.|以對角順序均勻鎖�
 The large hose is fixed to the pump by a [flange] with four bolts.|大口徑軟管是用四支螺栓的法蘭固定在泵浦上。|piston;reservoir
 An O-ring sits in the face of the [flange] to stop oil from leaking.|法蘭面上裝有 O 型環，防止漏油。|belt;chain
 Bolt the front [flange] of the cylinder to the machine frame.|把油壓缸的前法蘭用螺栓鎖在機架上。|pressure;chain
+The [flange] at the end of the pipe has eight bolt holes in a circle.|管子末端的法蘭有八個排成一圈的螺栓孔。|spring;keyway
+Bolt the two [flanges] together with a gasket between them to connect the pipes.|把兩片法蘭用螺栓鎖在一起，中間放墊片，就能接起管子。|shaft;spring
+The front view shows the round [flange] and its bolt circle.|前視圖呈現圓形的法蘭和它的螺栓孔節圓。|dowel pin;keyway
 
 @beam#1|n.|樑|2|site
 The crane runs along a steel [beam] under the roof.|吊車沿著屋頂下的鋼樑移動。|hinge;washer
@@ -438,7 +479,7 @@ The cupboard door is hanging down because one [hinge] is broken.|櫥櫃門歪垂
 Put a little oil on the door [hinge] to stop the noise when it opens.|在門的鉸鏈上點一點油，開門就不會有聲音。|doorbell;peephole
 The bathroom door came off its [hinges] when he kicked it.|他一踢，浴室的門就從鉸鏈上脫落。|doormat;keyhole
 
-@handle#1|n.|把手；握把|1|home
+@handle#1|n.|把手；握把|1|home,expo
 Hold the [handle] firmly when you open the heavy door.|開這扇重門時要握緊把手。|hinge;spring
 Turn the [handle] clockwise to lock the cover.|順時針轉動把手來鎖住護蓋。|hinge;belt
 The tool has a rubber [handle] for a better grip.|這支工具有橡膠握把，比較好握。|hinge;washer
@@ -448,6 +489,9 @@ Fold the [handle] down when the cart is not in use.|推車不用時把把手折�
 Hold the pan by its wooden [handle], because that part stays cool.|握住鍋子的木頭把手，那裡不會燙。|lid;bottom
 The drawer [handle] broke, and now I have to pull it open from the edge.|抽屜把手斷了，現在我得從邊緣把它拉開。|hinge;mirror
 Turn the [handle] down to open the bathroom door.|把門把往下壓，就能打開浴室的門。|hinge;doorbell
+Hold the machine by the [handle] on each side when you lift it onto the stand.|把機器抬上展台時，請握住兩側的把手。|screen;cable
+The [handle] of my suitcase broke at the airport, so I had to push it with my foot.|我行李箱的把手在機場斷了，只好用腳推著走。|passport;zipper
+Visitors can pull this [handle] to open the door and look inside the machine.|參觀者可以拉這個把手，打開門看機器內部。|poster;carpet
 
 @handle#2|v.|處理；應付；搬運|1|verb,ship
 Who will [handle] this customer complaint while Tom is away?|Tom 不在的期間，誰來處理這件客訴？|mount;loosen
@@ -470,7 +514,7 @@ Turn the [knob] on the stove to the left to light the gas.|把爐子的旋鈕往
 The [knob] on the dresser drawer fell off, so I can't pull it out.|五斗櫃抽屜的圓把手掉了，所以我拉不開。|mirror;hanger
 Use this [knob] to choose how long the oven stays on.|用這個旋鈕設定烤箱要開多久。|plug;hinge
 
-@clamp|n./v.|夾鉗；夾具；夾緊|2|hyd
+@clamp|n./v.|夾鉗；夾具；夾緊|2|hyd,mfg,plastic
 Use a [clamp] to hold the part while the glue dries.|膠還沒乾之前，用夾鉗把零件夾住。|hinge;bearing
 The hose [clamp] is loose, so water is leaking.|管束鬆了，所以在漏水。|hinge;bearing
 [Clamp] the workpiece firmly before you start drilling.|開始鑽孔前，先把工件夾緊。|lubricate;rotate
@@ -480,14 +524,26 @@ Too much [clamping] force can bend the thin part.|夾持力太大會把薄零件
 The hydraulic [clamp] holds the workpiece with a force of 20 kN.|油壓夾具以 20 kN 的力夾住工件。|reservoir;strainer
 If the oil pressure drops, the [clamp] may let go of the part.|如果油壓下降，夾具可能會鬆開零件。|breather;pulley
 Two air cylinders [clamp] the pipe while it is being cut.|切割管子時，兩支氣缸會把它夾緊。|lubricate;drain
+[Clamp] the plate firmly to the table so that it cannot turn with the drill.|把鋼板牢牢夾在工作台上，才不會跟著鑽頭一起轉。|loosen;wash
+Two [clamps] hold the parts together while the glue dries.|膠水乾燥期間，用兩個夾鉗把零件夾在一起。|drill;brush
+Check that the cutter will not hit the [clamp] that holds the workpiece.|要確認刀具不會撞到固定工件的夾具。|coolant;label
+Tighten each [clamp] so that the mold cannot fall off the platen.|把每個壓板夾具鎖緊，模具才不會從模板上掉下來。|pellet;date code
+The machine must [clamp] the mold shut with enough force before the plastic is injected.|塑膠射出之前，機台必須用足夠的力把模具夾緊。|dissolve;purge
+Hold the glued parts in a [clamp] for an hour so that they do not move.|把上膠的零件用夾具固定一小時，才不會移動。|hopper;dryer
 
-@spring#1|n.|彈簧|1
+@spring#1|n.|彈簧|1|hyd,plastic
 The [spring] pushes the valve back when the power is off.|斷電時，彈簧會把閥推回原位。|gasket;washer
 A stronger [spring] gives more clamping force on the part.|彈簧越強，夾住工件的力就越大。|bracket;hinge
 The return [spring] is broken, so the lever stays down.|回位彈簧斷了，所以拉桿一直停在下面。|gasket;washer
 A compression [spring] gets shorter when you push on it.|壓縮彈簧受壓時會變短。|chain;shaft
 Check the [spring] rate in the catalog before you order it.|訂購前先在型錄裡查彈簧常數。|knob;washer
 The [spring] lost its force after years of use.|彈簧用了好幾年後彈力變弱了。|gasket;hub
+Turning the screw presses the [spring] tighter, so the relief valve opens at a higher pressure.|轉動螺絲會把彈簧壓得更緊，所以釋壓閥會在更高的壓力才打開。|gauge;filter
+When the coil is turned off, a [spring] pushes the spool back to the center.|線圈斷電時，彈簧會把閥軸推回中位。|filter;hose
+The [spring] inside the valve broke, so the ball could not return to its seat.|閥裡的彈簧斷了，所以鋼珠回不到閥座上。|gasket;label
+A [spring] pushes the ejector plate back after the part has been ejected.|零件頂出後，彈簧會把頂出板推回去。|nozzle;pigment
+The [spring] behind the slide broke, so the slide did not stay in the open position.|滑塊後面的彈簧斷了，所以滑塊無法停在打開的位置。|coolant;label
+This plastic clip bends like a [spring] and returns to its shape when you let go.|這個塑膠夾像彈簧一樣彎曲，放手後就恢復原狀。|bolt;brick
 
 @damper|n.|阻尼器；緩衝器；避震墊|3
 A [damper] slows the door so it closes gently.|阻尼器讓門減速，輕輕關上。|gasket;gear
@@ -505,13 +561,16 @@ The crane needs a heavier [counterweight] to lift this load.|吊車需要更重�
 With a [counterweight], the motor needs much less torque.|有了配重，馬達所需的扭力小很多。|spacer;gasket
 The [counterweight] is hidden inside the column of the machine.|配重藏在機器的立柱裡面。|hinge;gasket
 
-@guard|n.|護罩；防護罩|2|safety
+@guard|n.|護罩；防護罩|2|safety,auto
 Never run the machine with the belt [guard] removed.|皮帶護罩拆掉時，絕對不要開機。|hinge;bushing
 The safety [guard] has a switch that stops the machine when it opens.|安全護罩有開關，一打開機器就會停止。|spline;bushing
 A fixed [guard] covers the gears and the chain.|固定式護罩蓋住齒輪和鏈條。|hinge;bushing
 The [guard] is made of steel mesh so you can see inside.|護罩用鋼網製作，所以看得到裡面。|belt;hinge
 Put the [guard] back before you restart the machine.|重新開機前把護罩裝回去。|spline;bushing
 The new [guard] keeps chips from flying out.|新的防護罩可防止切屑飛出來。|bushing;shim
+The [guard] covers the belt and pulleys so that nobody gets hurt.|護罩蓋住皮帶和皮帶輪，以免有人受傷。|sensor;nozzle
+Do not remove the [guard] from the saw, because it protects your fingers.|不要拆掉鋸床的護罩，因為它能保護你的手指。|blade;dust
+Put the [guard] back over the gears before you start the machine.|啟動機器之前，把護罩裝回齒輪上方。|alarm;nozzle
 
 @enclosure|n.|外罩；機殼；防護圍籬|3|auto
 The robot works inside a steel [enclosure] with a locked door.|機器人在一個有上鎖門的鋼製防護圍籬內作業。|bushing;spline
@@ -532,7 +591,7 @@ We reduced the number of [fasteners] to save assembly time.|我們減少扣件�
 A quick-release [fastener] lets you open the cover without tools.|快拆扣件讓你不用工具就能打開護蓋。|bearing;damper
 Order the [fasteners] by size and material, for example M6 × 20 stainless.|扣件依尺寸和材質訂購，例如 M6 × 20 不鏽鋼。|bearing;spring
 
-@bolt|n./v.|螺栓；用螺栓鎖固|1
+@bolt|n./v.|螺栓；用螺栓鎖固|1|hyd,drawing,mfg
 Tighten the [bolt] to 25 N·m with a torque wrench.|用扭力扳手把螺栓鎖到 25 N·m。|washer;spring
 An M10 [bolt] needs a 17 mm wrench.|M10 螺栓要用 17 mm 的扳手。|washer;gasket
 The [bolt] broke because it was tightened far too much.|螺栓鎖得太緊，所以斷了。|key;gasket
@@ -541,8 +600,15 @@ Put a washer under the head of the [bolt].|在螺栓頭下面放一個墊圈。|
 The [bolt] passes through both plates and is held by a nut.|螺栓穿過兩塊板，再用螺帽固定。|washer;gasket
 A high-strength [bolt] is marked 10.9 on its head.|高強度螺栓的頭部標有 10.9。|washer;belt
 Several [bolts] on the base came loose because of vibration.|底座上幾支螺栓因為振動而鬆脫了。|gasket;spring
+The valve is fastened to the manifold with four M5 [bolts].|這個閥用四支 M5 螺栓鎖在閥塊上。|hose;gasket
+Tighten the [bolts] of the end cap in a cross pattern with a torque wrench.|用扭力扳手以對角順序鎖緊端蓋的螺栓。|pipe;seal
+One of the [bolts] stretched under pressure, and oil leaked from the gap.|其中一支螺栓在壓力下被拉長，油就從縫隙漏出來。|gauge;filter
+The parts list calls for six M10 [bolts], but the drawing shows only four holes.|零件表要求六支 M10 螺栓，但圖面上只有四個孔。|O-ring;spring
+The cover is [bolted] to the frame, so you can take it off with a wrench.|蓋子是用螺栓鎖在機架上的，所以用扳手就能拆下來。|weld;glue
+Tighten the four [bolts] on the fixture in a cross pattern.|以對角順序鎖緊夾具上的四顆螺栓。|sheet;gasket
+The machine is [bolted] to the floor so that it cannot move during cutting.|機台用螺栓固定在地上，加工時才不會移動。|paint;polish
 
-@nut#1|n.|螺帽|1
+@nut#1|n.|螺帽|1|drawing
 Hold the [nut] with a wrench while you turn the bolt.|轉螺栓時用扳手固定住螺帽。|key;gasket
 A lock [nut] will not come loose from vibration.|防鬆螺帽不會因振動而鬆脫。|gasket;spring
 The [nut] is too tight, and I can't turn it by hand.|螺帽太緊，我用手轉不動。|gasket;spring
@@ -551,8 +617,11 @@ The thread inside the [nut] is damaged, so it will not turn.|螺帽裡面的螺�
 Weld [nuts] are welded onto thin sheet metal parts.|焊接螺帽是焊在薄鈑金件上的。|gasket;belt
 An M12 [nut] needs a 19 mm wrench.|M12 螺帽要用 19 mm 的扳手。|washer;gasket
 Put a washer between the [nut] and the plate.|在螺帽和板子之間放一個墊圈。|spring;key
+Hold the [nut] with one wrench while you turn the bolt with another.|用一支扳手固定螺帽，再用另一支扳手轉螺栓。|gasket;spring
+The hole goes all the way through, so put a [nut] on the other end of the bolt.|這個孔是貫穿的，所以在螺栓的另一端裝上螺帽。|bearing;key
+The CAD library has a hexagon [nut] for M8 bolts, so you do not need to draw one.|CAD 零件庫裡有 M8 螺栓用的六角螺帽，所以你不必自己畫。|spring;belt
 
-@screw#1|n./v.|螺絲；鎖（螺絲、蓋子）|1|home,site
+@screw#1|n./v.|螺絲；鎖（螺絲、蓋子）|1|home,site,hyd,drawing,mfg,plastic,auto
 Use four M4 [screws] to fix the cover.|用四支 M4 螺絲固定護蓋。|washer;belt
 This small [screw] needs a Phillips screwdriver, not a flat one.|這支小螺絲要用十字起子，不是一字的。|washer;nut
 The [screw] is stripped, so the screwdriver just slips.|螺絲滑牙了，起子一直打滑。|washer;nut
@@ -567,6 +636,7 @@ Turn the [screw] to the right until the shelf stops moving.|把螺絲往右轉�
 Use longer [screws] to fix the shelf to the wall through the plaster.|用長一點的螺絲穿過灰泥層，把層架固定在牆上。|washer;gasket
 Each ceiling panel is held by eight [screws] that turn into the metal frame.|每片天花板用八顆螺絲鎖在金屬骨架上。|bearing;spring
 [Screw] the door handle on after the paint is dry.|油漆乾了之後，再把門把鎖上去。|lubricate;weld
+Four small [screws] hold the coil cover; remove them to change the coil.|線圈蓋用四支小螺絲固定，要換線圈就把它們拆下來。|gauge;hose
 
 @washer|n.|墊圈；華司|2
 Put a flat [washer] under the nut to spread the load.|在螺帽下面放一個平墊圈來分散受力。|key;gear
@@ -584,13 +654,16 @@ Push the [pin] through the hole to lock the arm.|把插銷穿過孔，鎖住擺�
 The [pin] is a press fit in one part and a slip fit in the other.|銷在一個零件中是壓入配合，在另一個是滑配。|washer;spring
 The spring [pin] fell out, so the handle came off.|彈簧銷掉出來，所以把手脫落了。|washer;gasket
 
-@set screw|n.|止付螺絲；固定螺絲|3
+@set screw|n.|止付螺絲；固定螺絲|3|hyd
 A [set screw] holds the pulley on the shaft.|止付螺絲把皮帶輪固定在軸上。|belt;gasket
 The [set screw] has no head and is tightened with a hex key.|止付螺絲沒有頭，用六角扳手鎖緊。|washer;gasket
 Make a flat spot on the shaft for the [set screw].|在軸上銑一個平面給止付螺絲頂住。|washer;gasket
 The [set screw] came loose, and the collar slid along the shaft.|止付螺絲鬆了，軸環就沿著軸滑動。|bearing;gasket
 Use thread locker on the [set screw] to stop it from loosening.|在止付螺絲上塗螺絲膠，防止鬆脫。|washer;spacer
 Two [set screws] at 90 degrees hold the gear more firmly.|兩支互成 90 度的止付螺絲能把齒輪固定得更牢。|washer;spacer
+Tighten the [set screw] against the shaft so that the coupling cannot slide.|把止付螺絲頂緊在軸上，聯軸器就不會滑動。|O-ring;wing nut
+The tip of the [set screw] left a small mark on the pump shaft.|止付螺絲的尖端在泵浦軸上留下一個小凹痕。|gasket;oil seal
+Because the [set screw] has no head, it sits fully inside the hub.|止付螺絲沒有頭，所以能完全沉在輪轂裡。|wing nut;hex bolt
 
 @retaining ring|n.|扣環；C 型扣環|3
 A [retaining ring] stops the bearing from sliding out of the housing.|扣環防止軸承從殼體中滑出。|belt;gasket
@@ -600,7 +673,7 @@ The gear moved because the [retaining ring] was missing.|少了扣環，所以�
 An internal [retaining ring] fits into a groove in the bore.|孔用扣環卡在內孔的溝槽中。|washer;flange
 A [retaining ring] is cheaper than a nut and takes less space.|扣環比螺帽便宜，也比較不佔空間。|washer;gasket
 
-@thread#1|n.|螺紋；牙|2|hyd
+@thread#1|n.|螺紋；牙|2|hyd,drawing,mfg,qc
 The bolt has a fine [thread] with a 1.0 mm pitch.|這支螺栓是螺距 1.0 mm 的細牙。|groove;flange
 The [thread] in the hole is damaged, so the screw will not go in.|孔裡的螺紋壞了，所以螺絲鎖不進去。|flange;keyway
 Apply grease to the [threads] before you tighten the bolt.|鎖螺栓前在螺紋上塗潤滑脂。|flange;keyway
@@ -610,6 +683,12 @@ Is this an M8 coarse [thread] or a fine one?|這是 M8 粗牙還是細牙？|fla
 The fitting will not screw in because the port has a different [thread].|接頭鎖不進去，因為油口的螺紋規格不同。|viscosity;pressure
 Wrap tape around the [thread] of the air fitting to stop the leak.|在空氣接頭的螺紋上纏止洩帶來防止漏氣。|pressure;piston
 Do not let bits of tape get past the last [thread] and into the valve.|不要讓止洩帶碎屑越過最後一牙，跑進閥裡。|gauge;pump
+The drawing shows a smooth hole, but it needs an M6 [thread] to hold the screw.|圖面上畫的是光滑的孔，但它需要 M6 的螺紋才能鎖住螺絲。|chamfer;knurl
+Turn the bolt slowly, because the [thread] in this aluminum block is easy to damage.|螺栓要慢慢轉，因為這塊鋁料上的牙很容易受損。|spacing;chamfer
+The [threads] on this bolt are damaged, so the nut will not go on.|這顆螺栓的牙受損了，所以螺帽鎖不上去。|label;color
+Clean the chips out of the [threads] before you screw in the plug.|鎖入管塞之前，先把螺紋裡的切屑清乾淨。|recipe;handle
+Screw the plug gauge in to check the [thread] in the tapped hole.|把牙規旋進去，檢查螺紋孔的螺紋。|weld;coating
+The nut stops halfway because there is a burr on the [thread].|螺帽轉到一半就卡住，因為螺紋上有毛邊。|label;gasket
 
 @thread#2|n.|（郵件、討論的）串；討論串|2|mail
 Please reply in the same email [thread] so we can follow the history.|請在同一個郵件串裡回覆，方便我們追蹤來龍去脈。|invoice;catalog
@@ -619,7 +698,7 @@ Let's start a new [thread] for the shipping issue.|出貨的問題我們另開�
 The [thread] is getting too long, so let's have a call instead.|這串討論太長了，我們直接通個電話吧。|catalog;deadline
 Scroll down the [thread] to see the supplier's first reply.|往下捲這個郵件串，就能看到供應商的第一封回覆。|deadline;budget
 
-@tighten|v.|鎖緊；拉緊；收緊|1|home,car
+@tighten|v.|鎖緊；拉緊；收緊|1|home,car,service,hyd
 [Tighten] the cover bolts in a cross pattern, a little at a time.|以對角順序分次鎖緊護蓋螺栓。|lubricate;align
 Do not [tighten] the screw too much, or the plastic will crack.|螺絲不要鎖太緊，不然塑膠會裂。|loosen;lubricate
 [Tighten] the belt until it moves only about 10 mm when pressed.|把皮帶拉緊，直到按壓時只有大約 10 mm 的撓度。|lubricate;rotate
@@ -634,8 +713,9 @@ He [tightened] the pipe under the sink, and the leak stopped.|他把水槽下的
 [Tighten] the wheel nuts again after driving 50 kilometers.|開了 50 公里後，要把輪胎螺帽再鎖緊一次。|loosen;inflate
 The chain on my motorcycle is loose, so I need to [tighten] it.|我機車的鏈條鬆了，得把它調緊。|refuel;loosen
 He forgot to [tighten] the cap, and oil sprayed all over the engine.|他忘了把蓋子鎖緊，機油噴得整顆引擎都是。|loosen;polish
+Oil was dripping from a loose fitting, so I used a wrench to [tighten] it.|油從鬆掉的接頭滴下來，所以我用扳手把它鎖緊。|scan;unscrew
 
-@loosen|v.|鬆開；使鬆動|2|confuse,car
+@loosen|v.|鬆開；使鬆動|2|confuse,car,service,hyd
 [Loosen] the four bolts and slide the motor to adjust the belt.|鬆開四支螺栓，滑動馬達來調整皮帶。|tighten;lubricate
 Strong vibration can [loosen] the screws on the cover over time.|強烈振動久了可能讓護蓋上的螺絲鬆脫。|tighten;lubricate
 To [loosen] the nut, turn it counterclockwise with a wrench.|要鬆開螺帽，就用扳手逆時針轉。|tighten;lubricate
@@ -650,8 +730,9 @@ He [loosened] his tie after the long meeting.|漫長的會議結束後，他鬆�
 [Loosen] the nuts while the wheel is still on the ground, and then lift the car.|趁輪子還在地面時先鬆開螺帽，再把車頂起來。|inflate;tighten
 The nut was rusted, so he sprayed some oil on it to [loosen] it.|螺帽鏽住了，他噴了一點油讓它鬆動。|tighten;inflate
 Bumps in the road can [loosen] the screws on your license plate.|路面顛簸可能會把車牌的螺絲震鬆。|tighten;refuel
+[Loosen] the bolts with a wrench first, and then slide the motor to the left.|先用扳手鬆開螺栓，再把馬達往左推。|lubricate;tighten
 
-@wrench|n.|扳手|2|home,car
+@wrench|n.|扳手|2|home,car,service,mfg
 Use a 13 mm [wrench] to turn the M8 nut.|用 13 mm 扳手轉 M8 螺帽。|screwdriver;clamp
 An adjustable [wrench] fits many sizes of nuts.|活動扳手能用在很多尺寸的螺帽上。|screwdriver;clamp
 A torque [wrench] tells you when the bolt is tight enough.|扭力扳手會告訴你螺栓是否已經鎖到位。|clamp;caster
@@ -664,8 +745,11 @@ He tightened the shower pipe with a [wrench] to stop the leak.|他用扳手把�
 Use this [wrench] to loosen the nuts on the wheel.|用這支扳手鬆開輪子上的螺帽。|hammer;spark plug
 The nuts were so tight that he had to stand on the [wrench] to turn them.|螺帽太緊，他得站到扳手上才轉得動。|pedal;screwdriver
 Keep a [wrench] with your spare tire, because you can't take off a wheel by hand.|扳手要和備胎放在一起，因為徒手拆不了輪子。|hammer;headlight
+Hand me the 17 mm [wrench] so I can tighten this nut.|把 17 mm 的扳手遞給我，我要鎖緊這顆螺帽。|screwdriver;hammer
+The technician dropped his [wrench], and the heavy steel tool broke a floor tile.|技術員的扳手掉了，那支沉重的鋼製工具砸破一塊地磚。|multimeter;fuse
+Take the chuck [wrench] out before you start the lathe, or it will fly off.|啟動車床前要先取下夾頭扳手，否則它會飛出去。|motor;cable
 
-@screwdriver|n.|螺絲起子|1|home
+@screwdriver|n.|螺絲起子|1|home,service
 Use a flat [screwdriver] to open the cover.|用一字起子打開蓋子。|wrench;clamp
 This small screw on the panel needs a Phillips [screwdriver].|面板上這支小螺絲要用十字起子。|wrench;clamp
 Don't use the [screwdriver] as a chisel or a pry bar.|不要把起子當鑿子或撬棒用。|caster;coupling
@@ -675,6 +759,9 @@ Turn the adjustment screw with a small [screwdriver].|用小起子轉動調整�
 Use a [screwdriver] to tighten the loose handle on the pan.|用螺絲起子把鍋子鬆掉的把手鎖緊。|hammer;tape measure
 All you need to build this shelf is a [screwdriver] to turn the eight screws.|組裝這個架子只需要一把螺絲起子來鎖那八顆螺絲。|hammer;paintbrush
 I couldn't open the back of the toy without a small [screwdriver].|沒有小螺絲起子，我打不開玩具的背蓋。|sandpaper;tape measure
+You need a small [screwdriver] to turn the four screws on the back cover.|你需要一支小螺絲起子來轉背蓋上的四顆螺絲。|wrench;hammer
+This [screwdriver] is too big for the slot in the screw.|這支螺絲起子太大，放不進螺絲的槽。|wrench;multimeter
+I need a [screwdriver] with a cross-shaped tip, not a flat one.|我需要一支十字頭的螺絲起子，不是一字的。|hammer;flashlight
 
 @Allen key|n.|六角扳手（內六角用）|3
 Use a 5 mm [Allen key] to tighten the cap screw.|用 5 mm 六角扳手鎖緊內六角螺絲。|screwdriver;clamp
@@ -769,7 +856,7 @@ A 50 N force at the end of a 0.4 m wrench gives a [torque] of 20 N·m.|50 N 的�
 Power equals [torque] times angular speed.|功率等於扭矩乘以角速度。|volume;density
 To get more [torque] with the same force, use a longer arm.|要用同樣的力得到更大的扭矩，就用更長的力臂。|gravity;density
 
-@stress#1|n.|應力|2|mat,pack,math
+@stress#1|n.|應力|2|mat,pack,math,semi
 [Stress] is the force divided by the area.|應力等於力除以面積。|strain;torque
 The sharp corner causes high [stress] in the part.|尖角會讓零件產生高應力。|ratio;efficiency
 The [stress] in the bolt must stay below its yield strength.|螺栓內的應力必須低於降伏強度。|inertia;efficiency
@@ -786,7 +873,7 @@ A 5,000 N pull on a 50 mm² bar gives a [stress] of 100 MPa.|5,000 N 的拉力�
 If the area is cut in half, the [stress] doubles under the same force.|力不變時，面積減半，應力就變成兩倍。|mass;volume
 [Stress] has the same unit as pressure, N/m².|應力和壓力的單位相同，都是 N/m²。|torque;speed
 
-@stress#2|n.|（心理）壓力|1|hr,med,mood
+@stress#2|n.|（心理）壓力|1|hr,med,mood,safety,sport,campus
 The tight deadline is causing a lot of [stress] for the team.|緊迫的期限讓團隊壓力很大。|torque;stiffness
 Exercise helps me deal with [stress] after work.|運動幫我紓解下班後的壓力。|torque;backlash
 She is under a lot of [stress] because of the customer audit.|她因為客戶稽核而承受很大的壓力。|torque;ratio
@@ -859,7 +946,7 @@ Air bearings need higher air pressure if you want more [stiffness] under a heavy
 A force of 200 N bends the bar by 0.5 mm, so its [stiffness] is 400 N/mm.|200 N 的力讓桿子彎曲 0.5 mm，所以剛性是 400 N/mm。|density;pressure
 Two equal springs side by side have twice the [stiffness] of one.|兩根相同的彈簧並排，剛性是一根的兩倍。|temperature;density
 
-@rigid|adj.|剛性的；堅固不易變形的；死板的|2|adj,math
+@rigid|adj.|剛性的；堅固不易變形的；死板的|2|adj,math,hyd,mat
 The base must be [rigid] to keep the machine accurate.|底座必須夠剛，機器才能維持精度。|elastic;loose
 A [rigid] coupling cannot absorb any misalignment between the shafts.|剛性聯軸器無法吸收兩軸之間的任何偏差。|elastic;loose
 The plastic cover is not [rigid] enough and bends easily.|塑膠護蓋不夠剛，很容易彎。|loose;compact
@@ -869,8 +956,14 @@ A short, thick shaft is more [rigid] than a long, thin one.|短而粗的軸比�
 A perfectly [rigid] body does not change its shape under any force.|完全剛性的物體受到任何力都不會改變形狀。|elastic;liquid
 We treat the arm as [rigid], so every point on it turns through the same angle.|我們把手臂當成剛體，所以上面每一點轉過的角度都相同。|flexible;liquid
 If the rod were perfectly [rigid], its deflection would be zero.|如果這根桿子是完全剛性的，撓度就會是零。|elastic;hollow
+Use a hose for moving parts and a [rigid] steel pipe for parts that never move.|會動的地方用軟管，永遠不動的地方用剛性鋼管。|flexible;leaky
+The frame of the press must be [rigid], or it will bend under 200 tons.|壓床的機架必須夠剛，不然在 200 噸的力量下會彎。|flexible;hollow
+A [rigid] pipe breaks when the machine vibrates, so put a hose in between.|機器振動時剛性管會斷裂，所以中間要接一段軟管。|elastic;soft
+The carbon fiber arm is light but [rigid], so it hardly bends.|碳纖維手臂很輕但剛性高，所以幾乎不會彎。|flexible;elastic
+Rubber is flexible, while granite is [rigid] and keeps its shape under load.|橡膠有彈性，而花崗岩很剛硬，受力時仍維持形狀。|elastic;liquid
+Use a [rigid] foam board here, not a soft one that sags in the middle.|這裡要用硬質發泡板，不要用中間會下垂的軟板。|flexible;liquid
 
-@strength#1|n.|強度|1|mat
+@strength#1|n.|強度|1|mat,plastic
 Steel has much higher [strength] than plastic of the same size.|同樣大小，鋼的強度比塑膠高很多。|backlash;inertia
 The tensile [strength] of this bolt is 1,000 MPa.|這支螺栓的抗拉強度是 1,000 MPa。|efficiency;pitch
 Heat treatment increases the [strength] of the shaft.|熱處理能提高軸的強度。|pitch;inertia
@@ -880,8 +973,11 @@ Check the [strength] of the bracket before you hang the motor on it.|把馬達�
 Finer grains give the steel more [strength] without making it brittle.|較細的晶粒能提高鋼的強度，又不會使它變脆。|corrosion;porosity
 Aging raises the [strength] of this aluminum alloy from 240 to 310 MPa.|時效使這種鋁合金的強度從 240 提高到 310 MPa。|elongation;density
 Most metals lose [strength] when they get hot, so check the operating temperature.|大部分金屬受熱後強度會下降，所以要確認使用溫度。|corrosion;oxide
+Glass fiber doubled the [strength] of the nylon hook, and it now holds 80 kg without breaking.|玻璃纖維讓尼龍掛鉤的強度加倍，現在可承受 80 公斤而不斷。|density;color
+Plastic loses [strength] when it gets hot, so the bracket may break near the engine.|塑膠受熱後強度會下降，所以支架在引擎附近可能會斷。|weight;length
+A weld line reduces the [strength] of the part, and it often cracks there first.|熔接線會降低零件的強度，常常從那裡先裂開。|weight;noise
 
-@fatigue|n.|疲勞（材料或人）|3|safety,mat,pack,med
+@fatigue|n.|疲勞（材料或人）|3|safety,mat,pack,med,rd
 The shaft failed from [fatigue] after millions of cycles.|軸經過數百萬次循環後因疲勞而斷裂。|stiffness;ratio
 [Fatigue] cracks often start at sharp corners or scratches.|疲勞裂紋常從尖角或刮痕處開始。|friction;inertia
 The spring broke after two years because of metal [fatigue].|彈簧用了兩年後因為金屬疲勞而斷掉。|backlash;stiffness
@@ -914,7 +1010,7 @@ On ice, [friction] is so low that you can slip easily.|冰上的摩擦力很小�
 On a flat floor, the block slides at a constant speed, so the push equals the [friction].|物塊在平地上等速滑動，所以推力等於摩擦力。|density;momentum
 [Friction] acts against the direction of sliding.|摩擦力的方向和滑動方向相反。|temperature;mass
 
-@wear#1|n./v.|磨耗；磨損|2|hyd,service,mat
+@wear#1|n./v.|磨耗；磨損|2|hyd,service,mat,mfg,plastic
 Check the guide rails for [wear] every six months.|每半年檢查一次導軌的磨耗。|inertia;efficiency
 Dirt in the oil speeds up [wear] of the gears.|油中的髒污會加速齒輪磨耗。|hardness;efficiency
 The brake pads [wear] faster when the load is heavy.|負載重時，煞車來令片磨損得較快。|rotate;lubricate
@@ -931,7 +1027,7 @@ The technician showed the customer photos of the [wear] on the old gear.|技術�
 These seals [wear] quickly at high speed, so keep some spares in stock.|這些油封在高速下磨損很快，所以要備一些庫存。|reassure;recalibrate
 Hard carbides in the tool steel reduce [wear] on the cutting edge.|工具鋼中的硬碳化物能減少刃口的磨損。|toughness;purity
 
-@wear#2|v.|穿戴；穿著|1|safety,shop
+@wear#2|v.|穿戴；穿著|1|safety,shop,confuse
 [Wear] safety glasses when you use the grinder.|使用砂輪機時要戴安全眼鏡。|mount;tighten
 You must [wear] gloves when handling sharp parts.|處理銳利零件時必須戴手套。|lubricate;rotate
 Visitors have to [wear] a helmet in the workshop.|訪客在廠區內必須戴安全帽。|mount;lubricate
@@ -941,8 +1037,11 @@ Please [wear] your ID badge at all times in the office.|在辦公室裡請隨時
 What are you going to [wear] to your cousin's wedding, the blue dress or the red one?|你要穿什麼去參加表妹的婚禮？藍色洋裝還是紅色的？|weld;assemble
 I bought these shoes two years ago and have never [worn] them.|這雙鞋我兩年前買的，從來沒穿過。|measure;grind
 She [wears] a size 38, but in this brand, she needs a 39.|她穿 38 號，但這個牌子要穿 39 號。|tighten;weigh
+You should [wear] a coat today, because it's freezing outside.|外面超冷的，你今天應該穿件外套。|where;were
+She [wears] glasses only when she drives.|她只有開車時才戴眼鏡。|where;bear
+What are you going to [wear] to the wedding?|你要穿什麼去參加婚禮？|were;weigh
 
-@vibration|n.|振動|2|hyd,semi,auto
+@vibration|n.|振動|2|hyd,semi,auto,service,rd,mfg
 The machine has strong [vibration] when the spindle runs at 8,000 rpm.|主軸轉到 8,000 rpm 時，機器振動很大。|pitch;stiffness
 An unbalanced fan causes [vibration] and noise at high speed.|不平衡的風扇在高速時會造成振動和噪音。|efficiency;stiffness
 Rubber mounts reduce the [vibration] that reaches the floor.|橡膠避震腳減少傳到地面的振動。|hardness;efficiency
@@ -976,7 +1075,7 @@ Push a swing at its natural frequency, and [resonance] makes it go higher and hi
 [Resonance] happens when the driving frequency matches the natural frequency.|驅動頻率和自然頻率相同時，就會發生共振。|evaporation;friction
 Near [resonance], the amplitude becomes very large.|接近共振時，振幅會變得非常大。|equilibrium;evaporation
 
-@backlash#1|n.|背隙；齒隙|3|auto
+@backlash#1|n.|背隙；齒隙|3|auto,drawing
 Too much [backlash] makes the table position inaccurate.|背隙太大會讓工作台定位不準。|torque;efficiency
 The gearbox has a [backlash] of less than 3 arcmin.|這台減速機的背隙小於 3 弧分。|efficiency;torque
 Preloaded ball screws have almost no [backlash] when changing direction.|有預壓的滾珠螺桿在換向時幾乎沒有背隙。|torque;efficiency
@@ -986,8 +1085,11 @@ Adjust the center distance of the gears to reduce the [backlash].|調整齒輪�
 A linear motor has no [backlash], because there are no gears or screws in it.|線性馬達沒有背隙，因為裡面沒有齒輪或螺桿。|magnet;voltage
 Worn reducers give the robot arm more [backlash], so its hand moves even when the motors are still.|減速機磨損使機械手臂背隙變大，所以馬達不動時手部也會晃動。|payload;contrast
 The controller adds 0.02 mm at each change of direction to make up for the [backlash].|控制器在每次換向時多走 0.02 mm，以補償背隙。|humidity;viscosity
+The gear can turn slightly before it touches the next tooth, and this gap is called [backlash].|齒輪在碰到下一個齒之前可以稍微轉動，這個間隙叫做背隙。|torque;hardness
+The positions are different going left and right because of the [backlash] in the gears.|向左和向右走的位置不同，是因為齒輪有背隙。|roughness;hardness
+Specify a center distance tolerance, because gears placed too far apart have too much [backlash].|要標註中心距公差，因為齒輪距離太遠時背隙會過大。|hardness;pressure
 
-@clearance|n.|間隙；淨空|2|hyd,site
+@clearance|n.|間隙；淨空|2|hyd,site,drawing
 Leave 0.5 mm of [clearance] between the gear and the housing.|齒輪和殼體之間留 0.5 mm 的間隙。|torque;hardness
 The [clearance] in the bearing is too large, so the shaft wobbles.|軸承游隙太大，所以軸會晃。|hardness;stiffness
 There is not enough [clearance] for the wrench to turn.|空間不夠，扳手轉不動。|hardness;torque
@@ -1002,8 +1104,9 @@ When the pump gears wear, the [clearance] grows and the flow drops.|泵浦齒輪
 The truck needs 4.2 meters of [clearance] to pass under the canopy.|卡車要有 4.2 公尺的淨空才能通過雨遮下方。|torque;friction
 Leave 80 cm of [clearance] behind the machine so a person can work there.|機台後方要留 80 公分的空間，讓人可以在那裡作業。|torque;lubrication
 There is only 3 cm of [clearance] on each side of the door, so move the crate slowly.|門的兩側各只有 3 公分的間隙，所以木箱要慢慢移動。|friction;backlash
+Leave 2 mm of [clearance] between the moving arm and the cover so they never touch.|活動臂和蓋子之間要留 2 mm 的間隙，讓它們絕對不會碰到。|interference;hardness
 
-@preload|n./v.|預壓；預負荷|3|auto
+@preload|n./v.|預壓；預負荷|3|auto,hyd
 The bearings are [preloaded] to remove internal clearance.|軸承經過預壓，以消除內部游隙。|lubricate;rotate
 Too much [preload] makes the bearing run hot.|預壓太大會讓軸承溫度升高。|hardness;resonance
 The spring gives a [preload] of 50 N on the belt tensioner.|彈簧給皮帶張緊器 50 N 的預負荷。|efficiency;resonance
@@ -1013,6 +1116,9 @@ Bolt [preload] keeps the joint from opening under load.|螺栓預緊力讓接合
 Magnets give the air bearing its [preload], so the gap stays the same.|磁鐵提供空氣軸承預壓，使間隙保持不變。|exposure;latency
 A linear guide with heavy [preload] is stiffer but harder to move.|預壓大的線性滑軌剛性較高，但比較難推動。|contrast;resolution
 The ball screw lost its [preload] after five years, and the axis is no longer accurate.|滾珠螺桿用了五年後失去預壓，軸也不再精準。|password;coolant
+Tighten the tie rods to the right [preload], or the end caps will open under pressure.|拉桿要鎖到正確的預緊力，不然端蓋受壓時會分開。|temperature;viscosity
+The spring has some [preload], so the relief valve stays closed until 50 bar.|彈簧有一些預壓，所以釋壓閥在 50 bar 以前都保持關閉。|leakage;corrosion
+The bolts lost their [preload] after the gasket became thinner, and oil leaked out.|墊片變薄後，螺栓失去預緊力，油就漏了出來。|viscosity;color
 
 @tension|n.|張力；拉力；緊張（氣氛）|2|mood,math,world
 Check the belt [tension] after the first 24 hours.|運轉頭 24 小時後檢查皮帶張力。|compression;inertia
@@ -1115,7 +1221,7 @@ The [ratio] of 20 to 5 is the same as 4 to 1.|20 比 5 和 4 比 1 是相同的�
 The screen has a width-to-height [ratio] of 16 to 9.|這個螢幕的寬高比是 16 比 9。|sum;average
 A circle's circumference and diameter always have the same [ratio], about 3.14.|圓周長和直徑的比永遠相同，大約是 3.14。|sum;product
 
-@capacity|n.|容量；能力；產能|2|mfg,semi
+@capacity|n.|容量；能力；產能|2|mfg,semi,pack
 The crane has a lifting [capacity] of 5 tons.|這台吊車的吊重能力是 5 噸。|efficiency;pitch
 The tank has a [capacity] of 200 liters.|油箱容量是 200 公升。|friction;inertia
 Our production [capacity] is 50 machines per month.|我們的產能是每個月 50 台。|inertia;backlash
@@ -1125,6 +1231,9 @@ Choose a battery with enough [capacity] for an eight-hour shift.|選一顆容量
 The new fab has a [capacity] of 50,000 wafers per month.|新晶圓廠的產能是每月 50,000 片晶圓。|wavelength;purity
 Foundry [capacity] is tight, so customers must book it months in advance.|晶圓代工產能吃緊，所以客戶必須提前幾個月預訂。|humidity;thickness
 We added ten etchers to raise the [capacity] of the etch area.|我們增加了十台蝕刻機，以提高蝕刻區的產能。|orientation;resistance
+The packaging plant has the [capacity] to make two million units a day.|這座封裝廠有每天生產兩百萬顆的產能。|voltage;thickness
+All our testers are busy, so we have no [capacity] for new orders this month.|我們的測試機全都滿載，所以這個月沒有產能接新訂單。|moisture;traceability
+The company is building a new plant to double its packaging [capacity].|公司正在蓋新廠，要讓封裝產能加倍。|defect;delay
 
 @rated|adj.|額定的|3|elec
 The motor's [rated] power on the name plate is 2.2 kW.|馬達銘牌上的額定功率是 2.2 kW。|loose;compact
@@ -1134,7 +1243,7 @@ The [rated] speed of this bearing is 6,000 rpm.|這顆軸承的額定轉速是 6
 At [rated] load, the motor current is 4.8 A.|在額定負載下，馬達電流是 4.8 A。|loose;compact
 The hoist is [rated] at 500 kg, so do not lift more than that.|這台吊具的額定負重是 500 kg，所以不要吊超過。|mount;loosen
 
-@overload|n./v.|過載；超載|2|elec,hyd,car
+@overload|n./v.|過載；超載|2|elec,hyd,car,safety
 The motor stopped suddenly because of an [overload] on the conveyor.|輸送機過載，馬達突然停了下來。|axis;efficiency
 Do not [overload] the cart; the limit is 150 kg.|推車不要超載，上限是 150 kg。|lubricate;align
 The [overload] clutch slips to protect the gearbox.|過載離合器會打滑，以保護齒輪箱。|resonance;efficiency
@@ -1147,8 +1256,11 @@ An [overload] of 30% bent the cylinder rod.|超載 30% 讓油壓缸的活塞桿�
 The van was [overloaded] with boxes, and its rear almost touched the ground.|那輛廂型車載了太多箱子，車尾幾乎碰到地面。|inflate;overtake
 Police stop trucks and weigh them to see if they are [overloaded].|警方會攔下卡車過磅，看有沒有超載。|inflate;overtake
 Don't [overload] your scooter; four people on it is illegal and dangerous.|機車不要超載，載四個人既違法又危險。|refuel;steer
+Do not [overload] the crane; check the weight of the machine first.|不要讓吊車超載，請先確認機器的重量。|paint;polish
+The rack collapsed because of [overload]; it held twice the weight it was designed for.|貨架因超載而倒塌，它承載了設計重量的兩倍。|corrosion;static
+The alarm sounds and the elevator will not move if you [overload] it.|電梯如果超載，警報會響，而且不會移動。|repair;empty
 
-@safety factor|n.|安全係數|3|rd,math
+@safety factor|n.|安全係數|3|rd,math,safety
 We use a [safety factor] of 3 for the lifting hook.|吊鉤我們用 3 倍的安全係數。|pitch;efficiency
 A higher [safety factor] makes the part heavier and more expensive.|安全係數越高，零件就越重越貴。|pitch;efficiency
 The [safety factor] is the failure load divided by the working load.|安全係數是破壞負載除以工作負載。|fatigue;pitch
@@ -1161,6 +1273,9 @@ After fifty tests, we knew the material better and lowered the [safety factor] f
 The part breaks at 900 N and works at 300 N, so the [safety factor] is 3.|這個零件在 900 N 斷裂，在 300 N 下工作，所以安全係數是 3。|percentage point;standard deviation
 If the [safety factor] is exactly 1, the part is right at its limit.|如果安全係數正好是 1，零件就剛好在極限上。|specific heat;percentage point
 Divide the strength by the working stress to get the [safety factor].|把強度除以工作應力，就得到安全係數。|surface area;center of gravity
+The sling can hold five times the rated load, so its [safety factor] is five.|這條吊索能承受額定負載的五倍，所以安全係數是五。|flow rate;safety distance
+We raised the [safety factor] of the lifting frame from three to four by using thicker steel.|我們改用較厚的鋼材，把吊架的安全係數從三提高到四。|safety vest;cycle time
+A higher [safety factor] means the part can carry much more than the expected load.|安全係數越高，代表零件能承受的負載遠高於預期負載。|speed limit;failure rate
 
 @axial|adj.|軸向的|3
 Thrust bearings carry [axial] loads along the shaft.|止推軸承承受沿著軸方向的軸向負載。|radial;rigid
@@ -1192,7 +1307,7 @@ On this graph, the vertical [axis] shows the pressure in bar.|在這張圖上，
 The Earth turns around its own [axis] once a day.|地球每天繞著自己的軸轉一圈。|orbit;slope
 The point (0, 5) lies on the y-[axis].|點 (0, 5) 在 y 軸上。|slope;angle
 
-@rotate|v.|旋轉；轉動|1|math
+@rotate|v.|旋轉；轉動|1|math,safety
 The table [rotates] 90 degrees after each cycle.|每個循環結束後，工作台旋轉 90 度。|lubricate;tighten
 The motor shaft should [rotate] freely by hand.|馬達軸用手轉應該要很順。|lubricate;mount
 [Rotate] the knob clockwise to increase the speed.|順時針轉動旋鈕來提高速度。|lubricate;mount
@@ -1202,6 +1317,9 @@ The cooling fan [rotates] at 1,400 rpm when the motor runs.|馬達運轉時，�
 The Earth [rotates] once every 24 hours.|地球每 24 小時自轉一圈。|bounce;expand
 [Rotate] the triangle by 180 degrees, and it points down.|把三角形旋轉 180 度，它就會朝下。|multiply;expand
 The wheel [rotates] at 5 turns per second.|輪子以每秒 5 圈的速度旋轉。|expand;weigh
+Keep your sleeves away from the shaft while it is [rotating].|軸在旋轉時，袖子要離遠一點。|rust;leak
+The blade keeps [rotating] for several seconds after you switch off the saw.|關掉鋸台後，鋸片還會繼續轉動好幾秒。|cut off;melt
+Do not wear gloves near a drill, because the bit [rotates] fast enough to pull your hand in.|在鑽床旁不要戴手套，因為鑽頭轉得很快，足以把手捲進去。|expand;evaporate
 
 @linear|adj.|直線的；線性的|2|math
 A ball screw converts rotary motion into [linear] motion.|滾珠螺桿把旋轉運動轉成直線運動。|elastic;compact
@@ -1233,7 +1351,7 @@ A crank changes rotary motion into [reciprocating] motion.|曲柄把旋轉運動
 The heavy [reciprocating] parts cause vibration as they move back and forth.|沉重的往復運動件在來回移動時會造成振動。|elastic;rigid
 Each [reciprocating] stroke of the press takes two seconds.|壓床每一次往復行程需要兩秒。|rotary;elastic
 
-@align|v.|對齊；對心；使一致|2|auto,optic
+@align|v.|對齊；對心；使一致|2|auto,optic,hyd
 [Align] the motor shaft with the pump shaft before you tighten the bolts.|鎖螺栓之前，先把馬達軸和泵浦軸對心。|lubricate;loosen
 The two pulleys must be [aligned], or the belt will wear fast.|兩個皮帶輪必須對齊，不然皮帶會很快磨損。|lubricate;loosen
 Use a laser tool to [align] the shafts accurately.|用雷射工具把軸精準對心。|lubricate;tighten
@@ -1248,8 +1366,9 @@ Before each exposure, the stage [aligns] the wafer to the mask.|每次曝光之�
 Use a low-power red beam to [align] the mirrors before you turn on the main laser.|開啟主雷射之前，先用低功率紅光束把反射鏡對準。|melt;evaporate
 It took two hours to [align] all six lenses on the optical table.|花了兩小時才把光學桌上的六片透鏡全部對準。|melt;magnify
 [Align] the camera with the stage so that the part moves straight across the image.|把相機和載台對齊，讓零件在影像中直直地移動。|polish;absorb
+[Align] the cylinder with the load, because a side force will wear out the rod seal.|油壓缸要和負載對心，因為側向力會把桿封磨壞。|flush;fill
 
-@misalignment|n.|不對心；偏差；未對齊|3|pack,auto,optic
+@misalignment|n.|不對心；偏差；未對齊|3|pack,auto,optic,hyd
 Shaft [misalignment] is a common cause of bearing failure.|軸不對心是軸承損壞的常見原因。|backlash;efficiency
 A flexible coupling can handle a small [misalignment].|撓性聯軸器可以容許小小的偏差。|backlash;efficiency
 Check the two shafts for [misalignment] with a dial gauge.|用量錶檢查兩根軸有沒有不對心。|hardness;efficiency
@@ -1266,23 +1385,38 @@ A mirror [misalignment] of only 0.1 degrees moves the spot by several millimeter
 Because of a slight [misalignment], only 60 percent of the light enters the fiber.|因為稍微沒對準，只有 60% 的光進入光纖。|illumination;insulation
 The laser power fell after transport, and the cause was a [misalignment] of the mirrors.|運送之後雷射功率下降，原因是反射鏡沒有對準。|color;lubrication
 
-@lubricate|v.|潤滑；上油|2
+@lubricate|v.|潤滑；上油|2|service,hyd,plastic
 [Lubricate] the drive chain once a week with chain oil.|每週用鏈條油潤滑傳動鏈條一次。|align;rotate
 The bearings are [lubricated] for life and need no service.|這些軸承是終身潤滑，不需要保養。|align;rotate
 Use the grease gun to [lubricate] the guide blocks.|用黃油槍潤滑滑塊。|align;loosen
 If you do not [lubricate] the gears, they will wear quickly.|齒輪如果沒有潤滑，會很快磨損。|loosen;mount
 A fine oil mist [lubricates] the spindle bearings at high speed.|細微的油霧在高速時潤滑主軸軸承。|align;rotate
 Clean off the old grease before you [lubricate] the slide.|潤滑滑軌之前，先把舊的潤滑脂清掉。|align;tighten
+[Lubricate] the chain with a little oil every week to keep it from rusting.|每週用一點油潤滑鏈條，避免生鏽。|tighten;calibrate
+The door makes a noise because no one has [lubricated] the hinges for years.|門會發出聲音，因為好幾年沒人幫鉸鏈上油了。|unlock;measure
+Use only this grease to [lubricate] the bearings, not cooking oil.|潤滑軸承只能用這種潤滑脂，不能用食用油。|weigh;tighten
+[Lubricate] the O-ring with a little clean oil, or it may tear when you install it.|O 形環要抹一點乾淨的油來潤滑，不然安裝時可能會撕破。|cut;heat
+The hydraulic oil also [lubricates] the moving parts of the pump.|液壓油也負責潤滑泵浦的運動零件。|weld;measure
+Some air cylinders are [lubricated] with grease at the factory and need no oil later.|有些氣壓缸出廠時就用潤滑脂潤滑好了，之後不需要再加油。|drill;pressurize
+[Lubricate] the guide pins with a little grease so that the mold opens smoothly.|在導柱上塗一點油脂潤滑，讓模具順暢開啟。|bend;heat
+If you do not [lubricate] the slides, metal will rub on metal and wear out.|如果不替滑塊上油，金屬就會互相摩擦而磨損。|scratch;overheat
+Nylon gears run quietly, and there is no need to [lubricate] them with oil.|尼龍齒輪運轉安靜，不需要用油潤滑。|cool;dry
 
-@grease|n./v.|潤滑脂；黃油；上潤滑脂|2
+@grease|n./v.|潤滑脂；黃油；上潤滑脂|2|service,hyd
 Fill the bearing about one-third full with [grease].|在軸承內填大約三分之一滿的潤滑脂。|friction;gasket
 [Grease] all the fittings on the machine every 200 hours.|每 200 小時對機器上所有加油嘴打黃油。|align;rotate
 Wipe off the old [grease] and dirt before reassembly.|重新組裝前，把舊的潤滑脂和髒污擦掉。|friction;fatigue
 Too much [grease] can make the bearing run hot.|潤滑脂太多會讓軸承發熱。|fatigue;ratio
 Use food-grade [grease] on machines that touch food.|會接觸食物的機器要用食品級潤滑脂。|fatigue;ratio
 There is some black [grease] on the sleeve of your shirt.|你的襯衫袖子上沾到一些黑色黃油。|fatigue;ratio
+Wipe the bearing clean and put a thin layer of new [grease] on it.|把軸承擦乾淨，再塗上薄薄一層新的潤滑脂。|rust;fuel
+My gloves are black and sticky with [grease] from the gearbox.|我的手套沾到齒輪箱的潤滑脂，又黑又黏。|dust;coolant
+Use the gun to push fresh [grease] into the bearing until the old comes out.|用黃油槍把新的潤滑脂打進軸承，直到舊的跑出來。|coolant;paint
+Put a little [grease] on the O-ring to hold it in the groove during assembly.|在 O 形環上抹一點潤滑脂，組裝時它就會黏在溝槽裡。|paint;water
+Push new [grease] into the pin of the cylinder until the old one comes out.|把新的黃油打進油壓缸的插銷，直到舊的跑出來。|air;wire
+[Grease] the rod-end bearing once a week, or it will wear out and squeak.|桿端軸承每週要打一次黃油，不然會磨損而且吱吱叫。|paint;weld
 
-@mount|v./n.|安裝；固定；固定座|2|mat
+@mount|v./n.|安裝；固定；固定座|2|mat,hyd
 [Mount] the sensor on the side of the frame.|把感測器裝在機架側面。|lubricate;rotate
 The motor is [mounted] on a sliding base.|馬達裝在一個可滑動的底座上。|lubricate;rotate
 The rubber [mounts] under the compressor reduce vibration.|空壓機下面的橡膠避震座能減少振動。|hinge;knob
@@ -1292,6 +1426,9 @@ Use four M6 bolts to [mount] the bracket.|用四支 M6 螺栓安裝支架。|lub
 [Mount] the small sample in resin so that you can hold it while polishing.|把小試片鑲埋固定在樹脂中，拋光時才拿得住。|dissolve;evaporate
 Before we [mount] the strain gauge on the bar, we clean the steel with alcohol.|把應變規固定到棒材上之前，先用酒精清潔鋼的表面。|melt;quench
 The test bar is [mounted] between the two grips of the tensile machine.|試棒安裝在拉力試驗機的兩個夾頭之間。|sinter;etch
+The cylinder is [mounted] on the base with four long bolts.|油壓缸用四支長螺栓固定在底座上。|pump;flush
+[Mount] the filter where the operator can easily reach it to change the element.|過濾器要裝在操作員容易碰到的地方，方便更換濾芯。|hide;drain
+A foot [mount] fixes the cylinder to the floor, and a flange fixes it at one end.|腳座把油壓缸固定在地面上，法蘭則是固定在一端。|leak;stroke
 
 @disassemble|v.|拆解；拆卸|2|service
 [Disassemble] the gearbox and check the gears inside.|拆開齒輪箱，檢查裡面的齒輪。|align;rotate
@@ -1304,13 +1441,18 @@ The technician [disassembled] the valve and found a metal chip inside.|技術員
 If the customer [disassembles] the pump, the warranty becomes void.|如果客戶自行拆解泵浦，保固就會失效。|complain;expire
 You need a special tool to [disassemble] this coupling without damaging it.|要用專用工具才能拆開這個聯軸器而不弄壞它。|complain;stall
 
-@press fit|n.|壓入配合；緊配|3
+@press fit|n.|壓入配合；緊配|3|hyd,drawing
 The bearing is installed on the shaft with a [press fit].|軸承以壓入配合裝在軸上。|backlash;resonance
 A [press fit] needs a press or heat to assemble.|壓入配合需要用壓床或加熱來組裝。|backlash;fatigue
 The pin is held by a [press fit], so no screw is needed.|銷靠壓入配合固定，所以不需要螺絲。|resonance;misalignment
 Too tight a [press fit] can crack the housing.|壓入配合太緊會讓殼體破裂。|backlash;resonance
 We changed the [press fit] to a slip fit so the part can be removed.|我們把壓入配合改成滑配，讓零件可以拆下來。|backlash;vibration
 The gear is held on the shaft by a [press fit] and a key.|齒輪靠壓入配合和鍵固定在軸上。|backlash;resonance
+The bushing is held in the clevis by a [press fit], without any screws.|襯套靠緊配固定在 U 形接頭裡，不用任何螺絲。|loose thread;oil film
+For a [press fit], the pin must be slightly larger than the hole.|壓入配合時，銷必須比孔稍微大一點。|clearance fit;sliding fit
+Heat the housing to 100°C so that the bearing goes into its [press fit] more easily.|把殼座加熱到 100°C，軸承就更容易裝入緊配的孔。|sight glass;oil film
+The bushing has a [press fit], so you need a hydraulic press to push it into the hole.|這個襯套是緊配，所以要用油壓機才能壓進孔裡。|clearance fit;hole callout
+No screws are needed, because the [press fit] holds the bearing tightly in the housing.|不需要螺絲，因為緊配就能把軸承牢牢固定在軸承座裡。|clearance fit;slotted hole
 
 @seize|v.|咬死；卡死|3|hyd
 The bearing [seized] because it ran without oil.|軸承因為沒油運轉而咬死了。|align;mount
@@ -1323,7 +1465,7 @@ The pump ran without oil and [seized] within five minutes.|泵浦在無油狀態
 Dirt in the narrow gap can make the spool [seize] in the valve body.|狹窄間隙裡的髒東西可能讓閥芯在閥體內卡死。|drain;rotate
 The motor cannot turn because the hydraulic pump has [seized].|液壓泵浦咬死了，所以馬達轉不動。|tighten;evaporate
 
-@crack|n./v.|裂痕；裂縫；破裂|2|qc,plastic,mat,pack
+@crack|n./v.|裂痕；裂縫；破裂|2|qc,plastic,mat,pack,service,site
 There is a small [crack] in the weld.|焊道上有一條小裂痕。|ratio;inertia
 The plastic housing [cracked] when it was dropped.|塑膠外殼摔到地上就裂了。|rotate;align
 Check the casting carefully for [cracks] before you start machining.|開始加工前，仔細檢查鑄件有沒有裂痕。|ratio;torque
@@ -1340,7 +1482,7 @@ A tiny [crack] at the edge of the chip grew during temperature cycling.|晶片�
 The solder joints at the corners [crack] first, because they carry the most stress.|角落的銲點最先裂開，因為承受的應力最大。|lubricate;rotate
 Pressing too hard with the pick-up tool can [crack] a thin chip.|吸取工具壓得太用力，會讓薄晶片裂開。|align;tighten
 
-@fracture#1|n./v.|斷裂；斷口|3|mat
+@fracture#1|n./v.|斷裂；斷口|3|mat,hyd
 The [fracture] surface shows that the shaft failed from fatigue.|從斷面可以看出軸是疲勞破壞。|efficiency;pitch
 Cast iron can [fracture] suddenly without bending first.|鑄鐵可能沒有先彎曲就突然斷裂。|align;rotate
 The bolt [fractured] at the first thread under the head.|螺栓在頭部下方第一牙處斷裂。|align;rotate
@@ -1350,6 +1492,9 @@ Low temperature increases the risk of [fracture] in this steel.|低溫會提高�
 Look at the [fracture] under an electron microscope to find where it started.|用電子顯微鏡觀察斷口，找出起點在哪裡。|solution;atmosphere
 A ductile [fracture] looks gray and rough, and the metal around it is stretched.|延性斷口看起來灰暗粗糙，周圍的金屬有被拉長。|coating;magnet
 Glass can [fracture] suddenly when a tiny scratch grows into a crack.|細小刮痕發展成裂縫時，玻璃可能會突然斷裂。|solidify;dissolve
+Pressure spikes caused a [fracture] in the pump housing, and oil sprayed out.|壓力突波造成泵浦外殼斷裂，油噴了出來。|shortage;coating
+The [fracture] began at a sharp corner of the thread, where the stress is highest.|斷裂從螺紋的尖角開始，那裡的應力最高。|oil film;coating
+The bolt did not stretch at all before the [fracture]; it simply broke in two.|螺栓斷裂前完全沒有伸長，就直接斷成兩截。|lubrication;chrome plating
 
 @slip|v./n.|打滑；滑倒；滑差|2|safety,med
 The belt [slips] when the load is too high.|負載過大時皮帶會打滑。|align;mount
@@ -1364,7 +1509,7 @@ Put a mat in the bathroom so Grandpa won't [slip] on the wet floor.|浴室要放
 She [slipped] on the ice and broke her wrist.|她在冰上滑倒，手腕骨折了。|sneeze;swallow
 He [slipped] in the shower and hit his head, so we took him to the hospital.|他淋浴時滑倒撞到頭，所以我們帶他去醫院。|sneeze;recover
 
-@loose|adj.|鬆的；鬆動的；寬鬆的|1|confuse,adj,shop
+@loose|adj.|鬆的；鬆動的；寬鬆的|1|confuse,adj,shop,qc
 The screw is [loose], so the cover rattles.|螺絲鬆了，所以蓋子會喀喀響。|rigid;compact
 A [loose] belt will slip on the pulley.|鬆掉的皮帶會在皮帶輪上打滑。|rigid;compact
 Check for [loose] wires before you turn on the power.|開電源之前，先檢查有沒有鬆脫的電線。|rigid;durable
@@ -1378,6 +1523,8 @@ The belt became [loose] after a month of use.|皮帶使用一個月後就鬆了�
 The skirt is too [loose]; it slides down when I walk.|這件裙子太鬆了，走路時會往下滑。|tight;rigid
 I like [loose] shirts in summer, because the air can move around my body.|夏天我喜歡寬鬆的上衣，因為空氣能在身體周圍流動。|tight;heavy
 My watch is a little [loose], so could you take out one part of the band?|我的手錶有點鬆，可以幫我拿掉一節錶帶嗎？|tight;rough
+The dial indicator gives different readings because its clamp is [loose].|量錶的讀值一直變，因為夾具鬆了。|tight;certified
+Shake the box; if you hear a [loose] screw rolling inside, open it and take it out.|搖一搖箱子，如果聽到裡面有鬆脫的螺絲在滾，就打開把它拿出來。|tight;fixed
 
 @adjustable|adj.|可調整的|2|adj,home
 The height of the table is [adjustable] from 700 to 900 mm.|工作台高度可在 700 到 900 mm 之間調整。|durable;compact
@@ -1390,7 +1537,7 @@ This desk is [adjustable], so you can raise it and work standing up.|這張書�
 The shelves in the wardrobe are [adjustable], so you can move them up for long coats.|衣櫥的層板可以調整，要掛長大衣時就把它移高。|greasy;crooked
 An [adjustable] lamp lets me point the light at my book.|可調整角度的檯燈讓我能把光對準書本。|insulated;edible
 
-@durable|adj.|耐用的|2|adj,mat
+@durable|adj.|耐用的|2|adj,mat,rd,env
 This plastic is light, cheap, and very [durable].|這種塑膠又輕又便宜，而且非常耐用。|loose;axial
 Customers want a [durable] machine that runs for 20 years.|客戶要的是能用 20 年的耐用機器。|loose;linear
 Stainless steel is more [durable] than painted steel in wet areas.|在潮濕環境中，不鏽鋼比烤漆鋼板耐用。|loose;radial
@@ -1400,8 +1547,14 @@ We chose a more [durable] coating for outdoor use.|戶外使用我們選了比�
 Ceramic tiles are more [durable] than rubber ones where sand slides over them.|在有砂子滑過的地方，陶瓷片比橡膠片更耐用。|flammable;fragile
 Hard anodizing gives the aluminum a more [durable] surface.|硬質陽極處理使鋁的表面更耐用。|porous;liquid
 Carbide molds are expensive but [durable], and they last for millions of parts.|碳化鎢模具很貴但耐用，可以做出數百萬個零件。|disposable;flammable
+The new coating is more [durable]; it lasted 2,000 hours in the salt spray test.|新塗層更耐用，在鹽霧測試中撐了 2,000 小時。|fragile;theoretical
+We need a [durable] hinge that can open and close 100,000 times.|我們需要耐用的鉸鏈，可以開關十萬次。|fragile;disposable
+The plastic gear was not [durable] enough and wore out in a week.|這個塑膠齒輪不夠耐用，一個星期就磨壞了。|disposable;expensive
+[Durable] products last for years, so people throw away less.|耐用的產品可以用很多年，所以人們丟棄的東西會減少。|disposable;fragile
+Buy a [durable] steel bottle instead of a plastic one that breaks in a month.|買耐用的鋼瓶吧，不要買一個月就壞的塑膠瓶。|fragile;single-use
+This shopping bag is [durable] enough to be used a thousand times.|這個購物袋很耐用，可以用上一千次。|fragile;scarce
 
-@compact#1|adj.|小巧的；結構緊湊的|2|adj,auto,car
+@compact#1|adj.|小巧的；結構緊湊的|2|adj,auto,car,rd
 The new gearbox is more [compact] and fits in a smaller space.|新齒輪箱體積更小，能裝進更小的空間。|loose;radial
 We need a [compact] design because the machine must fit through the door.|機器必須能通過門口，所以我們需要精簡的設計。|loose;radial
 A planetary reducer is very [compact] for its torque.|以扭力來說，行星減速機非常小巧。|elastic;loose
@@ -1414,8 +1567,11 @@ Fabs like [compact] tools, because every square meter of cleanroom costs a lot.|
 We asked for a [compact] car because the streets in the old town are narrow.|老城區的街道很窄，所以我們要了一輛小型車。|spacious;overloaded
 A [compact] car costs less to rent and uses less gas than a big sedan.|小型車的租金比大轎車便宜，也比較省油。|spacious;luxury
 This parking space is marked "[compact]," so our wide SUV won't fit.|這個車位標示「小型車」，我們這輛寬大的休旅車停不下。|spacious;congested
+The new pump is so [compact] that it fits in a small toolbox.|新泵浦非常小巧，可以放進小工具箱裡。|bulky;noisy
+Customers with little floor space asked for a more [compact] machine.|廠房空間不大的客戶要求更小巧的機器。|bulky;expensive
+By putting the motor inside the frame, we saved space and made the design more [compact].|我們把馬達放進機架裡，省下空間，讓設計更緊湊。|bulky;transparent
 
-@mechanism|n.|機構；機制|2|auto,rd
+@mechanism|n.|機構；機制|2|auto,rd,drawing
 This clamping [mechanism] uses a toggle to hold the part.|這個夾緊機構利用肘節來夾住工件。|efficiency;grease
 The lifting [mechanism] is driven by a screw.|升降機構由螺桿驅動。|fatigue;inertia
 A simple [mechanism] is easier to build and repair.|簡單的機構比較容易製作和維修。|resonance;inertia
@@ -1428,8 +1584,11 @@ Keep the moving [mechanism] below the wafer, so particles cannot fall onto it.|�
 The patent protects the folding [mechanism], not the shape of the chair.|這項專利保護的是折疊機構，而不是椅子的外形。|inventor;trademark
 We still don't understand the [mechanism] behind this kind of wear.|我們還不了解這種磨耗背後的機制。|inventor;royalty
 Three concepts use the same locking [mechanism], but the materials are different.|三個構想採用相同的鎖定機構，但材料不同。|competitor;applicant
+The [mechanism] uses a cam and a lever to open the door.|這個機構用凸輪和槓桿來開門。|title block;coating
+Add the moving parts in CAD to see whether the [mechanism] works smoothly.|在 CAD 裡加入活動零件，看看機構能不能順暢運作。|annotation;blueprint
+A locking [mechanism] keeps the arm in place when the power is off.|斷電時，鎖定機構會讓手臂保持在原位。|drawing;coating
 
-@component#1|n.|元件；零組件|1|mfg,auto
+@component#1|n.|元件；零組件|1|mfg,auto,service
 Each [component] in the machine has its own part number.|機器裡的每個元件都有自己的料號。|friction;ratio
 The motor is the most expensive [component] in the machine.|馬達是這台機器裡最貴的元件。|friction;fatigue
 We buy standard [components] and make the special parts ourselves.|標準元件我們用買的，特殊零件自己做。|inertia;ratio
@@ -1439,8 +1598,11 @@ The kit includes all the [components] you need.|這套套件包含你需要的�
 Every [component] inside the vacuum chamber must be cleaned and baked first.|真空腔體裡的每個零組件都必須先清洗並烘烤。|alarm;deadline
 The laser is the [component] with the longest lead time in this machine.|雷射是這台機器裡交期最長的零組件。|recipe;procedure
 We buy key [components], such as encoders and air bearings, from Germany.|我們從德國購買關鍵零組件，例如編碼器和空氣軸承。|chemical;recipe
+The pump has only five main [components], so it is easy to take apart.|這台泵浦只有五個主要元件，所以很容易拆解。|symptom;customer
+We found the burnt [component] on the circuit board and replaced it.|我們在電路板上找到燒毀的元件，並把它換掉。|manual;error
+Each electronic [component] is tested before it goes into the controller.|每個電子元件裝進控制器之前都經過測試。|invoice;warranty
 
-@prototype|n.|原型；樣機|2|mfg,expo,plastic,rd
+@prototype|n.|原型；樣機|2|mfg,expo,plastic,rd,drawing
 We will build a [prototype] before mass production.|量產之前，我們會先做一台樣機。|inertia;efficiency
 The first [prototype] showed several design problems we had not expected.|第一台原型機暴露出好幾個我們沒預料到的設計問題。|hardness;efficiency
 The [prototype] parts were made with a 3D printer.|原型件是用 3D 列印做的。|resonance;efficiency
@@ -1457,7 +1619,7 @@ The first [prototype] looked ugly, but it proved that the idea works.|第一台�
 We filed the patent before anyone outside the company saw the [prototype].|在公司以外的人看到樣機之前，我們就提出專利申請了。|competitor;royalty
 Each [prototype] answers one question, such as "Is the arm strong enough?"|每台樣機回答一個問題，例如「手臂夠強嗎？」|royalty;competitor
 
-@layout|n.|配置；布置；版面|2|mfg,expo,auto,home
+@layout|n.|配置；布置；版面|2|mfg,expo,auto,home,drawing
 The machine [layout] must leave space for maintenance.|機台配置必須保留維修空間。|inertia;fatigue
 We changed the factory [layout] to shorten the material flow.|我們調整了工廠布置，縮短物料流動路線。|hardness;fatigue
 Please send me the [layout] of the control panel.|請把操作面板的配置圖寄給我。|inertia;fatigue
@@ -1474,7 +1636,7 @@ I like the [layout] of this apartment: the kitchen opens onto the living room.|�
 We changed the [layout] of the bedroom and put the bed by the window.|我們改變了臥室的擺設，把床放到窗邊。|deposit;address
 The two flats have the same [layout], with the bathroom next to the front door.|這兩戶的格局一樣，浴室都在大門旁邊。|tenant;landlord
 
-@diameter|n.|直徑|1|drawing,math
+@diameter|n.|直徑|1|drawing,math,hyd,qc
 The shaft [diameter] is 30 mm at the bearing seat.|軸承座位置的軸徑是 30 mm。|ratio;torque
 Measure the inside [diameter] of the pipe with a caliper.|用卡尺量測管子的內徑。|thickness;torque
 The [diameter] of a circle is twice its radius.|圓的直徑是半徑的兩倍。|thickness;stiffness
@@ -1484,6 +1646,12 @@ The outer [diameter] of the bearing is 52 mm.|軸承外徑是 52 mm。|thickness
 A circle with a radius of 15 mm has a [diameter] of 30 mm.|半徑 15 mm 的圓，直徑是 30 mm。|circumference;area
 The [diameter] is the longest straight line across a circle.|直徑是穿過圓的最長直線。|radius;circumference
 If you double the [diameter] of a pipe, its cross-sectional area becomes four times larger.|管子的直徑變成兩倍，截面積就變成四倍。|length;weight
+A rod with a larger [diameter] can push a heavier load without bending.|直徑較大的活塞桿，推更重的負載也不會彎。|scratch;viscosity
+Double the [diameter] of the piston, and its area becomes four times as large.|活塞直徑變成兩倍，面積就變成四倍。|weight;speed
+Measure the [diameter] of the piston rod with a micrometer at three places.|用分厘卡在三個位置量活塞桿的直徑。|weight;pressure
+Measure the shaft [diameter] with a micrometer at both ends and in the middle.|用分厘卡在軸的兩端和中間量測直徑。|torque;hardness
+The [diameter] of this pin is 6.02 mm, so it will not go into a 6.00 mm hole.|這支銷的直徑是 6.02 mm，所以插不進 6.00 mm 的孔。|weight;hardness
+As the tool wears, the outside [diameter] of the turned parts slowly gets larger.|隨著刀具磨損，車削件的外徑會慢慢變大。|calibration;quantity
 
 @radius|n.|半徑；圓角半徑|2|drawing,math,optic
 The [radius] of a circle is half of its diameter.|圓的半徑是直徑的一半。|thickness;pitch
@@ -1499,7 +1667,7 @@ The [radius] of the laser spot is 25 microns, so it is 50 microns wide.|雷射�
 The mirror surface is part of a ball with a [radius] of 200 mm.|這個鏡面是球面的一部分，球的半徑是 200 mm。|wavelength;resolution
 Reduce the laser power at corners with a small [radius], or the edge will burn.|在半徑小的轉角要降低雷射功率，否則邊緣會燒焦。|focal length;brightness
 
-@thickness|n.|厚度|1|drawing,plastic,mat,pack
+@thickness|n.|厚度|1|drawing,plastic,mat,pack,hyd,optic,qc
 The plate [thickness] is 12 mm, so use longer bolts.|板厚是 12 mm，所以要用長一點的螺栓。|torque;ratio
 Measure the [thickness] of the paint with a gauge.|用儀器量測漆膜厚度。|diameter;torque
 Increase the wall [thickness] to make the tube stronger.|加大管壁厚度，讓管子更堅固。|diameter;ratio
@@ -1557,7 +1725,7 @@ The gear sits against a [shoulder] on one side and a retaining ring on the other
 Turn a [shoulder] on the shaft to locate the pulley.|在軸上車一個軸肩來定位皮帶輪。|keyway;spline
 The shaft broke at the [shoulder] where the diameter changes.|軸在直徑變化的軸肩處斷了。|keyway;spline
 
-@material#1|n.|材料；材質|1|shop,mat
+@material#1|n.|材料；材質|1|shop,mat,drawing,rd,mfg,site
 What [material] is this bracket made of, steel or aluminum?|這個支架是什麼材質，鋼還是鋁？|efficiency;inertia
 Aluminum is a good [material] for light parts.|鋁是製作輕量零件的好材料。|friction;inertia
 The [material] cost is 40% of the total cost.|材料成本佔總成本的 40%。|fatigue;resonance
@@ -1570,8 +1738,11 @@ The bag is made from recycled [material], mostly old plastic bottles.|這個包�
 A good spring [material] must be strong, elastic, and resistant to fatigue.|好的彈簧材料必須強度高、有彈性，又耐疲勞。|furnace;specimen
 Silicon carbide is a hard [material] that can work at very high temperatures.|碳化矽是一種能在極高溫下工作的堅硬材料。|solvent;crucible
 Compare the density and the price before you choose the [material] for the arm.|選擇手臂材料之前，先比較密度和價格。|defect;certificate
+The title block lists the [material] as S45C, so do not use stainless steel.|標題欄列的材質是 S45C，所以不要用不鏽鋼。|scale;tolerance
+We tested three [materials] for the gear: steel, bronze, and plastic.|我們為齒輪測試了三種材料：鋼、青銅和塑膠。|theory;equation
+We ran out of raw [material], so the saw has nothing to cut.|我們的原料用完了，鋸床沒有東西可以切。|electricity;order
 
-@steel|n.|鋼；鋼材|1|confuse,mat
+@steel|n.|鋼；鋼材|1|confuse,mat,hyd,drawing,mfg,site
 Carbon [steel] rusts quickly if it is not painted.|碳鋼如果不上漆，很快就會生鏽。|aluminum;brass
 Tool [steel] is hardened to make cutting tools.|工具鋼經過淬硬，用來製作刀具。|aluminum;brass
 [Steel] is about three times heavier than aluminum.|鋼大約比鋁重三倍。|hardness;friction
@@ -1585,8 +1756,10 @@ If you heat [steel] to 850°C and quench it, it becomes much harder.|把鋼加�
 [Steel] with more carbon is harder but more difficult to weld.|含碳量較高的鋼比較硬，但也比較難焊接。|rubber;zinc
 The microstructure of this [steel] is a mix of ferrite and pearlite.|這種鋼的顯微組織是肥粒鐵和波來鐵的混合。|brass;ceramic
 A thick [steel] billet is heated until it is red and then forged.|厚鋼胚加熱到發紅，然後鍛造。|plastic;concrete
+The cylinder barrel is a seamless [steel] tube, strong enough for 250 bar.|缸筒是無縫鋼管，強度足以承受 250 bar。|glass;rubber
+A magnet sticks to this part, so it is made of [steel], not aluminum.|磁鐵會吸在這個零件上，所以它是鋼做的，不是鋁。|copper;plastic
 
-@stainless steel|n.|不鏽鋼|2|chem,mat
+@stainless steel|n.|不鏽鋼|2|chem,mat,hyd,drawing
 [Stainless steel] does not rust easily, so it is used in food machines.|不鏽鋼不容易生鏽，所以用在食品機械上。|cast iron;steel
 SUS304 is the most common grade of [stainless steel].|SUS304 是最常見的不鏽鋼鋼種。|cast iron;brass
 [Stainless steel] bolts can seize, so use anti-seize paste.|不鏽鋼螺栓可能會咬死，所以要塗防咬劑。|cast iron;brass
@@ -1596,8 +1769,14 @@ Polish the [stainless steel] cover to remove the fingerprints.|把不鏽鋼護�
 A thin layer of chromium oxide protects [stainless steel] from rust.|一層薄薄的氧化鉻保護不鏽鋼不生鏽。|cast iron;carbon steel
 [Stainless steel] conducts heat poorly, so the cutting edge gets very hot.|不鏽鋼導熱性差，所以刀刃會變得很熱。|copper;aluminum
 Salt can cause pitting even in [stainless steel], so rinse the parts after use.|鹽分甚至會讓不鏽鋼產生點蝕，所以零件用完要沖洗。|glass;rubber
+Use [stainless steel] fittings on the ship, because ordinary steel rusts quickly at sea.|船上要用不鏽鋼接頭，因為普通鋼在海上很快就會生鏽。|carbon steel;cast iron
+The tank is made of [stainless steel], so its inside will not rust even without paint.|油箱是不鏽鋼做的，所以裡面就算不上漆也不會生鏽。|carbon steel;soft wood
+[Stainless steel] pipes cost more than carbon steel ones, but they last longer in wet places.|不鏽鋼管比碳鋼管貴，但在潮濕的地方更耐用。|cast iron;paper
+The machine is washed with water every day, so use [stainless steel] to prevent rust.|這台機器每天都要用水沖洗，所以要用不鏽鋼防鏽。|cast iron;carbon steel
+SUS304 on the drawing is a kind of [stainless steel].|圖面上的 SUS304 是一種不鏽鋼。|cast iron;carbon steel
+Bolts made of [stainless steel] do not need paint or plating to stay clean outdoors.|不鏽鋼做的螺栓放在室外，不需要塗裝或電鍍也能保持乾淨。|carbon steel;cast iron
 
-@aluminum|n.|鋁|1|mat
+@aluminum|n.|鋁|1|mat,drawing,chem,mfg
 [Aluminum] is light and easy to machine, but it is soft.|鋁很輕又好加工，但是比較軟。|steel;cast iron
 The frame is made of [aluminum] profiles to save weight.|機架用鋁擠型製作，以減輕重量。|steel;cast iron
 [Aluminum] parts are often anodized to protect the surface.|鋁件常做陽極處理來保護表面。|steel;brass
@@ -1607,6 +1786,12 @@ The light [aluminum] housing helps the motor stay cool.|輕巧的鋁製外殼有
 [Aluminum] does not turn red before it melts, so it is easy to overheat.|鋁在熔化前不會發紅，所以很容易加熱過頭。|steel;cast iron
 Aging at 175°C makes 6061 [aluminum] much stronger.|在 175°C 做時效，會讓 6061 鋁合金強度大增。|copper;graphite
 [Aluminum] has a natural oxide film, so it does not form red rust.|鋁有天然的氧化膜，所以不會產生紅鏽。|cast iron;carbon steel
+To make the robot arm lighter, we changed the material from steel to [aluminum].|為了減輕機械手臂的重量，我們把材質從鋼改成鋁。|lead;cast iron
+The part must be anodized, so the material on the drawing should be [aluminum].|這個零件要做陽極處理，所以圖面上的材質應該是鋁。|rubber;cast iron
+Drink cans are often made of [aluminum], a light metal that a magnet cannot pick up.|飲料罐常用鋁製成，鋁是磁鐵吸不起來的輕金屬。|lead;iron
+Strong alkali quickly eats away [aluminum] but hardly touches steel.|強鹼會很快侵蝕鋁，但幾乎不影響鋼。|plastic;gold
+We use [aluminum] for the robot arm because it is about one third the weight of steel.|機械手臂我們用鋁製作，因為它的重量大約只有鋼的三分之一。|lead;copper
+[Aluminum] can be milled at high speed because it is soft and carries heat away well.|鋁質地軟、散熱又好，所以可以高速銑削。|titanium;glass
 
 @alloy|n.|合金|2|chem,mat
 Brass is an [alloy] of copper and zinc.|黃銅是銅和鋅的合金。|axis;inertia
@@ -1641,7 +1826,7 @@ Use [brass] screws near the magnet because they are not magnetic.|在磁鐵附�
 Ammonia can crack [brass] parts that still have residual stress in them.|氨會使仍有殘留應力的黃銅零件開裂。|glass;rubber
 [Brass] chips are short and break easily, so it is ideal for automatic lathes.|黃銅的切屑短又容易斷，所以非常適合自動車床。|copper;rubber
 
-@hardness|n.|硬度|2|qc,plastic,mat
+@hardness|n.|硬度|2|qc,plastic,mat,drawing
 The [hardness] of the shaft surface is HRC 58.|軸表面硬度是 HRC 58。|strength;stiffness
 Heat treatment increases the [hardness] of the gear teeth.|熱處理會提高齒面的硬度。|inertia;efficiency
 Use a [hardness] tester to check the part after heat treatment.|熱處理後用硬度計檢查零件。|ratio;efficiency
@@ -1654,8 +1839,11 @@ The mold wore out early, because the steel [hardness] was too low.|模具太早�
 The Vickers [hardness] is calculated from the size of the dent.|維氏硬度是由壓痕的大小計算出來的。|density;elongation
 Tempering at 600°C lowers the [hardness] but makes the steel tougher.|在 600°C 回火會降低硬度，但使鋼更韌。|elongation;toughness
 Diamond is at the top of the Mohs [hardness] scale, with a value of 10.|鑽石在莫氏硬度表上排第一，數值是 10。|density;temperature
+The drawing asks for a [hardness] of HRC 40 to 45.|圖面要求硬度為 HRC 40 到 45。|thickness;diameter
+The [hardness] tester presses a small ball or diamond into the surface.|硬度計會把小鋼球或鑽石壓入表面。|weight;temperature
+The drill cannot cut this plate because its [hardness] is too high after quenching.|鑽頭鑽不動這塊板，因為淬火後硬度太高。|spacing;length
 
-@sheet metal|n.|鈑金|2|mat
+@sheet metal|n.|鈑金|2|mat,drawing,mfg
 The cover is made of 1.2 mm [sheet metal].|護蓋是用 1.2 mm 鈑金做的。|cast iron;grease
 [Sheet metal] parts are cut by laser and then bent.|鈑金件先雷射切割，再折彎。|cast iron;hardness
 The [sheet metal] shop can make the bracket in two days.|鈑金廠兩天就能做出這個支架。|cast iron;hardness
@@ -1665,6 +1853,12 @@ For large covers, [sheet metal] is cheaper than machined parts.|大型護蓋用�
 Check the grain direction of the [sheet metal] before you bend it, or it may crack.|折彎鈑金前先確認晶粒方向，否則可能會裂開。|ingot;concrete
 [Sheet metal] for deep drawing needs high elongation, such as SPCE.|深抽用的鈑金需要高伸長率，例如 SPCE。|cast iron;alumina
 The [sheet metal] springs back a few degrees after bending because it is partly elastic.|鈑金折彎後會回彈幾度，因為它有部分是彈性變形。|slurry;clay
+Use the [sheet metal] tool in CAD to add bends and create a flat pattern.|用 CAD 的鈑金工具加上折彎，並產生展開圖。|cast iron;rubber
+The cover is made of 1.5 mm [sheet metal], cut by laser and then bent.|這個蓋子是用 1.5 mm 的鈑金做的，先雷射切割再折彎。|cast iron;concrete
+For [sheet metal] parts, the drawing should give the thickness and the inside bend radius.|鈑金件的圖面應該標出板厚和內側折彎半徑。|rubber;cast iron
+The cover is made of [sheet metal] only 1 mm thick, so it bends easily.|蓋子是用僅 1 mm 厚的鈑金做的，所以很容易彎。|cast iron;wire rope
+We cut and fold the [sheet metal] to make a cabinet for the controls.|我們把鈑金裁切、折彎，做成控制箱。|brake fluid;ball bearing
+A press brake bends [sheet metal] along a straight line.|折床會沿著直線折彎鈑金。|cutting oil;cast iron
 
 @service life|n.|使用壽命|2|service
 The [service life] of this bearing is about 20,000 hours.|這顆軸承的使用壽命約 20,000 小時。|capacity;efficiency
@@ -1677,7 +1871,7 @@ We told the customer that dirty oil shortens the [service life] of the pump.|我
 The belt broke after only half of its normal [service life].|皮帶只用到正常壽命的一半就斷了。|handover;safety factor
 Regular checks by our technicians can double the [service life] of the machine.|由我們的技術員定期檢查，可以讓機器的使用壽命加倍。|foundation;serial number
 
-@conveyor|n.|輸送機；輸送帶|2|mfg,auto
+@conveyor|n.|輸送機；輸送帶|2|mfg,auto,plastic
 The [conveyor] carries the parts from the press to the packing area.|輸送機把零件從壓床送到包裝區。|flywheel;caster
 The belt [conveyor] runs at 20 meters per minute.|皮帶輸送機以每分鐘 20 公尺的速度運轉。|flywheel;caster
 A box got stuck on the [conveyor] and stopped the line.|一個箱子卡在輸送帶上，讓產線停了下來。|flywheel;gasket
@@ -1687,6 +1881,9 @@ The roller [conveyor] has no motor, and the boxes move by gravity.|滾筒輸送�
 The [conveyor] stops for a moment so that the camera can take a clear picture.|輸送帶會短暫停下，讓相機拍出清楚的照片。|ring light;cabinet
 The robot picks parts from the moving [conveyor] by following its encoder signal.|機器人跟著輸送帶的編碼器訊號，從移動中的輸送帶上取件。|teach pendant;air tank
 Bad parts are pushed off the [conveyor] by a jet of air.|不良品會被一道氣流吹離輸送帶。|thermostat;touch screen
+The parts drop onto a [conveyor] that carries them slowly to the packing table.|零件掉到輸送帶上，慢慢被送到包裝台。|granulator;barrel
+Stop the [conveyor], because the boxes are falling off the end of the moving belt.|停下輸送機，箱子從移動皮帶的末端掉下去了。|chiller;dryer
+The [conveyor] is ten meters long, so the lids cool as they travel along it.|輸送帶有十公尺長，所以蓋子在上面移動時就會冷卻。|ejector pin;nozzle
 
 @cantilever|n.|懸臂；懸臂樑|3
 A [cantilever] is supported at only one end.|懸臂只有一端有支撐。|flange;hub
@@ -1696,29 +1893,53 @@ A [cantilever] design leaves the front open for loading.|懸臂式設計讓前�
 Make the [cantilever] shorter or thicker to reduce vibration.|把懸臂縮短或加厚來減少振動。|flange;hub
 The [cantilever] rack is good for storing long steel bars.|懸臂式料架適合存放長鋼棒。|hub;bushing
 
-@tolerance|n.|公差；容許誤差|2|qc,drawing
+@tolerance|n.|公差；容許誤差|2|qc,drawing,hyd,math,rd,mfg,plastic
 The [tolerance] on this hole is ±0.02 mm.|這個孔的公差是 ±0.02 mm。|clearance;backlash
 A tighter [tolerance] makes the part more expensive.|公差越嚴，零件越貴。|backlash;preload
 The measured size is out of [tolerance], so the part is rejected.|量測尺寸超出公差，所以零件判退。|backlash;preload
 Give a general [tolerance] for all dimensions without a note.|沒有特別標註的尺寸，給一個一般公差。|backlash;preload
 Check the drawing for the position [tolerance] of the holes.|查一下圖面上孔的位置度公差。|backlash;preload
 Stack-up of [tolerances] can cause the parts not to fit.|公差累積可能造成零件裝不起來。|fatigue;preload
+The bore has a [tolerance] of H8, which means 0 to +0.046 mm for 80 mm.|缸孔的公差是 H8，也就是直徑 80 mm 時為 0 到 +0.046 mm。|pressure;hardness
+The seal groove was machined out of [tolerance], 0.1 mm too deep, so the O-ring leaked.|油封溝槽加工超出公差，深了 0.1 mm，所以 O 形環漏油。|temperature;pressure
+The length is 10 mm with a [tolerance] of ±0.1 mm, so 10.2 mm is too long.|長度是 10 mm，公差 ±0.1 mm，所以 10.2 mm 太長了。|ratio;slope
+A reading of 9.95 mm is still within [tolerance], because the lower limit is 9.90 mm.|讀數 9.95 mm 仍在公差內，因為下限是 9.90 mm。|gravity;equilibrium
+The shaft was loose in the hole because the [tolerance] on the drawing was too wide.|軸在孔裡會鬆動，因為圖面上的公差太大。|patent;theory
+A tighter [tolerance] of 0.01 mm makes the part more expensive.|更嚴格的 0.01 mm 公差會讓零件變貴。|royalty;hypothesis
+The [tolerance] on this shaft is only plus or minus 0.01 mm, so it must be ground.|這支軸的公差只有正負 0.01 mm，所以必須研磨。|weight;color
+Making every [tolerance] tighter than needed raises the machining cost.|把每個公差都訂得比需要的更嚴，會提高加工成本。|profit;weight
+Plastic shrinks unevenly, so ask for a looser [tolerance] than you would on a machined steel shaft.|塑膠收縮不均，所以公差要開得比切削鋼軸寬鬆。|shipment;hardness
 
-@dimension|n.|尺寸|2|drawing
+@dimension|n.|尺寸|2|drawing,ship,math,mfg,qc,plastic
 Please check all the [dimensions] on the drawing before release.|發行前請檢查圖面上所有尺寸。|friction;fatigue
 The overall [dimensions] of the machine are 2 × 1.5 × 2 m.|機器的外形尺寸是 2 × 1.5 × 2 m。|inertia;fatigue
 This [dimension] is missing, so the shop cannot make the part.|少了這個尺寸，所以工廠沒辦法做這個零件。|inertia;resonance
 Measure the critical [dimensions] of the first part with a caliper.|用卡尺量測首件的關鍵尺寸。|fatigue;stiffness
 The box [dimensions] must fit inside the shipping container.|箱子的尺寸必須放得進貨櫃。|inertia;fatigue
 Do not measure from the printed drawing; use the [dimensions] given.|不要直接在印出來的圖上量，要用標註的尺寸。|fatigue;grease
+Give the forwarder the [dimensions] of the crate: 200 × 120 × 150 cm.|把木箱的尺寸告訴貨代：200 × 120 × 150 cm。|color;route
+Check the outside [dimensions] of the machine to be sure that it fits in the container.|檢查機器的外部尺寸，確定裝得進貨櫃。|temperature;signature
+A box has three [dimensions]: length, width, and height.|一個箱子有三個尺寸：長、寬、高。|angle;velocity
+Multiply the two [dimensions] of the rectangle, 4 cm and 6 cm, to get its area.|把長方形的兩個尺寸 4 cm 和 6 cm 相乘，就得到面積。|angle;density
+Measure the critical [dimensions] of every tenth part with a micrometer.|每十件抽一件，用分厘卡量測關鍵尺寸。|color;hardness
+The outside [dimension] of the block grew by 0.02 mm as it warmed up.|鋼塊溫度升高後，外部尺寸增加了 0.02 mm。|weight;label
+Every [dimension] marked with a circle on the drawing must be measured and recorded.|圖面上每個畫圈的尺寸都必須量測並記錄。|complaint;audit
+Two [dimensions] are out of tolerance: the slot is too wide, and the plate is too thin.|有兩個尺寸超出公差：槽太寬，板子太薄。|inspector;lot
+Measure the critical [dimension] again after 24 hours, because the molded part keeps shrinking.|過 24 小時後再量一次關鍵尺寸，因為成型件會繼續收縮。|pigment;odor
 
-@chamfer|n./v.|倒角；去角|3|drawing
+@chamfer|n./v.|倒角；去角|3|drawing,hyd,mfg
 Add a 1 mm [chamfer] to all sharp edges.|所有銳邊都加 1 mm 倒角。|notch;keyway
 A [chamfer] on the shaft end helps the bearing slide on.|軸端的倒角有助於軸承套進去。|notch;keyway
 [Chamfer] the hole so the screw head sits flat.|孔要倒角，讓螺絲頭能平貼。|align;lubricate
 The drawing shows a 0.5 × 45° [chamfer].|圖面標示 0.5 × 45° 的倒角。|notch;keyway
 Remove the burrs and add a small [chamfer] on every edge.|去毛邊，並在每個邊緣加一個小倒角。|keyway;flange
 A [chamfer] is cheaper to machine than a rounded edge.|倒角比圓角便宜加工。|keyway;flange
+Without a [chamfer] at the end of the barrel, the sharp edge cuts the piston seal.|缸筒端部如果沒有倒角，銳邊會割傷活塞封。|burr;thread
+Make a 20-degree [chamfer] on the rod so that the seal slides on easily.|活塞桿端做 20 度倒角，油封就容易套進去。|burr;hole
+The drawing shows a [chamfer] of 5 mm × 15° at the edge of the bore.|圖面標示缸孔邊緣有 5 mm × 15° 的倒角。|pinhole;dent
+Cut a small [chamfer] on the end of the shaft so that it slides into the hole easily.|在軸端加工一個小倒角，讓它容易滑進孔裡。|thread;hinge
+The drawing asks for a 1 mm, 45-degree [chamfer] on all sharp edges.|圖面要求所有銳邊都要倒 1 mm、45 度的角。|gap;slot
+Use a countersink to [chamfer] the hole before tapping, so the tap starts straight.|攻牙前先用倒角刀把孔口倒角，絲攻才能垂直切入。|fill;paint
 
 @datum|n.|基準|3|drawing,qc
 All hole positions on this part are measured from [datum] A.|這個零件上所有孔的位置都以基準 A 量起。|flange;notch
@@ -1728,13 +1949,16 @@ Define the [datum] surfaces before you add geometric tolerances.|加幾何公差
 The inspector set the part on the [datum] surface of the fixture.|檢驗員把零件放在治具的基準面上。|flange;notch
 Without a clear [datum], different people measure differently.|沒有清楚的基準，不同的人量出來就會不一樣。|notch;spring
 
-@assembly|n.|組裝；組件；總成|2|mfg,drawing
+@assembly|n.|組裝；組件；總成|2|mfg,drawing,plastic
 Final [assembly] of the machine takes three days.|機器的最後組裝要三天。|fatigue;friction
 The pump [assembly] includes the motor, coupling, and base.|泵浦總成包含馬達、聯軸器和底座。|inertia;ratio
 Design the parts so that [assembly] is quick and easy.|零件設計要讓組裝又快又容易。|inertia;fatigue
 Follow the [assembly] instructions step by step so no part is left out.|照著組裝說明一步一步做，才不會漏裝零件。|fatigue;pitch
 A missing washer was found during [assembly] of the gearbox.|組裝齒輪箱時發現少了一個墊圈。|inertia;resonance
 Replace the whole valve [assembly] instead of single parts.|整個閥組件一起換，不要只換單一零件。|fatigue;ratio
+The snap-fits make [assembly] fast, because workers can put the two covers together without screws.|卡扣讓組裝很快，因為作業員不用螺絲就能把兩個蓋子合起來。|shrinkage;recycling
+During [assembly], a robot pushes six brass inserts into each plastic housing.|組裝時，機器人把六個黃銅埋件壓進每個塑膠外殼。|drying;corrosion
+The hinge pin did not fit, so we could not finish the [assembly] of the box and its lid.|鉸鏈銷裝不進去，所以盒子和蓋子的組裝沒辦法完成。|evaporation;inquiry
 
 @machining|n.|機械加工|2|mfg
 The casting needs [machining] on the mounting surface.|鑄件的安裝面需要加工。|assembly;maintenance
@@ -1744,7 +1968,7 @@ Leave 2 mm of extra material for [machining].|預留 2 mm 的加工裕量。|fri
 The part warped after [machining] because of residual stress.|因為殘留應力，零件加工後變形了。|maintenance;inertia
 Milling, turning, and drilling are common [machining] processes.|銑削、車削和鑽孔是常見的加工方式。|assembly;maintenance
 
-@weld|v./n.|焊接；焊道|2|mfg,mat,site
+@weld|v./n.|焊接；焊道|2|mfg,mat,site,hyd,drawing
 [Weld] the bracket to the frame, then grind it smooth.|把支架焊到機架上，再磨平。|lubricate;loosen
 The [weld] on the bracket cracked under repeated loads.|支架上的焊道在反覆負載下裂開了。|grease;fatigue
 Stainless steel is harder to [weld] than mild steel.|不鏽鋼比低碳鋼難焊。|lubricate;loosen
@@ -1757,8 +1981,11 @@ The [weld] is harder than the plate, because it cooled very quickly.|焊道比�
 [Weld] the steel posts to the plates that are set in the concrete.|把鋼柱焊到預埋在混凝土裡的鋼板上。|lubricate;rotate
 Rain stopped the crew from [welding] the roof beams this morning.|今天早上下雨，施工班沒辦法焊接屋頂鋼樑。|rotate;lubricate
 Paint the [weld] on the handrail, or it will rust first.|扶手的焊道要上漆，不然那裡會先生鏽。|bearing;spring
+Clean the pipe inside after you [weld] the flange to it, because small metal drops stay there.|把法蘭焊到管子上之後，管內要清乾淨，因為會殘留小金屬渣。|pour;drain
+A crack in the [weld] between the barrel and the end cap let oil spray out.|缸筒和端蓋之間的焊道有裂痕，油就噴了出來。|sensor;coil
+The drawing shows a 5 mm fillet [weld] where the two plates meet.|圖面在兩塊板相接的地方標示了 5 mm 的填角焊道。|bolt;thread
 
-@heat treatment|n.|熱處理|3|mfg,mat
+@heat treatment|n.|熱處理|3|mfg,mat,drawing
 [Heat treatment] makes the gear teeth harder and more wear resistant.|熱處理讓齒面更硬、更耐磨。|machining;assembly
 The shaft will be sent out for [heat treatment] after rough machining.|軸粗加工後會送出去做熱處理。|assembly;maintenance
 [Heat treatment] can make long, thin parts bend slightly.|熱處理可能讓細長零件稍微彎曲。|backlash;assembly
@@ -1768,6 +1995,9 @@ The wrong [heat treatment] made the springs too brittle.|熱處理錯誤，讓�
 [Heat treatment] changes the microstructure of steel without changing its shape much.|熱處理會改變鋼的顯微組織，但形狀變化不大。|extrusion;die casting
 The [heat treatment] shop heated the shafts to 850°C and quenched them in oil.|熱處理廠把軸加熱到 850°C，然後在油中淬火。|sheet metal;powder coating
 Print the [heat treatment] curve, which shows the furnace temperature over time.|把熱處理曲線印出來，上面顯示爐溫隨時間的變化。|sheet metal;tensile strength
+The [heat treatment] note says to harden the shaft to HRC 58.|熱處理註記寫著軸要硬化到 HRC 58。|packaging;powder coating
+Parts can bend during [heat treatment], so we grind them to final size afterward.|零件在熱處理時可能會彎曲，所以之後才研磨到最終尺寸。|painting;packaging
+After [heat treatment], the steel became much harder because it had been heated and cooled quickly.|熱處理後鋼材變硬許多，因為它經過加熱和快速冷卻。|painting;measurement
 
 @fixture|n.|治具；夾治具|2|mfg
 The [fixture] holds the part in the right position for drilling.|治具把工件固定在正確位置以便鑽孔。|flywheel;caster
@@ -1777,15 +2007,18 @@ The inspection [fixture] checks all the holes at once.|這個檢具一次檢查�
 Each new part design usually needs its own [fixture].|每個新設計的零件通常都需要自己的治具。|caster;belt
 Locate the part on the [fixture] with two pins.|用兩支銷把工件定位在治具上。|caster;grease
 
-@motor|n.|馬達；電動機|1|elec
+@motor|n.|馬達；電動機|1|elec,hyd
 The [motor] drives the pump through a coupling.|馬達透過聯軸器驅動泵浦。|bearing;bracket
 A three-phase [motor] is used for the conveyor.|輸送機用的是三相馬達。|bearing;bracket
 The [motor] gets too hot when it runs at full load for hours.|馬達滿載跑好幾個小時就會過熱。|bracket;washer
 The servo [motor] controls the position very accurately.|伺服馬達能非常精準地控制位置。|bracket;spring
 Check the [motor] current to see if it is overloaded.|檢查馬達電流，看是否過載。|hinge;spring
 The [motor] speed is changed with an inverter.|馬達轉速用變頻器來調整。|bracket;gasket
+A 15 kW electric [motor] turns the pump at 1,450 rpm.|一台 15 kW 的電動馬達以 1,450 rpm 帶動泵浦。|filter;gauge
+The [motor] turned the wrong way, so the pump could not suck any oil.|馬達轉錯方向，所以泵浦吸不到油。|tank;pipe
+Switch two of the three wires, and the [motor] will spin in the other direction.|把三條電線其中兩條對調，馬達就會反方向旋轉。|gauge;hose
 
-@sensor|n.|感測器|2|elec,auto,car,optic
+@sensor|n.|感測器|2|elec,auto,car,optic,service,hyd,mfg,qc
 A proximity [sensor] detects the metal part without touching it.|近接感測器不用接觸就能偵測到金屬工件。|bracket;spring
 The temperature [sensor] is mounted on the bearing housing.|溫度感測器裝在軸承座上。|spring;damper
 The [sensor] did not see the part, so the robot stopped.|感測器沒偵測到工件，所以機器人停了下來。|damper;shim
@@ -1802,7 +2035,7 @@ The laser [sensor] measures the height of the glue line without touching it.|雷
 Dust on the camera [sensor] shows up as a dark spot in every image.|相機感測器上的灰塵，會在每張影像上變成黑點。|tripod;battery
 Black rubber reflects so little light that the optical [sensor] cannot see it.|黑色橡膠反射的光太少，光學感測器看不到它。|adhesive;mirror
 
-@corrosion|n.|腐蝕；鏽蝕|3|chem,mat
+@corrosion|n.|腐蝕；鏽蝕|3|chem,mat,hyd,plastic
 Salt water causes fast [corrosion] of bare steel parts.|鹽水會讓沒有保護的鋼件快速腐蝕。|fatigue;friction
 Two coats of paint protect the frame from [corrosion].|兩道油漆保護機架不被腐蝕。|fatigue;friction
 Stainless steel has good [corrosion] resistance in wet areas.|不鏽鋼在潮濕環境下耐蝕性很好。|inertia;resonance
@@ -1812,8 +2045,14 @@ Check the inside of the tank for [corrosion] every year.|每年檢查桶槽內�
 Chlorine causes [corrosion] of stainless steel in the form of tiny deep holes.|氯會使不鏽鋼產生微小深孔狀的腐蝕。|hardening;creep
 When steel touches aluminum in salt water, the aluminum suffers the [corrosion].|鋼和鋁在鹽水中接觸時，被腐蝕的是鋁。|quench;abrasion
 We weigh the specimen before and after the acid test to measure the [corrosion].|我們在酸試驗前後各秤一次試片，以量測腐蝕量。|hardness;stiffness
+Water in the oil causes [corrosion] inside the pump and the valves.|油裡有水會造成泵浦和閥的內部腐蝕。|vibration;friction
+The chrome layer protects the piston rod from [corrosion] when the machine works outdoors.|機器在戶外工作時，鍍鉻層能保護活塞桿不被腐蝕。|gravity;leakage
+We found red-brown [corrosion] on the pipes near the sea after only six months.|才六個月，我們就在海邊的管子上發現紅褐色的鏽蝕。|vibration;lubrication
+PVC gives off acid when it burns, and this causes [corrosion] of the steel cavity.|PVC 燒焦時會釋出酸，造成鋼製模穴腐蝕。|lubrication;shrinkage
+Dry the cooling channels and spray oil on the mold to prevent [corrosion] during storage.|把冷卻水路吹乾，並在模具上噴油，防止存放時生鏽腐蝕。|theft;shrinkage
+Plastic pipes do not rust, so [corrosion] is not a problem even in salt water.|塑膠管不會生鏽，所以即使在鹽水中也沒有腐蝕的問題。|vibration;noise
 
-@maintenance|n.|保養；維護|2|service,mfg,car
+@maintenance|n.|保養；維護|2|service,mfg,car,hyd
 Regular [maintenance] keeps the machine running well for many years.|定期保養讓機器多年保持良好運轉。|assembly;machining
 Turn off the power before any [maintenance] work.|進行任何保養工作前都要先關電源。|machining;heat treatment
 The [maintenance] schedule is in chapter 5 of the manual.|保養計畫在手冊第 5 章。|machining;heat treatment
@@ -1826,8 +2065,11 @@ Poor [maintenance] was the reason for the failure, so the warranty does not appl
 Regular [maintenance] keeps a car safe and helps it last longer.|定期保養能讓車子安全又耐用。|speeding;congestion
 The car's [maintenance] book shows when the oil and brakes were last checked.|車子的保養手冊會記錄機油和煞車上次檢查的時間。|speeding;parking
 Electric cars need less [maintenance] because they have no oil or spark plugs to change.|電動車需要的保養比較少，因為不用換機油或火星塞。|parking;electricity
+Good [maintenance] of a hydraulic system starts with clean oil and new filters.|液壓系統要保養得好，得從乾淨的油和新的濾芯開始。|packaging;welding
+The pump failed early because nobody did any [maintenance], not even an oil change.|泵浦提早故障，因為從來沒有人做保養，連換油都沒有。|production;overtime
+The [maintenance] plan says to check the hoses every month and replace them every six years.|保養計畫寫著每個月檢查軟管，每六年更換一次。|marketing;recruitment
 
-@install|v.|安裝|1|service,it,home
+@install|v.|安裝|1|service,it,home,hyd,auto,verb
 The technician will [install] the machine next Monday.|技術人員下週一會來安裝機器。|lubricate;loosen
 [Install] the bearing with the seal facing out.|安裝軸承時，密封面要朝外。|loosen;lubricate
 We need a crane to [install] the press on the foundation.|我們需要吊車把壓床安裝到基礎上。|loosen;lubricate
@@ -1843,3 +2085,340 @@ The new part was [installed] yesterday, and the noise is gone.|新零件昨天�
 A worker came to [install] the new air conditioner in our bedroom.|工人來我們臥室安裝新冷氣。|rent;reheat
 We had a safety bar [installed] next to the toilet for my grandmother.|我們在馬桶旁幫奶奶裝了安全扶手。|unplug;fold
 It took him an hour to [install] the ceiling fan, and it works well.|他花了一個小時裝好吊扇，運轉得很順。|pour;sublet
+
+@engineer|n.|工程師|1|drawing,rd,it,semi,site,car
+The [engineer] calculated the load on the beam and chose a thicker plate.|工程師算出樑的負載，選了更厚的板子。|bracket;cashier
+Ask the design [engineer] why the shaft was made from stainless steel.|去問設計工程師，為什麼這支軸用不鏽鋼做。|bearing;gearbox
+As a mechanical [engineer], she spends most of her day drawing machine parts.|身為機械工程師，她一天大部分時間都在畫機械零件。|waiter;farmer
+Three [engineers] worked together to redesign the noisy gearbox.|三位工程師合作重新設計那台很吵的齒輪箱。|fastener;coupling
+He studied physics and mechanics for four years to become an [engineer].|他讀了四年的物理和力學，成為工程師。|artist;actor
+The young [engineer] forgot to add a safety factor to his calculation.|那位年輕的工程師計算時忘了加上安全係數。|flywheel;spring
+The [engineer] who designed this bracket will explain the drawing to the supplier.|設計這個支架的工程師會向供應商說明圖面。|cashier;driver
+Ask a design [engineer] whether the wall can be made thinner without breaking.|請問設計工程師，壁厚能不能改薄而不會破裂。|receptionist;accountant
+The test [engineer] found a crack in the prototype after 5,000 cycles.|測試工程師在樣機運轉 5,000 次後發現一條裂紋。|royalty;plaintiff
+Our [engineers] built a prototype in only three weeks.|我們的工程師只花三週就做出一台樣機。|landlord;plaintiff
+A software [engineer] is fixing the bug in our order system.|一位軟體工程師正在修正我們訂單系統的錯誤。|database;update
+We hired a network [engineer] to set up the new servers.|我們請了一位網路工程師來架設新的伺服器。|router;cable
+The [engineer] changed the recipe and studied how the new gas flow affected the etch rate.|工程師更改了配方，研究新的氣體流量如何影響蝕刻速率。|security guard;investor
+The [engineer] calculated how much weight the new floor can hold.|工程師計算了新地板能承受多少重量。|tenant;receptionist
+The [engineer] redesigned the suspension to make the car more stable in sharp turns.|這位工程師重新設計了懸吊系統，讓車子急轉彎時更穩定。|passenger;pedestrian
+
+@rotation|n.|旋轉|1
+The arrow on the pump housing shows the direction of [rotation].|泵浦外殼上的箭頭標示旋轉方向。|gravity;tension
+Swap two of the three motor wires to reverse the [rotation] of the shaft.|把馬達三條線中的兩條對調，就能讓軸反向旋轉。|thickness;weight
+A pin through the hub stops the [rotation] of the wheel.|一根穿過輪轂的銷能擋住輪子的旋轉。|corrosion;stiffness
+The cam turns [rotation] into up-and-down movement of the valve.|凸輪把旋轉變成閥的上下運動。|friction;thickness
+One full [rotation] of the screw moves the table forward 5 mm.|螺桿轉一整圈，平台就前進 5 mm。|acceleration;torque
+Seen from the shaft end, the [rotation] is clockwise.|從軸端看，旋轉方向是順時針。|friction;temperature
+
+@hex nut|n.|六角螺帽|1
+Turn the [hex nut] with a 17 mm wrench until it is tight.|用 17 mm 的扳手轉動六角螺帽，直到鎖緊。|dowel pin;rubber pad
+A [hex nut] has six flat sides, so a wrench can grip it easily.|六角螺帽有六個平面，所以扳手很容易夾住它。|dowel pin;ball bearing
+Put the bolt through both plates and screw a [hex nut] onto the other end.|把螺栓穿過兩塊板，再把六角螺帽旋到另一端。|spur gear;set screw
+The corners of the [hex nut] are so round that the wrench slips.|六角螺帽的角已經磨圓了，扳手會打滑。|disc spring;feeler gauge
+Use an M10 bolt with a flat washer and an M10 [hex nut].|請用 M10 螺栓，搭配平墊圈和 M10 六角螺帽。|ball bearing;linear guide
+Hold the bolt head still with one wrench while you tighten the [hex nut] with another.|用一支扳手固定螺栓頭，同時用另一支鎖緊六角螺帽。|rubber pad;snap ring
+
+@socket head cap screw|n.|內六角承窩頭螺絲|1
+You need an Allen key to tighten a [socket head cap screw].|要用內六角扳手才能鎖緊內六角承窩頭螺絲。|hex nut;dowel pin
+A [socket head cap screw] has a round head with a six-sided hole in the top.|內六角承窩頭螺絲的頭是圓的，頂部有一個六角孔。|roller bearing;hex nut
+The head of the [socket head cap screw] sits in a counterbore, below the surface.|內六角承窩頭螺絲的頭會沉在沉頭孔裡，低於表面。|torsion spring;hex nut
+Fix the cover with four M6 x 20 [socket head cap screws] and an M5 Allen key.|用四支 M6 x 20 內六角承窩頭螺絲和 M5 內六角扳手固定蓋子。|roller bearing;oil seal
+There is no room for a wrench beside the bolt, so use a [socket head cap screw] instead.|螺栓旁邊沒有空間放扳手，所以改用內六角承窩頭螺絲。|lock nut;ball bearing
+Most [socket head cap screws] are grade 12.9, so they can take a very high tightening torque.|大部分內六角承窩頭螺絲是 12.9 級，所以能承受很高的鎖緊扭力。|rubber pad;oil seal
+
+@lock nut|n.|防鬆螺帽|1
+The [lock nut] has a nylon ring inside, so vibration cannot loosen it.|防鬆螺帽裡面有尼龍環，所以振動不會讓它鬆掉。|dowel pin;ball bearing
+An ordinary nut kept coming loose, so we screwed on a [lock nut] instead.|一般螺帽一直鬆掉，所以我們改旋上防鬆螺帽。|dowel pin;rubber pad
+Hold the adjusting screw in position and tighten the [lock nut] against the plate.|把調整螺絲固定在定位，再把防鬆螺帽朝板子鎖緊。|spur gear;disc spring
+Never reuse a nylon [lock nut], because the ring loses its grip after one use.|尼龍防鬆螺帽不要重複使用，因為用過一次後，尼龍環就失去抓力了。|spur gear;grease fitting
+It is hard to turn the [lock nut] by hand, because it is made to grip the thread.|防鬆螺帽用手很難轉動，因為它的設計就是要咬住螺紋。|roller bearing;universal joint
+The [lock nut] on the shaft end is screwed up against the bearing to keep it in place.|軸端的防鬆螺帽旋緊抵住軸承，讓軸承固定在定位。|torsion spring;oil seal
+
+@snap ring|n.|扣環；C 型扣環|2
+Use special pliers to open the [snap ring] and lift it out of the groove.|用專用鉗把扣環撐開，再從溝槽取出。|hex nut;lock washer
+A [snap ring] in the shaft groove stops the bearing from sliding off.|軸溝槽裡的扣環能防止軸承滑脫。|grease fitting;rubber pad
+Wear safety glasses, because a [snap ring] can fly off when you squeeze it.|戴上護目鏡，因為夾緊扣環時它可能會彈飛。|surface plate;gear tooth
+Make sure the [snap ring] clicks fully into its groove before you run the shaft.|轉動軸之前，確認扣環已完全卡進溝槽。|oil level;hex nut
+Instead of a nut and a thread, we use a thin [snap ring] to hold the wheel on the shaft.|我們不用螺帽和螺紋，而是用薄薄的扣環把輪子固定在軸上。|spur gear;gear ratio
+Remove the [snap ring] at the end of the bore, and then pull the bearing out.|拆下孔端的扣環，再把軸承拉出來。|gear ratio;wear plate
+
+@dowel pin|n.|定位銷|2
+Two [dowel pins] position the cover exactly, and then four bolts hold it down.|兩支定位銷讓蓋子精確定位，再用四支螺栓鎖住。|torsion spring;lock washer
+Tap the [dowel pin] into the reamed hole with a soft hammer.|用軟槌把定位銷輕輕敲進鉸過的孔裡。|hex nut;surface plate
+Bolts alone let the plate shift a little, so add a [dowel pin] to locate it.|只用螺栓，板子還是會有些微移動，所以要加定位銷來定位。|lock washer;grease fitting
+The [dowel pin] is a hard, smooth steel rod with no thread and no head.|定位銷是硬而光滑的鋼棒，沒有螺紋也沒有頭部。|lock nut;torsion spring
+Ream the hole to 8 mm H7 so that the [dowel pin] fits without any play.|把孔鉸到 8 mm H7，讓定位銷裝進去沒有間隙。|hex nut;bevel gear
+If you take the mold apart, the [dowel pins] bring both halves back to the same position.|就算把模具拆開，定位銷也能讓兩半回到同樣的位置。|oil seal;lock washer
+
+@ball bearing|n.|滾珠軸承|2
+A [ball bearing] uses small steel balls to let the shaft turn with little friction.|滾珠軸承利用小鋼珠，讓軸能以很小的摩擦轉動。|dowel pin;roller bearing
+The [ball bearing] became noisy because dirt had scratched its balls and rings.|髒污刮傷了鋼珠和內外環，所以滾珠軸承變得很吵。|spur gear;disc spring
+For a light load at high speed, a [ball bearing] is better than a roller bearing.|在輕負載高轉速時，滾珠軸承比滾子軸承好。|hex nut;lock washer
+Press the [ball bearing] onto the shaft by its inner ring, never by its outer ring.|把滾珠軸承壓入軸時要壓內環，絕對不要壓外環。|helical gear;hex nut
+Each wheel of the skateboard turns on two small [ball bearings].|滑板的每個輪子都靠兩顆小滾珠軸承轉動。|dowel pin;lock washer
+This sealed [ball bearing] is filled with grease for life, so it needs no oil.|這顆密封式滾珠軸承已填好終身使用的潤滑脂，所以不需要加油。|disc spring;gear ratio
+
+@roller bearing|n.|滾子軸承|2
+A [roller bearing] uses steel cylinders instead of balls, so it can carry a heavier load.|滾子軸承用的是圓柱形鋼滾子而不是鋼珠，所以能承受更重的負載。|ball bearing;torsion spring
+We replaced the ball bearing with a [roller bearing], because the radial load was too high.|因為徑向負載太大，我們把滾珠軸承換成滾子軸承。|dowel pin;bevel gear
+The heavy drum turns on two [roller bearings], one at each end of its shaft.|這個沉重的滾筒靠兩顆滾子軸承轉動，軸的兩端各一顆。|hex nut;snap ring
+A tapered [roller bearing] in a truck wheel takes load from the side as well as from above.|卡車輪子裡的錐形滾子軸承，除了上方的負載，也能承受側向負載。|lock nut;disc spring
+Each cylinder in the [roller bearing] touches the ring along a line, not at a point.|滾子軸承裡的每個滾柱與環是線接觸，而不是點接觸。|ball bearing;planetary gear
+The [roller bearing] ran without grease, and its rollers turned blue from the heat.|滾子軸承在沒有潤滑脂的情況下運轉，滾子因高熱而變成藍色。|spur gear;rubber pad
+
+@spur gear|n.|正齒輪|2
+A [spur gear] has straight teeth that run parallel to its shaft.|正齒輪的齒是直的，與軸平行。|bevel gear;ball bearing
+The [spur gear] is simple and cheap, but it is noisy at high speed.|正齒輪簡單又便宜，但高速時很吵。|oil seal;rubber pad
+Two [spur gears] of 20 and 60 teeth cut the speed to one third.|20 齒和 60 齒的兩個正齒輪，把轉速降到三分之一。|ball bearing;snap ring
+Because its teeth are straight, a [spur gear] does not push the shaft along its axis.|因為齒是直的，正齒輪不會對軸產生軸向推力。|helical gear;thrust bearing
+We changed the noisy [spur gears] to helical ones, whose teeth meet more smoothly.|我們把很吵的正齒輪換成螺旋齒輪，齒的嚙合比較平順。|roller bearing;dowel pin
+Mount both [spur gears] on parallel shafts, and check that their teeth mesh.|把兩個正齒輪裝在平行軸上，並檢查齒有沒有嚙合。|bevel gear;disc spring
+
+@gear ratio|n.|齒輪比；減速比|2
+With 15 teeth driving 45 teeth, the [gear ratio] is 3 to 1.|15 齒帶動 45 齒時，齒輪比是 3 比 1。|yield strength;safety factor
+A higher [gear ratio] gives the output shaft more torque but less speed.|減速比越高，輸出軸的扭力越大，但轉速越低。|oil level;surface finish
+The motor turns at 1,500 rpm, and a [gear ratio] of 10 brings it down to 150.|馬達轉速 1,500 rpm，減速比 10 會把它降到 150。|safety factor;spring rate
+Count the teeth on both gears and divide to find the [gear ratio].|數兩個齒輪的齒數再相除，就能得到齒輪比。|surface finish;center distance
+The hoist lifts too slowly, so choose a gearbox with a lower [gear ratio].|吊車升得太慢，所以要選減速比較低的齒輪箱。|noise level;service life
+On a bicycle, a low [gear ratio] makes it easier to climb a hill.|騎腳踏車時，用低齒輪比爬坡比較輕鬆。|tire pressure;tensile strength
+
+@gear tooth|n.|輪齒|2
+One broken [gear tooth] makes a knocking sound once in every turn.|斷了一個輪齒，每轉一圈就會發出一次敲擊聲。|oil seal;lock nut
+The load bends each [gear tooth] at its root, where cracks often start.|負載會讓每個輪齒的齒根受彎，裂痕常從那裡開始。|oil level;rubber pad
+Put blue paint on a [gear tooth] to see where it touches the other gear.|在輪齒上塗藍色顏料，看它和另一個齒輪在哪裡接觸。|rubber pad;lock washer
+A piece of a [gear tooth] fell into the oil and damaged the rest of the gearbox.|有一塊輪齒碎片掉進油裡，損壞了齒輪箱的其他部分。|bearing seat;gear ratio
+A larger module gives a thicker and stronger [gear tooth].|模數越大，輪齒就越厚、越強。|oil seal;lock nut
+Only the tip of the [gear tooth] was worn, because the two shafts were too far apart.|只有輪齒的齒頂磨損，因為兩支軸距離太遠。|threadlocker;rubber pad
+
+@linkage|n.|連桿機構|2
+A [linkage] of four bars moves the door open and closed.|一組四連桿機構負責帶動門的開關。|gasket;threadlocker
+The handle is connected to the valve by a [linkage] of rods and pins.|把手透過由桿件和銷組成的連桿機構連到閥。|bushing;gasket
+Wear in the pin joints of the [linkage] makes the movement less accurate.|連桿機構的銷接頭磨損，會讓動作變得不精確。|spring;flywheel
+The [linkage] changes a small movement of the cylinder into a large swing of the arm.|連桿機構把油壓缸的小動作變成擺臂的大幅擺動。|gasket;housing
+We simulated the [linkage] in CAD to see the path of every joint.|我們在 CAD 裡模擬連桿機構，看每個關節的運動路徑。|washer;adhesive
+The [linkage] got stuck because one of its bars was bent.|連桿機構卡住了，因為其中一支桿彎了。|label;grease
+
+@bolted joint|n.|螺栓接合|2
+A [bolted joint] can be taken apart with a wrench, but a welded one cannot.|螺栓接合可以用扳手拆開，焊接的就不行。|gear ratio;gear tooth
+Vibration can loosen a [bolted joint] if the preload is too low.|如果預緊力太低，振動可能讓螺栓接合鬆動。|bearing seat;gear tooth
+Tighten the eight bolts of the [bolted joint] in a star pattern so that the pressure is even.|以星形順序鎖緊這個螺栓接合處的八支螺栓，讓壓力均勻。|planetary gear;ball bearing
+In a good [bolted joint], friction between the plates carries the side load.|良好的螺栓接合中，側向負載由板子之間的摩擦力承受。|threadlocker;oil seal
+We replaced the weld with a [bolted joint] so that the frame can be shipped in two halves.|我們把焊接改成螺栓接合，讓機架可以分成兩半運送。|rubber pad;ball bearing
+The [bolted joint] opened under load because three of its bolts had not been tightened.|這個螺栓接合處受力時張開了，因為有三支螺栓沒鎖緊。|gear tooth;universal joint
+
+@stopper|n.|擋塊；止動件|2
+The slide hits a rubber [stopper] at the end of its travel.|滑座在行程末端會碰到橡膠擋塊。|lubricant;thread
+Adjust the [stopper] so that the arm halts exactly at 90 degrees.|調整擋塊，讓擺臂剛好停在 90 度。|coolant;grease
+Without a [stopper], the drawer would slide right out of the cabinet.|如果沒有擋塊，抽屜會整個滑出櫃子。|handle;knob
+A steel [stopper] is bolted to the rail to keep the cart from going too far.|軌道上鎖了一個鋼製擋塊，避免台車跑過頭。|label;gear
+The loud bang means the table is hitting the [stopper] too fast.|那聲巨響表示平台撞上擋塊的速度太快。|grease;thread
+Push the workpiece against the [stopper] so that every piece is cut to the same length.|把工件推到底抵住擋塊，讓每件都裁成相同長度。|coolant;motor
+
+@torsion|n.|扭轉|2
+A drive shaft is under [torsion], because the motor twists one end and the load holds the other.|傳動軸承受扭轉，因為馬達扭轉一端，而負載拉住另一端。|gravity;corrosion
+A hollow tube resists [torsion] almost as well as a solid bar, but it is much lighter.|空心管抗扭轉的能力幾乎和實心棒一樣好，但輕得多。|rust;leakage
+[Torsion] twisted the long shaft by two degrees from one end to the other.|扭轉讓這根長軸從一端到另一端扭了兩度。|buoyancy;evaporation
+When you wring a wet towel, you put it in [torsion].|擰濕毛巾時，就是讓它承受扭轉。|compression;equilibrium
+The shaft broke along a spiral line, which is typical when a brittle bar fails in [torsion].|這支軸沿螺旋線斷裂，這是脆性棒材受扭轉破壞的典型樣子。|corrosion;compression
+To find the shear stress from [torsion], we need the torque and the shaft diameter.|要算扭轉造成的剪應力，需要扭矩和軸徑。|gravity;friction
+
+@bending moment|n.|彎矩|2
+The [bending moment] is the force multiplied by its distance from the wall.|彎矩等於力乘以它到牆面的距離。|gear ratio;yield strength
+A longer arm increases the [bending moment] at the fixed end of the beam.|懸臂越長，樑固定端的彎矩越大。|melting point;gear ratio
+The [bending moment] is largest in the middle when a beam is loaded at its center.|樑在中央受力時，中央的彎矩最大。|room temperature;gear ratio
+A 100 N load at 2 m from the support gives a [bending moment] of 200 N·m.|在離支點 2 m 處施加 100 N 的負載，彎矩是 200 N·m。|tensile strength;melting point
+Make the bracket thicker near the wall, where the [bending moment] is highest.|支架靠牆的地方要加厚，因為那裡的彎矩最大。|melting point;gear ratio
+Draw a [bending moment] diagram to see which part of the beam will break first.|畫出彎矩圖，看看樑的哪個部位會先斷。|parts list;gear ratio
+
+@actuation|n.|致動；作動|2
+Hydraulic [actuation] gives a large force, while a motor gives better position control.|液壓致動能提供很大的力，馬達則有較好的位置控制。|corrosion;hardness
+We chose electric [actuation] for the clamp, since there is no air supply in the room.|因為這個房間沒有氣源，我們選擇用電動致動來帶動夾具。|erosion;lubrication
+Pneumatic [actuation] opens the gate in 0.2 seconds, much faster than a hand lever.|氣壓致動能在 0.2 秒內打開閘門，比手動拉桿快得多。|vibration;corrosion
+The valve has manual [actuation] too, so you can still open it when the power is out.|這個閥也有手動致動，所以停電時還是能打開。|corrosion;hardness
+The sensor confirms each [actuation] of the brake and counts them for maintenance.|感測器會確認煞車的每次作動並計數，供保養參考。|thickness;stiffness
+After 100,000 [actuations], the switch still opened and closed without any problem.|經過 10 萬次作動，開關的開閉仍然毫無問題。|gasket;material
+
+@machine element|n.|機械元件；機件|1
+Gears, shafts and bearings are basic [machine elements] that every designer must know.|齒輪、軸和軸承是每位設計師都要懂的基本機械元件。|raw material;hand tool
+A spring is a [machine element] that stores energy when it is pressed.|彈簧是受壓時會儲存能量的機械元件。|safety factor;raw material
+The textbook has one chapter for each [machine element], from bolts to belts.|這本教科書從螺栓到皮帶，每種機械元件各有一章。|room temperature;business trip
+Choose standard [machine elements] such as bolts and bearings from a catalog instead of making them.|螺栓、軸承這類標準機械元件，請從型錄選用，不要自己製作。|measuring instrument;raw material
+Which [machine element] would you use to connect two shafts, a key or a coupling?|要連接兩支軸，你會用哪種機械元件，鍵還是聯軸器？|work order;raw material
+A bolt is a cheap [machine element], but the whole crane may depend on it.|螺栓是便宜的機件，但整台起重機可能都靠它。|safety factor;power tool
+
+@rubber pad|n.|橡膠墊|1
+Put a [rubber pad] under each foot of the compressor to reduce vibration.|在空壓機的每個腳底下放一塊橡膠墊，減少振動。|hex nut;gear tooth
+The clamp has a soft [rubber pad], so it does not scratch the painted panel.|夾具上有柔軟的橡膠墊，所以不會刮傷塗裝面板。|gear tooth;roller bearing
+Oil has made the [rubber pad] swell and turn sticky.|油讓橡膠墊膨脹又變黏。|lock washer;ball bearing
+A thick [rubber pad] at the end of the rail softens the hit when the cart stops.|軌道末端的厚橡膠墊，能在台車停下時緩和撞擊。|dowel pin;spur gear
+The printer moved across the desk by itself, so we put [rubber pads] under it to stop it sliding.|印表機會自己在桌上移動，所以我們在底下放橡膠墊防滑。|ball bearing;grease fitting
+Glue a [rubber pad] to the metal jaw so that it can grip glass without breaking it.|在金屬夾爪上黏一塊橡膠墊，讓它夾玻璃時不會把玻璃夾破。|spur gear;wear plate
+
+@thrust bearing|n.|止推軸承|2
+A [thrust bearing] carries a load that pushes along the shaft, not across it.|止推軸承承受沿著軸向推的負載，而不是橫向的負載。|spur gear;snap ring
+The screw pushes hard toward the motor, so we need a [thrust bearing] at that end.|螺桿會用力推向馬達，所以那一端需要止推軸承。|snap gauge;lock washer
+The crane hook turns easily under a 5-ton load because it sits on a [thrust bearing].|起重機的吊鉤掛著 5 噸負載仍能輕鬆轉動，因為它坐在止推軸承上。|dowel pin;rubber pad
+Bevel gears push their shafts apart, so each shaft needs a [thrust bearing] to take the axial force.|傘齒輪會把軸往外推開，所以每支軸都需要止推軸承來承受軸向力。|torsion spring;grease fitting
+Do not put a radial load on a [thrust bearing]; its balls only take force along the axis.|不要讓止推軸承承受徑向負載，它的鋼珠只能承受沿軸向的力。|bevel gear;lock washer
+The table spins on a flat [thrust bearing] that holds up its whole weight.|轉台在一顆平面止推軸承上旋轉，由它撐住整個重量。|oil seal;lock nut
+
+@bearing seat|n.|軸承座；軸承安裝面|2
+Grind the [bearing seat] on the shaft to 30 mm k6 before you press the bearing on.|壓入軸承之前，先把軸上的軸承安裝面研磨到 30 mm k6。|gear tooth;hold tag
+The outer ring was turning in the housing, so the [bearing seat] was worn too large.|外環在殼體內打轉，所以軸承座已經磨得太大了。|gear ratio;hex nut
+Clean the [bearing seat] well, because one chip under the ring will tilt the bearing.|軸承座要清乾淨，因為環底下只要有一片切屑，軸承就會歪掉。|spring rate;safety factor
+The two [bearing seats] must be in line, or the shaft will not turn freely.|兩個軸承座必須對齊，否則軸無法順暢轉動。|gear ratio;hex nut
+We made the [bearing seat] 0.02 mm smaller so that the outer ring cannot move in it.|我們把軸承座縮小 0.02 mm，讓外環無法在裡面移動。|gear ratio;grease fitting
+A shoulder beside the [bearing seat] stops the inner ring from sliding along the shaft.|軸承安裝面旁邊的軸肩，能防止內環沿著軸滑動。|oil level;torsion spring
+
+@helical gear|n.|螺旋齒輪|2
+The teeth of a [helical gear] are cut at an angle, so they mesh little by little.|螺旋齒輪的齒是斜的，所以會逐漸嚙合。|spur gear;ball bearing
+A [helical gear] pushes its shaft along its axis, so the bearings must take an axial load.|螺旋齒輪會把軸往軸向推，所以軸承必須承受軸向負載。|spur gear;hex nut
+We chose a [helical gear] because its slanted teeth run quietly at high speed.|我們選螺旋齒輪，因為它的斜齒在高速下運轉安靜。|dowel pin;spur gear
+On parallel shafts, a left-hand [helical gear] must run with a right-hand one.|在平行軸上，左旋的螺旋齒輪必須搭配右旋的。|roller bearing;rubber pad
+The drawing gives a helix angle of 20 degrees for the [helical gear].|圖面上標示螺旋齒輪的螺旋角是 20 度。|spur gear;snap ring
+Two rows of slanted teeth in opposite directions let a double [helical gear] cancel its own thrust.|雙螺旋齒輪有兩排方向相反的斜齒，能抵消自己的推力。|thrust bearing;disc spring
+
+@bevel gear|n.|傘齒輪|2
+A [bevel gear] is shaped like a cone and joins two shafts that meet at 90 degrees.|傘齒輪的形狀像圓錐，用來連接兩支相交成 90 度的軸。|spur gear;ball bearing
+The hand drill uses a pair of [bevel gears] to turn the motion through a right angle.|這支手搖鑽用一對傘齒輪，把轉動方向轉 90 度。|spur gear;roller bearing
+The teeth of the [bevel gear] get smaller toward the tip of the cone.|傘齒輪的齒越靠近錐頂越小。|spur gear;ball bearing
+Move the [bevel gear] along its shaft with a shim until the two cones mesh correctly.|用墊片讓傘齒輪沿軸移動，直到兩個圓錐正確嚙合。|spur gear;dowel pin
+The motor stands upright but the wheel shaft is horizontal, so a [bevel gear] connects them.|馬達是直立的，但輪軸是水平的，所以用傘齒輪連接兩者。|thrust bearing;spur gear
+In a car's rear axle, [bevel gears] send the power around the corner to the wheels.|在汽車的後軸裡，傘齒輪讓動力轉個彎傳到車輪。|lock nut;rubber pad
+
+@planetary gear|n.|行星齒輪|2
+In a [planetary gear], small gears travel around a sun gear in the middle.|行星齒輪組裡，小齒輪繞著中間的太陽齒輪公轉。|bevel gear;disc spring
+A [planetary gear] shares the load among three or four small gears, so it can be very compact.|行星齒輪由三或四個小齒輪分擔負載，所以可以做得很精巧。|spur gear;thrust bearing
+The input and output shafts of a [planetary gear] lie on the same line.|行星齒輪組的輸入軸和輸出軸在同一條直線上。|bevel gear;oil seal
+Hold the outer ring of the [planetary gear] still, and the carrier turns slowly with high torque.|把行星齒輪組的外環固定住，行星架就會以高扭力慢慢轉動。|universal joint;torsion spring
+Servo motors often use a [planetary gear] box, with its sun, planets and ring, to raise the torque.|伺服馬達常搭配行星齒輪箱，用太陽輪、行星輪和環齒輪來提高扭力。|bevel gear;snap ring
+One of the three planets in the [planetary gear] broke, and its pieces jammed the sun gear.|行星齒輪組的三個行星輪壞了一個，碎片卡住了太陽齒輪。|disc spring;roller bearing
+
+@eccentric shaft|n.|偏心軸|2
+As the [eccentric shaft] turns, its offset part pushes the slide up and down.|偏心軸轉動時，偏移的部分會推動滑塊上下移動。|dowel pin;oil seal
+The offset of the [eccentric shaft] is 5 mm, so the slide moves 10 mm in total.|偏心軸的偏心量是 5 mm，所以滑塊總共移動 10 mm。|thrust bearing;gear ratio
+An [eccentric shaft] shakes at high speed, because its weight is not centered.|偏心軸在高速時會晃動，因為重量不在中心。|oil seal;hex nut
+Turn the [eccentric shaft] a little to press the roller closer to the belt.|稍微轉動偏心軸，讓滾輪更貼近皮帶。|oil seal;rubber pad
+To machine the [eccentric shaft], move the bar 3 mm off the center of the chuck.|加工偏心軸時，要把棒料偏離夾頭中心 3 mm。|hex nut;disc spring
+A small stamping press can use an [eccentric shaft] instead of a crank to drive its slide.|小型沖床可以用偏心軸代替曲柄來帶動滑塊。|oil seal;lock washer
+
+@crank|n.|曲柄；曲軸把手|2
+Turn the [crank] by hand to lower the table when the power is off.|停電時，用手轉動曲柄把平台降下來。|washer;gasket
+The rod connects the piston to the [crank], which turns up-and-down motion into rotation.|連桿把活塞連到曲柄，把上下運動變成旋轉。|gasket;enclosure
+A longer [crank] gives more torque, but your hand must travel in a bigger circle.|曲柄越長扭力越大，但手要繞的圈也越大。|washer;spacer
+On a bicycle, the pedals are fixed to the ends of the [cranks].|腳踏車的踏板固定在曲柄的末端。|fuse;belt
+With a [crank] 40 mm long, the slide moves 80 mm from top to bottom.|曲柄長 40 mm 時，滑塊從上到下移動 80 mm。|gasket;seal
+The old well has a [crank] on the side that you turn to pull up the bucket.|那口老井旁邊有一支曲柄，轉動它就能把水桶拉上來。|flange;bearing
+
+@stud|n.|雙頭螺栓；螺樁|2
+A [stud] has threads on both ends and no head.|雙頭螺栓兩端都有螺紋，而且沒有頭部。|washer;rivet
+Screw the [stud] into the housing, put the cover over it, and add a nut.|把螺樁旋進殼體、套上蓋子，再鎖上螺帽。|bearing;gasket
+The [stud] stays in the casting, so only the nut is removed and the threads in the casting do not wear.|螺樁留在鑄件上，拆的時候只取下螺帽，鑄件的螺紋就不會磨損。|washer;belt
+Lock two nuts together on the [stud], and you can turn it out with a wrench.|在螺樁上把兩個螺帽互鎖，就能用扳手把它旋出來。|gasket;spring
+One [stud] snapped, and half of it is still screwed into the cylinder head.|有一支螺樁斷了，其中一半還鎖在汽缸頭裡。|fan;pulley
+Slide the heavy flange over the four [studs], so that it hangs there while you fit the nuts.|把沉重的法蘭套上四支螺樁，讓它掛著，你再裝螺帽。|gasket;belt
+
+@lock washer|n.|彈簧墊圈；防鬆墊圈|2
+Put a [lock washer] under the nut to help stop it from coming loose.|在螺帽下放一片防鬆墊圈，有助於防止鬆脫。|dowel pin;ball bearing
+A split [lock washer] looks like a ring that has been cut and slightly twisted.|開口式彈簧墊圈看起來像一個被切開、稍微扭轉的環。|dowel pin;bevel gear
+The [lock washer] goes between the bolt head and the flat washer.|防鬆墊圈要放在螺栓頭和平墊圈之間。|gear tooth;grease fitting
+The teeth of the [lock washer] bite into the metal under the screw head.|防鬆墊圈的齒會咬進螺絲頭底下的金屬。|rubber pad;snap ring
+Use a new [lock washer], because the old one is flat and no longer springs back.|請用新的彈簧墊圈，因為舊的已經壓平，不會回彈了。|dowel pin;hex nut
+Slip a [lock washer] and a nut onto each bolt before you tighten it.|鎖緊前，每支螺栓都要套上一片防鬆墊圈和一個螺帽。|gear tooth;roller bearing
+
+@threadlocker|n.|螺絲防鬆膠|2
+Put one drop of [threadlocker] on the screw so that vibration cannot loosen it.|在螺絲上點一滴防鬆膠，避免振動讓它鬆掉。|coolant;grease
+The [threadlocker] needs 24 hours to harden fully, so do not load the bolt today.|防鬆膠需要 24 小時才能完全硬化，所以今天不要讓螺栓受力。|lubricant;gasket
+Wipe the oil off the bolt first, or the [threadlocker] will not stick.|先把螺栓上的油擦掉，否則防鬆膠會黏不住。|washer;coolant
+Red [threadlocker] is so strong that you must heat the bolt to remove it.|紅色防鬆膠非常強，要加熱螺栓才能拆下來。|grease;coolant
+Blue [threadlocker] holds the screw firmly, but you can still undo it with hand tools.|藍色防鬆膠能牢牢固定螺絲，但仍可用手工具拆開。|coolant;oil
+The set screw kept backing out until we glued its thread with [threadlocker].|固定螺絲一直退出來，直到我們用防鬆膠黏住螺紋才解決。|grease;solvent
+
+@gusset|n.|補強角板|2
+Weld a triangular [gusset] into the corner to make the bracket stiffer.|在轉角處焊上一塊三角形補強角板，讓支架更剛硬。|washer;bearing
+The [gusset] joins the post and the beam, so the corner cannot fold under load.|補強角板連接立柱和橫樑，讓轉角受力時不會折彎。|knob;caster
+Without a [gusset], the L-shaped bracket bent when we hung the motor on it.|沒有補強角板，L 型支架在掛上馬達時就彎了。|caster;label
+Cut the sharp tip off each [gusset] so that it clears the weld in the corner.|把每塊補強角板的尖角切掉，讓它避開轉角的焊道。|spring;belt
+We welded two [gussets] under the shelf, and it now sags much less.|我們在層板下焊了兩塊補強角板，現在下垂少多了。|caster;washer
+The [gusset] is a flat triangle of 6 mm steel plate, welded along two sides.|這塊補強角板是 6 mm 鋼板切成的平面三角形，沿兩邊焊接。|roller;coupling
+
+@wear plate|n.|耐磨板|2
+A bronze [wear plate] protects the frame where the slide rubs against it.|銅製耐磨板保護機架與滑塊摩擦的地方。|torsion spring;gear tooth
+When the [wear plate] gets thin, replace it instead of the whole machine bed.|耐磨板變薄時，只要換掉它，不用換整個床身。|gear ratio;grease fitting
+Sand and stones slide over the hard steel [wear plate] at the bottom of the chute.|砂石會滑過滑槽底部的硬鋼耐磨板。|oil seal;torsion spring
+The [wear plate] is held by countersunk screws, so their heads do not touch the slide.|耐磨板用沉頭螺絲固定，所以螺絲頭不會碰到滑塊。|oil level;gear tooth
+Measure the thickness of the [wear plate] every six months; the limit is 8 mm.|每六個月量測一次耐磨板的厚度，下限是 8 mm。|grease fitting;gear ratio
+Oil grooves in the [wear plate] help the heavy table slide smoothly on it.|耐磨板上的油溝，能讓沉重的平台在上面順暢滑動。|lock washer;hex nut
+
+@universal joint|n.|萬向接頭|2
+A [universal joint] connects two shafts that meet at an angle, such as 20 degrees.|萬向接頭用來連接兩支有夾角的軸，例如 20 度。|spur gear;lock washer
+The truck's drive shaft has a [universal joint] at each end, so it can move up and down.|卡車傳動軸兩端各有一個萬向接頭，所以可以上下活動。|rubber pad;wear plate
+The cross in the middle of the [universal joint] turns on four small needle bearings.|萬向接頭中間的十字軸靠四顆小滾針軸承轉動。|snap ring;hex nut
+With one [universal joint], the output speed goes up and down slightly in every turn.|只用一個萬向接頭時，輸出轉速在每一轉中會有些微起伏。|dowel pin;oil seal
+Fit a [universal joint] on the socket wrench to reach a bolt behind the pipe.|在套筒扳手上裝一個萬向接頭，才能鎖到管子後面的螺栓。|gear tooth;bearing seat
+The two shafts are not in line, so we need a [universal joint] instead of a rigid coupling.|兩支軸不在一直線上，所以我們需要萬向接頭，而不是剛性聯軸器。|dowel pin;lock nut
+
+@rack and pinion|n.|齒條與小齒輪（機構）|2
+A [rack and pinion] changes the rotation of a small gear into straight-line motion.|齒條與小齒輪能把小齒輪的旋轉變成直線運動。|ball bearing;universal joint
+When you turn the steering wheel, a [rack and pinion] pushes the front wheels left or right.|轉動方向盤時，齒條與小齒輪機構會把前輪推向左或右。|torsion spring;disc spring
+The gate slides along a [rack and pinion]: a gear on the motor rolls along a toothed bar.|大門靠齒條與小齒輪滑動：馬達上的齒輪沿著有齒的長條滾動。|planetary gear;ball bearing
+For a travel of ten meters, a [rack and pinion] is better, because a ball screw would sag.|行程十公尺時，用齒條與小齒輪比較好，因為滾珠螺桿會下垂。|universal joint;planetary gear
+The [rack and pinion] has some backlash between the round gear and the straight teeth.|齒條與小齒輪在圓齒輪和直線排列的齒之間有些背隙。|snap ring;torsion spring
+We can make the [rack and pinion] longer simply by adding another piece of toothed bar.|只要再接一段齒條，就能加長齒條與小齒輪機構。|roller bearing;planetary gear
+
+@torsion spring|n.|扭力彈簧|2
+The [torsion spring] in a clothespin twists when you open it and then closes the jaws.|曬衣夾裡的扭力彈簧在你打開時會扭轉，然後讓夾口合起來。|disc spring;ball bearing
+A [torsion spring] has two arms, and it pushes back when you turn one of them.|扭力彈簧有兩支臂，轉動其中一支時它會反彈。|disc spring;lock nut
+A [torsion spring] on the hinge pin swings the cover shut by itself.|鉸鏈銷上的扭力彈簧會讓蓋子自動關上。|lock nut;bearing seat
+The torque of a [torsion spring] rises as you turn it through a larger angle.|轉動角度越大，扭力彈簧的扭矩就越大。|disc spring;rubber pad
+Slide the coil of the [torsion spring] over the pin, and hook one arm into the lid.|把扭力彈簧的線圈套在銷上，再把一支臂鉤進蓋子。|disc spring;gear tooth
+The mousetrap snaps shut because its [torsion spring] was wound up when you set it.|捕鼠器會啪一聲關上，因為設定時扭力彈簧已經扭緊了。|hex nut;disc spring
+
+@disc spring|n.|碟形彈簧|2
+A [disc spring] is a cone-shaped washer that gives a large force over a short travel.|碟形彈簧是圓錐形的墊圈，能在很短的行程內產生很大的力。|torsion spring;ball bearing
+Stack several [disc springs] on the bolt to keep the preload when the joint heats up.|在螺栓上疊幾片碟形彈簧，讓接合處受熱時仍保有預緊力。|torsion spring;dowel pin
+Turn every second [disc spring] upside down, and the stack will move farther.|每隔一片就把碟形彈簧翻面，整疊的行程就會變大。|torsion spring;hex nut
+A stack of [disc springs] clamps the tool in the spindle with 10 kN of force.|一疊碟形彈簧以 10 kN 的力把刀具夾在主軸裡。|torsion spring;oil seal
+The space is only 5 mm high, too low for a coil, so we used a [disc spring].|空間高度只有 5 mm，放不下線圈彈簧，所以我們用碟形彈簧。|universal joint;torsion spring
+Press the [disc spring] almost flat, and its cone shape pushes back with great force.|把碟形彈簧壓到接近平，它的圓錐形狀就會以很大的力反彈。|torsion spring;grease fitting
+
+@yoke|n.|軛；叉形接頭|2
+The [yoke] is shaped like a fork, and a pin goes through both of its arms.|軛的形狀像叉子，有一支銷穿過它的兩臂。|washer;flywheel
+Fit the eye of the rod between the two arms of the [yoke] and push the pin in.|把桿端的孔眼放進叉形接頭的兩臂之間，再推入銷。|bearing;gasket
+Each half of the universal joint is a [yoke] that holds two ends of the cross.|萬向接頭的每一半都是一個軛，夾住十字軸的兩端。|gasket;belt
+One arm of the [yoke] cracked, so the pin was held on only one side.|軛的一支臂裂了，所以銷只有單邊被支撐。|gasket;washer
+The cylinder rod ends in a [yoke], which straddles the lever and lets it swing.|油壓缸桿的末端是叉形接頭，跨在拉桿兩側，讓它能擺動。|flywheel;spacer
+A shifting [yoke] with two fingers slides the gear along its shaft.|有兩支指爪的換檔撥叉讓齒輪沿著軸滑動。|gasket;keyway
+
+@ratchet|n.|棘輪|2
+A [ratchet] lets the wheel turn in one direction but not back.|棘輪讓輪子只能往一個方向轉，不能倒轉。|bushing;gasket
+The clicking sound comes from the [ratchet] as its catch jumps over each tooth.|那個喀喀聲來自棘輪，是卡爪跳過每一齒的聲音。|washer;spacer
+The hand winch has a [ratchet], so the load does not drop when you let go of the handle.|手搖絞盤有棘輪，所以放開把手時負載不會掉下來。|washer;label
+With a [ratchet] wrench, you can tighten a bolt without lifting the tool off each time.|用棘輪扳手鎖螺栓，不用每次都把工具拿起來。|gasket;bearing
+Flip the small lever on the [ratchet] to loosen the bolt instead of tightening it.|撥動棘輪上的小撥桿，就能從鎖緊改成放鬆螺栓。|bushing;washer
+The spring that holds the catch broke, and the [ratchet] slipped backward.|頂住卡爪的彈簧斷了，棘輪就倒轉打滑。|gasket;bracket
+
+@oil seal|n.|油封|2
+The [oil seal] keeps the oil inside the gearbox where the shaft comes out.|油封裝在軸伸出的地方，把油擋在齒輪箱裡。|ball bearing;gear tooth
+Oil is dripping along the motor shaft, so the [oil seal] must be worn.|油沿著馬達軸滴下來，所以油封一定磨損了。|dowel pin;gear ratio
+Cover the keyway with tape so that it does not cut the lip of the [oil seal].|用膠帶蓋住鍵槽，以免割傷油封的唇部。|lock washer;disc spring
+Install the [oil seal] with its rubber lip facing the oil.|安裝油封時，橡膠唇部要朝向有油的一側。|hex nut;dowel pin
+The rubber lip of the [oil seal] has worn a groove in the turning shaft.|油封的橡膠唇在轉軸上磨出一道溝。|snap ring;wear plate
+Drain the gearbox before you pull out the [oil seal], or oil will run onto the floor.|拆出油封前先把齒輪箱的油放掉，否則油會流到地上。|wear plate;gear ratio
+
+@grease fitting|n.|黃油嘴|2
+Push the grease gun onto the [grease fitting] and pump three times.|把黃油槍接到黃油嘴上，打三下。|dowel pin;snap ring
+The [grease fitting] has a small steel ball inside that lets grease in but not out.|黃油嘴裡面有一顆小鋼珠，讓黃油只進不出。|torsion spring;hex nut
+Wipe the [grease fitting] clean first, so that no dirt is pushed into the bearing.|先把黃油嘴擦乾淨，才不會把髒污打進軸承。|torsion spring;gear ratio
+No grease goes in, because the [grease fitting] is blocked with dried grease.|黃油打不進去，因為黃油嘴被乾掉的黃油堵住了。|dowel pin;disc spring
+Use a [grease fitting] with a 90-degree bend, because the gun cannot reach it from above.|用 90 度彎頭的黃油嘴，因為黃油槍沒辦法從上方接到。|spur gear;ball bearing
+A long tube brings the [grease fitting] to the front, so nobody has to climb in to lubricate.|用長管把黃油嘴拉到正面，就不用有人爬進去潤滑。|gear tooth;lock washer
+
+@yield#4|v.|降伏（材料開始永久變形）|2
+If the stress goes above 355 MPa, this steel will [yield] and stay bent.|如果應力超過 355 MPa，這種鋼就會降伏，彎了就回不來。|evaporate;rotate
+The bolt [yielded] when it was overtightened, and now it is longer than before.|螺栓因為鎖太緊而降伏，現在比原本更長。|rust;melt
+A ductile metal [yields] before it breaks, so you can see the shape change as a warning.|延性金屬在斷裂前會先降伏，所以能看到形狀改變作為警告。|evaporate;corrode
+Glass does not [yield]; it springs back or breaks suddenly.|玻璃不會降伏，它不是彈回來就是突然破裂。|shatter;crack
+The frame must not [yield] under the test load; it has to return to its original shape.|機架在測試負載下不能降伏，必須能恢復原來的形狀。|recover;vibrate
+Our simulation shows where the bracket will [yield] first and be permanently deformed.|我們的模擬顯示支架哪裡會最先降伏而永久變形。|corrode;resonate
