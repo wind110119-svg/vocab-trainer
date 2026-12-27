@@ -34,7 +34,8 @@ BRK = {'telemarketing': 'telemar&shy;keting', 'speakerphone': 'speaker&shy;phone
        'thunderstorm': 'thunder&shy;storm', 'unpredictable': 'unpredict&shy;able', 'meteorologist': 'meteor&shy;ologist', 'unfortunately': 'unfortu&shy;nately',
        'disagreement': 'disagree&shy;ment', 'disadvantage': 'disad&shy;vantage', 'responsibility': 'responsi&shy;bility', 'representative': 'represen&shy;tative', 'manufacturer': 'manufac&shy;turer', '[ˏmænjəˋfæktʃərɚ]': '[ˏmænjə<wbr>ˋfæktʃərɚ]', 'sales representative': 'sales represen&shy;tative', 'memorandum of understanding': 'memo&shy;randum of under&shy;standing', 'underestimate': 'under&shy;estimate',
        'demonstration': 'demon&shy;stration', 'headquarters': 'head&shy;quarters', 'refreshments': 'refresh&shy;ments',
-       'transportation': 'transpor&shy;tation', 'transshipment': 'transship&shy;ment'}  # 手機寬度放不下的長字：可以斷行的位置
+       'transportation': 'transpor&shy;tation', 'transshipment': 'transship&shy;ment',
+       'communication': 'communi&shy;cation', 'compensatory leave': 'compen&shy;satory leave', 'micromanage': 'micro&shy;manage', '[ˏmaɪkroˋmænɪdʒ]': '[ˏmaɪkro<wbr>ˋmænɪdʒ]', 'discrimination': 'discrimi&shy;nation', 'unemployment': 'unemploy&shy;ment'}  # 手機寬度放不下的長字：可以斷行的位置
 esc = html.escape; OUT = os.path.dirname(SRC)
 word = lambda c: c.split('#')[0]
 def load(tag):  # -> [(頁標題, [(卡片 id, 第幾句)])]
