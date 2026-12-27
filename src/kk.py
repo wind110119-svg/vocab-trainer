@@ -12,7 +12,10 @@ FIX={'lead':'lid','live':'lɪv','alternate':'ˋɔltɚˏnet','compliment':'ˋkɑm
 'plc':'ˋpiˋɛlˋsi','cavitation':'ˏkævəˋteʃən','clevis':'ˋklɛvɪs','degrease':'diˋgris','intensifier':'ɪnˋtɛnsəˏfaɪɚ','kink':'kɪŋk','poppet':'ˋpɑpɪt','pulsation':'pʌlˋseʃən','solenoid':'ˋsoləˏnɔɪd','strainer':'ˋstrenɚ','trunnion':'ˋtrʌnjən',
 'telescopic':'ˏtɛləˋskɑpɪk','actuate':'ˋæktʃuˏet','actuator':'ˋæktʃuˏetɚ','silencer':'ˋsaɪlənsɚ','gripper':'ˋgrɪpɚ','refill':'riˋfɪl','fluid':'ˋfluɪd','two-way':'ˋtuˋwe','airtight':'ˋɛrˏtaɪt','pinhole':'ˋpɪnˏhol','backup':'ˋbækˏʌp','forklift':'ˋfɔrkˏlɪft','outlet':'ˋaʊtˏlɛt','inlet':'ˋɪnˏlɛt',
 'anodizing':'ˋænəˏdaɪzɪŋ','callout':'ˋkɔlˏaʊt','centerline':'ˋsɛntɚˏlaɪn','circularity':'ˏsɝkjəˋlærəti','concentricity':'ˏkɑnsɛnˋtrɪsəti','counterbore':'ˋkaʊntɚˏbɔr','countersink':'ˋkaʊntɚˏsɪŋk','cylindricity':'ˏsɪlɪnˋdrɪsəti','deburr':'diˋbɝ','dimensioning':'dɪˋmɛnʃənɪŋ','ecn':'ˋiˋsiˋɛn','gd&t':'ˋdʒiˋdiənˋti','isometric':'ˏaɪsəˋmɛtrɪk','keyseat':'ˋkiˏsit','knurl':'nɝl','orthographic':'ˏɔrθəˋgræfɪk','perpendicularity':'ˏpɝpənˏdɪkjəˋlærəti','r&d':'ˋɑrənˋdi','redline':'ˋrɛdˏlaɪn','roundness':'ˋraʊndnɪs','spotface':'ˋspɑtˏfes','straightness':'ˋstretnɪs','weldment':'ˋwɛldmənt','wireframe':'ˋwaɪrˏfrem',
-'convert':'kənˋvɝt','fillet':'ˋfɪlɪt','offset':'ˋɔfˏsɛt','undo':'ʌnˋdu','auxiliary':'ɔgˋzɪljəri','engineering':'ˏɛndʒəˋnɪrɪŋ'}
+'convert':'kənˋvɝt','fillet':'ˋfɪlɪt','offset':'ˋɔfˏsɛt','undo':'ʌnˋdu','auxiliary':'ɔgˋzɪljəri','engineering':'ˏɛndʒəˋnɪrɪŋ',
+'breadboard':'ˋbrɛdˏbɔrd','conformal':'kənˋfɔrməl','contactor':'ˋkɑnˏtæktɚ','desolder':'diˋsɑdɚ','ethercat':'ˋiθɚˏkæt','ferrule':'ˋfɛrəl','fiducial':'fəˋduʃəl','fieldbus':'ˋfildˏbʌs','hmi':'ˋetʃˋɛmˋaɪ','i/o':'ˋaɪˋo','inrush':'ˋɪnˏrʌʃ','inverter':'ɪnˋvɝtɚ','lockout/tagout':'ˋlɑkˏaʊt ˋtægˏaʊt','microcontroller':'ˋmaɪkrokənˏtrolɚ','multimeter':'ˋmʌltəˏmitɚ',
+'optocoupler':'ˋɑptoˏkʌplɚ','overcurrent':'ˋovɚˏkɝənt','overvoltage':'ˋovɚˏvoltədʒ','undervoltage':'ˋʌndɚˏvoltədʒ','photodiode':'ˏfotoˋdaɪod','pid':'ˋpiˋaɪˋdi','piezo':'piˋezo','polyimide':'ˏpɑliˋɪmaɪd','potentiometer':'pəˏtɛnʃiˋɑmətɚ','reflow':'ˋriˏflo','resistivity':'ˏrizɪsˋtɪvəti','scada':'ˋskedə','setpoint':'ˋsɛtˏpɔɪnt','silkscreen':'ˋsɪlkˏskrin','stator':'ˋstetɚ','swappable':'ˋswɑpəbəl','thermocouple':'ˋθɝməˏkʌpəl','varistor':'vəˋrɪstɚ',
+'live wire':'ˋlaɪv ˋwaɪɚ','lead-free':'ˋlɛdˋfri','UPS':'ˋjuˋpiˋɛs','LED':'ˋɛlˋiˋdi','aoi':'ˋeˋoˋaɪ','rohs':'ˋrohɔs','disconnect':'ˏdɪskəˋnɛkt','fluctuate':'ˋflʌktʃuˏet','interlock':'ˋɪntɚˏlɑk','unplug':'ʌnˋplʌg','electrostatic':'ɪˏlɛktroˋstætɪk','electromagnetic':'ɪˏlɛktromægˋnɛtɪk','sensitivity':'ˏsɛnsəˋtɪvəti','modulate':'ˋmɑdʒəˏlet','settling':'ˋsɛtlɪŋ','electronic':'ɪˏlɛkˋtrɑnɪk','electronics':'ɪˏlɛkˋtrɑnɪks','visual':'ˋvɪʒuəl','phosphor':'ˋfɑsfɚ','input':'ˋɪnˏpʊt'}
 def one(w):
     if w in FIX and isinstance(FIX[w],str): return FIX[w]
     p=[]
@@ -37,5 +40,5 @@ def one(w):
     return o
 def known(x): return x in D or x in FIX
 def missing(w): return [x for x in parts(w) if not known(x)]
-def parts(w): return [y for x in w.lower().split() for y in ([x] if known(x) else x.split('-')) if y]
+def parts(w): return [w] if w in FIX else [w.lower()] if known(w.lower()) else [y for x in w.lower().split() for y in ([x] if known(x) else x.split('-')) if y]
 def kk(w): return '['+' '.join(one(x) for x in parts(w))+']'

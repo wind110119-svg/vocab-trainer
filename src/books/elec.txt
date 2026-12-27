@@ -1,0 +1,49 @@
+# 電子電機手冊：格式同 mech.txt
+電的基本概念: electricity voltage current#1 resistance#1 power#1 energy electrical electric
+單位與用電量: watt amp ohm power~consumption standby~power peak~power@3 average~power@2 electricity~bill
+交流電與直流電: alternating~current direct~current frequency phase#1 three-phase polarity power~factor
+電路: circuit connect disconnect@7 interrupt@8 continuity open~circuit short~circuit impedance
+導體與絕緣: conductor#1 conductive@0 copper resistivity@0 insulation#1 insulator@0 breakdown~voltage@5 polyimide@1
+電壓高低: high~voltage@8 rated@0 nominal~voltage voltage~drop fluctuate overvoltage undervoltage
+電源轉換: power~supply transformer converter rectifier solar~panel
+停電與備援: power~outage generator UPS data~center@1 hot-swappable@1
+電池與充電: battery@12 rechargeable charger@2 discharge#1 positive~terminal negative~terminal electric~vehicle
+插頭與插座: plug#1@1 outlet#1 power~outlet@3 plug~in unplug power~cord extension~cord power~strip
+電線與電纜: wire cable wiring strand@0 stranded~wire wire~gauge ribbon~cable wire~harness
+火線、中性線與接地: live~wire neutral~wire grounding ground~fault leakage~current
+端子與接線: connector terminal#2 terminal~block ferrule crimp wire~stripper rewire@0
+走線與固定: conduit cable~tray junction~box cable~gland cable~tie electrical~tape heat-shrink~tubing
+電控箱: control~cabinet cabinet#1@0 panel#1@1 control~panel DIN~rail nameplate@2 waterproof moisture@13
+開關與按鈕: switch main~switch push~button reset jog#1
+過載與突波保護: fuse circuit~breaker trip#1 overload@3 overcurrent inrush~current power~surge surge~protector varistor
+通電、斷電與隔離: energize de-energize isolate lockout/tagout@1 electrician
+安全裝置: emergency~stop interlock safety~relay@2 light~curtain
+觸電、靜電與燒毀: electric~shock spark static#2@0 electrostatic~discharge@1 burn~out burnt@4
+發熱與散熱: heater overheat heat~sink cooling~fan dissipate
+磁與線圈: magnet magnetic~field electromagnetic coil winding#1 magnetic~levitation@0
+繼電器與接觸器: relay#1 contactor solid-state~relay timer
+致動元件: actuator@9 solenoid solenoid~valve@1 piezo~actuator@0
+馬達構造: motor@8 stator rotor carbon~brush slip~ring@0
+馬達種類與驅動: servo~motor stepper~motor linear~motor@3 direct~drive@5 servo@3 servo~drive@0 inverter variable~frequency~drive holding~torque@5
+PLC 控制: PLC controller programmable@0 input I/O~module@0 ladder~diagram scan~time@1 watchdog~timer@3
+回授控制: control control~signal setpoint feedback#2@4 feedback~loop closed-loop@2 open-loop@1 PID~control@3 gain#2@7 tune#1@3
+運動控制: motion~control@3 homing@2 soft~limit@0 overshoot@2 settling~time@1 following~error@4
+操作畫面: display#1 touch~screen HMI SCADA@2 teach~pendant@2
+指示與警報: indicator~light status@6 alarm buzzer flicker
+網路與通訊: network@9 Ethernet@5 EtherCAT@1 fieldbus@0 daisy~chain handshake#2@5 optical~fiber@0 wireless antenna
+感測與偵測: sensor@5 detect detector@5 sensitivity@0 threshold@2 trigger#1
+位置感測: limit~switch proximity~sensor photoelectric~sensor encoder displacement~sensor@1
+溫度、壓力與力的感測: thermocouple thermostat thermal~camera@1 pressure~switch float~switch load~cell force~sensor@4
+類比與數位訊號: signal#1@7 analog digital analog-to-digital~converter waveform pulse#1 pulse~width@5 duty~cycle@2 nanosecond@2
+訊號放大與雜訊: amplify amplifier attenuate@1 modulate@5 noise interference#2 shield isolation@6 signal-to-noise~ratio@3 dynamic~range@2
+被動元件: electronic electronics resistor potentiometer capacitor inductor crystal~oscillator
+半導體與晶片: semiconductor@13 silicon@8 diode transistor chip#1@1 integrated~circuit microcontroller firmware
+燈與顯示材料: light~bulb filament@1 LED phosphor@0 reflector@0 liquid~crystal@1 polarization@4
+光電元件: infrared@1 photodiode@0 laser~diode@0 optocoupler image~sensor@0
+電路圖與實驗板: schematic wiring~diagram gerber~file breadboard jumper
+電路板構造: circuit~board motherboard@0 trace#3@1 via#2@2 pad ground~plane solder~mask@1 silkscreen panel#2 conformal~coating
+零件與貼片: surface-mount@6 through-hole#2 pin#3@1 reel@1 feeder@9 pick~and~place@0 placement@2 fiducial@1 populate
+焊接: solder soldering~iron flux@5 desolder solder~paste@0 stencil@2 reflow@0 wave~soldering lead-free@1 RoHS@6
+銲點與檢驗: solder~joint@6 cold~joint@6 solder~bridge@5 visual~inspection@9 AOI@2 in-circuit~test test~point rework@14
+量測儀器: test@5 multimeter probe#1 clamp~meter oscilloscope power~meter@1
+故障與排除: malfunction@1 fault#1@0 faulty@1 fault~code@6 intermittent@2 troubleshoot@9 replace@11
