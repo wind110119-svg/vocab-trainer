@@ -1,0 +1,50 @@
+# 品質管理手冊：格式同 mech.txt
+品質與品管: quality@1 quality~control quality~assurance quality~target quality~issue zero~defects reputation@2
+檢驗的基本: inspection inspect inspector visual~inspection 100%~inspection inspection~standard careful@7
+各階段的檢驗: incoming~inspection first~article@1 first~article~inspection in-process~inspection quality~gate final~inspection
+檢查表與報告: checklist check~sheet report@9 inspection~report dimensional~report sign~off@10
+圖面與尺寸: drawing@11 dimension@3 length@4 width@5 thickness@1 depth@12 diameter@1 angle@13 hole@14 thread#1@14 datum@5
+規格與公差: specification requirement tolerance@9 within~tolerance out~of~tolerance upper~limit@1 lower~limit@1 oversize undersize deviation@4
+形狀與位置公差: flatness@4 straightness@5 roundness@4 perpendicularity@7 parallelism@7 concentricity@2 runout@7
+量測: measure#1 measurement measuring~instrument instrument#1 reading measuring~range resolution#2
+卡尺、分厘卡與量錶: caliper micrometer dial~indicator dial#2@1 bore~gauge depth~gauge height~gauge surface~plate
+量規與塊規: go/no-go~gauge plug~gauge pin~gauge snap~gauge thread~gauge feeler~gauge gauge~block
+粗糙度與硬度: surface~finish@13 roughness@14 roughness~tester hardness@0 hardness~test@3 hardness~tester
+放大觀察: naked~eye@0 magnify@4 magnifying~glass@8 microscope@0 profile~projector@0 borescope@3 X-ray@8
+三次元與精密量測: CMM laser~tracker@0 interferometer@0 laser~interferometer@1 displacement~sensor@1 sensor@12 colorimeter@4
+自動檢測: AOI@4 machine~vision@6 threshold@3 false~alarm@3 overkill@6
+測試機與比對: tester@6 functional~test@2 in-circuit~test@3 golden~sample@2 correlation@2
+精度與重複性: accuracy precision@3 positioning~accuracy@4 repeatability reproducibility gauge~R&R
+量測誤差: measurement~error parallax thermal~drift@1 margin~of~error@3 uncertainty@11 measurement~uncertainty
+校正: calibration calibrate recalibrate@3 calibration~label calibration~due~date
+批次與追溯: lot batch@12 lot~number serial~number@7 label#1@9 mark@8 trace#1@1 traceable traceability
+抽樣: sample#1@1 sampling sampling~plan sample~size@4 random@5 AQL
+合格與允收: pass#1@1 good~part accept@6 acceptable standard@5 acceptance~criteria criterion@1 standard~sample
+不合格與拒收: fail@2 reject@4 rejection reject~rate nonconforming nonconformance
+不良與缺點分級: defect defective flaw critical~defect major~defect minor~defect
+良率與不良率: yield#2 first~pass~yield pass~rate defect~rate scrap~rate percentage@0
+隔離與挑選: hold~tag quarantine segregate sort#1
+不良品的處置: disposition rework scrap use-as-is waiver replace@2 rectify@3
+刮傷、碰傷與破損: scratch dent nick burr crease bent broken@12 damaged@11
+裂痕、氣孔與變形: crack@4 microcrack@3 porosity bubble#2@12 deformation@1 distortion#1@9 warpage@9 uneven@7
+外觀與髒污: appearance@2 cosmetic blemish stain@13 smudge dirty@11 discoloration rust@1
+異物與清潔: foreign~matter contamination@3 clean@10 cleanroom@9 packaging#1@0
+組裝不良與洩漏: missing@12 wrong@7 loose@13 tight@9 leak@2 leak~test
+測試與驗收: test test~plan@0 trial~run@10 acceptance~test@4 verify@3 verification@4 validate@2 validation
+壽命與破壞試驗: endurance~test stress~test@0 salt~spray~test tensile~test@1 destructive~test@5 durability reliability
+數據與圖表: data@9 data~point@0 chart#1@9 histogram Pareto~chart trend@8 trend~chart quantify@3 quantitative@5 qualitative@0
+統計: statistics@9 statistical@4 average standard~deviation variation outlier anomaly@2
+製程管制（SPC）: SPC control~chart stable consistent common~cause special~cause process~capability Cpk
+客訴與退貨: customer@13 complaint return@3 customer~return recall@10 8D~report corrective~action~request
+原因分析: investigate@5 investigation analyze@3 analysis@0 compare@12 identify@6 root~cause 5~Whys fishbone~diagram conclude@8
+對策與矯正: measure#2 countermeasure containment temporary@13 permanent@11 corrective~action effectiveness
+再發與預防: occur@7 recur recurrence prevent@7 preventive~action eliminate@6 human~error mistake-proofing catch#3@0
+失效模式與 FMEA: failure failure~mode FMEA severity occurrence detection
+持續改善: improve@7 improvement@5 PDCA benchmark@8 method@3
+管制計畫與核准: special~characteristic control~plan PPAP approve@12
+作業規定與訓練: procedure work~instruction training@12 routine@14 rigorous@2
+文件與紀錄: document~control documentation@2 record#2 retain@0
+品質系統與認證: ISO quality~management~system certification certified quality~manual management~review
+符合規定與證明: conform comply@1 compliance@2 noncompliance@6 certificate mill~certificate@4
+稽核: audit auditor internal~audit on-site~audit evidence finding observation audit~report
+供應商管理: supplier@14 supplier~quality qualified@1
