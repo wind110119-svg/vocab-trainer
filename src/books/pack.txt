@@ -1,0 +1,49 @@
+# 封裝測試手冊：一行一頁「標題: 卡片 卡片 …」；片語中的空白寫成 ~；@n 指定用第 n 句當例句（從 0 算），沒寫就用第 0 句
+封裝與封測產業: packaging#2 package#2 OSAT outsource@6 foundry@7 IDM@7 turnkey
+晶圓與晶片: semiconductor@14 wafer@6 silicon@9 chip#1@11 integrated~circuit@11 die#2@7 bare~die scribe~line@7 backside@7
+晶片種類: processor@7 memory#1@6 DRAM@8 flash~memory@6 GPU@6 accelerator#2@5 power~device@7 silicon~carbide@13 data~center@10
+生產流程與批次: front~end back~end process~flow@7 equipment@14 cleanroom@12 lot@7 lot~number@5 hot~lot@6 mass~production@11
+晶圓磨薄: back~grinding grinding@7 grinding~wheel diamond@6 vacuum~chuck@4 thickness@13 micron@6
+晶圓切割: dicing dicing~saw dicing~tape film~frame kerf laser@6 laser~grooving stealth~dicing
+切單與破裂: singulation strip#1@6 chipping crack@14 microcrack@3 die~crack
+晶片取放: pick~and~place pick-up~tool vacuum@10 suction~cup@7 nozzle@9 tweezers placement@2 accuracy@14
+黏晶: die~attach die~bonder die~attach~film die~pad bond~line~thickness eutectic die~shear~test shear~strength@8
+黏晶膠與點膠: adhesive@11 epoxy@9 silver~paste silver@8 dispense viscous@7 adhesion@13 outgassing
+烘烤與固化: temperature@12 bake#2@6 cure#1@6 curing~oven UV~curing@0 glass~transition~temperature@2
+導線架與引腳: lead~frame lead#3 pin#3 plating@10 nickel@10 trim~and~form magazine#1 cassette@8
+打線: wire~bonding wire~bonder gold~wire gold@6 capillary ultrasonic plasma~cleaning plasma@6
+銲墊與銲線銲點: bond~pad pad@0 ball~bond wedge~bond stitch~bond loop~height intermetallic~compound
+打線不良與強度測試: wire~break wire~sweep non-stick~on~pad cratering wire~pull~test ball~shear~test
+封膠: molding molding~compound transfer~molding compression~molding@7 mold#1@9 cavity#1@8 release~film post-mold~cure
+封膠材料與溢膠: encapsulate encapsulant glob~top resin@10 thermoset@6 filler@7 flash#1@6 deflash
+覆晶與凸塊: flip~chip bump#1 solder~ball copper~pillar under-bump~metallization seed~layer@6 underfill
+銲錫與迴焊: solder@2 solder~paste stencil flux reflow melting~point@11 wetting tin@1 lead-free ball~mount
+銲點與焊接不良: solder~joint solder~bridge cold~joint head-in-pillow void#2@13 standoff coplanarity
+基板與線路: substrate@11 layer@9 trace#3 copper@13 solder~mask build-up~film laminate@6
+基板材料: ceramic@9 aluminum~nitride@1 polyimide@0 glass~substrate
+電路板組裝: circuit~board@6 motherboard panel#2@5 surface-mount through-hole#2@0 wave~soldering@1 desolder@3 connector@11
+接合與對位: thermocompression~bonding hybrid~bonding temporary~bonding debonding carrier#2 alignment@6 misalignment@6 offset#1@7 fiducial@0
+中介層與垂直導通: interposer redistribution~layer interconnect@8 via#2@6 through-silicon~via aspect~ratio@8 pitch#1@11 fine-pitch
+先進封裝: advanced~packaging chiplet heterogeneous~integration system-in-package known~good~die co-packaged~optics
+晶片堆疊與記憶體: die~stacking high~bandwidth~memory bandwidth#1@8 dummy~die
+晶圓級與面板級封裝: wafer-level~packaging fan-in fan-out panel-level~packaging
+封裝外形與種類: outline@6 form~factor pin~count BGA QFN hermetic EMI~shielding
+散熱: heat@14 heat~sink@6 heat~spreader thermal~interface~material thermal~conductivity@6 thermal~resistance dissipate@8 junction~temperature overheat@10
+翹曲與應力: warp@7 warpage@8 flatness@8 stiffener stress#1@10 residual~stress@11 thermal~stress@3 thermal~expansion@8 coefficient@7 mismatch@6
+刻印、追溯與包裝: laser~marking barcode@13 traceability@14 tray@10 reel tape~and~reel
+晶圓針測: wafer~sort prober probe#2 probe~card touchdown overdrive probe~mark contact~resistance
+成品測試設備: final~test tester automated~test~equipment handler device~under~test test~socket pogo~pin load~board
+測試項目與程式: electrical~test functional~test parametric~test system-level~test built-in~self-test test~program test~pattern test~coverage
+電性與異常: voltage@13 resistance#1@6 continuity@7 open~circuit@0 short~circuit@8 leakage~current@9 latch-up
+測試時間與產能: test~time multi-site cycle~time@1 throughput@11 capacity@9 utilization@9
+合格判定與誤判: pass#1@8 fail@8 retest guard~band overkill test~escape golden~sample correlation
+分級與挑選: sort#1@6 bin#2 binning speed~grade
+良率與晶圓圖: yield#2@13 test~yield assembly~yield yield~loss@6 good~die bad~die ink~dot wafer~map@8
+檢查: inspection@0 visual~inspection@6 optical~inspection AOI@2 sampling@7 X-ray@14
+外觀不良與異物: defect@12 scratch@14 discoloration@9 foreign~matter@6 particle@13 contamination@7 rework@12 excursion@7
+濕氣與防潮包裝: moisture@14 humidity@7 absorb@2 moisture~barrier~bag desiccant@6 humidity~indicator~card moisture~sensitivity~level floor~life popcorning
+環境試驗: room~temperature@8 temperature~cycling thermal~shock@7 high-temperature~storage HAST preconditioning drop~test
+預燒與早期失效: burn-in burn-in~board accelerated~test infant~mortality bathtub~curve failure~rate
+可靠度與驗證: reliability@6 qualification qualify#1@6 automotive-grade field~failure
+劣化與靜電損傷: oxidation@14 corrode@6 fatigue@13 peel#1@7 delamination@10 electromigration tin~whisker electrostatic~discharge
+失效分析: failure~analysis@8 failure~mode@8 root~cause@9 nondestructive~testing@7 scanning~acoustic~microscope decapsulation cross~section@9
