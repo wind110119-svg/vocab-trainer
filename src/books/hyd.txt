@@ -1,0 +1,46 @@
+# 液壓與氣壓手冊：格式同 mech.txt
+基本概念: hydraulic pneumatic fluid oil air@6 transmit#1 force@9 power#1@11 efficiency@6
+壓力: pressure high~pressure low~pressure working~pressure back~pressure pressure~drop residual setting#1
+加壓與洩壓: pressurize depressurize pressure~relief hold~pressure pressure~spike water~hammer
+流量與流動: flow~rate velocity consumption density@1 laminar@8 turbulent@6
+尺寸與計算: calculate@12 formula#2@12 area#1@7 diameter@9 length@2 volume#2@1
+液壓缸構造: cylinder#1 piston piston~rod rod barrel#1 bore#1 chamber end~cap tie~rod rod~end cap~end
+液壓缸種類: hydraulic~cylinder air~cylinder single-acting double-acting spring~return telescopic~cylinder intensifier
+伸縮動作: extend#2 retract push pull@2 stroke#1 full~stroke thrust
+致動與同步: actuator actuate rotary@7 synchronize
+行程末端與緩衝: end~of~stroke cushioning shock~absorber@2 kinetic~energy@6
+液壓缸的安裝: mount@9 bracket@6 flange@7 clevis trunnion coupling@0 align@14 misalignment@2 rigid@11
+油封與密封: seal#1 O-ring rod~seal piston~seal wiper#1 backup~ring wear~ring gasket@7 sealant@6 swell
+溝槽與配合面: groove@6 ring#2@6 rubber@14 clearance@9 thickness@2 tolerance@7 chamfer@6 surface~finish@11 roughness@9
+泵浦與液壓馬達: pump gear~pump vane~pump piston~pump axial~piston~pump displacement#1 motor@7 hydraulic~motor
+動力單元與油箱: power~unit oil~tank reservoir#1 oil~level sight~glass breather
+吸油與空蝕: suction suction~line inlet strainer cavitation bubble#2 foam#2
+閥與開關: valve shut~off@2 ball~valve cartridge~valve
+方向控制閥: directional~valve check~valve two-way~valve three-position~valve shuttle~valve
+壓力控制閥: relief~valve pressure-reducing~valve sequence~valve counterbalance~valve load-sensing
+流量控制: flow~control~valve needle~valve throttle orifice regulate@2
+閥芯與先導: spool poppet spring#1@0 pilot pilot-operated
+電磁閥與比例閥: solenoid~valve coil@6 energize@6 de-energize@6 normally~closed manual~override duty~cycle@5 proportional~valve servo~valve
+電氣控制與保護: electric@11 PLC@9 sensor@5 transducer limit~switch@6 reed~switch pressure~switch@6 alarm@13 trip#1@6 reset@14
+迴路與油路: hydraulic~circuit circuit@8 schematic@9 line#6 pressure~line return~line manifold port#1 outlet#2 passage
+硬管與軟管: pipe tubing hose hydraulic~hose air~hose flexible@1 outer~diameter@8 inner~diameter@7
+管接頭: fitting thread#1@3 elbow#1 plug#2 quick~coupler swivel~joint flare~fitting banjo~fitting
+管路損壞: burst kink chafe pinhole
+螺栓與固定: bolt@10 screw#1@14 set~screw@7 tighten@14 loosen@4 preload@9 clamp@6 weld@13 press~fit@9
+蓄壓器與壓力波動: accumulator bladder#1 nitrogen@0 stable@9 fluctuate@10 pulsation
+量測與試驗: gauge pressure~gauge flow~meter pressure~test test~bench
+液壓油與潤滑: hydraulic~oil viscosity additive@6 lubricate@10 oil~film grease@10 fire-resistant water-glycol
+溫度與散熱: temperature@9 oil~temperature heat@9 overheat@6 cool~down@12 oil~cooler heat~exchanger
+油品污染: clean@0 dirty@9 contamination particle@6 micron debris#1 chip#2@6 sludge#1 moisture@6 milky degrade
+過濾: filter#1 filter~element filtration clog
+換油與排氣: drain#1 refill flush degrease@7 bleed#1 bleed~screw trapped~air vent#1
+壓縮空氣: compressor compressed~air air~tank air~consumption air~dryer condensate dew~point
+氣動元件: regulator#1 exhaust quick~exhaust~valve silencer purge#2@6
+真空、夾爪與氣刀: vacuum airtight suction~cup gripper air~knife
+洩漏: leak oil~leak leakage internal~leakage external~leakage drip drip~pan
+動作異常: stuck jerky drift stiction@1 noise@4 vibration@7
+摩擦與磨損: friction@10 wear#1@8 worn scratch@6 burr@10 seize@6
+材料與鏽蝕: metal@9 steel@13 stainless~steel@9 coating@5 rust@0 corrosion@9
+負載與變形: load#1@10 overload@7 buckle buckling@2 fracture#1@9
+應用設備: hydraulic~press press#2@8 excavator@6 crane@12 forklift@11 lift#1@12
+安裝與保養: install@10 inspect@5 maintenance@12 replace@6 seal~kit shelf~life@10

@@ -14,7 +14,7 @@ for f in glob.glob(SRC + '/words/*.txt'):
         if l[:1] == '@':
             k, p, z, _, *t = l[1:].split('|'); C[k] = (p, z, [], home, {home, *(t[0].split(',') if t else [])})
         elif l.count('|') == 2 and k: C[k][2].append(l.split('|')[:2])
-SAY = {w: 'to ' + w for w in 'lead live alternate refuse reject produce'.split()} | {'rpm': 'R P M'}  # 一字兩音：加 to 讓語音唸動詞
+SAY = {w: 'to ' + w for w in 'lead live alternate refuse reject produce'.split()} | {'rpm': 'R P M', 'PLC': 'P L C'}  # 一字兩音：加 to 讓語音唸動詞
 esc = html.escape; OUT = os.path.dirname(SRC)
 word = lambda c: c.split('#')[0]
 def load(tag):  # -> [(頁標題, [(卡片 id, 第幾句)])]

@@ -8,7 +8,9 @@ FIX={'lead':'lid','live':'lɪv','alternate':'ˋɔltɚˏnet','compliment':'ˋkɑm
 'especially':'əˋspɛʃəli','ideal':'aɪˋdiəl','ensure':'ɪnˋʃʊr','stationary':'ˋsteʃənˏɛri','stationery':'ˋsteʃənˏɛri','advice':'ədˋvaɪs','advise':'ədˋvaɪz','accept':'əkˋsɛpt',
 'engineer':'ˏɛndʒəˋnɪr','lightweight':'ˋlaɪtˏwet','interpolation':'ɪnˏtɝpəˋleʃən','overheat':'ˏovɚˋhit','compact':'kəmˋpækt','toolbox':'ˋtulˏbɑks',
 '3d':'ˋθriˋdi','actuation':'ˏæktʃuˋeʃən','bushing':'ˋbʊʃɪŋ','cantilever':'ˋkæntəˏlivɚ','chamfer':'ˋtʃæmfɚ','encoder':'ɛnˋkodɚ','flexure':'ˋflɛkʃɚ','gusset':'ˋgʌsɪt',
-'keyway':'ˋkiˏwe','misalignment':'ˏmɪsəˋlaɪnmənt','preload':'ˋpriˏlod','reducer':'rɪˋdusɚ','runout':'ˋrʌnˏaʊt','spline':'splaɪn','stiction':'ˋstɪkʃən','threadlocker':'ˋθrɛdˏlɑkɚ'}
+'keyway':'ˋkiˏwe','misalignment':'ˏmɪsəˋlaɪnmənt','preload':'ˋpriˏlod','reducer':'rɪˋdusɚ','runout':'ˋrʌnˏaʊt','spline':'splaɪn','stiction':'ˋstɪkʃən','threadlocker':'ˋθrɛdˏlɑkɚ',
+'plc':'ˋpiˋɛlˋsi','cavitation':'ˏkævəˋteʃən','clevis':'ˋklɛvɪs','degrease':'diˋgris','intensifier':'ɪnˋtɛnsəˏfaɪɚ','kink':'kɪŋk','poppet':'ˋpɑpɪt','pulsation':'pʌlˋseʃən','solenoid':'ˋsoləˏnɔɪd','strainer':'ˋstrenɚ','trunnion':'ˋtrʌnjən',
+'telescopic':'ˏtɛləˋskɑpɪk','actuate':'ˋæktʃuˏet','actuator':'ˋæktʃuˏetɚ','silencer':'ˋsaɪlənsɚ','gripper':'ˋgrɪpɚ','refill':'riˋfɪl','fluid':'ˋfluɪd','two-way':'ˋtuˋwe','airtight':'ˋɛrˏtaɪt','pinhole':'ˋpɪnˏhol','backup':'ˋbækˏʌp','forklift':'ˋfɔrkˏlɪft','outlet':'ˋaʊtˏlɛt','inlet':'ˋɪnˏlɛt'}
 def one(w):
     if w in FIX and isinstance(FIX[w],str): return FIX[w]
     p=[]
