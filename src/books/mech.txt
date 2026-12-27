@@ -1,0 +1,48 @@
+# 機械通用手冊：一行一頁「標題: 卡片 卡片 …」；片語中的空白寫成 ~；@n 指定用第 n 句當例句（從 0 算），沒寫就用第 0 句
+螺絲與螺栓: screw#1 bolt set~screw socket~head~cap~screw stud anchor~bolt@3 thread#1 pitch#1
+螺帽與墊圈: nut#1 hex~nut lock~nut washer lock~washer spacer shim gasket
+鎖緊與鬆開: tighten loosen loose fastener bolted~joint threadlocker rivet@8 adhesive@4
+銷、鍵與扣環: pin#1 dowel~pin key#1 keyway spline ring#2@1 snap~ring retaining~ring
+手工具: wrench screwdriver Allen~key ratchet clamp toolbox@0 jack@6 hoist@6
+軸與軸上零件: shaft axle@5 hub sleeve#1 collar#1 shoulder#1 crank eccentric~shaft
+軸承: bearing ball~bearing roller~bearing thrust~bearing air~bearing@5 bushing bearing~seat preload
+齒輪種類: gear#1 pinion spur~gear helical~gear bevel~gear worm~gear planetary~gear gear~tooth
+齒輪傳動: gearbox reducer transmission ratio gear~ratio rack#1 rack~and~pinion backlash#1
+皮帶、鏈條與輸送: belt#1 pulley chain sprocket roller conveyor tension slip
+聯軸器與離合: coupling universal~joint yoke clutch brake flywheel direct~drive@0
+機構: mechanism lever linkage cam joint@4 hinge articulated@0 flexure@1
+直線運動: linear linear~guide ball~screw lead~screw linear~motor@2 stroke#1@7 travel~range@3 reciprocating
+旋轉運動: rotate rotation rotary rotational@6 revolution#1@7 rpm@9 index#2@1 indexing~table@1
+機架結構: frame base#1 column#1 beam#1 bracket support#1 gantry@1 cantilever
+補強與固定: flange gusset tie~rod@5 reinforce@9 rigid stiffness monolithic@2 foundation@7
+板件與外殼: plate#1 sheet~metal cover#1 panel#1@3 housing#1 enclosure end~cap@6 access~panel@3
+防護與緩衝: guard stopper hard~stop@3 rubber~pad damper vibration~isolation@1 counterweight wear~plate
+彈簧: spring#1 torsion~spring disc~spring elastic compression torsion release#2@4
+握把、輪子與料架: handle#1 knob dial#2@2 grip@3 wheel caster rack#2 nameplate@2
+潤滑與密封: lubricate lubricant@2 grease grease~fitting oil~change@11 seal#1@11 oil~seal O-ring@9
+液壓與氣壓: hydraulic@0 pneumatic@7 pump@4 cylinder#1@9 piston@11 valve@7 leak@4 contamination@9
+動力與感測: motor engine@8 power#1@8 horsepower@0 actuator@11 actuation sensor linear~encoder@4
+力與重量: force load#1 torque thrust@11 weight@1 mass#1@6 gravity@8 payload@4
+應力與受力: stress#1 strain#1 tensile@6 shear@9 bending@8 bending~moment yield#4 equilibrium@6
+變形與破壞: deformation deflection buckling@4 fatigue crack fracture#1 overload safety~factor
+摩擦、磨損與鏽蝕: friction stiction@2 wear#1 wear~part@1 rust@1 corrosion durable service~life
+振動與噪音: vibration resonance natural~frequency@0 noise@1 rattle@4 squeak@1 balance#2@4 static#3@0
+速度與慣性: speed@14 velocity@9 acceleration decelerate@5 jerk@2 inertia momentum#2@2 displacement#2@3
+定位與控制: positioning~accuracy@0 homing@1 trajectory@3 interpolation@0 degrees~of~freedom@3 cable~carrier@1 fine-tune@2
+方向與幾何: axis axial radial angular@4 parallel@5 perpendicular@12 concentric@11 eccentric#1@7
+對準與校正: align misalignment realign@0 level#1@5 clearance runout@4 datum
+公差與配合: tolerance stack-up@7 clearance~fit@0 press~fit interference~fit@1 high-precision@2
+尺寸: dimension length@12 width@1 height@5 depth@2 thickness diameter radius angle@0 volume#2@9
+孔與槽: hole@10 through~hole#1@4 blind~hole@6 tapped~hole@7 groove slot notch recess#1@7 chamfer
+金屬材料: metal@13 iron#1@7 steel stainless~steel cast~iron aluminum copper@3 brass alloy
+其他材料與特性: material#1 plastic@1 rubber@2 granite@3 hollow@11 lightweight@0 heavy-duty@7
+材料強度: strength#1 yield~strength@8 tensile~strength@8 elongation@6 hardness
+加工: machining press#2@6 bend@1 weld fixture 3D~printing@7
+表面與熱處理: surface~finish@9 roughness@6 heat~treatment sandblast@5 black~oxide@4
+熱的影響: heat@1 overheat@0 expansion#2@6 thermal~expansion@13 thermal~stress@1 thermal~drift@4
+設計與分析: engineer drawing@7 sketch@5 prototype simulation@0 finite~element~analysis@4 trade-off@2
+規格與性能: specification@3 standard@0 capacity rated efficiency adjustable
+組成與配置: component#1 machine~element assembly consist~of@0 modular@8 compact#1 layout configuration@0
+安裝與拆解: install installation@2 mount placement@4 disassemble dismantle@1 reassemble@3 detachable@1
+保養與維修: maintenance service#2@4 repair@2 overhaul@1 retrofit@0 interval@5 hour~meter@3
+故障: malfunction@6 jam#1@4 stall#1@2 seize

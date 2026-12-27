@@ -1,44 +1,86 @@
 """單字手冊：題庫 + src/books/＜主題代號＞.txt -> ＜主題代號＞-book.html，並更新選主題頁 handbook.html
-用法：python3 src/book.py   （需要 pip install cmudict），再執行 python3 src/build.py，手機才會抓到新版。
-新增主題：1. 建立 src/books/＜代號＞.txt（一行一頁，格式參考 confuse.txt）
-         2. 在 src/sw.template.js 的 SHELL 加上 '＜代號＞-book.html'（離線用）"""
+用法：python3 src/book.py               產生全部手冊（需要 pip install cmudict），再執行 python3 src/build.py，手機才會抓到新版
+      python3 src/book.py --pick mech   替 mech.txt 裡掛代號的卡挑符合主題的例句（寫回 @n），並列出來檢查
+新增主題：建立 src/books/＜代號＞.txt（一行一頁，格式參考 mech.txt）；小圖放 src/books/icons/＜代號＞.txt（可以沒有）"""
 import re, sys, glob, os, html
 sys.dont_write_bytecode = True
 import kk
 SRC = os.path.dirname(os.path.abspath(__file__)); C = {}; k = None
 for f in glob.glob(SRC + '/words/*.txt'):
     if os.path.basename(f)[0] == '_' or f.endswith('README.txt'): continue
+    home = os.path.basename(f)[:-4]
     for l in open(f, encoding='utf-8'):
         l = l.rstrip('\n')
-        if l[:1] == '@': k, p, z, *_ = l[1:].split('|'); C[k] = (p, z, [])
+        if l[:1] == '@':
+            k, p, z, _, *t = l[1:].split('|'); C[k] = (p, z, [], home, {home, *(t[0].split(',') if t else [])})
         elif l.count('|') == 2 and k: C[k][2].append(l.split('|')[:2])
-SAY = {w: 'to ' + w for w in 'lead live alternate refuse reject produce'.split()}  # 一字兩音：加 to 讓語音唸動詞
-esc = html.escape
-T = open(SRC + '/book.template.html', encoding='utf-8').read(); OUT = os.path.dirname(SRC); items = ''
-for line in open(SRC + '/words/_tags.txt', encoding='utf-8'):
-    if '|' not in line or line[0] == '#': continue
-    tag, name = line.strip().split('|')
-    if not os.path.exists(f'{SRC}/books/{tag}.txt'): continue
+SAY = {w: 'to ' + w for w in 'lead live alternate refuse reject produce'.split()} | {'rpm': 'R P M'}  # 一字兩音：加 to 讓語音唸動詞
+esc = html.escape; OUT = os.path.dirname(SRC)
+word = lambda c: c.split('#')[0]
+def load(tag):  # -> [(頁標題, [(卡片 id, 第幾句)])]
     G = []
     for l in open(f'{SRC}/books/{tag}.txt', encoding='utf-8'):
         l = l.strip()
         if not l or l[0] == '#': continue
-        t, _, r = l.rpartition(':'); ws = [w.replace('~', ' ') for w in r.split()]
-        G.append((t or ' / '.join(dict.fromkeys(w.split('#')[0] for w in ws)), ws))
-    pages = toc = ''
+        t, _, r = l.rpartition(':'); ws = []
+        for w in r.split():
+            c, _, n = w.replace('~', ' ').partition('@')
+            if c not in C and c + '#1' in C: c += '#1'  # 後來才拆卡的字：原本的意思是 #1
+            if c not in C: sys.exit(f'{tag}.txt：題庫沒有「{c}」')
+            if int(n or 0) >= len(C[c][2]): sys.exit(f'{tag}.txt：「{c}」沒有第 {n} 句')
+            ws.append((c, int(n or 0)))
+        G.append((t or ' / '.join(dict.fromkeys(word(c) for c, _ in ws)), ws))
+    return G
+
+if sys.argv[1:2] == ['--pick']:
+    tag = sys.argv[2]; path = f'{SRC}/books/{tag}.txt'
+    V = re.compile(r'\b(' + '|'.join(re.escape(word(c)) for c in C if C[c][3] == tag) + r')(s|es|ed|ing)?\b', re.I); out = []
+    for l in open(path, encoding='utf-8'):
+        if l[0] != '#' and l.strip():
+            t, _, r = l.strip().rpartition(':'); ws = r.split()
+            for i, w in enumerate(ws):
+                c = w.replace('~', ' ')
+                if '@' in w or c not in C or C[c][3] == tag: continue
+                def pts(s): x = re.sub(r'\[.*?\]', '', s); return len({m[0].lower() for m in V.finditer(x)}) - abs(len(x) - 45) / 60
+                n = max(range(len(C[c][2])), key=lambda n: pts(C[c][2][n][0])); ws[i] = f'{w}@{n}'; print(ws[i], C[c][2][n][0])
+            l = f'{t}: ' + ' '.join(ws) + '\n'
+        out.append(l)
+    open(path, 'w', encoding='utf-8').writelines(out); sys.exit()
+
+ICON = {}
+for f in sorted(glob.glob(SRC + '/books/icons/*.txt')):
+    for l in open(f, encoding='utf-8'):
+        if l[0] != '#' and '|' in l: c, _, g = l.rstrip('\n').partition('|'); ICON.setdefault(c, g)
+def icon(c):
+    g = ICON.get(c)
+    return '' if not g else f'<span class="ic" aria-hidden="true">{f"<svg viewBox=%s0 0 48 48%s>{g}</svg>" % (chr(34), chr(34)) if g[0] == "<" else g}</span>'
+
+T = open(SRC + '/book.template.html', encoding='utf-8').read(); items = ''; group = ''; head = ''; nokk = set()
+for line in open(SRC + '/words/_tags.txt', encoding='utf-8'):
+    if line[0] == '=': group = line[1:].strip()
+    if '|' not in line or line[0] == '#': continue
+    tag, name = line.strip().split('|')
+    if not os.path.exists(f'{SRC}/books/{tag}.txt'): continue
+    G = load(tag); pages = toc = ''; topic = tag != 'confuse'  # 易混淆字是對照用的版面，其他主題是情境分頁
     for n, (t, ws) in enumerate(G):
         rows = ''; long = 0
-        for w in ws:
-            h = w.split('#')[0]; p, z, s = C[w]; en, zh = s[0]; ph = kk.kk(h); long = max(long, len(h) + len(ph))
-            plain = re.sub(r'[\[\]]', '', en)
-            rows += (f'<div class="row"><b class="w" lang="en">{esc(h)}</b><span class="k">{ph}</span><span class="z"><i>{esc(p)}</i> {esc(z)}</span>'
+        for c, i in ws:
+            h = word(c); p, z, s, *_ = C[c]; en, zh = s[i]; miss = kk.missing(h); nokk |= set(miss)
+            ph = '' if miss else kk.kk(h); long = max(long, len(h) + len(ph)); plain = re.sub(r'[\[\]]', '', en)
+            rows += (f'<div class="row"><b class="w" lang="en">{esc(h)}</b><span class="k">{ph}</span><span class="z"><i>{esc(p)}</i> {esc(z)}</span>{icon(c) if topic else ""}'
                      f'<button class="say" data-t="{esc(SAY.get(h, h))}" aria-label="唸 {esc(h)}">🔊</button>'
                      f'<button class="ex" data-t="{esc(plain)}"><span lang="en">{re.sub(r"\[(.+?)\]", r"<b>\1</b>", esc(en))}</span><small>{esc(zh)}</small></button></div>')
-        pages += f'<section class="{"long" if long > 21 else ""}"><h1>{esc(t)}</h1><div class="grid">{rows}</div></section>'
+        pages += f'<section class="{"topic" if topic else "long" if long > 21 else ""}"><h1>{esc(t)}</h1><div class="grid">{rows}</div></section>'
         toc += f'<button data-n="{n}"><em>{n+1}</em>{esc(t)}</button>'
     page = T.replace('/*PAGES*/', pages).replace('/*TOC*/', toc).replace('/*NAME*/', name).replace('/*KEY*/', tag + '-book')
     open(f'{OUT}/{tag}-book.html', 'w', encoding='utf-8').write(page)
+    if group != head: items += f'<h2>{group}</h2>'; head = group
     items += f'<a href="{tag}-book.html">{name}<small>{len(G)} 頁</small></a>'
-    print('手冊', name, len(G), '頁')
+    L = [c for _, ws in G for c, _ in ws]
+    print('手冊', name, len(G), '頁', len(L), '字，有圖', sum(c in ICON for c in L))
+    if topic:
+        if len(set(L)) < len(L): print('  ⚠ 重複：', '、'.join(sorted({c for c in L if L.count(c) > 1})))
+        if (x := [c for c in C if tag in C[c][4] and c not in L]): print('  沒收進手冊：', '、'.join(x))
+if nokk: print('⚠ 查不到音標（補進 src/kk.py 的 FIX）：', '、'.join(sorted(nokk)))
 M = open(SRC + '/handbook.template.html', encoding='utf-8').read()
 open(OUT + '/handbook.html', 'w', encoding='utf-8').write(M.replace('/*ITEMS*/', items))

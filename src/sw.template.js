@@ -25,6 +25,11 @@ self.addEventListener('fetch', e => {
     })));
     return;
   }
+  // 手冊（除了 SHELL 裡的）：打開過才存，有網路就抓新版，沒網路用存著的
+  if (u.origin === location.origin && /-book\.html$/.test(u.pathname) && !SHELL.some(s => u.pathname.endsWith('/' + s))) {
+    e.respondWith(fetch(req, {cache: 'no-cache'}).then(r => { if (r.ok) { const c = r.clone(); e.waitUntil(caches.open('en-books').then(k => k.put(u.pathname, c))); } return r; }).catch(() => caches.match(u.pathname)));
+    return;
+  }
   if (u.origin === location.origin) {
     e.respondWith(caches.match(req, {ignoreSearch: true}).then(hit => hit || fetch(req)));
   }

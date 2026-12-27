@@ -5,7 +5,10 @@ ON={tuple(x.split()) for x in "P R,P L,B R,B L,T R,D R,K R,K L,G R,G L,F R,F L,T
 # 同形異音或需指定讀音的字：第幾個讀音，或直接寫音標
 FIX={'lead':'lid','live':'lɪv','alternate':'ˋɔltɚˏnet','compliment':'ˋkɑmpləmənt','cost':'kɔst','damage':'ˋdæmɪdʒ','hire':'haɪr','tired':'taɪrd',
 'used':'just','personal':'ˋpɝsənəl','refuse':'rɪˋfjuz','your':'jʊr','every':'ˋɛvri','everyday':'ˋɛvrɪˋde','research':'rɪˋsɝtʃ','remind':'rɪˋmaɪnd',
-'especially':'əˋspɛʃəli','ideal':'aɪˋdiəl','ensure':'ɪnˋʃʊr','stationary':'ˋsteʃənˏɛri','stationery':'ˋsteʃənˏɛri','advice':'ədˋvaɪs','advise':'ədˋvaɪz','accept':'əkˋsɛpt'}
+'especially':'əˋspɛʃəli','ideal':'aɪˋdiəl','ensure':'ɪnˋʃʊr','stationary':'ˋsteʃənˏɛri','stationery':'ˋsteʃənˏɛri','advice':'ədˋvaɪs','advise':'ədˋvaɪz','accept':'əkˋsɛpt',
+'engineer':'ˏɛndʒəˋnɪr','lightweight':'ˋlaɪtˏwet','interpolation':'ɪnˏtɝpəˋleʃən','overheat':'ˏovɚˋhit','compact':'kəmˋpækt','toolbox':'ˋtulˏbɑks',
+'3d':'ˋθriˋdi','actuation':'ˏæktʃuˋeʃən','bushing':'ˋbʊʃɪŋ','cantilever':'ˋkæntəˏlivɚ','chamfer':'ˋtʃæmfɚ','encoder':'ɛnˋkodɚ','flexure':'ˋflɛkʃɚ','gusset':'ˋgʌsɪt',
+'keyway':'ˋkiˏwe','misalignment':'ˏmɪsəˋlaɪnmənt','preload':'ˋpriˏlod','reducer':'rɪˋdusɚ','runout':'ˋrʌnˏaʊt','spline':'splaɪn','stiction':'ˋstɪkʃən','threadlocker':'ˋθrɛdˏlɑkɚ'}
 def one(w):
     if w in FIX and isinstance(FIX[w],str): return FIX[w]
     p=[]
@@ -28,4 +31,7 @@ def one(w):
         b=x.rstrip('012'); s=x[-1]
         o+=mark.get(i,'')+({'AH':'ə' if s=='0' else 'ʌ','ER':'ɚ' if s=='0' else 'ɝ'}.get(b) or M[b])
     return o
-def kk(w): return '['+' '.join(one(x) for x in w.lower().split())+']'
+def known(x): return x in D or x in FIX
+def missing(w): return [x for x in parts(w) if not known(x)]
+def parts(w): return [y for x in w.lower().split() for y in ([x] if known(x) else x.split('-')) if y]
+def kk(w): return '['+' '.join(one(x) for x in parts(w))+']'

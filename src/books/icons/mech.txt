@@ -1,0 +1,205 @@
+# 手冊小圖：卡片|圖。圖是 48×48 的 SVG 內容或一個 emoji；class：a 重點色、k 淡色填滿、t 細線、c 中心線、b 粗線、f 填滿（挖洞）、o 粗圈。各主題共用，同一張卡只要畫一次
+screw#1|<path d="M15 12Q24 4 33 12Z"/><path class=a d="M24 7V12"/><path d="M20 12V36M28 12V36M20 15.5L28 13.4M20 19L28 16.9M20 22.5L28 20.4M20 26L28 23.9M20 29.5L28 27.4M20 33L28 30.9"/><path d="M20 36L24 43L28 36"/>
+bolt|<path d="M14 6H34V14H14ZM20 6V14M28 6V14"/><path d="M19 14V43M29 14V43M19 17.5L29 15.4M19 21L29 18.9M19 24.5L29 22.4M19 28L29 25.9M19 31.5L29 29.4M19 35L29 32.9M19 38.5L29 36.4M19 42L29 39.9"/><path d="M19 43H29"/>
+set screw|<path d="M17 10V34M31 10V34M17 13.5L31 11.4M17 17L31 14.9M17 20.5L31 18.4M17 24L31 21.9M17 27.5L31 25.4M17 31L31 28.9"/><path d="M17 10H31M17 34L24 41L31 34"/><path class=a d="M21 10V17H27V10"/>
+socket head cap screw|<rect x="14" y="5" width="20" height="14" rx="2"/><path class=a d="M20 5V13H28V5"/><path d="M19 19V43M29 19V43M19 22.5L29 20.4M19 26L29 23.9M19 29.5L29 27.4M19 33L29 30.9M19 36.5L29 34.4M19 40L29 37.9"/><path d="M19 43H29"/>
+stud|<path d="M19 5V17M29 5V17M19 8.5L29 6.4M19 12L29 9.9M19 15.5L29 13.4"/><path d="M19 5H29M19 17V31M29 17V31"/><path d="M19 31V43M29 31V43M19 34.5L29 32.4M19 38L29 35.9M19 41.5L29 39.4"/><path d="M19 43H29"/>
+anchor bolt|<path d="M20 5V17M28 5V17M20 8.5L28 6.4M20 12L28 9.9M20 15.5L28 13.4"/><path d="M20 5H28M15 11H33"/><path class=b d="M4 20H44"/><path d="M20 17V36Q20 42 26 42H34V35H28V17"/><path class=t d="M8 27L11 24M36 28L39 25M9 38L12 35M40 40L43 37"/>
+thread#1|<path d="M14 6L34 10L14 14L34 18L14 22L34 26L14 30L34 34L14 38L34 42"/><path class=t d="M14 4V44M34 4V44"/>
+pitch#1|<path d="M6 30L12 18L18 30L24 18L30 30L36 18L42 30M6 40H42"/><path class=t d="M12 14V7M24 14V7"/><path class=a d="M12 10L24 10M20.5 11.9L24 10L20.5 8.1M15.5 8.1L12 10L15.5 11.9"/>
+nut#1|<path d="M43 24L33.5 40.5L14.5 40.5L5 24L14.5 7.5L33.5 7.5Z"/><circle cx="24" cy="24" r="9"/><circle class=t cx="24" cy="24" r="11.5"/>
+hex nut|<path d="M43 24L33.5 40.5L14.5 40.5L5 24L14.5 7.5L33.5 7.5Z"/><circle cx="24" cy="24" r="9"/><circle class=t cx="24" cy="24" r="11.5"/>
+lock nut|<path d="M10 20H38V40H10ZM18 20V40M30 20V40"/><path class=a d="M14 20Q14 10 24 10Q34 10 34 20"/>
+washer|<circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="8"/>
+lock washer|<path d="M27 6.3A18 18 0 1 1 20 6.3L21.5 15.5A9 9 0 1 0 26 15.3Z"/>
+spacer|<path d="M12 12V36M36 12V36"/><ellipse cx="24" cy="12" rx="12" ry="5"/><ellipse class="t" cx="24" cy="12" rx="5" ry="2"/><path d="M12 36A12 5 0 0 0 36 36"/>
+shim|<rect x="6" y="8" width="36" height="10"/><rect x="6" y="30" width="36" height="10"/><path class=a d="M6 24H42"/>
+gasket|<path class=f d="M12 8H36Q42 8 42 14V34Q42 40 36 40H12Q6 40 6 34V14Q6 8 12 8ZM17 15Q13 15 13 19V29Q13 33 17 33H31Q35 33 35 29V19Q35 15 31 15Z"/><circle cx="9.5" cy="11.5" r="1.3"/><circle cx="38.5" cy="11.5" r="1.3"/><circle cx="9.5" cy="36.5" r="1.3"/><circle cx="38.5" cy="36.5" r="1.3"/>
+bolted joint|<rect x="5" y="18" width="38" height="7"/><rect x="5" y="25" width="38" height="7"/><path class=a d="M17 10H31V18H17ZM17 32H31V38H17ZM20 38V43H28V38"/>
+rivet|<rect x="5" y="18" width="38" height="6"/><rect x="5" y="24" width="38" height="6"/><path class=a d="M15 18Q24 6 33 18ZM15 30Q24 42 33 30Z"/>
+tighten|<path d="M34 24L29 32.7L19 32.7L14 24L19 15.3L29 15.3Z"/><path class=a d="M8.4 15A18 18 0 1 1 15 39.6M19 39.3L15 39.6L16.7 43.2"/>
+loosen|<path d="M34 24L29 32.7L19 32.7L14 24L19 15.3L29 15.3Z"/><path class=a d="M39.6 15A18 18 0 1 0 33 39.6M31.3 43.2L33 39.6L29 39.3"/>
+pin#1|<path d="M14 10L18 6H30L34 10V38L30 42H18L14 38ZM14 10H34M14 38H34"/>
+dowel pin|<path d="M14 10L18 6H30L34 10V38L30 42H18L14 38ZM14 10H34M14 38H34"/>
+key#1|<circle cx="24" cy="26" r="17"/><rect class=k x="19" y="5" width="10" height="10"/>
+keyway|<path class=a d="M19 10.5V17H29V10.5"/><path d="M29 10.5A17 17 0 1 1 19 10.5"/>
+spline|<path d="M37.8 21.5L41.9 22.1L41.9 25.9L37.8 26.5L36.6 30.1L39.6 33L37.4 36.1L33.7 34.1L30.6 36.4L31.4 40.4L27.7 41.6L25.9 37.9L22.1 37.9L20.3 41.6L16.6 40.4L17.4 36.4L14.3 34.1L10.6 36.1L8.4 33L11.4 30.1L10.2 26.5L6.1 25.9L6.1 22.1L10.2 21.5L11.4 17.9L8.4 15L10.6 11.9L14.3 13.9L17.4 11.6L16.6 7.6L20.3 6.4L22.1 10.1L25.9 10.1L27.7 6.4L31.4 7.6L30.6 11.6L33.7 13.9L37.4 11.9L39.6 15L36.6 17.9Z"/><circle class=t cx="24" cy="24" r="7"/>
+ring#2|<circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="13"/>
+snap ring|<path d="M19 8A17 17 0 1 0 29 8L31.5 13A11.5 11.5 0 1 1 16.5 13Z"/><circle cx="18.5" cy="12" r="1.2"/><circle cx="29.5" cy="12" r="1.2"/>
+retaining ring|<path d="M19 8A17 17 0 1 0 29 8L31.5 13A11.5 11.5 0 1 1 16.5 13Z"/><circle cx="18.5" cy="12" r="1.2"/><circle cx="29.5" cy="12" r="1.2"/>
+wrench|<path d="M34 5A9 9 0 0 0 24 17L7 34A5 5 0 0 0 14 41L31 24A9 9 0 0 0 43 14L37 19L30 18L29 11Z"/>
+screwdriver|<g transform="rotate(45 24 24)"><rect class=k x="19" y="-2" width="10" height="20" rx="3"/><path d="M24 18V39M21 39H27L26 47H22Z"/></g>
+Allen key|<path d="M12 5H18V34H42V40H18Q12 40 12 34Z"/>
+ratchet|<path d="M37.9 15.8L41 16L41 18L37.9 18.2L37.4 19.9L40 21.6L39 23.3L36.3 22L35 23.3L36.3 26L34.6 27L32.9 24.4L31.2 24.9L31 28L29 28L28.8 24.9L27.1 24.4L25.4 27L23.7 26L25 23.3L23.7 22L21 23.3L20 21.6L22.6 19.9L22.1 18.2L19 18L19 16L22.1 15.8L22.6 14.1L20 12.4L21 10.7L23.7 12L25 10.7L23.7 8L25.4 7L27.1 9.6L28.8 9.1L29 6L31 6L31.2 9.1L32.9 9.6L34.6 7L36.3 8L35 10.7L36.3 12L39 10.7L40 12.4L37.4 14.1Z"/><circle cx="30" cy="17" r="3"/><path d="M22 24L8 38A4 4 0 0 0 13 43L28 29"/>
+clamp|<path d="M34 42H14Q8 42 8 36V10H34V16H14V36H34Z"/><path class=a d="M30 36V22M26 22H34M30 42V46M25 46H35"/>
+toolbox|<rect x="5" y="18" width="38" height="23" rx="2"/><path d="M16 18V12Q16 9 19 9H29Q32 9 32 12V18M5 27H43"/><rect x="21" y="24" width="6" height="6"/>
+jack|<path d="M8 42H40M14 42L18 24H30L34 42M21 24V12H27V24M17 12H31V8H17Z"/><path class=a d="M39 26L39 12M40.9 15.5L39 12L37.1 15.5"/>
+hoist|<path d="M6 6H42M16 6V11H32V6M14 11H34V20H14ZM24 20V28"/><path class=a d="M24 28V32A5 5 0 1 1 19 37"/>
+shaft|<path d="M4 19H14V15H34V19H44V29H34V33H14V29H4ZM14 19V29M34 19V29"/><path class=c d="M1 24H47"/>
+axle|<rect x="5" y="9" width="8" height="30" rx="3"/><rect x="35" y="9" width="8" height="30" rx="3"/><rect class=k x="13" y="21" width="22" height="6"/>
+hub|<circle cx="24" cy="24" r="19"/><circle class=k cx="24" cy="24" r="8"/><circle cx="24" cy="24" r="3"/><path d="M24 16V5M24 32V43M16 24H5M32 24H43"/>
+sleeve#1|<path d="M8 14H40V34H8ZM8 19H40M8 29H40"/><path class=c d="M3 24H45"/>
+collar#1|<path d="M3 19H45V29H3Z"/><rect class=k x="18" y="11" width="12" height="26" rx="1"/>
+shoulder#1|<path d="M4 17H24V31H4ZM24 9H44V39H24Z"/><path class=a d="M24 9V17M24 31V39"/>
+crank|<circle cx="12" cy="34" r="7"/><circle cx="12" cy="34" r="2.5"/><path d="M17 29L33 13M21 35L37 19"/><circle cx="36" cy="14" r="6"/><path class=a d="M9.6 20.2A14 14 0 0 1 25.8 31.6M23 28.7L25.8 31.6L27.4 27.9"/>
+eccentric shaft|<circle cx="24" cy="24" r="18"/><circle class=k cx="30" cy="24" r="6"/><path class=c d="M24 4V44M4 24H44"/>
+bearing|<circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="15.5"/><circle cx="24" cy="24" r="8.5"/><circle cx="24" cy="24" r="5.5"/><circle class=k cx="36" cy="24" r="3.2"/><circle class=k cx="32.5" cy="32.5" r="3.2"/><circle class=k cx="24" cy="36" r="3.2"/><circle class=k cx="15.5" cy="32.5" r="3.2"/><circle class=k cx="12" cy="24" r="3.2"/><circle class=k cx="15.5" cy="15.5" r="3.2"/><circle class=k cx="24" cy="12" r="3.2"/><circle class=k cx="32.5" cy="15.5" r="3.2"/>
+ball bearing|<circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="15.5"/><circle cx="24" cy="24" r="8.5"/><circle cx="24" cy="24" r="5.5"/><circle class=k cx="36" cy="24" r="3.2"/><circle class=k cx="32.5" cy="32.5" r="3.2"/><circle class=k cx="24" cy="36" r="3.2"/><circle class=k cx="15.5" cy="32.5" r="3.2"/><circle class=k cx="12" cy="24" r="3.2"/><circle class=k cx="15.5" cy="15.5" r="3.2"/><circle class=k cx="24" cy="12" r="3.2"/><circle class=k cx="32.5" cy="15.5" r="3.2"/>
+roller bearing|<circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="6"/><rect class="k" x="21" y="7" width="6" height="9" transform="rotate(0 24 24)"/><rect class="k" x="21" y="7" width="6" height="9" transform="rotate(45 24 24)"/><rect class="k" x="21" y="7" width="6" height="9" transform="rotate(90 24 24)"/><rect class="k" x="21" y="7" width="6" height="9" transform="rotate(135 24 24)"/><rect class="k" x="21" y="7" width="6" height="9" transform="rotate(180 24 24)"/><rect class="k" x="21" y="7" width="6" height="9" transform="rotate(225 24 24)"/><rect class="k" x="21" y="7" width="6" height="9" transform="rotate(270 24 24)"/><rect class="k" x="21" y="7" width="6" height="9" transform="rotate(315 24 24)"/>
+thrust bearing|<rect x="6" y="12" width="36" height="6"/><rect x="6" y="30" width="36" height="6"/><circle class=k cx="12" cy="24" r="5"/><circle class=k cx="24" cy="24" r="5"/><circle class=k cx="36" cy="24" r="5"/><path class=a d="M24 1L24 10M22.1 6.5L24 10L25.9 6.5"/>
+air bearing|<rect x="8" y="10" width="32" height="12"/><rect x="4" y="32" width="40" height="8"/><path class=a d="M13 27H17M22 27H26M31 27H35"/>
+bushing|<circle cx="24" cy="24" r="18"/><circle class=k cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="8.5"/>
+bearing seat|<path d="M5 40H43V34H36A13 13 0 1 0 12 34H5Z"/><circle class=a cx="24" cy="26" r="7"/>
+gear#1|<path d="M39.3 21.7L43.9 22.2L43.9 25.8L39.3 26.3L38.4 29.7L42.1 32.4L40.4 35.5L36.1 33.6L33.6 36.1L35.5 40.4L32.4 42.1L29.7 38.4L26.3 39.3L25.8 43.9L22.2 43.9L21.7 39.3L18.3 38.4L15.6 42.1L12.5 40.4L14.4 36.1L11.9 33.6L7.6 35.5L5.9 32.4L9.6 29.7L8.7 26.3L4.1 25.8L4.1 22.2L8.7 21.7L9.6 18.3L5.9 15.6L7.6 12.5L11.9 14.4L14.4 11.9L12.5 7.6L15.6 5.9L18.3 9.6L21.7 8.7L22.2 4.1L25.8 4.1L26.3 8.7L29.7 9.6L32.4 5.9L35.5 7.6L33.6 11.9L36.1 14.4L40.4 12.5L42.1 15.6L38.4 18.3Z"/><circle cx="24" cy="24" r="6"/>
+spur gear|<path d="M39.3 21.7L43.9 22.2L43.9 25.8L39.3 26.3L38.4 29.7L42.1 32.4L40.4 35.5L36.1 33.6L33.6 36.1L35.5 40.4L32.4 42.1L29.7 38.4L26.3 39.3L25.8 43.9L22.2 43.9L21.7 39.3L18.3 38.4L15.6 42.1L12.5 40.4L14.4 36.1L11.9 33.6L7.6 35.5L5.9 32.4L9.6 29.7L8.7 26.3L4.1 25.8L4.1 22.2L8.7 21.7L9.6 18.3L5.9 15.6L7.6 12.5L11.9 14.4L14.4 11.9L12.5 7.6L15.6 5.9L18.3 9.6L21.7 8.7L22.2 4.1L25.8 4.1L26.3 8.7L29.7 9.6L32.4 5.9L35.5 7.6L33.6 11.9L36.1 14.4L40.4 12.5L42.1 15.6L38.4 18.3Z"/><circle cx="24" cy="24" r="6"/>
+pinion|<path d="M42.9 14.7L46 15L46 17L42.9 17.3L42.5 19.3L45.2 20.8L44.4 22.7L41.5 21.8L40.4 23.5L42.3 25.9L40.9 27.3L38.5 25.4L36.8 26.5L37.7 29.4L35.8 30.2L34.3 27.5L32.3 27.9L32 31L30 31L29.7 27.9L27.7 27.5L26.2 30.2L24.3 29.4L25.2 26.5L23.5 25.4L21.1 27.3L19.7 25.9L21.6 23.5L20.5 21.8L17.6 22.7L16.8 20.8L19.5 19.3L19.1 17.3L16 17L16 15L19.1 14.7L19.5 12.7L16.8 11.2L17.6 9.3L20.5 10.2L21.6 8.5L19.7 6.1L21.1 4.7L23.5 6.6L25.2 5.5L24.3 2.6L26.2 1.8L27.7 4.5L29.7 4.1L30 1L32 1L32.3 4.1L34.3 4.5L35.8 1.8L37.7 2.6L36.8 5.5L38.5 6.6L40.9 4.7L42.3 6.1L40.4 8.5L41.5 10.2L44.4 9.3L45.2 11.2L42.5 12.7Z"/><circle cx="31" cy="16" r="4"/><path class=k d="M18.6 32.6L21.9 32.7L21.9 35.3L18.6 35.4L17.8 37.4L20.1 39.8L18.3 41.6L15.9 39.3L13.9 40.1L13.8 43.4L11.2 43.4L11.1 40.1L9.1 39.3L6.7 41.6L4.9 39.8L7.2 37.4L6.4 35.4L3.1 35.3L3.1 32.7L6.4 32.6L7.2 30.6L4.9 28.2L6.7 26.4L9.1 28.7L11.1 27.9L11.2 24.6L13.8 24.6L13.9 27.9L15.9 28.7L18.3 26.4L20.1 28.2L17.8 30.6Z"/>
+helical gear|<rect x="12" y="5" width="24" height="38" rx="1"/><path d="M12 13L36 5M12 21L36 13M12 29L36 21M12 37L36 29M16 43L36 37M4 20H12M4 28H12M36 20H44M36 28H44"/>
+bevel gear|<path d="M8 34L18 20H30L40 34ZM12 34L20 20M18 34L22 20M24 34V20M30 34L26 20M36 34L28 20M19 34V43H29V34"/>
+worm gear|<circle cx="24" cy="32" r="13"/><path d="M35.4 30.7L38 31.1L38 32.9L35.4 33.3L35 35.2L37.3 36.5L36.5 38.2L34.1 37.5L33 39.2L34.5 41.2L33.2 42.5L31.2 41L29.5 42.1L30.2 44.5L28.5 45.3L27.2 43L25.3 43.4L24.9 46L23.1 46L22.7 43.4L20.8 43L19.5 45.3L17.8 44.5L18.5 42.1L16.8 41L14.8 42.5L13.5 41.2L15 39.2L13.9 37.5L11.5 38.2L10.7 36.5L13 35.2L12.6 33.3L10 32.9L10 31.1L12.6 30.7L13 28.8L10.7 27.5L11.5 25.8L13.9 26.5L15 24.8L13.5 22.8L14.8 21.5L16.8 23L18.5 21.9L17.8 19.5L19.5 18.7L20.8 21L22.7 20.6L23.1 18L24.9 18L25.3 20.6L27.2 21L28.5 18.7L30.2 19.5L29.5 21.9L31.2 23L33.2 21.5L34.5 22.8L33 24.8L34.1 26.5L36.5 25.8L37.3 27.5L35 28.8Z"/><circle cx="24" cy="32" r="4"/><rect class=k x="5" y="6" width="38" height="10" rx="3"/><path d="M11 16L15 6M18 16L22 6M25 16L29 6M32 16L36 6"/>
+planetary gear|<circle cx="24" cy="24" r="20"/><path class=k d="M29.4 22.8L31.4 23L31.4 25L29.4 25.2L28.6 26.9L30 28.6L28.6 30L26.9 28.6L25.2 29.4L25 31.4L23 31.4L22.8 29.4L21.1 28.6L19.4 30L18 28.6L19.4 26.9L18.6 25.2L16.6 25L16.6 23L18.6 22.8L19.4 21.1L18 19.4L19.4 18L21.1 19.4L22.8 18.6L23 16.6L25 16.6L25.2 18.6L26.9 19.4L28.6 18L30 19.4L28.6 21.1Z"/><path d="M28 11.1L29.7 11.2L29.7 12.8L28 12.9L27.5 14.2L28.6 15.5L27.5 16.6L26.2 15.5L24.9 16L24.8 17.7L23.2 17.7L23.1 16L21.8 15.5L20.5 16.6L19.4 15.5L20.5 14.2L20 12.9L18.3 12.8L18.3 11.2L20 11.1L20.5 9.8L19.4 8.5L20.5 7.4L21.8 8.5L23.1 8L23.2 6.3L24.8 6.3L24.9 8L26.2 8.5L27.5 7.4L28.6 8.5L27.5 9.8Z"/><path d="M38.4 29.1L40.1 29.2L40.1 30.8L38.4 30.9L37.9 32.2L39 33.5L37.9 34.6L36.6 33.5L35.3 34L35.2 35.7L33.6 35.7L33.5 34L32.2 33.5L30.9 34.6L29.8 33.5L30.9 32.2L30.4 30.9L28.6 30.8L28.6 29.2L30.4 29.1L30.9 27.8L29.8 26.5L30.9 25.4L32.2 26.5L33.5 26L33.6 24.3L35.2 24.3L35.3 26L36.6 26.5L37.9 25.4L39 26.5L37.9 27.8Z"/><path d="M17.6 29.1L19.4 29.2L19.4 30.8L17.6 30.9L17.1 32.2L18.2 33.5L17.1 34.6L15.8 33.5L14.5 34L14.4 35.7L12.8 35.7L12.7 34L11.4 33.5L10.1 34.6L9 33.5L10.1 32.2L9.6 30.9L7.9 30.8L7.9 29.2L9.6 29.1L10.1 27.8L9 26.5L10.1 25.4L11.4 26.5L12.7 26L12.8 24.3L14.4 24.3L14.5 26L15.8 26.5L17.1 25.4L18.2 26.5L17.1 27.8Z"/>
+gear tooth|<path d="M3 38Q8 36 12 35L16 14H32L36 35Q40 36 45 38"/><path class=a d="M12 35L16 14H32L36 35"/>
+gearbox|<rect x="9" y="10" width="30" height="28" rx="2"/><path d="M23.9 22.9L25.9 23.1L25.9 24.9L23.9 25.1L23.2 26.7L24.6 28.2L23.2 29.6L21.7 28.2L20.1 28.9L19.9 30.9L18.1 30.9L17.9 28.9L16.3 28.2L14.8 29.6L13.4 28.2L14.8 26.7L14.1 25.1L12.1 24.9L12.1 23.1L14.1 22.9L14.8 21.3L13.4 19.8L14.8 18.4L16.3 19.8L17.9 19.1L18.1 17.1L19.9 17.1L20.1 19.1L21.7 19.8L23.2 18.4L24.6 19.8L23.2 21.3Z"/><path d="M34.4 23L36.4 23L36.4 25L34.4 25L33.6 26.4L34.6 28.2L32.9 29.2L31.8 27.4L30.2 27.4L29.1 29.2L27.4 28.2L28.4 26.4L27.6 25L25.6 25L25.6 23L27.6 23L28.4 21.6L27.4 19.8L29.1 18.8L30.2 20.6L31.8 20.6L32.9 18.8L34.6 19.8L33.6 21.6Z"/><path d="M2 21H9M2 27H9M39 21H46M39 27H46"/>
+gear ratio|<path d="M24.4 25.8L27 26.1L27 27.9L24.4 28.2L24 30L26.2 31.4L25.4 33L23 32.2L21.8 33.6L23.2 35.8L21.7 36.9L19.9 35.1L18.3 35.9L18.6 38.5L16.8 38.9L15.9 36.5L14.1 36.5L13.2 38.9L11.4 38.5L11.7 35.9L10.1 35.1L8.3 36.9L6.8 35.8L8.2 33.6L7 32.2L4.6 33L3.8 31.4L6 30L5.6 28.2L3 27.9L3 26.1L5.6 25.8L6 24L3.8 22.6L4.6 21L7 21.8L8.2 20.4L6.8 18.2L8.3 17.1L10.1 18.9L11.7 18.1L11.4 15.5L13.2 15.1L14.1 17.5L15.9 17.5L16.8 15.1L18.6 15.5L18.3 18.1L19.9 18.9L21.7 17.1L23.2 18.2L21.8 20.4L23 21.8L25.4 21L26.2 22.6L24 24Z"/><path class=k d="M39.9 19.9L42.4 20.1L42.4 21.9L39.9 22.1L39.3 23.6L41.2 25.4L40 26.8L37.9 25.3L36.5 26.1L36.8 28.7L34.9 29L34.4 26.5L32.7 26.2L31.3 28.4L29.7 27.4L30.9 25.1L29.8 23.8L27.4 24.6L26.7 22.8L29.1 21.8L29.1 20.2L26.7 19.2L27.4 17.4L29.8 18.2L30.9 16.9L29.7 14.6L31.3 13.6L32.7 15.8L34.4 15.5L34.9 13L36.8 13.3L36.5 15.9L37.9 16.7L40 15.2L41.2 16.6L39.3 18.4Z"/><path class=a d="M25.3 13.3A12 12 0 0 1 45.8 16.9M42.5 14.6L45.8 16.9L46.8 13"/>
+rack#1|<path d="M3 36V22H7L9 15H13L15 22H20L22 15H26L28 22H33L35 15H39L41 22H45V36Z"/>
+rack and pinion|<path d="M33.4 14.5L36.9 14.7L36.9 17.3L33.4 17.5L32.7 19.8L35.6 21.9L34.2 24.1L31.1 22.3L29.3 23.9L30.5 27.2L28.2 28.3L26.5 25.2L24.2 25.5L23.4 29L20.9 28.6L21.2 25.1L19 24.1L16.5 26.6L14.6 25L16.7 22.1L15.4 20.1L11.9 20.9L11.2 18.4L14.6 17.2L14.6 14.8L11.2 13.6L11.9 11.1L15.4 11.9L16.7 9.9L14.6 7L16.5 5.4L19 7.9L21.2 6.9L20.9 3.4L23.4 3L24.2 6.5L26.5 6.8L28.2 3.7L30.5 4.8L29.3 8.1L31.1 9.7L34.2 7.9L35.6 10.1L32.7 12.2Z"/><circle cx="24" cy="16" r="3"/><path class=k d="M3 42V34H7L9 28H13L15 34H20L22 28H26L28 34H33L35 28H39L41 34H45V42Z"/>
+backlash#1|<path d="M3 38H7L10 20H17L20 38H28L31 20H38L41 38H45"/><path d="M19 6L22 32H25.500L28.500 6M8 6H40"/><path class=a d="M27 24L30.5 24M27.9 25.4L30.5 24L27.9 22.6"/><path class=t d="M23.5 38V44"/>
+belt#1|<circle cx="13" cy="24" r="9"/><circle cx="37" cy="24" r="5"/><path class=a d="M12 14L37.5 18M12 34L37.5 30"/><path class=a d="M12 14A10 10 0 0 0 12 34M37.5 18A6 6 0 0 1 37.5 30"/><circle cx="13" cy="24" r="2"/><circle cx="37" cy="24" r="1.5"/>
+pulley|<path d="M12 5H18L20 13H28L30 5H36V43H30L28 35H20L18 43H12ZM20 13V35M28 13V35"/><path class=c d="M4 24H44"/>
+chain|<rect x="2" y="19" width="16" height="10" rx="5"/><rect x="16" y="19" width="16" height="10" rx="5"/><rect x="30" y="19" width="16" height="10" rx="5"/><circle class=k cx="16.5" cy="24" r="1.5"/><circle class=k cx="31" cy="24" r="1.5"/>
+sprocket|<path d="M38.8 21.4L44 23.3L44 24.7L38.8 26.6L37.8 29.8L41.2 34.2L40.4 35.4L35.1 34.1L32.5 36.4L32.9 41.9L31.7 42.5L27.8 38.5L24.4 39L21.8 43.9L20.5 43.7L19.4 38.3L16.3 36.8L11.4 39.6L10.4 38.7L12.4 33.5L10.5 30.6L5 30.3L4.6 29L9.1 25.7L9.1 22.3L4.6 19L5 17.7L10.5 17.4L12.4 14.5L10.4 9.3L11.4 8.4L16.3 11.2L19.4 9.7L20.5 4.3L21.8 4.1L24.4 9L27.8 9.5L31.7 5.5L32.9 6.1L32.5 11.6L35.1 13.9L40.4 12.6L41.2 13.8L37.8 18.2Z"/><circle cx="24" cy="24" r="6"/><circle class=t cx="24" cy="24" r="10.5"/>
+roller|<path d="M10 14V34M38 14V34"/><ellipse cx="38" cy="24" rx="4" ry="10"/><path d="M10 14H38M10 34H38M10 14A4 10 0 0 0 10 34M2 24H6M42 24H46"/>
+conveyor|<circle cx="10" cy="33" r="6"/><circle cx="38" cy="33" r="6"/><path d="M10 27H38M10 39H38"/><rect class=k x="17" y="13" width="14" height="14"/><path class=a d="M34 8L45 8M41.5 9.9L45 8L41.5 6.1"/>
+coupling|<path d="M2 20H12V28H2M46 20H36V28H46"/><rect x="12" y="11" width="10" height="26"/><rect x="26" y="11" width="10" height="26"/><path class=a d="M22 17H26M22 24H26M22 31H26"/>
+universal joint|<path d="M2 20H10V28H2M10 20L17 11H27V17M10 28L17 37H27V31"/><g transform="rotate(-22 24 24)"><path d="M46 20H40V28H46M40 21H20V27H40"/></g><circle class=k cx="24" cy="24" r="3.5"/>
+clutch|<path d="M2 21H14V27H2ZM46 21H34V27H46Z"/><rect x="14" y="8" width="6" height="32" rx="1"/><rect x="28" y="8" width="6" height="32" rx="1"/><path class=a d="M20 24L27 24M24.4 25.4L27 24L24.4 22.6M22.6 22.6L20 24L22.6 25.4"/>
+brake|<circle cx="22" cy="24" r="17"/><circle cx="22" cy="24" r="5"/><path class=a d="M33 12H43V36H33"/><path class=a d="M36 16V32"/>
+flywheel|<circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="14"/><circle cx="24" cy="24" r="5"/><path d="M24 10V19M24 29V38M10 24H19M29 24H38"/>
+lever|<path d="M4 22L44 14"/><path class=k d="M18 40L24 19L30 40Z"/><path class=a d="M42 3L42 12M40.1 8.5L42 12L43.9 8.5"/><rect x="4" y="12" width="8" height="8"/>
+linkage|<path class=t d="M4 42H44"/><path d="M10 40L16 16L38 10L40 40"/><circle class=k cx="10" cy="40" r="3"/><circle class=k cx="16" cy="16" r="3"/><circle class=k cx="38" cy="10" r="3"/><circle class=k cx="40" cy="40" r="3"/>
+cam|<path d="M12 26Q11 41 24 42Q37 41 36 26Q34 14 28 12Q24 10 20 12Q14 14 12 26Z"/><circle class=k cx="24" cy="31" r="3"/><path class=a d="M20 8H28V1M20 8V1"/>
+hinge|<path d="M22 8H6V40H22M26 8H42V40H26"/><rect x="21" y="8" width="6" height="8"/><rect class=k x="21" y="16" width="6" height="8"/><rect x="21" y="24" width="6" height="8"/><rect class=k x="21" y="32" width="6" height="8"/><circle cx="12" cy="16" r="1.5"/><circle cx="12" cy="32" r="1.5"/><circle cx="36" cy="16" r="1.5"/><circle cx="36" cy="32" r="1.5"/>
+articulated|<path d="M8 42H22M15 42V32L24 14L40 20V28"/><circle class=k cx="15" cy="31" r="3.5"/><circle class=k cx="24" cy="14" r="3.5"/><circle class=k cx="40" cy="20" r="3"/><path d="M36 28H44M36 28V33M44 28V33"/>
+flexure|<path d="M5 8H43V16H5ZM5 34H43V42H5Z"/><path class=a d="M12 16Q9 25 12 34M36 16Q33 25 36 34"/>
+linear guide|<path d="M3 34H45V41H3Z"/><path class=k d="M14 20H34V34H14Z"/><path class=a d="M12 12L36 12M32.5 13.9L36 12L32.5 10.1M15.5 10.1L12 12L15.5 13.9"/>
+ball screw|<rect x="2" y="20" width="44" height="8"/><path d="M6 28L10 20M12 28L16 20M34 28L38 20M40 28L44 20"/><rect x="17" y="12" width="14" height="24" rx="1"/><circle class=k cx="20.5" cy="18" r="2"/><circle class=k cx="27.5" cy="18" r="2"/><circle class=k cx="20.5" cy="30" r="2"/><circle class=k cx="27.5" cy="30" r="2"/>
+lead screw|<rect x="2" y="19" width="44" height="10"/><path d="M4 29L8 19M10 29L14 19M34 29L38 19M40 29L44 19"/><rect class=k x="17" y="12" width="14" height="24" rx="1"/>
+stroke#1|<rect x="4" y="16" width="24" height="16"/><path d="M16 16V32M20 16V32M20 24H32"/><path class=t d="M44 21V27"/><path d="M32 21V27"/><path class=a d="M32 38L44 38M41.4 39.4L44 38L41.4 36.6M34.6 36.6L32 38L34.6 39.4"/>
+linear|<path class=a d="M4 24L44 24M40.5 25.9L44 24L40.5 22.1"/>
+reciprocating|<rect x="16" y="14" width="16" height="14"/><path d="M4 34H44"/><path class=a d="M6 41L42 41M38.5 42.9L42 41L38.5 39.1M9.5 39.1L6 41L9.5 42.9"/>
+rotate|<circle class=k cx="24" cy="24" r="4"/><path class=a d="M9 18.5A16 16 0 1 1 16 37.9M20 37.6L16 37.9L17.7 41.5"/>
+rotation|<circle class=k cx="24" cy="24" r="4"/><path class=a d="M9 18.5A16 16 0 1 1 16 37.9M20 37.6L16 37.9L17.7 41.5"/>
+revolution#1|<circle class=k cx="24" cy="24" r="3"/><path class=a d="M25.5 7.1A17 17 0 1 1 21.6 7.2M18.7 9.9L21.6 7.2L18.1 5.4"/>
+indexing table|<circle cx="24" cy="24" r="20"/><rect class=k x="34" y="21" width="6" height="6"/><rect class=k x="27.5" y="32.3" width="6" height="6"/><rect class=k x="14.5" y="32.3" width="6" height="6"/><rect class=k x="8" y="21" width="6" height="6"/><rect class=k x="14.5" y="9.7" width="6" height="6"/><rect class=k x="27.5" y="9.7" width="6" height="6"/><circle cx="24" cy="24" r="3"/>
+frame|<path d="M7 6H41V42H7ZM14 13H34V35H14Z"/>
+base#1|<path class=k d="M4 34H44V42H4Z"/><rect x="14" y="10" width="20" height="24"/>
+column#1|<path d="M14 6H34V11H14ZM14 37H34V42H14ZM18 11V37M30 11V37"/>
+beam#1|<path d="M12 8H36V14H27V34H36V40H12V34H21V14H12Z"/>
+bracket|<path d="M9 6H16V34H42V41H9Z"/><path d="M16 20L30 34"/><circle cx="12.5" cy="14" r="1.3"/><circle cx="35" cy="37.5" r="1.3"/>
+gantry|<path d="M6 42V10H42V42M12 42V16H36V42M3 42H15M33 42H45"/><rect class=k x="20" y="8" width="8" height="14"/>
+cantilever|<path class=b d="M8 6V42"/><path class=t d="M3 12L8 8M3 20L8 16M3 28L8 24M3 36L8 32M3 44L8 40"/><rect x="8" y="20" width="34" height="7"/><path class=a d="M39 6L39 18M37.1 14.5L39 18L40.9 14.5"/>
+support#1|<path d="M4 14H44V20H4Z"/><path class=k d="M12 20L6 34H18ZM36 20L30 34H42Z"/><path d="M3 38H45"/>
+flange|<circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="8"/><circle class=k cx="36.1" cy="31" r="2.2"/><circle class=k cx="24" cy="38" r="2.2"/><circle class=k cx="11.9" cy="31" r="2.2"/><circle class=k cx="11.9" cy="17" r="2.2"/><circle class=k cx="24" cy="10" r="2.2"/><circle class=k cx="36.1" cy="17" r="2.2"/>
+gusset|<path d="M8 5H14V36H43V42H8Z"/><path class=k d="M14 14L36 36H14Z"/>
+tie rod|<rect x="4" y="8" width="7" height="32"/><rect x="37" y="8" width="7" height="32"/><path class=a d="M1 14H47M1 34H47"/>
+foundation|<rect x="16" y="6" width="16" height="18"/><path class=k d="M10 24H38V31H44V42H4V31H10Z"/>
+plate#1|<path d="M4 28L18 14H44L30 28ZM4 28V33H30V28M30 33L44 19V14"/>
+sheet metal|<path d="M4 36H18L30 20H44M4 38.5H19L31 22.5H44M4 36V38.5M44 20V22.5"/><path class=t d="M4 36L10 26"/>
+housing#1|<path d="M6 40H42M10 40V18Q10 8 24 8Q38 8 38 18V40"/><circle cx="24" cy="24" r="8"/><circle class=t cx="24" cy="24" r="4"/>
+enclosure|<rect x="8" y="6" width="32" height="36" rx="2"/><rect x="15" y="12" width="18" height="13"/><path d="M33 31V36"/>
+cover#1|<path d="M10 24H38V42H10Z"/><path class=a d="M7 14H41V20H7ZM20 14V10H28V14"/>
+panel#1|<rect x="6" y="8" width="36" height="32" rx="2"/><circle cx="10.5" cy="12.5" r="1.3"/><circle cx="37.5" cy="12.5" r="1.3"/><circle cx="10.5" cy="35.5" r="1.3"/><circle cx="37.5" cy="35.5" r="1.3"/>
+end cap|<path d="M4 14H30V34H4M4 14V34"/><path class=a d="M34 11H42V37H34V31H38M34 11V17H38V31"/>
+guard|<path d="M31.8 28.4L34.9 28.7L34.9 31.3L31.8 31.6L31 33.9L33.2 36L31.5 38L29 36.2L26.9 37.5L27.2 40.5L24.6 41L23.8 38L21.4 37.6L19.7 40.1L17.4 38.8L18.7 36L17.2 34.1L14.2 35L13.3 32.5L16.1 31.2L16.1 28.8L13.3 27.5L14.2 25L17.2 25.9L18.7 24L17.4 21.2L19.7 19.9L21.4 22.4L23.8 22L24.6 19L27.2 19.5L26.9 22.5L29 23.8L31.5 22L33.2 24L31 26.1Z"/><circle cx="24" cy="30" r="3"/><path class=a d="M6 31A18 18 0 0 1 42 31"/><path class=a d="M3 31H9M39 31H45"/>
+stopper|<path d="M3 38H45"/><rect class=k x="33" y="18" width="8" height="20"/><rect x="6" y="24" width="14" height="14"/><path class=a d="M21 31L31 31M27.5 32.9L31 31L27.5 29.1"/>
+hard stop|<path d="M3 38H45"/><rect class=k x="33" y="18" width="8" height="20"/><rect x="6" y="24" width="14" height="14"/><path class=a d="M21 31L31 31M27.5 32.9L31 31L27.5 29.1"/>
+damper|<path d="M24 3V18M14 18H34M10 12V32H38V12M24 32V45"/>
+counterweight|<path d="M4 16H44M24 16V42M16 42H32"/><rect class=k x="5" y="16" width="10" height="14"/><circle cx="40" cy="23" r="5"/><path d="M40 16V18"/>
+spring#1|<path d="M12 5H36L12 12L36 17L12 24L36 29L12 36L36 41H12"/>
+torsion spring|<circle cx="24" cy="22" r="10"/><circle cx="24" cy="22" r="7"/><path d="M14 22V44M31 28L43 40"/>
+disc spring|<path d="M4 30L18 18H30L44 30M4 33L18 21H30L44 33M4 30V33M44 30V33M18 18V21M30 18V21"/>
+compression|<rect x="15" y="16" width="18" height="16"/><path class=a d="M24 3L24 14M22.1 10.5L24 14L25.9 10.5"/><path class=a d="M24 45L24 34M25.9 37.5L24 34L22.1 37.5"/>
+torsion|<rect x="12" y="17" width="24" height="14"/><path class=t d="M12 26L22 17M16 31L32 17M26 31L36 22"/><path class=a d="M8.6 31.9A8 8 0 0 1 8.6 16.1M5.8 18.9L8.6 16.1L5 14.5"/><path class=a d="M39.4 16.1A8 8 0 0 1 39.4 31.9M42.2 29.1L39.4 31.9L43 33.5"/>
+tension|<rect x="15" y="18" width="18" height="12"/><path class=a d="M13 24L2 24M5.5 22.1L2 24L5.5 25.9"/><path class=a d="M35 24L46 24M42.5 25.9L46 24L42.5 22.1"/>
+handle#1|<path class=b d="M6 34H14M34 34H42M10 34V20Q10 14 16 14H32Q38 14 38 20V34"/>
+knob|<path d="M39.9 22L41.9 22.6L41.9 25.4L39.9 26L39.2 29.1L40.8 30.6L39.6 33L37.4 32.7L35.5 35.2L36.3 37.2L34.1 38.9L32.3 37.7L29.5 39L29.3 41.2L26.7 41.8L25.6 39.9L22.4 39.9L21.3 41.8L18.7 41.2L18.5 39L15.7 37.7L13.9 38.9L11.7 37.2L12.5 35.2L10.6 32.7L8.4 33L7.2 30.6L8.8 29.1L8.1 26L6.1 25.4L6.1 22.6L8.1 22L8.8 18.9L7.2 17.4L8.4 15L10.6 15.3L12.5 12.8L11.7 10.8L13.9 9.1L15.7 10.3L18.5 9L18.7 6.8L21.3 6.2L22.4 8.1L25.6 8.1L26.7 6.2L29.3 6.8L29.5 9L32.3 10.3L34.1 9.1L36.3 10.8L35.5 12.8L37.4 15.3L39.6 15L40.8 17.4L39.2 18.9Z"/><circle cx="24" cy="24" r="11"/><path class=a d="M24 13V20"/>
+dial#2|<circle cx="24" cy="24" r="19"/><path class=a d="M24 24L34 14"/><path d="M24 7V11M41 24H37M7 24H11M12 12L15 15M36 12L33 15M12 36L15 33"/><circle class=k cx="24" cy="24" r="2"/>
+wheel|<circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="14"/><circle class=k cx="24" cy="24" r="3"/>
+caster|<path d="M12 6H36V11H12ZM18 11L15 33H21L30 11"/><circle cx="18" cy="34" r="9"/><circle class=k cx="18" cy="34" r="2"/>
+rack#2|<path d="M8 5V43M40 5V43M8 12H40M8 24H40M8 36H40"/><rect class=k x="12" y="17" width="8" height="7"/><rect x="26" y="15" width="9" height="9"/><rect x="16" y="29" width="12" height="7"/>
+nameplate|<rect x="4" y="12" width="40" height="24" rx="2"/><circle cx="8" cy="16" r="1"/><circle cx="40" cy="16" r="1"/><circle cx="8" cy="32" r="1"/><circle cx="40" cy="32" r="1"/><path class=t d="M13 20H35M13 25H35M13 30H26"/>
+lubricate|<path class=k d="M24 5Q36 20 36 29A12 12 0 0 1 12 29Q12 20 24 5Z"/>
+lubricant|<path class=k d="M24 5Q36 20 36 29A12 12 0 0 1 12 29Q12 20 24 5Z"/>
+grease fitting|<path d="M18 26H30V32H18ZM20 32V43H28V32M20 26L18 20H30L28 26"/><circle cx="24" cy="14" r="6"/><circle class=k cx="24" cy="14" r="1.5"/>
+oil seal|<circle cx="24" cy="24" r="20"/><circle class=t cx="24" cy="24" r="16"/><circle class=a cx="24" cy="24" r="11"/><circle cx="24" cy="24" r="8"/>
+O-ring|<circle class=o cx="24" cy="24" r="17"/>
+pump|<circle cx="24" cy="24" r="16"/><path class=k d="M24 8L34 20H14Z"/><path d="M24 8V2M24 40V46"/>
+cylinder#1|<rect x="4" y="14" width="28" height="20" rx="2"/><path class=a d="M14 14V34M18 14V34"/><path d="M18 22H44V26H18"/>
+piston|<path class=t d="M10 6V42M38 6V42"/><path d="M12 12H36V26H12ZM12 16H36M12 20H36"/><path class=a d="M21 26L20 42H28L27 26"/>
+valve|<path d="M6 22L24 31L6 40ZM42 22L24 31L42 40Z"/><path class=a d="M24 31V14M14 12H34"/>
+leak|<path d="M4 10H44M4 20H22M27 20H44"/><path class=k d="M24.5 25Q29 32 29 35A4.5 4.5 0 0 1 20 35Q20 32 24.5 25Z"/>
+motor|<rect x="6" y="13" width="28" height="22" rx="3"/><path d="M12 13V35M18 13V35M24 13V35M34 22H45V26H34M10 35V40H30V35"/>
+linear encoder|<rect x="3" y="30" width="42" height="8"/><path class=t d="M7 30V34M11 30V34M15 30V34M19 30V34M23 30V34M27 30V34M31 30V34M35 30V34M39 30V34M43 30V34"/><rect class=k x="16" y="12" width="16" height="14" rx="1"/>
+force|<rect x="24" y="14" width="18" height="20"/><path class=a d="M3 24L22 24M18.5 25.9L22 24L18.5 22.1"/>
+torque|<circle cx="24" cy="24" r="7"/><circle class=k cx="24" cy="24" r="2"/><path class=a d="M9.3 15.5A17 17 0 1 1 32.5 38.7M34.2 35.1L32.5 38.7L36.5 39"/>
+weight|<path class=k d="M14 18H34L40 42H8Z"/><circle cx="24" cy="12" r="5"/>
+gravity|<circle class=k cx="24" cy="10" r="6"/><path class=a d="M24 20L24 38M22.1 34.5L24 38L25.9 34.5"/><path d="M6 43H42"/>
+load#1|<path d="M6 30H42V35H6ZM12 35L8 43H16ZM36 35L32 43H40Z"/><path class=a d="M12 10L12 27M10.3 23.9L12 27L13.7 23.9"/><path class=a d="M24 10L24 27M22.3 23.9L24 27L25.7 23.9"/><path class=a d="M36 10L36 27M34.3 23.9L36 27L37.7 23.9"/>
+thrust|<rect x="4" y="18" width="30" height="12"/><path class=a d="M34 24L46 24M42.5 25.9L46 24L42.5 22.1"/><path class=t d="M10 18V30M16 18V30"/>
+tensile|<rect x="15" y="18" width="18" height="12"/><path class=a d="M13 24L2 24M5.5 22.1L2 24L5.5 25.9"/><path class=a d="M35 24L46 24M42.5 25.9L46 24L42.5 22.1"/>
+shear|<path d="M6 13H34V23H6ZM14 25H42V35H14Z"/><path class=a d="M36 18L46 18M42.5 19.9L46 18L42.5 16.1"/><path class=a d="M12 30L2 30M5.5 28.1L2 30L5.5 31.9"/>
+bending|<path d="M4 16Q24 36 44 16M4 23Q24 43 44 23M4 16V23M44 16V23"/><path class=a d="M24 4L24 22M22.1 18.5L24 22L25.9 18.5"/>
+bending moment|<rect x="12" y="20" width="24" height="8"/><path class=a d="M7.5 31.8A9 9 0 0 1 7.5 16.2M5.8 19.8L7.5 16.2L3.5 15.9"/><path class=a d="M40.5 31.8A9 9 0 0 0 40.5 16.2M44.5 15.9L40.5 16.2L42.2 19.8"/>
+deflection|<path class=c d="M4 16H44"/><path d="M4 16Q24 36 44 16"/><path class=a d="M24 16L24 26M22.6 23.4L24 26L25.4 23.4"/>
+deformation|<rect class=t x="6" y="12" width="14" height="24"/><path class=a d="M22 24L29 24M26.4 25.4L29 24L26.4 22.6"/><path d="M33 15Q28 24 33 33H43Q48 24 43 15Z"/>
+buckling|<path d="M20 42Q36 26 20 10M26 42Q42 26 26 10"/><path d="M14 10H32M14 42H32"/><path class=a d="M23 1L23 8M21.6 5.4L23 8L24.4 5.4"/>
+crack|<rect x="6" y="8" width="36" height="32"/><path class=a d="M26 8L21 16L28 22L22 30"/>
+fracture#1|<path d="M4 16H22L18 21L23 26L19 32H4ZM44 16H29L25 21L30 26L26 32H44Z"/>
+vibration|<rect x="16" y="14" width="16" height="20"/><path class=a d="M11 14Q7 24 11 34M37 14Q41 24 37 34M6 17Q3 24 6 31M42 17Q45 24 42 31"/>
+resonance|<path class=t d="M4 40H44M4 40V6"/><path class=a d="M4 36Q18 36 22 12Q24 6 26 12Q30 36 44 36"/>
+balance#2|<path d="M6 20H42M24 20L18 40H30Z"/><rect class=k x="8" y="10" width="8" height="10"/><rect class=k x="32" y="10" width="8" height="10"/>
+displacement#2|<rect class=t x="4" y="14" width="13" height="16"/><rect x="31" y="14" width="13" height="16"/><path class=a d="M10 38L38 38M34.5 39.9L38 38L34.5 36.1"/>
+axis|<path d="M14 14H34V34H14Z"/><path class=c d="M24 2V46"/>
+axial|<rect x="8" y="17" width="32" height="14"/><path class=c d="M2 24H46"/><path class=a d="M14 9L34 9M30.5 10.9L34 9L30.5 7.1"/>
+radial|<circle cx="24" cy="24" r="9"/><path class=a d="M35.0 24.0L44.0 24.0M41.4 25.4L44.0 24.0L41.4 22.6"/><path class=a d="M29.5 33.5L34.0 41.3M31.4 39.7L34.0 41.3L33.9 38.3"/><path class=a d="M18.5 33.5L14.0 41.3M14.1 38.3L14.0 41.3L16.6 39.7"/><path class=a d="M13.0 24.0L4.0 24.0M6.6 22.6L4.0 24.0L6.6 25.4"/><path class=a d="M18.5 14.5L14.0 6.7M16.6 8.3L14.0 6.7L14.1 9.7"/><path class=a d="M29.5 14.5L34.0 6.7M33.9 9.7L34.0 6.7L31.4 8.3"/>
+parallel|<path class=b d="M8 34L30 8M18 40L40 14"/>
+perpendicular|<path class=b d="M24 6V38M6 38H42"/><path class=a d="M24 31H31V38"/>
+concentric|<circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="9"/><path class=c d="M24 1V47M1 24H47"/>
+eccentric#1|<circle cx="24" cy="24" r="19"/><circle cx="30" cy="24" r="9"/><path class=c d="M24 1V47M1 24H47"/><path class=a d="M30 12V36"/>
+align|<rect x="3" y="17" width="17" height="14"/><rect x="28" y="17" width="17" height="14"/><path class=c d="M1 24H47"/>
+misalignment|<rect x="3" y="13" width="17" height="14"/><rect x="28" y="21" width="17" height="14"/><path class=c d="M1 20H24M24 28H47"/>
+level#1|<rect x="3" y="17" width="42" height="14" rx="2"/><rect x="16" y="20" width="16" height="8" rx="4"/><circle class=k cx="24" cy="24" r="2.5"/><path class=t d="M20 20V28M28 20V28"/>
+clearance|<path d="M4 8H44V16H4ZM4 30H44V40H4Z"/><path class=a d="M24 16L24 30M22.6 27.4L24 30L25.4 27.4M25.4 18.6L24 16L22.6 18.6"/>
+runout|<circle cx="22" cy="26" r="15"/><circle class=t cx="24.5" cy="25" r="15"/><circle class=k cx="22" cy="26" r="2"/><path class=a d="M28.8 7.2A20 20 0 0 1 41.7 29.5M40 25.8L41.7 29.5L44.5 26.6"/>
+clearance fit|<path d="M6 6H15V42H6ZM33 6H42V42H33Z"/><path class=t d="M11 6L6 11M15 7L6 16M15 12L6 21M15 17L6 26M15 22L6 31M15 27L6 36M15 32L6 41M15 37L10 42"/><path class=t d="M38 6L33 11M42 7L33 16M42 12L33 21M42 17L33 26M42 22L33 31M42 27L33 36M42 32L33 41M42 37L37 42"/><rect class=k x="19" y="2" width="10" height="44"/>
+press fit|<path d="M6 6H16V42H6ZM32 6H42V42H32Z"/><path class=t d="M11 6L6 11M16 6L6 16M16 11L6 21M16 16L6 26M16 21L6 31M16 26L6 36M16 31L6 41M16 36L10 42M16 41L15 42"/><path class=t d="M37 6L32 11M42 6L32 16M42 11L32 21M42 16L32 26M42 21L32 31M42 26L32 36M42 31L32 41M42 36L36 42M42 41L41 42"/><rect class=k x="16" y="2" width="16" height="44"/>
+interference fit|<path d="M6 6H16V42H6ZM32 6H42V42H32Z"/><path class=t d="M11 6L6 11M16 6L6 16M16 11L6 21M16 16L6 26M16 21L6 31M16 26L6 36M16 31L6 41M16 36L10 42M16 41L15 42"/><path class=t d="M37 6L32 11M42 6L32 16M42 11L32 21M42 16L32 26M42 21L32 31M42 26L32 36M42 31L32 41M42 36L36 42M42 41L41 42"/><rect class=k x="16" y="2" width="16" height="44"/>
+length|<rect x="5" y="14" width="38" height="12"/><path class=t d="M5 29V40M43 29V40"/><path class=a d="M5 36L43 36M39.5 37.9L43 36L39.5 34.1M8.5 34.1L5 36L8.5 37.9"/>
+width|<path d="M8 30L20 12H42L30 30Z"/><path class=t d="M8 33V41M30 33V41"/><path class=a d="M8 38L30 38M26.5 39.9L30 38L26.5 36.1M11.5 36.1L8 38L11.5 39.9"/>
+height|<rect x="18" y="6" width="24" height="36"/><path class=t d="M4 6H15M4 42H15"/><path class=a d="M9 6L9 42M7.1 38.5L9 42L10.9 38.5M10.9 9.5L9 6L7.1 9.5"/>
+depth|<path d="M4 10H14V36H34V10H44V44H4Z"/><path class=a d="M24 10L24 35M22.1 31.5L24 35L25.9 31.5"/><path class=c d="M14 10H34"/>
+thickness|<path d="M4 19H44V29H4Z"/><path class=a d="M24 6L24 18M22.6 15.4L24 18L25.4 15.4"/><path class=a d="M24 42L24 30M25.4 32.6L24 30L22.6 32.6"/>
+diameter|<circle cx="24" cy="24" r="18"/><path class=a d="M6 24L42 24M38.5 25.9L42 24L38.5 22.1M9.5 22.1L6 24L9.5 25.9"/>
+radius|<circle cx="24" cy="24" r="18"/><circle class=k cx="24" cy="24" r="1.5"/><path class=a d="M24 24L37 11M35.9 14.8L37 11L33.2 12.1"/>
+angle|<path class=b d="M42 38H6L32 8"/><path class=a d="M22 38A16 16 0 0 0 16.5 26"/>
+volume#2|<path d="M8 16L24 7L40 16V34L24 43L8 34ZM8 16L24 25L40 16M24 25V43"/>
+dimension|<rect x="12" y="14" width="24" height="18"/><path class=t d="M12 35V44M36 35V44"/><path class=a d="M12 41L36 41M32.5 42.9L36 41L32.5 39.1M15.5 39.1L12 41L15.5 42.9"/>
+hole|<rect x="6" y="8" width="36" height="32" rx="1"/><circle class=a cx="24" cy="24" r="8"/>
+through hole#1|<path d="M4 10H17V38H4ZM31 10H44V38H31Z"/><path class=t d="M9 10L4 15M14 10L4 20M17 12L4 25M17 17L4 30M17 22L4 35M17 27L6 38M17 32L11 38M17 37L16 38"/><path class=t d="M36 10L31 15M41 10L31 20M44 12L31 25M44 17L31 30M44 22L31 35M44 27L33 38M44 32L38 38M44 37L43 38"/><path class=a d="M17 10V38M31 10V38"/><path class=c d="M24 5V43"/>
+blind hole|<path d="M4 8H17V27L24 32L31 27V8H44V42H4Z"/><path class=a d="M17 8V27L24 32L31 27V8"/><path class=c d="M24 3V36"/><path class=t d="M8 38L12 34M20 40L25 35M34 40L40 34M8 26L13 21M35 24L40 19"/>
+tapped hole|<path d="M4 8H17V38H4ZM31 8H44V38H31Z"/><path class=a d="M17 8L20 11L17 14L20 17L17 20L20 23L17 26L20 29L17 32L20 35L17 38M31 8L28 11L31 14L28 17L31 20L28 23L31 26L28 29L31 32L28 35L31 38"/>
+groove|<path d="M4 16H18V22H30V16H44V34H30V28H18V34H4Z"/><path class=a d="M18 16V22H30V16M18 34V28H30V34"/>
+slot|<rect x="4" y="12" width="40" height="24" rx="1"/><rect class=a x="12" y="19" width="24" height="10" rx="5"/>
+notch|<path d="M5 12H18L24 26L30 12H43V40H5Z"/><path class=a d="M18 12L24 26L30 12"/>
+recess#1|<path d="M4 14H14V24H34V14H44V40H4Z"/><path class=a d="M14 14V24H34V14"/>
+chamfer|<path d="M8 40V18L18 8H40V40Z"/><path class=a d="M8 18L18 8"/>
+weld|<path d="M4 36H44V42H4ZM21 8H27V36H21Z"/><path class=k d="M27 27Q36 27 36 36H27ZM21 27Q12 27 12 36H21Z"/>
+bend|<path d="M8 6V32Q8 40 16 40H42M16 6V28Q16 32 20 32H42M8 6H16M42 32V40"/>
+press#2|<path d="M8 5H40V13H8ZM8 38H40V44H8ZM11 13V38M37 13V38"/><path class=a d="M17 13V24H31V13"/><rect class=k x="18" y="32" width="12" height="6"/>
+roughness|<path class=a d="M4 26L8 18L12 27L16 20L20 28L24 17L28 25L32 19L36 28L40 20L44 26"/><path d="M4 26V40H44V26"/>
+expansion#2|<rect x="16" y="16" width="16" height="16"/><path class=a d="M24 14L24 4M25.9 7.5L24 4L22.1 7.5"/><path class=a d="M24 34L24 44M22.1 40.5L24 44L25.9 40.5"/><path class=a d="M14 24L4 24M7.5 22.1L4 24L7.5 25.9"/><path class=a d="M34 24L44 24M40.5 25.9L44 24L40.5 22.1"/>
+thermal expansion|<rect x="6" y="20" width="24" height="10"/><rect class=t x="30" y="20" width="8" height="10"/><path class=a d="M8 38L38 38M34.5 39.9L38 38L34.5 36.1"/><path class=a d="M14 6Q11 10 14 13M22 6Q19 10 22 13"/>
+stack-up|<rect x="6" y="14" width="8" height="20"/><rect x="14" y="14" width="12" height="20"/><rect x="26" y="14" width="7" height="20"/><rect x="33" y="14" width="9" height="20"/><path class=t d="M6 37V44M42 37V44"/><path class=a d="M6 41L42 41M39.4 42.4L42 41L39.4 39.6M8.6 39.6L6 41L8.6 42.4"/>
+jam#1|<path d="M4 34H44M4 12H22L28 18M44 12H34L30 16"/><rect class=k x="12" y="20" width="12" height="12"/><rect class=k x="24" y="18" width="12" height="12"/>
+engineer|👷
+sketch|✏️
+heat|🔥
