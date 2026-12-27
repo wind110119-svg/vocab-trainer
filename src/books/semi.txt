@@ -1,0 +1,49 @@
+# 半導體製程手冊：一行一頁「標題: 卡片 卡片 …」；片語中的空白寫成 ~；@n 指定用第 n 句當例句（從 0 算），沒寫就用第 0 句
+半導體與晶片: semiconductor@8 chip#1@6 integrated~circuit@4 die#2 scribe~line logic@7 DRAM flash~memory power~device
+晶圓: wafer silicon@7 ingot@4 single~crystal@1 substrate@7 wafer~size notch@11 orientation#1 backside
+晶圓廠與公司: fab foundry fabless IDM chipmaker@7
+市場與政策: demand@14 shortage@14 supply~chain@8 artificial~intelligence@10 accelerator#2@4 export~control subsidy@6 geopolitical@7
+製程世代: node generation next-generation@4 advanced~node mature mature~node nanometer angstrom
+微縮與技術藍圖: technology@2 scale~down miniaturize@0 Moore's~law roadmap@3 technology~transfer@4 tape-out
+電的基本概念: electron voltage@11 current#1@11 conductor#1@7 insulator resistivity@3 capacitor@6 leakage~current@8 breakdown~voltage@2
+電晶體構造: transistor@6 gate#3 source#1 drain#2 channel#1 gate~oxide threshold~voltage junction#1 isolation
+電晶體種類: MOSFET planar FinFET gate-all-around nanosheet backside~power~delivery
+半導體材料: polysilicon polycrystalline@2 germanium@0 compound~semiconductor gallium~nitride gallium~arsenide@2 silicon~carbide@7 bandgap
+摻雜: doping dopant n-type p-type boron phosphorus arsenic ion~implantation diffusion@8
+製程流程: process~flow layer@7 process~integration process~window@7 cross~section@7
+微影步驟: lithography photoresist spin~coating edge~bead bake#2 exposure#2 expose#2 develop#2 developer#2
+光罩與圖形: mask#2 reticle pellicle mask~set pattern#3 line~width pitch#1@8 critical~dimension
+曝光設備: stepper scanner#2 track#2 EUV immersion multiple~patterning yellow~light
+光源與曝光量: light~source laser@1 ultraviolet wavelength@3 photon@2 beam#2@2 intensity#2@1 illumination@1 dose exposure~time@4
+光學成像: optics@1 optical@5 objective~lens@0 numerical~aperture focus#2 focal~plane@5 depth~of~focus imaging@4 resolution#2@7 aberration@4 diffraction@4
+對準與定位: alignment overlay stage#2@0 vibration@10
+蝕刻與去光阻: etch@6 dry~etching wet~etching etchant reactive isotropic@7 anisotropic@7 ashing strip#2 residue@11
+蝕刻控制: etch~rate selectivity endpoint etch~stop~layer hard~mask byproduct
+溝槽與輪廓: trench sidewall aspect~ratio profile undercut#2
+電漿與電極: plasma RF~generator@1 electrode bias#1
+薄膜特性與應力: thin~film@1 uniformity conformal step~coverage monolayer adhesion@9 stress#1@10 warpage@14 void#2@9
+沉積方法: deposition deposit#3 CVD PVD sputtering ALD epitaxy
+沉積材料與氣體: target#2 precursor carrier~gas showerhead#1
+氧化層與介電材料: oxide@11 oxidation@11 native~oxide nitride silicon~nitride@1 dielectric@7 dielectric~constant high-k
+接觸孔與金屬導線: contact~hole via#2 interconnect copper@9 tungsten@6 barrier~layer seed~layer electroplating@7
+熱處理: furnace@9 anneal@14 rapid~thermal~annealing thermal~budget quartz@6
+研磨與平坦化: CMP polish@13 polishing~pad slurry@6 planarization removal~rate dishing scratch@12
+清洗: rinse@7 deionized~water@6 ultrapure~water wet~bench chemical@8 acid@9 hydrofluoric~acid solvent@6 wastewater@9
+製程氣體: gas@12 nitrogen@12 oxygen@11 hydrogen@14 argon ammonia fluorine silane specialty~gas
+氣體供應與處理: gas~cabinet mass~flow~controller@3 purge#2@1 concentration#2@7 purity@11 impurity@10 toxic@9 scrubber
+無塵室: cleanroom bunny~suit air~shower HEPA~filter fan~filter~unit@2 laminar~flow
+微粒、污染與靜電: particle@9 particle~counter contamination@8 electrostatic~discharge@9
+晶圓盒與搬運: FOUP wafer~carrier cassette load~port OHT robot@9 end~effector@2 aligner@2 lift~pin@1
+機台構造: tool equipment@8 cluster~tool@5 EFEM@0 chamber@6 vacuum~chamber@3 process~chamber@0 transfer~chamber@1 load~lock@1 slit~valve@1 subsystem@2 footprint#1@0
+晶圓承載: pedestal@1 susceptor@4 vacuum~chuck@4 electrostatic~chuck@2 edge~ring@0 monolithic@0
+真空與壓力: vacuum@12 pump~down@1 evacuate#2@1 vent#2@1 atmospheric~pressure@1 base~pressure@2 high~vacuum@2 torr@2 pascal@5 vacuum~gauge@2
+真空泵浦、閥與測漏: vacuum~pump@0 dry~pump@1 roughing~pump@1 turbo~pump@2 cryopump@5 foreline@4 gate~valve@0 throttle~valve@3 leak~rate@3 leak~detector@1 degas@0
+人員與班次: process~engineer engineer@12 technician@13 shift#1@10
+投片與批次: wafer~start lot@8 batch@9 hot~lot WIP queue~time dedicated bottleneck@11
+產能與量產: capacity@6 throughput@6 wafers~per~hour@3 cycle~time@10 mass~production@8 ramp~up@9
+設備稼動: uptime@6 downtime@9 availability#3@0 utilization@8 OEE@10 MTBF@3 MTTR@1
+保養與復機: preventive~maintenance@9 wet~clean@3 seasoning@1 calibration@11 dummy~wafer test~wafer qualify#1 tool~matching@2
+製程管制: recipe#2 process~control SPC@0 baseline excursion MES@4 SECS/GEM@1
+量測與檢查: metrology inspection@9 scanning~electron~microscope electron~beam ellipsometer sheet~resistance reflectivity@0 confocal@5 X-ray@6
+良率: yield#2@8 yield~loss yield~improvement yield~ramp defect@12 defect~density wafer~map scrap@14 rework@8
+雷射加工: pulsed@0 ultrafast@0 spot~size@2 ablation@0 scribe@3
