@@ -1,0 +1,198 @@
+# 卡片|圖（48×48 的 SVG 內容或一個 emoji）。class：a 重點色、k 淡色填滿、t 細線、c 中心線、b 粗線、f 填滿（挖洞）、o 粗圈
+always|<rect class=s x="4" y="17" width="40" height="14"/><rect x="4" y="17" width="40" height="14"/>
+usually|<rect class=s x="4" y="17" width="32" height="14"/><rect x="4" y="17" width="40" height="14"/>
+often|<rect class=s x="4" y="17" width="24" height="14"/><rect x="4" y="17" width="40" height="14"/>
+sometimes|<rect class=s x="4" y="17" width="16" height="14"/><rect x="4" y="17" width="40" height="14"/>
+rarely|<rect class=s x="4" y="17" width="4" height="14"/><rect x="4" y="17" width="40" height="14"/>
+never|<rect x="4" y="17" width="40" height="14"/>
+invariably|<rect class=s x="4" y="17" width="40" height="14"/><rect x="4" y="17" width="40" height="14"/>
+frequently|<rect class=s x="4" y="17" width="28" height="14"/><rect x="4" y="17" width="40" height="14"/>
+occasionally|<rect class=s x="4" y="17" width="10" height="14"/><rect x="4" y="17" width="40" height="14"/>
+seldom|<rect class=s x="4" y="17" width="4" height="14"/><rect x="4" y="17" width="40" height="14"/>
+regularly!|<path d="M3 34H45"/><circle class=s cx="8" cy="34" r="3.6"/><circle class=s cx="19" cy="34" r="3.6"/><circle class=s cx="30" cy="34" r="3.6"/><circle class=s cx="41" cy="34" r="3.6"/><path class=a d="M8 26Q13.5 14 19 26"/><path class=a d="M19 26Q24.5 14 30 26"/><path class=a d="M30 26Q35.5 14 41 26"/>
+from time to time|<rect class=s x="4" y="17" width="8" height="14"/><rect x="4" y="17" width="40" height="14"/>
+continuously|<path class=t d="M3 24H45"/><rect class=s x="3" y="18" width="42" height="12"/>
+continually|<path class=t d="M3 24H45"/><rect class=s x="3" y="18" width="7" height="12"/><rect class=s x="12" y="18" width="7" height="12"/><rect class=s x="21" y="18" width="7" height="12"/><rect class=s x="30" y="18" width="7" height="12"/><rect class=s x="38.5" y="18" width="7" height="12"/>
+intermittently|<path class=t d="M3 24H45"/><rect class=s x="4" y="18" width="4" height="12"/><rect class=s x="19" y="18" width="9" height="12"/><rect class=s x="38" y="18" width="4" height="12"/>
+repeatedly|<path class=a d="M32 10.1A16 16 0 1 1 9 18.5M10 22.4L9 18.5L5.7 20.9"/><circle class=s cx="24" cy="24" r="5"/>
+hourly|<circle cx="24" cy="24" r="17"/><path d="M24 24V13"/><path d="M24 24H31"/><path class=a d="M27.7 2.8A21.5 21.5 0 1 1 2.8 20.3M4.5 23.9L2.8 20.3L0 23.1"/>
+weekly|<rect x="6" y="9" width="36" height="33" rx="3"/><path d="M6 18H42M15 5V12M33 5V12"/><text x="24" y="36" fill="var(--acc)" stroke="none" text-anchor="middle" style="font:700 17px system-ui">7</text>
+monthly|<rect x="6" y="9" width="36" height="33" rx="3"/><path d="M6 18H42M15 5V12M33 5V12"/><text x="24" y="36" fill="var(--acc)" stroke="none" text-anchor="middle" style="font:700 17px system-ui">30</text>
+annually|<rect x="6" y="9" width="36" height="33" rx="3"/><path d="M6 18H42M15 5V12M33 5V12"/><text x="24" y="36" fill="var(--acc)" stroke="none" text-anchor="middle" style="font:700 15px system-ui">365</text>
+periodically|<path d="M3 34H45"/><circle class=s cx="8" cy="34" r="3.6"/><circle class=s cx="19" cy="34" r="3.6"/><circle class=s cx="30" cy="34" r="3.6"/><circle class=s cx="41" cy="34" r="3.6"/><path class=a d="M8 26Q13.5 14 19 26"/><path class=a d="M19 26Q24.5 14 30 26"/><path class=a d="M30 26Q35.5 14 41 26"/>
+once#2|<text x="24" y="33" fill="var(--acc)" stroke="none" text-anchor="middle" style="font:700 26px system-ui">×1</text>
+twice!|<text x="24" y="33" fill="var(--acc)" stroke="none" text-anchor="middle" style="font:700 26px system-ui">×2</text>
+again|<circle class=s cx="10" cy="33" r="4.5"/><circle class=s cx="38" cy="33" r="4.5"/><path class=a d="M10 24Q24 4 37 24M37 24L30.5 21M37 24L38.5 17"/>
+yesterday|<rect class=s x="2.0" y="16" width="13" height="16" rx="2"/><rect x="17.5" y="16" width="13" height="16" rx="2"/><rect x="33.0" y="16" width="13" height="16" rx="2"/>
+today|<rect x="2.0" y="16" width="13" height="16" rx="2"/><rect class=s x="17.5" y="16" width="13" height="16" rx="2"/><rect x="33.0" y="16" width="13" height="16" rx="2"/>
+tomorrow|<rect x="2.0" y="16" width="13" height="16" rx="2"/><rect x="17.5" y="16" width="13" height="16" rx="2"/><rect class=s x="33.0" y="16" width="13" height="16" rx="2"/>
+tonight|🌙
+now|<path d="M3 32H45"/><path class=b d="M24 21V43"/><circle class=s cx="24" cy="32" r="4.5"/><path class=a d="M24 5V16M20 12L24 16L28 12"/>
+so far|<path d="M3 32H45"/><path class=b d="M38 21V43"/><path class=a d="M6 32H37"/><circle class=s cx="6" cy="32" r="3.5"/><path class=a d="M8 22H33M29.5 19L33 22L29.5 25"/>
+just#1|<path d="M3 32H45"/><path class=b d="M38 21V43"/><circle class=s cx="31" cy="32" r="4"/>
+recently|<path d="M3 32H45"/><path class=b d="M38 21V43"/><rect class=k x="15" y="26" width="21" height="12"/><circle class=s cx="24" cy="32" r="4"/>
+ago|<path d="M3 32H45"/><path class=b d="M38 21V43"/><circle class=s cx="10" cy="32" r="4.5"/><path class=a d="M37 17Q23 6 11 24M11 24L12.5 17.3M11 24L17.2 21"/>
+earlier|<path d="M3 32H45"/><circle class=s cx="12" cy="32" r="4.5"/><circle cx="36" cy="32" r="4.5"/><path class=a d="M34 18H14M17.5 15L14 18L17.5 21"/>
+at first|<rect class=s x="4" y="17" width="10" height="14"/><rect x="4" y="17" width="40" height="14"/>
+finally|🏁
+eventually|<path class=a d="M4 38Q12 10 18 28T31 25L38 32"/><path d="M38 40V8L46 12L38 16"/>
+immediately|<path class=b d="M8 10V38"/><path class=a d="M12 24L41 24M34.9 27.4L41 24L34.9 20.6"/>
+instantly|⚡
+urgently|🚨
+soon|<path d="M3 32H45"/><path class=b d="M8 21V43"/><circle class=s cx="19" cy="32" r="4.5"/><path class=a d="M8 17Q13 10 18 23M18 23L12.8 20.5M18 23L20 17.5"/>
+later!|<path d="M3 32H45"/><path class=b d="M8 21V43"/><circle class=s cx="39" cy="32" r="4.5"/><path class=a d="M8 17Q24 3 37 23M37 23L30.5 20M37 23L38.500 16.2"/>
+beforehand|<path d="M3 32H45"/><path d="M32 32V11L42 15.500L32 20"/><circle class=s cx="12" cy="32" r="4.5"/>
+afterwards|<path d="M3 32H45"/><path d="M8 32V11L18 15.500L8 20"/><circle class=s cx="37" cy="32" r="4.5"/>
+in advance!|<path d="M3 32H45"/><path d="M34 32V11L44 15.500L34 20"/><circle class=s cx="8" cy="32" r="4.5"/><path class=a d="M29 24L11 24M14.5 22.1L11 24L14.5 25.9"/>
+simultaneously|<path class=c d="M12 6V42"/><path class=a d="M12 15L42 15M37.6 17.4L42 15L37.6 12.6"/><path class=a d="M12 33L42 33M37.6 35.4L42 33L37.6 30.6"/><circle class=s cx="12" cy="15" r="3.5"/><circle class=s cx="12" cy="33" r="3.5"/>
+meanwhile|<rect x="3" y="12" width="42" height="9"/><rect class=s x="14" y="27" width="20" height="9"/><path class=c d="M14 7V41M34 7V41"/>
+early|<path d="M3 32H45"/><path class=b d="M34 20V42"/><circle class=s cx="14" cy="32" r="5"/><path class=a d="M32 14L14 14M17.5 12.1L14 14L17.5 15.9"/>
+on time!|<path d="M3 32H45"/><path class=b d="M24 20V42"/><circle class=s cx="24" cy="32" r="5"/><path class=a d="M24 5V15M20.500 11.500L24 15L27.500 11.500"/>
+late#1|<path d="M3 32H45"/><path class=b d="M14 20V42"/><circle class=s cx="34" cy="32" r="5"/><path class=a d="M16 14L34 14M30.5 15.9L34 14L30.5 12.1"/>
+temporarily|<path class=t d="M3 24H45"/><rect class=s x="12" y="18" width="14" height="12"/><path d="M12 12V36M26 12V36"/>
+permanently|<path d="M8 12V36"/><path class=b d="M8 24H43"/><path class=b d="M36 16L44 24L36 32"/>
+indefinitely|<path d="M6 12V36"/><path class=b d="M6 24H26"/><path class=t d="M27 24H33"/><text x="40" y="32" fill="var(--acc)" stroke="none" text-anchor="middle" style="font:700 22px system-ui">?</text>
+quickly|🏃
+rapidly|<path d="M5 5V43H45"/><path class=a d="M8 40Q26 38 36 9M31 12L36 9L38 15"/>
+suddenly|<path d="M5 5V43H45"/><path class=a d="M8 36H25V11H42"/>
+gradually|<path d="M5 5V43H45"/><path class=a d="M8 37L42 20M39.7 23.3L42 20L38 19.9"/>
+little by little|<path d="M5 5V43H45"/><path class=a d="M8 39H15V33H22V27H29V21H36V15H43"/>
+steadily|<path d="M5 5V43H45"/><path class=a d="M9 37L39 13"/><circle class=s cx="9" cy="37" r="3"/><circle class=s cx="19" cy="29" r="3"/><circle class=s cx="29" cy="21" r="3"/><circle class=s cx="39" cy="13" r="3"/>
+increasingly|<path d="M4 43H45"/><rect class=s x="6" y="38" width="7" height="5"/><rect class=s x="16" y="33" width="7" height="10"/><rect class=s x="26" y="23" width="7" height="20"/><rect class=s x="36" y="8" width="7" height="35"/>
+further|<path class=b d="M4 24H22"/><circle class=s cx="22" cy="24" r="4.5"/><path class=a d="M28 24L44 24M38.7 26.9L44 24L38.7 21.1"/>
+here|<path class=k d="M24 34Q12 21 12 15A12 12 0 0 1 36 15Q36 21 24 34Z"/><circle cx="24" cy="15" r="4"/><path d="M12 36Q4 38 4 40.500Q4 45 24 45Q44 45 44 40.500Q44 38 36 36"/>
+away|<path class=b d="M8 10V38"/><circle class=s cx="18" cy="24" r="5"/><path class=a d="M26 24L43 24M37.7 26.9L43 24L37.7 21.1"/>
+far|<circle class=s cx="6" cy="30" r="4.5"/><circle class=s cx="42" cy="30" r="4.5"/><path class=a d="M11 18L37 18M32.6 20.4L37 18L32.6 15.6M15.4 15.6L11 18L15.4 20.4"/><path class=c d="M6 30H42"/>
+somewhere|<circle class=c cx="24" cy="24" r="19"/><text x="24" y="34" fill="var(--acc)" stroke="none" text-anchor="middle" style="font:700 28px system-ui">?</text>
+everywhere|<rect x="4" y="7" width="40" height="34"/><circle class=s cx="11" cy="14" r="3"/><circle class=s cx="11" cy="24" r="3"/><circle class=s cx="11" cy="34" r="3"/><circle class=s cx="20" cy="14" r="3"/><circle class=s cx="20" cy="24" r="3"/><circle class=s cx="20" cy="34" r="3"/><circle class=s cx="29" cy="14" r="3"/><circle class=s cx="29" cy="24" r="3"/><circle class=s cx="29" cy="34" r="3"/><circle class=s cx="38" cy="14" r="3"/><circle class=s cx="38" cy="24" r="3"/><circle class=s cx="38" cy="34" r="3"/>
+locally|<circle class=c cx="24" cy="26" r="18"/><path class=k d="M15 27L24 18L33 27V36H15Z"/>
+abroad|✈️
+worldwide|🌏
+globally|<circle cx="17" cy="24" r="13"/><path class=t d="M4 24H30M17 11Q8 24 17 37M17 11Q26 24 17 37"/><path class=a d="M32 16L43 9M41.1 12.5L43 9L39 9.3"/><path class=a d="M33 24L45 24M41.5 25.9L45 24L41.5 22.1"/><path class=a d="M32 32L43 39M39 38.7L43 39L41.1 35.5"/>
+forward#2|<path class=k d="M7 14L17 24L7 34Z"/><path class=a d="M21 24L43 24M36.9 27.4L43 24L36.9 20.6"/>
+backward|<path class=k d="M31 14L41 24L31 34Z"/><path class=a d="M27 24L5 24M11.1 20.6L5 24L11.1 27.4"/>
+upward|<path d="M6 42H42"/><path class=a d="M24 36L24 7M27.4 13.1L24 7L20.6 13.1"/>
+downward|<path d="M6 6H42"/><path class=a d="M24 12L24 41M20.6 34.9L24 41L27.4 34.9"/>
+sideways|🦀
+back and forth|<path class=a d="M6 16L42 16M36.7 18.9L42 16L36.7 13.1"/><path class=a d="M42 32L6 32M11.3 29.1L6 32L11.3 34.9"/>
+halfway|<path d="M4 28H44"/><path d="M4 20V36M44 20V36"/><path class=a d="M4 28H24"/><circle class=s cx="24" cy="28" r="5"/><text x="24" y="16" fill="currentColor" stroke="none" text-anchor="middle" style="font:700 14px system-ui">½</text>
+horizontally|<path class=t d="M4 40H44"/><rect class=k x="6" y="17" width="36" height="12" rx="2"/><path class=a d="M12 23L36 23M32.5 24.9L36 23L32.5 21.1M15.5 21.1L12 23L15.5 24.9"/>
+vertically|<path class=t d="M4 44H44"/><rect class=k x="18" y="4" width="12" height="36" rx="2"/><path class=a d="M24 10L24 34M22.1 30.5L24 34L25.9 30.5M25.9 13.5L24 10L22.1 13.5"/>
+clockwise|<path class=k d="M32 24L28 30.9L20 30.9L16 24L20 17.1L28 17.1Z"/><path class=a d="M9.3 15.5A17 17 0 1 1 18.2 40M24 38.5L18.2 40L21.7 44.9"/>
+counterclockwise|<path class=k d="M32 24L28 30.9L20 30.9L16 24L20 17.1L28 17.1Z"/><path class=a d="M38.7 15.5A17 17 0 1 0 29.8 40M26.3 44.9L29.8 40L24 38.5"/>
+upside down|<g transform="rotate(180 24 24)"><text x="24" y="37" fill="currentColor" stroke="none" text-anchor="middle" style="font:700 36px system-ui">A</text></g>
+inside out|<path d="M17 6L4 13L8 22L13 20V42H35V20L40 22L44 13L31 6Q24 13 17 6Z"/><path class=t d="M17 20V38M31 20V38"/><rect class=s x="20.500" y="13" width="7" height="6"/><path class=a d="M17 42V38M21 42V38M25 42V38M29 42V38M33 42V38"/>
+side by side|<rect class=k x="5" y="10" width="17" height="28" rx="2"/><rect class=k x="26" y="10" width="17" height="28" rx="2"/>
+extremely|<rect class=s x="17" y="6" width="14" height="36"/><rect x="17" y="6" width="14" height="36"/><path class=t d="M11 42H37"/>
+really|<rect class=s x="17" y="11.4" width="14" height="30.6"/><rect x="17" y="6" width="14" height="36"/><path class=t d="M11 42H37"/>
+very|<rect class=s x="17" y="13.2" width="14" height="28.8"/><rect x="17" y="6" width="14" height="36"/><path class=t d="M11 42H37"/>
+quite|<rect class=s x="17" y="18.6" width="14" height="23.4"/><rect x="17" y="6" width="14" height="36"/><path class=t d="M11 42H37"/>
+rather|<rect class=s x="17" y="20.4" width="14" height="21.6"/><rect x="17" y="6" width="14" height="36"/><path class=t d="M11 42H37"/>
+pretty|<rect class=s x="17" y="22.2" width="14" height="19.8"/><rect x="17" y="6" width="14" height="36"/><path class=t d="M11 42H37"/>
+fairly|<rect class=s x="17" y="25.8" width="14" height="16.2"/><rect x="17" y="6" width="14" height="36"/><path class=t d="M11 42H37"/>
+somewhat|<rect class=s x="17" y="33" width="14" height="9"/><rect x="17" y="6" width="14" height="36"/><path class=t d="M11 42H37"/>
+slightly|<rect class=s x="17" y="38.4" width="14" height="3.6"/><rect x="17" y="6" width="14" height="36"/><path class=t d="M11 42H37"/>
+too|<rect class=k x="12" y="9" width="24" height="33"/><path d="M12 6V42H36V6"/><path class=a d="M5 22H43"/><path d="M24 20L24 11M25.9 14.5L24 11L22.1 14.5"/>
+enough|<rect class=k x="12" y="20" width="24" height="22"/><path d="M12 6V42H36V6"/><path class=a d="M5 20H43"/>
+completely|<circle class=s cx="24" cy="24" r="18"/>
+fully|🔋
+mostly|<path class=s d="M24 24V6A18 18 0 1 1 9.4 13.4Z"/><circle cx="24" cy="24" r="18"/>
+largely|<path class=s d="M24 24V6A18 18 0 1 1 9.4 13.4Z"/><circle cx="24" cy="24" r="18"/>
+partly|<path class=s d="M24 24V6A18 18 0 0 1 38.6 34.6Z"/><circle cx="24" cy="24" r="18"/>
+partially|<path class=s d="M24 24V6A18 18 0 0 1 38.6 34.6Z"/><circle cx="24" cy="24" r="18"/>
+almost|<rect class=s x="4" y="17" width="36.8" height="14"/><rect x="4" y="17" width="40" height="14"/>
+nearly|<rect class=s x="4" y="17" width="36.8" height="14"/><rect x="4" y="17" width="40" height="14"/>
+hardly|<rect class=s x="4" y="17" width="2" height="14"/><rect x="4" y="17" width="40" height="14"/>
+barely|<rect x="4" y="20" width="40" height="14"/><rect class=s x="4" y="20" width="24" height="14"/><path class=c d="M27 12V41"/><path class=t d="M27 5V13M24 10L27 13L30 10"/>
+exactly|🎯
+precisely|<circle cx="24" cy="24" r="14"/><path class=t d="M24 3V45M3 24H45"/><circle class=s cx="24" cy="24" r="4"/>
+at least|<path d="M3 30H45"/><path class=a d="M16 30H43M38 25L43 30L38 35"/><circle class=s cx="16" cy="30" r="5"/><text x="24" y="17" fill="currentColor" stroke="none" text-anchor="middle" style="font:700 18px system-ui">≥</text>
+at most|<path d="M3 30H45"/><path class=a d="M32 30H5M10 25L5 30L10 35"/><circle class=s cx="32" cy="30" r="5"/><text x="24" y="17" fill="currentColor" stroke="none" text-anchor="middle" style="font:700 18px system-ui">≤</text>
+altogether|<text x="24" y="38" fill="var(--acc)" stroke="none" text-anchor="middle" style="font:700 38px system-ui">Σ</text>
+only|<circle class=s cx="24" cy="24" r="6"/><circle class=t cx="9" cy="9" r="5"/><circle class=t cx="24" cy="9" r="5"/><circle class=t cx="39" cy="9" r="5"/><circle class=t cx="9" cy="24" r="5"/><circle class=t cx="39" cy="24" r="5"/><circle class=t cx="9" cy="39" r="5"/><circle class=t cx="24" cy="39" r="5"/><circle class=t cx="39" cy="39" r="5"/>
+dramatically|<path d="M4 43H44"/><rect x="8" y="36" width="12" height="7"/><rect class=s x="28" y="5" width="12" height="38"/>
+drastically|<path d="M4 43H44"/><rect x="8" y="5" width="12" height="38"/><rect class=s x="28" y="36" width="12" height="7"/>
+sharply|<path d="M5 5V43H45"/><path class=a d="M9 10H22L28 37H42"/>
+noticeably|<path d="M4 43H44"/><rect x="8" y="27" width="12" height="16"/><rect class=s x="28" y="13" width="12" height="30"/>
+moderately|<path d="M4 43H44"/><rect x="8" y="27" width="12" height="16"/><rect class=s x="28" y="18" width="12" height="25"/>
+marginally|<path d="M4 43H44"/><rect x="8" y="27" width="12" height="16"/><rect class=s x="28" y="24.5" width="12" height="18.5"/>
+equally|⚖️
+widely|<circle class=s cx="24" cy="24" r="4"/><path class=a d="M32 24L45 24M41.5 25.9L45 24L41.5 22.1"/><path class=a d="M16 24L3 24M6.5 22.1L3 24L6.5 25.9"/><path class=a d="M24 32L24 45M22.1 41.5L24 45L25.9 41.5"/><path class=a d="M24 16L24 3M25.9 6.5L24 3L22.1 6.5"/>
+densely|<rect x="4" y="4" width="40" height="40"/><circle class=s cx="10" cy="10" r="2.7"/><circle class=s cx="10" cy="17" r="2.7"/><circle class=s cx="10" cy="24" r="2.7"/><circle class=s cx="10" cy="31" r="2.7"/><circle class=s cx="10" cy="38" r="2.7"/><circle class=s cx="17" cy="10" r="2.7"/><circle class=s cx="17" cy="17" r="2.7"/><circle class=s cx="17" cy="24" r="2.7"/><circle class=s cx="17" cy="31" r="2.7"/><circle class=s cx="17" cy="38" r="2.7"/><circle class=s cx="24" cy="10" r="2.7"/><circle class=s cx="24" cy="17" r="2.7"/><circle class=s cx="24" cy="24" r="2.7"/><circle class=s cx="24" cy="31" r="2.7"/><circle class=s cx="24" cy="38" r="2.7"/><circle class=s cx="31" cy="10" r="2.7"/><circle class=s cx="31" cy="17" r="2.7"/><circle class=s cx="31" cy="24" r="2.7"/><circle class=s cx="31" cy="31" r="2.7"/><circle class=s cx="31" cy="38" r="2.7"/><circle class=s cx="38" cy="10" r="2.7"/><circle class=s cx="38" cy="17" r="2.7"/><circle class=s cx="38" cy="24" r="2.7"/><circle class=s cx="38" cy="31" r="2.7"/><circle class=s cx="38" cy="38" r="2.7"/>
+heavily|🌧️
+well|👍
+badly|👎
+perfectly|💯
+successfully|🏆
+correctly|✅
+incorrectly|❌
+accurately|<circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="11"/><circle class=s cx="22" cy="22" r="2.3"/><circle class=s cx="26" cy="22.5" r="2.3"/><circle class=s cx="24" cy="26.5" r="2.3"/>
+closely|🔍
+safely|🦺
+systematically|<rect x="4" y="4" width="10" height="10" rx="2"/><path class=a d="M6 9L8.500 11.5L12.500 6"/><path d="M19 9H44"/><rect x="4" y="19" width="10" height="10" rx="2"/><path class=a d="M6 24L8.500 26.5L12.500 21"/><path d="M19 24H44"/><rect x="4" y="34" width="10" height="10" rx="2"/><path class=a d="M6 39L8.500 41.5L12.500 36"/><path d="M19 39H44"/>
+smoothly|<path d="M4 34H44"/><circle class=k cx="12" cy="26" r="8"/><path class=a d="M24 26L43 26M37.7 28.9L43 26L37.7 23.1"/>
+consistently|<path d="M5 5V43H45"/><path class=c d="M10 22H42"/><circle class=s cx="12" cy="22" r="3"/><circle class=s cx="20" cy="22" r="3"/><circle class=s cx="28" cy="22" r="3"/><circle class=s cx="36" cy="22" r="3"/><circle class=s cx="43" cy="22" r="3"/>
+tightly|<path d="M4 16H18V42H4ZM30 16H44V42H30Z"/><path class=t d="M9 16L4 21M14 16L4 26M18 17L4 31M18 22L4 36M18 27L4 41M18 32L8 42M18 37L13 42"/><path class=t d="M35 16L30 21M40 16L30 26M44 17L30 31M44 22L30 36M44 27L30 41M44 32L34 42M44 37L39 42"/><rect class=k x="18" y="5" width="12" height="37"/><path class=a d="M9 29L17 29M13.9 30.7L17 29L13.9 27.3"/><path class=a d="M39 29L31 29M34.1 27.3L31 29L34.1 30.7"/>
+loosely|<path d="M4 24H16V44H4ZM32 24H44V44H32Z"/><path class=t d="M9 24L4 29M14 24L4 34M16 27L4 39M16 32L4 44M16 37L9 44M16 42L14 44"/><path class=t d="M37 24L32 29M42 24L32 34M44 27L32 39M44 32L32 44M44 37L37 44M44 42L42 44"/><g transform="rotate(9 24 30)"><rect class=k x="20" y="6" width="8" height="35"/></g><path class=a d="M14.8 8.9A16 16 0 0 0 10.1 14M9.9 11L10.1 14L12.8 12.7"/><path class=a d="M33.2 8.9A16 16 0 0 1 37.9 14M35.2 12.7L37.9 14L38.1 11"/>
+firmly|✊
+securely|🔒
+freely|<circle cx="24" cy="24" r="10"/><circle class=s cx="24" cy="24" r="2.5"/><path class=t d="M24 14V21M24 27V34M14 24H21M27 24H34"/><path class=a d="M8.4 15A18 18 0 1 1 12.4 37.8M18.4 38.4L12.4 37.8L14 43.6"/>
+hard!|💪
+gently|🪶
+evenly|<path class=b d="M4 34H44"/><circle class=s cx="8" cy="26" r="3.5"/><circle class=s cx="18.6" cy="26" r="3.5"/><circle class=s cx="29.3" cy="26" r="3.5"/><circle class=s cx="40" cy="26" r="3.5"/><path class=t d="M9.5 14L17 14M15.2 15L17 14L15.2 13M11.3 13L9.5 14L11.3 15"/><path class=t d="M20.1 14L27.6 14M25.8 15L27.6 14L25.8 13M21.9 13L20.1 14L21.9 15"/><path class=t d="M30.8 14L38.3 14M36.5 15L38.3 14L36.5 13M32.6 13L30.8 14L32.6 15"/>
+uniformly|<rect x="4" y="26" width="40" height="14"/><rect class=k x="4" y="16" width="40" height="10"/><path class=a d="M12 7L12 15M10.6 12.4L12 15L13.4 12.4"/><path class=a d="M24 7L24 15M22.6 12.4L24 15L25.4 12.4"/><path class=a d="M36 7L36 15M34.6 12.4L36 15L37.4 12.4"/>
+proportionally|<path d="M5 5V43H45"/><path class=a d="M5 43L41 9"/>
+manually|<path class=b d="M8 38H40"/><path d="M24 38L32 15"/><circle class=s cx="33.5" cy="11" r="5"/><path class=a d="M12 18Q16 9 24 8M12 18L11 12M12 18L17.500 15"/>
+automatically|<path d="M30.8 22.5L33.9 22.7L33.9 25.3L30.8 25.5L29.9 27.8L31.9 30.1L30.1 31.9L27.8 29.9L25.5 30.8L25.3 33.9L22.7 33.9L22.5 30.8L20.2 29.9L17.9 31.9L16.1 30.1L18.1 27.8L17.2 25.5L14.1 25.3L14.1 22.7L17.2 22.5L18.1 20.2L16.1 17.9L17.9 16.1L20.2 18.1L22.5 17.2L22.7 14.1L25.3 14.1L25.5 17.2L27.8 18.1L30.1 16.1L31.9 17.9L29.9 20.2Z"/><circle cx="24" cy="24" r="3"/><path class=a d="M6.1 17.5A19 19 0 0 1 41.9 17.5M37.8 14.6L41.9 17.5L43.1 12.7"/><path class=a d="M41.9 30.5A19 19 0 0 1 6.1 30.5M10.2 33.4L6.1 30.5L4.9 35.3"/>
+mechanically|⚙️
+electronically|📧
+digitally|💾
+wirelessly|<circle class=s cx="24" cy="38" r="3.5"/><path class=a d="M16 30Q24 22 32 30M10 23Q24 9 38 23M4 16Q24 -4 44 16"/>
+remotely|<rect x="3" y="26" width="16" height="11" rx="1"/><path d="M1 41H21"/><path d="M43.4 31.8L45.9 31.9L45.9 34.1L43.4 34.2L42.6 35.9L44.4 37.9L42.9 39.4L40.9 37.6L39.2 38.4L39.1 40.9L36.9 40.9L36.8 38.4L35.1 37.6L33.1 39.4L31.6 37.9L33.4 35.9L32.6 34.2L30.1 34.1L30.1 31.9L32.6 31.8L33.4 30.1L31.6 28.1L33.1 26.6L35.1 28.4L36.8 27.6L36.9 25.1L39.1 25.1L39.2 27.6L40.9 28.4L42.9 26.6L44.4 28.1L42.6 30.1Z"/><circle cx="38" cy="33" r="2"/><path class=a d="M12 20Q25 4 37 20M37 20L31 17M37 20L38.500 13.5"/>
+together|👫
+jointly|🤝
+collectively|<circle class=t cx="24" cy="24" r="20"/><circle class=s cx="24" cy="14" r="4"/><circle class=s cx="14" cy="22" r="4"/><circle class=s cx="34" cy="22" r="4"/><circle class=s cx="18" cy="33" r="4"/><circle class=s cx="30" cy="33" r="4"/>
+unanimously|<circle cx="8" cy="24" r="3.5"/><path d="M3 40V34Q8 26 13 34V40"/><path class=a d="M12.5 31V12M10 15L12.5 12L15 15"/><circle cx="22" cy="24" r="3.5"/><path d="M17 40V34Q22 26 27 34V40"/><path class=a d="M26.5 31V12M24 15L26.5 12L29 15"/><circle cx="36" cy="24" r="3.5"/><path d="M31 40V34Q36 26 41 34V40"/><path class=a d="M40.5 31V12M38 15L40.5 12L43 15"/>
+mutually|<circle cx="8" cy="24" r="6"/><circle cx="40" cy="24" r="6"/><path class=a d="M17 19L31 19M26.6 21.4L31 19L26.6 16.6"/><path class=a d="M31 29L17 29M21.4 26.6L17 29L21.4 31.4"/>
+separately|<rect class=k x="3" y="15" width="17" height="18"/><rect class=k x="28" y="15" width="17" height="18"/><path class=c d="M24 6V42"/>
+individually|<circle cx="9" cy="17" r="5"/><circle cx="24" cy="17" r="5"/><circle cx="39" cy="17" r="5"/><path class=a d="M9 42L9 26M10.9 29.5L9 26L7.1 29.5"/><path class=a d="M24 42L24 26M25.9 29.5L24 26L22.1 29.5"/><path class=a d="M39 42L39 26M40.9 29.5L39 26L37.1 29.5"/>
+independently|<path class=a d="M14 36L14 9M16.9 14.3L14 9L11.1 14.3"/><path class=a d="M34 12L34 39M31.1 33.7L34 39L36.9 33.7"/><path class=c d="M24 6V42"/>
+directly|<circle class=s cx="7" cy="24" r="4"/><path class=a d="M14 24L42 24M35.9 27.4L42 24L35.9 20.6"/>
+indirectly|<circle class=s cx="6" cy="32" r="4"/><rect class=k x="18" y="6" width="12" height="10"/><path d="M8 26L17 13"/><path class=a d="M31 13L41 28M41 28L34.500 25M41 28L41.500 21"/>
+internally|<circle cx="24" cy="24" r="20"/><path class=a d="M13 24L35 24M30.6 26.4L35 24L30.6 21.6M17.4 21.6L13 24L17.4 26.4"/>
+externally|<circle cx="15" cy="24" r="12"/><path class=a d="M20 24L45 24M39.7 26.9L45 24L39.7 21.1"/>
+in public|🎤
+secretly|🤫
+randomly|🎲
+at random|<circle cx="9" cy="9" r="3.6"/><circle class=s cx="9" cy="24" r="3.6"/><circle cx="9" cy="39" r="3.6"/><circle cx="20" cy="9" r="3.6"/><circle cx="20" cy="24" r="3.6"/><circle class=s cx="20" cy="39" r="3.6"/><circle class=s cx="31" cy="9" r="3.6"/><circle cx="31" cy="24" r="3.6"/><circle cx="31" cy="39" r="3.6"/><circle cx="39.0" cy="9" r="3.6"/><circle cx="39.0" cy="24" r="3.6"/><circle class=s cx="39.0" cy="39" r="3.6"/>
+on purpose|<circle class=s cx="8" cy="24" r="4"/><circle cx="38" cy="24" r="8"/><circle class=s cx="38" cy="24" r="2.5"/><path class=a d="M14 24L34 24M29.6 26.4L34 24L29.6 21.6"/>
+by accident|<circle cx="39" cy="14" r="7"/><circle class=s cx="7" cy="28" r="4"/><path class=a d="M12 27Q24 22 31 38M31 38L25.500 34M31 38L33 31.500"/>
+legally|⚖️
+illegally|🚫
+formally|🤵
+loudly|📢
+quietly|🤫
+politely|🙇
+verbally|🗣️
+in detail|<rect x="8" y="4" width="32" height="40" rx="2"/><path d="M13 10H35"/><path d="M13 15H35"/><path d="M13 20H35"/><path d="M13 25H35"/><path d="M13 30H35"/><path d="M13 35H35"/><path d="M13 39H35"/>
+briefly|<rect x="8" y="4" width="32" height="40" rx="2"/><path class=a d="M13 12H30M13 19H24"/>
+logically|<rect x="1" y="17" width="11" height="14" rx="2"/><text x="6.5" y="28" fill="currentColor" stroke="none" text-anchor="middle" style="font:700 10px system-ui">1</text><rect x="18.5" y="17" width="11" height="14" rx="2"/><text x="24.0" y="28" fill="currentColor" stroke="none" text-anchor="middle" style="font:700 10px system-ui">2</text><rect x="36" y="17" width="11" height="14" rx="2"/><text x="41.5" y="28" fill="currentColor" stroke="none" text-anchor="middle" style="font:700 10px system-ui">3</text><path class=a d="M13 24L17.5 24M15.3 25.2L17.5 24L15.3 22.8"/><path class=a d="M30.5 24L35 24M32.8 25.2L35 24L32.8 22.8"/>
+physically|🏋️
+mentally|🧠
+financially|💰
+visually|👁️
+definitely|<rect class=s x="4" y="17" width="40" height="14"/><rect x="4" y="17" width="40" height="14"/>
+certainly|<rect class=s x="4" y="17" width="40" height="14"/><rect x="4" y="17" width="40" height="14"/>
+probably|<rect class=s x="4" y="17" width="30" height="14"/><rect x="4" y="17" width="40" height="14"/>
+maybe|<rect class=s x="4" y="17" width="20" height="14"/><rect x="4" y="17" width="40" height="14"/>
+perhaps|<rect class=s x="4" y="17" width="20" height="14"/><rect x="4" y="17" width="40" height="14"/>
+possibly|<rect class=s x="4" y="17" width="12" height="14"/><rect x="4" y="17" width="40" height="14"/>
+naturally|🌱
+reportedly|📰
+fortunately|🍀
+unfortunately|😞
+hopefully|🤞
+surprisingly|😲
+instead|<circle class=c cx="12" cy="24" r="8"/><path d="M6 18L18 30M18 18L6 30"/><circle class=s cx="37" cy="24" r="8"/><path class=a d="M21 24L28 24M24.5 25.9L28 24L24.5 22.1"/>
+alternatively|<path d="M4 24H18Q24 24 27 17T37 9H44"/><path class=a d="M18 24Q24 24 27 31T37 39H44M39 34L44 39L39 44"/>
+therefore|<text x="24" y="38" fill="var(--acc)" stroke="none" text-anchor="middle" style="font:700 40px system-ui">∴</text>
